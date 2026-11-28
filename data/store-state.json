@@ -719,18 +719,21 @@
   }
  },
  "watchStart": "2026-10-13T06:44:45.476Z",
- "updated": "2026-11-28T11:46:23.150Z",
+ "updated": "2026-11-28T20:03:43.852Z",
  "currency": "A$",
  "lastPublishedAt": "2026-11-28T02:41:46.670Z",
  "lastCompleteAt": "2026-11-28T02:41:46.670Z",
  "lastObservation": {
-  "at": "2026-11-28T11:46:23.150Z",
+  "at": "2026-11-28T20:03:43.852Z",
   "status": "held",
   "reason": "awaiting-corroboration"
  },
  "pendingGone": {
   "/purchase/item/web-seasonal-delights-2024-box": {
    "firstAbsentAt": "2026-11-28T11:46:23.150Z"
+  },
+  "/purchase/item/web-mega-clefable-raid-ultra": {
+   "firstAbsentAt": "2026-11-28T20:03:43.852Z"
   }
  }
 }

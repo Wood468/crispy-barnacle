@@ -1154,6 +1154,42 @@
       "source": "Pokémon GO Web Store (explicit A$ snapshot)",
       "url": "https://store.pokemongo.com/purchase/item/web-10-max-potions",
       "observed": "2026-11-28"
+    },
+    {
+      "product": "store-auto-web-coin-bundle-medium-thanksgiving-26",
+      "label": "2,900 PokéCoins",
+      "group": "PokéCoins",
+      "currency": "AUD",
+      "amount": 30.99,
+      "region": "AU",
+      "verified": true,
+      "source": "Pokémon GO Web Store (explicit A$ snapshot)",
+      "url": "https://store.pokemongo.com/purchase/item/web-coin-bundle-medium-thanksgiving-26",
+      "observed": "2026-11-28"
+    },
+    {
+      "product": "store-auto-web-coin-bundle-large-thanksgiving-26",
+      "label": "6,000 PokéCoins",
+      "group": "PokéCoins",
+      "currency": "AUD",
+      "amount": 62.99,
+      "region": "AU",
+      "verified": true,
+      "source": "Pokémon GO Web Store (explicit A$ snapshot)",
+      "url": "https://store.pokemongo.com/purchase/item/web-coin-bundle-large-thanksgiving-26",
+      "observed": "2026-11-28"
+    },
+    {
+      "product": "store-auto-web-coin-bundle-xlarge-thanksgiving-26",
+      "label": "16,500 PokéCoins",
+      "group": "PokéCoins",
+      "currency": "AUD",
+      "amount": 159.99,
+      "region": "AU",
+      "verified": true,
+      "source": "Pokémon GO Web Store (explicit A$ snapshot)",
+      "url": "https://store.pokemongo.com/purchase/item/web-coin-bundle-xlarge-thanksgiving-26",
+      "observed": "2026-11-28"
     }
   ],
   "tiers_au": {
