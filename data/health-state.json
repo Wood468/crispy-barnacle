@@ -1,7 +1,6 @@
 {
  "alerted": [
   "event-importer.yml",
-  "discord_sync.yml",
   "ai-heartbeat-pipeline"
  ],
  "unmatched": [
