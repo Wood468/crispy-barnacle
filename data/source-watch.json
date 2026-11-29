@@ -1,10 +1,10 @@
 {
- "updated": "2026-11-28T17:33:09.981Z",
+ "updated": "2026-11-29T17:51:53.587Z",
  "status": [
   {
    "id": "hub",
    "state": "ok",
-   "items": 5
+   "items": 6
   },
   {
    "id": "miners-assets",
@@ -27,8 +27,24 @@
    "items": 0
   }
  ],
- "gaps": 2,
+ "gaps": 3,
  "items": [
+  {
+   "source": "hub",
+   "trust": "community",
+   "title": "This Week in Pokémon GO (November 30–December 6, 2026): Pyukumuku and Shiny Gigantamax Inteleon Debut",
+   "link": "https://pokemongohub.net/post/news/this-week-in-pokemon-go-november-30-december-6-2026-pyukumuku-and-shiny-gigantamax-inteleon-debut/",
+   "date": "2026-11-29T17:30:05.000Z",
+   "summary": "Pyukumuku makes its Pokémon GO debut on Tuesday, December 1, when Tropical Paradise opens the Daydream Destinations season. Look for it in three-star raids and the event GO Pass. On Saturday, December",
+   "pokemon": [
+    "Pyukumuku",
+    "Inteleon"
+   ],
+   "notInOurData": [
+    "Pyukumuku",
+    "Inteleon"
+   ]
+  },
   {
    "source": "hub",
    "trust": "community",
