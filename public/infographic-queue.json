@@ -1,6 +1,39 @@
 {
- "updated": "2026-11-29T04:51:15.828Z",
+ "updated": "2026-11-29T14:50:43.908Z",
  "items": [
+  {
+   "linked": false,
+   "id": "discord:1576500540815319184",
+   "title": "CC DECEMBER",
+   "image": "/infographics/g47ix/discord-1576500540815319184.webp",
+   "post": "",
+   "creator": "",
+   "source": "discord",
+   "publishedAt": "2026-11-29T07:30:18.894000+00:00",
+   "note": "Two events look alike. Please choose.",
+   "history": false,
+   "signals": [
+    "picture text names the event"
+   ],
+   "text": "12.2026 A ff 9 d Research Breakthrough ©) DECEMBER ae with Season-themed Pokémon each week. Complete Field Research and unlock encounters in Pokémon GO! D i mar | Vf . 4 » 4 ©. Showcase Wednesday GO Battle #S Friendship Scenic 4% Monday Tuesday @ Raid Hour Thursday SW Friday ct, Sunday E> CD 44> GFA Gz Gri One Rare Candy XL Featuring up to 20 One Rare Candy XL Complete a total of up to 3 Special Trades More Pokémon in the wild and Boosted for completing in-person different Categories in-person Raid Battles. for completing 50 GBL Battles 2 Candy XL from trade incense on Routes Max Battles. Enter up to 5 Showcases 4x Win Stardust Incr. chance of Lucky Trade Encounter Mateo 3x ++ Mud) ++ ye We ",
+   "guesses": [
+    {
+     "eventId": "into",
+     "eventTitle": "Into the Wild",
+     "score": 0.801
+    },
+    {
+     "eventId": "leekduck:max-battle-day-december-2026",
+     "eventTitle": "Max Battle Day",
+     "score": 0.788
+    },
+    {
+     "eventId": "leekduck:raid-day-december-2026",
+     "eventTitle": "Raid Day",
+     "score": 0.786
+    }
+   ]
+  },
   {
    "linked": false,
    "id": "discord:1576138189884629014",

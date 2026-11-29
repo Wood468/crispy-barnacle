@@ -7,6 +7,63 @@
   "eventImages": {},
   "candidates": [
     {
+      "id": "discord:1576500540815319184",
+      "source": "discord",
+      "creator": "",
+      "title": "CC DECEMBER",
+      "publishedAt": "2026-11-29T07:30:18.894000+00:00",
+      "imageUrl": "https://cdn.discordapp.com/attachments/886998693897719819/1574877132201394216/CC_DECEMBER_.png?ex=6b0d2ce0&is=6b0bdb60&hm=438846d6a2af3dd1ef17d5148c73716ffa2fd3f5ca50dbf95b6e59c48d2bbd09&",
+      "reviewStatus": "needs_review",
+      "decision": "pending",
+      "ocrChecked": true,
+      "ocrText": "12.2026 A ff 9 d Research Breakthrough ©) DECEMBER ae with Season-themed Pokémon each week. Complete Field Research and unlock encounters in Pokémon GO! D i mar | Vf . 4 » 4 ©. Showcase Wednesday GO Battle #S Friendship Scenic 4% Monday Tuesday @ Raid Hour Thursday SW Friday ct, Sunday E> CD 44> GFA Gz Gri One Rare Candy XL Featuring up to 20 One Rare Candy XL Complete a total of up to 3 Special Trades More Pokémon in the wild and Boosted for completing in-person different Categories in-person Raid Battles. for completing 50 GBL Battles 2 Candy XL from trade incense on Routes Max Battles. Enter up to 5 Showcases 4x Win Stardust Incr. chance of Lucky Trade Encounter Mateo 3x ++ Mud) ++ ye We ye ae ne iV pA vert NDO REGIDRAGO HO-OH LUGI TORNADUS/THUNDURUS, al 69739 ©9359 (5255 525 ESozE9 , 4 er ++ . 9 A ++ OF. “Ve 24 aS te <> SLOWBRO | SKARMORY GLALIE FALINKS ee mp IBEE > 22 v:c) ems eoz ACY eS ++ ae * es ips ai oa @ es OGO = ~ ALOLAN ® Sy in ae SANDSH MAGIKARP | 30 NOV | 7DEC 14 DEC 21 DEC 28 DEC pas) a Ss These Dynamax Pokémon appear in Max Battles throughout the Daydream Destinations Season. 31 ‘8 ++ 24] ++ DEC ABA Paarl 18g S SPOTLIGHT WIMPOD STARLY BERGMI DELIBI MINU &P HOUR 2x Catch XP mroniorcnty B neon @ @ mewnconty “a “ ¢ 6 PS KE 406 x Tropical Max 2999 Meteo iower ww, ty Paradise Battle Day Geminids kin 2x3 b SibEC > 14 vec BRL bee ) 16 otc er WW Ves G COMM T DAY o” fa @) ] 2026 Recap Raid Day Holiday Hatch Day Gai «> ° Epes ED ee ‘“ HAD 6 Follow for more New Year’s D",
+      "eventMatch": {
+        "eventId": "into",
+        "eventTitle": "Into the Wild",
+        "score": 0.801,
+        "confidence": "high",
+        "matchedTerms": [
+          "wild",
+          "2026",
+          "raid",
+          "hour",
+          "nov",
+          "dynamax",
+          "regidrago",
+          "max",
+          "battles",
+          "poke",
+          "mon",
+          "battle"
+        ],
+        "alternatives": [
+          {
+            "eventId": "into",
+            "eventTitle": "Into the Wild",
+            "score": 0.801
+          },
+          {
+            "eventId": "leekduck:max-battle-day-december-2026",
+            "eventTitle": "Max Battle Day",
+            "score": 0.788
+          },
+          {
+            "eventId": "leekduck:raid-day-december-2026",
+            "eventTitle": "Raid Day",
+            "score": 0.786
+          }
+        ],
+        "method": "title-to-public/data.json heuristic",
+        "requiresHumanVerification": true
+      },
+      "reviewNote": "Two events look alike. Please choose.",
+      "signals": [
+        "picture text names the event"
+      ],
+      "matchScore": 2,
+      "stagedPath": "/infographics/g47ix/discord-1576500540815319184.webp"
+    },
+    {
       "id": "discord:1576138189884629014",
       "source": "discord",
       "creator": "",
