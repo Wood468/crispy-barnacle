@@ -7,6 +7,65 @@
   "eventImages": {},
   "candidates": [
     {
+      "id": "discord:1576716726157049972",
+      "source": "discord",
+      "creator": "",
+      "title": "Go Weekly Update",
+      "publishedAt": "2026-11-29T21:49:21.496000+00:00",
+      "imageUrl": "https://cdn.discordapp.com/attachments/886998693897719819/1576710482948001942/GO_Weekly_DD_01.png?ex=6b0de990&is=6b0c9810&hm=e51145afad1fdad49083b149628bc54b6fc68ad688f00cf5de5ec2ed542c71c9&",
+      "reviewStatus": "weekly",
+      "decision": "pending",
+      "ocrChecked": true,
+      "ocrText": ">) % SY Ow GOM-L/, | 30 NOV-6 DECEMBER MONDAY TUESDAY WEDNESDAY THURSDAY FRIDAY SATURDAY SUNDAY 30 NOV 1 DEC 2 DEC 3 DEC 4 DEC 5 DEC 6 DEC -_~un ” ear =— —_ uu ® Showcase | wy Wednesday Raid Hour GO Battle #® Friendship co Scenic qu <a 7 KN hase, Tuesday © Thursday SW Friday Sunday (200 am= 11:59 5m) ‘One Rare Candy XL for completing Featuring up to 20 Categories One Rare Candy XL for completing Complete a total of 50 GBL Battles 2 Candy XL from trade up to 3 Special Trades More Pokémon in the wild and Boosted Max Battles. in-person Enter up to 5 Showcases in-person Raid Battles. 4x Win Stardust Incr. chance of Lucky Trade Encounter Mateo 3x incense on Routes (= NE RAIDS TP @ RAIDS Wa S$ |e reopmesr € d a vy Spotlight Hour MAX MON! ROTATION @ @ 6:00 pm - 7:00 pm BATTLE DAY ( a © 8:00 pm @ 10:00 am > TWILIGHT WISHES TROPICAL PARADISE Kp INESO) HANRRENIING / Local and exclusive events —— APAC Cross-Region Observatory Pokémon ADIDAS collab Mall Explo: @esa Six museums across Europe Stamp Rally Until 2029 Eh until Dec 6 Until January 202; Until Dec 2026 /Jan Malaysia/Philippi Until 30 APR 2027 ‘f er 2) UK NATIONAL until Aug 2027 Pokémon Jet 3 TRUST SITES VY5 KA KEPARIC Until Dec 31 le = AMM) Follow for more g47ix.pro G4A7IX OO aXe WW",
+      "eventMatch": {
+        "eventId": "twilightwishes",
+        "eventTitle": "Twilight Wishes",
+        "score": 0.816,
+        "confidence": "high",
+        "matchedTerms": [
+          "twilight",
+          "wishes",
+          "2026",
+          "boosted",
+          "local",
+          "chance",
+          "encounter",
+          "wild",
+          "lucky",
+          "one",
+          "raids",
+          "raid"
+        ],
+        "alternatives": [
+          {
+            "eventId": "twilightwishes",
+            "eventTitle": "Twilight Wishes",
+            "score": 0.816
+          },
+          {
+            "eventId": "into",
+            "eventTitle": "Into the Wild",
+            "score": 0.812
+          },
+          {
+            "eventId": "leekduck:max-battle-day-december-2026",
+            "eventTitle": "Max Battle Day",
+            "score": 0.791
+          }
+        ],
+        "method": "title-to-public/data.json heuristic",
+        "requiresHumanVerification": true
+      },
+      "reviewNote": "Two events look alike. Please choose.",
+      "signals": [
+        "picture text names the event",
+        "date in the picture is inside the event",
+        "posted around the event"
+      ],
+      "matchScore": 6,
+      "stagedPath": "/infographics/g47ix/discord-1576716726157049972.webp"
+    },
+    {
       "id": "discord:1576500540815319184",
       "source": "discord",
       "creator": "",
