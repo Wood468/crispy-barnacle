@@ -7,6 +7,168 @@
   "eventImages": {},
   "candidates": [
     {
+      "id": "discord:1576862988156149810",
+      "source": "discord",
+      "creator": "",
+      "title": "GBL psd",
+      "publishedAt": "2026-11-30T07:30:33.074000+00:00",
+      "imageUrl": "https://cdn.discordapp.com/attachments/886998693897719819/1574788971488346242/GBL_psd.png?ex=6b0ed504&is=6b0d8384&hm=d007f37127dc897d2a6541143b66eb920af0d6a189ed87b9910532fdbecd2223&",
+      "reviewStatus": "needs_review",
+      "decision": "pending",
+      "ocrChecked": true,
+      "ocrText": "KEN GBL UPDATE AX) I 2 * End-of-Season rewards will be available on the battle screen DEC MAR (Mea * Your GO Battle League rank will be reset. 1:00 p.m. PST. 1:00 p.m. PST aN b>: he + of <a SEASON REWARDS tog GUARANTEED Ww TD ZF AT RANK-UP Ber ¥ aK &; Elite Charged TM, Winona and an Elite Fast TM avatar items Vem Ye as an end-of-season Hat Topand gloves Leggins and shoes Pose Qe Ai, reward Every GO Battle Thursday > Ap Thursday 4« Stardust You can play \"ee ss | AEE JE 12:00 am - 11:59 pm i from wins 10 sets/day Attack Changes Psystrike Sandsear Storm Synchronoise Triple Axel Energy cost increased Power: 60 > 70 Power: 80 > 65 3 Energy cost decreased - Energy cost decreased Rock Slide Wildbolt Storm Brutal Swing Cross Chop Power: 75 > 70 Power: 60 > 70 Power: 55 > 60 Power: 55 > 60 Energy cost decreased Mud Bomb Heat Rock Throw Power: 65 > 75 Bleakwind Storm Dig Wave Energy cost increased Power: 60 > 70 - decreased Energy cost Power: 75 > 85 e decreased Energy generation Attack Availability OG ey, | mn fi Volt Karate VA Water Switch 26 fall Oe) (e= Ble Chop ry § OOF ry, Lunge Dynami Punch ae od (hy) Mystica Rs g mo Dig o= Jo=dje 7) YA wD 3 Axel vp ee va Beam > Z iW ’ 6 Sed Aa Rock aS Fangs Psychic m& sl Ws a LO if mm Check the full GBL schedule: pokemongo.com/news/ go-battle-league-daydream-destinations Follow for more G47|X £) @xX ae www.g47ix.pro",
+      "eventMatch": {
+        "eventId": "leekduck:max-battle-day-december-2026",
+        "eventTitle": "Max Battle Day",
+        "score": 0.526,
+        "confidence": "medium",
+        "matchedTerms": [
+          "battle",
+          "day",
+          "com"
+        ],
+        "alternatives": [
+          {
+            "eventId": "leekduck:max-battle-day-december-2026",
+            "eventTitle": "Max Battle Day",
+            "score": 0.526
+          },
+          {
+            "eventId": "leekduck:max-battle-day-january-2027",
+            "eventTitle": "Max Battle Day",
+            "score": 0.526
+          },
+          {
+            "eventId": "zorua",
+            "eventTitle": "Zorua Community Day",
+            "score": 0.409
+          }
+        ],
+        "method": "title-to-public/data.json heuristic",
+        "requiresHumanVerification": true
+      },
+      "reviewNote": "Match is not strong enough (medium).",
+      "signals": [],
+      "matchScore": 0,
+      "stagedPath": "/infographics/g47ix/discord-1576862988156149810.webp"
+    },
+    {
+      "id": "discord:1576862986021244984",
+      "source": "discord",
+      "creator": "",
+      "title": "SEASON DD",
+      "publishedAt": "2026-11-30T07:30:32.565000+00:00",
+      "imageUrl": "https://cdn.discordapp.com/attachments/886998693897719819/1574789289944948909/SEASON_DD.png?ex=6b0ed550&is=6b0d83d0&hm=35cfdf68dfd0b277d70d7211cb1e293fdf3588700d0dd2761a60a12afe2a46de&",
+      "reviewStatus": "needs_review",
+      "decision": "pending",
+      "ocrChecked": true,
+      "ocrText": "2026 2027 WELCOME iKe) VPokSMoy ee 10:00 AM 10:00 AM Woke Noy, LA/KAOHSIUNG GLOBAL New Research Breakthrough Complete Field Research and unlock encounters AX ett with season-themed Pokémon each week. A He way ss —_ | Pokémon 4. New Mega od ¥ Pokémon Debuts ° 4) Debut tke Pyukumuku Wishiwashi Frosslass Drampa ‘ As ‘Cee: +. + ++ ++ + . oe + mS aN — New Max Battle Dynamax Day ne > Max Scenic | YT. oe | Wednesday ) GO Battle y re RR ¢ 7 2 ON Monday Tuesday 3 Raid Hour Thursday Sw Friday cs Sunday One Rare Candy XL Featuring up to 20 One Rare Candy XL Complete a total of up to 3 Special Trades More Pokémon in the for completing different Categories for completing 50 GBL Battles 2 Candy XL from trade wild and Boosted Max Battles. in-person Enter up to 5 Showcases in-person Raid Battles. 4* Win Stardust incense on Routes Incr. chance of Lucky Trade Encounter Mateo 3x V7 Pe fo ME ee Rank 1 Rank 25 Rank 50 Rank 75 GO PASS Increased XP from Friendship level-ups Increased Gift 2 Daily Adventure Increased XP and i BONUSES 2x Friendship bonus damage in raids limits Incense duration Stardust from aay hatching Eggs ++ ++ ++ t+ 0 is + 3 - a + me +. ++ ++ ++ + Ae, a + B 6 * Adventure é Hn. Adventure | $= — *\\ % p Syne Sync Follow for more Route Mateo > Ps 7km Rewards GA7IXOO axl eggs 5 Mat x www.g47ix.pro",
+      "eventMatch": {
+        "eventId": "into",
+        "eventTitle": "Into the Wild",
+        "score": 0.814,
+        "confidence": "high",
+        "matchedTerms": [
+          "wild",
+          "2026",
+          "raids",
+          "debut",
+          "raid",
+          "hour",
+          "dynamax",
+          "debuts",
+          "max",
+          "battles",
+          "pass",
+          "daily"
+        ],
+        "alternatives": [
+          {
+            "eventId": "into",
+            "eventTitle": "Into the Wild",
+            "score": 0.814
+          },
+          {
+            "eventId": "leekduck:max-battle-day-december-2026",
+            "eventTitle": "Max Battle Day",
+            "score": 0.788
+          },
+          {
+            "eventId": "leekduck:max-battle-day-january-2027",
+            "eventTitle": "Max Battle Day",
+            "score": 0.788
+          }
+        ],
+        "method": "title-to-public/data.json heuristic",
+        "requiresHumanVerification": true
+      },
+      "reviewNote": "Two events look alike. Please choose.",
+      "signals": [
+        "picture text names the event"
+      ],
+      "matchScore": 2,
+      "stagedPath": "/infographics/g47ix/discord-1576862986021244984.webp"
+    },
+    {
+      "id": "discord:1576862981042479108",
+      "source": "discord",
+      "creator": "",
+      "title": "GO Weekly DD 01",
+      "publishedAt": "2026-11-30T07:30:31.378000+00:00",
+      "imageUrl": "https://cdn.discordapp.com/attachments/886998693897719819/1576710482948001942/GO_Weekly_DD_01.png?ex=6b0e9250&is=6b0d40d0&hm=9a9a156f11bc5e5856a59d886b131c0d074429a2ae1fe378ff773b80d156f09a&",
+      "reviewStatus": "weekly",
+      "decision": "pending",
+      "ocrChecked": true,
+      "ocrText": ">) % SY Ow GOM-L/, | 30 NOV-6 DECEMBER MONDAY TUESDAY WEDNESDAY THURSDAY FRIDAY SATURDAY SUNDAY 30 NOV 1 DEC 2 DEC 3 DEC 4 DEC 5 DEC 6 DEC -_~un ” ear =— —_ uu ® Showcase | wy Wednesday Raid Hour GO Battle #® Friendship co Scenic qu <a 7 KN hase, Tuesday © Thursday SW Friday Sunday (200 am= 11:59 5m) ‘One Rare Candy XL for completing Featuring up to 20 Categories One Rare Candy XL for completing Complete a total of 50 GBL Battles 2 Candy XL from trade up to 3 Special Trades More Pokémon in the wild and Boosted Max Battles. in-person Enter up to 5 Showcases in-person Raid Battles. 4x Win Stardust Incr. chance of Lucky Trade Encounter Mateo 3x incense on Routes (= NE RAIDS TP @ RAIDS Wa S$ |e reopmesr € d a vy Spotlight Hour MAX MON! ROTATION @ @ 6:00 pm - 7:00 pm BATTLE DAY ( a © 8:00 pm @ 10:00 am > TWILIGHT WISHES TROPICAL PARADISE Kp INESO) HANRRENIING / Local and exclusive events —— APAC Cross-Region Observatory Pokémon ADIDAS collab Mall Explo: @esa Six museums across Europe Stamp Rally Until 2029 Eh until Dec 6 Until January 202; Until Dec 2026 /Jan Malaysia/Philippi Until 30 APR 2027 ‘f er 2) UK NATIONAL until Aug 2027 Pokémon Jet 3 TRUST SITES VY5 KA KEPARIC Until Dec 31 le = AMM) Follow for more g47ix.pro G4A7IX OO aXe WW",
+      "eventMatch": {
+        "eventId": "twilightwishes",
+        "eventTitle": "Twilight Wishes",
+        "score": 0.816,
+        "confidence": "high",
+        "matchedTerms": [
+          "twilight",
+          "wishes",
+          "2026",
+          "boosted",
+          "local",
+          "chance",
+          "encounter",
+          "wild",
+          "lucky",
+          "one",
+          "raids",
+          "raid"
+        ],
+        "alternatives": [
+          {
+            "eventId": "twilightwishes",
+            "eventTitle": "Twilight Wishes",
+            "score": 0.816
+          },
+          {
+            "eventId": "into",
+            "eventTitle": "Into the Wild",
+            "score": 0.812
+          },
+          {
+            "eventId": "leekduck:max-battle-day-december-2026",
+            "eventTitle": "Max Battle Day",
+            "score": 0.791
+          }
+        ],
+        "method": "title-to-public/data.json heuristic",
+        "requiresHumanVerification": true
+      },
+      "reviewNote": "Two events look alike. Please choose.",
+      "signals": [
+        "picture text names the event",
+        "date in the picture is inside the event",
+        "posted around the event"
+      ],
+      "matchScore": 6,
+      "stagedPath": "/infographics/g47ix/discord-1576862981042479108.webp"
+    },
+    {
       "id": "discord:1576716726157049972",
       "source": "discord",
       "creator": "",
