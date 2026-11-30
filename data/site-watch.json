@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T17:51:54.707Z",
+ "updated": "2026-11-30T22:36:13.052Z",
  "recorded": [
   "pokemon-us",
   "pokemon-uk",
@@ -10,7 +10,7 @@
   {
    "id": "pokemon-us",
    "state": "ok",
-   "links": 2
+   "links": 3
   },
   {
    "id": "pokemon-uk",
@@ -44,6 +44,8 @@
   "https://www.pokemon.com/us/news/shiny-staryu-and-shiny-elgyem-starring-in-pokemon-gos-twilight-wishes/": "2026-11-24",
   "https://www.pokemon.com/uk/news/shiny-staryu-and-shiny-elgyem-starring-in-pokemon-gos-twilight-wishes/": "2026-11-24",
   "https://www.pokemon.com/us/news/assemble-a-powerful-team-during-pokemon-gos-pokemon-champions-celebration-event/": "2026-11-26",
-  "https://www.pokemon.com/uk/news/assemble-a-powerful-team-during-pokemon-gos-pokemon-champions-celebration-event/": "2026-11-26"
+  "https://www.pokemon.com/uk/news/assemble-a-powerful-team-during-pokemon-gos-pokemon-champions-celebration-event/": "2026-11-26",
+  "https://www.pokemon.com/us/news/topple-the-secret-agent-pokemon-during-gigantamax-inteleon-max-battle-day/": "2026-11-30",
+  "https://www.pokemon.com/uk/news/topple-the-secret-agent-pokemon-during-gigantamax-inteleon-max-battle-day/": "2026-11-30"
  }
 }

@@ -1,50 +1,9 @@
 {
- "updated": "2026-11-29T17:51:53.633Z",
- "claims": 8,
- "official": 8,
+ "updated": "2026-11-30T22:36:10.946Z",
+ "claims": 0,
+ "official": 0,
  "communityOnly": 0,
  "unsourced": 0,
  "score": 100,
- "issues": [
-  {
-   "event": "twilightwishes",
-   "issue": "Pikachu (sun crown) is not in dex.json",
-   "level": "warn"
-  },
-  {
-   "event": "twilightwishes",
-   "issue": "costume pikachu (sun crown)|sun crown has no picture and is not tracked as missing",
-   "level": "warn"
-  },
-  {
-   "event": "twilightwishes",
-   "issue": "Pikachu (moon crown) is not in dex.json",
-   "level": "warn"
-  },
-  {
-   "event": "twilightwishes",
-   "issue": "costume pikachu (moon crown)|moon crown has no picture and is not tracked as missing",
-   "level": "warn"
-  },
-  {
-   "event": "twilightwishes",
-   "issue": "Espeon (sun scarf) is not in dex.json",
-   "level": "warn"
-  },
-  {
-   "event": "twilightwishes",
-   "issue": "costume espeon (sun scarf)|sun scarf has no picture and is not tracked as missing",
-   "level": "warn"
-  },
-  {
-   "event": "twilightwishes",
-   "issue": "Umbreon (moon scarf) is not in dex.json",
-   "level": "warn"
-  },
-  {
-   "event": "twilightwishes",
-   "issue": "costume umbreon (moon scarf)|moon scarf has no picture and is not tracked as missing",
-   "level": "warn"
-  }
- ]
+ "issues": []
 }
