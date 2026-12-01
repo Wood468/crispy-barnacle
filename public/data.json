@@ -784,8 +784,8 @@
       ],
       "p": [
         "Free GO Pass from Tue Dec 1, 10 am to Tue Jan 5, 10 am local time. Free rewards include a Kyurem encounter and a Premium Battle Pass.",
-        "GO Pass Deluxe (US$7.99) adds a Timed Incubator, a Super Incubator and more encounters; Deluxe + 10 Ranks is US$9.99.",
-        "No daily GO Point limit from Sat Jan 2, 12 am to Sun Jan 3, 11:59 pm. Claim rewards by Thu Jan 7, 10 am local time."
+        "GO Pass Deluxe (US$7.99) adds a Timed Incubator at Rank 20, a Super Incubator and more encounters; Deluxe + 10 Ranks is US$9.99.",
+        "No daily GO Point limit from Sat Jan 2, 12 am to Sun Jan 3, 11:59 pm. Claim rewards by Thu Jan 7, 10 am. The Timed Incubator expires Tue Jan 12, 10 am regardless of claim time. All times are local."
       ],
       "art": [
         "Kyurem"
@@ -917,8 +917,8 @@
         "leekduck:raid-day-december-2026"
       ],
       "t": "Clone Special Raid Day",
-      "s": "2026-12-19T06:00",
-      "e": "2026-12-19T21:00",
+      "s": "2026-12-19T00:00",
+      "e": "2026-12-19T23:59",
       "tags": [
         "Raids"
       ],
@@ -926,12 +926,6 @@
         "Clone Pikachu (one-star) and Clone Venusaur, Charizard and Blastoise (three-star) from about 6 am to 9 pm, except 2 pm to 5 pm. Armored Mewtwo in five-star raids 2 pm to 5 pm, knowing Psystrike. Shiny Armored Mewtwo and Shiny Clone Pokémon are not available.",
         "Up to six free Raid Passes from Gym Photo Discs (12 am to 11:59 pm). Remote Raid limit 20 from Fri Dec 18, 2 am to Sun Dec 20, 1:59 am (Pacific time).",
         "Optional US$4.99 ticket: up to 14 Raid Passes, more Rare Candy XL, 50% more Raid XP and 2x Raid Stardust. Sold in the shop until Dec 19, 11:59 pm local time."
-      ],
-      "art": [
-        "Mewtwo",
-        "Venusaur",
-        "Charizard",
-        "Blastoise"
       ],
       "bonuses": [
         "Up to 6 free Raid Passes",
@@ -1311,19 +1305,6 @@
       "five": "Latias, Latios, Heatran, Cobalion, Terrakion, Virizion, Regieleki and Regidrago",
       "mega": "Mega Gengar",
       "shadow": "Shadow Dialga",
-      "low": {
-        "one": [
-          "Bagon",
-          "Litten",
-          "Frigibax"
-        ],
-        "three": [
-          "Raichu",
-          "Garchomp",
-          "Rillaboom"
-        ],
-        "source": "Official Pokémon Champions Celebration announcement (event raids, Dec 8 to 14)"
-      },
       "rh": "Wed Dec 9 (featured boss not announced yet)",
       "sourceUrl": "https://leekduck.com/events/pokemon-champions-celebration-5-star-raid-battles-december-2026/",
       "megaSourceUrl": "https://leekduck.com/events/mega-gengar-in-mega-raids-december-2026/",

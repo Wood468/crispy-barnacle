@@ -6692,13 +6692,13 @@
      "leekduck:raid-day-december-2026"
     ],
     "legacyDates": {
-     "start": "2026-12-19T06:00",
-     "end": "2026-12-19T21:00"
+     "start": "2026-12-19T00:00",
+     "end": "2026-12-19T23:59"
     },
     "imageReviewed": true,
     "contentHash": "1018ae62a48bdd10a1a855c0072e2385c2931f5a4356f2b0f60d13fa8df25a93",
-    "revision": 1,
-    "amended": false,
+    "revision": 2,
+    "amended": true,
     "native": false,
     "collection": "events"
    },
@@ -14264,7 +14264,7 @@
     },
     "imageReviewed": true,
     "contentHash": "9c1e84fa3e57a9dc254240da56abb3e0fe3ea75b86697d72cfd7a5408efad52a",
-    "revision": 246,
+    "revision": 247,
     "amended": true,
     "native": false,
     "collection": "events"
@@ -14400,8 +14400,8 @@
    "image": "https://lh3.googleusercontent.com/mfgxi9NslcfD0zP17URCKOyJwMcOvr4gYcE4wrUcY9x39lAEulq2tk3PmP5y4Y0Eyw3rStlot29OuCgzXE7cp2uLTjWAw3ubXkeV-uianA0",
    "notes": [
     "Free GO Pass from Tue Dec 1, 10 am to Tue Jan 5, 10 am local time. Free rewards include a Kyurem encounter and a Premium Battle Pass.",
-    "GO Pass Deluxe (US$7.99) adds a Timed Incubator, a Super Incubator and more encounters; Deluxe + 10 Ranks is US$9.99.",
-    "No daily GO Point limit from Sat Jan 2, 12 am to Sun Jan 3, 11:59 pm. Claim rewards by Thu Jan 7, 10 am local time."
+    "GO Pass Deluxe (US$7.99) adds a Timed Incubator at Rank 20, a Super Incubator and more encounters; Deluxe + 10 Ranks is US$9.99.",
+    "No daily GO Point limit from Sat Jan 2, 12 am to Sun Jan 3, 11:59 pm. Claim rewards by Thu Jan 7, 10 am. The Timed Incubator expires Tue Jan 12, 10 am regardless of claim time. All times are local."
    ],
    "internalValidation": {
     "warnings": [],
@@ -15767,9 +15767,9 @@
      "end": "2027-01-05T10:00"
     },
     "imageReviewed": true,
-    "contentHash": "b0e9cca1a73223a2a952e1ecf5ff5f7e5cb9af618c22d7d95f9cd907be3a6510",
-    "revision": 1,
-    "amended": false,
+    "contentHash": "fca56d23fa0d13ce0f733b164e3a3269aa278711d6f406ecac8bd12886a665d2",
+    "revision": 2,
+    "amended": true,
     "native": false,
     "collection": "events"
    },
@@ -47424,7 +47424,7 @@
     },
     "imageReviewed": true,
     "contentHash": "5ef2469d0bea8fc2039b70990141252fa3192ca3c7909b2b4a02b856cb222a87",
-    "revision": 261,
+    "revision": 262,
     "amended": true,
     "native": false,
     "collection": "source-details"
