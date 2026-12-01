@@ -30,6 +30,22 @@ SEED = {
     'gofn-today-done-v1': json.dumps({'cur:sendai@2026-11-06T00:00:00.000Z': 1730000000000}),
 }
 READ_KEYS = "(keys)=>Object.fromEntries(keys.map(k=>[k,localStorage.getItem(k)]))"
+# Pin the page clock inside public/data.json's event range so the Schedule week always has event cards.
+# With the real date the week can be empty between feed refreshes (1 Dec 2026), which failed this test
+# for reasons unrelated to the PWA upgrade. The offset keeps time moving; service workers keep the real clock.
+FAKE_NOW_MS = 1795831200000  # 2026-11-28T02:00:00Z (Sat 28 Nov, 1 pm Melbourne)
+CLOCK_SHIFT = '''(() => {
+  const RealDate = Date, offset = %d - RealDate.now();
+  function ShiftedDate(...args) {
+    if (!new.target) return new ShiftedDate().toString();
+    return args.length ? new RealDate(...args) : new RealDate(RealDate.now() + offset);
+  }
+  ShiftedDate.prototype = RealDate.prototype;
+  ShiftedDate.now = () => RealDate.now() + offset;
+  ShiftedDate.parse = RealDate.parse;
+  ShiftedDate.UTC = RealDate.UTC;
+  globalThis.Date = ShiftedDate;
+})()''' % FAKE_NOW_MS
 
 def wait_for_async(page, predicate, *, arg=None, timeout=30000):
     """Await each predicate result; wait_for_function treats a Promise as truthy."""
@@ -47,6 +63,7 @@ with sync_playwright() as pw:
     context = browser.new_context(viewport={'width': 390, 'height': 844}, timezone_id='Australia/Melbourne', service_workers='allow')
     context.set_default_timeout(20000)
     context.set_default_navigation_timeout(25000)
+    context.add_init_script(CLOCK_SHIFT)
     context.route('**/api/**', lambda r: r.fulfill(body='{"enabled":false,"events":[],"sources":[]}', content_type='application/json'))
     context.route(re.compile(r'^https://fonts\.'), lambda r: r.fulfill(body='', content_type='text/css'))
     phase = {'new': False}
