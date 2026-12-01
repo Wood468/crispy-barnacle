@@ -1,5 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
+import { spawnSync } from "node:child_process";
+import { fileURLToPath } from "node:url";
 import { criticalDestination, sendCritical, sendSystem, CRITICAL_TEST_TEXT } from "../scripts/telegram-health-delivery.mjs";
 import { judge, alerts, saveAlerted } from "../scripts/health.mjs";
 
@@ -75,4 +77,14 @@ test("recent importer failure opens incident immediately and cannot announce rec
   assert.equal(alerts([row], { alerted: [job.id] }, now).recovered.length, 0);
   assert.deepEqual(saveAlerted([job.id], new Set([job.id]), new Set()), []);
   assert.deepEqual(saveAlerted([], new Set(), new Set([job.id])), [job.id]);
+});
+
+test("rerunning the manual Critical Telegram job cannot send the test again", () => {
+  const script = fileURLToPath(new URL("../scripts/critical-telegram-test.mjs", import.meta.url));
+  const result = spawnSync(process.execPath, [script], {
+    env: { GITHUB_EVENT_NAME: "workflow_dispatch", GITHUB_REF: "refs/heads/main", GITHUB_RUN_ATTEMPT: "2" },
+    encoding: "utf8"
+  });
+  assert.equal(result.status, 1);
+  assert.match(result.stderr, /requires the first attempt/);
 });

@@ -4,8 +4,8 @@
 // Needs GITHUB_TOKEN and GITHUB_REPOSITORY (set by the workflow). Telegram is optional: TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID.
 import { readFile, writeFile } from "node:fs/promises";
 import { sendSystem } from "./telegram-health-delivery.mjs";
-import { trackParity, observeImporter, incidentStep, incidentMessage, dailyHealthDigest } from "./health-incidents.mjs";
-import { liveEventParity } from "./health-event-parity.mjs";
+import { trackParity, observeImporter, incidentStep, incidentMessage, dailyHealthDigest, routineHealthReminders } from "./health-incidents.mjs";
+import { publishedEventParity } from "./health-event-parity.mjs";
 import { contentSummary } from "./health-content-digest.mjs";
 import { reserveDelivery, deliveryRunKey } from "./health-delivery-outbox.mjs";
 import { lastCompleteAt } from "../src/store-validate.js";
@@ -175,22 +175,23 @@ async function main() {
   const a = alerts(rows, prev), alertAt = {}, unsent = new Set(), unrecovered = new Set();
   for (const id of a.alerted) if (prev.alertAt && prev.alertAt[id]) alertAt[id] = prev.alertAt[id];
   for (const r of a.warn) { if (await tg(warnText(r) + "\n\nhttps://pogo.michaelpuff.com")) alertAt[r.id] = new Date().toISOString(); else unsent.add(r.id); }
-  for (const r of a.remind) if (await tg(remindText(r) + "\n\nhttps://pogo.michaelpuff.com")) alertAt[r.id] = new Date().toISOString();
+  const reminders = routineHealthReminders(a.remind, prev.healthDigest, process.env.GOFN_HEALTH_DIGEST_ENABLED === "true");
+  for (const r of reminders) if (await tg(remindText(r) + "\n\nhttps://pogo.michaelpuff.com")) alertAt[r.id] = new Date().toISOString();
   for (const r of a.recovered) if (!(await tg("✅ " + r.name + " is running again."))) unrecovered.add(r.id);
   const reg = await readJson("data/g47ix-infographics-review.json", {}), un = newUnmatched(reg.candidates, prev.unmatched);
   if (un.fresh.length) await tg("📌 " + un.fresh.length + " infographic" + (un.fresh.length > 1 ? "s match" : " matches") + " no event in the app: " + un.fresh.slice(0, 5).map(c => (c.title || c.id).slice(0, 60)).join("; ") + ".\nThe event may be missing from the app data.\n\nhttps://pogo.michaelpuff.com");
   const ai = aiSilent(rows, prev.aiAlertAt);
   if (ai.text) { if (process.env.DRY_RUN === "true") console.log("DRY_RUN would send:\n" + ai.text); else await tg(ai.text); }
-  // Shadow tracking is always on. Delivery is explicitly opt-in only after the
-  // manual test and owner receipt. Legacy notifications remain unchanged.
+  // Shadow tracking is always on. Enable delivery after the manual test and owner receipt.
   const importer = rows.find(r => r.id === "event-importer.yml");
-  const parity = await liveEventParity();
+  const parity = await publishedEventParity();
   const observedAt = Date.now();
   const trackedParity = trackParity(prev.parityProblemSince, parity, observedAt);
   const planned = incidentStep(prev.criticalIncident, observeImporter(importer, trackedParity.state), observedAt);
   const content = contentSummary(await readJson("data/importer-report.json", null),
     await readJson("public/event-details.json", null), await readJson("public/event-artwork.json", null),
-    await readJson("public/data.json", null), await readJson("public/world-events.json", null), observedAt);
+    await readJson("public/data.json", null), await readJson("public/world-events.json", null), observedAt,
+    await readJson("data/schedule-audit.json", null));
   const digest = dailyHealthDigest(rows, prev.healthDigest, observedAt, content);
   const plan = {};
   if (process.env.GOFN_HEALTH_PLAN_PATH && process.env.DRY_RUN !== "true") {

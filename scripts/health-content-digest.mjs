@@ -15,8 +15,14 @@ function window(row, kind, now) {
   if (!end) return kind === "world" && row.ongoing === true;
   return end.length === 10 ? end >= local.slice(0,10) : end >= local;
 }
-export function contentSummary(report, details, artwork, curated, world, now = Date.now()) {
-  const times = [report?.runAt, details?.updated, artwork?.updated, world?.updated].map(stamp);
+export function contentSummary(report, details, artwork, curated, world, now = Date.now(), scheduleAudit = null) {
+  const rawWorldStamp = report?.worldSnapshotUpdated;
+  if (rawWorldStamp != null &&
+      (scheduleAudit?.worldSnapshotUpdated !== rawWorldStamp ||
+       scheduleAudit.publishedWorldUpdated !== world?.updated ||
+       !Number.isFinite(stamp(world?.updated)) ||
+       stamp(world.updated) < stamp(rawWorldStamp))) return null;
+  const times = [report?.runAt, details?.updated, artwork?.updated, rawWorldStamp ?? world?.updated].map(stamp);
   if (!times.every(Number.isFinite) || Math.max(...times)-Math.min(...times)>120000 ||
       now-times[0]>4*3600000 || times[0]>now+60000 ||
       !Array.isArray(report?.errors) || !Array.isArray(report?.artworkCoverage?.missingEvents) ||

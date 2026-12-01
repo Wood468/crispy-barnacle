@@ -13,6 +13,7 @@ on:
 
 permissions:
   contents: write
+  checks: read
   # Only dispatch the existing event-importer.yml on main when stale.
   actions: write
 

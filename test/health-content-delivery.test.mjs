@@ -62,3 +62,14 @@ test("activation disabled, dry run, wrong branch and missing reservation never s
   assert.equal((await deliverReserved({criticalIncident:init.incident},plan,env,deps)).sent,0);
   assert.equal(calls,0);
 });
+
+test("content digest accepts delayed schedule publication only with matching stage ledgers", () => {
+  const f = fixtures();
+  f[0].worldSnapshotUpdated = at;
+  f[4].updated = new Date(now + 5 * 60000).toISOString();
+  const audit = { worldSnapshotUpdated: at, publishedWorldUpdated: f[4].updated };
+  const observed = now + 6 * 60000;
+  assert.deepEqual(contentSummary(...f, observed, audit), { parserErrors: 3, bannerReview: 2 });
+  assert.equal(contentSummary(...f, observed), null);
+  assert.equal(contentSummary(...f, observed, { ...audit, publishedWorldUpdated: at }), null);
+});

@@ -14,7 +14,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   test-topic:
-    if: github.ref == 'refs/heads/main' && inputs.confirm == true
+    if: github.ref == 'refs/heads/main' && inputs.confirm == true && github.run_attempt == '1'
     runs-on: ubuntu-latest
     timeout-minutes: 2
     steps:

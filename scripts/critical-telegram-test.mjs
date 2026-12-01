@@ -1,8 +1,9 @@
 import { sendCritical, CRITICAL_TEST_TEXT } from "./telegram-health-delivery.mjs";
 
 // Manual workflow only; no retry or incident state mutation.
-if (process.env.GITHUB_EVENT_NAME !== "workflow_dispatch" || process.env.GITHUB_REF !== "refs/heads/main") {
-  console.error("Critical topic test requires a manual main-branch dispatch.");
+if (process.env.GITHUB_EVENT_NAME !== "workflow_dispatch" || process.env.GITHUB_REF !== "refs/heads/main" ||
+    process.env.GITHUB_RUN_ATTEMPT !== "1") {
+  console.error("Critical topic test requires the first attempt of a manual main-branch dispatch.");
   process.exitCode = 1;
 } else {
   const result = await sendCritical(process.env, CRITICAL_TEST_TEXT);

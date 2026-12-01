@@ -1,11 +1,32 @@
 // Compare actual served public event files, not just shell or a green build.
 // Fixed same-origin URLs, no credentials, no redirect, bounded parallel requests.
 import { createHash } from "node:crypto";
+import { execFileSync } from "node:child_process";
 import { readFile } from "node:fs/promises";
+import { gitFileReader, resolveBuildSha } from "./wait-for-workers-build.mjs";
 export const EVENT_DATA_PATHS = ["event-details.json", "world-events.json", "events-v1.json", "event-artwork.json"];
 const HOUR = 3600000;
 const MAX_BYTES = 16 * 1024 * 1024;
 const digest = bytes => createHash("sha256").update(bytes).digest("hex");
+
+export async function publishedEventParity({
+  readHead = () => execFileSync("git", ["rev-parse", "HEAD"], { encoding: "utf8" }).trim(),
+  resolveSha = resolveBuildSha,
+  readerForCommit = gitFileReader,
+  verify = liveEventParity
+} = {}) {
+  try {
+    // Health checks out main even on workflow_run. The trigger SHA may be different.
+    const head = readHead();
+    const target = await resolveSha({ sha: head, maxAttempts: 2 });
+    if (target.sha === head) return await verify();
+    const read = readerForCommit(target.sha);
+    return await verify({ readLocal: path => read("public/" + path) });
+  } catch {
+    return "unknown";
+  }
+}
+
 export async function liveEventParity({ fetchImpl = globalThis.fetch, readLocal = path => readFile("public/" + path), now = Date.now() } = {}) {
   try {
     const local = await Promise.all(EVENT_DATA_PATHS.map(readLocal));

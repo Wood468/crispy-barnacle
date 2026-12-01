@@ -90,6 +90,13 @@ export function incidentMessage(incident, action, lastGood) {
 }
 
 export const melbourneDay = now => new Intl.DateTimeFormat("en-CA", {timeZone:"Australia/Melbourne",year:"numeric",month:"2-digit",day:"2-digit"}).format(new Date(now));
+export function routineHealthReminders(rows, digest, enabled, now = Date.now()) {
+  if (!enabled || digest?.day !== melbourneDay(now)) return rows;
+  // First failures and recovery notices are handled separately. Keep the
+  // importer's System reminder during the Action Required cutover.
+  return rows.filter(row => row.id === "event-importer.yml");
+}
+
 export function dailyHealthDigest(rows, previous, now = Date.now(), content = null) {
   const day = melbourneDay(now);
   if (previous?.day === day || !elapsed(previous?.attemptAt, now, RETRY)) return null;
