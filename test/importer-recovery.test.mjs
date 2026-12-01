@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { recoveryDecision, recoverStaleImporter } from '../scripts/importer-recovery.mjs';
+import { recoveryDecision, recoverStaleImporter, recoverStaleWatchers } from '../scripts/importer-recovery.mjs';
 
 const now = Date.parse('2026-11-11T04:00:00Z');
 const stale = { id: 'event-importer.yml', state: 'stale', lastSuccess: '2026-11-10T13:03:24Z' };
@@ -55,4 +55,33 @@ test('recent or active job suppresses the actual dispatch request', async () => 
   assert.equal(outcome.status, 'skipped');
   assert.equal(outcome.reason, 'importer-already-active');
   assert.equal(calls.length, 1);
+});
+
+test('missed Store and source schedules recover through the existing main workflows', async () => {
+  const rows = [{ id: 'store-watch.yml', state: 'stale' }, { id: 'source-watch.yml', state: 'stale' }];
+  const dispatches = new Map();
+  const request = async (url, options) => {
+    const workflow = url.split('/').at(-2);
+    if (options.method === 'POST') {
+      dispatches.set(workflow, JSON.parse(options.body));
+      return { ok: true };
+    }
+    return { ok: true, json: async () => ({ workflow_runs: [run('completed', '2026-11-10T13:01:33Z')] }) };
+  };
+  const result = await recoverStaleWatchers(rows, { repository: 'Wood468/crispy-barnacle', token: 'fixture', request, now });
+  assert.deepEqual(result.map(item => item.status), ['dispatched', 'dispatched']);
+  assert.deepEqual(dispatches.get('store-watch.yml'), { ref: 'main', inputs: { dry_run: 'false', rebaseline: 'false' } });
+  assert.deepEqual(dispatches.get('source-watch.yml'), { ref: 'main' });
+});
+
+test('active and recently attempted watchers are left alone while unrelated jobs cannot dispatch', async () => {
+  const rows = [{ id: 'store-watch.yml', state: 'stale' }, { id: 'source-watch.yml', state: 'stale' }, stale];
+  const request = async (url, options) => {
+    assert.equal(options.method, undefined);
+    assert.doesNotMatch(url, /event-importer/);
+    const history = url.includes('store-watch') ? run('in_progress', '2026-11-10T13:01:33Z') : run('completed', '2026-11-11T01:30:00Z');
+    return { ok: true, json: async () => ({ workflow_runs: [history] }) };
+  };
+  const result = await recoverStaleWatchers(rows, { repository: 'Wood468/crispy-barnacle', token: 'fixture', request, now });
+  assert.deepEqual(result.map(({ reason }) => reason), ['store-watcher-already-active', 'recent-source-watcher-attempt']);
 });
