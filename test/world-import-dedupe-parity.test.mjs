@@ -28,7 +28,9 @@ test('same-cycle importer world total reconciles exactly with deduplicated publi
   const [worldAt, reportAt, dedupAt] = times;
   // The duplicate audit runs after importer writes raw world data. When other
   // jobs refreshed one snapshot separately, do not compare unrelated cycles.
-  const sameCycle = Math.abs(worldAt - reportAt) <= 120000 &&
+  // A later writer that adds world events (scripts/schedule-audit.mjs) stamps "updated" after the duplicate pass,
+  // so its snapshot is a different cycle for this count.
+  const sameCycle = Math.abs(worldAt - reportAt) <= 120000 && worldAt <= dedupAt &&
     dedupAt >= reportAt && dedupAt - reportAt <= 120000;
   if (!sameCycle) {
     t.diagnostic('Source report and duplicate audit are from different refresh cycles; count reconciliation deferred');
