@@ -401,14 +401,23 @@ export function preserveWorldSources(current, previous = [], { watchUrls = new S
   });
 }
 
+// What sources list this run, minus entries past the cutoff. An ended regional (in-person) entry already in the catalogue
+// stays, in its fresh form, as history: e.g. Pokémon RUN 30: Singapore, a stop of the split RUN 30 page, which keepOldWorld's
+// split rule would otherwise drop. Ended regional entries not yet in the catalogue (old Serebii rows) are not added.
+export function currentWorld(listed, oldWorld, cutoff) {
+  const known = new Set((oldWorld || []).map(o => o.id));
+  return listed.filter(w => w.ongoing || !w.start || (w.end || w.start) >= cutoff || (w.scope === "regional" && known.has(w.id)));
+}
+
 export function keepOldWorld(o, { cutoff, today, now = Date.now(), watchUrls = new Set(), splitUrls = new Set() }) {
   const srcs = o.sources || [];
   if (!srcs.length || !srcs.some(x => /official/i.test(x.name || "") || x.auto) || /this week|news this week/i.test(o.name)) return false;
+  const ended = !!o.start && !(o.ongoing && !o.end) && (o.end || o.start) < cutoff;
   const splitArticles = new Set([...splitUrls].map(sharedArticleKey));
   if (srcs.some(x => splitArticles.has(sharedArticleKey(x.url)))) return false; // includes translated country-only aliases
   // Ended in-person/regional events stay as history (the catalogue and its tests rely on them); the app hides ended events.
   // An ongoing event with no published end has not ended. Only ended global events age out after the cutoff.
-  if (o.start && !(o.ongoing && !o.end) && (o.end || o.start) < cutoff) return o.scope === "regional";
+  if (ended) return o.scope === "regional";
   if (now - Date.parse(o.seen || 0) < 30 * 864e5) return true;
   const notEnded = (o.ongoing && !o.end) || (!!o.start && (o.end || o.start) >= today);
   return notEnded && srcs.some(x => /official/i.test(x.name || "") && watchUrls.has(normUrl(x.url)));
