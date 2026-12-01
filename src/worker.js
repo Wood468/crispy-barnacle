@@ -1135,6 +1135,13 @@ async function igDecisions(request, env) {
   const denied = await pinned(request, env); if (denied) return denied;
   let body; try { body = await request.json(); } catch { return json({ error: "Bad request." }, 400); }
   const d = cleanDecision(body); if (!d) return json({ error: "Bad decision." }, 400);
+  const seasons = decodeInfographicTargets(d.eventId).targets.filter(target => target.type === "season");
+  if (seasons.length) {
+    const catalogue = await assetData(env, "season.json");
+    const known = new Set((catalogue?.items || []).filter(item => item.label === "Season").map(item => item.id));
+    if (seasons.some(target => !known.has(target.seasonId))) return json({ error: "Unknown season." }, 400);
+  }
+
   if (d.status === "reset") await env.DB.prepare("DELETE FROM ig_decisions WHERE id = ?").bind(d.id).run();
   else await env.DB.prepare("INSERT INTO ig_decisions (id, status, event_id, event_title, at) VALUES (?, ?, ?, ?, ?) ON CONFLICT(id) DO UPDATE SET status = excluded.status, event_id = excluded.event_id, event_title = excluded.event_title, at = excluded.at").bind(d.id, d.status, d.eventId, d.eventTitle, Date.now()).run();
   return json({ ok: true });
@@ -1253,7 +1260,7 @@ async function telegramHook(request, env) {
   if (!env.DB) return json({ error: "Not switched on." }, 404);
   const r = await tgm.handleHook(request, {
     env, fetchFn: (u, o) => fetch(u, o), queue: await assetData(env, "infographic-queue.json"),
-    current: async id => { try { const r = await env.DB.prepare("SELECT id, status, event_id, event_title FROM ig_decisions WHERE id = ?").bind(id).first(); return r ? { id: r.id, status: r.status, eventId: r.event_id, eventTitle: r.event_title } : null; } catch { return null; } },
+    current: async id => { try { const r = await env.DB.prepare("SELECT id, status, event_id, event_title FROM ig_decisions WHERE id = ?").bind(id).first(); return r ? { id: r.id, status: r.status, ...decodeInfographicTargets(r.event_id), eventTitle: r.event_title } : null; } catch { return null; } },
     saveInbox: async ph => { await env.DB.prepare(INBOX_SQL).run(); await env.DB.prepare("INSERT OR IGNORE INTO tg_inbox (id, file_id, caption, msg, at) VALUES (?, ?, ?, ?, ?)").bind(ph.uniq, ph.fileId, ph.caption, ph.msgId || 0, Date.now()).run(); },
     save: async d => {
       await env.DB.prepare("CREATE TABLE IF NOT EXISTS ig_decisions (id TEXT PRIMARY KEY, status TEXT NOT NULL, event_id TEXT NOT NULL, event_title TEXT NOT NULL, at INTEGER NOT NULL)").run();

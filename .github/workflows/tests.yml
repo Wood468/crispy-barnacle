@@ -191,6 +191,7 @@ jobs:
           python test/release_browser.py
           python test/pwa_upgrade_browser.py
           python test/storage_failure_browser.py
+          python test/season_infographics_browser.py
 
       - name: Verify variant artwork (costumes, Shiny, Shadow, Dynamax, Gigantamax, fallbacks)
         if: matrix.shard == 'e'
@@ -290,6 +291,7 @@ jobs:
           python test/release_browser.py
           python test/pwa_upgrade_browser.py
           python test/storage_failure_browser.py
+          python test/season_infographics_browser.py
       - name: Verify final polish in WebKit
         run: python test/final_polish_browser.py
 

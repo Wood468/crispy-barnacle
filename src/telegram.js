@@ -61,6 +61,7 @@ export function decideTap(tap, queue, current) {
   if (!item && /^discord:\d{5,30}$/.test(tap.id) && ["reject", "week", "month"].includes(tap.act)) item = { id: tap.id };
   if (!item) return { error: "Already handled, or not in the list any more." };
   const now = linkedOf(current);
+  const attachments = current?.status === "approved" ? (current.targets || []).filter(target => target.type !== "event") : [];
   if (tap.act === "reject") return { decision: { id: tap.id, status: "rejected", eventId: "", eventTitle: "" }, note: "🗑 Discarded", item, linked: [] };
   if (tap.act === "week" || tap.act === "month") {
     const w = tap.act === "week";
@@ -69,14 +70,14 @@ export function decideTap(tap, queue, current) {
   if (tap.act === "unlink") {
     const gone = now[tap.n]; if (!gone) return { error: "That link is already gone." };
     const left = now.filter((_, i) => i !== tap.n);
-    if (!left.length) return { decision: { id: tap.id, status: "unlinked", eventId: "", eventTitle: "" }, note: "➖ Unlinked from " + gone.title + ". It is back in your review list.", item, linked: [] };
-    return { decision: { id: tap.id, status: "approved", ...join(left) }, note: "➖ Unlinked from " + gone.title + "\n✅ Linked to " + left.map(l => l.title).join(", "), item, linked: left };
+    if (!left.length && !attachments.length) return { decision: { id: tap.id, status: "unlinked", eventId: "", eventTitle: "" }, note: "➖ Unlinked from " + gone.title + ". It is back in your review list.", item, linked: [] };
+    return { decision: { id: tap.id, status: "approved", ...join(left), ...(attachments.length ? { targets: attachments } : {}) }, note: "➖ Unlinked from " + gone.title + "\n✅ Linked to " + left.map(l => l.title).join(", "), item, linked: left };
   }
   const g = (item.guesses || [])[tap.n];
   if (!g || !g.eventId) return { error: "That suggestion is no longer available. Open the app to pick an event." };
   const next = now.some(l => l.id === String(g.eventId)) ? now : now.concat([{ id: String(g.eventId), title: String(g.eventTitle || g.eventId) }]);
   if (next.length > 8) return { error: "That is plenty of events for one picture." };
-  return { decision: { id: tap.id, status: "approved", ...join(next) }, note: "✅ Linked to " + next.map(l => l.title).join(", "), item, linked: next };
+  return { decision: { id: tap.id, status: "approved", ...join(next), ...(attachments.length ? { targets: attachments } : {}) }, note: "✅ Linked to " + next.map(l => l.title).join(", "), item, linked: next };
 }
 
 async function tg(token, method, body, fetchFn) {

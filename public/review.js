@@ -126,7 +126,7 @@
   function undoDiscard() {
     var u = undos[undos.length - 1]; if (!u) return; dropUndo(u); drawUndo(false);
     var back = u.prev ? { id: u.id, status: u.prev.status, eventId: u.prev.eventId || '', eventTitle: u.prev.eventTitle || '' } : { id: u.id, status: 'reset', eventId: '', eventTitle: '' };
-    if (u.prev && Array.isArray(u.prev.targets) && u.prev.targets.some(function(t){return t && t.type === 'raid-boss';})) back.targets = u.prev.targets;
+    if (u.prev && Array.isArray(u.prev.targets) && u.prev.targets.some(function(t){return t && t.type !== 'event';})) back.targets = u.prev.targets;
     queued(u.id, function () {
       return recheckFirst(u.id).then(function (go) { if (!go) return; return readServer(u.id).then(function (now) {
         if (!now || now.status !== 'rejected') { setLocal(u.id, now); msg = 'That picture was changed somewhere else since you discarded it, so Undo did nothing.'; render(); return; }
@@ -167,10 +167,29 @@
     var ids = o.getAttribute('data-ids'); if (!ids) return [{ id: o.value, title: o.getAttribute('data-t') }];
     var ts = o.getAttribute('data-t').split(' | '); return ids.split(',').map(function (x, i) { return { id: x, title: ts[i] || x }; });
   }
-  function bossTargets(id) {
+  function attachmentTargets(id) {
     var d = decs[id];
     return d && d.status === 'approved' && Array.isArray(d.targets)
-      ? d.targets.filter(function (t) { return t && t.type === 'raid-boss'; }) : [];
+      ? d.targets.filter(function (t) { return t && (t.type === 'raid-boss' || t.type === 'season'); }) : [];
+  }
+  function bossTargets(id) { return attachmentTargets(id).filter(function (t) { return t.type === 'raid-boss'; }); }
+  function seasonChoices() {
+    var now = Date.now();
+    return (window.GOSEASON ? GOSEASON.events() : []).filter(function (item) {
+      return item.season && item.season.label === 'Season' && item.end > now && item.start < now + 200 * 864e5;
+    });
+  }
+  function seasonLabel(id) {
+    var item = (window.GOSEASON ? GOSEASON.events() : []).find(function (row) { return row.id === id; });
+    return item ? item.name : id;
+  }
+  function seasonControls(it) {
+    var choices = seasonChoices(), suggested = it.seasonGuess && it.seasonGuess.seasonId;
+    if (!choices.length) return '';
+    return '<div class="igr-o"><label>Season<select data-ig-season-choice aria-label="Choose a season"><option value="">Choose a season…</option>'
+      + choices.map(function (item) {
+        return '<option value="' + esc(item.id) + '"' + (suggested === item.id ? ' selected' : '') + '>' + esc(item.name) + '</option>';
+      }).join('') + '</select></label><button type="button" class="pill" data-ig-season-save>Attach to Season</button></div>';
   }
   function bossName(id) {
     var match = pokemonCatalogue.filter(function (p) { return String(p[0]).padStart(3,'0') === String(id); })[0];
@@ -210,8 +229,8 @@
     return '<article class="igr" data-id="' + esc(it.id) + '">'
       + '<a class="igr-img" href="' + esc(it.image) + '" target="_blank" rel="noopener"><img src="' + esc(it.image) + '" alt="' + esc(it.title || 'Infographic') + '" loading="lazy" decoding="async"></a>'
       + '<div class="igr-b"><b>' + esc(it.title || 'Untitled graphic') + '</b>'
-      + '<div class="igr-g">' + bossTargets(it.id).map(function (t,n) { return '<button type="button" class="pill all" data-ig-boss-unlink="' + n + '" aria-label="Unlink ' + esc(bossLabel(t)) + '">' + esc(bossLabel(t)) + ' ✕</button>'; }).join('') + L.map(function (l, n) { return '<button type="button" class="pill all" data-ig-unlink="' + n + '" aria-label="Unlink from ' + esc(l.title) + '">' + esc(l.title) + ' ✕</button>'; }).join('') + '</div>'
-      + bossControls(it, choices)
+      + '<div class="igr-g">' + bossTargets(it.id).map(function (t,n) { return '<button type="button" class="pill all" data-ig-boss-unlink="' + n + '" aria-label="Unlink ' + esc(bossLabel(t)) + '">' + esc(bossLabel(t)) + ' ✕</button>'; }).join('') + attachmentTargets(it.id).filter(function (t) { return t.type === 'season'; }).map(function (t) { return '<button type="button" class="pill all" data-ig-season-unlink="' + esc(t.seasonId) + '" aria-label="Unlink ' + esc(seasonLabel(t.seasonId)) + '">' + esc(seasonLabel(t.seasonId)) + ' ✕</button>'; }).join('') + L.map(function (l, n) { return '<button type="button" class="pill all" data-ig-unlink="' + n + '" aria-label="Unlink from ' + esc(l.title) + '">' + esc(l.title) + ' ✕</button>'; }).join('') + '</div>'
+      + bossControls(it, choices) + seasonControls(it)
       + '<div class="igr-o"><select aria-label="Link to another event"><option value="">Also link to…</option>' + eventOptionsHtml + '</select><button type="button" class="pill" data-ig-add aria-label="Add event: ' + esc(it.title || 'Untitled graphic') + '">Add</button><button type="button" class="pill" data-ig-no aria-label="Discard: ' + esc(it.title || 'Untitled graphic') + '">Discard</button></div>'
       + '<div class="igr-o"><button type="button" class="pill" data-ig-ov="week">📅 This week\'s picture</button><button type="button" class="pill" data-ig-ov="month">🗓 Month overview</button></div>'
       + '</div></article>';
@@ -219,15 +238,15 @@
   function card(it, choices, eventOptionsHtml) {
     var live = {}, liveN = {}; if (window.GODASH) GODASH.events().concat(GODASH.raidSlots ? GODASH.raidSlots() : [], GODASH.worldEvents ? GODASH.worldEvents() : [], GODASH.regionalEvents ? GODASH.regionalEvents() : []).forEach(function (e) { if (e.end.getTime() > Date.now()) { live[e.id] = 1; live[String(e.id).replace(/^[a-z]+:/, '')] = 1; liveN[String(e.name).toLowerCase()] = 1; } });
     /* Events that have already finished are not offered. */
-    var g = (it.guesses || []).filter(function (x) { return x.eventId && (!window.GODASH || live[x.eventId] || live[String(x.eventId).replace(/^[a-z]+:/, '')] || liveN[String(x.eventTitle || '').toLowerCase()]); }).slice(0, 3);
+    var g = (it.guesses || []).filter(function (x) { return x.eventId && (!window.GODASH || live[x.eventId] || live[String(x.eventId).replace(/^[a-z]+:/, '')] || (!x.occurrenceDate && liveN[String(x.eventTitle || '').toLowerCase()])); }).slice(0, 3);
     return '<article class="igr" data-id="' + esc(it.id) + '">'
       + '<a class="igr-img" href="' + esc(it.image) + '" target="_blank" rel="noopener"><img src="' + esc(it.image) + '" alt="' + esc(it.title || 'Infographic') + '" loading="lazy" decoding="async"></a>'
       + '<div class="igr-b"><b>' + esc(it.title || 'Untitled graphic') + '</b>' + '<small>' + esc(it.source === 'telegram' ? 'Telegram inbox' : it.source === 'discord' ? 'Discord' : it.source || 'Source unknown') + (it.publishedAt ? ' · Posted ' + esc(String(it.publishedAt).slice(0, 10)) : '') + (it.history ? ' · older post' : '') + '</small>'
       + (it.note ? '<small>' + esc(it.note) + '</small>' : '')
       + (it.text ? '<details class="igr-ocr"><summary>Read image text</summary><p>' + esc(it.text) + '</p></details>' : '')
       + (it.signals && it.signals.length ? '<div class="igr-s">' + it.signals.map(function (s) { return '<span>' + esc(s) + '</span>'; }).join('') + '</div>' : '')
-      + bossControls(it, choices)
-      + (g.length ? '<details class="igr-event-suggestions"><summary>Suggested event links (' + g.length + ')</summary><div class="igr-g">' + g.map(function (x) { return '<button type="button" class="pill all" data-ig-ok="' + esc(x.eventId) + '" data-t="' + esc(x.eventTitle) + '" aria-label="Approve event link: ' + esc(x.eventTitle) + '">' + esc(x.eventTitle) + '</button>'; }).join('') + '</div></details>' : '')
+      + bossControls(it, choices) + seasonControls(it)
+      + (g.length ? '<details class="igr-event-suggestions"><summary>Suggested event links (' + g.length + ')</summary><div class="igr-g">' + g.map(function (x) { return '<button type="button" class="pill all" data-ig-ok="' + esc(x.eventId) + '" data-t="' + esc(x.eventTitle) + '" aria-label="Approve event link: ' + esc(x.eventTitle) + '">' + esc(x.eventTitle + (x.occurrenceDate ? ' · ' + x.occurrenceDate : '')) + '</button>'; }).join('') + '</div></details>' : '')
       + '<div class="igr-o"><select aria-label="Choose another event"><option value="">Another event…</option>' + eventOptionsHtml + '</select><button type="button" class="pill" data-ig-pick aria-label="Approve: ' + esc(it.title || 'Untitled graphic') + '">Approve</button><button type="button" class="pill" data-ig-no aria-label="Discard: ' + esc(it.title || 'Untitled graphic') + '">Discard</button></div>'
       + '<div class="igr-o"><button type="button" class="pill" data-ig-ov="week">📅 This week\'s picture</button><button type="button" class="pill" data-ig-ov="month">🗓 Month overview</button></div>'
       + (safeUrl(it.post) ? '<small><a href="' + esc(it.post) + '" target="_blank" rel="noopener noreferrer">' + (window.GOLIB.isPrivateLink(it.post) ? 'Open in Discord (owner only)' : 'Original post') + '</a>' + (it.creator ? ' · ' + esc(it.creator) : '') + '</small>' : '')
@@ -242,7 +261,7 @@
     banner(open.length);
     var capNote = capped ? '<p class="igr-msg igr-cap" role="status">Showing the ' + DECISIONS_CAP + ' most recent decisions; older ones may be hidden. A picture that shows no decision here may still have one, so Discard is refused and Approve asks first.</p>' : '';
     var queueRetry = queueFailed ? '<button type="button" class="pill all" data-ig-retry="1">Retry</button>' : '';
-    var linked = items.filter(function (i) { return linkedOf(i.id).length || bossTargets(i.id).length; });
+    var linked = items.filter(function (i) { return linkedOf(i.id).length || attachmentTargets(i.id).length; });
     if (!decsOk) {
       host.hidden = false;
       host.innerHTML = '<details class="dd" open><summary>Infographic review <span class="cnt">' + open.length + '</span></summary><div class="body"><p class="igr-msg" role="alert">Could not read your saved decisions, so review is paused. Nothing can be approved or discarded until they load, so a choice you made elsewhere is never overwritten.</p>' + (msg ? '<p class="igr-msg" role="status">' + esc(msg) + '</p>' : '') + '<button type="button" class="pill all" data-ig-retry="1">Retry</button></div></details>';
@@ -255,18 +274,18 @@
     var eligibleBosses = exactScheduledChoices(), eligibleEvents = eventOptions();
     var kl = document.getElementById('iglinked'), keepLinked = !!(kl && kl.open);
     host.innerHTML = '<details class="dd" open><summary>Infographic review <span class="cnt">' + open.length + '</span></summary><div class="body">'
-      + '<p class="note" style="margin:0 0 8px">Discord and Telegram pictures appear here until you link them. Check the image text and date before approving; nothing appears on an event or Pokémon until you approve it.</p>'
+      + '<p class="note" style="margin:0 0 8px">Discord and Telegram pictures appear here until you link them. Check the image text and date before approving; Event, Pokémon and Season attachments require your approval.</p>'
       + capNote + (msg ? '<p class="igr-msg" role="status">' + esc(msg) + '</p>' : '') + open.slice(0, shown).map(function (it) { return card(it, eligibleBosses, eligibleEvents); }).join('') + (open.length > shown ? '<button type="button" class="pill all" data-ig-more="1">Show 10 more (' + (open.length - shown) + ' left)</button>' : '') + queueRetry + '</div></details>'
       + (linked.length ? '<details class="dd"' + (keepLinked ? ' open' : '') + ' id="iglinked"><summary>Linked infographics <span class="cnt">' + linked.length + '</span></summary><div class="body"><p class="note" style="margin:0 0 8px">Tap ✕ to unlink from one event, add more events, or discard. Changes reach the event within a few hours.</p>' + linked.map(function (it) { return linkedCard(it, eligibleBosses, eligibleEvents); }).join('') + '</div></details>' : '');
   }
-  function send(it, status, eventId, title, note, specifiedBossTargets) {
+  function send(it, status, eventId, title, note, specifiedTargets) {
     if (!isOwner()) { hideOwnerUi(); return; }
     if (!decsOk) { msg = 'Saved decisions could not be read, so nothing can be changed yet. Tap Retry.'; render(); return; }
     if (!pin()) { msg = 'Set your Sync PIN in Menu → Sync & accounts before reviewing.'; render(); return; }
     /* Older decisions may be hidden (list at the cap): this picture could already hold one, so overwriting it needs a yes. Discard is refused further down. */
     if (capped && status !== 'rejected' && status !== 'unlinked' && !decs[it.id] && !window.confirm('Older saved decisions are hidden, so this picture may already have a saved decision. Replace it?')) return;
     if (status === 'rejected') { if (pendingDiscard[it.id]) return; pendingDiscard[it.id] = true; }
-    var targets = specifiedBossTargets === undefined ? bossTargets(it.id) : specifiedBossTargets;
+    var targets = specifiedTargets === undefined ? attachmentTargets(it.id) : specifiedTargets;
     var body = { id: it.id, status: status, eventId: eventId || '', eventTitle: title || '' };
     if (status === 'approved' && targets && targets.length) body.targets = targets;
     queued(it.id, function () {
@@ -286,7 +305,7 @@
     }).then(function () { delete pendingDiscard[it.id]; });
   }
   function setLinks(it, list) {
-    if (!list.length) return bossTargets(it.id).length ? send(it, 'approved', '', '', undefined, bossTargets(it.id)) : send(it, 'unlinked');
+    if (!list.length) return attachmentTargets(it.id).length ? send(it, 'approved', '', '') : send(it, 'unlinked');
     send(it, 'approved', list.map(function (l) { return l.id; }).join(','), list.map(function (l) { return l.title; }).join(' | '));
   }
   function banner(n) {
@@ -321,7 +340,7 @@
     if (bossRemove) {
       var selected = bossTargets(it.id), idx = +bossRemove.getAttribute('data-ig-boss-unlink');
       if (!Number.isInteger(idx) || idx < 0 || idx >= selected.length) return;
-      var next = selected.filter(function (_, n) { return n !== idx; });
+      var next = attachmentTargets(it.id).filter(function (t) { return t !== selected[idx]; });
       var old = decs[it.id] || {};
       return !next.length && !old.eventId ? send(it, 'unlinked') :
         send(it, 'approved', old.eventId || '', old.eventTitle || '', undefined, next);
@@ -338,12 +357,33 @@
       }
       /* Derive the saved identity again from trusted schedule data. A manually
          altered option value never authorizes an unlisted Pokémon or form. */
-      var target = matches[0].target, current = bossTargets(it.id);
+      var target = matches[0].target, current = attachmentTargets(it.id);
       if (!current.some(function (b) { return b.pokemonId === target.pokemonId &&
           b.formId === target.formId && b.battleMode === target.battleMode; })) current.push(target);
       var prior = decs[it.id] || {};
       return send(it, 'approved', prior.eventId || '', prior.eventTitle || '',
         'Exact Pokémon guide approved. It will remain available after the raid ends.', current);
+    }
+    var seasonSave = e.target.closest('[data-ig-season-save]');
+    var seasonRemove = e.target.closest('[data-ig-season-unlink]');
+    if (seasonSave || seasonRemove) {
+      var targets = attachmentTargets(it.id), saved = decs[it.id] || {};
+      if (seasonSave) {
+        var seasonId = card.querySelector('[data-ig-season-choice]').value;
+        if (!seasonChoices().some(function (row) { return row.id === seasonId; })) {
+          msg = 'Choose a current or upcoming season.';
+          return render();
+        }
+        if (!it.creator) { msg = 'Creator attribution is required before approving this season infographic.'; return render(); }
+        if (!targets.some(function (t) { return t.type === 'season' && t.seasonId === seasonId; })) {
+          targets.push({ type: 'season', seasonId: seasonId });
+        }
+      } else {
+        targets = targets.filter(function (t) { return t.seasonId !== seasonRemove.getAttribute('data-ig-season-unlink'); });
+      }
+      return targets.length || saved.eventId
+        ? send(it, 'approved', saved.eventId || '', saved.eventTitle || '', undefined, targets)
+        : send(it, 'unlinked');
     }
     var un = e.target.closest('[data-ig-unlink]');
     if (un) { var L = linkedOf(it.id), gone = L[Number(un.getAttribute('data-ig-unlink'))]; return setLinks(it, L.filter(function (x) { return x !== gone; })); }
@@ -428,6 +468,7 @@
       if (location.hash === '#review') gotoReview();
     });
   }
+  document.addEventListener('gofn-season-ready', function () { if (loadedForOwner && isOwner()) render(); });
   document.addEventListener('gofn-owner-state', function (e) {
     if (e.detail && e.detail.role === 'owner') load(); else hideOwnerUi();
   });

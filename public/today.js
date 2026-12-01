@@ -239,7 +239,8 @@
     h += section('t1-week', 'Next 7 days', null, weekCards.length ? '<div class="t1-week-list">' + capped('week', weekCards, 6, 'this week') + '</div><button type="button" class="t1-seeall" data-quick-go="events">See all in Schedule <span aria-hidden="true">›</span></button>' : '<p class="t1-empty">No further events in the next seven days.</p>');
     if (ctx.seasons.length) {
       h += '<section class="t1-sec t1-season" id="t1-season" aria-labelledby="t1-season-h"><div class="t1-sec-head"><h2 id="t1-season-h">Season &amp; GO Pass</h2></div><ul class="t1-season-list">'
-        + ctx.seasons.map(function (s) { return '<li><button type="button" class="t1-open" data-open="' + esc(s.id) + '"><span class="t1-season-kind">' + esc(s.label) + '</span><span class="t1-season-name">' + esc(s.name) + '</span><span class="t1-season-days">' + s.days + (s.days === 1 ? ' day' : ' days') + ' left</span></button></li>'; }).join('')
+        + ctx.seasons.map(function (s) { return '<li><button type="button" class="t1-open" data-open="' + esc(s.id) + '"><span class="t1-season-kind">' + esc(s.label) + '</span><span class="t1-season-name">' + esc(s.name) + '</span><span class="t1-season-days">' + s.days + (s.days === 1 ? ' day' : ' days') + ' left</span></button>'
+          + (s.label === 'Season' ? '<button type="button" class="t1-season-thumb" data-ig-season-thumb data-igcard="' + esc(s.id) + '" aria-label="Open season infographics" hidden></button>' : '') + '</li>'; }).join('')
         + '</ul></section>';
     }
     if (ctx.hidden && ctx.hidden.length) {

@@ -6,55 +6,39 @@ const STOP_WORDS = new Set([
 ]);
 
 function tokens(value) {
-  return new Set(String(value || "").normalize("NFKD").toLowerCase()
+  return new Set(String(value || "").normalize("NFKD").replace(/\p{M}/gu, "").toLowerCase()
     .replace(/[^a-z0-9]+/g, " ").split(/\s+/)
     .filter(token => token.length > 2 && !STOP_WORDS.has(token)));
 }
 
-function flattenEvent(event) {
-  const values = [];
-  const visit = value => {
-    if (typeof value === "string") values.push(value);
-    else if (Array.isArray(value)) value.forEach(visit);
-    else if (value && typeof value === "object") Object.values(value).forEach(visit);
-  };
-  visit(event);
-  return values.join(" ");
-}
+const GENERIC = new Set(["super", "mega", "shadow", "raid", "raids", "battle", "battles", "day", "hour", "max", "bonus", "bonuses", "season"]);
+const phrase = value => " " + [...tokens(value)].join(" ") + " ";
 
-export function matchEvent(candidate, events = []) {
-  const titleTokens = tokens(candidate.title);
-  if (!titleTokens.size) return null;
-
-  const ranked = events.map(event => {
-    const nameTokens = tokens(event.t || event.title || "");
-    const allTokens = tokens(flattenEvent(event));
-    const nameOverlap = [...nameTokens].filter(t => titleTokens.has(t)).length;
-    const totalOverlap = [...allTokens].filter(t => titleTokens.has(t)).length;
-    const nameScore = nameTokens.size ? nameOverlap / nameTokens.size : 0;
-    const titleCoverage = titleTokens.size ? totalOverlap / titleTokens.size : 0;
-    const score = Math.min(1, nameScore * 0.78 + titleCoverage * 0.22);
-    return {
-      eventId: event.id || null,
-      eventTitle: event.t || event.title || "Untitled event",
-      score: Number(score.toFixed(3)),
-      nameOverlap,
-      matchedTerms: [...allTokens].filter(t => titleTokens.has(t)).slice(0, 12)
-    };
-  }).sort((a, b) => b.score - a.score);
-
-  const best = ranked[0];
-  if (!best || best.score < 0.34 || best.nameOverlap === 0) return null;
-  return {
-    eventId: best.eventId,
-    eventTitle: best.eventTitle,
-    score: best.score,
-    confidence: best.score >= 0.72 ? "high" : best.score >= 0.48 ? "medium" : "low",
-    matchedTerms: best.matchedTerms,
-    alternatives: ranked.slice(0, 3).filter(r => r.score > 0).map(r => ({ eventId: r.eventId, eventTitle: r.eventTitle, score: r.score })),
-    method: "title-to-public/data.json heuristic",
-    requiresHumanVerification: true
-  };
+export function matchEvent(candidate, events = [], { dateFits } = {}) {
+  const caption = phrase(candidate.title);
+  const heading = phrase(candidate.heading);
+  const ranked = [];
+  for (const event of events) {
+    const title = event.t || event.title || "";
+    const words = [...tokens(title)];
+    if (!event.id || !words.length) continue;
+    const name = " " + words.join(" ") + " ";
+    const inCaption = caption.includes(name), inHeading = heading.includes(name);
+    const distinct = words.filter(word => !GENERIC.has(word));
+    const shared = words.filter(word => heading.includes(" " + word + " "));
+    const reordered = distinct.length >= 2 && shared.length === words.length;
+    const dated = dateFits ? dateFits(event) : null;
+    if (dated === false || (!inCaption && !inHeading && !reordered)) continue;
+    if (!distinct.length && dated !== true) continue;
+    const score = Math.min(1, (inCaption ? 0.91 : inHeading ? 0.85 : 0.78) + (dated ? 0.09 : 0));
+    ranked.push({ eventId: event.id, eventTitle: title, score: Number(score.toFixed(3)),
+      nameOverlap: words.length, matchedTerms: words, occurrenceDate: String(event.s || "").slice(0, 10) });
+  }
+  ranked.sort((a, b) => b.score - a.score);
+  const best = ranked[0], second = ranked[1];
+  if (!best || (second && best.score - second.score < 0.05)) return null;
+  return { ...best, confidence: "high", alternatives: ranked.slice(0, 3),
+    method: "event title, image heading and occurrence date", requiresHumanVerification: true };
 }
 
 export function normaliseUrl(value) {
