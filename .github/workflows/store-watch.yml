@@ -108,7 +108,8 @@ jobs:
           # The live planner reads public/store-log.json from the deployed site, so a real change (an item appeared, left or changed
           # price) must be deployed. A new "checked" time on its own is not worth a deploy, so that commit stays [skip ci].
           msg="Store watch: remember what was seen [skip ci]"
-          if git diff --cached -U0 -- public/store-log.json public/store-current-snapshot.json public/prices.json | grep -E '^[+-] ' | grep -v -E '"(updated|lastSeen)"' | grep -q .; then
+          # Consume the full diff so pipefail cannot mistake an upstream SIGPIPE for a timestamp-only change.
+          if git diff --cached -U0 -- public/store-log.json public/store-current-snapshot.json public/prices.json | awk '/^[+-] / && !/"(updated|lastSeen)"/ { changed = 1 } END { exit !changed }'; then
             msg="Store watch: the store changed"
           fi
           git config user.name "github-actions[bot]"

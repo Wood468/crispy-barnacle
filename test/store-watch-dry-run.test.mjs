@@ -1,6 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
+import {spawnSync} from 'node:child_process';
 
 const workflow=readFileSync(new URL('../.github/workflows/store-watch.yml',import.meta.url),'utf8');
 
@@ -25,4 +26,14 @@ test('Store artwork reporting remains read-only and active during a dry run',()=
   assert.match(auditStep,/node scripts\/store-artwork-coverage\.mjs \/tmp\/store-snapshot\.json/);
   assert.ok(!/git (?:commit|push)/.test(auditStep));
   assert.match(workflow,/DRY_RUN: \$\{\{ github\.event\.inputs\.dry_run \|\| 'false' \}\}/);
+});
+
+test('the deployment check drains the full diff and ignores timestamp-only changes',()=>{
+  const classifier=workflow.match(/if git diff --cached -U0 -- [^\n]+? \| (.+); then/)[1];
+  const producer='printf "%s\\n" "$1"; for ((i=0; i<10000; i++)); do printf "%s\\n" "$2"; done';
+  const classify=(first,rest)=>spawnSync('bash',['-c',`set -o pipefail; (${producer}) | ${classifier}`,'bash',first,rest]);
+  const facts=classify('+   "price": 4.99','+   "item": "Pass"');
+  const timestamps=classify('+   "updated": "today"','+   "lastSeen": "today"');
+  assert.equal(facts.status,0,facts.stderr.toString());
+  assert.equal(timestamps.status,1,timestamps.stderr.toString());
 });
