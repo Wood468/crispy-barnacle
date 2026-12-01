@@ -3,7 +3,7 @@
 // "Sources and freshness" panel, and tells you on Telegram when a job has gone quiet or is failing (once when it starts, then at most once a day until it recovers).
 // Needs GITHUB_TOKEN and GITHUB_REPOSITORY (set by the workflow). Telegram is optional: TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID.
 import { readFile, writeFile } from "node:fs/promises";
-import { routed } from "../src/tgroute.js";
+import { sendSystem } from "./telegram-health-delivery.mjs";
 import { lastCompleteAt } from "../src/store-validate.js";
 import { recoverStaleImporter } from "./importer-recovery.mjs";
 
@@ -30,7 +30,7 @@ export function judge(job, runs, now = Date.now()) {
   let state = "fresh";
   if (!Number.isFinite(ok)) state = "never";
   else if (now - ok > limit) state = "stale";
-  if (runs && runs.lastConclusion === "failure" && state === "fresh" && now - ok > job.everyH * 1.5 * HOUR) state = "failing";
+  if (runs && runs.lastConclusion === "failure" && state === "fresh" && (job.id === "event-importer.yml" || now - ok > job.everyH * 1.5 * HOUR)) state = "failing";
   const row = { id: job.id, name: job.name, everyH: job.everyH, lastSuccess: Number.isFinite(ok) ? new Date(ok).toISOString() : null, state };
   // A job that keeps running but keeps failing also ends up "stale"; remember why, so the alert says "failing", not "gone quiet".
   if (runs && runs.lastConclusion === "failure" && state !== "fresh") row.lastRunFailed = true;
@@ -143,13 +143,9 @@ export function newUnmatched(candidates, seen, now = Date.now(), waitH = 6) {
   return { fresh: waiting.filter(c => !was.has(c.id)), all: waiting.map(c => c.id) };
 }
 async function tg(text) {
-  const t = process.env.TELEGRAM_BOT_TOKEN, c = process.env.TELEGRAM_CHAT_ID; if (!t || !c) { console.log("No Telegram: " + text); return; }
-  // Report whether Telegram took it, so a failed send is retried next run instead of being counted as told.
-  try {
-    const r = await routed(process.env, "system")("https://api.telegram.org/bot" + t + "/sendMessage", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ chat_id: c, text, disable_web_page_preview: true }) });
-    if (!r.ok) console.log("Telegram refused a message: HTTP " + r.status);
-    return r.ok;
-  } catch (e) { console.log("Telegram unavailable: " + (e && e.name || "error")); return false; }
+  const ok = await sendSystem(process.env, text);
+  if (!ok) console.log("System Telegram delivery not acknowledged.");
+  return ok;
 }
 async function main() {
   const rows = [];
