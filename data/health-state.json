@@ -1,20 +1,16 @@
 {
  "alerted": [
   "source-watch.yml",
-  "g47ix-infographics.yml",
   "store-watch.yml",
   "discord_sync.yml",
   "ai-heartbeat-pipeline"
  ],
  "alertAt": {
   "source-watch.yml": "2026-12-01T06:23:39.248Z",
-  "g47ix-infographics.yml": "2026-12-01T06:23:40.308Z",
   "store-watch.yml": "2026-12-01T06:23:39.943Z",
   "discord_sync.yml": "2026-12-01T06:23:40.667Z",
   "ai-heartbeat-pipeline": "2026-12-01T06:23:41.023Z"
  },
- "unmatched": [
-  "discord:1574891933707411527"
- ],
+ "unmatched": [],
  "aiAlertAt": {}
 }
