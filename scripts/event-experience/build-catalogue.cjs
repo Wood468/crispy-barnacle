@@ -141,13 +141,18 @@ function buildCatalogue(input){
  if(rejections.length||!checked.accepted){const rejected=rejections.concat(checked.diagnostics.rejections.filter(r=>events.length||!rejections.length||r.eventId));const diagnostics={rejectedCount:rejected.length,rejections:rejected,conflicts};const error=Error('Catalogue validation failed: '+JSON.stringify(diagnostics));error.diagnostics=diagnostics;throw error;}
  return publicValue({schemaVersion:1,species:input.dex||input.previous?.species||[],costumes:costumeRows,events,coverage,excluded:[{collection:'upcoming',reason:'Pokémon release summaries, not independent event instances; existing release views are preserved'},{collection:'regionals',reason:'Geographic Pokémon availability, not event instances'},{collection:'week',reason:'Static week guidance, not event instances'},{collection:'raidNow',reason:'Derived rotation summary, represented by rotation records'},{collection:'pastFests',reason:'Historical reference list, not announced event instances'}],warnings});
 }
-async function publish(root=path.resolve(__dirname,'../..')){async function read(name,fallback={}){try{return JSON.parse(await fs.readFile(path.join(root,'public',name+'.json'),'utf8'));}catch(e){if(e.code==='ENOENT')return fallback;throw e;}}
+/* One loader for every catalogue build, so the published file and the read-only audit always see the same inputs
+   (including the page banner index and artwork policy). */
+async function loadInputs(root=path.resolve(__dirname,'../..')){async function read(name,fallback={}){try{return JSON.parse(await fs.readFile(path.join(root,'public',name+'.json'),'utf8'));}catch(e){if(e.code==='ENOENT')return fallback;throw e;}}
  const [data,details,info,world,regional,season,previous,dex,costumes,artwork]=await Promise.all(['data','event-details','event-info','world-events','regional-events','season','events-v1','dex','costumes','event-artwork'].map(n=>read(n)));
  let corrections={schemaVersion:1,events:{}};try{corrections=JSON.parse(await fs.readFile(path.join(root,'data/event-corrections.json'),'utf8'));}catch(error){if(error.code!=='ENOENT')throw error;}
  let aliases={};try{aliases=JSON.parse(await fs.readFile(path.join(root,'data/event-aliases.json'),'utf8'));}catch(error){if(error.code!=='ENOENT')throw error;}
  let artworkPolicy={};try{artworkPolicy=JSON.parse(await fs.readFile(path.join(root,'data/artwork-policy.json'),'utf8'));}catch(error){if(error.code!=='ENOENT')throw error;}
- const result=buildCatalogue({data,details,info,world,regional,season,previous,dex,costumes,aliases,corrections,artwork,artworkPolicy});
+ return {data,details,info,world,regional,season,previous,dex,costumes,aliases,corrections,artwork,artworkPolicy};
+}
+async function publish(root=path.resolve(__dirname,'../..')){
+ const result=buildCatalogue(await loadInputs(root));
  const target=path.join(root,'public/events-v1.json'),temp=target+'.tmp';await fs.writeFile(temp,JSON.stringify(result,null,1)+'\n');await fs.rename(temp,target);return result;
 }
-module.exports={buildCatalogue,inheritArtwork,publish,digest};
+module.exports={buildCatalogue,inheritArtwork,publish,digest,loadInputs};
 if(require.main===module)publish().then(result=>console.log('Validated universal catalogue:',result.events.length,'events across',result.coverage.length,'collections')).catch(error=>{console.error(error);process.exitCode=1;});
