@@ -265,3 +265,88 @@ test("productionServesCommit requires both the service worker and shell to match
     if (!scenario.match) assert.equal(result.reason, scenario.reason);
   }
 });
+
+// Manual runs on a bot "[skip ci]" HEAD (e.g. 74c8733 "Job health: update [skip ci]") must verify the
+// newest first-parent ancestor Cloudflare actually built (e.g. b858668), not wait for a build that never comes.
+import { resolveBuildSha, gitFileReader } from "../scripts/wait-for-workers-build.mjs";
+
+const commitApi = commits => async url => {
+  const path = new URL(String(url)).pathname;
+  const match = path.match(/\/commits\/([^/]+)(\/check-runs)?$/);
+  assert.ok(match, "unexpected URL " + url);
+  const entry = commits[match[1]];
+  assert.ok(entry, "unknown commit " + match[1]);
+  if (match[2]) {
+    assert.equal(new URL(String(url)).searchParams.get("check_name"), WORKERS_BUILD_CHECK_NAME);
+    return response(entry.checks ?? []);
+  }
+  return new Response(JSON.stringify({
+    sha: match[1],
+    commit: { message: entry.message },
+    parents: entry.parent ? [{ sha: entry.parent }] : []
+  }));
+};
+
+test("resolveBuildSha keeps a normal commit without looking at its checks", async () => {
+  const urls = [];
+  const api = commitApi({ abc1234: { message: "Event details: refresh from sources", parent: "def5678" } });
+  const result = await resolveBuildSha(context({ sha: "abc1234", fetchImpl: async url => { urls.push(String(url)); return api(url); } }));
+  assert.equal(result.sha, "abc1234");
+  assert.deepEqual(result.skipped, []);
+  assert.equal(urls.length, 1);
+});
+
+test("resolveBuildSha walks past unbuilt [skip ci] commits to the newest built ancestor", async () => {
+  const result = await resolveBuildSha(context({
+    sha: "74c8733",
+    fetchImpl: commitApi({
+      "74c8733": { message: "Job health: update [skip ci]", parent: "aaa1111" },
+      aaa1111: { message: "Data refresh [SKIP CI]\n\nbot", parent: "b858668" },
+      b858668: { message: "Event details: refresh from sources", parent: "ccc2222", checks: [check("completed", "success")] }
+    })
+  }));
+  assert.equal(result.sha, "b858668");
+  assert.equal(result.requestedSha, "74c8733");
+  assert.deepEqual(result.skipped, ["74c8733", "aaa1111"]);
+});
+
+test("resolveBuildSha keeps a [skip ci] commit that Cloudflare did build", async () => {
+  const result = await resolveBuildSha(context({
+    sha: "74c8733",
+    fetchImpl: commitApi({ "74c8733": { message: "Tweak [skip ci]", parent: "b858668", checks: [check("in_progress")] } })
+  }));
+  assert.equal(result.sha, "74c8733");
+});
+
+test("resolveBuildSha stops at a normal ancestor whose build has not appeared yet", async () => {
+  const result = await resolveBuildSha(context({
+    sha: "74c8733",
+    fetchImpl: commitApi({
+      "74c8733": { message: "Job health: update [skip ci]", parent: "b858668" },
+      b858668: { message: "Event details: refresh from sources", parent: "ccc2222" }
+    })
+  }));
+  assert.equal(result.sha, "b858668");
+});
+
+test("resolveBuildSha gives up after a bounded number of [skip ci] ancestors", async () => {
+  const commits = {};
+  for (let i = 0; i < 5; i += 1) commits["c" + i] = { message: "bot [skip ci]", parent: "c" + (i + 1) };
+  await assert.rejects(
+    resolveBuildSha(context({ sha: "c0", maxAncestors: 3, fetchImpl: commitApi(commits) })),
+    /No Cloudflare-built ancestor found within 3/
+  );
+});
+
+test("gitFileReader fetches the chosen commit once and reads files from it", () => {
+  const calls = [];
+  const read = gitFileReader("b858668", (cmd, args) => { calls.push([cmd, ...args].join(" ")); return Buffer.from("x"); });
+  read("public/sw.js");
+  read("public/index.html");
+  assert.deepEqual(calls, [
+    "git fetch --quiet --depth=1 origin b858668",
+    "git show b858668:public/sw.js",
+    "git show b858668:public/index.html"
+  ]);
+  assert.throws(() => gitFileReader("--upload-pack=x"), /commit sha/);
+});
