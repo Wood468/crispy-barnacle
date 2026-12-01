@@ -118,6 +118,12 @@
 /* Season and GO Pass: days remaining only */
 .t1-season-list,.t1-done-list{list-style:none;margin:0;padding:0;display:grid;gap:var(--space-2)}
 .t1-season-list .t1-open{grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:var(--space-3);padding:var(--space-2) var(--space-3);min-height:48px;border-radius:var(--radius-md);border:1px solid var(--border-subtle);background:var(--color-surface)}
+.t1-season-list li,.ssn-with-infographic{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:var(--space-2)}
+.t1-season-thumb{border:1px solid var(--border-subtle);background:var(--color-surface)}
+.evd-season-posters{display:flex;flex-wrap:wrap;gap:var(--space-2);margin-bottom:var(--space-3)}
+.evd-season-posters button{display:flex;align-items:center;gap:var(--space-2);min-height:44px;max-width:100%;text-align:left;white-space:normal}
+.evd-season-posters button img{border-radius:var(--radius-sm);object-fit:cover;object-position:top}
+.evd-season-posters small{display:block;color:var(--color-text-body)}
 .t1-season-kind{font-size:.68rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--t1-gold)}
 .t1-season-name{font-weight:700;font-size:var(--type-body-compact)}
 .t1-season-days{font-family:var(--font-mono);font-size:var(--type-meta);color:var(--color-text-body);white-space:nowrap}

@@ -1,8 +1,6 @@
 #!/usr/bin/env node
-// Turns review-queue candidates into a proposed change: download the image, read its text (OCR),
-// re-match it to an app event, and, only when the match is confident, stage it in public/ and event-info.json.
-// Unsure candidates are left in the queue with their OCR text and reason. The workflow opens a pull request;
-// nothing reaches main without the owner merging it.
+// Read incoming image text, refresh evidence-backed suggestions and stage each unique candidate for owner review.
+import { createHash } from "node:crypto";
 import { mkdir, readFile, writeFile } from "node:fs/promises";
 import { writeFileSync, readFileSync, lstatSync } from "node:fs";
 import { execFileSync } from "node:child_process";
@@ -37,14 +35,25 @@ const MONTHS = { jan: 0, feb: 1, mar: 2, apr: 3, may: 4, jun: 5, jul: 6, aug: 7,
 export function datesIn(text) {
   const out = [], t = String(text || "").toLowerCase();
   const mon = "(jan|feb|mar|apr|may|jun|jul|aug|sept?|oct|nov|dec)[a-z]*";
-  for (const m of t.matchAll(new RegExp("\\b(\\d{1,2})(?:st|nd|rd|th)?\\s+" + mon + "\\b", "g"))) out.push([MONTHS[m[2]], +m[1]]);
-  for (const m of t.matchAll(new RegExp("\\b" + mon + "\\s+(\\d{1,2})(?:st|nd|rd|th)?\\b", "g"))) out.push([MONTHS[m[1]], +m[2]]);
+  const year = "(?:[, ]+((?:19|20)\\d{2}))?";
+  for (const m of t.matchAll(new RegExp("\\b(\\d{1,2})(?:st|nd|rd|th)?\\s+" + mon + "\\b" + year, "g"))) {
+    out.push([MONTHS[m[2]], +m[1], ...(m[3] ? [+m[3]] : [])]);
+  }
+  for (const m of t.matchAll(new RegExp("\\b" + mon + "\\s+(\\d{1,2})(?:st|nd|rd|th)?\\b" + year, "g"))) {
+    out.push([MONTHS[m[1]], +m[2], ...(m[3] ? [+m[3]] : [])]);
+  }
   return out.filter(([mo, d]) => mo >= 0 && d >= 1 && d <= 31);
 }
 function dateHit(ev, found) {
   if (!ev || !ev.s || !ev.e || !found.length) return false;
-  const s = Date.parse(ev.s) - 864e5, e = Date.parse(ev.e) + 864e5, y = new Date(ev.s).getFullYear();
-  return found.some(([mo, d]) => { const t = Date.UTC(y, mo, d, 12); return t >= s && t <= e; });
+  const s = Date.parse(ev.s), e = Date.parse(ev.e);
+  if (!Number.isFinite(s) || !Number.isFinite(e)) return false;
+  const years = new Set([new Date(s).getUTCFullYear(), new Date(e).getUTCFullYear()]);
+  return found.some(([mo, d, statedYear]) => [...years].some(year => {
+    if (statedYear && year !== statedYear) return false;
+    const day = new Date(Date.UTC(year, mo, d)).toISOString().slice(0, 10);
+    return day >= String(ev.s).slice(0, 10) && day <= String(ev.e).slice(0, 10);
+  }));
 }
 function monHit(ev, ocrText) {
   const names = (ev && ev.art || []).map(a => String(a.n || "").toLowerCase()).filter(n => n.length > 3);
@@ -114,31 +123,44 @@ export function raidSuggest(text, events, now = Date.now()) {
   if (!raids.length) return [];
   const guide = RAID_GUIDE.test(String(text || ""));
   const found = datesIn(text);
-  return monGuesses(text, raids, now).map(g => {
+  return monGuesses(text, found.length ? raids.filter(event => dateHit(event, found)) : raids, now).map(g => {
     const ev = raids.find(e => e.id === g.eventId), dated = ev && dateHit(ev, found);
     return { eventId: g.eventId, eventTitle: g.eventTitle, score: Math.min(0.95, g.score + (guide ? 0.1 : 0) + (dated ? 0.2 : 0)), via: g.via, why: ["names " + g.via, guide && "looks like a raid guide", dated && "date in the picture is in this raid window"].filter(Boolean).join("; ") };
   }).sort((a, b) => b.score - a.score).slice(0, 2);
 }
 
-export function decide(candidate, ocrText, events, now = Date.now()) {
-  const r = decideBase(candidate, ocrText, events);
-  if (r.confident || (r.match && r.match.confidence === "high" && r.event && r.event.kind !== "raid")) return r;
-  const sug = raidSuggest([candidate.title, ocrText].filter(Boolean).join(" "), events, now);
-  if (!sug.length) return r;
-  return { confident: false, match: null, guess: { ...sug[0], alternatives: sug }, score: 0, signals: [], reason: "Looks like a raid guide (" + sug[0].why + "). Tap to link it to " + sug[0].eventTitle + ", or choose another." };
+function imageHeading(text) {
+  return String(text || "").trim().split(/\s+/).slice(0, 18).join(" ");
 }
-function decideBase(candidate, ocrText, events) {
-  const text = [candidate.title, ocrText].filter(Boolean).join(" ");
-  const match = matchEvent({ title: text }, events);
+function evidenceMatch(candidate, text, events) {
+  const dates = datesIn(String(text || "").slice(0, 320) + " " + candidate.title);
+  return matchEvent({ title: candidate.title, heading: imageHeading(text) }, events, {
+    dateFits: event => dates.length && event.s && event.e ? dateHit(event, dates) : null
+  });
+}
+export function decide(candidate, ocrText, events, now = Date.now()) {
+  const r = decideBase(candidate, ocrText, events, now);
+  if (r.match) return r;
+  const text = [candidate.title, imageHeading(ocrText)].filter(Boolean).join(" ");
+  const suggestions = RAID_GUIDE.test(text) ? raidSuggest(text, events, now) : [];
+  if (!suggestions.length) return r;
+  return { confident: false, match: null, guess: { ...suggestions[0], alternatives: suggestions },
+    score: 0, signals: [], reason: "Possible raid guide. Verify the boss and raid dates before linking." };
+}
+function decideBase(candidate, ocrText, events, now) {
+  const text = imageHeading(ocrText);
+  const match = evidenceMatch(candidate, ocrText, events);
   if (!match) {
-    const g = monGuesses(text, events);
+    const dates = datesIn(String(ocrText || "").slice(0, 320));
+    const compatible = dates.length ? events.filter(event => !event.s || !event.e || dateHit(event, dates)) : events;
+    const g = monGuesses(text, compatible, now);
     return g.length ? { confident: false, match: null, guess: { ...g[0], alternatives: g }, score: 0, signals: [], reason: "No event name in the picture, but it shows " + g[0].via + ". Check these events." }
       : { confident: false, match: null, score: 0, signals: [], reason: "No event name found in the caption or image text." };
   }
   const ev = events.find(e => e.id === match.eventId);
   const need = distinctiveTokens(match.eventTitle);
-  const hay = String(ocrText || "").toLowerCase();
-  const hits = need.filter(t => hay.includes(t));
+  const words = new Set(distinctiveTokens(text));
+  const hits = need.filter(t => words.has(t));
   const inImage = need.length ? hits.length / need.length : 0;
   const signals = [];
   let score = 0;
@@ -190,6 +212,11 @@ export function sanitizePublicInfographicSources(info) {
     if (event.source && event.source.url && !publicSourceUrl(event.source.url)) delete event.source.url;
     for (const graphic of event.infographics || []) {
       if (graphic && graphic.sourceUrl && !publicSourceUrl(graphic.sourceUrl)) delete graphic.sourceUrl;
+    }
+  }
+  for (const season of Object.values(info.seasons || {})) {
+    for (const graphic of season.infographics || []) {
+      if (graphic?.sourceUrl && !publicSourceUrl(graphic.sourceUrl)) delete graphic.sourceUrl;
     }
   }
   // Persistent boss guides use the same public-only source policy as events.
@@ -261,7 +288,7 @@ async function download(url) {
     const file = String(url).slice(6), ext = (/\.(png|jpe?g|webp)$/i.exec(file) || [])[1];
     if (!ext || !file.startsWith("data/tg-inbox/") || file.includes("..")) throw new Error("Not a saved picture");
     const buf = await readFile(file); if (buf.length > HARD_MAX) throw new Error("Image larger than 40 MB");
-    return fitSize(buf, ext.toLowerCase().replace("jpeg", "jpg"));
+    return { ...fitSize(buf, ext.toLowerCase().replace("jpeg", "jpg")), contentHash: imageHash(buf) };
   }
   const r = await fetch(url, { signal: AbortSignal.timeout(20000), headers: { "user-agent": "GO-Field-Notes-Infographic-Review/1.0" } });
   if (!r.ok) throw new Error("HTTP " + r.status);
@@ -269,7 +296,7 @@ async function download(url) {
   if (!EXT[type]) throw new Error("Not a png, jpeg or webp image: " + type);
   const buf = Buffer.from(await r.arrayBuffer());
   if (buf.length > HARD_MAX) throw new Error("Image larger than 40 MB");
-  return fitSize(buf, EXT[type]);
+  return { ...fitSize(buf, EXT[type]), contentHash: imageHash(buf) };
 }
 // A picture over 6 MB used to be skipped, so it never got a suggestion. Now it is scaled down (still large enough to read).
 function fitSize(buf, ext) {
@@ -296,6 +323,7 @@ function shrink(buf, ext) {
     return out.length && out.length < buf.length ? { buf: out, ext: "webp" } : { buf, ext };
   } catch { return { buf, ext }; }
 }
+export const imageHash = bytes => createHash("sha256").update(bytes).digest("hex");
 const safeId = s => String(s).replace(/[^a-z0-9]+/gi, "-").replace(/^-|-$/g, "").slice(0, 60).toLowerCase();
 
 // G47IX's weekly "what is on this week" picture and monthly overview (file named like OCT_CONTENT_G47IX.png). They are for the
@@ -362,27 +390,128 @@ function toWebp(pic) { // only ever used to give a re-fetched picture the .webp 
 
 // World and in-person events (public/world-events.json) as the same shape the matcher reads. They are only ever used for suggestions a person confirms.
 export function worldAsEvents(world) {
-  return ((world && world.events) || []).filter(w => w && w.id && w.name).map(w => ({ id: w.id, t: w.name, s: (w.start || "") + "T00:00", e: (w.end || w.start || "") + "T23:59", p: [w.place || "", w.area || ""] }));
+  return ((world && world.events) || []).filter(w => w && w.id && w.name).map(w => ({ id: w.id, t: w.name, s: (w.start || "") + "T00:00", e: (w.end || w.start || "") + "T23:59", p: [w.place || "", w.area || ""], place: w.place || "", scope: w.scope || "", sources: w.sources || [] }));
 }
 export function worldGuess(c, worldEvents) {
-  const m = matchEvent({ title: [c.title, c.ocrText].filter(Boolean).join(" ") }, worldEvents);
+  const m = evidenceMatch(c, c.ocrText, worldEvents);
   return m && m.score >= 0.5 && m.nameOverlap !== 0 ? { ...m, method: "picture text to world and in-person events", confidence: m.confidence } : null;
 }
 
-// A match made by reading the picture (the scheduled AI check writes c.aiMatch = [{ eventId, eventTitle }]) goes first and is never overwritten by the OCR matcher.
-export function withAi(c, guesses) {
-  const ai = (Array.isArray(c.aiMatch) ? c.aiMatch : []).filter(g => g && g.eventId).map(g => ({ eventId: String(g.eventId), eventTitle: String(g.eventTitle || g.eventId), score: 1 }));
-  const ids = new Set(ai.map(g => g.eventId));
-  return [...ai, ...guesses.filter(g => !ids.has(String(g.eventId)))];
+// Collapse aliases only with an explicit ID relationship or a shared event
+// article and compatible occurrence dates. A recurring title is not an alias.
+export function canonicalMatchingEvents(events, catalogue = {}) {
+  const explicit = new Map((catalogue.events || []).map(row =>
+    [row.eventId, [...(row.aliases || []), ...(row.internalValidation?.detailRefs || [])]]));
+  const output = [];
+  for (const event of [...events].sort((a, b) => Number(!!b.s) - Number(!!a.s))) {
+    const ids = new Set([event.id, ...(event.detailIds || []), ...(explicit.get(event.id) || [])]);
+    const urls = [event.sourceUrl, ...(event.sources || []).map(src => src.url)].filter(url =>
+      /^https:\/\/(?:www\.)?(?:leekduck\.com\/events|pokemongo\.com\/news)\//i.test(url || ""))
+      .map(url => url.replace(/[?#].*|\/$/g, "").toLowerCase());
+    const same = output.filter(row => {
+      const a = eventDates(event), b = eventDates(row);
+      if (a && b && (a.end < b.start || b.end < a.start)) return false;
+      const place = GOLIB.norm(event.place || ""), earlierPlace = GOLIB.norm(row.place || "");
+      if (place && earlierPlace && place !== earlierPlace) return false;
+      if ([...ids].some(id => row.aliasIds.includes(id))) return true;
+      if (event.scope && row.scope && event.scope !== row.scope) return false;
+      if (place !== earlierPlace && GOLIB.norm(event.t) !== GOLIB.norm(row.t)) return false;
+      if (a && b && a.start !== b.start) return false;
+      if ((!a || !b) && GOLIB.norm(event.t) !== GOLIB.norm(row.t)) return false;
+      return urls.some(url => row.sourceUrls.includes(url));
+    });
+    if (same.length !== 1) {
+      if (same.length === 0 || event.s) output.push({ ...event, aliasIds: [...ids], sourceUrls: urls });
+      continue;
+    }
+    same[0].aliasIds = [...new Set([...same[0].aliasIds, ...ids])];
+    same[0].sourceUrls = [...new Set([...same[0].sourceUrls, ...urls])];
+  }
+  return output;
 }
 
-// What the app's review list shows: pictures that still need a human decision, with the best guesses and why.
-export function buildQueue(reg) {
+export function suggestSeason(candidate, seasons, now = Date.now()) {
+  const rows = seasons.filter(row => row.label === "Season" && row.id?.startsWith("season:") &&
+    Date.parse(row.e) > now && Date.parse(row.s) < now + 200 * 864e5)
+    .map(row => ({ ...row, t: row.name }));
+  const match = evidenceMatch(candidate, candidate.ocrText, rows);
+  return match ? { seasonId: match.eventId, title: match.eventTitle } : null;
+}
+
+export function refreshSuggestion(candidate, events, seasons, now = Date.now()) {
+  if (candidate.decision === "rejected" || ["published", "approved", "proposed", "weekly", "repost"].includes(candidate.reviewStatus)) return;
+  const decision = decide(candidate, candidate.ocrText, events, now);
+  const season = suggestSeason(candidate, seasons, now);
+  const specificEvent = season && decision.match &&
+    GOLIB.norm(decision.match.eventTitle) !== GOLIB.norm(season.title);
+  candidate.seasonGuess = specificEvent ? null : season;
+  candidate.eventMatch = candidate.seasonGuess ? null : decision.match || decision.guess || null;
+  candidate.reviewNote = candidate.seasonGuess ? "Season title matches the catalogue. Confirm the attachment." : decision.reason;
+  candidate.reviewStatus = candidate.seasonGuess || candidate.eventMatch ? "needs_review" : "unmatched";
+  candidate.signals = candidate.seasonGuess ? [] : decision.signals || [];
+  candidate.matchScore = decision.score || 0;
+  return decision;
+}
+
+export function matchingRepost(candidate, registry) {
+  if (!candidate.contentHash && !candidate.stagedHash) return null;
+  return registry.find(other => other.id !== candidate.id && other.stagedPath &&
+    other.decision !== "rejected" && other.reviewStatus !== "repost" &&
+    (candidate.contentHash && other.contentHash
+      ? candidate.contentHash === other.contentHash
+      : candidate.stagedHash && candidate.stagedHash === other.stagedHash)) || null;
+}
+
+function approvedFor(candidate, event, info) {
+  if (candidate.reviewStatus === "published" &&
+      (candidate.publishedEvents || [candidate.publishedEvent]).some(id => event.aliasIds.includes(id))) return true;
+  // The older confident review route records "proposed" in the registry.
+  // A merged owner PR is evidenced by its exact attachment in event-info.
+  return candidate.reviewStatus === "proposed" && event.aliasIds.some(id =>
+    Object.hasOwn(info?.events || {}, id) && info.events[id].infographics?.some(image => image.url === candidate.stagedPath));
+}
+
+export function possibleReplacement(candidate, registry, events, info) {
+  const occurrence = events.find(event => event.id === candidate.eventMatch?.eventId);
+  if (!occurrence || !candidate.stagedHash) return null;
+  return registry.find(other => other.id !== candidate.id && other.stagedHash &&
+    other.stagedHash !== candidate.stagedHash && approvedFor(other, occurrence, info)) || null;
+}
+
+// Keep owner/AI annotations in the registry. Only catalogue-backed, currently
+// corroborated guesses are emitted by the live pipeline.
+export function withAi(c, guesses, events) {
+  const ai = (Array.isArray(c.aiMatch) ? c.aiMatch : []).filter(g => g && g.eventId).map(g => ({ eventId: String(g.eventId), eventTitle: String(g.eventTitle || g.eventId), score: 1 }));
+  if (!events) {
+    const ids = new Set(ai.map(g => g.eventId));
+    return [...ai, ...guesses.filter(g => !ids.has(String(g.eventId)))];
+  }
+  const seen = new Set();
+  return guesses.flatMap(guess => {
+    const hits = events.filter(event => event.aliasIds.includes(guess.eventId));
+    if (hits.length !== 1 || seen.has(hits[0].id)) return [];
+    const event = hits[0];
+    seen.add(event.id);
+    return [{ ...guess, eventId: event.id, eventTitle: event.t, occurrenceDate: String(event.s || "").slice(0, 10) }];
+  });
+}
+
+function annotateRevision(candidate, registry, events, info) {
+  const prior = possibleReplacement(candidate, registry, events, info);
+  if (prior) {
+    candidate.replacementFor = prior.id;
+    candidate.reviewNote += " Possible revision of an approved infographic. Compare before replacing it.";
+  } else delete candidate.replacementFor;
+}
+
+export function buildQueue(reg, events) {
   const items = (reg.candidates || []).filter(c => c.stagedPath && ["needs_review", "unmatched", "published"].includes(c.reviewStatus) && c.decision !== "rejected").map(c => ({
     linked: c.reviewStatus === "published",
     id: c.id, title: String(c.title || "").slice(0, 160), image: c.stagedPath, post: publicSourceUrl(c.url), creator: c.creator || "", source: c.source || "unknown", publishedAt: c.publishedAt || "",
     note: c.reviewNote || "", history: !!c.history, signals: c.signals || [], text: String(c.ocrText || "").slice(0, 700),
-    guesses: withAi(c, (c.eventMatch && c.eventMatch.alternatives) || (c.eventMatch ? [{ eventId: c.eventMatch.eventId, eventTitle: c.eventMatch.eventTitle, score: c.eventMatch.score }] : []))
+    ...(c.seasonGuess ? { seasonGuess: c.seasonGuess } : {}),
+    ...(c.replacementFor ? { replacementFor: c.replacementFor } : {}),
+    guesses: withAi(c, (c.eventMatch && c.eventMatch.alternatives) || (c.eventMatch ? [{ eventId: c.eventMatch.eventId, eventTitle: c.eventMatch.eventTitle, score: c.eventMatch.score }] : []), events)
   }));
   return { updated: new Date().toISOString(), items };
 }
@@ -399,10 +528,14 @@ async function main() {
     const previous = eventMap.get(event.id);
     eventMap.set(event.id, previous ? { ...previous, ...event, t: previous.t || event.t, art: previous.art || event.art } : event);
   }
-  const events = [...eventMap.values()];
+  const readOptional = async file => { try { return JSON.parse(await readFile(file, "utf8")); } catch { return {}; } };
+  const seasons = (await readOptional("public/season.json")).items || [];
   let worldEvents = [];
   try { worldEvents = worldAsEvents(JSON.parse(await readFile(process.env.WORLD_FILE || "public/world-events.json", "utf8"))); } catch { /* optional */ }
-  const proposed = [];
+  const cutoff = Date.now();
+  const events = canonicalMatchingEvents([...eventMap.values(), ...worldEvents].filter(event =>
+    !event.e || !Number.isFinite(Date.parse(event.e)) || Date.parse(event.e) >= cutoff),
+    await readOptional("public/events-v1.json"));
   try {
     const dc = discordCandidate(JSON.parse(await readFile(DISCORD_FILE, "utf8")), process.env.DISCORD_CREATOR || "");
     if (dc && !(reg.candidates || []).some(c => c.id === dc.id)) { reg.candidates = reg.candidates || []; reg.candidates.push(dc); }
@@ -417,43 +550,61 @@ async function main() {
   });
   if (healed.restored.length) console.log("Fetched again " + healed.restored.length + " staged picture(s) missing from R2: " + healed.restored.join(", "));
   for (const f of healed.failed) console.log("::warning title=G47IX::could not fetch a missing staged picture again: " + f);
-  for (const c of reg.candidates || []) { // read earlier, left without any suggestion: try the Pokémon-based guess
-    if (!c.ocrChecked || c.eventMatch || c.decision === "rejected" || c.reviewStatus !== "unmatched") continue;
-    const wg = worldGuess(c, worldEvents);
-    if (wg) { c.eventMatch = wg; c.reviewStatus = "needs_review"; c.reviewNote = "The picture text matches a world or in-person event. Check it."; continue; }
-    const g = monGuesses(c.ocrText, events); if (!g.length) continue;
-    c.eventMatch = { ...g[0], alternatives: g }; c.reviewStatus = "needs_review"; c.reviewNote = "No event name in the picture, but it shows " + g[0].via + ". Check these events.";
+  const recent = Date.now() - 30 * 864e5;
+  for (const c of reg.candidates || []) {
+    if (!c.stagedPath || c.decision === "rejected") continue;
+    const activeApproval = events.some(event => approvedFor(c, event, info));
+    if (!activeApproval && Date.parse(c.publishedAt || c.discoveredAt || "") < recent) continue;
+    if (!c.stagedHash && /^\/infographics\/g47ix\/[a-z0-9.-]+$/i.test(c.stagedPath)) {
+      try { c.stagedHash = imageHash(await readFile(join(IMG_DIR, c.stagedPath.split("/").pop()))); } catch { /* no byte proof */ }
+    }
+    if (!c.ocrChecked || c.reviewStatus === "published") continue;
+    const duplicate = matchingRepost(c, reg.candidates);
+    if (duplicate && (duplicate.reviewStatus === "published" ||
+        String(duplicate.publishedAt || "") < String(c.publishedAt || ""))) {
+      c.reviewStatus = "repost";
+      c.repostOf = duplicate.id;
+      continue;
+    }
+    refreshSuggestion(c, events, seasons);
+    annotateRevision(c, reg.candidates, events, info);
   }
+  const proposed = [];
   let checked = 0;
   for (const c of reg.candidates || []) {
-    if (!c.imageUrl || c.decision === "rejected" || ["proposed", "approved", "published"].includes(c.reviewStatus) || c.ocrChecked) continue;
+    if (!c.imageUrl || c.decision === "rejected" || ["proposed", "approved", "published", "repost"].includes(c.reviewStatus) || c.ocrChecked) continue;
     try {
       if (++checked > MAX_PER_RUN) break; // the rest wait for the next run
-      const { buf, ext } = await download(c.imageUrl);
+      const { buf, ext, contentHash } = await download(c.imageUrl);
+      const small = c.history ? shrink(buf, ext) : { buf, ext };
+      c.contentHash = contentHash;
+      c.stagedHash = imageHash(small.buf);
+      const duplicate = matchingRepost(c, reg.candidates);
+      if (duplicate) { c.reviewStatus = "repost"; c.repostOf = duplicate.id; continue; }
       const tmp = join(tmpdir(), "g47ix-" + safeId(c.id) + "." + ext);
       await writeFile(tmp, buf);
       const text = ocr(tmp).replace(/\s+/g, " ").trim();
       c.ocrChecked = true; c.ocrText = text.slice(0, 1500);
-      const d = decide(c, text, events);
-      if (c.history && d.confident) { d.confident = false; d.reason = "An older post: check the match yourself. " + d.reason; } // history is always for the owner to review
-      c.eventMatch = d.match || d.guess || c.eventMatch || (!d.confident ? worldGuess({ ...c, ocrText: text }, worldEvents) : null) || null;
-      c.reviewNote = d.reason; c.signals = d.signals || []; c.matchScore = d.score || 0;
-      if (d.confident && c.source === "discord" && !c.creator) { d.confident = false; d.reason = "Creator not set. Set the DISCORD_CREATOR variable to credit the right person."; c.reviewNote = d.reason; }
-      // Every checked picture is kept next to the site so it can be reviewed in the app, even when the match is unsure.
-      const small = c.history ? shrink(buf, ext) : { buf, ext };
       const name = safeId(c.id) + "." + small.ext;
       await writeFile(join(IMG_DIR, name), small.buf);
       c.stagedPath = "/" + IMG_DIR.replace(/^public\//, "") + "/" + name;
-      if (isOverview(c)) { c.reviewStatus = "weekly"; continue; } // shown on the home page instead
-      if (!d.confident) { c.reviewStatus = d.match || d.guess || c.eventMatch ? "needs_review" : "unmatched"; continue; }
-      const added = addToEventInfo(info, d.event, { url: c.stagedPath, sourceUrl: c.url, observed: new Date().toISOString().slice(0, 10), alt: (d.event.t || "Event") + " infographic", creator: c.creator });
-      if (added) { c.reviewStatus = "proposed"; proposed.push(d.event.t + " ← " + (publicSourceUrl(c.url) || "private source")); }
+      if (isOverview(c)) { c.reviewStatus = "weekly"; continue; }
+      const decision = refreshSuggestion(c, events, seasons);
+      annotateRevision(c, reg.candidates, events, info);
+      // Preserve the existing reviewed PR path for well-supported new event
+      // posters. Revisions and seasons stay in the app for explicit approval.
+      if (decision?.confident && !c.history && !c.seasonGuess && !c.replacementFor && c.creator &&
+          addToEventInfo(info, decision.event, { url: c.stagedPath, sourceUrl: c.url,
+            observed: new Date().toISOString().slice(0, 10), alt: decision.event.t + " infographic", creator: c.creator })) {
+        c.reviewStatus = "proposed";
+        proposed.push(decision.event.t);
+      }
     } catch (err) { c.reviewNote = "Could not check image: " + err.message; }
   }
   await writeFile(REG, JSON.stringify(sanitizeRegistrySources(reg), null, 2) + "\n");
-  await writeFile(QUEUE, JSON.stringify(buildQueue(reg), null, 1) + "\n");
+  await writeFile(QUEUE, JSON.stringify(buildQueue(reg, events), null, 1) + "\n");
   await writeFile(WEEKLY, JSON.stringify(buildWeekly(reg), null, 1) + "\n");
   await writeFile(INFO, JSON.stringify(sanitizePublicInfographicSources(info), null, 2) + "\n");
-  console.log(proposed.length ? "Proposed:\n" + proposed.join("\n") : "Nothing confident enough to propose.");
+  console.log(proposed.length ? "Proposed for review: " + proposed.join(", ") : "Updated infographic review suggestions.");
 }
 if (import.meta.url === "file://" + process.argv[1]) main().catch(e => { console.error(e.message); process.exit(1); });

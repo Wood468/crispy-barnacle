@@ -122,6 +122,20 @@ if (evInfo && evInfo.events && typeof evInfo.events === "object") {
 }
 
 
+if (evInfo?.seasons != null) {
+  const ids = new Set((parsed.get("public/season.json")?.items || []).filter(item => item.label === "Season").map(item => item.id));
+  if (typeof evInfo.seasons !== "object" || Array.isArray(evInfo.seasons)) fail("public/event-info.json", "seasons must be an ID map");
+  else for (const [id, season] of Object.entries(evInfo.seasons)) {
+    const where = "public/event-info.json seasons[" + id + "]";
+    if (!ids.has(id) || !Array.isArray(season?.infographics)) { fail(where, "missing season catalogue ID or infographic array"); continue; }
+    const urls = new Set();
+    for (const image of season.infographics) {
+      if (!image?.url || !image.source || !image.alt || urls.has(image.url)) fail(where, "infographics need distinct URLs, attribution and labels");
+      else urls.add(image.url);
+    }
+  }
+}
+
 // Regional world-event provenance is rendered directly in the app; malformed source objects must never reach it.
 const worldEvents = parsed.get("public/world-events.json");
 if (worldEvents != null) {

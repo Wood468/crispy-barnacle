@@ -23,7 +23,10 @@
     var html = live.map(function (i) {
       var left = Math.max(0, Math.ceil((pd(i.e) - now) / 864e5)), tot = pd(i.e) - pd(i.s), pct = Math.min(100, Math.max(0, Math.round((now - pd(i.s)) / tot * 100)));
       var wk = i.label === 'GO Pass' ? 'Week ' + Math.min(Math.ceil((now - pd(i.s)) / 6048e5), Math.ceil(tot / 6048e5)) + ' of ' + Math.ceil(tot / 6048e5) : pct + '% through';
-      return '<button type="button" class="ssn-card" data-open="' + esc(i.id) + '" title="Open details to view the full poster"><span class="ssn-t"><small>' + esc(i.label) + '</small><b>' + esc(i.name) + '</b><em><strong class="ssn-d">' + left + '</strong> ' + (left === 1 ? 'day left' : 'days left') + ' · ' + wk + '</em><i class="ssn-bar"><u style="width:' + pct + '%"></u></i></span></button>';
+      var card = '<button type="button" class="ssn-card" data-open="' + esc(i.id) + '" title="Open details to view the full poster"><span class="ssn-t"><small>' + esc(i.label) + '</small><b>' + esc(i.name) + '</b><em><strong class="ssn-d">' + left + '</strong> ' + (left === 1 ? 'day left' : 'days left') + ' · ' + wk + '</em><i class="ssn-bar"><u style="width:' + pct + '%"></u></i></span></button>';
+      return i.label === 'Season' ? '<div class="ssn-with-infographic">' + card
+        + '<button type="button" class="t1-season-thumb" data-ig-season-thumb data-igcard="' + esc(i.id)
+        + '" aria-label="Open season infographics" hidden></button></div>' : card;
     }).join('');
     if (host.dataset.h !== html) { host.dataset.h = html; host.innerHTML = html; }
   }

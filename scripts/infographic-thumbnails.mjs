@@ -38,7 +38,7 @@ export function collectApprovedInfographics(eventInfo, data) {
   const urls = new Set();
   const add = value => { if (sourceRelativePath(value)) urls.add(value); };
   const records = value => Array.isArray(value) ? value : (value && typeof value === 'object' ? Object.values(value) : []);
-  for (const source of [eventInfo && eventInfo.events, data && data.events]) {
+  for (const source of [eventInfo && eventInfo.events, eventInfo && eventInfo.seasons, data && data.events]) {
     for (const record of records(source)) {
       if (!record || typeof record !== 'object') continue;
       for (const image of Array.isArray(record.infographics) ? record.infographics : []) {

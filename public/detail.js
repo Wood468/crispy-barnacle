@@ -822,6 +822,19 @@
   if (window.MutationObserver) new MutationObserver(function () { clearTimeout(fillTimer); fillTimer = setTimeout(fillBonus, 200); }).observe(document.body, { childList: true, subtree: true });
   fillBonus();
   function addInfographicShortcut(o, ev) {
+    if (ev && ev.season && ev.season.label === 'Season') {
+      var heading = o.querySelector('.ue-hero, .evd-hero');
+      if (!heading) return;
+      var gallery = document.createElement('section');
+      gallery.className = 'evd-season-gallery';
+      gallery.setAttribute('data-season-infographics', ev.id);
+      gallery.hidden = true;
+      heading.insertAdjacentElement('afterend', gallery);
+      function refresh() { if (window.GOINFOGRAPHIC) GOINFOGRAPHIC.refreshSeason(); }
+      if (window.GOINFOGRAPHIC) refresh();
+      else document.addEventListener('gofn-infographic-ready', refresh, { once: true });
+      return;
+    }
     var hero=o.querySelector('.ue-hero'); if(!hero||!ev||!ev.id)return;
     var button=document.createElement('button');
     button.type='button';button.className='evd-infographic-shortcut';
@@ -904,6 +917,8 @@
   /* Keep keyboard navigation inside the modal while it is open. */
   document.addEventListener('keydown', function (e) {
     var o = $('evd'); if (!o || o.hidden) return;
+    var infographic = document.getElementById('goinfo');
+    if (infographic && !infographic.hidden) return;
     if (e.key === 'Escape') { close(); return; }
     if (e.key !== 'Tab') return;
     var items = Array.prototype.slice.call(o.querySelectorAll('a[href],button:not([disabled]),input:not([disabled]),select:not([disabled]),textarea:not([disabled]),summary,[tabindex]:not([tabindex="-1"])')).filter(function (el) {

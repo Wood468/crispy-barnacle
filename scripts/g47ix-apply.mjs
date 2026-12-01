@@ -47,31 +47,47 @@ export function addToPokemonGuides(info, target, graphic) {
   return true;
 }
 
+function removeFromSeasons(info, url) {
+  for (const [id, season] of Object.entries(info.seasons || {})) {
+    season.infographics = season.infographics.filter(image => image.url !== url);
+    if (!season.infographics.length) delete info.seasons[id];
+  }
+}
+
+function addToSeason(info, target, candidate) {
+  info.seasons ||= {};
+  const season = info.seasons[target.seasonId] ||= { infographics: [] };
+  if (season.infographics.some(image => image.url === candidate.stagedPath)) return;
+  const source = candidate.creator || "G47IX", sourceUrl = publicSourceUrl(candidate.url);
+  season.infographics.push({ url: candidate.stagedPath, label: candidate.title || "Season infographic",
+    source, ...(sourceUrl ? { sourceUrl } : {}), alt: candidate.title || "Season infographic" });
+}
+
 // A decision is the wanted state: which events carry the picture. Later changes (add another event, unlink one, discard)
 // are applied to pictures that were already published too.
 // eventOf(id) may return the event (with s, e, src) so the entry is dated; without it entries are written undated, as before.
-export function applyDecisions(reg, info, decisions, today = new Date().toISOString().slice(0, 10), eventOf = () => null) {
+export function applyDecisions(reg, info, decisions, today = new Date().toISOString().slice(0, 10), eventOf = () => null, seasonOf = () => null) {
   const out = { published: [], rejected: [], skipped: [], changed: [] };
   for (const d of decisions || []) {
     const c = (reg.candidates || []).find(x => x.id === d.id);
     if (!c) { out.skipped.push(d.id); continue; }
     const was = c.publishedEvents || (c.publishedEvent ? [c.publishedEvent] : []);
     const wasLive = c.reviewStatus === "published";
-    const previousBoss = Array.isArray(c.publishedTargets) ? c.publishedTargets : [];
+    const previousTargets = Array.isArray(c.publishedTargets) ? c.publishedTargets : [];
     if (d.status === "rejected") {
       if (c.overview) { out.skipped.push(d.id); continue; } // a restored week/month picture is not re-discarded by an old Discard
-      if (wasLive && c.stagedPath) { removeFromEventInfo(info, c.stagedPath, was); removeFromPokemonGuides(info, c.stagedPath); }
+      if (wasLive && c.stagedPath) { removeFromEventInfo(info, c.stagedPath, was); removeFromPokemonGuides(info, c.stagedPath); removeFromSeasons(info, c.stagedPath); }
       if (c.decision === "rejected" && !wasLive) { out.skipped.push(d.id); continue; }
       c.decision = "rejected"; c.reviewStatus = "rejected"; c.publishedEvents = []; c.publishedTargets = []; out.rejected.push(c); continue;
     }
     if (d.status === "week" || d.status === "month") {
       if (c.overview === d.status && c.reviewStatus === "weekly") { out.skipped.push(d.id); continue; }
-      if (wasLive && c.stagedPath) { removeFromEventInfo(info, c.stagedPath, was); removeFromPokemonGuides(info, c.stagedPath); }
+      if (wasLive && c.stagedPath) { removeFromEventInfo(info, c.stagedPath, was); removeFromPokemonGuides(info, c.stagedPath); removeFromSeasons(info, c.stagedPath); }
       c.overview = d.status; c.reviewStatus = "weekly"; c.decision = ""; c.publishedEvents = []; c.publishedTargets = []; delete c.publishedEvent; out.changed.push(c); continue;
     }
     if (d.status === "unlinked") {
       if (!wasLive) { out.skipped.push(d.id); continue; }
-      if (c.stagedPath) { removeFromEventInfo(info, c.stagedPath, was); removeFromPokemonGuides(info, c.stagedPath); }
+      if (c.stagedPath) { removeFromEventInfo(info, c.stagedPath, was); removeFromPokemonGuides(info, c.stagedPath); removeFromSeasons(info, c.stagedPath); }
       c.reviewStatus = "needs_review"; c.decision = ""; c.publishedEvents = []; c.publishedTargets = []; delete c.publishedEvent; out.changed.push(c); continue;
     }
     if (d.status !== "approved" || !c.stagedPath) { out.skipped.push(d.id); continue; }
@@ -79,20 +95,25 @@ export function applyDecisions(reg, info, decisions, today = new Date().toISOStr
     try { targets = targetsFromInfographicDecision(d); }
     catch { out.skipped.push(d.id); continue; }
     if (!targets.length || targets.length > 8) { out.skipped.push(d.id); continue; }
-    const bossTargets = targets.filter(t => t.type === "raid-boss");
+    const exactTargets = targets.filter(t => t.type !== "event");
+    const seasonTargets = exactTargets.filter(t => t.type === "season");
+    const bossTargets = exactTargets.filter(t => t.type === "raid-boss");
+    if (seasonTargets.some(target => !seasonOf(target.seasonId))) { out.skipped.push(d.id); continue; }
+    if (seasonTargets.length && !c.creator) { out.skipped.push(d.id); continue; }
     if (c.decision === "rejected" && c.reviewStatus === "rejected") { out.skipped.push(d.id); continue; }
     const want = targets.filter(t => t.type === "event").map(t => t.eventId), titles = titlesOf(d);
     if (wasLive && want.length === was.length && want.every(x => was.includes(x)) &&
-        JSON.stringify(bossTargets) === JSON.stringify(previousBoss)) { out.skipped.push(d.id); continue; }
-    if (wasLive) { removeFromEventInfo(info, c.stagedPath, was.filter(x => !want.includes(x))); removeFromPokemonGuides(info, c.stagedPath); }
+        JSON.stringify(exactTargets) === JSON.stringify(previousTargets)) { out.skipped.push(d.id); continue; }
+    if (wasLive) { removeFromEventInfo(info, c.stagedPath, was.filter(x => !want.includes(x))); removeFromPokemonGuides(info, c.stagedPath); removeFromSeasons(info, c.stagedPath); }
     want.forEach((id, i) => {
       const t = titles[i] || id;
       addToEventInfo(info, { id, t, ...(eventOf(id) || {}) }, { url: c.stagedPath, sourceUrl: c.url, observed: today, alt: t + " infographic", creator: c.creator });
     });
     bossTargets.forEach(t => addToPokemonGuides(info, t, {url: c.stagedPath, sourceUrl: c.url,
       observed: today, alt: c.title || "Pokémon raid boss guide", creator: c.creator}));
+    seasonTargets.forEach(target => addToSeason(info, target, c));
     c.reviewStatus = "published"; c.decision = "approved"; c.publishedEvent = want[0] || "";
-    c.publishedEvents = want; c.publishedTargets = bossTargets;
+    c.publishedEvents = want; c.publishedTargets = exactTargets;
     (wasLive ? out.changed : out.published).push(c);
   }
   return out;
@@ -107,7 +128,9 @@ async function main() {
   const events = datedEvents({ data: await read("public/data.json"), details: await read("public/event-details.json"), world: await read("public/world-events.json") });
   const bare = id => String(id).replace(/^[a-z]+:/, "");
   const eventOf = id => { const hit = events.find(e => e.id === id) || events.find(e => bare(e.id) === bare(id)); return hit ? { s: hit.s, e: hit.e, src: hit.src } : null; };
-  const res = applyDecisions(reg, info, decisions, undefined, eventOf);
+  const seasons = (await read("public/season.json")).items || [];
+  const seasonOf = id => seasons.find(item => item.label === "Season" && item.id === id);
+  const res = applyDecisions(reg, info, decisions, undefined, eventOf, seasonOf);
   for (const c of res.rejected) if (c.stagedPath) await rm("public" + c.stagedPath, { force: true });
   await writeFile(REG, JSON.stringify(sanitizeRegistrySources(reg), null, 2) + "\n");
   await writeFile(INFO, JSON.stringify(sanitizePublicInfographicSources(info), null, 2) + "\n");

@@ -13,8 +13,8 @@ export function encodeInfographicTargets(value) {
   if (!targets.length || targets.length > MAX_TARGETS) throw new TypeError("1–8 exact infographic targets required");
   const eventId = targets.filter(t => t.type === "event").map(t => t.eventId).join(",");
   if (eventId && !EVENT_IDS.test(eventId)) throw new TypeError("Invalid infographic event IDs");
-  const includesBoss = targets.some(t => t.type === "raid-boss");
-  const stored = includesBoss ? PREFIX + JSON.stringify(targets) : eventId;
+  const typed = targets.some(t => t.type !== "event");
+  const stored = typed ? PREFIX + JSON.stringify(targets) : eventId;
   if (new TextEncoder().encode(stored).length > MAX_BYTES) throw new TypeError("Infographic targets too large");
   return { stored, eventId, targets };
 }

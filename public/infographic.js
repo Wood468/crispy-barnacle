@@ -6,7 +6,7 @@
   if (!X || !G) return;
   var esc = G.esc;
   function safe(u) { return typeof u === 'string' && !(window.GOLIB && window.GOLIB.isPrivateLink(u)) && (/^https:\/\//.test(u) || /^\/img\/ext\/[\w.-]+$/.test(u) || /^\/infographics\/[\w.\/-]+$/.test(u)) ? u : ''; }
-  var INFO = null;
+  var INFO = null, SEASON_INFO = {};
   var opener = null;
   /* Pictures you approved that the 2-hourly publish has not attached yet. Their image is already on the site and the decision is in
      the database, so they show on the event straight away; once published they come from event-info.json and drop out of this list. */
@@ -20,10 +20,15 @@
     ]).then(function (a) {
       var items = (a[0] && a[0].items) || [], dec = (a[1] && a[1].decisions) || [];
       PENDING = [];
-      dec.filter(function (d) { return d.status === 'approved' && d.eventId; }).forEach(function (d) {
+      dec.filter(function (d) { return d.status === 'approved'; }).forEach(function (d) {
         var it = items.filter(function (i) { return i.id === d.id; })[0];
         if (!it || !safe(it.image)) return;
-        var ids = String(d.eventId).split(','), ts = String(d.eventTitle || '').split(' | ');
+        var ids = String(d.eventId || '').split(',').filter(Boolean), ts = String(d.eventTitle || '').split(' | ');
+        (d.targets || []).filter(function (target) { return target.type === 'season'; }).forEach(function (target) {
+          if (!it.creator) return;
+          PENDING.push({ seasonId: target.seasonId, img: { label: it.title || 'Season infographic',
+            url: it.image, source: it.creator, sourceUrl: GOLIB.publicLink(it.post), alt: it.title || 'Season infographic' } });
+        });
         ids.forEach(function (id, n) {
           var title = ts[n] || id;
           PENDING.push({ eventId: id, eventTitle: title, img: { label: 'Infographic · ' + (it.creator || 'G47IX'), url: it.image, source: it.creator || 'G47IX', sourceUrl: window.GOLIB.publicLink(it.post), alt: title + ' infographic' } });
@@ -33,7 +38,7 @@
   }
   function pendingFor(ev) {
     var bares = [ev.id].concat(ev.aliasIds || []).map(function (i) { return String(i || '').replace(/^[a-z]+:/, ''); });
-    return PENDING.filter(function (p) { return bares.indexOf(String(p.eventId).replace(/^[a-z]+:/, '')) > -1; }).map(function (p) { return p.img; });
+    return PENDING.filter(function (p) { return p.eventId && bares.indexOf(String(p.eventId).replace(/^[a-z]+:/, '')) > -1; }).map(function (p) { return p.img; });
   }
   /* fresh: ignore what this page already loaded and ask the network again (the "Check infographic" button, and coming back to the app). */
   function loadInfo(fresh) {
@@ -42,13 +47,20 @@
       /* A failed fetch (offline, server error, bad JSON) must not wipe what the page already has: null means "keep the old INFO". */
       window.GOLIB.jsonOrNull('/event-info.json', { fresh: !!fresh, init: { cache: fresh ? 'reload' : 'no-cache' } }),
       loadPending(fresh)
-    ]).then(function (a) { var ev = a[0] && a[0].events; if (ev && typeof ev === 'object') INFO = ev; return INFO || {}; });
+    ]).then(function (a) { var ev = a[0] && a[0].events; if (ev && typeof ev === 'object') { INFO = ev; SEASON_INFO = a[0].seasons || {}; } return INFO || {}; });
   }
   /* Every event the page knows, so the title fallback can tell "this is the next instance" from "this is the same event". */
   function otherEvents() {
     return [].concat(X.events() || [], X.regionalEvents ? X.regionalEvents() : [], X.worldEvents ? X.worldEvents() : []);
   }
   function eventInfo(ev, all) {
+    if (ev.season && ev.season.label === 'Season') {
+      var entry = Object.prototype.hasOwnProperty.call(SEASON_INFO, ev.id) ? SEASON_INFO[ev.id] : {};
+      var seasonImages = (entry.infographics || []).concat(PENDING.filter(function (p) { return p.seasonId === ev.id; }).map(function (p) { return p.img; }));
+      return { infographics: seasonImages.filter(function (image, i) {
+        return image && safe(image.url) && seasonImages.findIndex(function (other) { return other && image.url === other.url; }) === i;
+      }) };
+    }
     var bare = String(ev.id || '').replace(/^[a-z]+:/, '');
     var hit = (window.GODEDUPE && GODEDUPE.findEventInfo ? GODEDUPE.findEventInfo(ev, all, otherEvents()) : (all[ev.id] || all[bare])) || {};
     var extra = pendingFor(ev);
@@ -56,7 +68,7 @@
     var have = (hit.infographics || []).map(function (i) { return i.url; });
     return Object.assign({}, hit, { infographics: (hit.infographics || []).concat(extra.filter(function (i) { return have.indexOf(i.url) < 0; })) });
   }
-  function evById(id) { return X.events().filter(function (e) { return e.id === id; })[0] || (X.raidSlots ? X.raidSlots().filter(function (e) { return e.id === id; })[0] : null) || (X.worldEvents ? X.worldEvents().filter(function (e) { return e.id === id; })[0] : null) || (X.regionalEvents ? X.regionalEvents().filter(function (e) { return e.id === id; })[0] : null); }
+  function evById(id) { return X.events().find(function (e) { return e.id === id; }) || (window.GOSEASON ? GOSEASON.events().find(function (e) { return e.id === id; }) : null) || (X.raidSlots ? X.raidSlots().filter(function (e) { return e.id === id; })[0] : null) || (X.worldEvents ? X.worldEvents().filter(function (e) { return e.id === id; })[0] : null) || (X.regionalEvents ? X.regionalEvents().filter(function (e) { return e.id === id; })[0] : null); }
   /* A direct Event Details shortcut is shown only for published or
      owner-approved poster URLs. Unknown and pending queue entries stay hidden. */
   function available(id) {
@@ -152,15 +164,68 @@
       }
     } else {
       if (thumbObserver) thumbObserver.unobserve(button);
+      if (button.hasAttribute('data-ig-season-thumb')) { button.hidden = true; return; }
       button.classList.remove('info-available', 'igthumb', 'igthumb-pending'); button.classList.add('igcheck');
       button.removeAttribute('data-infographic'); button.setAttribute('data-igcheck', id);
       button.setAttribute('aria-label', 'Check for an infographic for ' + name); button.title = 'Look again for an infographic';
       if (button.getAttribute('data-igmsg') !== '1') button.textContent = 'Check infographic';
     }
   }
+  function seasonGalleries(all) {
+    document.querySelectorAll('[data-season-infographics]').forEach(function (slot) {
+      var ev = evById(slot.getAttribute('data-season-infographics'));
+      if (!ev || !ev.season || ev.season.label !== 'Season') return;
+      var images = eventInfo(ev, all).infographics;
+      slot.hidden = !images.length;
+      var signature = JSON.stringify([ev.id, ev.name, images]);
+      if (slot._seasonPosters === signature) return;
+      slot._seasonPosters = signature;
+      slot.textContent = '';
+      if (!images.length) return;
+      var heading = document.createElement('h3');
+      heading.className = 'sec2';
+      heading.textContent = 'Season infographics';
+      var gallery = document.createElement('div');
+      gallery.className = 'evd-season-posters';
+      images.forEach(function (image) {
+        var button = document.createElement('button');
+        button.type = 'button';
+        button.className = 'pill all';
+        button.setAttribute('data-infographic', ev.id);
+        button.setAttribute('data-season-poster', image.url);
+        var thumbnail = document.createElement('img');
+        thumbnail.alt = '';
+        thumbnail.width = 44;
+        thumbnail.height = 44;
+        thumbnail.loading = 'lazy';
+        thumbnail.decoding = 'async';
+        var preview = cardThumbUrl(image.url);
+        thumbnail.addEventListener('error', function () {
+          if (preview === image.url) thumbnail.remove();
+          else {
+            preview = image.url;
+            thumbnail.src = preview;
+          }
+        });
+        thumbnail.src = preview;
+        var label = document.createElement('span');
+        label.textContent = image.alt || image.label || ev.name + ' infographic';
+        if (image.source) {
+          var source = document.createElement('small');
+          source.textContent = image.source;
+          label.appendChild(source);
+        }
+        button.append(thumbnail, label);
+        gallery.appendChild(button);
+      });
+      slot.append(heading, gallery);
+    });
+  }
   function syncButtons(all) {
+    seasonGalleries(all);
     var buttons = document.querySelectorAll('[data-infographic], [data-igcard]');
     Array.prototype.forEach.call(buttons, function (button) {
+      if (button.hasAttribute('data-season-poster')) return;
       var id = button.getAttribute('data-igcard') || button.getAttribute('data-infographic');
       var ev = evById(id);
       var extra = ev ? eventInfo(ev, all) : {};
@@ -169,6 +234,7 @@
       /* Every event opens something real. A published poster (green) when one is on file; otherwise the event's own
          picture from its Leek Duck / pokemongo.com page, with the bonuses and highlights below it. */
       var poster = !!(images.length || direct);
+      if (button.hasAttribute('data-ig-season-thumb') && !poster) { button.hidden = true; return; }
       if (button.hasAttribute('data-igcard')) { cardButton(button, ev, id, poster ? (images[0] ? images[0].url : direct) : ''); return; }
       if (ev && ev.world) { button.hidden = !poster; if (poster) { button.textContent = '▧'; button.classList.add('info-available'); } return; }
       button.hidden = false;
@@ -228,6 +294,7 @@
   }
   /* The owner just saved a review decision: look at the decision list again (not the shared copy) so the event sheet matches. */
   document.addEventListener('gofn-review-updated', function (e) { if (e.detail && e.detail.decided) loadPending(true).then(function () { if (INFO) syncButtons(INFO); }); });
+  document.addEventListener('gofn-season-ready', function () { if (INFO) syncButtons(INFO); });
   document.addEventListener('visibilitychange', function () { if (!document.hidden && INFO) loadInfo(true).then(function (all) { syncButtons(all); }); });
   function watchButtons() {
     loadInfo().then(function (all) {
@@ -238,7 +305,7 @@
              Only rescan when an event card or infographic button is newly inserted. */
           var addedCard = mutations.some(function (mutation) {
             return Array.prototype.some.call(mutation.addedNodes, function (node) {
-              return node.nodeType === 1 && (node.matches('[data-infographic], [data-igcard], .pc') || (node.querySelector && node.querySelector('[data-infographic], [data-igcard], .pc')));
+              return node.nodeType === 1 && (node.matches('[data-infographic], [data-igcard], [data-season-infographics], .pc') || (node.querySelector && node.querySelector('[data-infographic], [data-igcard], [data-season-infographics], .pc')));
             });
           });
           if (addedCard) syncButtons(INFO || all);
@@ -256,19 +323,23 @@
     var o = document.getElementById('goinfo');
     if (!o || o.hidden) return;
     o.hidden = true;
-    document.body.style.overflow = '';
+    var detail = document.getElementById('evd');
+    document.body.style.overflow = detail && !detail.hidden ? 'hidden' : '';
     var returnTo = opener;
     opener = null;
     if (returnTo && returnTo.isConnected && returnTo.focus) returnTo.focus();
     if (silent !== true && window.GONAV) window.GONAV.popped();
   }
-  function open(id, from) {
+  function open(id, from, chosen) {
     var ev = evById(id);
     if (!ev) return;
     opener = from || document.activeElement;
-    loadInfo().then(function (allInfo) { return loadPending().then(function () { render(ev, eventInfo(ev, allInfo)); }); });
+    loadInfo().then(function (allInfo) { return loadPending().then(function () { render(ev, eventInfo(ev, allInfo), chosen); }); });
   }
-  function render(ev, extra) {
+  function render(ev, extra, chosen) {
+    var season = ev.season && ev.season.label === 'Season';
+    var images = (extra.infographics || []).filter(function (x) { return x && safe(x.url); });
+    if (season && !images.length) return;
     var k = X.kindOf(ev), host = document.getElementById('goinfo'), wasOpen = !!host && !host.hidden;
     if (!host) {
       host = document.createElement('div'); host.id = 'goinfo'; host.className = 'goinfo';
@@ -278,12 +349,12 @@
     var mons = (ev.featured || []).filter(function (f, i, a) {
       return f && f.name && a.findIndex(function (x) { return x && x.name === f.name; }) === i;
     }).slice(0, 8);
-    var images = (extra.infographics || []).filter(function (x) { return x && safe(x.url); });
+    if (chosen) images.sort(function (a, b) { return Number(b.url === chosen) - Number(a.url === chosen); });
     var direct = safe(ev.infographicUrl || ev.infographic);
     if (!images.length && direct) images.push({ label: ev.name + ' infographic', url: direct, source: ev.source || 'Event source', sourceUrl: ev.link || '', alt: ev.name + ' infographic' });
     var link = safe(ev.link);
     var html = '<div class="goinfo-panel" style="--k:' + esc(k[1]) + ';--kf:' + esc(k[2]) + '">'
-      + '<div class="goinfo-top"><b>GO Field Notes · Event infographic</b><button type="button" class="goinfo-close" data-infoclose aria-label="Close infographic">×</button></div>';
+      + '<div class="goinfo-top"><b>' + (season ? 'Season infographics' : 'GO Field Notes · Event infographic') + '</b><button type="button" class="goinfo-close" data-infoclose aria-label="Close infographic">×</button></div>';
     if (images.length) html += images.map(function (im) { var sourceUrl = safe(im.sourceUrl); return '<section class="goinfo-poster"><div class="goinfo-poster-top">' + esc(im.label || 'Event infographic') + (im.source ? ' · ' + esc(im.source) : '') + '</div><img src="' + esc(im.url) + '" alt="' + esc(im.alt || (ev.name + ' event infographic')) + '" style="display:block;width:100%;height:auto;max-height:78vh;object-fit:contain" loading="lazy" decoding="async">' + (sourceUrl ? '<a class="goinfo-source" href="' + esc(sourceUrl) + '" target="_blank" rel="noopener noreferrer">View creator/source</a>' : '') + '</section>'; }).join('');
     html += '<div class="goinfo-art"><span class="goinfo-kind">' + esc(k[0]) + '</span><h2>' + esc(ev.name) + '</h2><p class="goinfo-date">' + esc(X.whenText(ev)) + '</p><p>' + esc(X.countdown(ev)) + '</p>';
     if (mons.length) html += '<div class="goinfo-pokemon">' + mons.map(function (f) {
@@ -296,6 +367,7 @@
     html += '<section class="goinfo-section"><h3>More community graphics</h3><p class="goinfo-source"><a href="https://x.com/g47ix" target="_blank" rel="noopener noreferrer">G47IX on X</a> · <a href="https://www.instagram.com/g47ix" target="_blank" rel="noopener noreferrer">Instagram</a> · <a href="https://www.pokebattler.com/raids/guides" target="_blank" rel="noopener noreferrer">Pokebattler raid guides</a></p></section>';
     html += '<section class="goinfo-section"><h3>Remember</h3><p>Check the event details and source for changes, ticket requirements and exact bonuses.</p>'
       + '<p class="goinfo-source">' + esc(ev.source || 'GO Field Notes schedule') + (link ? ' · <a href="' + esc(link) + '" target="_blank" rel="noopener noreferrer">Open source</a>' : '') + '</p></section></div></div>';
+    host.setAttribute('aria-label', season ? 'Season infographics' : 'Event infographic');
     host.innerHTML = html; host.hidden = false; document.body.style.overflow = 'hidden';
     if (!wasOpen && window.GONAV) window.GONAV.push();
     var boss = ev.kind === 'raid' ? (ev.featured || []).filter(function (f) { return f && f.name && f.role !== 'shiny_form'; })[0] : null;
@@ -328,7 +400,7 @@
     var c = e.target.closest && e.target.closest('[data-igcheck]');
     if (c) { e.preventDefault(); e.stopPropagation(); recheck(c); return; }
     var b = e.target.closest && e.target.closest('[data-infographic]');
-    if (b) { e.preventDefault(); e.stopPropagation(); open(b.getAttribute('data-infographic'), b); return; }
+    if (b) { e.preventDefault(); e.stopPropagation(); open(b.getAttribute('data-infographic'), b, b.getAttribute('data-season-poster')); return; }
     if (e.target.closest && e.target.closest('[data-infoclose]')) { close(); return; }
     var host = document.getElementById('goinfo');
     if (host && e.target === host) close();
@@ -351,7 +423,7 @@
   }, true);
   if (document.body) liveRegion(); else document.addEventListener('DOMContentLoaded', liveRegion);
   watchButtons();
-  window.GOINFOGRAPHIC = { open: open, close: close, available: available };
+  window.GOINFOGRAPHIC = { open: open, close: close, available: available, refreshSeason: function () { return loadInfo().then(seasonGalleries); } };
   // Dynamically loaded scripts may finish after Event Details has opened.
   if (window.Event && typeof document.dispatchEvent === 'function') document.dispatchEvent(new window.Event('gofn-infographic-ready'));
 })();

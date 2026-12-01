@@ -7,11 +7,13 @@
  * it does not publish or approve images.
  */
 const ID=/^[a-z0-9][a-z0-9._:-]{0,159}$/i;
+const SEASON_ID=/^season:[a-z0-9][a-z0-9-]{0,79}$/;
 const POKEMON_ID=/^[a-z0-9][a-z0-9._-]{0,79}$/i;
 const MODES=new Set(['normal','shadow','dynamax','gigantamax','mega','primal']);
 const plain=value=>value&&typeof value==='object'&&!Array.isArray(value);
 const key=target=>target.type==='event'?
   'event:'+target.eventId:
+  target.type==='season'?target.seasonId:
   'raid-boss:'+target.pokemonId+':'+target.formId+':'+target.battleMode;
 function normalizeOne(target){
   if(!plain(target))throw new TypeError('Infographic attachment must be an object');
@@ -19,6 +21,12 @@ function normalizeOne(target){
     if(!ID.test(target.eventId||'')||Object.keys(target).some(k=>!['type','eventId'].includes(k)))
       throw new TypeError('Exact canonical event ID required');
     return {type:'event',eventId:target.eventId};
+  }
+  if(target.type==='season'){
+    if(typeof target.seasonId!=='string'||!SEASON_ID.test(target.seasonId)||
+       Object.keys(target).some(k=>!['type','seasonId'].includes(k)))
+      throw new TypeError('Exact season catalogue ID required');
+    return {type:'season',seasonId:target.seasonId};
   }
   if(target.type==='raid-boss'){
     const formId=target.formId??null;
