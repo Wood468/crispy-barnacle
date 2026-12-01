@@ -6696,9 +6696,9 @@
      "end": "2026-12-19T23:59"
     },
     "imageReviewed": true,
-    "contentHash": "1018ae62a48bdd10a1a855c0072e2385c2931f5a4356f2b0f60d13fa8df25a93",
-    "revision": 2,
-    "amended": true,
+    "contentHash": "f1d95bf866798da02d633bccf60b936d90158b7457b3f7feb96c152699b96b59",
+    "revision": 1,
+    "amended": false,
     "native": false,
     "collection": "events"
    },
@@ -6880,114 +6880,9 @@
      "name": "Official Pokémon GO announcement"
     }
    ],
-   "pokemon": [
-    {
-     "key": "150:base:none",
-     "speciesId": "150",
-     "formId": null,
-     "costumeId": null,
-     "shiny": "unknown",
-     "assetKey": null,
-     "name": "Mewtwo",
-     "label": null,
-     "debut": null,
-     "boostedShiny": null,
-     "collectionName": "Mewtwo"
-    },
-    {
-     "key": "3:base:none",
-     "speciesId": "3",
-     "formId": null,
-     "costumeId": null,
-     "shiny": "unknown",
-     "assetKey": null,
-     "name": "Venusaur",
-     "label": null,
-     "debut": null,
-     "boostedShiny": null,
-     "collectionName": "Venusaur"
-    },
-    {
-     "key": "6:base:none",
-     "speciesId": "6",
-     "formId": null,
-     "costumeId": null,
-     "shiny": "unknown",
-     "assetKey": null,
-     "name": "Charizard",
-     "label": null,
-     "debut": null,
-     "boostedShiny": null,
-     "collectionName": "Charizard"
-    },
-    {
-     "key": "9:base:none",
-     "speciesId": "9",
-     "formId": null,
-     "costumeId": null,
-     "shiny": "unknown",
-     "assetKey": null,
-     "name": "Blastoise",
-     "label": null,
-     "debut": null,
-     "boostedShiny": null,
-     "collectionName": "Blastoise"
-    }
-   ],
-   "encounters": [
-    {
-     "identityKey": "150:base:none",
-     "method": "other",
-     "activityId": "main",
-     "access": "unknown"
-    },
-    {
-     "identityKey": "3:base:none",
-     "method": "other",
-     "activityId": "main",
-     "access": "unknown"
-    },
-    {
-     "identityKey": "6:base:none",
-     "method": "other",
-     "activityId": "main",
-     "access": "unknown"
-    },
-    {
-     "identityKey": "9:base:none",
-     "method": "other",
-     "activityId": "main",
-     "access": "unknown"
-    }
-   ],
-   "groups": {
-    "other": [
-     {
-      "identityKey": "150:base:none",
-      "method": "other",
-      "activityId": "main",
-      "access": "unknown"
-     },
-     {
-      "identityKey": "3:base:none",
-      "method": "other",
-      "activityId": "main",
-      "access": "unknown"
-     },
-     {
-      "identityKey": "6:base:none",
-      "method": "other",
-      "activityId": "main",
-      "access": "unknown"
-     },
-     {
-      "identityKey": "9:base:none",
-      "method": "other",
-      "activityId": "main",
-      "access": "unknown"
-     }
-    ]
-   }
+   "pokemon": [],
+   "encounters": [],
+   "groups": {}
   },
   {
    "schemaVersion": 1,
@@ -14264,7 +14159,7 @@
     },
     "imageReviewed": true,
     "contentHash": "9c1e84fa3e57a9dc254240da56abb3e0fe3ea75b86697d72cfd7a5408efad52a",
-    "revision": 247,
+    "revision": 246,
     "amended": true,
     "native": false,
     "collection": "events"
@@ -15768,8 +15663,8 @@
     },
     "imageReviewed": true,
     "contentHash": "fca56d23fa0d13ce0f733b164e3a3269aa278711d6f406ecac8bd12886a665d2",
-    "revision": 2,
-    "amended": true,
+    "revision": 1,
+    "amended": false,
     "native": false,
     "collection": "events"
    },
@@ -47424,7 +47319,7 @@
     },
     "imageReviewed": true,
     "contentHash": "5ef2469d0bea8fc2039b70990141252fa3192ca3c7909b2b4a02b856cb222a87",
-    "revision": 262,
+    "revision": 261,
     "amended": true,
     "native": false,
     "collection": "source-details"
@@ -62896,82 +62791,6 @@
   },
   {
    "schemaVersion": 1,
-   "eventId": "rh:2026-12-09",
-   "aliases": [],
-   "family": "raid-hour",
-   "title": "Unannounced Raid Hour",
-   "dateText": "",
-   "completeness": "partial",
-   "lifecycle": "announced",
-   "attendance": "",
-   "location": null,
-   "image": null,
-   "notes": [],
-   "internalValidation": {
-    "warnings": [],
-    "lifecycleDeclared": false,
-    "highlights": [],
-    "conflicts": [],
-    "fields": {},
-    "info": [],
-    "detailRefs": [],
-    "legacyDates": {
-     "start": "2026-12-09T18:00",
-     "end": "2026-12-09T19:00"
-    },
-    "contentHash": "6824db8fd6c043047e88cda268d1dac0f3b1f8514863da4d91fdf8d90c39b74e",
-    "revision": 1,
-    "amended": false,
-    "native": false,
-    "collection": "raidHour"
-   },
-   "schedule": {
-    "start": "2026-12-09T18:00",
-    "end": "2026-12-09T19:00",
-    "timeBasis": "player-local"
-   },
-   "activities": [],
-   "bonuses": [],
-   "research": [],
-   "passes": [],
-   "tickets": [],
-   "sources": [],
-   "pokemon": [
-    {
-     "key": "unannounced:base:none",
-     "speciesId": "unannounced",
-     "formId": null,
-     "costumeId": null,
-     "shiny": "unknown",
-     "assetKey": null,
-     "name": "Unannounced",
-     "label": null,
-     "debut": null,
-     "boostedShiny": null,
-     "collectionName": "Unannounced"
-    }
-   ],
-   "encounters": [
-    {
-     "identityKey": "unannounced:base:none",
-     "method": "raid",
-     "activityId": "main",
-     "access": "unknown"
-    }
-   ],
-   "groups": {
-    "raid": [
-     {
-      "identityKey": "unannounced:base:none",
-      "method": "raid",
-      "activityId": "main",
-      "access": "unknown"
-     }
-    ]
-   }
-  },
-  {
-   "schemaVersion": 1,
    "eventId": "rh:2026-12-16",
    "aliases": [],
    "family": "raid-hour",
@@ -63127,7 +62946,7 @@
    "eventId": "rh:2026-12-30",
    "aliases": [],
    "family": "raid-hour",
-   "title": "Tornadus, Thundurus and Landorus (Therian Formes) Raid Hour",
+   "title": "Tornadus (Therian) and Thundurus (Therian) and Landorus (Therian) Raid Hour",
    "dateText": "",
    "completeness": "partial",
    "lifecycle": "announced",
@@ -63147,7 +62966,7 @@
      "start": "2026-12-30T18:00",
      "end": "2026-12-30T19:00"
     },
-    "contentHash": "1c9c26223fb553abdafb482cc8285f232a1520f2e69163fa7170d9d96272a9a4",
+    "contentHash": "85e5ad997a3b2e66fa4b0256710ab23fa9460bfd647fa3dc8161ec27b07de8fb",
     "revision": 1,
     "amended": false,
     "native": false,
@@ -63166,60 +62985,60 @@
    "sources": [],
    "pokemon": [
     {
-     "key": "641:base:none",
+     "key": "641:therian:none",
      "speciesId": "641",
-     "formId": null,
+     "formId": "therian",
      "costumeId": null,
      "shiny": "unknown",
      "assetKey": null,
-     "name": "Tornadus",
+     "name": "Tornadus (Therian)",
      "label": null,
      "debut": null,
      "boostedShiny": null,
-     "collectionName": "Tornadus"
+     "collectionName": "Tornadus (Therian)"
     },
     {
-     "key": "642:base:none",
+     "key": "642:therian:none",
      "speciesId": "642",
-     "formId": null,
+     "formId": "therian",
      "costumeId": null,
      "shiny": "unknown",
      "assetKey": null,
-     "name": "Thundurus",
+     "name": "Thundurus (Therian)",
      "label": null,
      "debut": null,
      "boostedShiny": null,
-     "collectionName": "Thundurus"
+     "collectionName": "Thundurus (Therian)"
     },
     {
-     "key": "645:therians:none",
+     "key": "645:therian:none",
      "speciesId": "645",
-     "formId": "therians",
+     "formId": "therian",
      "costumeId": null,
      "shiny": "unknown",
      "assetKey": null,
-     "name": "Landorus (Therian Formes)",
+     "name": "Landorus (Therian)",
      "label": null,
      "debut": null,
      "boostedShiny": null,
-     "collectionName": "Landorus (Therian Formes)"
+     "collectionName": "Landorus (Therian)"
     }
    ],
    "encounters": [
     {
-     "identityKey": "641:base:none",
+     "identityKey": "641:therian:none",
      "method": "raid",
      "activityId": "main",
      "access": "unknown"
     },
     {
-     "identityKey": "642:base:none",
+     "identityKey": "642:therian:none",
      "method": "raid",
      "activityId": "main",
      "access": "unknown"
     },
     {
-     "identityKey": "645:therians:none",
+     "identityKey": "645:therian:none",
      "method": "raid",
      "activityId": "main",
      "access": "unknown"
@@ -63228,19 +63047,19 @@
    "groups": {
     "raid": [
      {
-      "identityKey": "641:base:none",
+      "identityKey": "641:therian:none",
       "method": "raid",
       "activityId": "main",
       "access": "unknown"
      },
      {
-      "identityKey": "642:base:none",
+      "identityKey": "642:therian:none",
       "method": "raid",
       "activityId": "main",
       "access": "unknown"
      },
      {
-      "identityKey": "645:therians:none",
+      "identityKey": "645:therian:none",
       "method": "raid",
       "activityId": "main",
       "access": "unknown"
@@ -69105,7 +68924,7 @@
      "end": "2027-01-05T22:00"
     },
     "imageReviewed": true,
-    "contentHash": "f37ed8991fc6c17b4494cb00c536eb97d51b74ae4a1884d0e480147f2199c4c9",
+    "contentHash": "2d70952743943f2bd639b8f232c2e6a65ee142ccd5bb54ebe4788d8d3a763623",
     "revision": 1,
     "amended": false,
     "native": false,
@@ -69135,19 +68954,6 @@
    ],
    "pokemon": [
     {
-     "key": "641:base:none",
-     "speciesId": "641",
-     "formId": null,
-     "costumeId": null,
-     "shiny": "unknown",
-     "assetKey": null,
-     "name": "Tornadus",
-     "label": null,
-     "debut": null,
-     "boostedShiny": null,
-     "collectionName": "Tornadus"
-    },
-    {
      "key": "641:therian:none",
      "speciesId": "641",
      "formId": "therian",
@@ -69159,19 +68965,6 @@
      "debut": null,
      "boostedShiny": null,
      "collectionName": "Tornadus (Therian)"
-    },
-    {
-     "key": "642:base:none",
-     "speciesId": "642",
-     "formId": null,
-     "costumeId": null,
-     "shiny": "unknown",
-     "assetKey": null,
-     "name": "Thundurus",
-     "label": null,
-     "debut": null,
-     "boostedShiny": null,
-     "collectionName": "Thundurus"
     },
     {
      "key": "642:therian:none",
@@ -69200,19 +68993,6 @@
      "collectionName": "Landorus (Therian)"
     },
     {
-     "key": "645:therians:none",
-     "speciesId": "645",
-     "formId": "therians",
-     "costumeId": null,
-     "shiny": "unknown",
-     "assetKey": null,
-     "name": "Landorus (Therian Formes)",
-     "label": null,
-     "debut": null,
-     "boostedShiny": null,
-     "collectionName": "Landorus (Therian Formes)"
-    },
-    {
      "key": "870:mega:none",
      "speciesId": "870",
      "formId": "mega",
@@ -69228,19 +69008,7 @@
    ],
    "encounters": [
     {
-     "identityKey": "641:base:none",
-     "method": "raid",
-     "activityId": "main",
-     "access": "unknown"
-    },
-    {
      "identityKey": "641:therian:none",
-     "method": "raid",
-     "activityId": "main",
-     "access": "unknown"
-    },
-    {
-     "identityKey": "642:base:none",
      "method": "raid",
      "activityId": "main",
      "access": "unknown"
@@ -69258,12 +69026,6 @@
      "access": "unknown"
     },
     {
-     "identityKey": "645:therians:none",
-     "method": "raid",
-     "activityId": "main",
-     "access": "unknown"
-    },
-    {
      "identityKey": "870:mega:none",
      "method": "raid",
      "activityId": "main",
@@ -69273,19 +69035,7 @@
    "groups": {
     "raid": [
      {
-      "identityKey": "641:base:none",
-      "method": "raid",
-      "activityId": "main",
-      "access": "unknown"
-     },
-     {
       "identityKey": "641:therian:none",
-      "method": "raid",
-      "activityId": "main",
-      "access": "unknown"
-     },
-     {
-      "identityKey": "642:base:none",
       "method": "raid",
       "activityId": "main",
       "access": "unknown"
@@ -69298,12 +69048,6 @@
      },
      {
       "identityKey": "645:therian:none",
-      "method": "raid",
-      "activityId": "main",
-      "access": "unknown"
-     },
-     {
-      "identityKey": "645:therians:none",
       "method": "raid",
       "activityId": "main",
       "access": "unknown"
@@ -117406,7 +117150,7 @@
   },
   {
    "collection": "raidHour",
-   "records": 13
+   "records": 12
   },
   {
    "collection": "rotation",

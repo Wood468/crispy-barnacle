@@ -1035,10 +1035,6 @@
       "n": "Regidrago"
     },
     {
-      "d": "2026-12-09",
-      "n": "Unannounced"
-    },
-    {
       "d": "2026-12-16",
       "n": "Ho-Oh"
     },
@@ -1048,7 +1044,7 @@
     },
     {
       "d": "2026-12-30",
-      "n": "Tornadus, Thundurus and Landorus (Therian Formes)"
+      "n": "Tornadus (Therian) and Thundurus (Therian) and Landorus (Therian)"
     }
   ],
   "week": [
@@ -1302,7 +1298,7 @@
     {
       "s": "2026-12-09T06:00",
       "e": "2026-12-15T22:00",
-      "five": "Latias, Latios, Heatran, Cobalion, Terrakion, Virizion, Regieleki and Regidrago",
+      "five": "Latias and Latios and Heatran and Cobalion and Terrakion and Virizion and Regieleki and Regidrago",
       "mega": "Mega Gengar",
       "shadow": "Shadow Dialga",
       "rh": "Wed Dec 9 (featured boss not announced yet)",
@@ -1335,7 +1331,7 @@
     {
       "s": "2026-12-30T06:00",
       "e": "2027-01-05T22:00",
-      "five": "Tornadus, Thundurus and Landorus (Therian Formes)",
+      "five": "Tornadus (Therian) and Thundurus (Therian) and Landorus (Therian)",
       "mega": "Mega Falinks",
       "shadow": "Shadow Dialga, to Jan 5",
       "rh": "Tornadus, Thundurus and Landorus (Therian Formes), Wed Dec 30",
