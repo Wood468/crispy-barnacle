@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T22:36:10.911Z",
+ "updated": "2026-12-01T16:05:21.034Z",
  "status": [
   {
    "id": "hub",
@@ -27,7 +27,7 @@
    "items": 0
   }
  ],
- "gaps": 3,
+ "gaps": 0,
  "items": [
   {
    "source": "hub",
@@ -40,10 +40,7 @@
     "Pyukumuku",
     "Slowbro"
    ],
-   "notInOurData": [
-    "Pyukumuku",
-    "Slowbro"
-   ]
+   "notInOurData": []
   },
   {
    "source": "hub",
@@ -56,24 +53,7 @@
     "Pyukumuku",
     "Inteleon"
    ],
-   "notInOurData": [
-    "Pyukumuku",
-    "Inteleon"
-   ]
-  },
-  {
-   "source": "hub",
-   "trust": "community",
-   "title": "Gigantamax Inteleon Max Battle Day: Shiny Debut &#038; Bonuses",
-   "link": "https://pokemongohub.net/post/event/gigantamax-inteleon-max-battle-day-december-2026/",
-   "date": "2026-11-25T23:54:42.000Z",
-   "summary": "Gigantamax Inteleon returns to Pokémon GO for a Max Battle Day on Saturday, December 5, 2026, from 2:00 p.m. to 5:00 p.m. local time. For the first time, you could encounter a Shiny Gigantamax Inteleo",
-   "pokemon": [
-    "Inteleon"
-   ],
-   "notInOurData": [
-    "Inteleon"
-   ]
+   "notInOurData": []
   },
   {
    "source": "hub",
@@ -84,6 +64,18 @@
    "summary": "Mega Clefable debuts during Clefable Super Mega Raid Day on Saturday, November 28, 2026, from 2:00 p.m. to 5:00 p.m. local time. Mega Clefable appears in Super Mega Raids with an increased chance to b",
    "pokemon": [
     "Clefable"
+   ],
+   "notInOurData": []
+  },
+  {
+   "source": "hub",
+   "trust": "community",
+   "title": "Gigantamax Inteleon Max Battle Day: Shiny Debut &#038; Bonuses",
+   "link": "https://pokemongohub.net/post/event/gigantamax-inteleon-max-battle-day-december-2026/",
+   "date": "2026-11-25T23:54:42.000Z",
+   "summary": "Gigantamax Inteleon returns to Pokémon GO for a Max Battle Day on Saturday, December 5, 2026, from 2:00 p.m. to 5:00 p.m. local time. For the first time, you could encounter a Shiny Gigantamax Inteleo",
+   "pokemon": [
+    "Inteleon"
    ],
    "notInOurData": []
   },
