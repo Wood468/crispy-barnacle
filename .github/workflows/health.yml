@@ -43,22 +43,32 @@ jobs:
           TELEGRAM_TOPIC_CRITICAL: ${{ secrets.TELEGRAM_TOPIC_CRITICAL }}
           GOFN_CRITICAL_ALERTS_ENABLED: ${{ vars.GOFN_CRITICAL_ALERTS_ENABLED }}
           GOFN_HEALTH_DIGEST_ENABLED: ${{ vars.GOFN_HEALTH_DIGEST_ENABLED }}
+          GOFN_HEALTH_PLAN_PATH: ${{ runner.temp }}/gofn-health-delivery.json
         shell: bash
         run: |
           set -euo pipefail
-          node scripts/health.mjs
-          git add -- public/health.json data/health-state.json
-          node scripts/validate-public-data.mjs
-          if ! git diff --cached --quiet; then
+          publish_health_state() {
+            git add -- public/health.json data/health-state.json
+            node scripts/validate-public-data.mjs
+            if git diff --cached --quiet; then return; fi
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
             git commit -m "Job health: update [skip ci]"
-            # The alert state only lasts if this push lands, so retry when main moved meanwhile.
             for try in 1 2 3; do
               git pull -q --rebase origin main
               node scripts/validate-public-data.mjs
-              if git push origin HEAD:main; then break; fi
-              if [ "$try" = 3 ]; then exit 1; fi
+              if git push origin HEAD:main; then return; fi
+              if [ "$try" = 3 ]; then return 1; fi
               sleep $((try * 5))
             done
+          }
+          node scripts/health.mjs
+          publish_health_state
+          # New opt-in deliveries require a successfully persisted reservation.
+          if [ -f "$GOFN_HEALTH_PLAN_PATH" ]; then
+            git fetch --quiet origin main
+            git show FETCH_HEAD:data/health-state.json > "$RUNNER_TEMP/gofn-health-remote-state.json"
+            cmp -s data/health-state.json "$RUNNER_TEMP/gofn-health-remote-state.json"
+            node scripts/health-delivery-outbox.mjs
+            publish_health_state
           fi

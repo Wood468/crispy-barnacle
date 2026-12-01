@@ -3,9 +3,11 @@
 // "Sources and freshness" panel, and tells you on Telegram when a job has gone quiet or is failing (once when it starts, then at most once a day until it recovers).
 // Needs GITHUB_TOKEN and GITHUB_REPOSITORY (set by the workflow). Telegram is optional: TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID.
 import { readFile, writeFile } from "node:fs/promises";
-import { sendSystem, sendCritical } from "./telegram-health-delivery.mjs";
-import { trackParity, observeImporter, incidentStep, recordIncidentAttempt, incidentMessage, dailyHealthDigest, recordDigestAttempt } from "./health-incidents.mjs";
+import { sendSystem } from "./telegram-health-delivery.mjs";
+import { trackParity, observeImporter, incidentStep, incidentMessage, dailyHealthDigest } from "./health-incidents.mjs";
 import { liveEventParity } from "./health-event-parity.mjs";
+import { contentSummary } from "./health-content-digest.mjs";
+import { reserveDelivery, deliveryRunKey } from "./health-delivery-outbox.mjs";
 import { lastCompleteAt } from "../src/store-validate.js";
 import { recoverStaleImporter } from "./importer-recovery.mjs";
 
@@ -186,20 +188,22 @@ async function main() {
   const observedAt = Date.now();
   const trackedParity = trackParity(prev.parityProblemSince, parity, observedAt);
   const planned = incidentStep(prev.criticalIncident, observeImporter(importer, trackedParity.state), observedAt);
-  let criticalIncident = planned.incident;
-  if (planned.action && process.env.GOFN_CRITICAL_ALERTS_ENABLED === "true" && process.env.DRY_RUN !== "true") {
-    const result = await sendCritical(process.env, incidentMessage(criticalIncident, planned.action, importer?.lastSuccess));
-    criticalIncident = recordIncidentAttempt(criticalIncident, planned.action, result.ok, Date.now());
-    console.log("Critical incident delivery: " + (result.ok ? "acknowledged" : "not verified"));
+  const content = contentSummary(await readJson("data/importer-report.json", null),
+    await readJson("public/event-details.json", null), await readJson("public/event-artwork.json", null),
+    await readJson("public/data.json", null), await readJson("public/world-events.json", null), observedAt);
+  const digest = dailyHealthDigest(rows, prev.healthDigest, observedAt, content);
+  const plan = {};
+  if (process.env.GOFN_HEALTH_PLAN_PATH && process.env.DRY_RUN !== "true") {
+    if (planned.action && process.env.GOFN_CRITICAL_ALERTS_ENABLED === "true")
+      plan.critical = { action: planned.action, text: incidentMessage(planned.incident, planned.action, importer?.lastSuccess) };
+    if (digest && process.env.GOFN_HEALTH_DIGEST_ENABLED === "true") plan.digest = digest;
   }
-  let digestState = prev.healthDigest || null;
-  const digest = dailyHealthDigest(rows, digestState, observedAt);
-  if (digest && process.env.GOFN_HEALTH_DIGEST_ENABLED === "true" && process.env.DRY_RUN !== "true") {
-    const ok = await sendSystem(process.env, digest.text, globalThis.fetch, { silent: true });
-    digestState = recordDigestAttempt(digestState, digest, ok, Date.now());
-  }
+  const nextState = { alerted: saveAlerted(a.alerted, unsent, unrecovered), alertAt, unmatched: un.all, aiAlertAt: ai.sent,
+    criticalIncident: planned.incident, healthDigest: prev.healthDigest || null, parityProblemSince: trackedParity.since };
+  const reserved = reserveDelivery(nextState, plan, deliveryRunKey(process.env), observedAt);
+  if (reserved.plan) await writeFile(process.env.GOFN_HEALTH_PLAN_PATH, JSON.stringify(reserved.plan), { mode: 0o600, flag: "wx" });
   console.log("Live event data parity: " + parity);
-  await writeFile("data/health-state.json", JSON.stringify({ alerted: saveAlerted(a.alerted, unsent, unrecovered), alertAt, unmatched: un.all, aiAlertAt: ai.sent, criticalIncident, healthDigest: digestState, parityProblemSince: trackedParity.since }, null, 1) + "\n");
+  await writeFile("data/health-state.json", JSON.stringify(reserved.state, null, 1) + "\n");
   const old = await readJson("public/health.json", {});
   const same = JSON.stringify((old.jobs || []).map(j => [j.id, j.state])) === JSON.stringify(rows.map(j => [j.id, j.state]));
   const ageH = old.updated ? (Date.now() - Date.parse(old.updated)) / HOUR : 99;

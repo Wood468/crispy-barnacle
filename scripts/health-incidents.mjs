@@ -90,14 +90,15 @@ export function incidentMessage(incident, action, lastGood) {
 }
 
 export const melbourneDay = now => new Intl.DateTimeFormat("en-CA", {timeZone:"Australia/Melbourne",year:"numeric",month:"2-digit",day:"2-digit"}).format(new Date(now));
-export function dailyHealthDigest(rows, previous, now = Date.now()) {
+export function dailyHealthDigest(rows, previous, now = Date.now(), content = null) {
   const day = melbourneDay(now);
   if (previous?.day === day || !elapsed(previous?.attemptAt, now, RETRY)) return null;
   const bad = rows.filter(r => ["stale","failing","never"].includes(r.state));
   const lines = bad.slice(0, 12).map(r => "• " + r.name + ": " + r.state);
   if (bad.length > lines.length) lines.push("• " + (bad.length - lines.length) + " more");
   return { day, text: "ℹ️ GO Field Notes — daily system summary\n" + rows.length + " checks; " + bad.length + " need attention." +
-    (lines.length ? "\n" + lines.join("\n") : "\nAll observed checks are fresh.") + "\nhttps://pogo.michaelpuff.com" };
+    (lines.length ? "\n" + lines.join("\n") : "\nAll observed checks are fresh.") +
+    (content === null ? "\nContent review unavailable or not current." : "\nLive/upcoming content: " + content.parserErrors + " source-linked parser errors; " + content.bannerReview + " source-banner candidates for review (not confirmed defects).") + "\nhttps://pogo.michaelpuff.com" };
 }
 export function recordDigestAttempt(previous, digest, acknowledged, now = Date.now()) {
   return { day: acknowledged === true ? digest.day : previous?.day || null, attemptAt: iso(now) };
