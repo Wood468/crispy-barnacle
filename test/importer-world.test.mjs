@@ -621,3 +621,13 @@ test("ended in-person events stay in the world catalogue after the 14-day cutoff
   assert.equal(keepOldWorld({ ...base, id: "w-rally", scope: "regional", start: "2026-11-02", end: "", ongoing: true, seen: "2026-11-20" }, opts), true,
     "an ongoing event with no published end has not ended");
 });
+
+test("an ongoing event with no end is kept while its official page is watched, even when last seen over 30 days ago", async () => {
+  const { keepOldWorld, normUrl } = await import("../scripts/importer/world.mjs");
+  const opts = { cutoff: "2026-11-17", today: "2026-12-01", now: Date.parse("2026-12-01T00:00:00Z") };
+  const url = "https://pokemongo.com/en/news/example-rally/";
+  const rally = { id: "w-rally", scope: "regional", start: "2026-11-02", end: "", ongoing: true, seen: "2026-10-01",
+    sources: [{ id: "official", name: "Pokémon GO (official)", url }] };
+  assert.equal(keepOldWorld(rally, { ...opts, watchUrls: new Set([normUrl(url)]) }), true, "watched ongoing event is kept");
+  assert.equal(keepOldWorld(rally, { ...opts, watchUrls: new Set() }), false, "unwatched ongoing event not seen for 30 days ages out");
+});

@@ -410,7 +410,8 @@ export function keepOldWorld(o, { cutoff, today, now = Date.now(), watchUrls = n
   // An ongoing event with no published end has not ended. Only ended global events age out after the cutoff.
   if (o.start && !(o.ongoing && !o.end) && (o.end || o.start) < cutoff) return o.scope === "regional";
   if (now - Date.parse(o.seen || 0) < 30 * 864e5) return true;
-  return !!o.start && (o.end || o.start) >= today && srcs.some(x => /official/i.test(x.name || "") && watchUrls.has(normUrl(x.url)));
+  const notEnded = (o.ongoing && !o.end) || (!!o.start && (o.end || o.start) >= today);
+  return notEnded && srcs.some(x => /official/i.test(x.name || "") && watchUrls.has(normUrl(x.url)));
 }
 
 // The same event kept under two ids (a title changed between runs, two sources worded it differently) becomes one entry.
