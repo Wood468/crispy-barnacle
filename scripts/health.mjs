@@ -9,7 +9,7 @@ import { publishedEventParity } from "./health-event-parity.mjs";
 import { contentSummary } from "./health-content-digest.mjs";
 import { reserveDelivery, deliveryRunKey } from "./health-delivery-outbox.mjs";
 import { lastCompleteAt } from "../src/store-validate.js";
-import { recoverStaleImporter } from "./importer-recovery.mjs";
+import { recoverStaleImporter, recoverStaleWatchers } from "./importer-recovery.mjs";
 
 const HOUR = 36e5;
 export const JOBS = [
@@ -169,6 +169,11 @@ async function main() {
     // A transient GitHub API failure must not hide the health report or
     // suppress the stale-job notification already sent by this script.
     console.log("Importer recovery unavailable: " + (error && error.name || "unknown error"));
+  }
+  if (process.env.DRY_RUN !== "true") {
+    for (const result of await recoverStaleWatchers(rows)) {
+      if (result.reason !== "not-stale") console.log(result.id + " recovery: " + result.status + " (" + result.reason + ")");
+    }
   }
 
   const prev = await readJson("data/health-state.json", { alerted: [] });

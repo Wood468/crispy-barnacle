@@ -126,10 +126,12 @@ test("job health: a job that keeps failing is reported as failing, reminded dail
   assert.deepEqual([alerts([ai], { alerted: [] }, now).warn.length, alerts([ai], { alerted: [ai.id] }, now).remind.length], [0, 0]);
   assert.deepEqual(alerts([ai], { alerted: [] }, now).alerted, [ai.id]);
 });
-test("job health also runs straight after each importer run", () => {
+test("job health runs after the importer and both watchers complete on main", () => {
   const wf = readFileSync(new URL("../.github/workflows/health.yml", import.meta.url), "utf8");
-  assert.match(wf, /workflow_run:\s*\n\s*workflows: \["Event details importer"\]\s*\n\s*types: \[completed\]/);
+  assert.match(wf, /workflow_run:\s*\n\s*workflows: \["Event details importer", "Web store watch", "Source watch"\]\s*\n\s*types: \[completed\]\s*\n\s*branches: \[main\]/);
   assert.match(readFileSync(new URL("../.github/workflows/event-importer.yml", import.meta.url), "utf8"), /^name: Event details importer$/m);
+  assert.match(readFileSync(new URL("../.github/workflows/store-watch.yml", import.meta.url), "utf8"), /^name: Web store watch$/m);
+  assert.match(readFileSync(new URL("../.github/workflows/source-watch.yml", import.meta.url), "utf8"), /^name: Source watch$/m);
 });
 import { saveAlerted } from "../scripts/health.mjs";
 test("job health: unread jobs keep their alert state, never-good failing jobs alert, refused recoveries retry", () => {

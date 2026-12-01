@@ -4,17 +4,17 @@ on:
   schedule:
     # Check hourly on an off-peak minute so missed importer schedules recover sooner.
     - cron: "23 * * * *"
-  # GitHub often skips the hourly cron, so also check straight after each importer run:
-  # a failing importer is reported within the hour, and "running again" as soon as it recovers.
+  # Check after the existing data jobs finish so their recovery is observed even when cron is delayed.
   workflow_run:
-    workflows: ["Event details importer"]
+    workflows: ["Event details importer", "Web store watch", "Source watch"]
     types: [completed]
+    branches: [main]
   workflow_dispatch:
 
 permissions:
   contents: write
   checks: read
-  # Only dispatch the existing event-importer.yml on main when stale.
+  # Only recover the allowlisted importer, Store watcher and source watcher on main.
   actions: write
 
 concurrency:
