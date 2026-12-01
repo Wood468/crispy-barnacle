@@ -98,3 +98,12 @@ test("a specifically named event outranks the shared parent-season phrase", () =
   assert.equal(candidate.seasonGuess, null);
   assert.equal(candidate.eventMatch.eventId, event.id);
 });
+
+test("an image approved through a merged infographic PR is recognized as a possible revision", () => {
+  const old = { id: "prior", reviewStatus: "proposed", stagedPath: "/infographics/g47ix/prior.webp", stagedHash: imageHash("old") };
+  const incoming = { id: "incoming", stagedHash: imageHash("new"), eventMatch: { eventId: tropical.id } };
+  const events = canonicalMatchingEvents([tropical]);
+  assert.equal(possibleReplacement(incoming, [old], events, {}), null);
+  const info = { events: { "leekduck:tropical-paradise-2026": { infographics: [{ url: old.stagedPath }] } } };
+  assert.equal(possibleReplacement(incoming, [old], events, info).id, old.id);
+});

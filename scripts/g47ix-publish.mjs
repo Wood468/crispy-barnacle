@@ -462,12 +462,20 @@ export function matchingRepost(candidate, registry) {
       : candidate.stagedHash && candidate.stagedHash === other.stagedHash)) || null;
 }
 
-export function possibleReplacement(candidate, registry, events) {
+function approvedFor(candidate, event, info) {
+  if (candidate.reviewStatus === "published" &&
+      (candidate.publishedEvents || [candidate.publishedEvent]).some(id => event.aliasIds.includes(id))) return true;
+  // The older confident review route records "proposed" in the registry.
+  // A merged owner PR is evidenced by its exact attachment in event-info.
+  return candidate.reviewStatus === "proposed" && event.aliasIds.some(id =>
+    Object.hasOwn(info?.events || {}, id) && info.events[id].infographics?.some(image => image.url === candidate.stagedPath));
+}
+
+export function possibleReplacement(candidate, registry, events, info) {
   const occurrence = events.find(event => event.id === candidate.eventMatch?.eventId);
   if (!occurrence || !candidate.stagedHash) return null;
-  return registry.find(other => other.id !== candidate.id && other.reviewStatus === "published" &&
-    other.stagedHash && other.stagedHash !== candidate.stagedHash &&
-    (other.publishedEvents || [other.publishedEvent]).some(id => occurrence.aliasIds.includes(id))) || null;
+  return registry.find(other => other.id !== candidate.id && other.stagedHash &&
+    other.stagedHash !== candidate.stagedHash && approvedFor(other, occurrence, info)) || null;
 }
 
 // Keep owner/AI annotations in the registry. Only catalogue-backed, currently
@@ -488,8 +496,8 @@ export function withAi(c, guesses, events) {
   });
 }
 
-function annotateRevision(candidate, registry, events) {
-  const prior = possibleReplacement(candidate, registry, events);
+function annotateRevision(candidate, registry, events, info) {
+  const prior = possibleReplacement(candidate, registry, events, info);
   if (prior) {
     candidate.replacementFor = prior.id;
     candidate.reviewNote += " Possible revision of an approved infographic. Compare before replacing it.";
@@ -545,8 +553,7 @@ async function main() {
   const recent = Date.now() - 30 * 864e5;
   for (const c of reg.candidates || []) {
     if (!c.stagedPath || c.decision === "rejected") continue;
-    const activeApproval = c.reviewStatus === "published" && events.some(event =>
-      (c.publishedEvents || [c.publishedEvent]).some(id => event.aliasIds.includes(id)));
+    const activeApproval = events.some(event => approvedFor(c, event, info));
     if (!activeApproval && Date.parse(c.publishedAt || c.discoveredAt || "") < recent) continue;
     if (!c.stagedHash && /^\/infographics\/g47ix\/[a-z0-9.-]+$/i.test(c.stagedPath)) {
       try { c.stagedHash = imageHash(await readFile(join(IMG_DIR, c.stagedPath.split("/").pop()))); } catch { /* no byte proof */ }
@@ -560,7 +567,7 @@ async function main() {
       continue;
     }
     refreshSuggestion(c, events, seasons);
-    annotateRevision(c, reg.candidates, events);
+    annotateRevision(c, reg.candidates, events, info);
   }
   const proposed = [];
   let checked = 0;
@@ -583,7 +590,7 @@ async function main() {
       c.stagedPath = "/" + IMG_DIR.replace(/^public\//, "") + "/" + name;
       if (isOverview(c)) { c.reviewStatus = "weekly"; continue; }
       const decision = refreshSuggestion(c, events, seasons);
-      annotateRevision(c, reg.candidates, events);
+      annotateRevision(c, reg.candidates, events, info);
       // Preserve the existing reviewed PR path for well-supported new event
       // posters. Revisions and seasons stay in the app for explicit approval.
       if (decision?.confident && !c.history && !c.seasonGuess && !c.replacementFor && c.creator &&
