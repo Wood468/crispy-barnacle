@@ -10,5 +10,8 @@
   "ai-heartbeat-pipeline": "2026-12-01T06:23:41.023Z"
  },
  "unmatched": [],
- "aiAlertAt": {}
+ "aiAlertAt": {},
+ "criticalIncident": null,
+ "healthDigest": null,
+ "parityProblemSince": "2026-12-01T12:06:04.253Z"
 }
