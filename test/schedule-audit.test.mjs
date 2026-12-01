@@ -1,5 +1,9 @@
 import test from "node:test";
 import assert from "node:assert/strict";
+import { execFileSync } from "node:child_process";
+import { mkdtempSync, mkdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
+import { tmpdir } from "node:os";
+import { join } from "node:path";
 import { parseList, audit } from "../scripts/schedule-audit.mjs";
 const html = '<span class="event-header-item-wrapper" data-event-type="event" data-event-local-time="true" data-event-end-date="2026-10-24T23:59:00" data-event-start-date-check="2026-10-19T17:00:00"><a class="x" href="/events/minior-showers-orionids-2026/">x</a></span>'
   + '<span class="event-header-item-wrapper" data-event-type="raid-day" data-event-local-time="true" data-event-end-date="2026-10-31T17:00:00" data-event-start-date-check="2026-10-31T14:00:00"><a href="/events/super-mega-raid-day-october-2026/">y</a></span>'
@@ -89,4 +93,31 @@ test("Leek Duck cannot automatically overwrite dates attached to an official eve
   assert.equal(result.conflicts[0].reason, "official_source_present");
   const alerts = newAlerts({ problems: [], worldFixes: [], worldConflicts: result.conflicts, missing: [] }, []);
   assert.match(alerts[0].text, /left unchanged for review/i);
+});
+
+test("schedule publication records the original importer timestamp and the updated feed timestamp", t => {
+  const fixture = mkdtempSync(join(tmpdir(), "gofn-schedule-audit-"));
+  t.after(() => rmSync(fixture, { recursive: true, force: true }));
+  mkdirSync(join(fixture, "public"));
+  mkdirSync(join(fixture, "data"));
+  const original = "2026-01-01T00:00:00.000Z";
+  const day = new Date().toISOString().slice(0, 10);
+  writeFileSync(join(fixture, "public/data.json"), '{"events":[]}');
+  writeFileSync(join(fixture, "public/world-events.json"), JSON.stringify({
+    updated: original,
+    events: [{ id: "known", name: "Existing", start: day, end: day, sources: [] }]
+  }));
+  const list = Array.from({ length: 5 }, (_, index) =>
+    `<span class="event-header-item-wrapper" data-event-type="event" data-event-local-time="true" data-event-end-date="${day}T23:59:00" data-event-start-date-check="${day}T17:00:00"><a href="/events/addition-${index}/">x</a></span>`
+  ).join("");
+  const module = import.meta.resolve("../scripts/schedule-audit.mjs");
+  execFileSync(process.execPath, ["--input-type=module", "-e",
+    `import { main } from ${JSON.stringify(module)}; await main(async () => new Response(${JSON.stringify(list)}));`
+  ], { cwd: fixture, env: { PATH: process.env.PATH } });
+  const report = JSON.parse(readFileSync(join(fixture, "data/schedule-audit.json"), "utf8"));
+  const published = JSON.parse(readFileSync(join(fixture, "public/world-events.json"), "utf8"));
+  assert.equal(report.added.length, 5);
+  assert.equal(report.worldSnapshotUpdated, original);
+  assert.notEqual(published.updated, original);
+  assert.equal(report.publishedWorldUpdated, published.updated);
 });

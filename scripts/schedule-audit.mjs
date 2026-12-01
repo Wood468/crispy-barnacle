@@ -135,6 +135,7 @@ export async function main(fetchFn = fetch) {
   if (theirs.length < 5) throw new Error("Leek Duck list read " + theirs.length + " events; the page layout may have changed");
   const data = JSON.parse(await readFile("public/data.json", "utf8"));
   let wf = { events: [] }; try { wf = JSON.parse(await readFile("public/world-events.json", "utf8")); } catch {}
+  const worldSnapshotUpdated = wf.updated || null;
   const world = Array.isArray(wf) ? wf : wf.events || [];
   const res = audit(data.events || [], theirs, world);
   // Dates on world events are corrected straight from Leek Duck's machine-readable list.
@@ -146,7 +147,7 @@ export async function main(fetchFn = fetch) {
   if (world.length) { res.added = addMissing(world, res.missing); if (res.added.length) { wf.events = Array.isArray(wf) ? wf : world; if (!Array.isArray(wf)) wf.updated = new Date().toISOString(); /* new entries: a new world snapshot */ await writeFile("public/world-events.json", JSON.stringify(wf, null, 1) + "\n"); res.missing = res.missing.filter(m => !res.added.some(a => a.sources[0].url.includes("/" + m.slug + "/"))); } }
   await alert(res).catch(e => console.log("alert skipped: " + e.message));
   await mkdir("data", { recursive: true });
-  await writeFile("data/schedule-audit.json", JSON.stringify({ checked: new Date().toISOString(), compared: theirs.length, ...res }, null, 1) + "\n");
+  await writeFile("data/schedule-audit.json", JSON.stringify({ checked: new Date().toISOString(), worldSnapshotUpdated, publishedWorldUpdated: wf.updated || null, compared: theirs.length, ...res }, null, 1) + "\n");
   console.log(`${theirs.length} events read, ${res.problems.length} dates differ, ${res.missing.length} not listed here`);
   for (const p of res.problems) console.log(`  ${p.name}: ${p.field} ours ${p.ours}, Leek Duck ${p.leekduck}`);
 }

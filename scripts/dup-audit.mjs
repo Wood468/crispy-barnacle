@@ -33,7 +33,7 @@ async function main() {
     if (joined.length) await writeFile(WORLD, JSON.stringify({ ...worldFile, events }, null, 1) + "\n");
   }
   const res = audit(events, data.events, rules);
-  const report = { updated: new Date().toISOString(), joinedThisRun: joined, ...res };
+  const report = { updated: new Date().toISOString(), worldSnapshotUpdated: worldFile.updated || null, applied: apply, joinedThisRun: joined, ...res };
   await writeFile(OUT, JSON.stringify(report, null, 1) + "\n");
   console.log(`Duplicate check: ${joined.length} joined this run, ${res.same.length} still listed twice, ${res.crossList.length} in both lists (the app shows one), ${res.maybe.length} to review, ${res.odd.length} odd dates.`);
   for (const s of res.same) console.log(`  SAME  ${s.keep.name} [${s.keep.list}]  =  ${s.dupe.name} [${s.dupe.list}]  (${s.why})`);
@@ -41,4 +41,4 @@ async function main() {
   for (const m of res.maybe) console.log(`  MAYBE ${m.a.name}  ~  ${m.b.name}  (${m.why})`);
   for (const o of res.odd) console.log(`  ODD   ${o.name}: ${o.why}`);
 }
-if (import.meta.url === "file://" + process.argv[1]) main().catch(e => { console.error(e.message); process.exit(0); });
+if (import.meta.url === "file://" + process.argv[1]) main().catch(e => { console.error(e.message); process.exit(process.argv.includes('--apply') ? 1 : 0); });
