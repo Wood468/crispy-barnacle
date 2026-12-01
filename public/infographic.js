@@ -176,26 +176,49 @@
       var ev = evById(slot.getAttribute('data-season-infographics'));
       if (!ev || !ev.season || ev.season.label !== 'Season') return;
       var images = eventInfo(ev, all).infographics;
-      var html = images.length ? '<h3 class="sec2">Season infographics</h3><div class="evd-season-posters">'
-        + images.map(function (image) {
-          var label = image.alt || image.label || ev.name + ' infographic';
-          return '<button type="button" class="pill all" data-infographic="' + esc(ev.id)
-            + '" data-season-poster="' + esc(image.url) + '"><img src="' + esc(cardThumbUrl(image.url))
-            + '" alt="" width="44" height="44" loading="lazy" decoding="async"><span>' + esc(label)
-            + (image.source ? '<small>' + esc(image.source) + '</small>' : '') + '</span></button>';
-        }).join('') + '</div>' : '';
-      if (slot._seasonMarkup !== html) {
-        slot._seasonMarkup = html;
-        slot.innerHTML = html;
-        slot.querySelectorAll('img').forEach(function (image) {
-          image.addEventListener('error', function () {
-            var fallback = image.parentNode.getAttribute('data-season-poster');
-            if (image.getAttribute('src') === fallback) image.remove();
-            else image.src = fallback;
-          });
-        });
-      }
       slot.hidden = !images.length;
+      var signature = JSON.stringify([ev.id, ev.name, images]);
+      if (slot._seasonPosters === signature) return;
+      slot._seasonPosters = signature;
+      slot.textContent = '';
+      if (!images.length) return;
+      var heading = document.createElement('h3');
+      heading.className = 'sec2';
+      heading.textContent = 'Season infographics';
+      var gallery = document.createElement('div');
+      gallery.className = 'evd-season-posters';
+      images.forEach(function (image) {
+        var button = document.createElement('button');
+        button.type = 'button';
+        button.className = 'pill all';
+        button.setAttribute('data-infographic', ev.id);
+        button.setAttribute('data-season-poster', image.url);
+        var thumbnail = document.createElement('img');
+        thumbnail.alt = '';
+        thumbnail.width = 44;
+        thumbnail.height = 44;
+        thumbnail.loading = 'lazy';
+        thumbnail.decoding = 'async';
+        var preview = cardThumbUrl(image.url);
+        thumbnail.addEventListener('error', function () {
+          if (preview === image.url) thumbnail.remove();
+          else {
+            preview = image.url;
+            thumbnail.src = preview;
+          }
+        });
+        thumbnail.src = preview;
+        var label = document.createElement('span');
+        label.textContent = image.alt || image.label || ev.name + ' infographic';
+        if (image.source) {
+          var source = document.createElement('small');
+          source.textContent = image.source;
+          label.appendChild(source);
+        }
+        button.append(thumbnail, label);
+        gallery.appendChild(button);
+      });
+      slot.append(heading, gallery);
     });
   }
   function syncButtons(all) {
