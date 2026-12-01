@@ -1,12 +1,12 @@
 {
- "runAt": "2026-11-19T19:11:54.965Z",
+ "runAt": "2026-12-01T06:22:47.327Z",
  "artworkCoverage": {
-  "selected": 28,
-  "missing": 77,
+  "selected": 36,
+  "missing": 99,
   "legacyUnattributed": 2,
   "bySource": {
-   "Pokémon GO (official)": 22,
-   "Leek Duck": 6
+   "Leek Duck": 9,
+   "Pokémon GO (official)": 27
   },
   "missingEvents": [
    {
@@ -22,6 +22,294 @@
     "name": "Orionids Meteor Shower: Minior Debut",
     "sources": [
      "https://pokemongohub.net/post/event/minior-showers-orionids-october-2026/"
+    ]
+   },
+   {
+    "id": "leekduck:raid-day-december-2026",
+    "name": "Raid Day",
+    "sources": [
+     "https://pokemongo.com/news/clone-special-raid-day-2026/",
+     "https://leekduck.com/events/clone-special-raid-day-2026/"
+    ]
+   },
+   {
+    "id": "leekduck:max-mondays-2026-11-30",
+    "name": "Dynamax Cryogonal during Max Monday",
+    "sources": [
+     "https://leekduck.com/events/max-mondays-2026-11-30/"
+    ]
+   },
+   {
+    "id": "leekduck:shadow-tornadus-incarnate-forme-in-shadow-raids-november-16-2026",
+    "name": "Shadow Tornadus (Incarnate Forme) in Shadow Raids",
+    "sources": [
+     "https://leekduck.com/events/shadow-tornadus-incarnate-forme-in-shadow-raids-november-16-2026/"
+    ]
+   },
+   {
+    "id": "leekduck:deoxys-normal-defense-attack-speed-formes-in-5-star-raid-battles-november-2026",
+    "name": "Deoxys (Normal, Defense, Attack, and Speed Formes) in 5-star Raid Battles",
+    "sources": [
+     "https://leekduck.com/events/deoxys-normal-defense-attack-speed-formes-in-5-star-raid-battles-november-2026/"
+    ]
+   },
+   {
+    "id": "leekduck:mega-metagross-in-mega-raids-november-2026",
+    "name": "Mega Metagross in Mega Raids",
+    "sources": [
+     "https://leekduck.com/events/mega-metagross-in-mega-raids-november-2026/"
+    ]
+   },
+   {
+    "id": "leekduck:raidhour20261202",
+    "name": "Regidrago Raid Hour",
+    "sources": [
+     "https://leekduck.com/events/raidhour20261202/"
+    ]
+   },
+   {
+    "id": "leekduck:pokemonspotlighthour2026-12-03",
+    "name": "Wimpod Spotlight Hour",
+    "sources": [
+     "https://leekduck.com/events/pokemonspotlighthour2026-12-03/"
+    ]
+   },
+   {
+    "id": "leekduck:max-mondays-2026-12-07",
+    "name": "Dynamax Deino during Max Monday",
+    "sources": [
+     "https://leekduck.com/events/max-mondays-2026-12-07/"
+    ]
+   },
+   {
+    "id": "leekduck:mega-slowbro-in-mega-raids-december-2026",
+    "name": "Mega Slowbro in Mega Raids",
+    "sources": [
+     "https://leekduck.com/events/mega-slowbro-in-mega-raids-december-2026/"
+    ]
+   },
+   {
+    "id": "leekduck:regidrago-in-5-star-raid-battles-december-2026",
+    "name": "Regidrago in 5-star Raid Battles",
+    "sources": [
+     "https://leekduck.com/events/regidrago-in-5-star-raid-battles-december-2026/"
+    ]
+   },
+   {
+    "id": "leekduck:raidhour20261209",
+    "name": "Unannounced Raid Hour",
+    "sources": [
+     "https://leekduck.com/events/raidhour20261209/"
+    ]
+   },
+   {
+    "id": "leekduck:pokemonspotlighthour2026-12-10",
+    "name": "Starly Spotlight Hour",
+    "sources": [
+     "https://leekduck.com/events/pokemonspotlighthour2026-12-10/"
+    ]
+   },
+   {
+    "id": "leekduck:max-mondays-2026-12-14",
+    "name": "Dynamax Eevee during Max Monday",
+    "sources": [
+     "https://leekduck.com/events/max-mondays-2026-12-14/"
+    ]
+   },
+   {
+    "id": "leekduck:mega-gengar-in-mega-raids-december-2026",
+    "name": "Mega Gengar in Mega Raids",
+    "sources": [
+     "https://leekduck.com/events/mega-gengar-in-mega-raids-december-2026/"
+    ]
+   },
+   {
+    "id": "leekduck:pokemon-champions-celebration-5-star-raid-battles-december-2026",
+    "name": "Pokémon Champions Celebration 5-star Raid Battles",
+    "sources": [
+     "https://leekduck.com/events/pokemon-champions-celebration-5-star-raid-battles-december-2026/"
+    ]
+   },
+   {
+    "id": "leekduck:raidhour20261216",
+    "name": "Ho-Oh Raid Hour",
+    "sources": [
+     "https://leekduck.com/events/raidhour20261216/"
+    ]
+   },
+   {
+    "id": "minior3",
+    "name": "Minior Showers: Geminids",
+    "sources": [
+     "https://leekduck.com/events/minior-showers-geminids-2026/"
+    ]
+   },
+   {
+    "id": "leekduck:pokemonspotlighthour2026-12-17",
+    "name": "Bergmite Spotlight Hour",
+    "sources": [
+     "https://leekduck.com/events/pokemonspotlighthour2026-12-17/"
+    ]
+   },
+   {
+    "id": "leekduck:max-mondays-2026-12-21",
+    "name": "Dynamax Alolan Sandshrew during Max Monday",
+    "sources": [
+     "https://leekduck.com/events/max-mondays-2026-12-21/"
+    ]
+   },
+   {
+    "id": "leekduck:ho-oh-in-5-star-raid-battles-december-2026",
+    "name": "Ho-Oh in 5-star Raid Battles",
+    "sources": [
+     "https://leekduck.com/events/ho-oh-in-5-star-raid-battles-december-2026/"
+    ]
+   },
+   {
+    "id": "leekduck:mega-skarmory-in-mega-raids-december-2026",
+    "name": "Mega Skarmory in Mega Raids",
+    "sources": [
+     "https://leekduck.com/events/mega-skarmory-in-mega-raids-december-2026/"
+    ]
+   },
+   {
+    "id": "leekduck:raidhour20261223",
+    "name": "Lugia Raid Hour",
+    "sources": [
+     "https://leekduck.com/events/raidhour20261223/"
+    ]
+   },
+   {
+    "id": "leekduck:pokemonspotlighthour2026-12-24",
+    "name": "Delibird Spotlight Hour",
+    "sources": [
+     "https://leekduck.com/events/pokemonspotlighthour2026-12-24/"
+    ]
+   },
+   {
+    "id": "leekduck:hatch-day-december-2026",
+    "name": "Hatch Day",
+    "sources": [
+     "https://leekduck.com/events/hatch-day-december-2026/"
+    ]
+   },
+   {
+    "id": "leekduck:winter-holiday-2026",
+    "name": "Winter Holiday 2026",
+    "sources": [
+     "https://leekduck.com/events/winter-holiday-2026/"
+    ]
+   },
+   {
+    "id": "leekduck:max-mondays-2026-12-28",
+    "name": "Dynamax Magikarp during Max Monday",
+    "sources": [
+     "https://leekduck.com/events/max-mondays-2026-12-28/"
+    ]
+   },
+   {
+    "id": "leekduck:lugia-in-5-star-raid-battles-december-2026",
+    "name": "Lugia in 5-star Raid Battles",
+    "sources": [
+     "https://leekduck.com/events/lugia-in-5-star-raid-battles-december-2026/"
+    ]
+   },
+   {
+    "id": "leekduck:mega-glalie-in-mega-raids-december-2026",
+    "name": "Mega Glalie in Mega Raids",
+    "sources": [
+     "https://leekduck.com/events/mega-glalie-in-mega-raids-december-2026/"
+    ]
+   },
+   {
+    "id": "leekduck:raidhour20261230",
+    "name": "Tornadus (Therian Forme), Thundurus (Therian Forme), and Landorus (Therian Forme) Raid Hour",
+    "sources": [
+     "https://leekduck.com/events/raidhour20261230/"
+    ]
+   },
+   {
+    "id": "leekduck:pokemonspotlighthour2026-12-31",
+    "name": "Plusle and Minun Spotlight Hour",
+    "sources": [
+     "https://leekduck.com/events/pokemonspotlighthour2026-12-31/"
+    ]
+   },
+   {
+    "id": "leekduck:january-communitydayclassic2027",
+    "name": "January Community Day Classic",
+    "sources": [
+     "https://leekduck.com/events/january-communitydayclassic2027/"
+    ]
+   },
+   {
+    "id": "leekduck:shadow-dialga-in-shadow-raids-december-2026",
+    "name": "Shadow Dialga in Shadow Raids",
+    "sources": [
+     "https://leekduck.com/events/shadow-dialga-in-shadow-raids-december-2026/"
+    ]
+   },
+   {
+    "id": "leekduck:mega-falinks-in-mega-raids-december-2026",
+    "name": "Mega Falinks in Mega Raids",
+    "sources": [
+     "https://leekduck.com/events/mega-falinks-in-mega-raids-december-2026/"
+    ]
+   },
+   {
+    "id": "leekduck:tornadus-thundurus-landorus-therian-formes-in-5-star-raid-battles-december-2026",
+    "name": "Tornadus, Thundurus, and Landorus (Therian Formes) in 5-star Raid Battles",
+    "sources": [
+     "https://leekduck.com/events/tornadus-thundurus-landorus-therian-formes-in-5-star-raid-battles-december-2026/"
+    ]
+   },
+   {
+    "id": "leekduck:super-mega-raid-day-january-2027",
+    "name": "Super Mega Raid Day",
+    "sources": [
+     "https://leekduck.com/events/super-mega-raid-day-january-2027/"
+    ]
+   },
+   {
+    "id": "leekduck:january-communityday2027",
+    "name": "January Community Day",
+    "sources": [
+     "https://leekduck.com/events/january-communityday2027/"
+    ]
+   },
+   {
+    "id": "leekduck:choose-your-path-daydream-destinations-2027-01-12",
+    "name": "Choose Your Path: Daydream Destinations (January 12, 2027)",
+    "sources": [
+     "https://leekduck.com/events/choose-your-path-daydream-destinations-2027-01-12/"
+    ]
+   },
+   {
+    "id": "leekduck:max-battle-day-january-2027",
+    "name": "Max Battle Day",
+    "sources": [
+     "https://leekduck.com/events/max-battle-day-january-2027/"
+    ]
+   },
+   {
+    "id": "leekduck:super-mega-raid-day-january-30-2027",
+    "name": "Super Mega Raid Day",
+    "sources": [
+     "https://leekduck.com/events/super-mega-raid-day-january-30-2027/"
+    ]
+   },
+   {
+    "id": "leekduck:choose-your-path-daydream-destinations-2027-01-26",
+    "name": "Choose Your Path: Daydream Destinations (January 26, 2027)",
+    "sources": [
+     "https://leekduck.com/events/choose-your-path-daydream-destinations-2027-01-26/"
+    ]
+   },
+   {
+    "id": "leekduck:new-years-2027",
+    "name": "New Year's 2027",
+    "sources": [
+     "https://leekduck.com/events/new-years-2027/"
     ]
    },
    {
@@ -75,101 +363,10 @@
     ]
    },
    {
-    "id": "leekduck:max-mondays-2026-11-30",
-    "name": "Dynamax Cryogonal during Max Monday",
-    "sources": [
-     "https://leekduck.com/events/max-mondays-2026-11-30/"
-    ]
-   },
-   {
-    "id": "leekduck:shadow-tornadus-incarnate-forme-in-shadow-raids-november-16-2026",
-    "name": "Shadow Tornadus (Incarnate Forme) in Shadow Raids",
-    "sources": [
-     "https://leekduck.com/events/shadow-tornadus-incarnate-forme-in-shadow-raids-november-16-2026/"
-    ]
-   },
-   {
-    "id": "leekduck:deoxys-normal-defense-attack-speed-formes-in-5-star-raid-battles-november-2026",
-    "name": "Deoxys (Normal, Defense, Attack, and Speed Formes) in 5-star Raid Battles",
-    "sources": [
-     "https://leekduck.com/events/deoxys-normal-defense-attack-speed-formes-in-5-star-raid-battles-november-2026/"
-    ]
-   },
-   {
-    "id": "leekduck:mega-metagross-in-mega-raids-november-2026",
-    "name": "Mega Metagross in Mega Raids",
-    "sources": [
-     "https://leekduck.com/events/mega-metagross-in-mega-raids-november-2026/"
-    ]
-   },
-   {
     "id": "leekduck:max-battle-day-december-2026",
     "name": "Max Battle Day",
     "sources": [
      "https://leekduck.com/events/max-battle-day-december-2026/"
-    ]
-   },
-   {
-    "id": "leekduck:december-communityday2026",
-    "name": "December Community Day",
-    "sources": [
-     "https://leekduck.com/events/december-communityday2026/"
-    ]
-   },
-   {
-    "id": "minior3",
-    "name": "Minior Showers: Geminids",
-    "sources": [
-     "https://leekduck.com/events/minior-showers-geminids-2026/"
-    ]
-   },
-   {
-    "id": "leekduck:raid-day-december-2026",
-    "name": "Raid Day",
-    "sources": [
-     "https://leekduck.com/events/raid-day-december-2026/"
-    ]
-   },
-   {
-    "id": "leekduck:hatch-day-december-2026",
-    "name": "Hatch Day",
-    "sources": [
-     "https://leekduck.com/events/hatch-day-december-2026/"
-    ]
-   },
-   {
-    "id": "leekduck:january-communitydayclassic2027",
-    "name": "January Community Day Classic",
-    "sources": [
-     "https://leekduck.com/events/january-communitydayclassic2027/"
-    ]
-   },
-   {
-    "id": "leekduck:super-mega-raid-day-january-2027",
-    "name": "Super Mega Raid Day",
-    "sources": [
-     "https://leekduck.com/events/super-mega-raid-day-january-2027/"
-    ]
-   },
-   {
-    "id": "leekduck:january-communityday2027",
-    "name": "January Community Day",
-    "sources": [
-     "https://leekduck.com/events/january-communityday2027/"
-    ]
-   },
-   {
-    "id": "leekduck:max-battle-day-january-2027",
-    "name": "Max Battle Day",
-    "sources": [
-     "https://leekduck.com/events/max-battle-day-january-2027/"
-    ]
-   },
-   {
-    "id": "leekduck:super-mega-raid-day-january-30-2027",
-    "name": "Super Mega Raid Day",
-    "sources": [
-     "https://leekduck.com/events/super-mega-raid-day-january-30-2027/"
     ]
    },
    {
@@ -515,69 +712,26 @@
      "https://leekduck.com/events/sandile-hatch-day-2026/",
      "https://pokemongohub.net/post/event/sandile-hatch-day/"
     ]
-   },
-   {
-    "id": "leekduck:pokemonspotlighthour2026-10-15",
-    "name": "Stufful Spotlight Hour",
-    "sources": [
-     "https://leekduck.com/events/pokemonspotlighthour2026-10-15/"
-    ]
-   },
-   {
-    "id": "leekduck:raidhour20261014",
-    "name": "Dialga Raid Hour",
-    "sources": [
-     "https://leekduck.com/events/raidhour20261014/"
-    ]
-   },
-   {
-    "id": "leekduck:super-mega-raid-day-october-2026",
-    "name": "Super Mega Raid Day",
-    "sources": [
-     "https://pokemongo.com/news/chandelure-super-mega-raid-day-2026/",
-     "https://leekduck.com/events/chandelure-super-mega-raid-day-2026/"
-    ]
-   },
-   {
-    "id": "leekduck:mega-blastoise-in-mega-raids-october-2026",
-    "name": "Mega Blastoise in Mega Raids",
-    "sources": [
-     "https://leekduck.com/events/mega-blastoise-in-mega-raids-october-2026/"
-    ]
-   },
-   {
-    "id": "leekduck:yveltal-in-5-star-raid-battles-october-2026",
-    "name": "Yveltal in 5-star Raid Battles",
-    "sources": [
-     "https://leekduck.com/events/yveltal-in-5-star-raid-battles-october-2026/"
-    ]
-   },
-   {
-    "id": "leekduck:max-mondays-2026-10-12",
-    "name": "Dynamax Rookidee during Max Monday",
-    "sources": [
-     "https://leekduck.com/events/max-mondays-2026-10-12/"
-    ]
    }
   ]
  },
  "sources": {
   "official": {
-   "listed": 19,
+   "listed": 16,
    "error": ""
   },
   "leekduck": {
-   "listed": 41,
+   "listed": 62,
    "error": ""
   },
   "hub": {
-   "listed": 2,
+   "listed": 12,
    "error": ""
   }
  },
  "pagesRead": 80,
- "events": 107,
- "worldEvents": 66,
+ "events": 137,
+ "worldEvents": 62,
  "worldUndated": [
   "GO Wild Area Stamp Rally"
  ],
@@ -589,15 +743,6 @@
    "retained": true,
    "reason": "event-ended-kept",
    "sources": [
-    {
-     "url": "https://pokemongo.com/news/gowa-global-europe-2026/",
-     "status": "none",
-     "truncated": false,
-     "candidateRows": 0,
-     "headings": 0,
-     "table": false,
-     "sample": "<li>Photo opportunities to capture the memories </li><li>Fun activities with local Community Ambassadors and their communities </li><li>Pokémon GO event pins and prints (while supplies last) </li><li>Timed Research when you check in at the official meetup </li></ul><p>We are also partnering with local Community Ambassadors to add more PokéStops, Gyms, and Powerspots near the event area for these community meetups. </p></div></div><div class=\"_containerBlock_1p4ol_2\"><div class=\"_headlineWrapper_1p4ol_37\"><h2 class=\"_containerHeadline_1p4ol_53 _size:blog-heading-h2_\">Karlsruhe Timetable </h2></"
-    },
     {
      "url": "https://pokemongo.com/en/gowildarea/global/",
      "status": "none",
@@ -614,6 +759,15 @@
      "headings": 0,
      "table": false,
      "sample": "body_13f4f_161 _markdown_13f4f_273\"><p>Get ready for a Pokémon GO pop-up event with interactive fun and giveaways, available while supplies last! There will be photo opportunities to capture the memo Timed Research when you check in, with rewards like a Pokémon encounter and items! </p><p>The best way to experience Pokémon GO Wild Area is in-person. Meet you out there, Trainers! </p></div><div class=\"_IconFootnotesBlock_v388d_2\"><div class=\"_IconFootnotesBlockFootnote_v388d_8\"></div></div></div></div><div class=\"_containerBlock_1p4ol_2\"><div class=\"_size:body_13f4f_161 _markdown_13f4f_273\"><p>"
+    },
+    {
+     "url": "https://pokemongo.com/news/gowa-global-europe-2026/",
+     "status": "none",
+     "truncated": false,
+     "candidateRows": 0,
+     "headings": 0,
+     "table": false,
+     "sample": "<li>Photo opportunities to capture the memories </li><li>Fun activities with local Community Ambassadors and their communities </li><li>Pokémon GO event pins and prints (while supplies last) </li><li>Timed Research when you check in at the official meetup </li></ul><p>We are also partnering with local Community Ambassadors to add more PokéStops, Gyms, and Powerspots near the event area for these community meetups. </p></div></div><div class=\"_containerBlock_1p4ol_2\"><div class=\"_headlineWrapper_1p4ol_37\"><h2 class=\"_containerHeadline_1p4ol_53 _size:blog-heading-h2_\">Karlsruhe Timetable </h2></"
     }
    ]
   },
@@ -625,38 +779,30 @@
    "reason": "event-ended-kept",
    "sources": [
     {
-     "url": "https://pokemongo.com/news/into-the-wild-2026/",
-     "status": "incomplete",
-     "truncated": false,
-     "candidateRows": 0,
-     "headings": 2,
-     "table": false
-    },
-    {
      "url": "https://pokemongo.com/news/get-ready-for-gowildarea-2026/",
      "status": "incomplete",
      "truncated": false,
      "candidateRows": 0,
      "headings": 1,
      "table": false
-    },
+    }
+   ]
+  },
+  {
+   "id": "dyntrails",
+   "name": "Dynamax Trails",
+   "oldTasks": 6,
+   "retained": true,
+   "reason": "event-ended-kept",
+   "sources": [
     {
-     "url": "https://pokemongo.com/news/go-wild-area-stamp-rally-details-2026/",
-     "status": "none",
-     "truncated": false,
-     "candidateRows": 0,
-     "headings": 0,
-     "table": false,
-     "researchKeywords": false
-    },
-    {
-     "url": "https://leekduck.com/events/go-wild-area-gigantamax-machamp-power-up-timed-research/",
+     "url": "https://pokemongo.com/news/dynamax-trails-eternamax-eternatus-2026/",
      "status": "incomplete",
      "truncated": false,
      "candidateRows": 0,
-     "headings": 2,
+     "headings": 1,
      "table": false,
-     "sample": "<!DOCTYPE html> <html><head><meta><title>GO Wild Area: Gigantamax Machamp Power Up! Timed Research - Leek Duck | Pokémon GO News and Resources </title><link><meta><meta><meta><meta><meta><link><link><link><link><link><link><link><link><link><link><link><link><meta><link><meta><meta><meta><meta><meta><meta><meta><meta><meta><meta><meta><meta name=\"twitter:description\" content=\"There will be Timed Research available during GO Wild Area 2026. Complete it to encounter Gigantamax Machamp and earn M"
+     "sample": "ou may encounter a Shiny one! </p></div></div><div class=\"_containerBlock_1p4ol_2\"><div class=\"_headlineWrapper_1p4ol_37\"><h2 class=\"_containerHeadline_1p4ol_53 _size:blog-heading-h2_\">Field Research Task Encounters </h2></div><div class=\"_size:body_13f4f_161 _markdown_13f4f_273\"><p>Event-themed Field Research tasks will be available! Complete them to earn Stardust, Eternatus Candy, and more! </p><p>Complete Field Research tasks to earn encounters with event-themed Pokémon. </p></div></div><div class=\"_containerBlock_1p4ol_2\"><div class=\"_headlineWrapper_1p4ol_37\"><h2 class=\"_containerHeadline"
     }
    ]
   }
@@ -666,11 +812,6 @@
    "source": "official",
    "title": "Discover new city adventures starting today! All Trainers can join brand-new Pokémon GO Stamp Rallies in Sendai • Tohoku, Japan, and Mexico City, Mexico.",
    "url": "https://pokemongo.com/en/news/forever-stamp-rally-go-wild-area-2026/"
-  },
-  {
-   "source": "official",
-   "title": "全国のイオンモールで『ポケモン GO』のハロウィンイベントを楽しもう！ — Pokémon GO",
-   "url": "https://pokemongo.com/ja/news/202610aeonmall-halloween/"
   },
   {
    "source": "official",
@@ -694,11 +835,6 @@
   },
   {
    "source": "official",
-   "title": "¡Celebra el espíritu de Día de Muertos en 2026! — Pokémon GO",
-   "url": "https://pokemongo.com/es_MX/news/dia-de-muertos-2026/"
-  },
-  {
-   "source": "official",
    "title": "Mexico City – GO Wild Area 2026 — Pokémon GO",
    "url": "https://pokemongo.com/en/gowildarea/mexico-city/"
   },
@@ -709,8 +845,8 @@
   },
   {
    "source": "official",
-   "title": "Celebrate the Festival of Lights with the return of Pikachu wearing a saree and Pikachu wearing a kurta! — Pokémon GO",
-   "url": "https://pokemongo.com/news/festival-of-lights-2026/"
+   "title": "Celebrate the year with every Pokémon from Community Days in 2026! — Pokémon GO",
+   "url": "https://pokemongo.com/news/community-day-december-2026/"
   },
   {
    "source": "official",
@@ -733,75 +869,50 @@
    "url": "https://pokemongo.com/news/gowildarea-mexicocity-friday-update/"
   },
   {
-   "source": "official",
-   "title": "Celebrate the Pokémon Night Out events in Pokémon GO!",
-   "url": "https://pokemongo.com/news/pokemon-night-out-irl-details2026/"
-  },
-  {
-   "source": "official",
-   "title": "PokéXciting! lands at Changi Airport and Jewel — get ready, Singapore! — Pokémon GO",
-   "url": "https://pokemongo.com/news/event-singapore-30th-anniversary-2026/"
-  },
-  {
-   "source": "official",
-   "title": "Get codes for exclusive Timed Research during the Pokémon Night Out Twitch broadcast! — Pokémon GO",
-   "url": "https://pokemongo.com/news/pokemon-night-out-twitch-drops2026/"
-  },
-  {
-   "source": "official",
-   "title": "Pokémon GO City Safari: Boston Update",
-   "url": "https://pokemongo.com/news/city-safari-boston-rescheduled/"
-  },
-  {
    "source": "leekduck",
-   "title": "[Canceled] Max Monday",
-   "url": "https://leekduck.com/events/max-mondays-2026-11-16/"
-  },
-  {
-   "source": "leekduck",
-   "title": "Cresselia and Darkrai Raid Hour",
-   "url": "https://leekduck.com/events/raidhour20261118/"
+   "title": "New Year's 2027",
+   "url": "https://leekduck.com/events/new-years-2027/"
   }
  ],
  "intl": {
   "ja": {
-   "listed": 27,
+   "listed": 24,
    "error": ""
   },
   "ko": {
-   "listed": 28,
+   "listed": 26,
    "error": ""
   },
   "zh_hant": {
-   "listed": 29,
+   "listed": 26,
    "error": ""
   },
   "de": {
-   "listed": 28,
+   "listed": 26,
    "error": ""
   },
   "fr": {
-   "listed": 28,
+   "listed": 26,
    "error": ""
   },
   "es": {
-   "listed": 28,
+   "listed": 26,
    "error": ""
   },
   "es_mx": {
-   "listed": 28,
+   "listed": 26,
    "error": ""
   },
   "it": {
-   "listed": 28,
+   "listed": 26,
    "error": ""
   },
   "pt_br": {
-   "listed": 28,
+   "listed": 26,
    "error": ""
   },
   "th": {
-   "listed": 28,
+   "listed": 26,
    "error": ""
   }
  },
@@ -839,16 +950,6 @@
  ],
  "gaps": [
   {
-   "event": "GO Wild Area: Global",
-   "field": "shiny",
-   "missingFrom": []
-  },
-  {
-   "event": "GO Wild Area: Global",
-   "field": "dates",
-   "missingFrom": []
-  },
-  {
    "event": "GO Wild Area: Sendai",
    "field": "bonuses",
    "missingFrom": [
@@ -912,79 +1013,48 @@
    ]
   },
   {
-   "event": "Into the Wild",
+   "event": "GO Wild Area: Global",
+   "field": "shiny",
+   "missingFrom": []
+  },
+  {
+   "event": "GO Wild Area: Global",
+   "field": "dates",
+   "missingFrom": []
+  },
+  {
+   "event": "Raid Day",
    "field": "bonuses",
    "missingFrom": [
     "leekduck"
    ]
   },
   {
-   "event": "Into the Wild",
-   "field": "featured",
-   "missingFrom": [
-    "leekduck"
-   ]
-  },
-  {
-   "event": "Into the Wild",
-   "field": "raids",
-   "missingFrom": []
-  },
-  {
-   "event": "Into the Wild",
-   "field": "research",
-   "missingFrom": []
-  },
-  {
-   "event": "Into the Wild",
-   "field": "shiny",
-   "missingFrom": []
-  },
-  {
-   "event": "Into the Wild",
+   "event": "Raid Day",
    "field": "moves",
    "missingFrom": [
     "leekduck"
    ]
   },
   {
-   "event": "Into the Wild",
-   "field": "tickets",
-   "missingFrom": [
-    "leekduck"
-   ]
-  },
-  {
-   "event": "Into the Wild",
-   "field": "dates",
-   "missingFrom": []
-  },
-  {
-   "event": "Minior Showers: Leonids",
-   "field": "bonuses",
-   "missingFrom": [
-    "leekduck"
-   ]
-  },
-  {
-   "event": "Minior Showers: Leonids",
+   "event": "Gigantamax Inteleon Max Battle Day",
    "field": "research",
    "missingFrom": [
-    "hub"
+    "official"
    ]
   },
   {
-   "event": "Super Mega Raid Day",
-   "field": "bonuses",
+   "event": "Pokémon Champions Celebration Event 2026",
+   "field": "shiny",
    "missingFrom": [
-    "leekduck"
+    "official"
    ]
   },
   {
-   "event": "Super Mega Raid Day",
-   "field": "research",
+   "event": "Tropical Paradise",
+   "field": "shiny",
    "missingFrom": [
-    "leekduck"
+    "official"
    ]
   },
   {
@@ -1188,38 +1258,24 @@
    "field": "dates",
    "missingFrom": [
     "hub"
-   ]
-  },
-  {
-   "event": "Super Mega Raid Day",
-   "field": "bonuses",
-   "missingFrom": [
-    "leekduck"
-   ]
-  },
-  {
-   "event": "Super Mega Raid Day",
-   "field": "research",
-   "missingFrom": [
-    "leekduck"
    ]
   }
  ],
  "errors": [
-  "https://leekduck.com/events/dynamax-trails-2026/: GO Pass parser: GO Pass source exceeds the 512 KiB safety limit"
+  "https://leekduck.com/events/twilight-wishes-2026/: GO Pass parser: img alt \"Night Scarf Umbreon\" does not match reward-name at rank 30 (basic)"
  ],
  "sourceFacetStaging": {
   "schemaVersion": 1,
   "publication": "audit-only",
   "sourceId": "leekduck",
-  "eligiblePages": 43,
-  "pagesWithFacets": 8,
+  "eligiblePages": 54,
+  "pagesWithFacets": 12,
   "duplicates": 0,
   "skippedLarge": 0,
   "counts": {
    "benefits": 50,
    "featuredMoves": 0,
-   "researchPrograms": 18,
+   "researchPrograms": 25,
    "unconfirmed": 0
   },
   "examples": [
@@ -1236,28 +1292,40 @@
     "researchProgramCount": 3
    },
    {
-    "sourceUrl": "https://leekduck.com/events/go-wild-area-gigantamax-machamp-power-up-timed-research/",
-    "benefitCount": 0,
-    "featuredMoveCount": 0,
-    "researchProgramCount": 2
-   },
-   {
-    "sourceUrl": "https://leekduck.com/events/november-communityday2026/",
-    "benefitCount": 0,
-    "featuredMoveCount": 0,
-    "researchProgramCount": 2
-   },
-   {
-    "sourceUrl": "https://leekduck.com/events/dynamax-trails-2026/",
-    "benefitCount": 0,
-    "featuredMoveCount": 0,
-    "researchProgramCount": 1
-   },
-   {
     "sourceUrl": "https://leekduck.com/events/twilight-wishes-2026/",
     "benefitCount": 0,
     "featuredMoveCount": 0,
     "researchProgramCount": 1
+   },
+   {
+    "sourceUrl": "https://leekduck.com/events/gigantamax-inteleon-max-battle-day-2026/",
+    "benefitCount": 0,
+    "featuredMoveCount": 0,
+    "researchProgramCount": 1
+   },
+   {
+    "sourceUrl": "https://leekduck.com/events/tropical-paradise-2026/",
+    "benefitCount": 0,
+    "featuredMoveCount": 0,
+    "researchProgramCount": 1
+   },
+   {
+    "sourceUrl": "https://leekduck.com/events/december-communityday2026/",
+    "benefitCount": 0,
+    "featuredMoveCount": 0,
+    "researchProgramCount": 3
+   },
+   {
+    "sourceUrl": "https://leekduck.com/events/pokemon-champions-celebration-event-2026/",
+    "benefitCount": 0,
+    "featuredMoveCount": 0,
+    "researchProgramCount": 1
+   },
+   {
+    "sourceUrl": "https://leekduck.com/events/choose-your-path-daydream-destinations-2026-12-15/",
+    "benefitCount": 0,
+    "featuredMoveCount": 0,
+    "researchProgramCount": 2
    },
    {
     "sourceUrl": "https://leekduck.com/events/duolingo-timed-research-2026/",
@@ -1270,25 +1338,33 @@
     "benefitCount": 0,
     "featuredMoveCount": 0,
     "researchProgramCount": 2
+   },
+   {
+    "sourceUrl": "https://leekduck.com/events/choose-your-path-daydream-destinations-2027-01-12/",
+    "benefitCount": 0,
+    "featuredMoveCount": 0,
+    "researchProgramCount": 2
+   },
+   {
+    "sourceUrl": "https://leekduck.com/events/choose-your-path-daydream-destinations-2027-01-26/",
+    "benefitCount": 0,
+    "featuredMoveCount": 0,
+    "researchProgramCount": 2
    }
   ],
   "errors": [],
   "canonicalLinks": {
    "publication": "staging-only",
-   "eligiblePages": 43,
-   "linkedPages": 41,
-   "unlinkedPages": 2,
+   "eligiblePages": 54,
+   "linkedPages": 53,
+   "unlinkedPages": 1,
    "ambiguousPages": 0,
    "duplicatePages": 0,
    "rejectedPages": 0,
    "unlinkedExamples": [
     {
-     "sourceUrl": "https://leekduck.com/events/max-mondays-2026-11-16",
-     "expectedAlias": "leekduck:max-mondays-2026-11-16"
-    },
-    {
-     "sourceUrl": "https://leekduck.com/events/raidhour20261118",
-     "expectedAlias": "leekduck:raidhour20261118"
+     "sourceUrl": "https://leekduck.com/events/clone-special-raid-day-2026",
+     "expectedAlias": "leekduck:clone-special-raid-day-2026"
     }
    ],
    "ambiguousExamples": [],
@@ -1303,13 +1379,31 @@
      "researchPrograms": 0
     },
     {
-     "eventId": "leekduck:cresselia-darkrai-in-5-star-raid-battles-november-2026",
+     "eventId": "leekduck:choose-your-path-daydream-destinations-2026-12-15",
      "sourceUrls": [
-      "https://leekduck.com/events/cresselia-darkrai-in-5-star-raid-battles-november-2026/"
+      "https://leekduck.com/events/choose-your-path-daydream-destinations-2026-12-15/"
      ],
      "benefits": 0,
      "featuredMoves": 0,
-     "researchPrograms": 0
+     "researchPrograms": 2
+    },
+    {
+     "eventId": "leekduck:choose-your-path-daydream-destinations-2027-01-12",
+     "sourceUrls": [
+      "https://leekduck.com/events/choose-your-path-daydream-destinations-2027-01-12/"
+     ],
+     "benefits": 0,
+     "featuredMoves": 0,
+     "researchPrograms": 2
+    },
+    {
+     "eventId": "leekduck:choose-your-path-daydream-destinations-2027-01-26",
+     "sourceUrls": [
+      "https://leekduck.com/events/choose-your-path-daydream-destinations-2027-01-26/"
+     ],
+     "benefits": 0,
+     "featuredMoves": 0,
+     "researchPrograms": 2
     },
     {
      "eventId": "leekduck:december-communityday2026",
@@ -1318,7 +1412,7 @@
      ],
      "benefits": 0,
      "featuredMoves": 0,
-     "researchPrograms": 0
+     "researchPrograms": 3
     },
     {
      "eventId": "leekduck:deoxys-normal-defense-attack-speed-formes-in-5-star-raid-battles-november-2026",
@@ -1339,27 +1433,18 @@
      "researchPrograms": 4
     },
     {
-     "eventId": "leekduck:dynamax-trails-2026",
+     "eventId": "leekduck:gigantamax-inteleon-max-battle-day-2026",
      "sourceUrls": [
-      "https://leekduck.com/events/dynamax-trails-2026/"
+      "https://leekduck.com/events/gigantamax-inteleon-max-battle-day-2026/"
      ],
      "benefits": 0,
      "featuredMoves": 0,
      "researchPrograms": 1
     },
     {
-     "eventId": "leekduck:eternamax-eternatus-max-battles-2026",
+     "eventId": "leekduck:go-pass-december-2026",
      "sourceUrls": [
-      "https://leekduck.com/events/eternamax-eternatus-max-battles-2026/"
-     ],
-     "benefits": 0,
-     "featuredMoves": 0,
-     "researchPrograms": 0
-    },
-    {
-     "eventId": "leekduck:february-communityday2027",
-     "sourceUrls": [
-      "https://leekduck.com/events/february-communityday2027/"
+      "https://leekduck.com/events/go-pass-december-2026/"
      ],
      "benefits": 0,
      "featuredMoves": 0,
@@ -1369,6 +1454,15 @@
      "eventId": "leekduck:hatch-day-december-2026",
      "sourceUrls": [
       "https://leekduck.com/events/hatch-day-december-2026/"
+     ],
+     "benefits": 0,
+     "featuredMoves": 0,
+     "researchPrograms": 0
+    },
+    {
+     "eventId": "leekduck:ho-oh-in-5-star-raid-battles-december-2026",
+     "sourceUrls": [
+      "https://leekduck.com/events/ho-oh-in-5-star-raid-battles-december-2026/"
      ],
      "benefits": 0,
      "featuredMoves": 0,
@@ -1393,9 +1487,9 @@
      "researchPrograms": 0
     },
     {
-     "eventId": "leekduck:max-battle-day-december-2026",
+     "eventId": "leekduck:lugia-in-5-star-raid-battles-december-2026",
      "sourceUrls": [
-      "https://leekduck.com/events/max-battle-day-december-2026/"
+      "https://leekduck.com/events/lugia-in-5-star-raid-battles-december-2026/"
      ],
      "benefits": 0,
      "featuredMoves": 0,
@@ -1411,15 +1505,6 @@
      "researchPrograms": 0
     },
     {
-     "eventId": "leekduck:max-mondays-2026-11-23",
-     "sourceUrls": [
-      "https://leekduck.com/events/max-mondays-2026-11-23/"
-     ],
-     "benefits": 0,
-     "featuredMoves": 0,
-     "researchPrograms": 0
-    },
-    {
      "eventId": "leekduck:max-mondays-2026-11-30",
      "sourceUrls": [
       "https://leekduck.com/events/max-mondays-2026-11-30/"
@@ -1429,45 +1514,36 @@
      "researchPrograms": 0
     },
     {
-     "eventId": "leekduck:mega-banette-in-mega-raids-november-2026",
+     "eventId": "leekduck:max-mondays-2026-12-07",
      "sourceUrls": [
-      "https://leekduck.com/events/mega-banette-in-mega-raids-november-2026/"
+      "https://leekduck.com/events/max-mondays-2026-12-07/"
      ],
      "benefits": 0,
      "featuredMoves": 0,
      "researchPrograms": 0
     },
     {
-     "eventId": "leekduck:mega-metagross-in-mega-raids-november-2026",
+     "eventId": "leekduck:max-mondays-2026-12-14",
      "sourceUrls": [
-      "https://leekduck.com/events/mega-metagross-in-mega-raids-november-2026/"
+      "https://leekduck.com/events/max-mondays-2026-12-14/"
      ],
      "benefits": 0,
      "featuredMoves": 0,
      "researchPrograms": 0
     },
     {
-     "eventId": "leekduck:minior-showers-eta-aquariids-2027",
+     "eventId": "leekduck:max-mondays-2026-12-21",
      "sourceUrls": [
-      "https://leekduck.com/events/minior-showers-eta-aquariids-2027/"
+      "https://leekduck.com/events/max-mondays-2026-12-21/"
      ],
      "benefits": 0,
      "featuredMoves": 0,
      "researchPrograms": 0
     },
     {
-     "eventId": "leekduck:minior-showers-perseids-2027",
+     "eventId": "leekduck:max-mondays-2026-12-28",
      "sourceUrls": [
-      "https://leekduck.com/events/minior-showers-perseids-2027/"
-     ],
-     "benefits": 0,
-     "featuredMoves": 0,
-     "researchPrograms": 0
-    },
-    {
-     "eventId": "leekduck:minior-showers-southern-delta-aquariids-2027",
-     "sourceUrls": [
-      "https://leekduck.com/events/minior-showers-southern-delta-aquariids-2027/"
+      "https://leekduck.com/events/max-mondays-2026-12-28/"
      ],
      "benefits": 0,
      "featuredMoves": 0,
@@ -1475,10 +1551,10 @@
     }
    ],
    "normalizedCounts": {
-    "events": 41,
+    "events": 53,
     "benefits": 50,
     "featuredMoves": 0,
-    "researchPrograms": 18,
+    "researchPrograms": 25,
     "disputed": 0,
     "unconfirmed": 0,
     "warnings": 0

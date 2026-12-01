@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-19T19:11:54.959Z",
+ "updated": "2026-12-01T06:22:47.317Z",
  "events": [
   {
    "id": "w-pokemon-fossil-museum-2026",
@@ -18,7 +18,7 @@
     }
    ],
    "status": "single",
-   "seen": "2026-11-19"
+   "seen": "2026-12-01"
   },
   {
    "id": "w-pokemon-jet-red-collaboration-event",
@@ -37,7 +37,7 @@
     }
    ],
    "status": "single",
-   "seen": "2026-11-19"
+   "seen": "2026-12-01"
   },
   {
    "id": "w-pok-mon-jet-red-collaboration",
@@ -56,7 +56,7 @@
     }
    ],
    "status": "single",
-   "seen": "2026-11-19"
+   "seen": "2026-12-01"
   },
   {
    "id": "w-pokemon-x-adidas",
@@ -94,7 +94,7 @@
     }
    ],
    "status": "official",
-   "seen": "2026-11-19"
+   "seen": "2026-12-01"
   },
   {
    "id": "w-pok-mon-go-partners-with-the-european-space-agency",
@@ -118,7 +118,7 @@
     }
    ],
    "status": "official",
-   "seen": "2026-11-19"
+   "seen": "2026-12-01"
   },
   {
    "id": "w-pokemon-go-x-esa-london",
@@ -280,7 +280,7 @@
     }
    ],
    "status": "official",
-   "seen": "2026-11-19"
+   "seen": "2026-12-01"
   },
   {
    "id": "w-celebrate-the-pok-mon-night-out-events-in-pok-mon-",
@@ -331,26 +331,6 @@
    "seen": "2026-10-24"
   },
   {
-   "id": "w-halloween",
-   "name": "Halloween 2026 Part 2",
-   "place": "",
-   "area": "Worldwide",
-   "scope": "global",
-   "start": "2026-11-01",
-   "end": "2026-11-05",
-   "datesKnown": true,
-   "sources": [
-    {
-     "id": "leekduck",
-     "name": "Leek Duck",
-     "url": "https://leekduck.com/events/halloween-2026-part-2/",
-     "auto": true
-    }
-   ],
-   "status": "single",
-   "seen": "2026-10-30"
-  },
-  {
    "id": "w-pok-mon-go-stamp-rally-sendai-and-tohoku",
    "name": "Pokémon GO Stamp Rally: Sendai and Tohoku",
    "place": "Sendai and Tohoku, Japan",
@@ -368,7 +348,7 @@
     }
    ],
    "status": "official",
-   "seen": "2026-11-19"
+   "seen": "2026-12-01"
   },
   {
    "id": "w-pok-mon-go-stamp-rally-mexico-city",
@@ -388,7 +368,7 @@
     }
    ],
    "status": "official",
-   "seen": "2026-11-19"
+   "seen": "2026-12-01"
   },
   {
    "id": "w-mexico-city-go-wild-area-2026",
@@ -422,46 +402,7 @@
     }
    ],
    "status": "official",
-   "seen": "2026-11-19"
-  },
-  {
-   "id": "w-celebrate-the-festival-of-lights-with-the-return-o",
-   "name": "Festival of Lights",
-   "place": "India",
-   "area": "Asia",
-   "scope": "regional",
-   "start": "2026-11-06",
-   "end": "2026-11-08",
-   "datesKnown": true,
-   "sources": [
-    {
-     "id": "official",
-     "name": "Pokémon GO (official)",
-     "url": "https://pokemongo.com/news/festival-of-lights-2026/"
-    }
-   ],
-   "status": "official",
-   "seen": "2026-11-19",
-   "mode": "in-game"
-  },
-  {
-   "id": "w-this-weekend-only-log-in-november-6-8-for-free-tim",
-   "name": "This weekend only! Log in November 6–8 for free Timed Research featuring Gigantamax Machamp",
-   "place": "",
-   "area": "Worldwide",
-   "scope": "global",
-   "start": "2026-11-06",
-   "end": "2026-11-08",
-   "datesKnown": true,
-   "sources": [
-    {
-     "id": "official",
-     "name": "Pokémon GO (official)",
-     "url": "https://pokemongo.com/news/gowildarea-2026-timed-research/"
-    }
-   ],
-   "status": "official",
-   "seen": "2026-11-19"
+   "seen": "2026-12-01"
   },
   {
    "id": "w-go-wild-area-2026-sendai-tohoku",
@@ -490,7 +431,27 @@
     }
    ],
    "status": "official",
-   "seen": "2026-11-19"
+   "seen": "2026-12-01"
+  },
+  {
+   "id": "w-celebrate-the-festival-of-lights-with-the-return-o",
+   "name": "Festival of Lights",
+   "place": "India",
+   "area": "Asia",
+   "scope": "regional",
+   "mode": "in-game",
+   "start": "2026-11-06",
+   "end": "2026-11-08",
+   "datesKnown": true,
+   "sources": [
+    {
+     "id": "official",
+     "name": "Pokémon GO (official)",
+     "url": "https://pokemongo.com/news/festival-of-lights-2026/"
+    }
+   ],
+   "status": "official",
+   "seen": "2026-12-01"
   },
   {
    "id": "w-go-wild-area-gigantamax-machamp-power-up-timed-res",
@@ -526,15 +487,10 @@
      "id": "official",
      "name": "Pokémon GO (official)",
      "url": "https://pokemongo.com/news/pokemon-run-30-2026/"
-    },
-    {
-     "id": "serebii",
-     "name": "Serebii",
-     "url": "https://www.serebii.net/pokemongo/reallifeevents.shtml"
     }
    ],
    "status": "official",
-   "seen": "2026-11-19"
+   "seen": "2026-12-01"
   },
   {
    "id": "w-pok-mon-30th-anniversary-mall-exploration-jewel",
@@ -553,7 +509,7 @@
     }
    ],
    "status": "official",
-   "seen": "2026-11-19"
+   "seen": "2026-12-01"
   },
   {
    "id": "w-pok-xciting-lands-at-changi-airport-and-jewel-get-",
@@ -610,7 +566,7 @@
     }
    ],
    "status": "official",
-   "seen": "2026-11-19"
+   "seen": "2026-12-01"
   },
   {
    "id": "w-gowildarea-global-osaka-gameplay-update",
@@ -729,7 +685,7 @@
     }
    ],
    "status": "official",
-   "seen": "2026-11-19"
+   "seen": "2026-12-01"
   },
   {
    "id": "w-pok-mon-run-30-malaysia",
@@ -748,27 +704,7 @@
     }
    ],
    "status": "official",
-   "seen": "2026-11-19"
-  },
-  {
-   "id": "w-eternamax-eternatus-max-battles",
-   "name": "Eternamax Eternatus Max Battles",
-   "place": "",
-   "area": "Worldwide",
-   "scope": "global",
-   "start": "2026-11-21",
-   "end": "2026-11-21",
-   "datesKnown": true,
-   "sources": [
-    {
-     "id": "leekduck",
-     "name": "Leek Duck",
-     "url": "https://leekduck.com/events/eternamax-eternatus-max-battles-2026/",
-     "auto": true
-    }
-   ],
-   "status": "single",
-   "seen": "2026-10-28"
+   "seen": "2026-12-01"
   },
   {
    "id": "w-max-battle-day-december",
@@ -807,7 +743,7 @@
     }
    ],
    "status": "official",
-   "seen": "2026-11-19"
+   "seen": "2026-12-01"
   },
   {
    "id": "w-pok-mon-run-30-jakarta",
@@ -826,7 +762,7 @@
     }
    ],
    "status": "official",
-   "seen": "2026-11-19"
+   "seen": "2026-12-01"
   },
   {
    "id": "w-december-communityday2026",
@@ -925,7 +861,26 @@
     }
    ],
    "status": "official",
-   "seen": "2026-11-19"
+   "seen": "2026-12-01"
+  },
+  {
+   "id": "w-pok-mon-30th-anniversary-mall-exploration-centralw",
+   "name": "Pokémon 30th Anniversary Mall Exploration: centralwOrld, Bangkok",
+   "place": "Thailand (centralwOrld, Bangkok)",
+   "area": "Asia",
+   "scope": "regional",
+   "start": "2027-01-09",
+   "end": "2027-02-28",
+   "datesKnown": true,
+   "sources": [
+    {
+     "id": "official",
+     "name": "Pokémon GO (official)",
+     "url": "https://pokemongo.com/news/apac-mall-exploration-2026/"
+    }
+   ],
+   "status": "official",
+   "seen": "2026-12-01"
   },
   {
    "id": "w-super-mega-raid-day-january",
@@ -948,25 +903,6 @@
    "seen": "2026-11-09"
   },
   {
-   "id": "w-pok-mon-30th-anniversary-mall-exploration-centralw",
-   "name": "Pokémon 30th Anniversary Mall Exploration: centralwOrld, Bangkok",
-   "place": "Thailand (centralwOrld, Bangkok)",
-   "area": "Asia",
-   "scope": "regional",
-   "start": "2027-01-11",
-   "end": "2027-02-28",
-   "datesKnown": true,
-   "sources": [
-    {
-     "id": "official",
-     "name": "Pokémon GO (official)",
-     "url": "https://pokemongo.com/news/apac-mall-exploration-2026/"
-    }
-   ],
-   "status": "official",
-   "seen": "2026-11-19"
-  },
-  {
    "id": "w-pok-mon-30th-anniversary-mall-exploration-sm-marik",
    "name": "Pokémon 30th Anniversary Mall Exploration: SM Marikina",
    "place": "Philippines (SM Marikina)",
@@ -983,7 +919,7 @@
     }
    ],
    "status": "official",
-   "seen": "2026-11-19"
+   "seen": "2026-12-01"
   },
   {
    "id": "w-january-communityday2027",
@@ -1022,7 +958,7 @@
     }
    ],
    "status": "official",
-   "seen": "2026-11-19"
+   "seen": "2026-12-01"
   },
   {
    "id": "w-max-battle-day-january",
@@ -1081,7 +1017,7 @@
     }
    ],
    "status": "official",
-   "seen": "2026-11-19"
+   "seen": "2026-12-01"
   },
   {
    "id": "w-february-communityday2027",
@@ -1140,7 +1076,7 @@
     }
    ],
    "status": "official",
-   "seen": "2026-11-19"
+   "seen": "2026-12-01"
   },
   {
    "id": "w-pokemon-go-tour-2027-los-angeles",
@@ -1178,7 +1114,7 @@
     }
    ],
    "status": "official",
-   "seen": "2026-11-19"
+   "seen": "2026-12-01"
   },
   {
    "id": "w-pokemon-go-tour-2027-global",
@@ -1216,7 +1152,26 @@
     }
    ],
    "status": "official",
-   "seen": "2026-11-19"
+   "seen": "2026-12-01"
+  },
+  {
+   "id": "w-new-year-s-2027",
+   "name": "New Year's 2027",
+   "place": "",
+   "area": "Worldwide",
+   "scope": "global",
+   "start": "2026-12-29",
+   "end": "2027-01-04",
+   "datesKnown": true,
+   "sources": [
+    {
+     "id": "leekduck",
+     "name": "Leek Duck",
+     "url": "https://leekduck.com/events/new-years-2027/"
+    }
+   ],
+   "status": "single",
+   "seen": "2026-12-01"
   },
   {
    "id": "w-go-wild-area-stamp-rally-details",
@@ -1236,6 +1191,86 @@
    ],
    "status": "official",
    "seen": "2026-11-17"
+  },
+  {
+   "id": "w-tropical-paradise",
+   "name": "Tropical Paradise",
+   "place": "",
+   "area": "Worldwide",
+   "scope": "global",
+   "start": "2026-12-01",
+   "end": "2026-12-07",
+   "datesKnown": true,
+   "sources": [
+    {
+     "id": "leekduck",
+     "name": "Leek Duck",
+     "url": "https://leekduck.com/events/tropical-paradise-2026/",
+     "auto": true
+    }
+   ],
+   "status": "single",
+   "seen": "2026-12-01"
+  },
+  {
+   "id": "w-pokemon-champions-celebration-event",
+   "name": "Pokemon Champions Celebration Event",
+   "place": "",
+   "area": "Worldwide",
+   "scope": "global",
+   "start": "2026-12-08",
+   "end": "2026-12-14",
+   "datesKnown": true,
+   "sources": [
+    {
+     "id": "leekduck",
+     "name": "Leek Duck",
+     "url": "https://leekduck.com/events/pokemon-champions-celebration-event-2026/",
+     "auto": true
+    }
+   ],
+   "status": "single",
+   "seen": "2026-12-01"
+  },
+  {
+   "id": "w-choose-your-path-daydream-destinations",
+   "name": "Choose Your Path Daydream Destinations 2026 12 15",
+   "place": "",
+   "area": "Worldwide",
+   "scope": "global",
+   "start": "2026-12-15",
+   "end": "2026-12-21",
+   "datesKnown": true,
+   "sources": [
+    {
+     "id": "leekduck",
+     "name": "Leek Duck",
+     "url": "https://leekduck.com/events/choose-your-path-daydream-destinations-2026-12-15/",
+     "auto": true
+    }
+   ],
+   "status": "single",
+   "seen": "2026-12-01"
+  },
+  {
+   "id": "w-winter-holiday",
+   "name": "Winter Holiday",
+   "place": "",
+   "area": "Worldwide",
+   "scope": "global",
+   "start": "2026-12-22",
+   "end": "2026-12-28",
+   "datesKnown": true,
+   "sources": [
+    {
+     "id": "leekduck",
+     "name": "Leek Duck",
+     "url": "https://leekduck.com/events/winter-holiday-2026/",
+     "auto": true
+    }
+   ],
+   "status": "single",
+   "seen": "2026-12-01"
   }
  ]
 }

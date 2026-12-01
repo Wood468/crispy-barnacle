@@ -1,8 +1,44 @@
 {
- "updated": "2026-11-23T05:55:07.068Z",
- "joinedThisRun": [],
+ "updated": "2026-12-01T06:22:48.302Z",
+ "joinedThisRun": [
+  {
+   "kept": "w-pokemon-fossil-museum-2026",
+   "dropped": "w-pok-mon-fossil-museum-2026",
+   "why": "same event"
+  },
+  {
+   "kept": "w-pok-mon-30th-anniversary-mall-exploration-ombak-kl",
+   "dropped": "w-pok-mon-30th-anniversary-mall-exploration-sm-mall-",
+   "why": "same event"
+  },
+  {
+   "kept": "w-pok-mon-30th-anniversary-mall-exploration-jewel",
+   "dropped": "w-pok-mon-30th-anniversary-mall-exploration-changi-a",
+   "why": "same event"
+  }
+ ],
  "same": [],
  "crossList": [],
- "maybe": [],
+ "maybe": [
+  {
+   "a": {
+    "id": "w-pok-mon-run-30-thailand",
+    "name": "Pokémon RUN 30: Bangkok",
+    "place": "Bangkok, Thailand (outdoor plaza in front of Central World)",
+    "start": "2027-01-09",
+    "end": "2027-01-10",
+    "list": "world"
+   },
+   "b": {
+    "id": "w-pok-mon-30th-anniversary-mall-exploration-centralw",
+    "name": "Pokémon 30th Anniversary Mall Exploration: centralwOrld, Bangkok",
+    "place": "Thailand (centralwOrld, Bangkok)",
+    "start": "2027-01-09",
+    "end": "2027-02-28",
+    "list": "world"
+   },
+   "why": "dates fit and 1 shared word"
+  }
+ ],
  "odd": []
 }
