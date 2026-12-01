@@ -39,13 +39,18 @@ export function judge(job, runs, now = Date.now()) {
 // Which jobs to warn about now: newly bad (warn), still bad and last told at least remindH ago (remind), and recovered.
 // prev.alertAt keeps when each bad job was last sent; an alerted job with no time on record is reminded straight away.
 // Silent AI checks (AI_WATCH) have their own daily repeat in aiSilent, so they are left out here.
+// A job with no good run on record whose latest run failed counts as failing too. A job whose row could not be read this run
+// keeps its alerted state, so its "running again" message still comes later.
+const isBad = r => r.state === "stale" || r.state === "failing" || (r.state === "never" && r.lastRunFailed);
 export function alerts(rows, prev, now = Date.now(), remindH = 24) {
-  const was = new Set((prev && prev.alerted) || []), at = (prev && prev.alertAt) || {};
-  const bad = rows.filter(r => (r.state === "stale" || r.state === "failing") && !AI_WATCH.includes(r.id));
+  const was = new Set((prev && prev.alerted) || []), at = (prev && prev.alertAt) || {}, seen = new Set(rows.map(r => r.id));
+  const bad = rows.filter(r => isBad(r) && !AI_WATCH.includes(r.id));
   const remind = bad.filter(r => was.has(r.id) && !(now - Date.parse(at[r.id]) < remindH * HOUR));
   return { warn: bad.filter(r => !was.has(r.id)), remind, recovered: rows.filter(r => r.state === "fresh" && was.has(r.id)),
-    alerted: rows.filter(r => r.state === "stale" || r.state === "failing").map(r => r.id) };
+    alerted: rows.filter(isBad).map(r => r.id).concat([...was].filter(id => !seen.has(id))) };
 }
+// What to save as alerted: unsent warnings are dropped (retried next run), recoveries Telegram refused are kept (retried next run).
+export const saveAlerted = (alerted, unsent, unrecovered) => alerted.filter(id => !unsent.has(id)).concat([...unrecovered]);
 const failingNow = r => r.state === "failing" || r.lastRunFailed;
 const lastGood = r => r.lastSuccess ? ". Last good run: " + r.lastSuccess.slice(0, 16).replace("T", " ") + " UTC." : ". It has no good run on record.";
 export const warnText = r => "⚠️ " + r.name + " has " + (failingNow(r) ? "been failing" : "gone quiet") + lastGood(r);
@@ -167,16 +172,16 @@ async function main() {
   }
 
   const prev = await readJson("data/health-state.json", { alerted: [] });
-  const a = alerts(rows, prev), alertAt = {}, unsent = new Set();
+  const a = alerts(rows, prev), alertAt = {}, unsent = new Set(), unrecovered = new Set();
   for (const id of a.alerted) if (prev.alertAt && prev.alertAt[id]) alertAt[id] = prev.alertAt[id];
   for (const r of a.warn) { if (await tg(warnText(r) + "\n\nhttps://pogo.michaelpuff.com")) alertAt[r.id] = new Date().toISOString(); else unsent.add(r.id); }
   for (const r of a.remind) if (await tg(remindText(r) + "\n\nhttps://pogo.michaelpuff.com")) alertAt[r.id] = new Date().toISOString();
-  for (const r of a.recovered) await tg("✅ " + r.name + " is running again.");
+  for (const r of a.recovered) if (!(await tg("✅ " + r.name + " is running again."))) unrecovered.add(r.id);
   const reg = await readJson("data/g47ix-infographics-review.json", {}), un = newUnmatched(reg.candidates, prev.unmatched);
   if (un.fresh.length) await tg("📌 " + un.fresh.length + " infographic" + (un.fresh.length > 1 ? "s match" : " matches") + " no event in the app: " + un.fresh.slice(0, 5).map(c => (c.title || c.id).slice(0, 60)).join("; ") + ".\nThe event may be missing from the app data.\n\nhttps://pogo.michaelpuff.com");
   const ai = aiSilent(rows, prev.aiAlertAt);
   if (ai.text) { if (process.env.DRY_RUN === "true") console.log("DRY_RUN would send:\n" + ai.text); else await tg(ai.text); }
-  await writeFile("data/health-state.json", JSON.stringify({ alerted: a.alerted.filter(id => !unsent.has(id)), alertAt, unmatched: un.all, aiAlertAt: ai.sent }, null, 1) + "\n");
+  await writeFile("data/health-state.json", JSON.stringify({ alerted: saveAlerted(a.alerted, unsent, unrecovered), alertAt, unmatched: un.all, aiAlertAt: ai.sent }, null, 1) + "\n");
   const old = await readJson("public/health.json", {});
   const same = JSON.stringify((old.jobs || []).map(j => [j.id, j.state])) === JSON.stringify(rows.map(j => [j.id, j.state]));
   const ageH = old.updated ? (Date.now() - Date.parse(old.updated)) / HOUR : 99;

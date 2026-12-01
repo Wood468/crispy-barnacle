@@ -131,3 +131,24 @@ test("job health also runs straight after each importer run", () => {
   assert.match(wf, /workflow_run:\s*\n\s*workflows: \["Event details importer"\]\s*\n\s*types: \[completed\]/);
   assert.match(readFileSync(new URL("../.github/workflows/event-importer.yml", import.meta.url), "utf8"), /^name: Event details importer$/m);
 });
+import { saveAlerted } from "../scripts/health.mjs";
+test("job health: unread jobs keep their alert state, never-good failing jobs alert, refused recoveries retry", () => {
+  const now = Date.parse("2026-11-30T12:00:00Z"), prev = { alerted: ["a"], alertAt: { a: "2026-11-30T10:00:00Z" } };
+  // ENG-2: a GitHub error left no row for "a" this run; it stays alerted, so a later fresh row still says "running again".
+  const gap = alerts([], prev, now);
+  assert.deepEqual(gap.alerted, ["a"]);
+  assert.deepEqual(alerts([{ id: "a", name: "A", state: "fresh" }], { alerted: gap.alerted }, now).recovered.map(r => r.id), ["a"]);
+  // ENG-3: no good run on record and the latest run failed.
+  const never = judge({ id: "n.yml", name: "New job", everyH: 1 }, { lastSuccess: null, lastConclusion: "failure" }, now);
+  assert.equal(never.state, "never");
+  assert.deepEqual(alerts([never], { alerted: [] }, now).warn.map(r => r.id), ["n.yml"]);
+  assert.match(warnText(never), /New job has been failing\. It has no good run on record\./);
+  assert.deepEqual(alerts([judge({ id: "n.yml", name: "New job", everyH: 1 }, { lastSuccess: null, lastConclusion: null }, now)], { alerted: [] }, now).warn, []);
+  // ENG-4: a "running again" message Telegram refused keeps the id, so it is sent next run; unsent warnings are dropped.
+  assert.deepEqual(saveAlerted(["b", "c"], new Set(["c"]), new Set(["a"])), ["b", "a"]);
+  assert.deepEqual(alerts([{ id: "a", name: "A", state: "fresh" }], { alerted: saveAlerted([], new Set(), new Set(["a"])) }, now).recovered.map(r => r.id), ["a"]);
+});
+test("job health retries its state push up to 3 times", () => {
+  const wf = readFileSync(new URL("../.github/workflows/health.yml", import.meta.url), "utf8");
+  assert.match(wf, /for try in 1 2 3; do\s*\n\s*git pull -q --rebase origin main\s*\n\s*node scripts\/validate-public-data\.mjs\s*\n\s*if git push origin HEAD:main; then break; fi/);
+});
