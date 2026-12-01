@@ -610,3 +610,24 @@ test("multilingual country alias does not survive a source-confirmed city split"
   const watched = JSON.parse(readFileSync(new URL("../data/watch-pages.json", import.meta.url), "utf8"));
   assert.ok(watched.pages.some(p => p.url === en), "canonical English page survives the importer discovery cap");
 });
+
+test("ended in-person events stay in the world catalogue after the 14-day cutoff; ended global events age out", async () => {
+  const { keepOldWorld } = await import("../scripts/importer/world.mjs");
+  const opts = { cutoff: "2026-11-17", today: "2026-12-01", now: Date.parse("2026-12-01T00:00:00Z") };
+  const official = [{ id: "official", name: "Pokémon GO (official)", url: "https://pokemongo.com/news/example/" }];
+  const base = { start: "2026-11-06", end: "2026-11-08", seen: "2026-10-01", sources: official };
+  assert.equal(keepOldWorld({ ...base, id: "w-city", scope: "regional" }, opts), true, "a past in-person event is history, not a deletion");
+  assert.equal(keepOldWorld({ ...base, id: "w-global", scope: "global" }, opts), false, "ended global events still age out");
+  assert.equal(keepOldWorld({ ...base, id: "w-rally", scope: "regional", start: "2026-11-02", end: "", ongoing: true, seen: "2026-11-20" }, opts), true,
+    "an ongoing event with no published end has not ended");
+});
+
+test("an ongoing event with no end is kept while its official page is watched, even when last seen over 30 days ago", async () => {
+  const { keepOldWorld, normUrl } = await import("../scripts/importer/world.mjs");
+  const opts = { cutoff: "2026-11-17", today: "2026-12-01", now: Date.parse("2026-12-01T00:00:00Z") };
+  const url = "https://pokemongo.com/en/news/example-rally/";
+  const rally = { id: "w-rally", scope: "regional", start: "2026-11-02", end: "", ongoing: true, seen: "2026-10-01",
+    sources: [{ id: "official", name: "Pokémon GO (official)", url }] };
+  assert.equal(keepOldWorld(rally, { ...opts, watchUrls: new Set([normUrl(url)]) }), true, "watched ongoing event is kept");
+  assert.equal(keepOldWorld(rally, { ...opts, watchUrls: new Set() }), false, "unwatched ongoing event not seen for 30 days ages out");
+});
