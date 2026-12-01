@@ -8,11 +8,20 @@ const elapsed = (s, now, delay) => !Number.isFinite(ms(s)) || now - ms(s) >= del
 export const INCIDENT_KEY = "event-importer";
 const allowedReasons = new Set(["importer-failed", "importer-stale", "live-data-stale", "live-data-mismatch", "unverified", "healthy"]);
 
+// Persist the first unverified observation, independent of repeated local refreshes.
+export function trackParity(previous, parity, now = Date.now()) {
+  if (parity === "match" || parity === "stale") return { state: parity, since: null };
+  const at = ms(previous);
+  const since = Number.isFinite(at) && at <= now ? previous : iso(now);
+  return { state: elapsed(since, now, 2 * HOUR) ? (parity === "mismatch" ? "mismatch" : "unavailable") : "unknown", since };
+}
+
 export function observeImporter(row, parity) {
   if (row?.lastRunFailed || row?.state === "failing") return { state: "bad", reason: "importer-failed" };
   if (row?.state === "stale") return { state: "bad", reason: "importer-stale" };
   if (parity === "stale") return { state: "bad", reason: "live-data-stale" };
   if (parity === "mismatch") return { state: "bad", reason: "live-data-mismatch" };
+  if (parity === "unavailable") return { state: "bad", reason: "unverified" };
   if (row?.state === "fresh" && parity === "match") return { state: "good", reason: "healthy" };
   return { state: "unknown", reason: "unverified" };
 }

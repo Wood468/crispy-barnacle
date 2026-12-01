@@ -33,8 +33,7 @@ export async function liveEventParity({ fetchImpl = globalThis.fetch, readLocal 
     }));
     if (matches.some(v => v === null)) return "unknown";
     if (matches.every(Boolean)) return "match";
-    // A fresh publication can legitimately wait for Cloudflare. Never report
-    // recovery during that window, and only escalate a mismatch after two hours.
-    return now - at >= 2 * HOUR ? "mismatch" : "unknown";
+    // The caller persists the grace period across successive publications.
+    return "mismatch";
   } catch { return "unknown"; }
 }

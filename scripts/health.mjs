@@ -4,7 +4,7 @@
 // Needs GITHUB_TOKEN and GITHUB_REPOSITORY (set by the workflow). Telegram is optional: TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID.
 import { readFile, writeFile } from "node:fs/promises";
 import { sendSystem, sendCritical } from "./telegram-health-delivery.mjs";
-import { observeImporter, incidentStep, recordIncidentAttempt, incidentMessage, dailyHealthDigest, recordDigestAttempt } from "./health-incidents.mjs";
+import { trackParity, observeImporter, incidentStep, recordIncidentAttempt, incidentMessage, dailyHealthDigest, recordDigestAttempt } from "./health-incidents.mjs";
 import { liveEventParity } from "./health-event-parity.mjs";
 import { lastCompleteAt } from "../src/store-validate.js";
 import { recoverStaleImporter } from "./importer-recovery.mjs";
@@ -184,7 +184,8 @@ async function main() {
   const importer = rows.find(r => r.id === "event-importer.yml");
   const parity = await liveEventParity();
   const observedAt = Date.now();
-  const planned = incidentStep(prev.criticalIncident, observeImporter(importer, parity), observedAt);
+  const trackedParity = trackParity(prev.parityProblemSince, parity, observedAt);
+  const planned = incidentStep(prev.criticalIncident, observeImporter(importer, trackedParity.state), observedAt);
   let criticalIncident = planned.incident;
   if (planned.action && process.env.GOFN_CRITICAL_ALERTS_ENABLED === "true" && process.env.DRY_RUN !== "true") {
     const result = await sendCritical(process.env, incidentMessage(criticalIncident, planned.action, importer?.lastSuccess));
@@ -198,7 +199,7 @@ async function main() {
     digestState = recordDigestAttempt(digestState, digest, ok, Date.now());
   }
   console.log("Live event data parity: " + parity);
-  await writeFile("data/health-state.json", JSON.stringify({ alerted: saveAlerted(a.alerted, unsent, unrecovered), alertAt, unmatched: un.all, aiAlertAt: ai.sent, criticalIncident, healthDigest: digestState }, null, 1) + "\n");
+  await writeFile("data/health-state.json", JSON.stringify({ alerted: saveAlerted(a.alerted, unsent, unrecovered), alertAt, unmatched: un.all, aiAlertAt: ai.sent, criticalIncident, healthDigest: digestState, parityProblemSince: trackedParity.since }, null, 1) + "\n");
   const old = await readJson("public/health.json", {});
   const same = JSON.stringify((old.jobs || []).map(j => [j.id, j.state])) === JSON.stringify(rows.map(j => [j.id, j.state]));
   const ageH = old.updated ? (Date.now() - Date.parse(old.updated)) / HOUR : 99;

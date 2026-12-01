@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { observeImporter, incidentStep, recordIncidentAttempt, incidentMessage, dailyHealthDigest, recordDigestAttempt, melbourneDay } from "../scripts/health-incidents.mjs";
+import { trackParity, observeImporter, incidentStep, recordIncidentAttempt, incidentMessage, dailyHealthDigest, recordDigestAttempt, melbourneDay } from "../scripts/health-incidents.mjs";
 import { liveEventParity, EVENT_DATA_PATHS } from "../scripts/health-event-parity.mjs";
 const H = 3600000, now = Date.parse("2026-12-01T06:00:00Z");
 const bad = observeImporter({state:"failing",lastRunFailed:true},"match");
@@ -76,5 +76,18 @@ test("live parity verifies all four actual JSON payloads and does not mistake sh
   assert.equal(await liveEventParity({readLocal,fetchImpl:async()=>new Response("",{status:503}),now}),"unknown");
   assert.equal(await liveEventParity({readLocal,fetchImpl,now:now+2*H}),"stale");
   const newLocal=async p=>Buffer.from(JSON.stringify({updated:new Date(now-1000).toISOString(),file:p}));
-  assert.equal(await liveEventParity({readLocal:newLocal,fetchImpl:mismatch,now}),"unknown");
+  assert.equal(await liveEventParity({readLocal:newLocal,fetchImpl:mismatch,now}),"mismatch");
+});
+
+test("parity grace persists across repeated new source publications and unavailable probes", () => {
+  let tracked=trackParity(null,"mismatch",now);
+  assert.equal(tracked.state,"unknown");
+  tracked=trackParity(tracked.since,"mismatch",now+H);
+  assert.equal(tracked.state,"unknown");
+  tracked=trackParity(tracked.since,"mismatch",now+2*H);
+  assert.equal(tracked.state,"mismatch");
+  assert.equal(observeImporter({state:"fresh"},tracked.state).state,"bad");
+  assert.equal(trackParity(tracked.since,"unknown",now+3*H).state,"unavailable");
+  assert.equal(observeImporter(null,"unavailable").state,"bad");
+  assert.deepEqual(trackParity(tracked.since,"match",now+3*H),{state:"match",since:null});
 });
