@@ -2,14 +2,12 @@
  "alerted": [
   "location-discovery.yml",
   "g47ix-infographics.yml",
-  "store-watch.yml",
   "discord_sync.yml",
   "ai-heartbeat-pipeline"
  ],
  "alertAt": {
   "location-discovery.yml": "2026-12-01T18:51:59.906Z",
   "g47ix-infographics.yml": "2026-12-01T18:52:00.542Z",
-  "store-watch.yml": "2026-12-01T06:23:39.943Z",
   "discord_sync.yml": "2026-12-01T18:52:00.898Z",
   "ai-heartbeat-pipeline": "2026-12-01T06:23:41.023Z"
  },
