@@ -47,6 +47,17 @@ test("only content hashes identify reposts, and a distinct image for the same ap
   assert.equal(possibleReplacement(after, [before], events).id, "old");
 });
 
+test("approved queue rows carry verified image bytes without stale event or season suggestions", () => {
+  const hash = imageHash("approved graphic");
+  const approved = { id: "approved", stagedPath: "/infographics/g47ix/approved.webp", stagedHash: hash,
+    reviewStatus: "published", eventMatch: { eventId: raid.id }, seasonGuess: { seasonId: season.id } };
+  const [row] = buildQueue({ candidates: [approved] }, canonicalMatchingEvents([raid])).items;
+  assert.equal(row.imageHash, hash);
+  assert.equal(row.linked, true);
+  assert.deepEqual(row.guesses, []);
+  assert.equal(row.seasonGuess, undefined);
+});
+
 test("season suggestions use catalogue IDs, learn a new announcement and roll over", () => {
   const candidate = { title: "Daydream Destinations — Eggs", ocrText: "Daydream Destinations 1 December to 1 March" };
   const future = { title: "Future Horizons spawns", ocrText: "Future Horizons March 1" };

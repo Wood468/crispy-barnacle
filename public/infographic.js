@@ -6,7 +6,7 @@
   if (!X || !G) return;
   var esc = G.esc;
   function safe(u) { return typeof u === 'string' && !(window.GOLIB && window.GOLIB.isPrivateLink(u)) && (/^https:\/\//.test(u) || /^\/img\/ext\/[\w.-]+$/.test(u) || /^\/infographics\/[\w.\/-]+$/.test(u)) ? u : ''; }
-  var INFO = null, SEASON_INFO = {};
+  var INFO = null, SEASON_INFO = {}, IMAGE_HASHES = new Map();
   var opener = null;
   /* Pictures you approved that the 2-hourly publish has not attached yet. Their image is already on the site and the decision is in
      the database, so they show on the event straight away; once published they come from event-info.json and drop out of this list. */
@@ -19,6 +19,10 @@
       window.GOLIB.jsonOrNull('/api/ig-decisions', o).then(function (j) { return j || {}; })
     ]).then(function (a) {
       var items = (a[0] && a[0].items) || [], dec = (a[1] && a[1].decisions) || [];
+      if (Array.isArray(a[0].items)) {
+        IMAGE_HASHES = new Map(items.filter(function (item) { return item && safe(item.image) && /^[a-f\d]{64}$/.test(item.imageHash); })
+          .map(function (item) { return [item.image, item.imageHash]; }));
+      }
       PENDING = [];
       dec.filter(function (d) { return d.status === 'approved'; }).forEach(function (d) {
         var it = items.filter(function (i) { return i.id === d.id; })[0];
@@ -53,20 +57,27 @@
   function otherEvents() {
     return [].concat(X.events() || [], X.regionalEvents ? X.regionalEvents() : [], X.worldEvents ? X.worldEvents() : []);
   }
+  function uniqueImages(images) {
+    var seen = new Set();
+    return images.filter(function (image) {
+      if (!image || !safe(image.url)) return false;
+      var hash = IMAGE_HASHES.get(image.url), key = hash ? 'sha256:' + hash : image.url;
+      if (seen.has(key)) return false;
+      seen.add(key);
+      return true;
+    });
+  }
   function eventInfo(ev, all) {
     if (ev.season && ev.season.label === 'Season') {
       var entry = Object.prototype.hasOwnProperty.call(SEASON_INFO, ev.id) ? SEASON_INFO[ev.id] : {};
       var seasonImages = (entry.infographics || []).concat(PENDING.filter(function (p) { return p.seasonId === ev.id; }).map(function (p) { return p.img; }));
-      return { infographics: seasonImages.filter(function (image, i) {
-        return image && safe(image.url) && seasonImages.findIndex(function (other) { return other && image.url === other.url; }) === i;
-      }) };
+      return { infographics: uniqueImages(seasonImages) };
     }
     var bare = String(ev.id || '').replace(/^[a-z]+:/, '');
     var hit = (window.GODEDUPE && GODEDUPE.findEventInfo ? GODEDUPE.findEventInfo(ev, all, otherEvents()) : (all[ev.id] || all[bare])) || {};
     var extra = pendingFor(ev);
-    if (!extra.length) return hit;
-    var have = (hit.infographics || []).map(function (i) { return i.url; });
-    return Object.assign({}, hit, { infographics: (hit.infographics || []).concat(extra.filter(function (i) { return have.indexOf(i.url) < 0; })) });
+    if (!hit.infographics && !extra.length) return hit;
+    return Object.assign({}, hit, { infographics: uniqueImages((hit.infographics || []).concat(extra)) });
   }
   function evById(id) { return X.events().find(function (e) { return e.id === id; }) || (window.GOSEASON ? GOSEASON.events().find(function (e) { return e.id === id; }) : null) || (X.raidSlots ? X.raidSlots().filter(function (e) { return e.id === id; })[0] : null) || (X.worldEvents ? X.worldEvents().filter(function (e) { return e.id === id; })[0] : null) || (X.regionalEvents ? X.regionalEvents().filter(function (e) { return e.id === id; })[0] : null); }
   /* A direct Event Details shortcut is shown only for published or

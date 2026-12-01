@@ -25,11 +25,13 @@ def check(browser, width):
                             has_touch=True, timezone_id="Australia/Melbourne", service_workers="block")
     page.clock.set_fixed_time(dt.datetime(2026, 12, 15, 5, tzinfo=dt.timezone.utc))
     page.add_init_script("localStorage.setItem('gofn-pin','test-season-pin')")
-    old = [image("bonuses", "Season bonuses"), image("eggs", "Season eggs")]
+    old = [image("bonuses", "Season bonuses"), image("eggs", "Season eggs"), image("bonuses-repost", "Season bonuses repost")]
     incoming = image("research", "Research breakthroughs")
     queue = {"items": [{"id": "research", "title": incoming["alt"], "image": incoming["url"],
                         "creator": "Creator", "source": "discord", "publishedAt": "2026-12-10",
-                        "seasonGuess": {"seasonId": FIRST["id"], "title": FIRST["name"]}}]}
+                        "seasonGuess": {"seasonId": FIRST["id"], "title": FIRST["name"]}},
+                       *[{"id": id, "linked": True, "image": old[index]["url"], "imageHash": "a" * 64}
+                         for id, index in [("bonuses", 0), ("bonuses-repost", 2)]]]}
     info = {"events": {}, "seasons": {
         FIRST["id"]: {"infographics": old},
         NEXT["id"]: {"infographics": [image("future", "Next season spawns")]}

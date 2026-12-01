@@ -509,9 +509,10 @@ export function buildQueue(reg, events) {
     linked: c.reviewStatus === "published",
     id: c.id, title: String(c.title || "").slice(0, 160), image: c.stagedPath, post: publicSourceUrl(c.url), creator: c.creator || "", source: c.source || "unknown", publishedAt: c.publishedAt || "",
     note: c.reviewNote || "", history: !!c.history, signals: c.signals || [], text: String(c.ocrText || "").slice(0, 700),
-    ...(c.seasonGuess ? { seasonGuess: c.seasonGuess } : {}),
+    ...(c.stagedHash ? { imageHash: c.stagedHash } : {}),
+    ...(c.seasonGuess && c.reviewStatus !== "published" ? { seasonGuess: c.seasonGuess } : {}),
     ...(c.replacementFor ? { replacementFor: c.replacementFor } : {}),
-    guesses: withAi(c, (c.eventMatch && c.eventMatch.alternatives) || (c.eventMatch ? [{ eventId: c.eventMatch.eventId, eventTitle: c.eventMatch.eventTitle, score: c.eventMatch.score }] : []), events)
+    guesses: c.reviewStatus === "published" ? [] : withAi(c, (c.eventMatch && c.eventMatch.alternatives) || (c.eventMatch ? [{ eventId: c.eventMatch.eventId, eventTitle: c.eventMatch.eventTitle, score: c.eventMatch.score }] : []), events)
   }));
   return { updated: new Date().toISOString(), items };
 }
