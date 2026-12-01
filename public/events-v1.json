@@ -11643,7 +11643,7 @@
     },
     "imageReviewed": true,
     "contentHash": "9c1e84fa3e57a9dc254240da56abb3e0fe3ea75b86697d72cfd7a5408efad52a",
-    "revision": 238,
+    "revision": 240,
     "amended": true,
     "native": false,
     "collection": "events"
@@ -20809,6 +20809,11 @@
      "name": "Leek Duck",
      "trust": "community",
      "url": "https://leekduck.com/events/deoxys-normal-defense-attack-speed-formes-in-5-star-raid-battles-november-2026/"
+    },
+    {
+     "label": "G47IX",
+     "trust": "community",
+     "observed": "2026-12-01"
     }
    ],
    "pokemon": [
@@ -23187,6 +23192,11 @@
      "name": "Leek Duck",
      "trust": "community",
      "url": "https://leekduck.com/events/gigantamax-inteleon-max-battle-day-2026/"
+    },
+    {
+     "label": "G47IX",
+     "trust": "community",
+     "observed": "2026-12-01"
     }
    ],
    "pokemon": [],
@@ -33267,6 +33277,11 @@
      "name": "Leek Duck",
      "trust": "community",
      "url": "https://leekduck.com/events/pokemon-champions-celebration-event-2026/"
+    },
+    {
+     "label": "G47IX",
+     "trust": "community",
+     "observed": "2026-12-01"
     }
    ],
    "pokemon": [
@@ -39139,7 +39154,7 @@
     },
     "imageReviewed": true,
     "contentHash": "5ef2469d0bea8fc2039b70990141252fa3192ca3c7909b2b4a02b856cb222a87",
-    "revision": 253,
+    "revision": 255,
     "amended": true,
     "native": false,
     "collection": "source-details"
@@ -47146,6 +47161,11 @@
      "name": "Leek Duck",
      "trust": "community",
      "url": "https://leekduck.com/events/tropical-paradise-2026/"
+    },
+    {
+     "label": "G47IX",
+     "trust": "community",
+     "observed": "2026-12-01"
     }
    ],
    "pokemon": [
@@ -90076,7 +90096,7 @@
      "end": "2027-04-11"
     },
     "contentHash": "84950064738e11a798ef98f9fd6ab913640b138fb1594e38612f64db09c4dd24",
-    "revision": 226,
+    "revision": 228,
     "amended": false,
     "native": false,
     "collection": "world-events"

@@ -7,14 +7,159 @@
   "eventImages": {},
   "candidates": [
     {
+      "id": "discord:1577225381310890096",
+      "source": "discord",
+      "creator": "",
+      "title": "g47ix TROPICAL",
+      "publishedAt": "2026-12-01T07:30:34.335000+00:00",
+      "imageUrl": "https://cdn.discordapp.com/attachments/886998693897719819/1575210561572966491/g47ix_TROPICAL_.png?ex=6b0fb4e7&is=6b0e6367&hm=da0eda5833d3b9a15b14b9f34218025028d6fb9567cb88d3bc6de4d1affc098d&",
+      "reviewStatus": "needs_review",
+      "decision": "pending",
+      "ocrChecked": true,
+      "ocrText": "local time AY P ICAL \"3 aT 7 ADISE 64) oe DEC DEC 10:00 am _ 8:00 pm \\“<, New New Fast Move NEW Shiny & POKEMON PYUKUMUKU AC) ww Ze @ SOAK Additional ++ ++ ++ ++ Ame Spawns ++ ++ oe Ne ea ie DEC DEC 4 7 ee 0~x® ee ++ il & .— Bw / t+ ++ SUPER ~ Slowbro MAX DEBUT Mega Energy ws ( <M [CHILLING WATER¢ ] ++ 2 Earn 5x Mega Energy by exploring GO Pass Deluxe GO Pass - | MP 2 Raid xP fj with Slowpoke family as your buddy $4.99 Follow for more G47|X £) () ax @ www.g47ix.pro",
+      "eventMatch": {
+        "eventId": "smr1",
+        "eventTitle": "Super Mega Raid Day",
+        "score": 0.627,
+        "confidence": "medium",
+        "matchedTerms": [
+          "super",
+          "mega",
+          "raid",
+          "debut",
+          "shiny",
+          "time",
+          "local"
+        ],
+        "alternatives": [
+          {
+            "eventId": "smr1",
+            "eventTitle": "Super Mega Raid Day",
+            "score": 0.627
+          },
+          {
+            "eventId": "leekduck:super-mega-raid-day-january-2027",
+            "eventTitle": "Super Mega Raid Day",
+            "score": 0.603
+          },
+          {
+            "eventId": "leekduck:super-mega-raid-day-january-30-2027",
+            "eventTitle": "Super Mega Raid Day",
+            "score": 0.603
+          }
+        ],
+        "method": "title-to-public/data.json heuristic",
+        "requiresHumanVerification": true
+      },
+      "reviewNote": "Match is not strong enough (medium).",
+      "signals": [
+        "picture text names the event"
+      ],
+      "matchScore": 3,
+      "stagedPath": "/infographics/g47ix/discord-1577225381310890096.png"
+    },
+    {
+      "id": "discord:1577225326935933031",
+      "source": "discord",
+      "creator": "",
+      "title": "Incubator GOPass",
+      "publishedAt": "2026-12-01T07:30:21.371000+00:00",
+      "imageUrl": "https://cdn.discordapp.com/attachments/886998693897719819/1574894125650673825/Incubator_GOPass.png?ex=6b0f36f3&is=6b0de573&hm=725edba0fbcaecc70d359704ea54c0479196678e71f4e9bd7edc0f7004c568fe&",
+      "reviewStatus": "needs_review",
+      "decision": "pending",
+      "ocrChecked": true,
+      "ocrText": "Starting @ GO Pass: = So December > FREE DELUXE Timed Incubator Kyurem aor Additional ee encounters Nn — Gas —_ AND MORE AND MORE pos Tier 1 - Rank 1 | Increased XP from Friendship level-ups and 2* Friendship bonus dmg in raids. Tier 2 - Rank 25 Tier 2 - Rank 25 Open up to 40 Gifts per day Open up to 50 Gifts per day Receive up to 125 Gifts per day Receive up to 150 Gifts per day Hold 10 more Gifts Hold 20 more Gifts Tier 4 - Rank 75 | Increased Stardust and XP from hatching Eggs * > From January 2-3, there’s no daily limit on the number of GO Points you can earn! Follow formore G47|X £) Ox i [> www.g47ix.pro",
+      "eventMatch": {
+        "eventId": "leekduck:go-pass-december-2026",
+        "eventTitle": "GO Pass: December",
+        "score": 0.789,
+        "confidence": "high",
+        "matchedTerms": [
+          "pass",
+          "december"
+        ],
+        "alternatives": [
+          {
+            "eventId": "leekduck:go-pass-december-2026",
+            "eventTitle": "GO Pass: December",
+            "score": 0.789
+          },
+          {
+            "eventId": "leekduck:january-communityday2027",
+            "eventTitle": "January Community Day",
+            "score": 0.789
+          },
+          {
+            "eventId": "leekduck:december-communityday2026",
+            "eventTitle": "December Community Day 2026",
+            "score": 0.529
+          }
+        ],
+        "method": "title-to-public/data.json heuristic",
+        "requiresHumanVerification": true
+      },
+      "reviewNote": "Two events look alike. Please choose.",
+      "signals": [
+        "picture text names the event"
+      ],
+      "matchScore": 3,
+      "stagedPath": "/infographics/g47ix/discord-1577225326935933031.png"
+    },
+    {
+      "id": "discord:1577027519234842656",
+      "source": "discord",
+      "creator": "",
+      "title": "C RD",
+      "publishedAt": "2026-11-30T18:24:20.340000+00:00",
+      "imageUrl": "https://cdn.discordapp.com/attachments/886998693897719819/1577022045584363600/C_RD.png?ex=6b0fb47b&is=6b0e62fb&hm=1a51a6ab780f65913d0e90104387aa08eaf286e6c6aafe33bc75a714173d8c30&",
+      "reviewStatus": "needs_review",
+      "decision": "pending",
+      "ocrChecked": true,
+      "ocrText": "fF 7 {} A f, ye ¥ (Ba 4 ‘> ALL DAY A We a) ta 4 Remored Mewtwo 2:00 pm - 5:00 pm | aN 4 ~ Kanto Starters ‘ and Pikachu a) 6:00 am - 2:00 pm No 5% 5:00 pm - Gea were 4 CLONE RAID DAY Featured Attack eae ws 4p » 6 Up to 5 additional Remote Raid limit Psystrike daily Raid Passes will be increased to 20 Shiny for Armored Mewtwo y nel ayers) co 4 OPTIONAL >, Cree ticket daily Raid Passes Up to 8 additional 50% more XP 2x Stardust chance to Increased ce USD from Gyms XP from Raids from Raids get Rare 12:00 am - 11:59 pm oe (daily total of 14) i < Candy XL d www.g47ix.pro Follow formore GA7|X £) (co) @ X i L > |",
+      "eventMatch": {
+        "eventId": "leekduck:raid-day-december-2026",
+        "eventTitle": "Raid Day",
+        "score": 0.795,
+        "confidence": "high",
+        "matchedTerms": [
+          "raid",
+          "day",
+          "clone"
+        ],
+        "alternatives": [
+          {
+            "eventId": "leekduck:raid-day-december-2026",
+            "eventTitle": "Raid Day",
+            "score": 0.795
+          },
+          {
+            "eventId": "leekduck:raid-day-february-2027",
+            "eventTitle": "Raid Day",
+            "score": 0.79
+          },
+          {
+            "eventId": "smr1",
+            "eventTitle": "Super Mega Raid Day",
+            "score": 0.454
+          }
+        ],
+        "method": "title-to-public/data.json heuristic",
+        "requiresHumanVerification": true
+      },
+      "reviewNote": "Two events look alike. Please choose.",
+      "signals": [],
+      "matchScore": 0,
+      "stagedPath": "/infographics/g47ix/discord-1577027519234842656.png"
+    },
+    {
       "id": "discord:1576862988156149810",
       "source": "discord",
       "creator": "",
       "title": "GBL psd",
       "publishedAt": "2026-11-30T07:30:33.074000+00:00",
       "imageUrl": "https://cdn.discordapp.com/attachments/886998693897719819/1574788971488346242/GBL_psd.png?ex=6b0ed504&is=6b0d8384&hm=d007f37127dc897d2a6541143b66eb920af0d6a189ed87b9910532fdbecd2223&",
-      "reviewStatus": "needs_review",
-      "decision": "pending",
+      "reviewStatus": "rejected",
+      "decision": "rejected",
       "ocrChecked": true,
       "ocrText": "KEN GBL UPDATE AX) I 2 * End-of-Season rewards will be available on the battle screen DEC MAR (Mea * Your GO Battle League rank will be reset. 1:00 p.m. PST. 1:00 p.m. PST aN b>: he + of <a SEASON REWARDS tog GUARANTEED Ww TD ZF AT RANK-UP Ber ¥ aK &; Elite Charged TM, Winona and an Elite Fast TM avatar items Vem Ye as an end-of-season Hat Topand gloves Leggins and shoes Pose Qe Ai, reward Every GO Battle Thursday > Ap Thursday 4« Stardust You can play \"ee ss | AEE JE 12:00 am - 11:59 pm i from wins 10 sets/day Attack Changes Psystrike Sandsear Storm Synchronoise Triple Axel Energy cost increased Power: 60 > 70 Power: 80 > 65 3 Energy cost decreased - Energy cost decreased Rock Slide Wildbolt Storm Brutal Swing Cross Chop Power: 75 > 70 Power: 60 > 70 Power: 55 > 60 Power: 55 > 60 Energy cost decreased Mud Bomb Heat Rock Throw Power: 65 > 75 Bleakwind Storm Dig Wave Energy cost increased Power: 60 > 70 - decreased Energy cost Power: 75 > 85 e decreased Energy generation Attack Availability OG ey, | mn fi Volt Karate VA Water Switch 26 fall Oe) (e= Ble Chop ry § OOF ry, Lunge Dynami Punch ae od (hy) Mystica Rs g mo Dig o= Jo=dje 7) YA wD 3 Axel vp ee va Beam > Z iW ’ 6 Sed Aa Rock aS Fangs Psychic m& sl Ws a LO if mm Check the full GBL schedule: pokemongo.com/news/ go-battle-league-daydream-destinations Follow for more G47|X £) @xX ae www.g47ix.pro",
       "eventMatch": {
@@ -50,7 +195,9 @@
       "reviewNote": "Match is not strong enough (medium).",
       "signals": [],
       "matchScore": 0,
-      "stagedPath": "/infographics/g47ix/discord-1576862988156149810.webp"
+      "stagedPath": "/infographics/g47ix/discord-1576862988156149810.webp",
+      "publishedEvents": [],
+      "publishedTargets": []
     },
     {
       "id": "discord:1576862986021244984",
@@ -59,8 +206,8 @@
       "title": "SEASON DD",
       "publishedAt": "2026-11-30T07:30:32.565000+00:00",
       "imageUrl": "https://cdn.discordapp.com/attachments/886998693897719819/1574789289944948909/SEASON_DD.png?ex=6b0ed550&is=6b0d83d0&hm=35cfdf68dfd0b277d70d7211cb1e293fdf3588700d0dd2761a60a12afe2a46de&",
-      "reviewStatus": "needs_review",
-      "decision": "pending",
+      "reviewStatus": "rejected",
+      "decision": "rejected",
       "ocrChecked": true,
       "ocrText": "2026 2027 WELCOME iKe) VPokSMoy ee 10:00 AM 10:00 AM Woke Noy, LA/KAOHSIUNG GLOBAL New Research Breakthrough Complete Field Research and unlock encounters AX ett with season-themed Pokémon each week. A He way ss —_ | Pokémon 4. New Mega od ¥ Pokémon Debuts ° 4) Debut tke Pyukumuku Wishiwashi Frosslass Drampa ‘ As ‘Cee: +. + ++ ++ + . oe + mS aN — New Max Battle Dynamax Day ne > Max Scenic | YT. oe | Wednesday ) GO Battle y re RR ¢ 7 2 ON Monday Tuesday 3 Raid Hour Thursday Sw Friday cs Sunday One Rare Candy XL Featuring up to 20 One Rare Candy XL Complete a total of up to 3 Special Trades More Pokémon in the for completing different Categories for completing 50 GBL Battles 2 Candy XL from trade wild and Boosted Max Battles. in-person Enter up to 5 Showcases in-person Raid Battles. 4* Win Stardust incense on Routes Incr. chance of Lucky Trade Encounter Mateo 3x V7 Pe fo ME ee Rank 1 Rank 25 Rank 50 Rank 75 GO PASS Increased XP from Friendship level-ups Increased Gift 2 Daily Adventure Increased XP and i BONUSES 2x Friendship bonus damage in raids limits Incense duration Stardust from aay hatching Eggs ++ ++ ++ t+ 0 is + 3 - a + me +. ++ ++ ++ + Ae, a + B 6 * Adventure é Hn. Adventure | $= — *\\ % p Syne Sync Follow for more Route Mateo > Ps 7km Rewards GA7IXOO axl eggs 5 Mat x www.g47ix.pro",
       "eventMatch": {
@@ -107,7 +254,9 @@
         "picture text names the event"
       ],
       "matchScore": 2,
-      "stagedPath": "/infographics/g47ix/discord-1576862986021244984.webp"
+      "stagedPath": "/infographics/g47ix/discord-1576862986021244984.webp",
+      "publishedEvents": [],
+      "publishedTargets": []
     },
     {
       "id": "discord:1576862981042479108",
@@ -234,8 +383,8 @@
       "title": "CC DECEMBER",
       "publishedAt": "2026-11-29T07:30:18.894000+00:00",
       "imageUrl": "https://cdn.discordapp.com/attachments/886998693897719819/1574877132201394216/CC_DECEMBER_.png?ex=6b0d2ce0&is=6b0bdb60&hm=438846d6a2af3dd1ef17d5148c73716ffa2fd3f5ca50dbf95b6e59c48d2bbd09&",
-      "reviewStatus": "needs_review",
-      "decision": "pending",
+      "reviewStatus": "weekly",
+      "decision": "",
       "ocrChecked": true,
       "ocrText": "12.2026 A ff 9 d Research Breakthrough ©) DECEMBER ae with Season-themed Pokémon each week. Complete Field Research and unlock encounters in Pokémon GO! D i mar | Vf . 4 » 4 ©. Showcase Wednesday GO Battle #S Friendship Scenic 4% Monday Tuesday @ Raid Hour Thursday SW Friday ct, Sunday E> CD 44> GFA Gz Gri One Rare Candy XL Featuring up to 20 One Rare Candy XL Complete a total of up to 3 Special Trades More Pokémon in the wild and Boosted for completing in-person different Categories in-person Raid Battles. for completing 50 GBL Battles 2 Candy XL from trade incense on Routes Max Battles. Enter up to 5 Showcases 4x Win Stardust Incr. chance of Lucky Trade Encounter Mateo 3x ++ Mud) ++ ye We ye ae ne iV pA vert NDO REGIDRAGO HO-OH LUGI TORNADUS/THUNDURUS, al 69739 ©9359 (5255 525 ESozE9 , 4 er ++ . 9 A ++ OF. “Ve 24 aS te <> SLOWBRO | SKARMORY GLALIE FALINKS ee mp IBEE > 22 v:c) ems eoz ACY eS ++ ae * es ips ai oa @ es OGO = ~ ALOLAN ® Sy in ae SANDSH MAGIKARP | 30 NOV | 7DEC 14 DEC 21 DEC 28 DEC pas) a Ss These Dynamax Pokémon appear in Max Battles throughout the Daydream Destinations Season. 31 ‘8 ++ 24] ++ DEC ABA Paarl 18g S SPOTLIGHT WIMPOD STARLY BERGMI DELIBI MINU &P HOUR 2x Catch XP mroniorcnty B neon @ @ mewnconty “a “ ¢ 6 PS KE 406 x Tropical Max 2999 Meteo iower ww, ty Paradise Battle Day Geminids kin 2x3 b SibEC > 14 vec BRL bee ) 16 otc er WW Ves G COMM T DAY o” fa @) ] 2026 Recap Raid Day Holiday Hatch Day Gai «> ° Epes ED ee ‘“ HAD 6 Follow for more New Year’s D",
       "eventMatch": {
@@ -282,7 +431,10 @@
         "picture text names the event"
       ],
       "matchScore": 2,
-      "stagedPath": "/infographics/g47ix/discord-1576500540815319184.webp"
+      "stagedPath": "/infographics/g47ix/discord-1576500540815319184.webp",
+      "overview": "month",
+      "publishedEvents": [],
+      "publishedTargets": []
     },
     {
       "id": "discord:1576138189884629014",
@@ -291,8 +443,8 @@
       "title": "M Clefable RD",
       "publishedAt": "2026-11-28T07:30:27.700000+00:00",
       "imageUrl": "https://cdn.discordapp.com/attachments/886998693897719819/1568018401279086592/M_Clefable_RD.png?ex=6b0b4b6f&is=6b09f9ef&hm=1c9be5da1e68a10ae3b19be23249828bf132fdb3ea0949d4295775ef23385c0e&",
-      "reviewStatus": "needs_review",
-      "decision": "pending",
+      "reviewStatus": "rejected",
+      "decision": "rejected",
       "ocrChecked": true,
       "ocrText": "i. Ss ofS 7) 28 a x NOV re CD) 2:00 - 5:00 pm pm Cle » ° Use Mega Pokémon to break shields ei Weakness as vee @ :940® Ss) 1392 CP/1741 CP t+ S&S OA. x Pv Bs \"ee Up to 5 additional Remote Raid limit Increased chance Clefable will GS daily Raid Passes will be increased to encounter have one Mega from Gyms to 20 Shiny Level unlocked OPTIONAL An additional An additional Increased Event ticket Up to 8 additional 5,000 XP from 5,000 stardust chance to daily Raid Passes 5 USD from Gyms Super Mega from Super get Rare 2:00 pm - 5:00 pm (daily total of 14) Raids Mega Raids Candy XL ee ® Super Mega Raids may New 8 Level: Use Dynamic Punch+ a only appear at certain — Max Adventure Effect Gyms, check them at: to break = pokemongo.com/map two shields Gs GLOBAL Complete Raids to unlock Based on the Global Challenge results, Mega Clefable will receive (CHALLENGE Global Challenge rewards a damage boost for Moonblast+ and a CP boost from Nov 30 - Dec 13 noo www.g47ix.pro Follow formore GA7|X £) CO) ax i L > |",
       "eventMatch": {
@@ -341,7 +493,9 @@
         "posted around the event"
       ],
       "matchScore": 5,
-      "stagedPath": "/infographics/g47ix/discord-1576138189884629014.webp"
+      "stagedPath": "/infographics/g47ix/discord-1576138189884629014.webp",
+      "publishedEvents": [],
+      "publishedTargets": []
     },
     {
       "id": "discord:1575522629195014205",
@@ -350,8 +504,8 @@
       "title": "Clefable",
       "publishedAt": "2026-11-26T14:44:26.595000+00:00",
       "imageUrl": "https://cdn.discordapp.com/attachments/1087756541668630638/1575518009986908261/Counter_SM_Clefable.png?ex=6b0992fd&is=6b08417d&hm=7305b32345f5538dd00307ca6a253aa80ce3c191ac00798457c7d7d9855f3818&",
-      "reviewStatus": "needs_review",
-      "decision": "pending",
+      "reviewStatus": "rejected",
+      "decision": "rejected",
       "ocrChecked": true,
       "ocrText": "ay ee 28 NOV #036 rLErAMn EO \"Some scientists believe that it gazes + intently at the sky on nights with a full moon because it’s homesick.\" a Weaknesses Qa ome (9 le aa ga Pokémon to break shields heal them after every raid! % 1392 CP %ws 1741 CP_ Boost qs Windy Cloudy iA Ad, © Metal Claw @ Me We 4 ade © Metal Claw & % © Bullet P; © Behemoth Bash (= © Behemoth Blade fa © Sunsteel Strike co} Meteog Mash (5 77 jaz 4 »~ @ Thunder Shock © Bullet Punch U7 <S @ Thunder Fang ® Ice Fang >. @ Zap Cannon+ © Meteor a @ Discharge+ @ Ice Burn (2 v; A Wu aXe \\ y’ | if © Metal Claw ® Charge Beam @ Thunder Shoc sae © Iron Head @ Fusion Bolt 5 @ Sludge Bomb ®@ Discharge tw Cy _S Remember to use proper counters, Party Play Follow for more: and Zacian’s or Mewtwo X Adventure Effect if needed ‘aa Sy) G47Ix Q@0@X@B | g47ix.pro",
       "eventMatch": {
@@ -385,7 +539,9 @@
       "reviewNote": "Match is not strong enough (low).",
       "signals": [],
       "matchScore": 0,
-      "stagedPath": "/infographics/g47ix/discord-1575522629195014205.webp"
+      "stagedPath": "/infographics/g47ix/discord-1575522629195014205.webp",
+      "publishedEvents": [],
+      "publishedTargets": []
     },
     {
       "id": "discord:1575308493492060292",
@@ -394,8 +550,8 @@
       "title": "GMAX Inteleon",
       "publishedAt": "2026-11-26T00:33:32.665000+00:00",
       "imageUrl": "https://cdn.discordapp.com/attachments/886998693897719819/1575303682122195015/GMAX_Inteleon.png?ex=6b08cb61&is=6b0779e1&hm=a9e6e4f30be441d8b0a27ab666a08cd7ab19586b9a417690354ee048f19c5ee2&",
-      "reviewStatus": "needs_review",
-      "decision": "pending",
+      "reviewStatus": "published",
+      "decision": "approved",
       "ocrChecked": true,
       "ocrText": "local time AG, o) a ™ (= al 2:00 pm to 5:00 pm A i\\e. Zz 4 Se ———— S py 2 Ss & f, Remote Raid limit New shiny increased to 20 , intcloon 3attle Day ===> All Power Spots will y Up to 3 Max Particle The following bonus host G-Max Battles rs Special Trades 8x MP from will be active from and will refresh more PON collection limit Power Spots 12:00 am to 5:00 pm bi frequently for the day. increased to 1,600 P,P — local time. 2x Max Particles from exploring 1/4 adventuring distance to receive Max Particles. www.g47ix.pro Follow for more G47|X £) Ox i) [>",
       "eventMatch": {
@@ -430,7 +586,12 @@
       "reviewNote": "Two events look alike. Please choose.",
       "signals": [],
       "matchScore": 0,
-      "stagedPath": "/infographics/g47ix/discord-1575308493492060292.webp"
+      "stagedPath": "/infographics/g47ix/discord-1575308493492060292.webp",
+      "publishedEvent": "leekduck:gigantamax-inteleon-max-battle-day-2026",
+      "publishedEvents": [
+        "leekduck:gigantamax-inteleon-max-battle-day-2026"
+      ],
+      "publishedTargets": []
     },
     {
       "id": "discord:1575301923421167757",
@@ -439,8 +600,8 @@
       "title": "Champions",
       "publishedAt": "2026-11-26T00:07:26.238000+00:00",
       "imageUrl": "https://cdn.discordapp.com/attachments/886998693897719819/1575296819859034132/Champions.png?ex=6b08c4fd&is=6b07737d&hm=a49a7effc54fe2a11d42cdb60c841fcd7d3ef7c1a6464392a7c833744fb8acdb&",
-      "reviewStatus": "needs_review",
-      "decision": "pending",
+      "reviewStatus": "published",
+      "decision": "approved",
       "ocrChecked": true,
       "ocrText": "local time a x ov CHAMSIONS EAR 10:00 am 8:00 pm - t+ ++ ++ ++ ++ ++ Cw ss Me ste Fis a Bs Fis 3 iS wen « ster Fis @ * * a” ae ++ ++ Mee, cg esis esi ser esi Fis ts bid po awe Fis iw Five-star Raid Bosses are part of the seasonal rotation, with scheduled appearances from December 9-15. The Special Background will only be available for the duration of the Pokémon Champions Celebration Event. = New Special Increased chance me to encounter ala se Background for GOT mr =. 2! aN we 1, 3, 5 Star Kecleon Raids = (Us 2 7* GO Transporter Po 2x Candy for re 5 0 2x Raid Pass GO Pass Energy gained per hour catching Pokémon Be per day GO Pass Deluxe dé $4.99 Follow for more G47|X £) ex Le www.g47ix.pro",
       "eventMatch": {
@@ -476,7 +637,12 @@
       "reviewNote": "Two events look alike. Please choose.",
       "signals": [],
       "matchScore": 0,
-      "stagedPath": "/infographics/g47ix/discord-1575301923421167757.webp"
+      "stagedPath": "/infographics/g47ix/discord-1575301923421167757.webp",
+      "publishedEvent": "leekduck:pokemon-champions-celebration-event-2026",
+      "publishedEvents": [
+        "leekduck:pokemon-champions-celebration-event-2026"
+      ],
+      "publishedTargets": []
     },
     {
       "id": "discord:1575299837568622655",
@@ -485,8 +651,8 @@
       "title": "HX 0QfkXcAAhYdM",
       "publishedAt": "2026-11-25T23:59:08.932000+00:00",
       "imageUrl": "https://cdn.discordapp.com/attachments/886998693897719819/1575294887748964402/HX-0QfkXcAAhYdM.jpg?ex=6b08c330&is=6b0771b0&hm=a001b62ac4a5ef214d55a9c89c3ddfac21f313a16a8bd5dbf1702925d22ceb80&",
-      "reviewStatus": "needs_review",
-      "decision": "pending",
+      "reviewStatus": "rejected",
+      "decision": "rejected",
       "ocrChecked": true,
       "ocrText": "(local time) ®, ¢) er wei By / 26 Cc wy NOV 6:00 - 7:00 pm 4 Zz = \"AT -@ eS ee W Rank 1 PvP PAS. for catching 6 v 0/15/12 lvl 20.5 (GG Ly, = JF 0/15/14 Wvi38 Pokémon wr If you don't want to catch the featured www.goiv.app Pokémon, use that time. to catch Pokémon from your stack, open a Mystery Box or Coin Bag ADVENTURE EFFECTS ee 2 Remember you can use: Spacial Freeze © lega Evolve for bonuses & Rend % Shock Roar Ver Shiny is available of Time Burn Please note - shiny odds are not boosted during Spotlight Hour. racy Ye oe & Future Sight+ Follow forme GA7ZIX @O aXe www.g47ix.pro",
       "eventMatch": {
@@ -523,7 +689,9 @@
         "picture text names the event"
       ],
       "matchScore": 2,
-      "stagedPath": "/infographics/g47ix/discord-1575299837568622655.jpg"
+      "stagedPath": "/infographics/g47ix/discord-1575299837568622655.jpg",
+      "publishedEvents": [],
+      "publishedTargets": []
     },
     {
       "id": "discord:1575216597411303568",
@@ -532,8 +700,8 @@
       "title": "g47ix TROPICAL",
       "publishedAt": "2026-11-25T18:28:22.932000+00:00",
       "imageUrl": "https://cdn.discordapp.com/attachments/886998693897719819/1575210561572966491/g47ix_TROPICAL_.png?ex=6b0874a7&is=6b072327&hm=8493d72fb1bde96547a227e1d607ea5dd4c8703924554a13ad673b25960eb22e&",
-      "reviewStatus": "needs_review",
-      "decision": "pending",
+      "reviewStatus": "published",
+      "decision": "approved",
       "ocrChecked": true,
       "ocrText": "local time AY P ICAL \"3 aT 7 ADISE 64) oe DEC DEC 10:00 am _ 8:00 pm \\“<, New New Fast Move NEW Shiny & POKEMON PYUKUMUKU AC) ww Ze @ SOAK Additional ++ ++ ++ ++ Ame Spawns ++ ++ oe Ne ea ie DEC DEC 4 7 ee 0~x® ee ++ il & .— Bw / t+ ++ SUPER ~ Slowbro MAX DEBUT Mega Energy ws ( <M [CHILLING WATER¢ ] ++ 2 Earn 5x Mega Energy by exploring GO Pass Deluxe GO Pass - | MP 2 Raid xP fj with Slowpoke family as your buddy $4.99 Follow for more G47|X £) () ax @ www.g47ix.pro",
       "eventMatch": {
@@ -575,7 +743,12 @@
         "picture text names the event"
       ],
       "matchScore": 3,
-      "stagedPath": "/infographics/g47ix/discord-1575216597411303568.png"
+      "stagedPath": "/infographics/g47ix/discord-1575216597411303568.png",
+      "publishedEvent": "leekduck:tropical-paradise-2026",
+      "publishedEvents": [
+        "leekduck:tropical-paradise-2026"
+      ],
+      "publishedTargets": []
     },
     {
       "id": "discord:1574898950983647282",
@@ -633,15 +806,20 @@
       "title": "Deoxys",
       "publishedAt": "2026-11-24T20:58:17.073000+00:00",
       "imageUrl": "https://cdn.discordapp.com/attachments/1087756541668630638/1574887218160336936/Counter_Deoxys_A.png?ex=6b074784&is=6b05f604&hm=206d9166bfa8e2744b6b22dfdbec533e713c0a3ffc3e39fe1faab6de1916cb2d&",
-      "reviewStatus": "unmatched",
-      "decision": "pending",
+      "reviewStatus": "published",
+      "decision": "approved",
       "ocrChecked": true,
       "ocrText": "@ 25 NOV- 1 DEC ATTACK FORME #386 DEOXYS iN C) 4s C4 41036 CP uM A from a space virus mutated and became mon. It appears where auroras are seen i* eakness @ co ® ficulty trainers needed A cy we 1474 cP we 1842 CP Boost x] Windy A Snarl Hex a Wy Nan fy {y\\ © Bite Psycho Cut Ominous Wind+ © Brutal Swing [5 Owe Shadow Ball a, , ——_ Bite A Snarl y @ Shadow Claw Snarl eX oe Aim Brutal Swing Cr Foul Play @ Moongeist Boon XA Kowtow Cleave Ee ao ° ° o By, Shadow Claw wag @ Hex e Snarl - ty.” e),, i Leg Darkest Lariat Shadow Ball ~. Shadow Force [2 ( 4 iS @ Shadow Ball ~ sees Be Remember to use LD Follow for more: if needed \\Suy) G471IX @ © @ X @ | g47ix.pro",
       "eventMatch": null,
       "reviewNote": "No event name found in the caption or image text.",
       "signals": [],
       "matchScore": 0,
-      "stagedPath": "/infographics/g47ix/discord-1574891933707411527.png"
+      "stagedPath": "/infographics/g47ix/discord-1574891933707411527.png",
+      "publishedEvent": "leekduck:deoxys-normal-defense-attack-speed-formes-in-5-star-raid-battles-november-2026",
+      "publishedEvents": [
+        "leekduck:deoxys-normal-defense-attack-speed-formes-in-5-star-raid-battles-november-2026"
+      ],
+      "publishedTargets": []
     },
     {
       "id": "discord:1574882419184508950",
@@ -767,8 +945,8 @@
       "title": "GBL psd",
       "publishedAt": "2026-11-24T14:33:37.716000+00:00",
       "imageUrl": "https://cdn.discordapp.com/attachments/886998693897719819/1574788971488346242/GBL_psd.png?ex=6b06ec04&is=6b059a84&hm=8a61e57a5d28baca5ba98232ecef371a180fcd7d8d6cdce2ebc48ea53374cdfd&",
-      "reviewStatus": "needs_review",
-      "decision": "pending",
+      "reviewStatus": "rejected",
+      "decision": "rejected",
       "ocrChecked": true,
       "ocrText": "KEN GBL UPDATE AX) I 2 * End-of-Season rewards will be available on the battle screen DEC MAR (Mea * Your GO Battle League rank will be reset. 1:00 p.m. PST. 1:00 p.m. PST aN b>: he + of <a SEASON REWARDS tog GUARANTEED Ww TD ZF AT RANK-UP Ber ¥ aK &; Elite Charged TM, Winona and an Elite Fast TM avatar items Vem Ye as an end-of-season Hat Topand gloves Leggins and shoes Pose Qe Ai, reward Every GO Battle Thursday > Ap Thursday 4« Stardust You can play \"ee ss | AEE JE 12:00 am - 11:59 pm i from wins 10 sets/day Attack Changes Psystrike Sandsear Storm Synchronoise Triple Axel Energy cost increased Power: 60 > 70 Power: 80 > 65 3 Energy cost decreased - Energy cost decreased Rock Slide Wildbolt Storm Brutal Swing Cross Chop Power: 75 > 70 Power: 60 > 70 Power: 55 > 60 Power: 55 > 60 Energy cost decreased Mud Bomb Heat Rock Throw Power: 65 > 75 Bleakwind Storm Dig Wave Energy cost increased Power: 60 > 70 - decreased Energy cost Power: 75 > 85 e decreased Energy generation Attack Availability OG ey, | mn fi Volt Karate VA Water Switch 26 fall Oe) (e= Ble Chop ry § OOF ry, Lunge Dynami Punch ae od (hy) Mystica Rs g mo Dig o= Jo=dje 7) YA wD 3 Axel vp ee va Beam > Z iW ’ 6 Sed Aa Rock aS Fangs Psychic m& sl Ws a LO if mm Check the full GBL schedule: pokemongo.com/news/ go-battle-league-daydream-destinations Follow for more G47|X £) @xX ae www.g47ix.pro",
       "eventMatch": {
@@ -804,7 +982,9 @@
       "reviewNote": "Match is not strong enough (medium).",
       "signals": [],
       "matchScore": 0,
-      "stagedPath": "/infographics/g47ix/discord-1574795131868020780.webp"
+      "stagedPath": "/infographics/g47ix/discord-1574795131868020780.webp",
+      "publishedEvents": [],
+      "publishedTargets": []
     },
     {
       "id": "discord:1574326331745767548",
