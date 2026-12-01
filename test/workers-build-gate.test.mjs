@@ -268,7 +268,8 @@ test("productionServesCommit requires both the service worker and shell to match
 
 // Manual runs on a bot "[skip ci]" HEAD (e.g. 74c8733 "Job health: update [skip ci]") must verify the
 // newest first-parent ancestor Cloudflare actually built (e.g. b858668), not wait for a build that never comes.
-import { resolveBuildSha, gitFileReader } from "../scripts/wait-for-workers-build.mjs";
+import { resolveBuildSha, gitFileReader, isSkipCiMessage, localCommitMessage } from "../scripts/wait-for-workers-build.mjs";
+const noLocal = () => null;
 
 const commitApi = commits => async url => {
   const path = new URL(String(url)).pathname;
@@ -287,17 +288,17 @@ const commitApi = commits => async url => {
   }));
 };
 
-test("resolveBuildSha keeps a normal commit without looking at its checks", async () => {
+test("resolveBuildSha keeps a normal commit without looking at its checks (API fallback)", async () => {
   const urls = [];
   const api = commitApi({ abc1234: { message: "Event details: refresh from sources", parent: "def5678" } });
-  const result = await resolveBuildSha(context({ sha: "abc1234", fetchImpl: async url => { urls.push(String(url)); return api(url); } }));
+  const result = await resolveBuildSha(context({ readMessage: noLocal, sha: "abc1234", fetchImpl: async url => { urls.push(String(url)); return api(url); } }));
   assert.equal(result.sha, "abc1234");
   assert.deepEqual(result.skipped, []);
   assert.equal(urls.length, 1);
 });
 
 test("resolveBuildSha walks past unbuilt [skip ci] commits to the newest built ancestor", async () => {
-  const result = await resolveBuildSha(context({
+  const result = await resolveBuildSha(context({ readMessage: noLocal,
     sha: "74c8733",
     fetchImpl: commitApi({
       "74c8733": { message: "Job health: update [skip ci]", parent: "aaa1111" },
@@ -311,7 +312,7 @@ test("resolveBuildSha walks past unbuilt [skip ci] commits to the newest built a
 });
 
 test("resolveBuildSha keeps a [skip ci] commit that Cloudflare did build", async () => {
-  const result = await resolveBuildSha(context({
+  const result = await resolveBuildSha(context({ readMessage: noLocal,
     sha: "74c8733",
     fetchImpl: commitApi({ "74c8733": { message: "Tweak [skip ci]", parent: "b858668", checks: [check("in_progress")] } })
   }));
@@ -319,7 +320,7 @@ test("resolveBuildSha keeps a [skip ci] commit that Cloudflare did build", async
 });
 
 test("resolveBuildSha stops at a normal ancestor whose build has not appeared yet", async () => {
-  const result = await resolveBuildSha(context({
+  const result = await resolveBuildSha(context({ readMessage: noLocal,
     sha: "74c8733",
     fetchImpl: commitApi({
       "74c8733": { message: "Job health: update [skip ci]", parent: "b858668" },
@@ -333,7 +334,7 @@ test("resolveBuildSha gives up after a bounded number of [skip ci] ancestors", a
   const commits = {};
   for (let i = 0; i < 5; i += 1) commits["c" + i] = { message: "bot [skip ci]", parent: "c" + (i + 1) };
   await assert.rejects(
-    resolveBuildSha(context({ sha: "c0", maxAncestors: 3, fetchImpl: commitApi(commits) })),
+    resolveBuildSha(context({ readMessage: noLocal, sha: "c0", maxAncestors: 3, fetchImpl: commitApi(commits) })),
     /No Cloudflare-built ancestor found within 3/
   );
 });
@@ -349,4 +350,58 @@ test("gitFileReader fetches the chosen commit once and reads files from it", () 
     "git show b858668:public/index.html"
   ]);
   assert.throws(() => gitFileReader("--upload-pack=x"), /commit sha/);
+});
+
+test("resolveBuildSha reads a normal HEAD from the checkout with no network call", async () => {
+  const result = await resolveBuildSha(context({
+    sha: "abc1234",
+    readMessage: sha => { assert.equal(sha, "abc1234"); return "Event details: refresh from sources\n"; },
+    fetchImpl: async () => { throw new Error("no network call expected"); }
+  }));
+  assert.equal(result.sha, "abc1234");
+});
+
+test("resolveBuildSha retries a transient 502 for a normal HEAD missing from the checkout", async () => {
+  let calls = 0;
+  const slept = [];
+  const api = commitApi({ abc1234: { message: "Event details: refresh from sources", parent: "def5678" } });
+  const result = await resolveBuildSha(context({
+    sha: "abc1234",
+    readMessage: noLocal,
+    sleep: async ms => { slept.push(ms); },
+    fetchImpl: async url => { calls += 1; return calls === 1 ? new Response("", { status: 502 }) : api(url); }
+  }));
+  assert.equal(result.sha, "abc1234");
+  assert.equal(calls, 2);
+  assert.deepEqual(slept, [10]);
+});
+
+test("resolveBuildSha fails on a non-transient GitHub API error", async () => {
+  await assert.rejects(resolveBuildSha(context({
+    sha: "abc1234",
+    readMessage: noLocal,
+    sleep: async () => {},
+    fetchImpl: async () => new Response("", { status: 404 })
+  })), /HTTP 404/);
+});
+
+test("[skip ci] only counts on the subject line", async () => {
+  assert.equal(isSkipCiMessage("Job health: update [Skip CI]"), true);
+  assert.equal(isSkipCiMessage("Fix gate\n\nBots push [skip ci] commits often."), false);
+  const result = await resolveBuildSha(context({
+    sha: "abc1234",
+    readMessage: noLocal,
+    fetchImpl: commitApi({ abc1234: { message: "Fix gate\n\nBots push [skip ci] commits often.", parent: "def5678" } })
+  }));
+  assert.equal(result.sha, "abc1234");
+  assert.deepEqual(result.skipped, []);
+});
+
+test("localCommitMessage uses git log without a shell and rejects bad shas", () => {
+  const calls = [];
+  const message = localCommitMessage("abc1234", (cmd, args) => { calls.push([cmd, ...args]); return "Subject\n"; });
+  assert.equal(message, "Subject\n");
+  assert.deepEqual(calls, [["git", "log", "-1", "--format=%B", "abc1234"]]);
+  assert.equal(localCommitMessage("--all", () => { throw new Error("must not run"); }), null);
+  assert.equal(localCommitMessage("abc1234", () => { throw new Error("bad object"); }), null);
 });
