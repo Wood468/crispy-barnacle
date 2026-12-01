@@ -58,3 +58,11 @@ test('a "Sun Crown Pikachu" alt keeps the exact costume when the icon code is a 
   assert.ok(!r.pokemon.some(p => p.speciesId === '94'), 'an unknown icon code never invents a costume');
   assert.deepEqual(extractEncounters(page, { dex }).pokemon.filter(p => p.costumeId), [], 'without known codes nothing is guessed');
 });
+
+test('a costume icon does not hide the other names on the same list item', () => {
+  const page = '<main><h2>Raids</h2><ul><li><img src="https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm25.fGOFEST_2024_STIARA.icon.png" alt="Pikachu wearing a sun crown">Pikachu wearing a sun crown and Elgyem</li></ul></main>';
+  const r = extractEncounters(page, { dex });
+  assert.deepEqual(r.pokemon.map(p => p.key).sort(), ['25:base:suncrown', '605:base:none']);
+  assert.ok(!r.pokemon.some(p => p.key === '25:base:none'), 'the iconed species is not added a second time as a plain Pikachu');
+  assert.ok(r.encounters.every(e => e.method === 'raid'));
+});

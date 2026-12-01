@@ -396,6 +396,8 @@ export function preserveUnfetchedResearchTasks(out, old, byEvent, { now: runAt =
 // supplied (encounters, Pokémon, field rows), emptying a finished event's detail page. Carry forward what a
 // vanished source id contributed: its source entry, its attributed field rows, and the structured encounters and
 // Pokémon (which carry no per-source attribution, so only when this run produced none). Live events never reach it.
+const pageHost = url => { try { return new URL(url).host.toLowerCase(); } catch { return ""; } };
+const pageSlug = url => { try { return new URL(url).pathname.toLowerCase().split("/").filter(Boolean).pop() || ""; } catch { return ""; } };
 export function preserveEndedSourceData(out, old, byEvent, { now: runAt = new Date().toISOString() } = {}) {
   const today = day(runAt);
   for (const [id, { event }] of byEvent) {
@@ -403,16 +405,25 @@ export function preserveEndedSourceData(out, old, byEvent, { now: runAt = new Da
     if (!now || !before || !event || !event.end || day(event.end) >= today) continue;
     // Compare pages by URL, not source id: one id (e.g. "official") often covers several pages, and the event's own
     // page falling off while a related page of the same id remains must still count as a vanished source.
-    const present = new Set((now.sources || []).map(source => normUrl(source.url)));
-    const lost = (before.sources || []).filter(source => source && !present.has(normUrl(source.url)));
+    // A page that only moved (same id, same host, same final path segment, e.g. /news/x/ -> /en/news/x/) is not vanished.
+    const current = now.sources || [];
+    const present = new Set(current.map(source => normUrl(source.url)));
+    const moved = source => current.some(kept => kept.id === source.id && pageHost(kept.url) === pageHost(source.url) && pageSlug(kept.url) === pageSlug(source.url));
+    const lost = (before.sources || []).filter(source => source && !present.has(normUrl(source.url)) && !moved(source));
     if (!lost.length) continue;
-    const ids = new Set(lost.map(source => source.id));
-    now.sources = [...(now.sources || []), ...lost];
+    const lostUrls = new Set(lost.map(source => normUrl(source.url)));
+    // Rows carry the page URLs they came from (urls). Older rows without urls are restored only when their source id
+    // has no current page at all; a row from a still-listed page of the same id is that page's to keep or drop.
+    const goneIds = new Set(lost.map(source => source.id).filter(id => !current.some(kept => kept.id === id)));
+    const fromVanished = row => Array.isArray(row.urls) && row.urls.length
+      ? row.urls.some(url => lostUrls.has(normUrl(url)))
+      : Array.isArray(row.sources) && row.sources.some(sid => goneIds.has(sid));
+    now.sources = [...current, ...lost];
     now.fields ||= {};
     for (const [key, rows] of Object.entries(before.fields || {})) {
       if (!Array.isArray(rows)) continue;
       const have = new Set((now.fields[key] || []).map(row => row && row.text));
-      const keep = rows.filter(row => row && Array.isArray(row.sources) && row.sources.some(sid => ids.has(sid)) && !have.has(row.text));
+      const keep = rows.filter(row => row && fromVanished(row) && !have.has(row.text));
       if (keep.length) now.fields[key] = [...(now.fields[key] || []), ...keep];
     }
     if (!(now.encounters || []).length && (before.encounters || []).length) {

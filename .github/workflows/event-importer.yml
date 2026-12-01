@@ -26,9 +26,8 @@ on:
       - "test/importer-world.test.mjs"
       - "test/research-event-propagation.test.mjs"
       - "test/into-wild-form-identity.test.mjs"
-      - "test/event-art-rosters.test.mjs"
-      - "test/source-event-highlights.test.mjs"
-      - "test/twilight-costume-published-parity.test.mjs"
+      - "test/importer-ended-source-retention.test.mjs"
+      - "test/importer-costume-identity.test.mjs"
       - "test/world-import-dedupe-parity.test.mjs"
       - "data/watch-pages.json"
       - ".github/workflows/event-importer.yml"
@@ -71,6 +70,10 @@ jobs:
         # Catch correct-looking raw source data that loses research rewards or Pokémon forms
         # on the universal Event Details and Battle path.
         # Failing tests also become "Importer gate" error annotations (logs are not readable everywhere).
+        # This gate runs before the later data steps (costumes, schedule audit, artwork manifest, catalogue rebuild),
+        # so it sees this run's event details and world list but not their outputs. Gate tests assert invariants and
+        # importer code only: tests that pin snapshot values of particular events stay in the Tests workflow, so a
+        # legitimately pruned or reworded ended event cannot block publishing.
         env:
           TEST_ANNOTATION_TITLE: Importer gate
         run: |
@@ -78,8 +81,8 @@ jobs:
             --test-reporter=./scripts/test-annotate-reporter.mjs --test-reporter-destination=stdout \
             test/importer.test.mjs test/importer-world.test.mjs test/dedupe.test.mjs \
             test/research-event-propagation.test.mjs test/into-wild-form-identity.test.mjs \
-            test/event-art-rosters.test.mjs test/source-event-highlights.test.mjs \
-            test/twilight-costume-published-parity.test.mjs test/world-import-dedupe-parity.test.mjs
+            test/importer-ended-source-retention.test.mjs test/importer-costume-identity.test.mjs \
+            test/world-import-dedupe-parity.test.mjs
       - name: Tell me on Telegram about newly found events
         continue-on-error: true
         env:

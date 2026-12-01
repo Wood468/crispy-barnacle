@@ -37,9 +37,30 @@ test("fresh encounters from this run are never overwritten", () => {
 test("an ended event keeps a vanished page even when another page of the same source id remains", () => {
   // Into the Wild (Dec 2026): its own official news page fell off discovery while a related official page stayed.
   const OWN = { ...OFFICIAL, url: "https://pokemongo.com/news/into-the-wild-2026/" };
-  const before = { ev: { sources: [OWN, OFFICIAL], pokemon: [], encounters: [], fields: { featured: [row("Silver Bottle Cap", "official")] } } };
+  const before = { ev: { sources: [OWN, OFFICIAL], pokemon: [], encounters: [], fields: { featured: [{ ...row("Silver Bottle Cap", "official"), urls: [OWN.url] }] } } };
   const now = { ev: { sources: [{ ...OFFICIAL, url: "https://pokemongo.com/news/x" }], pokemon: [], encounters: [], fields: { featured: [] } } };
   const out = preserveEndedSourceData(now, before, group("2026-11-13T20:00"), { now: NOW }).ev;
   assert.deepEqual(out.sources.map(s => s.url), ["https://pokemongo.com/news/x", OWN.url], "same page with or without a trailing slash is not lost");
   assert.deepEqual(out.fields.featured.map(r => r.text), ["Silver Bottle Cap"]);
+});
+
+test("an ended event does not duplicate a source whose URL moved", () => {
+  const MOVED = { ...OFFICIAL, url: "https://pokemongo.com/en/news/x/" };
+  const before = { ev: { sources: [OFFICIAL], pokemon: [], encounters: [], fields: { featured: [{ ...row("old wording", "official"), urls: [OFFICIAL.url] }] } } };
+  const now = { ev: { sources: [MOVED], pokemon: [], encounters: [], fields: { featured: [] } } };
+  const out = preserveEndedSourceData(now, before, group("2026-11-15T18:00"), { now: NOW }).ev;
+  assert.deepEqual(out.sources.map(s => s.url), [MOVED.url]);
+  assert.deepEqual(out.fields.featured, []);
+});
+
+test("a row from a page that is still listed is not brought back when another page of its id vanishes", () => {
+  const OWN = { ...OFFICIAL, url: "https://pokemongo.com/news/own-page/" };
+  const before = { ev: { sources: [OWN, OFFICIAL], pokemon: [], encounters: [], fields: { featured: [
+    { ...row("from the vanished page", "official"), urls: [OWN.url] },
+    { ...row("dropped by the remaining page", "official"), urls: [OFFICIAL.url] },
+    row("legacy row without urls", "official"),
+  ] } } };
+  const now = { ev: { sources: [OFFICIAL], pokemon: [], encounters: [], fields: { featured: [] } } };
+  const out = preserveEndedSourceData(now, before, group("2026-11-15T18:00"), { now: NOW }).ev;
+  assert.deepEqual(out.fields.featured.map(r => r.text), ["from the vanished page"]);
 });
