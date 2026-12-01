@@ -6696,7 +6696,7 @@
      "end": "2026-12-19T23:59"
     },
     "imageReviewed": true,
-    "contentHash": "f1d95bf866798da02d633bccf60b936d90158b7457b3f7feb96c152699b96b59",
+    "contentHash": "b7244cbd28b1e6b87b9267ddb18a8d096290ce93865468ea0eece10450cadfa2",
     "revision": 1,
     "amended": false,
     "native": false,
@@ -6895,7 +6895,7 @@
    "lifecycle": "announced",
    "attendance": "",
    "location": null,
-   "image": "https://cdn.leekduck.com/assets/img/events/choose-your-path-daydream-destinations-2026.jpg",
+   "image": "https://lh3.googleusercontent.com/FxWwk2TaiBOgUxK6N306DVGMjaVykMUeRbWLiJUZbVLj8AtM-peHHwQXJXkxXX3biiFhJEooI2-sggHgyPsH2pGYKpYGSHkaNROajEIgtkpR",
    "notes": [
     "Choose Your Path Timed Research: pick Explore, Catch or Battle. Your choice sets that week's tasks and bonuses.",
     "Complete tasks and claim rewards before Mon Dec 21, 8 pm (time zone where you claimed it). Later windows: Jan 12 to 18, Jan 26 to Feb 1 and Feb 16 to 21."
@@ -6926,7 +6926,18 @@
      "moves": [],
      "costumes": [],
      "tickets": [],
-     "dates": []
+     "dates": [
+      {
+       "text": "Tuesday, December 15, at 10:00 a.m. to Monday, December 21, at 8:00 p.m. local time",
+       "sources": [
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/choose-your-path-daydream-destinations-2026/"
+       ],
+       "status": "official"
+      }
+     ]
     },
     "info": [],
     "detailRefs": [
@@ -6937,8 +6948,8 @@
      "end": "2026-12-21T20:00"
     },
     "imageReviewed": true,
-    "contentHash": "abbcc92af1c304778a0451a6093ce0ce3d98aedf46d3dcc8f7dbcd4f3595e3a0",
-    "revision": 1,
+    "contentHash": "cba102312b21cf21bcd0f37a66e1407dd7857eb994a6b3adfaf45c9ce5592e5e",
+    "revision": 2,
     "amended": false,
     "native": false,
     "collection": "events"
@@ -6970,6 +6981,12 @@
     {
      "url": "https://pokemongo.com/news/choose-your-path-daydream-destinations-2026",
      "name": "Official Pokémon GO announcement"
+    },
+    {
+     "id": "official",
+     "name": "Pokémon GO (official)",
+     "trust": "official",
+     "url": "https://pokemongo.com/news/choose-your-path-daydream-destinations-2026/"
     }
    ],
    "pokemon": [],
@@ -6987,7 +7004,7 @@
    "lifecycle": "announced",
    "attendance": "",
    "location": null,
-   "image": "https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-12-12-december-communityday2026/december-2026-community-day.jpg",
+   "image": "https://lh3.googleusercontent.com/U20hOVDIiWk8lDJuVvR9R_xUJyzaeFnc7cgploqPDPd_mmekMRr-Dg0S3wcKbrTg9rUr3ncm7jOBjiTBr-usJM6vXVY9CTIk8JFZC9vjDQ",
    "notes": [
     "Two days, 2 pm to 5 pm local time each day (featured Pokémon can also appear 9 am to 9 pm). Sat Dec 12: Vulpix, Alolan Vulpix, Grookey, Scorbunny, Lechonk and Tinkatink, maybe Piplup. Sun Dec 13: Zorua, Pawniard, Sobble, Nickit and Frigibax, maybe Gible and Deino.",
     "Evolve from Sat 9 am to Sun 9 pm for the 2026 Community Day moves (e.g. Kingambit Kowtow Cleave, Baxcalibur Glaive Rush, Zoroark Sucker Punch). Bisharp evolves into Kingambit after beating one Dark- or Steel-type Raid Boss as your buddy.",
@@ -6999,91 +7016,226 @@
     "highlights": [],
     "conflicts": [],
     "fields": {
-     "bonuses": [],
+     "bonuses": [
+      {
+       "text": "Limited-time Evolution requirement: Evolve Bisharp into Kingambit after defeating one Dark- or Steel-type Raid Boss with Bisharp as your buddy.* **",
+       "sources": [
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/community-day-december-2026/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "2× XP for catching Pokémon.",
+       "sources": [
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/community-day-december-2026/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "1/2 Hatch Distance when Eggs are placed into Incubators during the event period.",
+       "sources": [
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/community-day-december-2026/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Incense (excluding Daily Adventure Incense) activated during the event will last for three hours.",
+       "sources": [
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/community-day-december-2026/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Lure Modules activated during the event will last for one hour.**",
+       "sources": [
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/community-day-december-2026/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Up to two Special Trades can be made per day.**",
+       "sources": [
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/community-day-december-2026/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Trades made during the event will require 50% less Stardust.**",
+       "sources": [
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/community-day-december-2026/"
+       ],
+       "status": "official"
+      }
+     ],
      "featured": [
       {
        "text": "A different set of Pokémon will be featured on each event day—Saturday, December 12, and Sunday, December 13, 2026—from 2:00 p.m. to 5:00 p.m. local time.",
        "sources": [
+        "official",
         "leekduck"
        ],
        "urls": [
+        "https://pokemongo.com/news/community-day-december-2026/",
         "https://leekduck.com/events/december-communityday2026/"
        ],
-       "status": "single"
+       "status": "official"
       },
       {
-       "text": "You might even encounter Piplup!",
+       "text": "Outside of these times, any of the featured Pokémon may appear from 9:00 a.m. to 9:00 p.m. local time on either Saturday or Sunday!",
        "sources": [
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/community-day-december-2026/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Alolan Vulpix*",
+       "sources": [
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/community-day-december-2026/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "You might even encounter Piplup*!",
+       "sources": [
+        "official",
         "leekduck"
        ],
        "urls": [
+        "https://pokemongo.com/news/community-day-december-2026/",
         "https://leekduck.com/events/december-communityday2026/"
        ],
-       "status": "single"
+       "status": "official"
       }
      ],
      "raids": [],
      "eggs": [],
      "research": [
       {
-       "text": "Field Research leading to encounters with Pokémon featured in Community Days and Community Day Classics in 2026 will be available. These Pokémon may have a Special Background!",
+       "text": "For US$4.99 (or the equivalent pricing tier in your local currency), you’ll be able to access the December Community Day–exclusive Special Research for the event.",
        "sources": [
+        "official",
         "leekduck"
        ],
        "urls": [
+        "https://pokemongo.com/news/community-day-december-2026/",
         "https://leekduck.com/events/december-communityday2026/"
        ],
-       "status": "single"
+       "status": "official"
       },
       {
-       "text": "For US$4.99 (or the equivalent pricing tier in your local currency), you’ll be able to access the December Community Day–exclusive Special Research. Complete this research for rewards including:",
+       "text": "Complete the Special Research tasks to receive the following.",
        "sources": [
-        "leekduck"
+        "official"
        ],
        "urls": [
-        "https://leekduck.com/events/december-communityday2026/"
+        "https://pokemongo.com/news/community-day-december-2026/"
        ],
-       "status": "single"
+       "status": "official"
       },
       {
-       "text": "1 Elite Charged TM",
+       "text": "Encounters with Pokémon featured in previous Community Days and Community Day Classics in 2026 with Special Backgrounds",
        "sources": [
+        "official",
         "leekduck"
        ],
        "urls": [
+        "https://pokemongo.com/news/community-day-december-2026/",
         "https://leekduck.com/events/december-communityday2026/"
        ],
-       "status": "single"
+       "status": "official"
       },
       {
-       "text": "1 Elite Fast TM",
+       "text": "One Elite Charged TM",
        "sources": [
+        "official",
         "leekduck"
        ],
        "urls": [
+        "https://pokemongo.com/news/community-day-december-2026/",
         "https://leekduck.com/events/december-communityday2026/"
        ],
-       "status": "single"
+       "status": "official"
       },
       {
-       "text": "1 Rocket Radar",
+       "text": "One Rocket Radar",
        "sources": [
+        "official",
         "leekduck"
        ],
        "urls": [
+        "https://pokemongo.com/news/community-day-december-2026/",
         "https://leekduck.com/events/december-communityday2026/"
        ],
-       "status": "single"
+       "status": "official"
       },
       {
        "text": "Stay tuned for when tickets for the Special Research go live.",
        "sources": [
+        "official",
         "leekduck"
        ],
        "urls": [
+        "https://pokemongo.com/news/community-day-december-2026/",
         "https://leekduck.com/events/december-communityday2026/"
        ],
-       "status": "single"
+       "status": "official"
+      },
+      {
+       "text": "Remember, you’re now able to purchase and gift tickets to any of your friends that you’ve achieved a Friendship level of Great Friends or higher with!",
+       "sources": [
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/community-day-december-2026/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "To gift a ticket, tap the Special Research ticket in the in-game shop, then tap the Gift button instead of the Buy button.",
+       "sources": [
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/community-day-december-2026/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Tickets are nonrefundable (subject to applicable law and the exceptions set forth in the Terms of Service). Please note that this Special Research will not include an in-game medal.",
+       "sources": [
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/community-day-december-2026/"
+       ],
+       "status": "official"
       }
      ],
      "shiny": [
@@ -7110,59 +7262,165 @@
      ],
      "moves": [
       {
-       "text": "The following featured attacks will be available when evolving these Pokémon from Saturday, December 12, 2026, at 9:00 a.m. local time to Sunday, December 13, 2026, at 9:00 p.m. local time.",
+       "text": "The event Pokémon will be able to learn the featured attacks from their Community Days in 2026!",
        "sources": [
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/community-day-december-2026/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "The following featured attacks will be available when evolving these Pokémon from Saturday, December 12, at 9:00 a.m local time to Sunday, December 13, 2026, at 9:00 p.m. local time.",
+       "sources": [
+        "official",
         "leekduck"
        ],
        "urls": [
+        "https://pokemongo.com/news/community-day-december-2026/",
         "https://leekduck.com/events/december-communityday2026/"
        ],
-       "status": "single"
+       "status": "official"
+      },
+      {
+       "text": "Ninetales Evolve Vulpix to get a Ninetales that knows the Charged Attack Energy Ball.",
+       "sources": [
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/community-day-december-2026/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Empoleon Evolve Prinplup (Piplup’s Evolution) to get an Empoleon that knows the Charged Attack Hydro Cannon.",
+       "sources": [
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/community-day-december-2026/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Garchomp Evolve Gabite (Gible’s Evolution) to get a Garchomp that knows the Charged Attack Earth Power.",
+       "sources": [
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/community-day-december-2026/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Zoroark Evolve Zorua to get a Zoroark that knows the Fast Attack Sucker Punch.",
+       "sources": [
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/community-day-december-2026/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Hydreigon Evolve Zweilous (Deino’s Evolution) to get a Hydreigon that knows the Charged Attack Brutal Swing.",
+       "sources": [
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/community-day-december-2026/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Rillaboom Evolve Thwackey (Grookey’s Evolution) to get a Rillaboom that knows the Charged Attack Frenzy Plant.",
+       "sources": [
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/community-day-december-2026/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Cinderace Evolve Raboot (Scorbunny’s Evolution) to get a Cinderace that knows the Charged Attack Blast Burn.",
+       "sources": [
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/community-day-december-2026/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Thievul Evolve Nickit to get a Thievul that knows the Charged Attack Icy Wind.",
+       "sources": [
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/community-day-december-2026/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Oinkologne Evolve Lechonk to get an Oinkologne that knows the Fast Attack Mud Slap.",
+       "sources": [
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/community-day-december-2026/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Tinkaton Evolve Tinkatuff (Tinkatink’s Evolution) to get a Tinkaton that knows the Charged Attack Gigaton Hammer.",
+       "sources": [
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/community-day-december-2026/"
+       ],
+       "status": "official"
       }
      ],
      "costumes": [],
      "tickets": [
       {
-       "text": "For US$4.99 (or the equivalent pricing tier in your local currency), you’ll be able to access the December Community Day–exclusive Special Research. Complete this research for rewards including:",
+       "text": "For US$4.99 (or the equivalent pricing tier in your local currency), you’ll be able to access the December Community Day–exclusive Special Research for the event.",
        "sources": [
+        "official",
         "leekduck"
        ],
        "urls": [
+        "https://pokemongo.com/news/community-day-december-2026/",
         "https://leekduck.com/events/december-communityday2026/"
        ],
-       "status": "single"
+       "status": "official"
       }
      ],
      "dates": [
       {
-       "text": "The last Community Day of 2026 will take place over two days— Saturday, December 12, 2026, and Sunday, December 13, 2026, from 2:00 p.m. to 5:00 p.m. local time .",
+       "text": "Saturday, December 12, and Sunday, December 13, 2026, from 2:00 p.m. to 5:00 p.m. local time.",
        "sources": [
+        "official",
         "leekduck"
        ],
        "urls": [
+        "https://pokemongo.com/news/community-day-december-2026/",
         "https://leekduck.com/events/december-communityday2026/"
        ],
-       "status": "single"
+       "status": "official"
       },
       {
-       "text": "From Saturday, December 12, at 9:00 a.m. to Sunday, December 13, at 9:00 p.m. local time , evolve Bisharp into Kingambit after defeating 1 Dark- or Steel-type Raid Boss with Bisharp as your Buddy Pokémon .",
+       "text": "Outside of these times, any of the featured Pokémon may appear from 9:00 a.m. to 9:00 p.m. local time on either Saturday or Sunday!",
        "sources": [
-        "leekduck"
+        "official"
        ],
        "urls": [
-        "https://leekduck.com/events/december-communityday2026/"
+        "https://pokemongo.com/news/community-day-december-2026/"
        ],
-       "status": "single"
-      },
-      {
-       "text": "A different set of Pokémon will be featured on each event day—Saturday, December 12, and Sunday, December 13, 2026—from 2:00 p.m. to 5:00 p.m. local time.",
-       "sources": [
-        "leekduck"
-       ],
-       "urls": [
-        "https://leekduck.com/events/december-communityday2026/"
-       ],
-       "status": "single"
+       "status": "official"
       }
      ]
     },
@@ -7175,8 +7433,8 @@
      "end": "2026-12-13T17:00"
     },
     "imageReviewed": true,
-    "contentHash": "19709f3cc9e797664095d0d0356cd7c589d28487a6fdf74af4c53c25fde31e15",
-    "revision": 1,
+    "contentHash": "76d0ef551aeeee605644073abffd38897d3b10f84ddf327bd965b8e9c80a62da",
+    "revision": 2,
     "amended": false,
     "native": false,
     "collection": "events"
@@ -7190,81 +7448,193 @@
     "Half egg hatch distance",
     "3-hour Incense",
     "1-hour Lures (Sat 9 am to Sun 9 pm)",
-    "Trades cost 50% less Stardust"
+    "Trades cost 50% less Stardust",
+    {
+     "text": "Limited-time Evolution requirement: Evolve Bisharp into Kingambit after defeating one Dark- or Steel-type Raid Boss with Bisharp as your buddy.* **",
+     "sources": [
+      "official"
+     ],
+     "urls": [
+      "https://pokemongo.com/news/community-day-december-2026/"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "2× XP for catching Pokémon.",
+     "sources": [
+      "official"
+     ],
+     "urls": [
+      "https://pokemongo.com/news/community-day-december-2026/"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "1/2 Hatch Distance when Eggs are placed into Incubators during the event period.",
+     "sources": [
+      "official"
+     ],
+     "urls": [
+      "https://pokemongo.com/news/community-day-december-2026/"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Incense (excluding Daily Adventure Incense) activated during the event will last for three hours.",
+     "sources": [
+      "official"
+     ],
+     "urls": [
+      "https://pokemongo.com/news/community-day-december-2026/"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Lure Modules activated during the event will last for one hour.**",
+     "sources": [
+      "official"
+     ],
+     "urls": [
+      "https://pokemongo.com/news/community-day-december-2026/"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Up to two Special Trades can be made per day.**",
+     "sources": [
+      "official"
+     ],
+     "urls": [
+      "https://pokemongo.com/news/community-day-december-2026/"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Trades made during the event will require 50% less Stardust.**",
+     "sources": [
+      "official"
+     ],
+     "urls": [
+      "https://pokemongo.com/news/community-day-december-2026/"
+     ],
+     "status": "official"
+    }
    ],
    "research": [
     {
-     "text": "Field Research leading to encounters with Pokémon featured in Community Days and Community Day Classics in 2026 will be available. These Pokémon may have a Special Background!",
+     "text": "For US$4.99 (or the equivalent pricing tier in your local currency), you’ll be able to access the December Community Day–exclusive Special Research for the event.",
      "sources": [
+      "official",
       "leekduck"
      ],
      "urls": [
+      "https://pokemongo.com/news/community-day-december-2026/",
       "https://leekduck.com/events/december-communityday2026/"
      ],
-     "status": "single"
+     "status": "official"
     },
     {
-     "text": "For US$4.99 (or the equivalent pricing tier in your local currency), you’ll be able to access the December Community Day–exclusive Special Research. Complete this research for rewards including:",
+     "text": "Complete the Special Research tasks to receive the following.",
      "sources": [
-      "leekduck"
+      "official"
      ],
      "urls": [
-      "https://leekduck.com/events/december-communityday2026/"
+      "https://pokemongo.com/news/community-day-december-2026/"
      ],
-     "status": "single"
+     "status": "official"
     },
     {
-     "text": "1 Elite Charged TM",
+     "text": "Encounters with Pokémon featured in previous Community Days and Community Day Classics in 2026 with Special Backgrounds",
      "sources": [
+      "official",
       "leekduck"
      ],
      "urls": [
+      "https://pokemongo.com/news/community-day-december-2026/",
       "https://leekduck.com/events/december-communityday2026/"
      ],
-     "status": "single"
+     "status": "official"
     },
     {
-     "text": "1 Elite Fast TM",
+     "text": "One Elite Charged TM",
      "sources": [
+      "official",
       "leekduck"
      ],
      "urls": [
+      "https://pokemongo.com/news/community-day-december-2026/",
       "https://leekduck.com/events/december-communityday2026/"
      ],
-     "status": "single"
+     "status": "official"
     },
     {
-     "text": "1 Rocket Radar",
+     "text": "One Rocket Radar",
      "sources": [
+      "official",
       "leekduck"
      ],
      "urls": [
+      "https://pokemongo.com/news/community-day-december-2026/",
       "https://leekduck.com/events/december-communityday2026/"
      ],
-     "status": "single"
+     "status": "official"
     },
     {
      "text": "Stay tuned for when tickets for the Special Research go live.",
      "sources": [
+      "official",
       "leekduck"
      ],
      "urls": [
+      "https://pokemongo.com/news/community-day-december-2026/",
       "https://leekduck.com/events/december-communityday2026/"
      ],
-     "status": "single"
+     "status": "official"
+    },
+    {
+     "text": "Remember, you’re now able to purchase and gift tickets to any of your friends that you’ve achieved a Friendship level of Great Friends or higher with!",
+     "sources": [
+      "official"
+     ],
+     "urls": [
+      "https://pokemongo.com/news/community-day-december-2026/"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "To gift a ticket, tap the Special Research ticket in the in-game shop, then tap the Gift button instead of the Buy button.",
+     "sources": [
+      "official"
+     ],
+     "urls": [
+      "https://pokemongo.com/news/community-day-december-2026/"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Tickets are nonrefundable (subject to applicable law and the exceptions set forth in the Terms of Service). Please note that this Special Research will not include an in-game medal.",
+     "sources": [
+      "official"
+     ],
+     "urls": [
+      "https://pokemongo.com/news/community-day-december-2026/"
+     ],
+     "status": "official"
     }
    ],
    "passes": [],
    "tickets": [
     {
-     "text": "For US$4.99 (or the equivalent pricing tier in your local currency), you’ll be able to access the December Community Day–exclusive Special Research. Complete this research for rewards including:",
+     "text": "For US$4.99 (or the equivalent pricing tier in your local currency), you’ll be able to access the December Community Day–exclusive Special Research for the event.",
      "sources": [
+      "official",
       "leekduck"
      ],
      "urls": [
+      "https://pokemongo.com/news/community-day-december-2026/",
       "https://leekduck.com/events/december-communityday2026/"
      ],
-     "status": "single"
+     "status": "official"
     }
    ],
    "sources": [
@@ -7282,6 +7652,12 @@
     {
      "url": "https://pokemongo.com/news/community-day-december-2026",
      "name": "Official Pokémon GO announcement"
+    },
+    {
+     "id": "official",
+     "name": "Pokémon GO (official)",
+     "trust": "official",
+     "url": "https://pokemongo.com/news/community-day-december-2026/"
     }
    ],
    "pokemon": [
@@ -14159,7 +14535,7 @@
     },
     "imageReviewed": true,
     "contentHash": "9c1e84fa3e57a9dc254240da56abb3e0fe3ea75b86697d72cfd7a5408efad52a",
-    "revision": 246,
+    "revision": 248,
     "amended": true,
     "native": false,
     "collection": "events"
@@ -47319,7 +47695,7 @@
     },
     "imageReviewed": true,
     "contentHash": "5ef2469d0bea8fc2039b70990141252fa3192ca3c7909b2b4a02b856cb222a87",
-    "revision": 261,
+    "revision": 263,
     "amended": true,
     "native": false,
     "collection": "source-details"
@@ -70510,29 +70886,7 @@
     "lifecycleDeclared": false,
     "highlights": [],
     "conflicts": [],
-    "fields": {
-     "bonuses": [],
-     "featured": [],
-     "raids": [],
-     "eggs": [],
-     "research": [],
-     "shiny": [],
-     "moves": [],
-     "costumes": [],
-     "tickets": [],
-     "dates": [
-      {
-       "text": "Tuesday, December 15, at 10:00 a.m. to Monday, December 21, at 8:00 p.m. local time",
-       "sources": [
-        "official"
-       ],
-       "urls": [
-        "https://pokemongo.com/news/choose-your-path-daydream-destinations-2026/"
-       ],
-       "status": "official"
-      }
-     ]
-    },
+    "fields": {},
     "info": [],
     "detailRefs": [
      "leekduck:season-25-daydream-destinations"
@@ -84496,8 +84850,8 @@
      "end": "2026-12-07T20:00"
     },
     "imageReviewed": true,
-    "contentHash": "b87fb41627da3e33ce4f6c66fe0ff4118adfc6616d4ed28afef455dc828ee520",
-    "revision": 1,
+    "contentHash": "c46e0bc9d693096645231524ea365f39ac79b7d97e256f2e57b5ca7fd32ae552",
+    "revision": 2,
     "amended": false,
     "native": false,
     "collection": "events"
@@ -84584,11 +84938,11 @@
       }
      ],
      "status": "single",
-     "eventId": "leekduck:tropical-paradise-2026",
+     "eventId": "tropical",
      "eventName": "Tropical Paradise",
      "eventWindow": {
-      "start": "2026-12-01T10:00:00.000",
-      "end": "2026-12-07T20:00:00.000"
+      "start": "2026-12-01T10:00",
+      "end": "2026-12-07T20:00"
      },
      "checkedAt": "2026-12-01"
     },
@@ -84624,11 +84978,11 @@
       }
      ],
      "status": "single",
-     "eventId": "leekduck:tropical-paradise-2026",
+     "eventId": "tropical",
      "eventName": "Tropical Paradise",
      "eventWindow": {
-      "start": "2026-12-01T10:00:00.000",
-      "end": "2026-12-07T20:00:00.000"
+      "start": "2026-12-01T10:00",
+      "end": "2026-12-07T20:00"
      },
      "checkedAt": "2026-12-01"
     },
@@ -84655,11 +85009,11 @@
       }
      ],
      "status": "single",
-     "eventId": "leekduck:tropical-paradise-2026",
+     "eventId": "tropical",
      "eventName": "Tropical Paradise",
      "eventWindow": {
-      "start": "2026-12-01T10:00:00.000",
-      "end": "2026-12-07T20:00:00.000"
+      "start": "2026-12-01T10:00",
+      "end": "2026-12-07T20:00"
      },
      "checkedAt": "2026-12-01"
     },
@@ -84709,11 +85063,11 @@
       }
      ],
      "status": "single",
-     "eventId": "leekduck:tropical-paradise-2026",
+     "eventId": "tropical",
      "eventName": "Tropical Paradise",
      "eventWindow": {
-      "start": "2026-12-01T10:00:00.000",
-      "end": "2026-12-07T20:00:00.000"
+      "start": "2026-12-01T10:00",
+      "end": "2026-12-07T20:00"
      },
      "checkedAt": "2026-12-01"
     },
@@ -88280,7 +88634,7 @@
    "lifecycle": "announced",
    "attendance": "",
    "location": null,
-   "image": "https://cdn.leekduck.com/assets/img/events/choose-your-path-daydream-destinations-2026.jpg",
+   "image": "https://lh3.googleusercontent.com/FxWwk2TaiBOgUxK6N306DVGMjaVykMUeRbWLiJUZbVLj8AtM-peHHwQXJXkxXX3biiFhJEooI2-sggHgyPsH2pGYKpYGSHkaNROajEIgtkpR",
    "notes": [],
    "internalValidation": {
     "warnings": [],
@@ -88308,7 +88662,18 @@
      "moves": [],
      "costumes": [],
      "tickets": [],
-     "dates": []
+     "dates": [
+      {
+       "text": "Tuesday, December 15, at 10:00 a.m. to Monday, December 21, at 8:00 p.m. local time",
+       "sources": [
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/choose-your-path-daydream-destinations-2026/"
+       ],
+       "status": "official"
+      }
+     ]
     },
     "info": [],
     "detailRefs": [],
@@ -88317,8 +88682,8 @@
      "end": "2026-12-21"
     },
     "imageReviewed": true,
-    "contentHash": "189985b9eba5e3ee65a13682266ab8d7b4c76ede85f522d341b706836c842662",
-    "revision": 2,
+    "contentHash": "518d42310575cd4eecb3acb5ae3ab42365f645513731d70bbaa0778335d9161e",
+    "revision": 3,
     "amended": false,
     "native": false,
     "collection": "world-events"
@@ -88356,6 +88721,12 @@
     {
      "url": "https://leekduck.com/events/choose-your-path-daydream-destinations-2026-12-15/",
      "name": "Event source"
+    },
+    {
+     "id": "official",
+     "name": "Pokémon GO (official)",
+     "trust": "official",
+     "url": "https://pokemongo.com/news/choose-your-path-daydream-destinations-2026/"
     }
    ],
    "pokemon": [],
@@ -88425,7 +88796,7 @@
    "lifecycle": "announced",
    "attendance": "",
    "location": null,
-   "image": "https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-12-12-december-communityday2026/december-2026-community-day.jpg",
+   "image": "https://lh3.googleusercontent.com/U20hOVDIiWk8lDJuVvR9R_xUJyzaeFnc7cgploqPDPd_mmekMRr-Dg0S3wcKbrTg9rUr3ncm7jOBjiTBr-usJM6vXVY9CTIk8JFZC9vjDQ",
    "notes": [],
    "internalValidation": {
     "warnings": [],
@@ -88433,91 +88804,226 @@
     "highlights": [],
     "conflicts": [],
     "fields": {
-     "bonuses": [],
+     "bonuses": [
+      {
+       "text": "Limited-time Evolution requirement: Evolve Bisharp into Kingambit after defeating one Dark- or Steel-type Raid Boss with Bisharp as your buddy.* **",
+       "sources": [
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/community-day-december-2026/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "2× XP for catching Pokémon.",
+       "sources": [
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/community-day-december-2026/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "1/2 Hatch Distance when Eggs are placed into Incubators during the event period.",
+       "sources": [
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/community-day-december-2026/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Incense (excluding Daily Adventure Incense) activated during the event will last for three hours.",
+       "sources": [
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/community-day-december-2026/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Lure Modules activated during the event will last for one hour.**",
+       "sources": [
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/community-day-december-2026/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Up to two Special Trades can be made per day.**",
+       "sources": [
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/community-day-december-2026/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Trades made during the event will require 50% less Stardust.**",
+       "sources": [
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/community-day-december-2026/"
+       ],
+       "status": "official"
+      }
+     ],
      "featured": [
       {
        "text": "A different set of Pokémon will be featured on each event day—Saturday, December 12, and Sunday, December 13, 2026—from 2:00 p.m. to 5:00 p.m. local time.",
        "sources": [
+        "official",
         "leekduck"
        ],
        "urls": [
+        "https://pokemongo.com/news/community-day-december-2026/",
         "https://leekduck.com/events/december-communityday2026/"
        ],
-       "status": "single"
+       "status": "official"
       },
       {
-       "text": "You might even encounter Piplup!",
+       "text": "Outside of these times, any of the featured Pokémon may appear from 9:00 a.m. to 9:00 p.m. local time on either Saturday or Sunday!",
        "sources": [
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/community-day-december-2026/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Alolan Vulpix*",
+       "sources": [
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/community-day-december-2026/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "You might even encounter Piplup*!",
+       "sources": [
+        "official",
         "leekduck"
        ],
        "urls": [
+        "https://pokemongo.com/news/community-day-december-2026/",
         "https://leekduck.com/events/december-communityday2026/"
        ],
-       "status": "single"
+       "status": "official"
       }
      ],
      "raids": [],
      "eggs": [],
      "research": [
       {
-       "text": "Field Research leading to encounters with Pokémon featured in Community Days and Community Day Classics in 2026 will be available. These Pokémon may have a Special Background!",
+       "text": "For US$4.99 (or the equivalent pricing tier in your local currency), you’ll be able to access the December Community Day–exclusive Special Research for the event.",
        "sources": [
+        "official",
         "leekduck"
        ],
        "urls": [
+        "https://pokemongo.com/news/community-day-december-2026/",
         "https://leekduck.com/events/december-communityday2026/"
        ],
-       "status": "single"
+       "status": "official"
       },
       {
-       "text": "For US$4.99 (or the equivalent pricing tier in your local currency), you’ll be able to access the December Community Day–exclusive Special Research. Complete this research for rewards including:",
+       "text": "Complete the Special Research tasks to receive the following.",
        "sources": [
-        "leekduck"
+        "official"
        ],
        "urls": [
-        "https://leekduck.com/events/december-communityday2026/"
+        "https://pokemongo.com/news/community-day-december-2026/"
        ],
-       "status": "single"
+       "status": "official"
       },
       {
-       "text": "1 Elite Charged TM",
+       "text": "Encounters with Pokémon featured in previous Community Days and Community Day Classics in 2026 with Special Backgrounds",
        "sources": [
+        "official",
         "leekduck"
        ],
        "urls": [
+        "https://pokemongo.com/news/community-day-december-2026/",
         "https://leekduck.com/events/december-communityday2026/"
        ],
-       "status": "single"
+       "status": "official"
       },
       {
-       "text": "1 Elite Fast TM",
+       "text": "One Elite Charged TM",
        "sources": [
+        "official",
         "leekduck"
        ],
        "urls": [
+        "https://pokemongo.com/news/community-day-december-2026/",
         "https://leekduck.com/events/december-communityday2026/"
        ],
-       "status": "single"
+       "status": "official"
       },
       {
-       "text": "1 Rocket Radar",
+       "text": "One Rocket Radar",
        "sources": [
+        "official",
         "leekduck"
        ],
        "urls": [
+        "https://pokemongo.com/news/community-day-december-2026/",
         "https://leekduck.com/events/december-communityday2026/"
        ],
-       "status": "single"
+       "status": "official"
       },
       {
        "text": "Stay tuned for when tickets for the Special Research go live.",
        "sources": [
+        "official",
         "leekduck"
        ],
        "urls": [
+        "https://pokemongo.com/news/community-day-december-2026/",
         "https://leekduck.com/events/december-communityday2026/"
        ],
-       "status": "single"
+       "status": "official"
+      },
+      {
+       "text": "Remember, you’re now able to purchase and gift tickets to any of your friends that you’ve achieved a Friendship level of Great Friends or higher with!",
+       "sources": [
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/community-day-december-2026/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "To gift a ticket, tap the Special Research ticket in the in-game shop, then tap the Gift button instead of the Buy button.",
+       "sources": [
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/community-day-december-2026/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Tickets are nonrefundable (subject to applicable law and the exceptions set forth in the Terms of Service). Please note that this Special Research will not include an in-game medal.",
+       "sources": [
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/community-day-december-2026/"
+       ],
+       "status": "official"
       }
      ],
      "shiny": [
@@ -88544,59 +89050,165 @@
      ],
      "moves": [
       {
-       "text": "The following featured attacks will be available when evolving these Pokémon from Saturday, December 12, 2026, at 9:00 a.m. local time to Sunday, December 13, 2026, at 9:00 p.m. local time.",
+       "text": "The event Pokémon will be able to learn the featured attacks from their Community Days in 2026!",
        "sources": [
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/community-day-december-2026/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "The following featured attacks will be available when evolving these Pokémon from Saturday, December 12, at 9:00 a.m local time to Sunday, December 13, 2026, at 9:00 p.m. local time.",
+       "sources": [
+        "official",
         "leekduck"
        ],
        "urls": [
+        "https://pokemongo.com/news/community-day-december-2026/",
         "https://leekduck.com/events/december-communityday2026/"
        ],
-       "status": "single"
+       "status": "official"
+      },
+      {
+       "text": "Ninetales Evolve Vulpix to get a Ninetales that knows the Charged Attack Energy Ball.",
+       "sources": [
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/community-day-december-2026/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Empoleon Evolve Prinplup (Piplup’s Evolution) to get an Empoleon that knows the Charged Attack Hydro Cannon.",
+       "sources": [
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/community-day-december-2026/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Garchomp Evolve Gabite (Gible’s Evolution) to get a Garchomp that knows the Charged Attack Earth Power.",
+       "sources": [
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/community-day-december-2026/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Zoroark Evolve Zorua to get a Zoroark that knows the Fast Attack Sucker Punch.",
+       "sources": [
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/community-day-december-2026/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Hydreigon Evolve Zweilous (Deino’s Evolution) to get a Hydreigon that knows the Charged Attack Brutal Swing.",
+       "sources": [
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/community-day-december-2026/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Rillaboom Evolve Thwackey (Grookey’s Evolution) to get a Rillaboom that knows the Charged Attack Frenzy Plant.",
+       "sources": [
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/community-day-december-2026/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Cinderace Evolve Raboot (Scorbunny’s Evolution) to get a Cinderace that knows the Charged Attack Blast Burn.",
+       "sources": [
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/community-day-december-2026/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Thievul Evolve Nickit to get a Thievul that knows the Charged Attack Icy Wind.",
+       "sources": [
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/community-day-december-2026/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Oinkologne Evolve Lechonk to get an Oinkologne that knows the Fast Attack Mud Slap.",
+       "sources": [
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/community-day-december-2026/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Tinkaton Evolve Tinkatuff (Tinkatink’s Evolution) to get a Tinkaton that knows the Charged Attack Gigaton Hammer.",
+       "sources": [
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/community-day-december-2026/"
+       ],
+       "status": "official"
       }
      ],
      "costumes": [],
      "tickets": [
       {
-       "text": "For US$4.99 (or the equivalent pricing tier in your local currency), you’ll be able to access the December Community Day–exclusive Special Research. Complete this research for rewards including:",
+       "text": "For US$4.99 (or the equivalent pricing tier in your local currency), you’ll be able to access the December Community Day–exclusive Special Research for the event.",
        "sources": [
+        "official",
         "leekduck"
        ],
        "urls": [
+        "https://pokemongo.com/news/community-day-december-2026/",
         "https://leekduck.com/events/december-communityday2026/"
        ],
-       "status": "single"
+       "status": "official"
       }
      ],
      "dates": [
       {
-       "text": "The last Community Day of 2026 will take place over two days— Saturday, December 12, 2026, and Sunday, December 13, 2026, from 2:00 p.m. to 5:00 p.m. local time .",
+       "text": "Saturday, December 12, and Sunday, December 13, 2026, from 2:00 p.m. to 5:00 p.m. local time.",
        "sources": [
+        "official",
         "leekduck"
        ],
        "urls": [
+        "https://pokemongo.com/news/community-day-december-2026/",
         "https://leekduck.com/events/december-communityday2026/"
        ],
-       "status": "single"
+       "status": "official"
       },
       {
-       "text": "From Saturday, December 12, at 9:00 a.m. to Sunday, December 13, at 9:00 p.m. local time , evolve Bisharp into Kingambit after defeating 1 Dark- or Steel-type Raid Boss with Bisharp as your Buddy Pokémon .",
+       "text": "Outside of these times, any of the featured Pokémon may appear from 9:00 a.m. to 9:00 p.m. local time on either Saturday or Sunday!",
        "sources": [
-        "leekduck"
+        "official"
        ],
        "urls": [
-        "https://leekduck.com/events/december-communityday2026/"
+        "https://pokemongo.com/news/community-day-december-2026/"
        ],
-       "status": "single"
-      },
-      {
-       "text": "A different set of Pokémon will be featured on each event day—Saturday, December 12, and Sunday, December 13, 2026—from 2:00 p.m. to 5:00 p.m. local time.",
-       "sources": [
-        "leekduck"
-       ],
-       "urls": [
-        "https://leekduck.com/events/december-communityday2026/"
-       ],
-       "status": "single"
+       "status": "official"
       }
      ]
     },
@@ -88607,88 +89219,201 @@
      "end": "2026-12-13"
     },
     "imageReviewed": true,
-    "contentHash": "46250671c77f9e0dc1adcb6e38077cb2a0fd258b3a8cc86c10b1f9e5e2c34c10",
-    "revision": 3,
+    "contentHash": "d42f46e7e62c9e0e4af88b64b0861c7d0c1556628993bd91cdc9cd3ddc66e0fa",
+    "revision": 4,
     "amended": false,
     "native": false,
     "collection": "world-events"
    },
    "schedule": null,
    "activities": [],
-   "bonuses": [],
+   "bonuses": [
+    {
+     "text": "Limited-time Evolution requirement: Evolve Bisharp into Kingambit after defeating one Dark- or Steel-type Raid Boss with Bisharp as your buddy.* **",
+     "sources": [
+      "official"
+     ],
+     "urls": [
+      "https://pokemongo.com/news/community-day-december-2026/"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "2× XP for catching Pokémon.",
+     "sources": [
+      "official"
+     ],
+     "urls": [
+      "https://pokemongo.com/news/community-day-december-2026/"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "1/2 Hatch Distance when Eggs are placed into Incubators during the event period.",
+     "sources": [
+      "official"
+     ],
+     "urls": [
+      "https://pokemongo.com/news/community-day-december-2026/"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Incense (excluding Daily Adventure Incense) activated during the event will last for three hours.",
+     "sources": [
+      "official"
+     ],
+     "urls": [
+      "https://pokemongo.com/news/community-day-december-2026/"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Lure Modules activated during the event will last for one hour.**",
+     "sources": [
+      "official"
+     ],
+     "urls": [
+      "https://pokemongo.com/news/community-day-december-2026/"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Up to two Special Trades can be made per day.**",
+     "sources": [
+      "official"
+     ],
+     "urls": [
+      "https://pokemongo.com/news/community-day-december-2026/"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Trades made during the event will require 50% less Stardust.**",
+     "sources": [
+      "official"
+     ],
+     "urls": [
+      "https://pokemongo.com/news/community-day-december-2026/"
+     ],
+     "status": "official"
+    }
+   ],
    "research": [
     {
-     "text": "Field Research leading to encounters with Pokémon featured in Community Days and Community Day Classics in 2026 will be available. These Pokémon may have a Special Background!",
+     "text": "For US$4.99 (or the equivalent pricing tier in your local currency), you’ll be able to access the December Community Day–exclusive Special Research for the event.",
      "sources": [
+      "official",
       "leekduck"
      ],
      "urls": [
+      "https://pokemongo.com/news/community-day-december-2026/",
       "https://leekduck.com/events/december-communityday2026/"
      ],
-     "status": "single"
+     "status": "official"
     },
     {
-     "text": "For US$4.99 (or the equivalent pricing tier in your local currency), you’ll be able to access the December Community Day–exclusive Special Research. Complete this research for rewards including:",
+     "text": "Complete the Special Research tasks to receive the following.",
      "sources": [
-      "leekduck"
+      "official"
      ],
      "urls": [
-      "https://leekduck.com/events/december-communityday2026/"
+      "https://pokemongo.com/news/community-day-december-2026/"
      ],
-     "status": "single"
+     "status": "official"
     },
     {
-     "text": "1 Elite Charged TM",
+     "text": "Encounters with Pokémon featured in previous Community Days and Community Day Classics in 2026 with Special Backgrounds",
      "sources": [
+      "official",
       "leekduck"
      ],
      "urls": [
+      "https://pokemongo.com/news/community-day-december-2026/",
       "https://leekduck.com/events/december-communityday2026/"
      ],
-     "status": "single"
+     "status": "official"
     },
     {
-     "text": "1 Elite Fast TM",
+     "text": "One Elite Charged TM",
      "sources": [
+      "official",
       "leekduck"
      ],
      "urls": [
+      "https://pokemongo.com/news/community-day-december-2026/",
       "https://leekduck.com/events/december-communityday2026/"
      ],
-     "status": "single"
+     "status": "official"
     },
     {
-     "text": "1 Rocket Radar",
+     "text": "One Rocket Radar",
      "sources": [
+      "official",
       "leekduck"
      ],
      "urls": [
+      "https://pokemongo.com/news/community-day-december-2026/",
       "https://leekduck.com/events/december-communityday2026/"
      ],
-     "status": "single"
+     "status": "official"
     },
     {
      "text": "Stay tuned for when tickets for the Special Research go live.",
      "sources": [
+      "official",
       "leekduck"
      ],
      "urls": [
+      "https://pokemongo.com/news/community-day-december-2026/",
       "https://leekduck.com/events/december-communityday2026/"
      ],
-     "status": "single"
+     "status": "official"
+    },
+    {
+     "text": "Remember, you’re now able to purchase and gift tickets to any of your friends that you’ve achieved a Friendship level of Great Friends or higher with!",
+     "sources": [
+      "official"
+     ],
+     "urls": [
+      "https://pokemongo.com/news/community-day-december-2026/"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "To gift a ticket, tap the Special Research ticket in the in-game shop, then tap the Gift button instead of the Buy button.",
+     "sources": [
+      "official"
+     ],
+     "urls": [
+      "https://pokemongo.com/news/community-day-december-2026/"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Tickets are nonrefundable (subject to applicable law and the exceptions set forth in the Terms of Service). Please note that this Special Research will not include an in-game medal.",
+     "sources": [
+      "official"
+     ],
+     "urls": [
+      "https://pokemongo.com/news/community-day-december-2026/"
+     ],
+     "status": "official"
     }
    ],
    "passes": [],
    "tickets": [
     {
-     "text": "For US$4.99 (or the equivalent pricing tier in your local currency), you’ll be able to access the December Community Day–exclusive Special Research. Complete this research for rewards including:",
+     "text": "For US$4.99 (or the equivalent pricing tier in your local currency), you’ll be able to access the December Community Day–exclusive Special Research for the event.",
      "sources": [
+      "official",
       "leekduck"
      ],
      "urls": [
+      "https://pokemongo.com/news/community-day-december-2026/",
       "https://leekduck.com/events/december-communityday2026/"
      ],
-     "status": "single"
+     "status": "official"
     }
    ],
    "sources": [
@@ -88707,6 +89432,12 @@
     {
      "url": "https://leekduck.com/events/december-communityday2026/",
      "name": "Event source"
+    },
+    {
+     "id": "official",
+     "name": "Pokémon GO (official)",
+     "trust": "official",
+     "url": "https://pokemongo.com/news/community-day-december-2026/"
     }
    ],
    "pokemon": [
@@ -105117,8 +105848,8 @@
      "end": "2027-04-11"
     },
     "contentHash": "84950064738e11a798ef98f9fd6ab913640b138fb1594e38612f64db09c4dd24",
-    "revision": 232,
-    "amended": false,
+    "revision": 234,
+    "amended": true,
     "native": false,
     "collection": "world-events"
    },
@@ -107305,8 +108036,8 @@
      "end": "2026-12-07"
     },
     "imageReviewed": true,
-    "contentHash": "bc0589c4ad5091642b7f6afa4d96bbc362565c92e13ec441599a3111bcb0e396",
-    "revision": 2,
+    "contentHash": "cdacf054e2ca5ba23604fb634787bf7549e256a8b51ad063c490193f807be17e",
+    "revision": 3,
     "amended": false,
     "native": false,
     "collection": "world-events"
@@ -107391,11 +108122,11 @@
       }
      ],
      "status": "single",
-     "eventId": "leekduck:tropical-paradise-2026",
+     "eventId": "tropical",
      "eventName": "Tropical Paradise",
      "eventWindow": {
-      "start": "2026-12-01T10:00:00.000",
-      "end": "2026-12-07T20:00:00.000"
+      "start": "2026-12-01T10:00",
+      "end": "2026-12-07T20:00"
      },
      "checkedAt": "2026-12-01"
     },
@@ -107431,11 +108162,11 @@
       }
      ],
      "status": "single",
-     "eventId": "leekduck:tropical-paradise-2026",
+     "eventId": "tropical",
      "eventName": "Tropical Paradise",
      "eventWindow": {
-      "start": "2026-12-01T10:00:00.000",
-      "end": "2026-12-07T20:00:00.000"
+      "start": "2026-12-01T10:00",
+      "end": "2026-12-07T20:00"
      },
      "checkedAt": "2026-12-01"
     },
@@ -107462,11 +108193,11 @@
       }
      ],
      "status": "single",
-     "eventId": "leekduck:tropical-paradise-2026",
+     "eventId": "tropical",
      "eventName": "Tropical Paradise",
      "eventWindow": {
-      "start": "2026-12-01T10:00:00.000",
-      "end": "2026-12-07T20:00:00.000"
+      "start": "2026-12-01T10:00",
+      "end": "2026-12-07T20:00"
      },
      "checkedAt": "2026-12-01"
     },
@@ -107516,11 +108247,11 @@
       }
      ],
      "status": "single",
-     "eventId": "leekduck:tropical-paradise-2026",
+     "eventId": "tropical",
      "eventName": "Tropical Paradise",
      "eventWindow": {
-      "start": "2026-12-01T10:00:00.000",
-      "end": "2026-12-07T20:00:00.000"
+      "start": "2026-12-01T10:00",
+      "end": "2026-12-07T20:00"
      },
      "checkedAt": "2026-12-01"
     },

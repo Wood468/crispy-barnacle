@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-01T20:18:14.213Z",
+  "updated": "2026-12-01T11:44:30.871Z",
   "note": "Limited-time moves from events. Never part of a Pokémon's normal moveset; the app shows them only while the window is open. Written by scripts/event-moves.mjs.",
   "moves": [
     {
@@ -43,6 +43,248 @@
           "name": "Pokémon GO (official)",
           "trust": "official",
           "url": "https://pokemongo.com/news/communityday-november-2026-pawniard/"
+        }
+      ]
+    },
+    {
+      "id": "deccd:vulpix:ninetales:energy-ball",
+      "eventId": "deccd",
+      "eventName": "December Community Day",
+      "pokemon": "Vulpix",
+      "evolutionTarget": "Ninetales",
+      "move": "Energy Ball",
+      "moveKind": "charged",
+      "acquisition": "EVOLVE",
+      "windowStart": "2026-12-12T14:00",
+      "windowEnd": "2026-12-13T17:00",
+      "evolveProject": true,
+      "text": "Ninetales Evolve Vulpix to get a Ninetales that knows the Charged Attack Energy Ball.",
+      "sources": [
+        {
+          "id": "official",
+          "name": "Pokémon GO (official)",
+          "trust": "official",
+          "url": "https://pokemongo.com/news/community-day-december-2026/"
+        }
+      ]
+    },
+    {
+      "id": "deccd:prinplup:empoleon:hydro-cannon",
+      "eventId": "deccd",
+      "eventName": "December Community Day",
+      "pokemon": "Prinplup",
+      "evolutionTarget": "Empoleon",
+      "move": "Hydro Cannon",
+      "moveKind": "charged",
+      "acquisition": "EVOLVE",
+      "windowStart": "2026-12-12T14:00",
+      "windowEnd": "2026-12-13T17:00",
+      "evolveProject": true,
+      "text": "Empoleon Evolve Prinplup (Piplup’s Evolution) to get an Empoleon that knows the Charged Attack Hydro Cannon.",
+      "sources": [
+        {
+          "id": "official",
+          "name": "Pokémon GO (official)",
+          "trust": "official",
+          "url": "https://pokemongo.com/news/community-day-december-2026/"
+        }
+      ]
+    },
+    {
+      "id": "deccd:gabite:garchomp:earth-power",
+      "eventId": "deccd",
+      "eventName": "December Community Day",
+      "pokemon": "Gabite",
+      "evolutionTarget": "Garchomp",
+      "move": "Earth Power",
+      "moveKind": "charged",
+      "acquisition": "EVOLVE",
+      "windowStart": "2026-12-12T14:00",
+      "windowEnd": "2026-12-13T17:00",
+      "evolveProject": true,
+      "text": "Garchomp Evolve Gabite (Gible’s Evolution) to get a Garchomp that knows the Charged Attack Earth Power.",
+      "sources": [
+        {
+          "id": "official",
+          "name": "Pokémon GO (official)",
+          "trust": "official",
+          "url": "https://pokemongo.com/news/community-day-december-2026/"
+        }
+      ]
+    },
+    {
+      "id": "deccd:zorua:zoroark:sucker-punch",
+      "eventId": "deccd",
+      "eventName": "December Community Day",
+      "pokemon": "Zorua",
+      "evolutionTarget": "Zoroark",
+      "move": "Sucker Punch",
+      "moveKind": "fast",
+      "acquisition": "EVOLVE",
+      "windowStart": "2026-12-12T14:00",
+      "windowEnd": "2026-12-13T17:00",
+      "evolveProject": true,
+      "text": "Zoroark Evolve Zorua to get a Zoroark that knows the Fast Attack Sucker Punch.",
+      "sources": [
+        {
+          "id": "official",
+          "name": "Pokémon GO (official)",
+          "trust": "official",
+          "url": "https://pokemongo.com/news/community-day-december-2026/"
+        }
+      ]
+    },
+    {
+      "id": "deccd:zweilous:hydreigon:brutal-swing",
+      "eventId": "deccd",
+      "eventName": "December Community Day",
+      "pokemon": "Zweilous",
+      "evolutionTarget": "Hydreigon",
+      "move": "Brutal Swing",
+      "moveKind": "charged",
+      "acquisition": "EVOLVE",
+      "windowStart": "2026-12-12T14:00",
+      "windowEnd": "2026-12-13T17:00",
+      "evolveProject": true,
+      "text": "Hydreigon Evolve Zweilous (Deino’s Evolution) to get a Hydreigon that knows the Charged Attack Brutal Swing.",
+      "sources": [
+        {
+          "id": "official",
+          "name": "Pokémon GO (official)",
+          "trust": "official",
+          "url": "https://pokemongo.com/news/community-day-december-2026/"
+        }
+      ]
+    },
+    {
+      "id": "deccd:thwackey:rillaboom:frenzy-plant",
+      "eventId": "deccd",
+      "eventName": "December Community Day",
+      "pokemon": "Thwackey",
+      "evolutionTarget": "Rillaboom",
+      "move": "Frenzy Plant",
+      "moveKind": "charged",
+      "acquisition": "EVOLVE",
+      "windowStart": "2026-12-12T14:00",
+      "windowEnd": "2026-12-13T17:00",
+      "evolveProject": true,
+      "text": "Rillaboom Evolve Thwackey (Grookey’s Evolution) to get a Rillaboom that knows the Charged Attack Frenzy Plant.",
+      "sources": [
+        {
+          "id": "official",
+          "name": "Pokémon GO (official)",
+          "trust": "official",
+          "url": "https://pokemongo.com/news/community-day-december-2026/"
+        }
+      ]
+    },
+    {
+      "id": "deccd:raboot:cinderace:blast-burn",
+      "eventId": "deccd",
+      "eventName": "December Community Day",
+      "pokemon": "Raboot",
+      "evolutionTarget": "Cinderace",
+      "move": "Blast Burn",
+      "moveKind": "charged",
+      "acquisition": "EVOLVE",
+      "windowStart": "2026-12-12T14:00",
+      "windowEnd": "2026-12-13T17:00",
+      "evolveProject": true,
+      "text": "Cinderace Evolve Raboot (Scorbunny’s Evolution) to get a Cinderace that knows the Charged Attack Blast Burn.",
+      "sources": [
+        {
+          "id": "official",
+          "name": "Pokémon GO (official)",
+          "trust": "official",
+          "url": "https://pokemongo.com/news/community-day-december-2026/"
+        }
+      ]
+    },
+    {
+      "id": "deccd:nickit:thievul:icy-wind",
+      "eventId": "deccd",
+      "eventName": "December Community Day",
+      "pokemon": "Nickit",
+      "evolutionTarget": "Thievul",
+      "move": "Icy Wind",
+      "moveKind": "charged",
+      "acquisition": "EVOLVE",
+      "windowStart": "2026-12-12T14:00",
+      "windowEnd": "2026-12-13T17:00",
+      "evolveProject": true,
+      "text": "Thievul Evolve Nickit to get a Thievul that knows the Charged Attack Icy Wind.",
+      "sources": [
+        {
+          "id": "official",
+          "name": "Pokémon GO (official)",
+          "trust": "official",
+          "url": "https://pokemongo.com/news/community-day-december-2026/"
+        }
+      ]
+    },
+    {
+      "id": "deccd:lechonk:oinkologne:mud-slap",
+      "eventId": "deccd",
+      "eventName": "December Community Day",
+      "pokemon": "Lechonk",
+      "evolutionTarget": "Oinkologne",
+      "move": "Mud Slap",
+      "moveKind": "fast",
+      "acquisition": "EVOLVE",
+      "windowStart": "2026-12-12T14:00",
+      "windowEnd": "2026-12-13T17:00",
+      "evolveProject": true,
+      "text": "Oinkologne Evolve Lechonk to get an Oinkologne that knows the Fast Attack Mud Slap.",
+      "sources": [
+        {
+          "id": "official",
+          "name": "Pokémon GO (official)",
+          "trust": "official",
+          "url": "https://pokemongo.com/news/community-day-december-2026/"
+        }
+      ]
+    },
+    {
+      "id": "deccd:tinkatuff:tinkaton:gigaton-hammer",
+      "eventId": "deccd",
+      "eventName": "December Community Day",
+      "pokemon": "Tinkatuff",
+      "evolutionTarget": "Tinkaton",
+      "move": "Gigaton Hammer",
+      "moveKind": "charged",
+      "acquisition": "EVOLVE",
+      "windowStart": "2026-12-12T14:00",
+      "windowEnd": "2026-12-13T17:00",
+      "evolveProject": true,
+      "text": "Tinkaton Evolve Tinkatuff (Tinkatink’s Evolution) to get a Tinkaton that knows the Charged Attack Gigaton Hammer.",
+      "sources": [
+        {
+          "id": "official",
+          "name": "Pokémon GO (official)",
+          "trust": "official",
+          "url": "https://pokemongo.com/news/community-day-december-2026/"
+        }
+      ]
+    },
+    {
+      "id": "clone:armored-mewtwo:charged-attack-psystrike",
+      "eventId": "clone",
+      "eventName": "Clone Special Raid Day",
+      "pokemon": "Armored Mewtwo",
+      "evolutionTarget": "",
+      "move": "Charged Attack Psystrike",
+      "moveKind": "",
+      "acquisition": "CATCH",
+      "windowStart": "2026-12-19T00:00",
+      "windowEnd": "2026-12-19T23:59",
+      "evolveProject": false,
+      "text": "Armored Mewtwo caught from five-star raids will know the Charged Attack Psystrike.",
+      "sources": [
+        {
+          "id": "official",
+          "name": "Pokémon GO (official)",
+          "trust": "official",
+          "url": "https://pokemongo.com/news/clone-special-raid-day-2026/"
         }
       ]
     }
