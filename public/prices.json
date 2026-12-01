@@ -1262,6 +1262,18 @@
       "source": "Pokémon GO Web Store (explicit A$ snapshot)",
       "url": "https://store.pokemongo.com/purchase/item/web-event-pass-base-tropical-paradise-26",
       "observed": "2026-12-01"
+    },
+    {
+      "product": "store-auto-web-gmax-inteleon-ticket-box",
+      "label": "Gigantamax Inteleon Max Battle Day Ultra Ticket Box",
+      "group": "Tickets",
+      "currency": "AUD",
+      "amount": 7.99,
+      "region": "AU",
+      "verified": true,
+      "source": "Pokémon GO Web Store (explicit A$ snapshot)",
+      "url": "https://store.pokemongo.com/purchase/item/web-gmax-inteleon-ticket-box",
+      "observed": "2026-12-01"
     }
   ],
   "tiers_au": {

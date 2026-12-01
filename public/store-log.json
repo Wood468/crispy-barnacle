@@ -1,6 +1,6 @@
 {
  "watchStart": "2026-10-13T06:44:45.476Z",
- "updated": "2026-12-01T02:05:34.761Z",
+ "updated": "2026-12-01T19:06:11.218Z",
  "items": [
   {
    "name": "GO Pass Deluxe: December + 10 Ranks",
@@ -12,7 +12,85 @@
    "href": "/purchase/item/web-event-pass-plusrank-december-26",
    "endsAt": null,
    "firstSeen": "2026-12-01T02:05:34.761Z",
-   "lastSeen": "2026-12-01T02:05:34.761Z",
+   "lastSeen": "2026-12-01T19:06:11.218Z",
+   "goneAt": null
+  },
+  {
+   "name": "GO Pass Deluxe: Tropical Paradise + 6 Ranks",
+   "image": "https://assets.pgo.webstore.nianticlabs.com/pgo/image_variants/v1/sku_assets/bundle.general1.medium.1-5dc088785422/w256.webp",
+   "imageStatus": "unverified-remote",
+   "price": "A$10.99",
+   "section": "LIMITED_TIME",
+   "slug": "web-event-pass-plusrank-tropical-paradise-26",
+   "href": "/purchase/item/web-event-pass-plusrank-tropical-paradise-26",
+   "endsAt": "2026-12-08T19:06:11.218Z",
+   "firstSeen": "2026-12-01T02:05:34.761Z",
+   "lastSeen": "2026-12-01T19:06:11.218Z",
+   "goneAt": null
+  },
+  {
+   "name": "GO Pass Deluxe: December Ultra Box",
+   "image": "https://assets.pgo.webstore.nianticlabs.com/pgo/image_variants/v1/sku_assets/genericbox_d3-9d537440a8a0/w256.webp",
+   "imageStatus": "unverified-remote",
+   "price": "A$22.99",
+   "section": "LIMITED_TIME",
+   "slug": "web-event-pass-plusrank-december-26-ultra",
+   "href": "/purchase/item/web-event-pass-plusrank-december-26-ultra",
+   "endsAt": null,
+   "firstSeen": "2026-12-01T02:05:34.761Z",
+   "lastSeen": "2026-12-01T19:06:11.218Z",
+   "goneAt": null
+  },
+  {
+   "name": "GO Pass Deluxe: December",
+   "image": "https://assets.pgo.webstore.nianticlabs.com/pgo/image_variants/v1/sku_assets/genericbox_d1-a7a801673287/w256.webp",
+   "imageStatus": "unverified-remote",
+   "price": "A$12.99",
+   "section": "LIMITED_TIME",
+   "slug": "web-event-pass-base-december-26",
+   "href": "/purchase/item/web-event-pass-base-december-26",
+   "endsAt": null,
+   "firstSeen": "2026-12-01T02:05:34.761Z",
+   "lastSeen": "2026-12-01T19:06:11.218Z",
+   "goneAt": null
+  },
+  {
+   "name": "GO Pass Deluxe: Tropical Paradise Ultra Box",
+   "image": "https://assets.pgo.webstore.nianticlabs.com/pgo/image_variants/v1/sku_assets/bundle.general1.large.1-39af50aec453/w256.webp",
+   "imageStatus": "unverified-remote",
+   "price": "A$13.99",
+   "section": "LIMITED_TIME",
+   "slug": "web-event-pass-plusrank-tropical-paradise-26-ultra",
+   "href": "/purchase/item/web-event-pass-plusrank-tropical-paradise-26-ultra",
+   "endsAt": null,
+   "firstSeen": "2026-12-01T02:05:34.761Z",
+   "lastSeen": "2026-12-01T19:06:11.218Z",
+   "goneAt": null
+  },
+  {
+   "name": "Gigantamax Inteleon Max Battle Day Ultra Ticket Box",
+   "image": "https://assets.pgo.webstore.nianticlabs.com/pgo/image_variants/v1/sku_assets/bundle2.sprite.d-25fd09b937a9/w256.webp",
+   "imageStatus": "unverified-remote",
+   "price": "A$7.99",
+   "section": "LIMITED_TIME",
+   "slug": "web-gmax-inteleon-ticket-box",
+   "href": "/purchase/item/web-gmax-inteleon-ticket-box",
+   "endsAt": "2026-12-06T19:06:11.218Z",
+   "firstSeen": "2026-12-01T19:06:11.218Z",
+   "lastSeen": "2026-12-01T19:06:11.218Z",
+   "goneAt": null
+  },
+  {
+   "name": "GO Pass Deluxe: Tropical Paradise",
+   "image": "https://assets.pgo.webstore.nianticlabs.com/pgo/image_variants/v1/sku_assets/bundle.general1.small.1-7b84574d59ea/w256.webp",
+   "imageStatus": "unverified-remote",
+   "price": "A$7.99",
+   "section": "LIMITED_TIME",
+   "slug": "web-event-pass-base-tropical-paradise-26",
+   "href": "/purchase/item/web-event-pass-base-tropical-paradise-26",
+   "endsAt": "2026-12-08T19:06:11.218Z",
+   "firstSeen": "2026-12-01T02:05:34.761Z",
+   "lastSeen": "2026-12-01T19:06:11.218Z",
    "goneAt": null
   },
   {
@@ -26,46 +104,7 @@
    "endsAt": "2026-12-01T05:36:44.359Z",
    "firstSeen": "2026-11-17T21:47:40.917Z",
    "lastSeen": "2026-12-01T02:05:34.761Z",
-   "goneAt": null
-  },
-  {
-   "name": "GO Pass Deluxe: Tropical Paradise + 6 Ranks",
-   "image": "https://assets.pgo.webstore.nianticlabs.com/pgo/image_variants/v1/sku_assets/bundle.general1.medium.1-5dc088785422/w256.webp",
-   "imageStatus": "unverified-remote",
-   "price": "A$10.99",
-   "section": "LIMITED_TIME",
-   "slug": "web-event-pass-plusrank-tropical-paradise-26",
-   "href": "/purchase/item/web-event-pass-plusrank-tropical-paradise-26",
-   "endsAt": null,
-   "firstSeen": "2026-12-01T02:05:34.761Z",
-   "lastSeen": "2026-12-01T02:05:34.761Z",
-   "goneAt": null
-  },
-  {
-   "name": "GO Pass Deluxe: December Ultra Box",
-   "image": "https://assets.pgo.webstore.nianticlabs.com/pgo/image_variants/v1/sku_assets/genericbox_d3-9d537440a8a0/w256.webp",
-   "imageStatus": "unverified-remote",
-   "price": "A$22.99",
-   "section": "LIMITED_TIME",
-   "slug": "web-event-pass-plusrank-december-26-ultra",
-   "href": "/purchase/item/web-event-pass-plusrank-december-26-ultra",
-   "endsAt": null,
-   "firstSeen": "2026-12-01T02:05:34.761Z",
-   "lastSeen": "2026-12-01T02:05:34.761Z",
-   "goneAt": null
-  },
-  {
-   "name": "GO Pass Deluxe: December",
-   "image": "https://assets.pgo.webstore.nianticlabs.com/pgo/image_variants/v1/sku_assets/genericbox_d1-a7a801673287/w256.webp",
-   "imageStatus": "unverified-remote",
-   "price": "A$12.99",
-   "section": "LIMITED_TIME",
-   "slug": "web-event-pass-base-december-26",
-   "href": "/purchase/item/web-event-pass-base-december-26",
-   "endsAt": null,
-   "firstSeen": "2026-12-01T02:05:34.761Z",
-   "lastSeen": "2026-12-01T02:05:34.761Z",
-   "goneAt": null
+   "goneAt": "2026-12-01T19:06:11.218Z"
   },
   {
    "name": "GO Pass Deluxe: November + 10 Ranks",
@@ -78,20 +117,7 @@
    "endsAt": null,
    "firstSeen": "2026-11-17T21:47:40.917Z",
    "lastSeen": "2026-12-01T02:05:34.761Z",
-   "goneAt": null
-  },
-  {
-   "name": "GO Pass Deluxe: Tropical Paradise Ultra Box",
-   "image": "https://assets.pgo.webstore.nianticlabs.com/pgo/image_variants/v1/sku_assets/bundle.general1.large.1-39af50aec453/w256.webp",
-   "imageStatus": "unverified-remote",
-   "price": "A$13.99",
-   "section": "LIMITED_TIME",
-   "slug": "web-event-pass-plusrank-tropical-paradise-26-ultra",
-   "href": "/purchase/item/web-event-pass-plusrank-tropical-paradise-26-ultra",
-   "endsAt": null,
-   "firstSeen": "2026-12-01T02:05:34.761Z",
-   "lastSeen": "2026-12-01T02:05:34.761Z",
-   "goneAt": null
+   "goneAt": "2026-12-01T19:06:11.218Z"
   },
   {
    "name": "GO Pass Deluxe: Twilight Wishes",
@@ -104,7 +130,7 @@
    "endsAt": "2026-12-01T05:36:44.359Z",
    "firstSeen": "2026-11-20T21:05:36.513Z",
    "lastSeen": "2026-12-01T02:05:34.761Z",
-   "goneAt": null
+   "goneAt": "2026-12-01T19:06:11.218Z"
   },
   {
    "name": "GO Pass Deluxe: November",
@@ -117,7 +143,7 @@
    "endsAt": "2026-12-01T05:36:44.359Z",
    "firstSeen": "2026-11-17T21:47:40.917Z",
    "lastSeen": "2026-12-01T02:05:34.761Z",
-   "goneAt": null
+   "goneAt": "2026-12-01T19:06:11.218Z"
   },
   {
    "name": "GO Pass Deluxe: Twilight Wishes Ultra Box",
@@ -130,20 +156,7 @@
    "endsAt": "2026-12-01T05:36:44.359Z",
    "firstSeen": "2026-11-20T21:05:36.513Z",
    "lastSeen": "2026-12-01T02:05:34.761Z",
-   "goneAt": null
-  },
-  {
-   "name": "GO Pass Deluxe: Tropical Paradise",
-   "image": "https://assets.pgo.webstore.nianticlabs.com/pgo/image_variants/v1/sku_assets/bundle.general1.small.1-7b84574d59ea/w256.webp",
-   "imageStatus": "unverified-remote",
-   "price": "A$7.99",
-   "section": "LIMITED_TIME",
-   "slug": "web-event-pass-base-tropical-paradise-26",
-   "href": "/purchase/item/web-event-pass-base-tropical-paradise-26",
-   "endsAt": null,
-   "firstSeen": "2026-12-01T02:05:34.761Z",
-   "lastSeen": "2026-12-01T02:05:34.761Z",
-   "goneAt": null
+   "goneAt": "2026-12-01T19:06:11.218Z"
   },
   {
    "name": "GO Pass Deluxe: Twilight Wishes + 6 Ranks",
@@ -156,7 +169,7 @@
    "endsAt": "2026-12-01T05:36:44.359Z",
    "firstSeen": "2026-11-20T21:05:36.513Z",
    "lastSeen": "2026-12-01T02:05:34.761Z",
-   "goneAt": null
+   "goneAt": "2026-12-01T19:06:11.218Z"
   },
   {
    "name": "Clefable Super Mega Raid Day Ultra Ticket Box",
