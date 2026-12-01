@@ -751,8 +751,8 @@
       ],
       "p": [
         "Pyukumuku debuts in three-star raids and the event GO Pass, and it can be Shiny from its debut. It can learn the Fast Attack Soak from this event onwards.",
-        "Mega Slowbro can reach Super Max Level for the first time and gains Chilling Water+ while Mega Evolved. Mega Slowbro is in Mega Raids Dec 2, 6 am to Dec 8, 10 pm.",
-        "Wild: Slowpoke, Shellder, Wingull, Slakoth and more, possibly Snorlax. From Dec 4, 10 am: Hoppip, Lotad, Shroomish and more, possibly Alolan Exeggutor. One-star raids: Alolan Diglett, Frillish (male and female) and Sandygast.",
+        "Mega Slowbro can reach Super Max Level for the first time and gains Chilling Water+ while Mega Evolved. Leek Duck lists Mega Slowbro in Mega Raids Dec 2, 6 am to Dec 8, 10 pm.",
+        "Wild: Slowpoke, Shellder, Wingull, Slakoth and more, and Snorlax if you are lucky (can be Shiny). From Dec 4, 10 am: Hoppip, Lotad, Shroomish and more, possibly Alolan Exeggutor. One-star raids: Alolan Diglett, Frillish (male and female) and Sandygast.",
         "GO Pass: Tropical Paradise. Rank 10: 2x Raid XP. Rank 20: 5x Mega Energy exploring with Slowpoke, Slowbro or Slowking as buddy (after Mega Evolving Slowbro once). Deluxe US$4.99, Deluxe + 6 Ranks US$6.99. Claim rewards by Wed Dec 9, 8 pm local time."
       ],
       "art": [
@@ -783,7 +783,7 @@
         "Event"
       ],
       "p": [
-        "Free GO Pass from Tue Dec 1, 10 am to Tue Jan 5, 10 am local time. Free rewards include a Kyurem encounter (Rank 100) and a Premium Battle Pass.",
+        "Free GO Pass from Tue Dec 1, 10 am to Tue Jan 5, 10 am local time. Free rewards include a Kyurem encounter and a Premium Battle Pass.",
         "GO Pass Deluxe (US$7.99) adds a Timed Incubator, a Super Incubator and more encounters; Deluxe + 10 Ranks is US$9.99.",
         "No daily GO Point limit from Sat Jan 2, 12 am to Sun Jan 3, 11:59 pm. Claim rewards by Thu Jan 7, 10 am local time."
       ],
@@ -1039,6 +1039,10 @@
     {
       "d": "2026-12-02",
       "n": "Regidrago"
+    },
+    {
+      "d": "2026-12-09",
+      "n": "Unannounced"
     },
     {
       "d": "2026-12-16",
@@ -1297,7 +1301,9 @@
       "mega": "Mega Slowbro",
       "shadow": "Shadow Dialga",
       "rh": "Regidrago, Wed Dec 2",
-      "sourceUrl": "https://leekduck.com/events/regidrago-in-5-star-raid-battles-december-2026/"
+      "sourceUrl": "https://leekduck.com/events/regidrago-in-5-star-raid-battles-december-2026/",
+      "megaSourceUrl": "https://leekduck.com/events/mega-slowbro-in-mega-raids-december-2026/",
+      "shadowSourceUrl": "https://leekduck.com/events/shadow-dialga-in-shadow-raids-december-2026/"
     },
     {
       "s": "2026-12-09T06:00",
@@ -1319,7 +1325,9 @@
         "source": "Official Pokémon Champions Celebration announcement (event raids, Dec 8 to 14)"
       },
       "rh": "Wed Dec 9 (featured boss not announced yet)",
-      "sourceUrl": "https://leekduck.com/events/pokemon-champions-celebration-5-star-raid-battles-december-2026/"
+      "sourceUrl": "https://leekduck.com/events/pokemon-champions-celebration-5-star-raid-battles-december-2026/",
+      "megaSourceUrl": "https://leekduck.com/events/mega-gengar-in-mega-raids-december-2026/",
+      "shadowSourceUrl": "https://leekduck.com/events/shadow-dialga-in-shadow-raids-december-2026/"
     },
     {
       "s": "2026-12-16T06:00",
@@ -1328,7 +1336,9 @@
       "mega": "Mega Skarmory",
       "shadow": "Shadow Dialga",
       "rh": "Ho-Oh, Wed Dec 16",
-      "sourceUrl": "https://leekduck.com/events/ho-oh-in-5-star-raid-battles-december-2026/"
+      "sourceUrl": "https://leekduck.com/events/ho-oh-in-5-star-raid-battles-december-2026/",
+      "megaSourceUrl": "https://leekduck.com/events/mega-skarmory-in-mega-raids-december-2026/",
+      "shadowSourceUrl": "https://leekduck.com/events/shadow-dialga-in-shadow-raids-december-2026/"
     },
     {
       "s": "2026-12-23T06:00",
@@ -1337,7 +1347,9 @@
       "mega": "Mega Glalie",
       "shadow": "Shadow Dialga",
       "rh": "Lugia, Wed Dec 23",
-      "sourceUrl": "https://leekduck.com/events/lugia-in-5-star-raid-battles-december-2026/"
+      "sourceUrl": "https://leekduck.com/events/lugia-in-5-star-raid-battles-december-2026/",
+      "megaSourceUrl": "https://leekduck.com/events/mega-glalie-in-mega-raids-december-2026/",
+      "shadowSourceUrl": "https://leekduck.com/events/shadow-dialga-in-shadow-raids-december-2026/"
     },
     {
       "s": "2026-12-30T06:00",
@@ -1346,7 +1358,9 @@
       "mega": "Mega Falinks",
       "shadow": "Shadow Dialga, to Jan 5",
       "rh": "Tornadus, Thundurus and Landorus (Therian Formes), Wed Dec 30",
-      "sourceUrl": "https://leekduck.com/events/tornadus-thundurus-landorus-therian-formes-in-5-star-raid-battles-december-2026/"
+      "sourceUrl": "https://leekduck.com/events/tornadus-thundurus-landorus-therian-formes-in-5-star-raid-battles-december-2026/",
+      "megaSourceUrl": "https://leekduck.com/events/mega-falinks-in-mega-raids-december-2026/",
+      "shadowSourceUrl": "https://leekduck.com/events/shadow-dialga-in-shadow-raids-december-2026/"
     }
   ],
   "maxRosters": [

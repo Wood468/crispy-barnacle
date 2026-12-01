@@ -5724,6 +5724,11 @@
      "url": "https://leekduck.com/events/pokemon-champions-celebration-event-2026/"
     },
     {
+     "label": "G47IX",
+     "trust": "community",
+     "observed": "2026-12-01"
+    },
+    {
      "url": "https://pokemongo.com/news/pokemon-champions-celebration-event-2026",
      "name": "Official Pokémon GO announcement"
     }
@@ -6414,8 +6419,8 @@
     },
     "imageReviewed": true,
     "contentHash": "c154c8d63c574dae87c06732a22c364b3e62b818a57d5e662340b1afc0e418ef",
-    "revision": 6,
-    "amended": true,
+    "revision": 1,
+    "amended": false,
     "native": false,
     "collection": "events"
    },
@@ -13711,7 +13716,7 @@
     },
     "imageReviewed": true,
     "contentHash": "9c1e84fa3e57a9dc254240da56abb3e0fe3ea75b86697d72cfd7a5408efad52a",
-    "revision": 243,
+    "revision": 240,
     "amended": true,
     "native": false,
     "collection": "events"
@@ -13846,7 +13851,7 @@
    "location": null,
    "image": "https://lh3.googleusercontent.com/mfgxi9NslcfD0zP17URCKOyJwMcOvr4gYcE4wrUcY9x39lAEulq2tk3PmP5y4Y0Eyw3rStlot29OuCgzXE7cp2uLTjWAw3ubXkeV-uianA0",
    "notes": [
-    "Free GO Pass from Tue Dec 1, 10 am to Tue Jan 5, 10 am local time. Free rewards include a Kyurem encounter (Rank 100) and a Premium Battle Pass.",
+    "Free GO Pass from Tue Dec 1, 10 am to Tue Jan 5, 10 am local time. Free rewards include a Kyurem encounter and a Premium Battle Pass.",
     "GO Pass Deluxe (US$7.99) adds a Timed Incubator, a Super Incubator and more encounters; Deluxe + 10 Ranks is US$9.99.",
     "No daily GO Point limit from Sat Jan 2, 12 am to Sun Jan 3, 11:59 pm. Claim rewards by Thu Jan 7, 10 am local time."
    ],
@@ -14805,7 +14810,7 @@
      "end": "2027-01-05T10:00"
     },
     "imageReviewed": true,
-    "contentHash": "64ee33fb62c27def0847dbbd69b0149ea97f3ae1f869abe723a94ed80bf32d70",
+    "contentHash": "47c71dce991397dbef3c3790f955665bb7f75a5c9116e9b9dcb4549caf044a55",
     "revision": 1,
     "amended": false,
     "native": false,
@@ -21060,6 +21065,11 @@
      "url": "https://leekduck.com/events/gigantamax-inteleon-max-battle-day-2026/"
     },
     {
+     "label": "G47IX",
+     "trust": "community",
+     "observed": "2026-12-01"
+    },
+    {
      "url": "https://pokemongo.com/news/gigantamax-inteleon-max-battle-day-2026",
      "name": "Official Pokémon GO announcement"
     }
@@ -25858,6 +25868,11 @@
      "name": "Leek Duck",
      "trust": "community",
      "url": "https://leekduck.com/events/deoxys-normal-defense-attack-speed-formes-in-5-star-raid-battles-november-2026/"
+    },
+    {
+     "label": "G47IX",
+     "trust": "community",
+     "observed": "2026-12-01"
     }
    ],
    "pokemon": [
@@ -44188,7 +44203,7 @@
     },
     "imageReviewed": true,
     "contentHash": "5ef2469d0bea8fc2039b70990141252fa3192ca3c7909b2b4a02b856cb222a87",
-    "revision": 258,
+    "revision": 255,
     "amended": true,
     "native": false,
     "collection": "source-details"
@@ -58755,6 +58770,82 @@
     "raid": [
      {
       "identityKey": "895:base:none",
+      "method": "raid",
+      "activityId": "main",
+      "access": "unknown"
+     }
+    ]
+   }
+  },
+  {
+   "schemaVersion": 1,
+   "eventId": "rh:2026-12-09",
+   "aliases": [],
+   "family": "raid-hour",
+   "title": "Unannounced Raid Hour",
+   "dateText": "",
+   "completeness": "partial",
+   "lifecycle": "announced",
+   "attendance": "",
+   "location": null,
+   "image": null,
+   "notes": [],
+   "internalValidation": {
+    "warnings": [],
+    "lifecycleDeclared": false,
+    "highlights": [],
+    "conflicts": [],
+    "fields": {},
+    "info": [],
+    "detailRefs": [],
+    "legacyDates": {
+     "start": "2026-12-09T18:00",
+     "end": "2026-12-09T19:00"
+    },
+    "contentHash": "6824db8fd6c043047e88cda268d1dac0f3b1f8514863da4d91fdf8d90c39b74e",
+    "revision": 1,
+    "amended": false,
+    "native": false,
+    "collection": "raidHour"
+   },
+   "schedule": {
+    "start": "2026-12-09T18:00",
+    "end": "2026-12-09T19:00",
+    "timeBasis": "player-local"
+   },
+   "activities": [],
+   "bonuses": [],
+   "research": [],
+   "passes": [],
+   "tickets": [],
+   "sources": [],
+   "pokemon": [
+    {
+     "key": "unannounced:base:none",
+     "speciesId": "unannounced",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Unannounced",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Unannounced"
+    }
+   ],
+   "encounters": [
+    {
+     "identityKey": "unannounced:base:none",
+     "method": "raid",
+     "activityId": "main",
+     "access": "unknown"
+    }
+   ],
+   "groups": {
+    "raid": [
+     {
+      "identityKey": "unannounced:base:none",
       "method": "raid",
       "activityId": "main",
       "access": "unknown"
@@ -78533,8 +78624,8 @@
    "image": "https://lh3.googleusercontent.com/Xm5QFepUKlbitWVqkoEagfdpPBIe5aUjss60XUhm906VD8qBcckn4LeWbbgCf_wuVyMwbMgIeeO66cxrGEhT-niFpxq-_ASpDHP5eJDtitg",
    "notes": [
     "Pyukumuku debuts in three-star raids and the event GO Pass, and it can be Shiny from its debut. It can learn the Fast Attack Soak from this event onwards.",
-    "Mega Slowbro can reach Super Max Level for the first time and gains Chilling Water+ while Mega Evolved. Mega Slowbro is in Mega Raids Dec 2, 6 am to Dec 8, 10 pm.",
-    "Wild: Slowpoke, Shellder, Wingull, Slakoth and more, possibly Snorlax. From Dec 4, 10 am: Hoppip, Lotad, Shroomish and more, possibly Alolan Exeggutor. One-star raids: Alolan Diglett, Frillish (male and female) and Sandygast.",
+    "Mega Slowbro can reach Super Max Level for the first time and gains Chilling Water+ while Mega Evolved. Leek Duck lists Mega Slowbro in Mega Raids Dec 2, 6 am to Dec 8, 10 pm.",
+    "Wild: Slowpoke, Shellder, Wingull, Slakoth and more, and Snorlax if you are lucky (can be Shiny). From Dec 4, 10 am: Hoppip, Lotad, Shroomish and more, possibly Alolan Exeggutor. One-star raids: Alolan Diglett, Frillish (male and female) and Sandygast.",
     "GO Pass: Tropical Paradise. Rank 10: 2x Raid XP. Rank 20: 5x Mega Energy exploring with Slowpoke, Slowbro or Slowking as buddy (after Mega Evolving Slowbro once). Deluxe US$4.99, Deluxe + 6 Ranks US$6.99. Claim rewards by Wed Dec 9, 8 pm local time."
    ],
    "internalValidation": {
@@ -79117,7 +79208,7 @@
      "end": "2026-12-07T20:00"
     },
     "imageReviewed": true,
-    "contentHash": "cdd7c1a0dc76dfa8f549ffb5427d3f0fdfc2fbef1821bfc9a7c632a64c39d9fc",
+    "contentHash": "71bc6c0ffa0099428c149e706e18556ecf3a1e0f01a49291737fc85dd5972f0e",
     "revision": 1,
     "amended": false,
     "native": false,
@@ -79991,6 +80082,11 @@
      "name": "Leek Duck",
      "trust": "community",
      "url": "https://leekduck.com/events/tropical-paradise-2026/"
+    },
+    {
+     "label": "G47IX",
+     "trust": "community",
+     "observed": "2026-12-01"
     },
     {
      "url": "https://pokemongo.com/news/tropical-paradise-2026",
@@ -98455,7 +98551,7 @@
      "end": "2027-04-11"
     },
     "contentHash": "84950064738e11a798ef98f9fd6ab913640b138fb1594e38612f64db09c4dd24",
-    "revision": 226,
+    "revision": 228,
     "amended": false,
     "native": false,
     "collection": "world-events"
@@ -110087,7 +110183,7 @@
   },
   {
    "collection": "raidHour",
-   "records": 12
+   "records": 13
   },
   {
    "collection": "rotation",

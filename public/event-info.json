@@ -1592,6 +1592,89 @@
           "alt": "Pokémon GO and Duolingo Timed Research infographic"
         }
       ]
+    },
+    "leekduck:tropical-paradise-2026": {
+      "names": [
+        "Tropical Paradise"
+      ],
+      "source": {
+        "label": "G47IX",
+        "trust": "community",
+        "observed": "2026-12-01"
+      },
+      "tickets": [],
+      "info": [],
+      "infographics": [
+        {
+          "label": "Infographic · G47IX",
+          "url": "/infographics/g47ix/discord-1575216597411303568.png",
+          "source": "G47IX",
+          "alt": "Tropical Paradise infographic"
+        }
+      ]
+    },
+    "leekduck:deoxys-normal-defense-attack-speed-formes-in-5-star-raid-battles-november-2026": {
+      "names": [
+        "Deoxys (Normal, Defense, Attack, and Speed Formes) in 5-star Raid Battles"
+      ],
+      "source": {
+        "label": "G47IX",
+        "trust": "community",
+        "observed": "2026-12-01"
+      },
+      "tickets": [],
+      "info": [],
+      "infographics": [
+        {
+          "label": "Infographic · G47IX",
+          "url": "/infographics/g47ix/discord-1574891933707411527.png",
+          "source": "G47IX",
+          "alt": "Deoxys (Normal, Defense, Attack, and Speed Formes) in 5-star Raid Battles infographic"
+        }
+      ],
+      "start": "2026-11-25",
+      "end": "2026-12-01",
+      "dateSource": "event-details.json"
+    },
+    "leekduck:pokemon-champions-celebration-event-2026": {
+      "names": [
+        "Pokémon Champions Celebration Event 2026"
+      ],
+      "source": {
+        "label": "G47IX",
+        "trust": "community",
+        "observed": "2026-12-01"
+      },
+      "tickets": [],
+      "info": [],
+      "infographics": [
+        {
+          "label": "Infographic · G47IX",
+          "url": "/infographics/g47ix/discord-1575301923421167757.webp",
+          "source": "G47IX",
+          "alt": "Pokémon Champions Celebration Event 2026 infographic"
+        }
+      ]
+    },
+    "leekduck:gigantamax-inteleon-max-battle-day-2026": {
+      "names": [
+        "Gigantamax Inteleon Max Battle Day"
+      ],
+      "source": {
+        "label": "G47IX",
+        "trust": "community",
+        "observed": "2026-12-01"
+      },
+      "tickets": [],
+      "info": [],
+      "infographics": [
+        {
+          "label": "Infographic · G47IX",
+          "url": "/infographics/g47ix/discord-1575308493492060292.webp",
+          "source": "G47IX",
+          "alt": "Gigantamax Inteleon Max Battle Day infographic"
+        }
+      ]
     }
   },
   "passes": {
