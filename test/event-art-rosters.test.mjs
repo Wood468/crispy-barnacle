@@ -9,8 +9,10 @@ const Adapter = require('../public/event-adapter.js');
 const Contract = require('../public/event-contract.js');
 const UI = require('../public/event-components.js');
 Adapter.configureSpecies(JSON.parse(readFileSync(new URL('../public/dex.json', import.meta.url), 'utf8')));
-const details = JSON.parse(readFileSync(new URL('../public/event-details.json', import.meta.url), 'utf8')).events;
-const data = JSON.parse(readFileSync(new URL('../public/data.json', import.meta.url), 'utf8'));
+// Immutable expired-event input; current renderer remains under test.
+const historical = JSON.parse(readFileSync(new URL('./fixtures/expired-event-regression-202611.json', import.meta.url), 'utf8'));
+const details = historical.details.events;
+const data = historical.curated;
 const event = id => data.events.find(e => e.id === id);
 // Imported source pages are canonicalized into the curated event. The
 // source-derived alias can legitimately be absent or have unrelated prose:

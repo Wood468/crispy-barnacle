@@ -13,7 +13,7 @@ const sourceHighlights = vm.runInNewContext(
   row => typeof row === 'string' ? row : (row?.text || row?.title || ''),
   value => String(value).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;')
 );
-const details = JSON.parse(readFileSync(new URL('../public/event-details.json', import.meta.url), 'utf8'));
+const details = JSON.parse(readFileSync(new URL('./fixtures/expired-event-regression-202611.json', import.meta.url), 'utf8')).details;
 const into = {internalValidation:{fields:details.events.into.fields}};
 
 test('Into the Wild sourced hours and Bottle Cap appear on Overview', () => {

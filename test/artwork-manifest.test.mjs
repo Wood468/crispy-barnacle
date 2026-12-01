@@ -3,6 +3,8 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import { createRequire } from 'node:module';
 import { buildManifest, queueEntries } from '../scripts/artwork-manifest.mjs';
+import { collect } from '../scripts/costumes.mjs';
+import { isAvatarItemName } from '../scripts/artwork-match.mjs';
 const V = createRequire(import.meta.url)('../public/variant-art.js');
 const rd = f => JSON.parse(fs.readFileSync(new URL(f, import.meta.url), 'utf8'));
 const manifest = rd('../public/artwork-manifest.json'), queue = rd('../docs/asset-inventory/candidate-queue.json');
@@ -48,10 +50,17 @@ test('the PokeMiners Gigantamax list comes from the index and every listed speci
   for (const d of manifest.pokeminers.gigantamax) assert.match(V.resolve({ n: 'Gigantamax ' + dex[d], dex: d }, { entries: {}, pokeminers: manifest.pokeminers }, {}).src, /dynamax=1$/);
 });
 test('the purple tee is recorded as an avatar item, never as a missing Pokémon costume', () => {
-  const c = rd('../public/costumes.json');
+  const historical = rd('./fixtures/expired-event-regression-202611.json');
+  const c = historical.costumes;
   assert.deepEqual(c.avatar, ['tee|purple']);
+  const candidates = collect(historical.curated, historical.details);
+  const avatar = candidates.filter(([, row]) => isAvatarItemName(row.n));
+  assert.ok(avatar.some(([key]) => key === 'tee|purple'), 'current collector and avatar classifier recognize the historical source');
   assert.ok(!c.missing.some(m => /^tee\|/.test(m)));
   assert.ok(!Object.values(c.pictures).some(u => /tee/i.test(u)));
+  const current = rd('../public/costumes.json');
+  assert.ok(!current.missing.some(m => /^tee\|/.test(m)));
+  assert.ok(!Object.values(current.pictures).some(u => /tee/i.test(u)));
 });
 import { renderGallery } from '../scripts/artwork-gallery.mjs';
 test('the owner gallery is current, escapes content and only links https sources', () => {

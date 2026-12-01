@@ -9,8 +9,9 @@ const require = createRequire(import.meta.url);
 const V = require('../public/variant-art.js');
 const read = path => JSON.parse(readFileSync(new URL(path, import.meta.url), 'utf8'));
 const manifest = read('../public/artwork-manifest.json');
-const details = read('../public/event-details.json').events;
-const curated = read('../public/data.json').events;
+const historical = read('./fixtures/expired-event-regression-202611.json');
+const details = historical.details.events;
+const curated = historical.curated.events;
 const dex = Object.fromEntries(read('../public/dex.json').map(([id, name]) => [String(name).toLowerCase(), id]));
 const opts = {
   dexOf: name => dex[name] || 0,
@@ -23,7 +24,7 @@ const variants = [
   ['Umbreon', 'moon scarf', 'moonscarf', 'GOFEST_2024_MSCARF', '197'],
 ];
 
-test('published Twilight Wishes keeps four distinct sourced raid costume identities through the exact art resolver', () => {
+test('historical Twilight Wishes fixture keeps four distinct sourced raid costume identities through the current exact art resolver', () => {
   const source = details.twilightwishes;
   const card = curated.find(event => event.id === 'twilightwishes');
   assert.ok(source && card, 'canonical source record and curated event must exist');
