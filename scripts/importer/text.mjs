@@ -34,7 +34,9 @@ export function htmlToLines(html) {
     else {
       const line = { t: tag === "li" ? "li" : "p", text };
       // Costume identity is often only in the icon file name / alt text ("Pikachu wearing a sun crown"): keep it with the line.
-      const icons = tag === "li" ? extractIconRefs(m[2]).filter(r => r.label) : [];
+      // Coded icons without a "wearing" alt ("Sun Crown Pikachu") are kept too; extractEncounters only uses them when the
+      // exact form code is a known costume (see costumeCodes).
+      const icons = tag === "li" ? extractIconRefs(m[2]).filter(r => r.label || r.code) : [];
       if (icons.length) line.icons = icons;
       out.push(line);
     }

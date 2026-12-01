@@ -32,15 +32,16 @@ export function mergeSources(results) {
     const clusters = [];
     for (const r of sorted) for (const text of (r.fields[f] || [])) {
       let c = clusters.find(c => similar(c.text, text) || c.alts.some(a => similar(a, text)));
-      if (!c) { c = { text, alts: [], sources: [], official: false }; clusters.push(c); } else if (c.text !== text) c.alts.push(text);
+      if (!c) { c = { text, alts: [], sources: [], urls: [], official: false }; clusters.push(c); } else if (c.text !== text) c.alts.push(text);
       if (!c.sources.includes(r.source.id)) c.sources.push(r.source.id);
+      if (r.source.url && !c.urls.includes(r.source.url)) c.urls.push(r.source.url);
       if (r.source.trust === "official") c.official = true;
     }
     if (f !== "dates") for (let i = 0; i < clusters.length; i++) for (let j = i + 1; j < clusters.length; j++) if (!/^rank \d+/i.test(clusters[i].text) && disagree(clusters[i].text, clusters[j].text)) conflicts.push({ field: f, a: { text: clusters[i].text, sources: clusters[i].sources }, b: { text: clusters[j].text, sources: clusters[j].sources } });
     const have = results.filter(r => (r.fields[f] || []).length).map(r => r.source.id);
     if (have.length && have.length < results.length) gaps.push({ field: f, missingFrom: results.filter(r => !have.includes(r.source.id)).map(r => r.source.id) });
     const order = { official: 0, corroborated: 1, single: 2 };
-    fields[f] = clusters.map(c => ({ text: c.text, sources: c.sources, status: c.official ? "official" : c.sources.length >= 2 ? "corroborated" : "single" })).sort((a, b) => order[a.status] - order[b.status]); { const isRk = x => /^rank \d+/i.test(x.text); let rk = fields[f].filter(isRk); /* Leek Duck's structured GO Pass table is the only rank-reward source that is parsed from markup; a prose rank line from another source (misspelt quantities, bonus text) must not sit beside it. */ if (rk.some(x => x.sources.includes("leekduck"))) rk = rk.filter(x => x.sources.includes("leekduck")); rk = rk.slice(0, 110); fields[f] = fields[f].filter(x => !isRk(x)).slice(0, 12).concat(rk); }
+    fields[f] = clusters.map(c => ({ text: c.text, sources: c.sources, ...(c.urls.length ? { urls: c.urls } : {}), status: c.official ? "official" : c.sources.length >= 2 ? "corroborated" : "single" })).sort((a, b) => order[a.status] - order[b.status]); { const isRk = x => /^rank \d+/i.test(x.text); let rk = fields[f].filter(isRk); /* Leek Duck's structured GO Pass table is the only rank-reward source that is parsed from markup; a prose rank line from another source (misspelt quantities, bonus text) must not sit beside it. */ if (rk.some(x => x.sources.includes("leekduck"))) rk = rk.filter(x => x.sources.includes("leekduck")); rk = rk.slice(0, 110); fields[f] = fields[f].filter(x => !isRk(x)).slice(0, 12).concat(rk); }
   }
   const taskMap = new Map(), byBase = new Map();
   const normTask = task => String(task.task || "").toLowerCase().replace(/\s+/g, " ").trim();
