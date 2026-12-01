@@ -7,6 +7,104 @@
   "eventImages": {},
   "candidates": [
     {
+      "id": "discord:1577264311364096163",
+      "source": "discord",
+      "creator": "",
+      "title": "Regidrago",
+      "publishedAt": "2026-12-01T10:05:15.983000+00:00",
+      "imageUrl": "https://cdn.discordapp.com/attachments/1087756541668630638/1577259642793230346/HYYnRZDWQAAgvMi.jpg?ex=6b0fe902&is=6b0e9782&hm=32b2b000c5a9ec2f54723a769aaad467dc62d0c7e58d9a9ca9bebbf5b094c3b2&",
+      "reviewStatus": "needs_review",
+      "decision": "pending",
+      "contentHash": "15589786b1334aa52b39e7999c0c81be662250ea8b0b69151e4dbb365b7af3bb",
+      "stagedHash": "15589786b1334aa52b39e7999c0c81be662250ea8b0b69151e4dbb365b7af3bb",
+      "ocrChecked": true,
+      "ocrText": "| . i 2ec- 8 DEC y io + fs ah C ne Pe LY Regidrago 3 28624 CP body is composed of crystallized dragon energy. Regidrago is said to have the powers of every SS, dragon Pokémon.” — ‘- Weakness 2o@ on Saas. == ii pg — Difficulty: 1+ trainers needed > y b Pw44 1699 CP %ws2124CP Boost # Windy @ o Dragon Tail Sid SIG ® Dragon Tail @ Shadow Claw ® Dra ® Dynamax Cannon e 5 6 Breaking Swi 5 @ Freeze Shock (41 q @ outrages ey to BL J] eae ae ———— ——- Aa! > / a ae ® Dragon Breath © Bre ki @ Ice Burn (= MU a F\\ a. *y Tail: ® Dragon Tail ® Dragon Breath @ ch = ® Spacial Rend = @ Dazzli ed ® Glaive Rush a AS! Remember to use proper counters, Party Play Follow for more: and Zacian’s Adventure Effect if needed. G4A7IX 9 © @ X @ | g47ix.pro",
+      "stagedPath": "/infographics/g47ix/discord-1577264311364096163.jpg",
+      "seasonGuess": null,
+      "eventMatch": {
+        "eventId": "raid:regidrago:2026-12-02",
+        "eventTitle": "Regidrago 5-star raids",
+        "score": 0.6,
+        "via": "regidrago",
+        "alternatives": [
+          {
+            "eventId": "raid:regidrago:2026-12-02",
+            "eventTitle": "Regidrago 5-star raids",
+            "score": 0.6,
+            "via": "regidrago"
+          }
+        ]
+      },
+      "reviewNote": "No event name in the picture, but it shows regidrago. Check these events.",
+      "signals": [],
+      "matchScore": 0
+    },
+    {
+      "id": "discord:1577264173065445396",
+      "source": "discord",
+      "creator": "",
+      "title": "Dialga",
+      "publishedAt": "2026-12-01T10:04:43.010000+00:00",
+      "imageUrl": "https://cdn.discordapp.com/attachments/1087756541668630638/1577259609612099615/HYYoa_4WUAAqhIw.jpg?ex=6b0fe8fa&is=6b0e977a&hm=c7308f2654388192eda840329b0da2d376e9a1d28ef01f032bc46effa551e27e&",
+      "reviewStatus": "needs_review",
+      "decision": "pending",
+      "contentHash": "d8bd4a0375ce23906bbd0e3a4096df1f7167afeae2bb24c99fbc89b1a555b83d",
+      "stagedHash": "d8bd4a0375ce23906bbd0e3a4096df1f7167afeae2bb24c99fbc89b1a555b83d",
+      "ocrChecked": true,
+      "ocrText": "Li 2pec-s Jan Ji yi > Shadow: ww Bae NN T< DIALGA © ‘ 53394 CP \\ “A Pokémon spoken of in legend. It is said that time began moving when Dialga was born.” om Weakness a Difficulty: 2+ trainers needed d oN @: &% 2307 CP ws 2884 CP Boost & f Snow Windy | PN @ Counter-t4 @ Force Palm 15 @ Counter Ay @ LowKick @ Dynamic Punch+ @ Aura Sphere @ Aura sphere ar y @ Sacred Sword . @ Mud Shot @ Low Kick of vy yp @ Secret Sword a Precipice Blad recipice Blade . ‘Aura spllers y Aye @ Double Kick @ Force Palm (5 lap @ Mud Shot @ Sacred Sword @ Aura Sphere Ss orching Sa “a @ Sandsear Storm a3 “m)- a ae Remember to use gems, proper counters, Party Play Follow for more: ‘or @ and Zacian’s Adventure Effect if needed. GA7IX 9 © @X @ | g47ix.pro",
+      "stagedPath": "/infographics/g47ix/discord-1577264173065445396.jpg",
+      "seasonGuess": null,
+      "eventMatch": {
+        "eventId": "raid:shadow-dialga:2026-12-02",
+        "eventTitle": "Shadow Dialga raids",
+        "score": 0.6,
+        "via": "dialga",
+        "alternatives": [
+          {
+            "eventId": "raid:shadow-dialga:2026-12-02",
+            "eventTitle": "Shadow Dialga raids",
+            "score": 0.6,
+            "via": "dialga"
+          },
+          {
+            "eventId": "raid:shadow-dialga:2026-12-09",
+            "eventTitle": "Shadow Dialga raids",
+            "score": 0.49999999999999994,
+            "via": "dialga"
+          },
+          {
+            "eventId": "raid:shadow-dialga:2026-12-16",
+            "eventTitle": "Shadow Dialga raids",
+            "score": 0.49999999999999994,
+            "via": "dialga"
+          }
+        ]
+      },
+      "reviewNote": "No event name in the picture, but it shows dialga. Check these events.",
+      "signals": [],
+      "matchScore": 0
+    },
+    {
+      "id": "discord:1577264172096422034",
+      "source": "discord",
+      "creator": "",
+      "title": "Slowbro",
+      "publishedAt": "2026-12-01T10:04:42.779000+00:00",
+      "imageUrl": "https://cdn.discordapp.com/attachments/1087756541668630638/1577259663085404213/HYYnpZbW8AAyosi.jpg?ex=6b0fe907&is=6b0e9787&hm=11aeac7e9a217827578ec993f8817885a7e2eea6c2cb5982186ddb5a55d24c52&",
+      "reviewStatus": "unmatched",
+      "decision": "pending",
+      "contentHash": "7c7001dd36ec0ba8dc24ce60fe26efd86760d05eb8b5204ad694b7585a9b0793",
+      "stagedHash": "7c7001dd36ec0ba8dc24ce60fe26efd86760d05eb8b5204ad694b7585a9b0793",
+      "ocrChecked": true,
+      "ocrText": "@ 2DEC-8 DEC #080 B) fe)! '1:) fe EE - 37531 CP —_ a, “Lives lazily by the sea. If the Shellder on its tail comes off, it becomes a Slowpoke again Rts na Be Weakness @OSVOG Difficulty: 2+ trainers needed ay %] J @ % 1454 cP%we 1817 CP Boost Windy Rain NY “a . @ Thunder Shock © Snarl i @ Thunder Fang @ Zap Cannon+ © Dark Pulse+ @ Ominous Wind+ @ Discharge+ & Wk | a \\ A y »~ |Z ~ > jun ho @ Shadow Claw 9. @v hip let ve S14 @s b+ ie Beam + © Moongeist Beam A et 5 | © Snar @ Fury Cutter @ Thunder Shoc! @ Volt Swit << @ X-Scissor ® Discharge ® Plasma Fis! ait eee ong ee See 8 a ee A Bs tbe Remember to use proper counters, Party Play Follow for more and Zacian’s or Mewtwo X Adventure Effect if needed wy G47IX9O©@XB | g47ix.pro",
+      "stagedPath": "/infographics/g47ix/discord-1577264172096422034.jpg",
+      "seasonGuess": null,
+      "eventMatch": null,
+      "reviewNote": "No event name found in the caption or image text.",
+      "signals": [],
+      "matchScore": 0
+    },
+    {
       "id": "discord:1577225381310890096",
       "source": "discord",
       "creator": "",
@@ -61,7 +159,8 @@
       "publishedEvents": [
         "leekduck:tropical-paradise-2026"
       ],
-      "publishedTargets": []
+      "publishedTargets": [],
+      "stagedHash": "1f5483145f95f993e393617b9f7a219d5a6d0858636e050ead02b42d6c26e109"
     },
     {
       "id": "discord:1577225326935933031",
@@ -119,44 +218,17 @@
       "title": "C RD",
       "publishedAt": "2026-11-30T18:24:20.340000+00:00",
       "imageUrl": "https://cdn.discordapp.com/attachments/886998693897719819/1577022045584363600/C_RD.png?ex=6b0fb47b&is=6b0e62fb&hm=1a51a6ab780f65913d0e90104387aa08eaf286e6c6aafe33bc75a714173d8c30&",
-      "reviewStatus": "needs_review",
+      "reviewStatus": "unmatched",
       "decision": "pending",
       "ocrChecked": true,
       "ocrText": "fF 7 {} A f, ye ¥ (Ba 4 ‘> ALL DAY A We a) ta 4 Remored Mewtwo 2:00 pm - 5:00 pm | aN 4 ~ Kanto Starters ‘ and Pikachu a) 6:00 am - 2:00 pm No 5% 5:00 pm - Gea were 4 CLONE RAID DAY Featured Attack eae ws 4p » 6 Up to 5 additional Remote Raid limit Psystrike daily Raid Passes will be increased to 20 Shiny for Armored Mewtwo y nel ayers) co 4 OPTIONAL >, Cree ticket daily Raid Passes Up to 8 additional 50% more XP 2x Stardust chance to Increased ce USD from Gyms XP from Raids from Raids get Rare 12:00 am - 11:59 pm oe (daily total of 14) i < Candy XL d www.g47ix.pro Follow formore GA7|X £) (co) @ X i L > |",
-      "eventMatch": {
-        "eventId": "leekduck:raid-day-december-2026",
-        "eventTitle": "Raid Day",
-        "score": 0.795,
-        "confidence": "high",
-        "matchedTerms": [
-          "raid",
-          "day",
-          "clone"
-        ],
-        "alternatives": [
-          {
-            "eventId": "leekduck:raid-day-december-2026",
-            "eventTitle": "Raid Day",
-            "score": 0.795
-          },
-          {
-            "eventId": "leekduck:raid-day-february-2027",
-            "eventTitle": "Raid Day",
-            "score": 0.79
-          },
-          {
-            "eventId": "smr1",
-            "eventTitle": "Super Mega Raid Day",
-            "score": 0.454
-          }
-        ],
-        "method": "title-to-public/data.json heuristic",
-        "requiresHumanVerification": true
-      },
-      "reviewNote": "Two events look alike. Please choose.",
+      "eventMatch": null,
+      "reviewNote": "No event name found in the caption or image text.",
       "signals": [],
       "matchScore": 0,
-      "stagedPath": "/infographics/g47ix/discord-1577027519234842656.png"
+      "stagedPath": "/infographics/g47ix/discord-1577027519234842656.png",
+      "stagedHash": "4a93eefc804001e5d7a4a86590bd369ab4a87fcf23e62a113b27f16087545223",
+      "seasonGuess": null
     },
     {
       "id": "discord:1576862988156149810",
@@ -322,7 +394,8 @@
         "posted around the event"
       ],
       "matchScore": 6,
-      "stagedPath": "/infographics/g47ix/discord-1576862981042479108.webp"
+      "stagedPath": "/infographics/g47ix/discord-1576862981042479108.webp",
+      "stagedHash": "ea414d4ec25c7144ac554ba836fcabbccaf6d7aec5e4a12841cd93545a46f238"
     },
     {
       "id": "discord:1576716726157049972",
@@ -381,7 +454,8 @@
         "posted around the event"
       ],
       "matchScore": 6,
-      "stagedPath": "/infographics/g47ix/discord-1576716726157049972.webp"
+      "stagedPath": "/infographics/g47ix/discord-1576716726157049972.webp",
+      "stagedHash": "ea414d4ec25c7144ac554ba836fcabbccaf6d7aec5e4a12841cd93545a46f238"
     },
     {
       "id": "discord:1576500540815319184",
@@ -441,7 +515,8 @@
       "stagedPath": "/infographics/g47ix/discord-1576500540815319184.webp",
       "overview": "month",
       "publishedEvents": [],
-      "publishedTargets": []
+      "publishedTargets": [],
+      "stagedHash": "21e5a334ccebea47cb2ef806b8cce5fa88190e1cb893aa0a4e0a86a01ffb1a9f"
     },
     {
       "id": "discord:1576138189884629014",
@@ -598,7 +673,8 @@
       "publishedEvents": [
         "leekduck:gigantamax-inteleon-max-battle-day-2026"
       ],
-      "publishedTargets": []
+      "publishedTargets": [],
+      "stagedHash": "da1324986bfd35888ad4a2393adf86679461654168000b0c54be59368a48819c"
     },
     {
       "id": "discord:1575301923421167757",
@@ -649,7 +725,8 @@
       "publishedEvents": [
         "leekduck:pokemon-champions-celebration-event-2026"
       ],
-      "publishedTargets": []
+      "publishedTargets": [],
+      "stagedHash": "235948b5f5c7a0f30bdc47d5bfdfadc1c40053479d26f04191c637f92a818b79"
     },
     {
       "id": "discord:1575299837568622655",
@@ -755,7 +832,8 @@
       "publishedEvents": [
         "leekduck:tropical-paradise-2026"
       ],
-      "publishedTargets": []
+      "publishedTargets": [],
+      "stagedHash": "1f5483145f95f993e393617b9f7a219d5a6d0858636e050ead02b42d6c26e109"
     },
     {
       "id": "discord:1574898950983647282",
@@ -826,7 +904,8 @@
       "publishedEvents": [
         "leekduck:deoxys-normal-defense-attack-speed-formes-in-5-star-raid-battles-november-2026"
       ],
-      "publishedTargets": []
+      "publishedTargets": [],
+      "stagedHash": "c0c644223a9956bf33614ef86d57164df00136ac654783f2a59ea029a00f8cfb"
     },
     {
       "id": "discord:1574882419184508950",
@@ -886,7 +965,8 @@
       "stagedPath": "/infographics/g47ix/discord-1574882419184508950.webp",
       "overview": "month",
       "publishedEvents": [],
-      "publishedTargets": []
+      "publishedTargets": [],
+      "stagedHash": "21e5a334ccebea47cb2ef806b8cce5fa88190e1cb893aa0a4e0a86a01ffb1a9f"
     },
     {
       "id": "discord:1574795132379857090",
@@ -895,55 +975,17 @@
       "title": "SEASON DD",
       "publishedAt": "2026-11-24T14:33:37.838000+00:00",
       "imageUrl": "https://cdn.discordapp.com/attachments/886998693897719819/1574789289944948909/SEASON_DD.png?ex=6b06ec50&is=6b059ad0&hm=b9c621ccfa34dfc10c7bf70fc139bf0fe5e3673cd608657bedc91b2e26c7680c&",
-      "reviewStatus": "needs_review",
+      "reviewStatus": "unmatched",
       "decision": "pending",
       "ocrChecked": true,
       "ocrText": "2026 2027 WELCOME iKe) VPokSMoy ee 10:00 AM 10:00 AM Woke Noy, LA/KAOHSIUNG GLOBAL New Research Breakthrough Complete Field Research and unlock encounters AX ett with season-themed Pokémon each week. A He way ss —_ | Pokémon 4. New Mega od ¥ Pokémon Debuts ° 4) Debut tke Pyukumuku Wishiwashi Frosslass Drampa ‘ As ‘Cee: +. + ++ ++ + . oe + mS aN — New Max Battle Dynamax Day ne > Max Scenic | YT. oe | Wednesday ) GO Battle y re RR ¢ 7 2 ON Monday Tuesday 3 Raid Hour Thursday Sw Friday cs Sunday One Rare Candy XL Featuring up to 20 One Rare Candy XL Complete a total of up to 3 Special Trades More Pokémon in the for completing different Categories for completing 50 GBL Battles 2 Candy XL from trade wild and Boosted Max Battles. in-person Enter up to 5 Showcases in-person Raid Battles. 4* Win Stardust incense on Routes Incr. chance of Lucky Trade Encounter Mateo 3x V7 Pe fo ME ee Rank 1 Rank 25 Rank 50 Rank 75 GO PASS Increased XP from Friendship level-ups Increased Gift 2 Daily Adventure Increased XP and i BONUSES 2x Friendship bonus damage in raids limits Incense duration Stardust from aay hatching Eggs ++ ++ ++ t+ 0 is + 3 - a + me +. ++ ++ ++ + Ae, a + B 6 * Adventure é Hn. Adventure | $= — *\\ % p Syne Sync Follow for more Route Mateo > Ps 7km Rewards GA7IXOO axl eggs 5 Mat x www.g47ix.pro",
-      "eventMatch": {
-        "eventId": "into",
-        "eventTitle": "Into the Wild",
-        "score": 0.814,
-        "confidence": "high",
-        "matchedTerms": [
-          "wild",
-          "2026",
-          "raids",
-          "debut",
-          "raid",
-          "hour",
-          "dynamax",
-          "debuts",
-          "max",
-          "battles",
-          "pass",
-          "daily"
-        ],
-        "alternatives": [
-          {
-            "eventId": "into",
-            "eventTitle": "Into the Wild",
-            "score": 0.814
-          },
-          {
-            "eventId": "leekduck:max-battle-day-december-2026",
-            "eventTitle": "Max Battle Day",
-            "score": 0.788
-          },
-          {
-            "eventId": "leekduck:max-battle-day-january-2027",
-            "eventTitle": "Max Battle Day",
-            "score": 0.788
-          }
-        ],
-        "method": "title-to-public/data.json heuristic",
-        "requiresHumanVerification": true
-      },
-      "reviewNote": "Two events look alike. Please choose.",
-      "signals": [
-        "picture text names the event"
-      ],
-      "matchScore": 2,
-      "stagedPath": "/infographics/g47ix/discord-1574795132379857090.webp"
+      "eventMatch": null,
+      "reviewNote": "No event name found in the caption or image text.",
+      "signals": [],
+      "matchScore": 0,
+      "stagedPath": "/infographics/g47ix/discord-1574795132379857090.webp",
+      "stagedHash": "a8a798b6de364e41879fbf7555b802953ad1a568dcdff36b0b69d4a086fdf2dc",
+      "seasonGuess": null
     },
     {
       "id": "discord:1574795131868020780",
@@ -1049,7 +1091,8 @@
         "posted around the event"
       ],
       "matchScore": 3,
-      "stagedPath": "/infographics/g47ix/discord-1574326331745767548.webp"
+      "stagedPath": "/infographics/g47ix/discord-1574326331745767548.webp",
+      "stagedHash": "66a9dcdeb1ef5e436a4359ee391dc8ff827637edd73d02821e05560368ca93f6"
     },
     {
       "id": "discord:1574187484244475925",
@@ -1110,7 +1153,8 @@
       "stagedPath": "/infographics/g47ix/discord-1574187484244475925.webp",
       "overview": "week",
       "publishedEvents": [],
-      "publishedTargets": []
+      "publishedTargets": [],
+      "stagedHash": "66a9dcdeb1ef5e436a4359ee391dc8ff827637edd73d02821e05560368ca93f6"
     },
     {
       "id": "discord:1573963842298581045",
@@ -1172,7 +1216,8 @@
         "leekduck:twilight-wishes-2026",
         "twilightwishes"
       ],
-      "publishedTargets": []
+      "publishedTargets": [],
+      "stagedHash": "0abd6337da74ff7deea9894c865af4c511ec003f8fdd702ec2bae2e4c89d6212"
     },
     {
       "id": "discord:1573601515619487835",
@@ -1272,7 +1317,8 @@
       "publishedEvents": [
         "leekduck:december-communityday2026"
       ],
-      "publishedTargets": []
+      "publishedTargets": [],
+      "stagedHash": "3fd24219c24472562232405955ccb30462575f9b9fa1a6156b067dfbadba1c85"
     },
     {
       "id": "discord:1573056127648796683",
@@ -1476,7 +1522,8 @@
       "publishedEvents": [
         "leekduck:duolingo-timed-research-2026"
       ],
-      "publishedTargets": []
+      "publishedTargets": [],
+      "stagedHash": "f7850480823b995510057726b537109b87e57960f65f795f62b0af72961ba8d8"
     },
     {
       "id": "discord:1571939924482072576",
@@ -1601,7 +1648,8 @@
           "formId": null,
           "battleMode": "normal"
         }
-      ]
+      ],
+      "stagedHash": "5b80f7d10f0c20ae6d1e36e7c7454a8b92f27747f9d6828d618c8a29514cf954"
     },
     {
       "id": "discord:1571900192804835379",
@@ -1628,7 +1676,8 @@
           "formId": null,
           "battleMode": "normal"
         }
-      ]
+      ],
+      "stagedHash": "54f2e0704a588f0315b37ea5eb29cf07a96c194031369e74e9e85e51156084c1"
     },
     {
       "id": "discord:1571789562240303105",
@@ -1690,7 +1739,8 @@
       "stagedPath": "/infographics/g47ix/discord-1571789562240303105.webp",
       "overview": "week",
       "publishedEvents": [],
-      "publishedTargets": []
+      "publishedTargets": [],
+      "stagedHash": "b5354e197825378e70a731fd6c78c96fd24ded6c3723cc85307203035b6c4c67"
     },
     {
       "id": "discord:1571680415083667596",
@@ -1749,7 +1799,8 @@
         "posted around the event"
       ],
       "matchScore": 6,
-      "stagedPath": "/infographics/g47ix/discord-1571680415083667596.webp"
+      "stagedPath": "/infographics/g47ix/discord-1571680415083667596.webp",
+      "stagedHash": "b5354e197825378e70a731fd6c78c96fd24ded6c3723cc85307203035b6c4c67"
     },
     {
       "id": "discord:1571091552682512514",
@@ -1861,7 +1912,8 @@
       "publishedEvents": [
         "leekduck:dynamax-trails-2026"
       ],
-      "publishedTargets": []
+      "publishedTargets": [],
+      "stagedHash": "55f3b31f4dd4f2369fdcf8855fb2e70dc8c6dfcf9d56c9d70117ad8bbd521a0b"
     },
     {
       "id": "discord:1570910396871745627",
@@ -1940,7 +1992,8 @@
           "formId": "black",
           "battleMode": "normal"
         }
-      ]
+      ],
+      "stagedHash": "f49872d3c420a0d8decbc42cfb3a88147686eb1ed798aeab6ee7d3c53965d75f"
     },
     {
       "id": "discord:1570804591635857524",
@@ -1997,7 +2050,8 @@
           "formId": "gmax",
           "battleMode": "gigantamax"
         }
-      ]
+      ],
+      "stagedHash": "9f7c58443d8de827c98ef1d198bca927c6fef6de97898723181cd0654e97735c"
     },
     {
       "id": "discord:1570772464454205525",
@@ -2073,7 +2127,8 @@
           "formId": null,
           "battleMode": "dynamax"
         }
-      ]
+      ],
+      "stagedHash": "a9609185ae9c0ee535f19f51bc3d2a6b6de1f744b0ee3e8a12ad093a6f78c36c"
     },
     {
       "id": "discord:1570487718994120835",
@@ -2135,7 +2190,8 @@
           "formId": null,
           "battleMode": "normal"
         }
-      ]
+      ],
+      "stagedHash": "545b20893a725537aaeebd6ce1eaa8f032117956992688956ae85e1e92c3339d"
     },
     {
       "id": "discord:1570487591273242727",
@@ -2198,7 +2254,8 @@
           "formId": null,
           "battleMode": "normal"
         }
-      ]
+      ],
+      "stagedHash": "545b20893a725537aaeebd6ce1eaa8f032117956992688956ae85e1e92c3339d"
     },
     {
       "id": "discord:1570442649834360894",
@@ -2310,7 +2367,8 @@
       "publishedEvents": [
         "leekduck:pokemon-go-wild-area-2026-global"
       ],
-      "publishedTargets": []
+      "publishedTargets": [],
+      "stagedHash": "38854e6b97a539fe6d0c3d926d3defefab4df9abb9c3554c4db6be73ef6f063c"
     },
     {
       "id": "discord:1570142493692006461",
@@ -2372,7 +2430,8 @@
       "publishedEvent": "leekduck:pokemon-go-wild-area-2026-global",
       "publishedEvents": [
         "leekduck:pokemon-go-wild-area-2026-global"
-      ]
+      ],
+      "stagedHash": "38854e6b97a539fe6d0c3d926d3defefab4df9abb9c3554c4db6be73ef6f063c"
     },
     {
       "id": "discord:1570079999069786305",
@@ -2531,7 +2590,8 @@
       "publishedEvent": "leekduck:pokemon-go-wild-area-2026-global",
       "publishedEvents": [
         "leekduck:pokemon-go-wild-area-2026-global"
-      ]
+      ],
+      "stagedHash": "f6f507a7aef3c39b57cb59c59bcd36d164b9e89c85b69a16ec525fd583b366ec"
     },
     {
       "id": "discord:1569252788888674328",
@@ -2590,7 +2650,8 @@
       "matchScore": 6,
       "stagedPath": "/infographics/g47ix/discord-1569252788888674328.webp",
       "overview": "week",
-      "publishedEvents": []
+      "publishedEvents": [],
+      "stagedHash": "a192ac3a85231bff415e1cf62e593457af95a6e4392b4357dd61da60d46dff98"
     },
     {
       "id": "discord:1569163050190246019",
@@ -2702,7 +2763,8 @@
         "w-go-wild-area-global-meetup-karlsruhe",
         "w-go-wild-area-global-meetup-stockholm",
         "leekduck:into-the-wild-2026"
-      ]
+      ],
+      "stagedHash": "273045be0daadb9fc1b0f20cfd3362c0c5eccb4d9c7dbade6ae9d394277d38bd"
     },
     {
       "id": "discord:1569120055143440426",
@@ -2774,7 +2836,8 @@
       "publishedEvent": "raid:crowned-sword-zacian-and-crowned-shield-zamazenta:2026-11-09",
       "publishedEvents": [
         "raid:crowned-sword-zacian-and-crowned-shield-zamazenta:2026-11-09"
-      ]
+      ],
+      "stagedHash": "f090adbed110fcbcb6ad4e303c26b698694b3a8a8e183d95d8d524b00fc7382a"
     },
     {
       "id": "discord:1569032764005548224",
@@ -2830,7 +2893,8 @@
       "publishedEvent": "raid:crowned-sword-zacian-and-crowned-shield-zamazenta:2026-11-09",
       "publishedEvents": [
         "raid:crowned-sword-zacian-and-crowned-shield-zamazenta:2026-11-09"
-      ]
+      ],
+      "stagedHash": "0248e061ce3ae4308f87267cb60b90bce6d4dc8765441095e2aca3ba8762fd18"
     },
     {
       "id": "discord:1568890467293069435",
@@ -2894,7 +2958,8 @@
       "publishedEvent": "into",
       "publishedEvents": [
         "into"
-      ]
+      ],
+      "stagedHash": "81e2ae938e872f4134f581ab43c65beda777054080b1d309e819d1e028a2eb19"
     },
     {
       "id": "discord:1568459371912892468",
@@ -3057,7 +3122,8 @@
       "publishedEvent": "smr1",
       "publishedEvents": [
         "smr1"
-      ]
+      ],
+      "stagedHash": "3569bd0969ea238299bdab812f3c64a329ce776512d84f4aa2742e544924a986"
     },
     {
       "id": "discord:1568019569581494334",
@@ -3111,7 +3177,8 @@
       "publishedEvent": "dyntrails",
       "publishedEvents": [
         "dyntrails"
-      ]
+      ],
+      "stagedHash": "5d051a3f11b90643eda104561dc2f62fab6ce716198961688228e52d3e32754d"
     },
     {
       "id": "discord:1568019537834676367",
@@ -3167,7 +3234,8 @@
       "publishedEvent": "raid:crowned-sword-zacian-and-crowned-shield-zamazenta:2026-11-09",
       "publishedEvents": [
         "raid:crowned-sword-zacian-and-crowned-shield-zamazenta:2026-11-09"
-      ]
+      ],
+      "stagedHash": "ad0a07c54865ce7272506d199a4506965bb2c0b565d2e4c676b76514c389357c"
     },
     {
       "id": "discord:1568019536358412349",
@@ -3217,7 +3285,8 @@
       "publishedEvent": "dyntrails",
       "publishedEvents": [
         "dyntrails"
-      ]
+      ],
+      "stagedHash": "8e959beb2d2963c7499dbfdbc21c4eeb1cf2ab32724162499e675d838219337e"
     },
     {
       "id": "discord:1568019536228257994",
@@ -3267,7 +3336,8 @@
       "publishedEvent": "dyntrails",
       "publishedEvents": [
         "dyntrails"
-      ]
+      ],
+      "stagedHash": "257d384499a6ee01fe7b93e741b84290170a8b12a70689c50ade0bf1e6a10f85"
     },
     {
       "id": "discord:1567818617846894664",
@@ -3288,7 +3358,8 @@
       "publishedEvent": "w-celebrate-the-festival-of-lights-with-the-return-o",
       "publishedEvents": [
         "w-celebrate-the-festival-of-lights-with-the-return-o"
-      ]
+      ],
+      "stagedHash": "f9eba95732d75d319a98b03c7ebb6a0e41a886bd3c3a22bc790f13a9c7ac383c"
     },
     {
       "id": "discord:1567493738429812858",
@@ -3399,7 +3470,8 @@
       "publishedEvent": "gopassnov",
       "publishedEvents": [
         "gopassnov"
-      ]
+      ],
+      "stagedHash": "8306d0f726b4d88e58db022f908462c6f3725870130a0f21fd47265cb5714ef2"
     },
     {
       "id": "discord:1567338528482926603",
@@ -3451,7 +3523,8 @@
       "publishedEvent": "leekduck:max-mondays-2026-10-26",
       "publishedEvents": [
         "leekduck:max-mondays-2026-10-26"
-      ]
+      ],
+      "stagedHash": "8571fed120f1a32df68125d70dcebaf16954190bfdb147a04f295cdffd09a922"
     },
     {
       "id": "discord:1567330361497620490",
@@ -3504,7 +3577,8 @@
       "publishedEvent": "leekduck:shadow-tornadus-incarnate-forme-in-shadow-raids-november-4-2026",
       "publishedEvents": [
         "leekduck:shadow-tornadus-incarnate-forme-in-shadow-raids-november-4-2026"
-      ]
+      ],
+      "stagedHash": "5fdcd3620cbcdbada7824f08fae0d7c7a44249f53ed8c3568e77627bf2d5984c"
     },
     {
       "id": "discord:1567330302207074475",
@@ -3556,7 +3630,8 @@
       "publishedEvent": "leekduck:giratina-altered-forme-in-5-star-raid-battles-november-2026",
       "publishedEvents": [
         "leekduck:giratina-altered-forme-in-5-star-raid-battles-november-2026"
-      ]
+      ],
+      "stagedHash": "783077eb32fc8ce4ce89d116a3f1c0d5813665786302bccd08a20562b62f02c9"
     },
     {
       "id": "discord:1567217227550433310",
@@ -3577,7 +3652,8 @@
       "publishedEvent": "w-celebrate-the-festival-of-lights-with-the-return-o",
       "publishedEvents": [
         "w-celebrate-the-festival-of-lights-with-the-return-o"
-      ]
+      ],
+      "stagedHash": "f9eba95732d75d319a98b03c7ebb6a0e41a886bd3c3a22bc790f13a9c7ac383c"
     },
     {
       "id": "discord:1566971418531463239",
@@ -3744,7 +3820,8 @@
       "publishedEvent": "leekduck:go-pass-november-2026",
       "publishedEvents": [
         "leekduck:go-pass-november-2026"
-      ]
+      ],
+      "stagedHash": "8306d0f726b4d88e58db022f908462c6f3725870130a0f21fd47265cb5714ef2"
     },
     {
       "id": "discord:1566880019089723575",
@@ -3802,7 +3879,8 @@
       "publishedEvent": "twilightwishes",
       "publishedEvents": [
         "twilightwishes"
-      ]
+      ],
+      "stagedHash": "0eb95e06e0f0a69091deb3aa9ee9c2db6481023979be4ccd092d8cccf916f50f"
     },
     {
       "id": "discord:1566749490084319334",
@@ -3862,7 +3940,8 @@
       "matchScore": 3,
       "stagedPath": "/infographics/g47ix/discord-1566749490084319334.webp",
       "overview": "week",
-      "publishedEvents": []
+      "publishedEvents": [],
+      "stagedHash": "54a5379005326f9346c214a02624862f67fc07be24b2ba8fe4f2fef695ab2f10"
     },
     {
       "id": "discord:1566612945503395841",
@@ -4139,7 +4218,8 @@
       "publishedEvent": "leekduck:halloween-2026-part-2",
       "publishedEvents": [
         "leekduck:halloween-2026-part-2"
-      ]
+      ],
+      "stagedHash": "a4f1b27673e69be74ae9bfc299b5ee6a8a2cbfdf7ff4a4b3ffee6ac4b3aaffe9"
     },
     {
       "id": "discord:1565266679955726382",
@@ -4252,7 +4332,8 @@
       "publishedEvent": "leekduck:pokemonspotlighthour2026-10-29",
       "publishedEvents": [
         "leekduck:pokemonspotlighthour2026-10-29"
-      ]
+      ],
+      "stagedHash": "7c1526c9bec04afebb35694e67fc627463869c9d85aabe4b63e7dee467424b94"
     },
     {
       "id": "discord:1565166706731520082",
@@ -4608,7 +4689,8 @@
       "publishedEvent": "leekduck:halloween-2026-part-1",
       "publishedEvents": [
         "leekduck:halloween-2026-part-1"
-      ]
+      ],
+      "stagedHash": "1771220ce85cdcde524f6930573649ccf610550a08dc4d77e0bd1513a71e4ba0"
     },
     {
       "id": "discord:1563199215121858616",
@@ -4629,7 +4711,8 @@
       "publishedEvent": "leekduck:dynamax-uxie-mesprit-azelf-max-battle-day-2026",
       "publishedEvents": [
         "leekduck:dynamax-uxie-mesprit-azelf-max-battle-day-2026"
-      ]
+      ],
+      "stagedHash": "fd39b4b83729d52d9de3b72e16dbda693b5b9a5cd3a8e9a9e4156bf556072eef"
     },
     {
       "id": "discord:1563179967896879154",
@@ -4697,7 +4780,8 @@
       "publishedEvent": "w-pokemon-go-tour-2027-los-angeles",
       "publishedEvents": [
         "w-pokemon-go-tour-2027-los-angeles"
-      ]
+      ],
+      "stagedHash": "86d7d30c49a84602518cf91459564d7d9327c716faa696fa785a1670556fe229"
     },
     {
       "id": "discord:1562714788373602437",
@@ -4718,7 +4802,8 @@
       "publishedEvent": "leekduck:pokemon-night-out-los-angeles-2026",
       "publishedEvents": [
         "leekduck:pokemon-night-out-los-angeles-2026"
-      ]
+      ],
+      "stagedHash": "2460f0c49387ed93963903884d0093f8f2e11d673ba07122ba5839ff4b2aa0b7"
     },
     {
       "id": "discord:1562714787345997845",
@@ -4789,7 +4874,8 @@
       "publishedEvent": "leekduck:pokemonspotlighthour2026-10-22",
       "publishedEvents": [
         "leekduck:pokemonspotlighthour2026-10-22"
-      ]
+      ],
+      "stagedHash": "4877d915aac3dadc95b54e61410a278c2d62ee00953da20e18be40eb99c9f80e"
     },
     {
       "id": "discord:1562573821779906583",
@@ -4863,7 +4949,8 @@
       "publishedEvent": "leekduck:november-communityday2026",
       "publishedEvents": [
         "leekduck:november-communityday2026"
-      ]
+      ],
+      "stagedHash": "412e4f0fc1a6a9370bea4194e63305a13e330329881bd7d96438d86ebe7e98ec"
     },
     {
       "id": "discord:1562517453307650109",
@@ -4954,7 +5041,8 @@
       "publishedEvent": "leekduck:mega-charizard-x-mega-charizard-y-in-mega-raids-october-2026",
       "publishedEvents": [
         "leekduck:mega-charizard-x-mega-charizard-y-in-mega-raids-october-2026"
-      ]
+      ],
+      "stagedHash": "6166ffe14bcb2019685d2ef485792218783e57ba7f784a2db25cdd99ae77e878"
     },
     {
       "id": "discord:1562196923555913858",
@@ -5294,7 +5382,8 @@
       "publishedEvent": "w-save-the-date-pok-mon-go-tour-2027",
       "publishedEvents": [
         "w-save-the-date-pok-mon-go-tour-2027"
-      ]
+      ],
+      "stagedHash": "a17d75251b6a2cd1dd9b6e5745e6814299633823b84225a8c5d57311a31c9935"
     },
     {
       "id": "discord:1561441160554094703",
@@ -5619,7 +5708,8 @@
         "w-pok-mon-run-30-jakarta",
         "w-pok-mon-run-30-bangkok",
         "w-pok-mon-run-30-hong-kong"
-      ]
+      ],
+      "stagedHash": "20d36e3fdc375d0f730d92fd163a157938412102e78ec54bf057e596b39c2adc"
     },
     {
       "id": "discord:1560460726949117953",
@@ -5978,7 +6068,8 @@
       "publishedEvent": "leekduck:mega-dragonite-in-mega-raids-october-2026",
       "publishedEvents": [
         "leekduck:mega-dragonite-in-mega-raids-october-2026"
-      ]
+      ],
+      "stagedHash": "d2f4625103dfeb2e7c523ece28f80cc12cbb90b4e9a89a22db0d362bb3067b6d"
     },
     {
       "id": "discord:1559738893530832969",
@@ -6133,7 +6224,8 @@
       "publishedEvent": "leekduck:mega-dragonite-in-mega-raids-october-2026",
       "publishedEvents": [
         "leekduck:mega-dragonite-in-mega-raids-october-2026"
-      ]
+      ],
+      "stagedHash": "068d11c74bdc343196c8d3741949a9a14f38d07f90c90f96ea6703f523ebc7f8"
     },
     {
       "id": "tg:AQAD7BFrGx4_aFZ-",
@@ -6177,7 +6269,8 @@
       "publishedEvent": "leekduck:pokemon-night-out-2026-twitch-drops",
       "publishedEvents": [
         "leekduck:pokemon-night-out-2026-twitch-drops"
-      ]
+      ],
+      "stagedHash": "7bcc82c5005ce0ad52eb7a5bfaaef50a6625414ce6e399581c464a2d7c1c7dcb"
     },
     {
       "id": "tg:AQADBBJrGx4_aFZ-",
@@ -6306,7 +6399,8 @@
       "publishedEvent": "leekduck:dynamax-uxie-mesprit-azelf-max-battle-day-2026",
       "publishedEvents": [
         "leekduck:dynamax-uxie-mesprit-azelf-max-battle-day-2026"
-      ]
+      ],
+      "stagedHash": "615613f09f4c50ca6b64085920f00cb155c42c8c3de7fcacd893edee756c66b6"
     },
     {
       "id": "discord:1559125906088398879",
@@ -6327,7 +6421,8 @@
       "publishedEvent": "leekduck:halloween-2026-part-2",
       "publishedEvents": [
         "leekduck:halloween-2026-part-2"
-      ]
+      ],
+      "stagedHash": "9a2cc1d5507fccb0d4bf86ce08039ba199301bfe3f81fd00211547a05102ce72"
     },
     {
       "id": "discord:1559125836571877451",
@@ -6390,7 +6485,8 @@
         "cur:wag",
         "leekduck:pokemon-go-wild-area-2026-global",
         "leekduck:pokemon-go-wild-area-2026-mexico-city"
-      ]
+      ],
+      "stagedHash": "2177a68ea9cd80460f0ad8f4ef2cee577500c29a6ab7f43c3a650511790cd13d"
     },
     {
       "id": "discord:1559125785426792479",
@@ -6450,7 +6546,8 @@
       "publishedEvent": "leekduck:halloween-2026-part-1",
       "publishedEvents": [
         "leekduck:halloween-2026-part-1"
-      ]
+      ],
+      "stagedHash": "64994e03846f36c453290e3ed3dc130b08f9b3362cd932c33a3af33b6adf9bad"
     },
     {
       "id": "discord:1559125018619805807",
@@ -6504,7 +6601,8 @@
       "publishedEvent": "leekduck:season-24-twilight-trails",
       "publishedEvents": [
         "leekduck:season-24-twilight-trails"
-      ]
+      ],
+      "stagedHash": "143877c91643d46c75580c45f58d65f084abf91264a5ba55785b2f108fe9b646"
     },
     {
       "id": "discord:1559124953125756971",
@@ -6617,7 +6715,8 @@
       "publishedEvent": "leekduck:go-pass-october-2026",
       "publishedEvents": [
         "leekduck:go-pass-october-2026"
-      ]
+      ],
+      "stagedHash": "3ea819745c4f2f721ac5d88c03771f3c9e76a82fc8a1e7ad29e643033bb2865a"
     },
     {
       "id": "discord:1559077596786991185",
@@ -6841,7 +6940,8 @@
       "publishedEvent": "leekduck:dynamax-uxie-mesprit-azelf-max-battle-day-2026",
       "publishedEvents": [
         "leekduck:dynamax-uxie-mesprit-azelf-max-battle-day-2026"
-      ]
+      ],
+      "stagedHash": "615613f09f4c50ca6b64085920f00cb155c42c8c3de7fcacd893edee756c66b6"
     },
     {
       "id": "discord:1558797600608747571",
