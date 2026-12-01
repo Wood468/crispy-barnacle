@@ -3,7 +3,11 @@
 // "Sources and freshness" panel, and tells you on Telegram when a job has gone quiet or is failing (once when it starts, then at most once a day until it recovers).
 // Needs GITHUB_TOKEN and GITHUB_REPOSITORY (set by the workflow). Telegram is optional: TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID.
 import { readFile, writeFile } from "node:fs/promises";
-import { routed } from "../src/tgroute.js";
+import { sendSystem } from "./telegram-health-delivery.mjs";
+import { trackParity, observeImporter, incidentStep, incidentMessage, dailyHealthDigest, routineHealthReminders } from "./health-incidents.mjs";
+import { publishedEventParity } from "./health-event-parity.mjs";
+import { contentSummary } from "./health-content-digest.mjs";
+import { reserveDelivery, deliveryRunKey } from "./health-delivery-outbox.mjs";
 import { lastCompleteAt } from "../src/store-validate.js";
 import { recoverStaleImporter } from "./importer-recovery.mjs";
 
@@ -30,7 +34,7 @@ export function judge(job, runs, now = Date.now()) {
   let state = "fresh";
   if (!Number.isFinite(ok)) state = "never";
   else if (now - ok > limit) state = "stale";
-  if (runs && runs.lastConclusion === "failure" && state === "fresh" && now - ok > job.everyH * 1.5 * HOUR) state = "failing";
+  if (runs && runs.lastConclusion === "failure" && state === "fresh" && (job.id === "event-importer.yml" || now - ok > job.everyH * 1.5 * HOUR)) state = "failing";
   const row = { id: job.id, name: job.name, everyH: job.everyH, lastSuccess: Number.isFinite(ok) ? new Date(ok).toISOString() : null, state };
   // A job that keeps running but keeps failing also ends up "stale"; remember why, so the alert says "failing", not "gone quiet".
   if (runs && runs.lastConclusion === "failure" && state !== "fresh") row.lastRunFailed = true;
@@ -143,13 +147,9 @@ export function newUnmatched(candidates, seen, now = Date.now(), waitH = 6) {
   return { fresh: waiting.filter(c => !was.has(c.id)), all: waiting.map(c => c.id) };
 }
 async function tg(text) {
-  const t = process.env.TELEGRAM_BOT_TOKEN, c = process.env.TELEGRAM_CHAT_ID; if (!t || !c) { console.log("No Telegram: " + text); return; }
-  // Report whether Telegram took it, so a failed send is retried next run instead of being counted as told.
-  try {
-    const r = await routed(process.env, "system")("https://api.telegram.org/bot" + t + "/sendMessage", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ chat_id: c, text, disable_web_page_preview: true }) });
-    if (!r.ok) console.log("Telegram refused a message: HTTP " + r.status);
-    return r.ok;
-  } catch (e) { console.log("Telegram unavailable: " + (e && e.name || "error")); return false; }
+  const ok = await sendSystem(process.env, text);
+  if (!ok) console.log("System Telegram delivery not acknowledged.");
+  return ok;
 }
 async function main() {
   const rows = [];
@@ -175,13 +175,36 @@ async function main() {
   const a = alerts(rows, prev), alertAt = {}, unsent = new Set(), unrecovered = new Set();
   for (const id of a.alerted) if (prev.alertAt && prev.alertAt[id]) alertAt[id] = prev.alertAt[id];
   for (const r of a.warn) { if (await tg(warnText(r) + "\n\nhttps://pogo.michaelpuff.com")) alertAt[r.id] = new Date().toISOString(); else unsent.add(r.id); }
-  for (const r of a.remind) if (await tg(remindText(r) + "\n\nhttps://pogo.michaelpuff.com")) alertAt[r.id] = new Date().toISOString();
+  const reminders = routineHealthReminders(a.remind, prev.healthDigest, process.env.GOFN_HEALTH_DIGEST_ENABLED === "true");
+  for (const r of reminders) if (await tg(remindText(r) + "\n\nhttps://pogo.michaelpuff.com")) alertAt[r.id] = new Date().toISOString();
   for (const r of a.recovered) if (!(await tg("✅ " + r.name + " is running again."))) unrecovered.add(r.id);
   const reg = await readJson("data/g47ix-infographics-review.json", {}), un = newUnmatched(reg.candidates, prev.unmatched);
   if (un.fresh.length) await tg("📌 " + un.fresh.length + " infographic" + (un.fresh.length > 1 ? "s match" : " matches") + " no event in the app: " + un.fresh.slice(0, 5).map(c => (c.title || c.id).slice(0, 60)).join("; ") + ".\nThe event may be missing from the app data.\n\nhttps://pogo.michaelpuff.com");
   const ai = aiSilent(rows, prev.aiAlertAt);
   if (ai.text) { if (process.env.DRY_RUN === "true") console.log("DRY_RUN would send:\n" + ai.text); else await tg(ai.text); }
-  await writeFile("data/health-state.json", JSON.stringify({ alerted: saveAlerted(a.alerted, unsent, unrecovered), alertAt, unmatched: un.all, aiAlertAt: ai.sent }, null, 1) + "\n");
+  // Shadow tracking is always on. Enable delivery after the manual test and owner receipt.
+  const importer = rows.find(r => r.id === "event-importer.yml");
+  const parity = await publishedEventParity();
+  const observedAt = Date.now();
+  const trackedParity = trackParity(prev.parityProblemSince, parity, observedAt);
+  const planned = incidentStep(prev.criticalIncident, observeImporter(importer, trackedParity.state), observedAt);
+  const content = contentSummary(await readJson("data/importer-report.json", null),
+    await readJson("public/event-details.json", null), await readJson("public/event-artwork.json", null),
+    await readJson("public/data.json", null), await readJson("public/world-events.json", null), observedAt,
+    await readJson("data/schedule-audit.json", null));
+  const digest = dailyHealthDigest(rows, prev.healthDigest, observedAt, content);
+  const plan = {};
+  if (process.env.GOFN_HEALTH_PLAN_PATH && process.env.DRY_RUN !== "true") {
+    if (planned.action && process.env.GOFN_CRITICAL_ALERTS_ENABLED === "true")
+      plan.critical = { action: planned.action, text: incidentMessage(planned.incident, planned.action, importer?.lastSuccess) };
+    if (digest && process.env.GOFN_HEALTH_DIGEST_ENABLED === "true") plan.digest = digest;
+  }
+  const nextState = { alerted: saveAlerted(a.alerted, unsent, unrecovered), alertAt, unmatched: un.all, aiAlertAt: ai.sent,
+    criticalIncident: planned.incident, healthDigest: prev.healthDigest || null, parityProblemSince: trackedParity.since };
+  const reserved = reserveDelivery(nextState, plan, deliveryRunKey(process.env), observedAt);
+  if (reserved.plan) await writeFile(process.env.GOFN_HEALTH_PLAN_PATH, JSON.stringify(reserved.plan), { mode: 0o600, flag: "wx" });
+  console.log("Live event data parity: " + parity);
+  await writeFile("data/health-state.json", JSON.stringify(reserved.state, null, 1) + "\n");
   const old = await readJson("public/health.json", {});
   const same = JSON.stringify((old.jobs || []).map(j => [j.id, j.state])) === JSON.stringify(rows.map(j => [j.id, j.state]));
   const ageH = old.updated ? (Date.now() - Date.parse(old.updated)) / HOUR : 99;
