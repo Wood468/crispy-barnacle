@@ -99,3 +99,35 @@ test("job health: fresh, stale, failing, and one warning per episode", () => {
   assert.deepEqual(alerts([{ id: "a", name: "A", state: "fresh" }], { alerted: ["a"] }).recovered.map(r => r.id), ["a"]);
   assert.match(warnText(rows[0]), /gone quiet/);
 });
+
+import { remindText } from "../scripts/health.mjs";
+import { readFileSync } from "node:fs";
+test("job health: a job that keeps failing is reported as failing, reminded daily, and announced when it recovers", () => {
+  const now = Date.parse("2026-11-30T12:00:00Z"), H = 36e5, job = { id: "event-importer.yml", name: "Event importer", everyH: 1 };
+  // 19 Nov regression: hourly runs all failed the verify gate, so the job went "stale" but the alert said "gone quiet".
+  const row = judge(job, { lastSuccess: "2026-11-19T19:12:09Z", lastConclusion: "failure" }, now);
+  assert.equal(row.state, "stale");
+  assert.equal(row.lastRunFailed, true);
+  assert.match(warnText(row), /Event importer has been failing\. Last good run: 2026-11-19 19:12 UTC/);
+  assert.match(remindText(row), /Still failing: Event importer/);
+  assert.equal(judge(job, { lastSuccess: "2026-11-19T19:12:09Z", lastConclusion: "success" }, now).lastRunFailed, undefined);
+  // Once when it starts, then at most once every 24 hours while it stays bad.
+  const first = alerts([row], { alerted: [] }, now);
+  assert.deepEqual([first.warn.length, first.remind.length], [1, 0]);
+  const at = t => ({ alerted: [row.id], alertAt: { [row.id]: new Date(t).toISOString() } });
+  assert.equal(alerts([row], at(now - 23 * H), now).remind.length, 0);
+  assert.equal(alerts([row], at(now - 24 * H), now).remind.length, 1);
+  assert.equal(alerts([row], at(now - 24 * H), now).warn.length, 0);
+  // Alerted before this change (no time on record): reminded at once, so a long outage is not left silent.
+  assert.equal(alerts([row], { alerted: [row.id] }, now).remind.length, 1);
+  assert.deepEqual(alerts([{ ...row, state: "fresh" }], at(now - H), now).recovered.map(r => r.id), [row.id]);
+  // Silent AI checks keep their own daily repeat (aiSilent), so they are not warned or reminded twice.
+  const ai = { id: "ai-heartbeat-shiny", name: "AI shiny", state: "stale", lastSuccess: null };
+  assert.deepEqual([alerts([ai], { alerted: [] }, now).warn.length, alerts([ai], { alerted: [ai.id] }, now).remind.length], [0, 0]);
+  assert.deepEqual(alerts([ai], { alerted: [] }, now).alerted, [ai.id]);
+});
+test("job health also runs straight after each importer run", () => {
+  const wf = readFileSync(new URL("../.github/workflows/health.yml", import.meta.url), "utf8");
+  assert.match(wf, /workflow_run:\s*\n\s*workflows: \["Event details importer"\]\s*\n\s*types: \[completed\]/);
+  assert.match(readFileSync(new URL("../.github/workflows/event-importer.yml", import.meta.url), "utf8"), /^name: Event details importer$/m);
+});
