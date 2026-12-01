@@ -7,6 +7,151 @@
   "eventImages": {},
   "candidates": [
     {
+      "id": "discord:1577225381310890096",
+      "source": "discord",
+      "creator": "",
+      "title": "g47ix TROPICAL",
+      "publishedAt": "2026-12-01T07:30:34.335000+00:00",
+      "imageUrl": "https://cdn.discordapp.com/attachments/886998693897719819/1575210561572966491/g47ix_TROPICAL_.png?ex=6b0fb4e7&is=6b0e6367&hm=da0eda5833d3b9a15b14b9f34218025028d6fb9567cb88d3bc6de4d1affc098d&",
+      "reviewStatus": "needs_review",
+      "decision": "pending",
+      "ocrChecked": true,
+      "ocrText": "local time AY P ICAL \"3 aT 7 ADISE 64) oe DEC DEC 10:00 am _ 8:00 pm \\“<, New New Fast Move NEW Shiny & POKEMON PYUKUMUKU AC) ww Ze @ SOAK Additional ++ ++ ++ ++ Ame Spawns ++ ++ oe Ne ea ie DEC DEC 4 7 ee 0~x® ee ++ il & .— Bw / t+ ++ SUPER ~ Slowbro MAX DEBUT Mega Energy ws ( <M [CHILLING WATER¢ ] ++ 2 Earn 5x Mega Energy by exploring GO Pass Deluxe GO Pass - | MP 2 Raid xP fj with Slowpoke family as your buddy $4.99 Follow for more G47|X £) () ax @ www.g47ix.pro",
+      "eventMatch": {
+        "eventId": "smr1",
+        "eventTitle": "Super Mega Raid Day",
+        "score": 0.627,
+        "confidence": "medium",
+        "matchedTerms": [
+          "super",
+          "mega",
+          "raid",
+          "debut",
+          "shiny",
+          "time",
+          "local"
+        ],
+        "alternatives": [
+          {
+            "eventId": "smr1",
+            "eventTitle": "Super Mega Raid Day",
+            "score": 0.627
+          },
+          {
+            "eventId": "leekduck:super-mega-raid-day-january-2027",
+            "eventTitle": "Super Mega Raid Day",
+            "score": 0.603
+          },
+          {
+            "eventId": "leekduck:super-mega-raid-day-january-30-2027",
+            "eventTitle": "Super Mega Raid Day",
+            "score": 0.603
+          }
+        ],
+        "method": "title-to-public/data.json heuristic",
+        "requiresHumanVerification": true
+      },
+      "reviewNote": "Match is not strong enough (medium).",
+      "signals": [
+        "picture text names the event"
+      ],
+      "matchScore": 3,
+      "stagedPath": "/infographics/g47ix/discord-1577225381310890096.png"
+    },
+    {
+      "id": "discord:1577225326935933031",
+      "source": "discord",
+      "creator": "",
+      "title": "Incubator GOPass",
+      "publishedAt": "2026-12-01T07:30:21.371000+00:00",
+      "imageUrl": "https://cdn.discordapp.com/attachments/886998693897719819/1574894125650673825/Incubator_GOPass.png?ex=6b0f36f3&is=6b0de573&hm=725edba0fbcaecc70d359704ea54c0479196678e71f4e9bd7edc0f7004c568fe&",
+      "reviewStatus": "needs_review",
+      "decision": "pending",
+      "ocrChecked": true,
+      "ocrText": "Starting @ GO Pass: = So December > FREE DELUXE Timed Incubator Kyurem aor Additional ee encounters Nn — Gas —_ AND MORE AND MORE pos Tier 1 - Rank 1 | Increased XP from Friendship level-ups and 2* Friendship bonus dmg in raids. Tier 2 - Rank 25 Tier 2 - Rank 25 Open up to 40 Gifts per day Open up to 50 Gifts per day Receive up to 125 Gifts per day Receive up to 150 Gifts per day Hold 10 more Gifts Hold 20 more Gifts Tier 4 - Rank 75 | Increased Stardust and XP from hatching Eggs * > From January 2-3, there’s no daily limit on the number of GO Points you can earn! Follow formore G47|X £) Ox i [> www.g47ix.pro",
+      "eventMatch": {
+        "eventId": "leekduck:go-pass-december-2026",
+        "eventTitle": "GO Pass: December",
+        "score": 0.789,
+        "confidence": "high",
+        "matchedTerms": [
+          "pass",
+          "december"
+        ],
+        "alternatives": [
+          {
+            "eventId": "leekduck:go-pass-december-2026",
+            "eventTitle": "GO Pass: December",
+            "score": 0.789
+          },
+          {
+            "eventId": "leekduck:january-communityday2027",
+            "eventTitle": "January Community Day",
+            "score": 0.789
+          },
+          {
+            "eventId": "leekduck:december-communityday2026",
+            "eventTitle": "December Community Day 2026",
+            "score": 0.529
+          }
+        ],
+        "method": "title-to-public/data.json heuristic",
+        "requiresHumanVerification": true
+      },
+      "reviewNote": "Two events look alike. Please choose.",
+      "signals": [
+        "picture text names the event"
+      ],
+      "matchScore": 3,
+      "stagedPath": "/infographics/g47ix/discord-1577225326935933031.png"
+    },
+    {
+      "id": "discord:1577027519234842656",
+      "source": "discord",
+      "creator": "",
+      "title": "C RD",
+      "publishedAt": "2026-11-30T18:24:20.340000+00:00",
+      "imageUrl": "https://cdn.discordapp.com/attachments/886998693897719819/1577022045584363600/C_RD.png?ex=6b0fb47b&is=6b0e62fb&hm=1a51a6ab780f65913d0e90104387aa08eaf286e6c6aafe33bc75a714173d8c30&",
+      "reviewStatus": "needs_review",
+      "decision": "pending",
+      "ocrChecked": true,
+      "ocrText": "fF 7 {} A f, ye ¥ (Ba 4 ‘> ALL DAY A We a) ta 4 Remored Mewtwo 2:00 pm - 5:00 pm | aN 4 ~ Kanto Starters ‘ and Pikachu a) 6:00 am - 2:00 pm No 5% 5:00 pm - Gea were 4 CLONE RAID DAY Featured Attack eae ws 4p » 6 Up to 5 additional Remote Raid limit Psystrike daily Raid Passes will be increased to 20 Shiny for Armored Mewtwo y nel ayers) co 4 OPTIONAL >, Cree ticket daily Raid Passes Up to 8 additional 50% more XP 2x Stardust chance to Increased ce USD from Gyms XP from Raids from Raids get Rare 12:00 am - 11:59 pm oe (daily total of 14) i < Candy XL d www.g47ix.pro Follow formore GA7|X £) (co) @ X i L > |",
+      "eventMatch": {
+        "eventId": "leekduck:raid-day-december-2026",
+        "eventTitle": "Raid Day",
+        "score": 0.795,
+        "confidence": "high",
+        "matchedTerms": [
+          "raid",
+          "day",
+          "clone"
+        ],
+        "alternatives": [
+          {
+            "eventId": "leekduck:raid-day-december-2026",
+            "eventTitle": "Raid Day",
+            "score": 0.795
+          },
+          {
+            "eventId": "leekduck:raid-day-february-2027",
+            "eventTitle": "Raid Day",
+            "score": 0.79
+          },
+          {
+            "eventId": "smr1",
+            "eventTitle": "Super Mega Raid Day",
+            "score": 0.454
+          }
+        ],
+        "method": "title-to-public/data.json heuristic",
+        "requiresHumanVerification": true
+      },
+      "reviewNote": "Two events look alike. Please choose.",
+      "signals": [],
+      "matchScore": 0,
+      "stagedPath": "/infographics/g47ix/discord-1577027519234842656.png"
+    },
+    {
       "id": "discord:1576862988156149810",
       "source": "discord",
       "creator": "",
