@@ -22,6 +22,8 @@ on:
       - "public/dedupe.js"
       - "scripts/dup-audit.mjs"
       - "test/dedupe.test.mjs"
+      - "scripts/world-publication-parity.mjs"
+      - "test/world-import-dedupe-parity.test.mjs"
       - "test/importer.test.mjs"
       - "test/importer-world.test.mjs"
       - "test/research-event-propagation.test.mjs"
@@ -81,8 +83,7 @@ jobs:
             --test-reporter=./scripts/test-annotate-reporter.mjs --test-reporter-destination=stdout \
             test/importer.test.mjs test/importer-world.test.mjs test/dedupe.test.mjs \
             test/research-event-propagation.test.mjs test/into-wild-form-identity.test.mjs \
-            test/importer-ended-source-retention.test.mjs test/importer-costume-identity.test.mjs \
-            test/world-import-dedupe-parity.test.mjs
+            test/importer-ended-source-retention.test.mjs test/importer-costume-identity.test.mjs
       - name: Tell me on Telegram about newly found events
         continue-on-error: true
         env:
@@ -120,6 +121,10 @@ jobs:
         run: |
           node scripts/event-experience/build-catalogue.cjs
           node scripts/event-experience/audit-catalogue-v1.cjs
+      - name: Verify final world publication identity after all mutations
+        env:
+          GOFN_STRICT_WORLD_PUBLICATION: "true"
+        run: node --test test/world-import-dedupe-parity.test.mjs
       - name: Commit when something changed
         shell: bash
         run: |
@@ -136,6 +141,8 @@ jobs:
             git commit -m "Event details: refresh stamp [skip ci]"
           fi
           git pull -q --rebase --autostash origin main
+          GOFN_STRICT_WORLD_PUBLICATION=true node --test test/world-import-dedupe-parity.test.mjs
+          node scripts/event-experience/audit-catalogue-v1.cjs
           node scripts/validate-public-data.mjs
           git push origin HEAD:main
 
@@ -151,5 +158,6 @@ jobs:
             public/world-events.json
             data/importer-report.json
             data/dup-audit.json
+            data/schedule-audit.json
           if-no-files-found: ignore
           retention-days: 3

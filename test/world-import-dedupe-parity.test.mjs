@@ -1,54 +1,51 @@
-// Universal event-engine regression: the importer writes the pre-deduped world
-// catalogue and the verified duplicate pass publishes its canonical counterpart.
-// Compare facts from the same refresh only; a later independent report-only audit
-// must not turn an otherwise valid source snapshot into a false failure.
-import test from 'node:test';
-import assert from 'node:assert/strict';
-import { readFileSync } from 'node:fs';
-
-const read = path => JSON.parse(readFileSync(new URL('../' + path, import.meta.url), 'utf8'));
-const published = read('public/world-events.json');
-const importer = read('data/importer-report.json');
-const duplicates = read('data/dup-audit.json');
-const publishedIds = new Set(published.events.map(event => event.id));
-
-test('published worldwide events have unique stable IDs and grounded source records', () => {
-  assert.ok(Array.isArray(published.events));
-  assert.equal(publishedIds.size, published.events.length, 'duplicate canonical world IDs would render the same event twice');
-  for (const event of published.events) {
-    assert.ok(typeof event.id === 'string' && event.id.trim(), 'world event missing its durable ID');
-    assert.ok(typeof event.name === 'string' && event.name.trim(), event.id);
-    assert.ok(Array.isArray(event.sources) && event.sources.length > 0, event.id + ': published event has no recorded source');
-  }
+// Current pipeline contract plus synthetic negative cases. Historical snapshots
+// lacking identity ledgers retain the legacy same-cycle count/provenance check.
+import test from "node:test";
+import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
+import { verifyWorldPublication } from "../scripts/world-publication-parity.mjs";
+const read = path => JSON.parse(readFileSync(new URL("../"+path,import.meta.url),"utf8"));
+test("published world feed reconciles import, duplicate joins and schedule additions",t=>{
+  const result=verifyWorldPublication(read("public/world-events.json"),read("data/importer-report.json"),read("data/dup-audit.json"),read("data/schedule-audit.json"),{strict:process.env.GOFN_STRICT_WORLD_PUBLICATION==="true"});
+  if(result.status==="different-cycle") t.diagnostic("Separate refresh cycles: historical count reconciliation deferred");
+  else t.diagnostic(JSON.stringify(result));
 });
-
-test('same-cycle importer world total reconciles exactly with deduplicated published events', t => {
-  const times = [published.updated, importer.runAt, duplicates.updated].map(Date.parse);
-  assert.ok(times.every(Number.isFinite), 'importer/publisher/audit timestamps must be parseable');
-  const [worldAt, reportAt, dedupAt] = times;
-  // The duplicate audit runs after importer writes raw world data. When other
-  // jobs refreshed one snapshot separately, do not compare unrelated cycles.
-  // A later writer that adds world events (scripts/schedule-audit.mjs) stamps "updated" after the duplicate pass,
-  // so its snapshot is a different cycle for this count.
-  const sameCycle = Math.abs(worldAt - reportAt) <= 120000 && worldAt <= dedupAt &&
-    dedupAt >= reportAt && dedupAt - reportAt <= 120000;
-  if (!sameCycle) {
-    t.diagnostic('Source report and duplicate audit are from different refresh cycles; count reconciliation deferred');
-    return;
-  }
-  assert.ok(Number.isSafeInteger(importer.worldEvents) && importer.worldEvents >= 0);
-  assert.ok(Array.isArray(duplicates.joinedThisRun));
-  assert.equal(importer.worldEvents - duplicates.joinedThisRun.length, published.events.length,
-    'every raw world entry must remain published or have an explicit duplicate-join record');
-  const dropped = new Set();
-  for (const pair of duplicates.joinedThisRun) {
-    assert.ok(typeof pair.kept === 'string' && typeof pair.dropped === 'string' && pair.kept !== pair.dropped,
-      'each joined pair needs distinct canonical and removed IDs');
-    assert.ok(!dropped.has(pair.dropped), 'a discarded world ID was joined more than once: ' + pair.dropped);
-    dropped.add(pair.dropped);
-    assert.ok(publishedIds.has(pair.kept), 'the chosen canonical world event disappeared: ' + pair.kept);
-    assert.ok(!publishedIds.has(pair.dropped), 'a superseded world event still appears: ' + pair.dropped);
-    const retained = published.events.find(event => event.id === pair.kept);
-    assert.ok(retained.sources?.length, 'merged event lost all documented sources: ' + pair.kept);
-  }
+const at="2026-12-01T07:00:00.000Z", after=n=>new Date(Date.parse(at)+n*1000).toISOString();
+const row=(id)=>({id,name:id,start:"2026-12-05",end:"2026-12-07",sources:[{url:"https://leekduck.com/events/"+id+"/"}]});
+function sample(){
+  return [{updated:after(4),events:[row("keep"),row("unchanged"),row("new")]},
+    {runAt:after(1),worldSnapshotUpdated:at,worldEvents:3,worldIds:["keep","drop","unchanged"]},
+    {updated:after(2),worldSnapshotUpdated:at,applied:true,joinedThisRun:[{kept:"keep",dropped:"drop"}]},
+    {checked:after(5),worldSnapshotUpdated:at,publishedWorldUpdated:after(4),added:[row("new")]}];
+}
+const verify=f=>verifyWorldPublication(...f,{strict:true});
+test("final gate allows explained schedule addition after duplicate join",()=>{
+  assert.deepEqual(verify(sample()),{status:"verified",raw:3,joined:1,added:1,published:3});
+});
+test("final gate accepts a cycle with no schedule additions and an unchanged world timestamp",()=>{
+  const f=sample();
+  f[0].updated=f[3].publishedWorldUpdated=at;
+  f[0].events.pop();
+  f[3].added=[];
+  assert.deepEqual(verify(f),{status:"verified",raw:3,joined:1,added:0,published:2});
+});
+test("strict gate fails closed on mixed stage snapshots and report-only duplicate audit",()=>{
+  let f=sample(); f[3].worldSnapshotUpdated=after(10); assert.throws(()=>verify(f),/same world snapshot/);
+  f=sample(); f[2].applied=false; assert.throws(()=>verify(f),/same world snapshot/);
+  f=sample(); f[0].updated=after(3); assert.throws(()=>verify(f),/same world snapshot/);
+});
+test("strict gate rejects lost, unexplained or resurrected IDs even when total matches",()=>{
+  let f=sample(); f[0].events[1]=row("other"); assert.throws(()=>verify(f),/missing or extra/);
+  f=sample(); f[0].events[1]=row("drop"); assert.throws(()=>verify(f),/superseded/);
+  f=sample(); f[0].events.pop(); assert.throws(()=>verify(f),/addition missing/);
+  f=sample(); f[0].events.push(row("surplus")); assert.throws(()=>verify(f),/unexplained world publication count/);
+});
+test("strict gate rejects duplicate schedule additions, wrong dates and unsupported source",()=>{
+  let f=sample(); f[3].added.push(row("new")); assert.throws(()=>verify(f),/duplicate id/);
+  f=sample(); f[3].added[0].end="2026-12-08"; assert.throws(()=>verify(f),/end differs/);
+  f=sample(); f[3].added[0].sources=[{url:"https://example.invalid/no"}]; assert.throws(()=>verify(f),/matching Leek Duck source/);
+});
+test("legacy reports account for schedule additions without claiming full ID proof",()=>{
+  const f=sample();delete f[1].worldSnapshotUpdated;delete f[1].worldIds;delete f[2].worldSnapshotUpdated;delete f[3].worldSnapshotUpdated;
+  assert.equal(verifyWorldPublication(...f).status,"verified");assert.throws(()=>verify(f),/same world snapshot/);
 });
