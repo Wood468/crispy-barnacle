@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-01T06:22:59.104Z",
+ "checked": "2026-12-01T11:44:31.622Z",
  "compared": 75,
  "problems": [],
  "missing": [
@@ -62,86 +62,5 @@
   }
  ],
  "worldConflicts": [],
- "added": [
-  {
-   "id": "w-tropical-paradise",
-   "name": "Tropical Paradise",
-   "place": "",
-   "area": "Worldwide",
-   "scope": "global",
-   "start": "2026-12-01",
-   "end": "2026-12-07",
-   "datesKnown": true,
-   "sources": [
-    {
-     "id": "leekduck",
-     "name": "Leek Duck",
-     "url": "https://leekduck.com/events/tropical-paradise-2026/",
-     "auto": true
-    }
-   ],
-   "status": "single",
-   "seen": "2026-12-01"
-  },
-  {
-   "id": "w-pokemon-champions-celebration-event",
-   "name": "Pokemon Champions Celebration Event",
-   "place": "",
-   "area": "Worldwide",
-   "scope": "global",
-   "start": "2026-12-08",
-   "end": "2026-12-14",
-   "datesKnown": true,
-   "sources": [
-    {
-     "id": "leekduck",
-     "name": "Leek Duck",
-     "url": "https://leekduck.com/events/pokemon-champions-celebration-event-2026/",
-     "auto": true
-    }
-   ],
-   "status": "single",
-   "seen": "2026-12-01"
-  },
-  {
-   "id": "w-choose-your-path-daydream-destinations",
-   "name": "Choose Your Path Daydream Destinations 2026 12 15",
-   "place": "",
-   "area": "Worldwide",
-   "scope": "global",
-   "start": "2026-12-15",
-   "end": "2026-12-21",
-   "datesKnown": true,
-   "sources": [
-    {
-     "id": "leekduck",
-     "name": "Leek Duck",
-     "url": "https://leekduck.com/events/choose-your-path-daydream-destinations-2026-12-15/",
-     "auto": true
-    }
-   ],
-   "status": "single",
-   "seen": "2026-12-01"
-  },
-  {
-   "id": "w-winter-holiday",
-   "name": "Winter Holiday",
-   "place": "",
-   "area": "Worldwide",
-   "scope": "global",
-   "start": "2026-12-22",
-   "end": "2026-12-28",
-   "datesKnown": true,
-   "sources": [
-    {
-     "id": "leekduck",
-     "name": "Leek Duck",
-     "url": "https://leekduck.com/events/winter-holiday-2026/",
-     "auto": true
-    }
-   ],
-   "status": "single",
-   "seen": "2026-12-01"
-  }
- ]
+ "added": []
 }

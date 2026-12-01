@@ -396,21 +396,55 @@ export function preserveUnfetchedResearchTasks(out, old, byEvent, { now: runAt =
 // supplied (encounters, Pokémon, field rows), emptying a finished event's detail page. Carry forward what a
 // vanished source id contributed: its source entry, its attributed field rows, and the structured encounters and
 // Pokémon (which carry no per-source attribution, so only when this run produced none). Live events never reach it.
+const pageHost = url => { try { return new URL(url).host.toLowerCase(); } catch { return ""; } };
+const pageSlug = url => { try { return new URL(url).pathname.toLowerCase().split("/").filter(Boolean).pop() || ""; } catch { return ""; } };
+// An ended event cannot change its costumes. When a still-listed page is re-read with a degraded parse that finds no
+// costume identity at all (Twilight Wishes, Dec 2026: Leek Duck moved its raid icons), carry forward the costume
+// Pokémon it published, with their encounters. A parse that names any costume is trusted, so a costume it drops goes.
+// Plain species and forms are left to the normal import.
+const encounterKey = e => [e.identityKey, e.method, e.activityId || "main"].join("|");
+function keepEndedCostumes(now, before) {
+  if ((now.pokemon || []).some(p => p && p.costumeId)) return;
+  const missing = (before.pokemon || []).filter(p => p && p.costumeId && p.key);
+  if (!missing.length) return;
+  const keys = new Set(missing.map(p => p.key)), seen = new Set((now.encounters || []).map(encounterKey));
+  now.pokemon = [...(now.pokemon || []), ...missing];
+  now.encounters = [...(now.encounters || [])];
+  for (const e of before.encounters || []) if (e && keys.has(e.identityKey) && !seen.has(encounterKey(e))) { seen.add(encounterKey(e)); now.encounters.push(e); }
+}
+// "Ended" for retention: the event's end date (a local wall-clock date) is at least one full day before the run's UTC
+// date, so it has ended in every time zone (UTC-12 to UTC+14) whatever its end time.
+export const endedBy = (end, runAt) => {
+  const last = day(end), run = day(runAt);
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(last) || !/^\d{4}-\d{2}-\d{2}$/.test(run)) return false;
+  return Date.parse(last + "T00:00:00Z") <= Date.parse(run + "T00:00:00Z") - 2 * 864e5;
+};
 export function preserveEndedSourceData(out, old, byEvent, { now: runAt = new Date().toISOString() } = {}) {
-  const today = day(runAt);
   for (const [id, { event }] of byEvent) {
     const now = out[id], before = old[id];
-    if (!now || !before || !event || !event.end || day(event.end) >= today) continue;
-    const present = new Set((now.sources || []).map(source => source.id));
-    const lost = (before.sources || []).filter(source => source && !present.has(source.id) && !(now.sources || []).some(kept => kept.url === source.url));
+    if (!now || !before || !event || !event.end || !endedBy(event.end, runAt)) continue;
+    // Compare pages by URL, not source id: one id (e.g. "official") often covers several pages, and the event's own
+    // page falling off while a related page of the same id remains must still count as a vanished source.
+    // A page that only moved (same id, same host, same final path segment, e.g. /news/x/ -> /en/news/x/) is not vanished.
+    const current = now.sources || [];
+    const present = new Set(current.map(source => normUrl(source.url)));
+    const moved = source => current.some(kept => kept.id === source.id && pageHost(kept.url) === pageHost(source.url) && pageSlug(kept.url) === pageSlug(source.url));
+    const lost = (before.sources || []).filter(source => source && !present.has(normUrl(source.url)) && !moved(source));
+    keepEndedCostumes(now, before);
     if (!lost.length) continue;
-    const ids = new Set(lost.map(source => source.id));
-    now.sources = [...(now.sources || []), ...lost];
+    const lostUrls = new Set(lost.map(source => normUrl(source.url)));
+    // Rows carry the page URLs they came from (urls). Older rows without urls are restored only when their source id
+    // has no current page at all; a row from a still-listed page of the same id is that page's to keep or drop.
+    const goneIds = new Set(lost.map(source => source.id).filter(id => !current.some(kept => kept.id === id)));
+    const fromVanished = row => Array.isArray(row.urls) && row.urls.length
+      ? row.urls.some(url => lostUrls.has(normUrl(url)))
+      : Array.isArray(row.sources) && row.sources.some(sid => goneIds.has(sid));
+    now.sources = [...current, ...lost];
     now.fields ||= {};
     for (const [key, rows] of Object.entries(before.fields || {})) {
       if (!Array.isArray(rows)) continue;
       const have = new Set((now.fields[key] || []).map(row => row && row.text));
-      const keep = rows.filter(row => row && Array.isArray(row.sources) && row.sources.some(sid => ids.has(sid)) && !have.has(row.text));
+      const keep = rows.filter(row => row && fromVanished(row) && !have.has(row.text));
       if (keep.length) now.fields[key] = [...(now.fields[key] || []), ...keep];
     }
     if (!(now.encounters || []).length && (before.encounters || []).length) {
@@ -418,6 +452,16 @@ export function preserveEndedSourceData(out, old, byEvent, { now: runAt = new Da
       now.pokemon = before.pokemon || now.pokemon;
       if (before.encounterConflicts) now.encounterConflicts = before.encounterConflicts;
     }
+  }
+  return out;
+}
+
+// Approved costume artwork names the exact icon code of each known costume: "25|GOFEST_2024_STIARA" -> "sun crown".
+export function costumeCodesFromManifest(manifest) {
+  const out = new Map();
+  for (const [key, entry] of Object.entries((manifest && manifest.entries) || {})) {
+    const [dex, , kind] = key.split("|"), code = /^[fc]([A-Z0-9_]+)$/.exec((entry && entry.asset) || "");
+    if (kind === "costume" && code && entry.label && entry.status === "approved") out.set(dex + "|" + code[1], entry.label);
   }
   return out;
 }
@@ -466,6 +510,7 @@ async function main() {
   let artNames=[];try{artNames=Object.keys(JSON.parse(await readFile('public/art/index.json','utf8'))).map(url=>new URL(url,'https://app.invalid').searchParams.get('n')).filter(Boolean);}catch{/* optional asset aliases */}
   let costumeNames=[];try{const data=JSON.parse(await readFile('public/data.json','utf8'));const costumeDB=JSON.parse(await readFile('public/costumes.json','utf8'));eventAdapter.configureSpecies(dex);costumeNames=eventAdapter.costumeDescriptors(data,costumeDB);}catch{/* no inferred costumes */}
   let formData={f:[]};try{formData=JSON.parse(await readFile('public/forms.json','utf8'));}catch{/* undeclared forms remain source prose */}
+  let costumeCodes=new Map();try{costumeCodes=costumeCodesFromManifest(JSON.parse(await readFile('public/artwork-manifest.json','utf8')));}catch{/* coded icons need a "wearing" alt */}
   const rewardOptions=researchOptions({dex,names:artNames,costumes:costumeNames,forms:formData});
   for(const page of pages)page.fields=extractFields(page.html,rewardOptions);
   // Staging only: count additional verified-source claims for importer QA.
@@ -477,7 +522,7 @@ async function main() {
     if (!hit) { unmatched.push({ source: p.source, title: p.title, url: p.url }); continue; }
     const arr = byEvent.get(hit.event.id) || { event: hit.event, results: [] };
     const s = SOURCES.find(x => x.id === p.source);
-    p.fields.eventEncounters=extractEncounters(p.html,{dex,names:rewardOptions.pokemonNames,costumes:costumeNames});
+    p.fields.eventEncounters=extractEncounters(p.html,{dex,names:rewardOptions.pokemonNames,costumes:costumeNames,costumeCodes});
     arr.results.push({ image:posterFromHtml(p.html,p.url), source: { id: s.id, name: s.name, trust: s.trust, url: p.url }, fields: p.fields });
     byEvent.set(hit.event.id, arr);
   }
@@ -535,7 +580,7 @@ async function main() {
   }
   for (const [id, { event, results }] of byEvent) {
     const activitySchedule = sourceBackedActivitiesFor(id, event, curatedById);
-    const merged = { ...mergeSources(results), ...reconcileActivityEncounters(mergeEncounters(results), activitySchedule, {dex,names:rewardOptions.pokemonNames,costumes:costumeNames}) };
+    const merged = { ...mergeSources(results), ...reconcileActivityEncounters(mergeEncounters(results), activitySchedule, {dex,names:rewardOptions.pokemonNames,costumes:costumeNames,costumeCodes}) };
     const selected = selectArtwork(event, results, { retrievedAt: now });
     // A temporary source outage must not erase previously verified art for the same event.
     const previous = old[id];
@@ -554,7 +599,7 @@ async function main() {
   // Unmatched source articles are first-class announcements, not just diagnostics.
   for(const page of pages){
     if([...byEvent.values()].some(group=>group.results.some(result=>result.source.url===page.url)))continue;
-    const announcement=announcementFromPage(page,{dex,names:rewardOptions.pokemonNames,costumes:costumeNames});if(!announcement)continue;
+    const announcement=announcementFromPage(page,{dex,names:rewardOptions.pokemonNames,costumes:costumeNames,costumeCodes});if(!announcement)continue;
     const split=entriesFromPage(page),represented=split.length>0;
     const {native,...metadata}=announcement.internalValidation;
     const selectedArt=selectArtwork({t:announcement.title,start:announcement.schedule?.start,end:announcement.schedule?.end,link:page.url,place:announcement.location},[{image:announcement.image,source:announcement.sources[0]}],{retrievedAt:now});

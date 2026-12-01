@@ -2897,9 +2897,20 @@ with sync_playwright() as p:
                 check('width %d, %s: no horizontal overflow and visual viewport equals window width'%(width,label),not over,m)
             wpg.context.close()
         # 1b. Schedule under fixed clocks with and without a live .evc.cmp card (data-dependent footer overflow vs the 7-day strip alone), plus the week strip itself
+        # The no-live clock must not depend on what the curated data happens to schedule: serve the real data.json minus any event
+        # running at that moment (curated windows are player-local wall-clock strings, so compare against the clock's local time).
+        def data_without_live(clock):
+            local=clock[:16]
+            d=json.loads((ROOT/'public'/'data.json').read_text(encoding='utf-8'))
+            def running(ev):
+                s=str(ev.get('s') or ''); e=str(ev.get('e') or s)
+                if len(e)==10: e+='T23:59'
+                return bool(s) and s[:16]<=local<=e[:16]
+            d['events']=[ev for ev in d.get('events',[]) if not running(ev)]
+            return {re.compile(r'/data\.json(\?|$)'):(json.dumps(d),200)}
         for clock_name,clock,want_cmp in (('no live card (Sun 20 Dec)','2026-12-20T10:00:00+11:00',False),('live card (Fri 9 Oct)','2026-10-09T22:45:00+11:00',True)):
             for width in (320,375,390,430):
-                spg=page(clock=clock,width=width,height=844,mobile=True)
+                spg=page(clock=clock,width=width,height=844,mobile=True,extra=None if want_cmp else data_without_live(clock))
                 open_tab(spg,'events')
                 m=spg.evaluate("""() => {
                     const cw=window.visualViewport.width, wide=[];

@@ -34,11 +34,16 @@ jobs:
       - name: Verify deployed shell and service worker match this commit
         run: |
           node --input-type=module <<'NODE'
-          import { productionServesCommit } from './scripts/wait-for-workers-build.mjs';
+          import { productionServesCommit, gitFileReader } from './scripts/wait-for-workers-build.mjs';
+          // VERIFIED_SHA is set by the previous step: GITHUB_SHA, or its newest Cloudflare-built
+          // ancestor when GITHUB_SHA is a [skip ci] bot commit.
+          const sha = process.env.VERIFIED_SHA || process.env.GITHUB_SHA;
+          const readLocal = sha !== process.env.GITHUB_SHA ? gitFileReader(sha) : undefined;
+          console.log('Comparing production with ' + sha);
           const deadline = Date.now() + 120000;
           let proof;
           do {
-            proof = await productionServesCommit();
+            proof = await productionServesCommit(readLocal ? { readLocal } : {});
             if (proof.match) break;
             if (Date.now() >= deadline) throw new Error(proof.reason);
             await new Promise(resolve => setTimeout(resolve, 10000));

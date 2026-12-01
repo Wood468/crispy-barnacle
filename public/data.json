@@ -1,5 +1,5 @@
 {
-  "asOf": "9 Nov 2026",
+  "asOf": "1 Dec 2026",
   "events": [
     {
       "id": "space",
@@ -728,6 +728,211 @@
       "detailIds": [
         "leekduck:clefable-super-mega-raid-day-2026"
       ]
+    },
+    {
+      "id": "tropical",
+      "detailIds": [
+        "leekduck:tropical-paradise-2026"
+      ],
+      "t": "Tropical Paradise",
+      "s": "2026-12-01T10:00",
+      "e": "2026-12-07T20:00",
+      "tags": [
+        "Event",
+        "Debut",
+        "Raids",
+        "Shiny"
+      ],
+      "highlights": [
+        {
+          "type": "debut",
+          "label": "DEBUT · Pyukumuku (three-star raids and GO Pass; can be Shiny)"
+        }
+      ],
+      "p": [
+        "Pyukumuku debuts in three-star raids and the event GO Pass, and it can be Shiny from its debut. It can learn the Fast Attack Soak from this event onwards.",
+        "Mega Slowbro can reach Super Max Level for the first time and gains Chilling Water+ while Mega Evolved. Leek Duck lists Mega Slowbro in Mega Raids Dec 2, 6 am to Dec 8, 10 pm.",
+        "Wild: Slowpoke, Shellder, Wingull, Slakoth and more, and Snorlax if you are lucky (can be Shiny). From Dec 4, 10 am: Hoppip, Lotad, Shroomish and more, possibly Alolan Exeggutor. One-star raids: Alolan Diglett, Frillish (male and female) and Sandygast.",
+        "GO Pass: Tropical Paradise. Rank 10: 2x Raid XP. Rank 20: 5x Mega Energy exploring with Slowpoke, Slowbro or Slowking as buddy (after Mega Evolving Slowbro once). Deluxe US$4.99, Deluxe + 6 Ranks US$6.99. Claim rewards by Wed Dec 9, 8 pm local time."
+      ],
+      "art": [
+        "Pyukumuku",
+        {
+          "n": "Pyukumuku",
+          "shiny": 1,
+          "label": "Shiny from debut"
+        },
+        "Mega Slowbro"
+      ],
+      "bonuses": [
+        "GO Pass Rank 10: 2x Raid XP",
+        "GO Pass Rank 20: 5x Mega Energy with a Slowpoke-family buddy"
+      ],
+      "sourceUrl": "https://pokemongo.com/news/tropical-paradise-2026",
+      "source": "Official Pokémon GO announcement"
+    },
+    {
+      "id": "gopassdec",
+      "detailIds": [
+        "leekduck:go-pass-december-2026"
+      ],
+      "t": "GO Pass: December",
+      "s": "2026-12-01T10:00",
+      "e": "2027-01-05T10:00",
+      "tags": [
+        "Event"
+      ],
+      "p": [
+        "Free GO Pass from Tue Dec 1, 10 am to Tue Jan 5, 10 am local time. Free rewards include a Kyurem encounter and a Premium Battle Pass.",
+        "GO Pass Deluxe (US$7.99) adds a Timed Incubator at Rank 20, a Super Incubator and more encounters; Deluxe + 10 Ranks is US$9.99.",
+        "No daily GO Point limit from Sat Jan 2, 12 am to Sun Jan 3, 11:59 pm. Claim rewards by Thu Jan 7, 10 am. The Timed Incubator expires Tue Jan 12, 10 am regardless of claim time. All times are local."
+      ],
+      "art": [
+        "Kyurem"
+      ],
+      "sourceUrl": "https://pokemongo.com/news/go-pass-december-2026",
+      "source": "Official Pokémon GO announcement"
+    },
+    {
+      "id": "inteleon",
+      "detailIds": [
+        "leekduck:gigantamax-inteleon-max-battle-day-2026"
+      ],
+      "t": "Gigantamax Inteleon Max Battle Day",
+      "s": "2026-12-05T14:00",
+      "e": "2026-12-05T17:00",
+      "tags": [
+        "Max Battles",
+        "Shiny"
+      ],
+      "p": [
+        "Gigantamax Inteleon in six-star Max Battles, 2 pm to 5 pm local time. Shiny Gigantamax Inteleon is available for the first time.",
+        "All Power Spots host Gigantamax Battles, more Power Spots, faster refresh, 8x Max Particles from Power Spots, Max Particle limit 1,600 and up to three Special Trades. 12 am to 5 pm: 2x Max Particles from exploring and 1/4 Adventure distance for them.",
+        "Remote Raid limit 20 from Fri Dec 4, 4 pm to Sat Dec 5, 8 pm (Pacific time). Optional US$4.99 ticket: Timed Research with 1 Max Mushroom, 25,000 XP and 6,400 Max Particles, plus 2x XP from Max Battles. Sold in the shop until Dec 5, 5 pm local time."
+      ],
+      "art": [
+        "Gigantamax Inteleon"
+      ],
+      "bonuses": [
+        "Max Particle limit 1,600",
+        "8x Max Particles from Power Spots",
+        "Power Spots refresh more often",
+        "Up to 3 Special Trades"
+      ],
+      "sourceUrl": "https://pokemongo.com/news/gigantamax-inteleon-max-battle-day-2026",
+      "source": "Official Pokémon GO announcement"
+    },
+    {
+      "id": "champions",
+      "detailIds": [
+        "leekduck:pokemon-champions-celebration-event-2026"
+      ],
+      "t": "Pokémon Champions Celebration",
+      "s": "2026-12-08T10:00",
+      "e": "2026-12-14T20:00",
+      "tags": [
+        "Event",
+        "Raids",
+        "Background"
+      ],
+      "p": [
+        "Wild: Charmander, Starly, Grookey and more, with Absol and Gible if you are lucky. More Kecleon at PokéStops.",
+        "Raids: Bagon, Litten and Frigibax (one-star); Raichu, Garchomp and Rillaboom (three-star). Five-star (Dec 9 to 15): Latias, Latios, Heatran, Cobalion, Terrakion, Virizion, Regieleki and Regidrago. Some raid Pokémon can have a Special Background during the event only.",
+        "GO Pass: Rank 1 7x GO Transporter Energy per hour; Rank 10 2x catch Candy (does not stack with Community Day); Rank 20 3,000 more Raid XP, and with Deluxe up to two free Raid Passes a day. Deluxe US$4.99, Deluxe + 6 Ranks US$6.99. Claim rewards by Wed Dec 16, 8 pm local time."
+      ],
+      "art": [
+        "Latias",
+        "Latios",
+        "Heatran",
+        "Kecleon"
+      ],
+      "bonuses": [
+        "More Kecleon at PokéStops",
+        "GO Pass Rank 10: 2x catch Candy",
+        "GO Pass Rank 20: +3,000 Raid XP"
+      ],
+      "sourceUrl": "https://pokemongo.com/news/pokemon-champions-celebration-event-2026",
+      "source": "Official Pokémon GO announcement"
+    },
+    {
+      "id": "deccd",
+      "detailIds": [
+        "leekduck:december-communityday2026"
+      ],
+      "t": "December Community Day",
+      "s": "2026-12-12T14:00",
+      "e": "2026-12-13T17:00",
+      "tags": [
+        "Community Day",
+        "Shiny",
+        "Background"
+      ],
+      "p": [
+        "Two days, 2 pm to 5 pm local time each day (featured Pokémon can also appear 9 am to 9 pm). Sat Dec 12: Vulpix, Alolan Vulpix, Grookey, Scorbunny, Lechonk and Tinkatink, maybe Piplup. Sun Dec 13: Zorua, Pawniard, Sobble, Nickit and Frigibax, maybe Gible and Deino.",
+        "Evolve from Sat 9 am to Sun 9 pm for the 2026 Community Day moves (e.g. Kingambit Kowtow Cleave, Baxcalibur Glaive Rush, Zoroark Sucker Punch). Bisharp evolves into Kingambit after beating one Dark- or Steel-type Raid Boss as your buddy.",
+        "2 pm to 5 pm: 2x catch XP, Stardust and Candy, 2x Candy XL chance (level 31+), half Egg hatch distance, 3-hour Incense. Sat 9 am to Sun 9 pm: 1-hour Lures, up to two Special Trades a day, trades cost 50% less Stardust. Special Research US$4.99 (tickets not on sale yet)."
+      ],
+      "art": [
+        "Vulpix",
+        "Alolan Vulpix",
+        "Zorua",
+        "Pawniard",
+        "Frigibax",
+        "Tinkatink"
+      ],
+      "bonuses": [
+        "2x Catch XP",
+        "2x Catch Stardust",
+        "2x Catch Candy",
+        "Half egg hatch distance",
+        "3-hour Incense",
+        "1-hour Lures (Sat 9 am to Sun 9 pm)",
+        "Trades cost 50% less Stardust"
+      ],
+      "sourceUrl": "https://pokemongo.com/news/community-day-december-2026",
+      "source": "Official Pokémon GO announcement"
+    },
+    {
+      "id": "cyp1",
+      "detailIds": [
+        "leekduck:choose-your-path-daydream-destinations-2026-12-15"
+      ],
+      "t": "Choose Your Path: Daydream Destinations (December)",
+      "s": "2026-12-15T10:00",
+      "e": "2026-12-21T20:00",
+      "tags": [
+        "Event"
+      ],
+      "p": [
+        "Choose Your Path Timed Research: pick Explore, Catch or Battle. Your choice sets that week's tasks and bonuses.",
+        "Complete tasks and claim rewards before Mon Dec 21, 8 pm (time zone where you claimed it). Later windows: Jan 12 to 18, Jan 26 to Feb 1 and Feb 16 to 21."
+      ],
+      "art": [],
+      "sourceUrl": "https://pokemongo.com/news/choose-your-path-daydream-destinations-2026",
+      "source": "Official Pokémon GO announcement"
+    },
+    {
+      "id": "clone",
+      "detailIds": [
+        "leekduck:raid-day-december-2026"
+      ],
+      "t": "Clone Special Raid Day",
+      "s": "2026-12-19T00:00",
+      "e": "2026-12-19T23:59",
+      "tags": [
+        "Raids"
+      ],
+      "p": [
+        "Clone Pikachu (one-star) and Clone Venusaur, Charizard and Blastoise (three-star) from about 6 am to 9 pm, except 2 pm to 5 pm. Armored Mewtwo in five-star raids 2 pm to 5 pm, knowing Psystrike. Shiny Armored Mewtwo and Shiny Clone Pokémon are not available.",
+        "Up to six free Raid Passes from Gym Photo Discs (12 am to 11:59 pm). Remote Raid limit 20 from Fri Dec 18, 2 am to Sun Dec 20, 1:59 am (Pacific time).",
+        "Optional US$4.99 ticket: up to 14 Raid Passes, more Rare Candy XL, 50% more Raid XP and 2x Raid Stardust. Sold in the shop until Dec 19, 11:59 pm local time."
+      ],
+      "bonuses": [
+        "Up to 6 free Raid Passes",
+        "Remote Raid limit 20"
+      ],
+      "sourceUrl": "https://pokemongo.com/news/clone-special-raid-day-2026",
+      "source": "Official Pokémon GO announcement"
     }
   ],
   "spotlight": [
@@ -765,6 +970,31 @@
       "d": "2026-11-26",
       "n": "Noibat",
       "b": "2x catch Candy"
+    },
+    {
+      "d": "2026-12-03",
+      "n": "Wimpod",
+      "b": "2x transfer Candy"
+    },
+    {
+      "d": "2026-12-10",
+      "n": "Starly",
+      "b": "2x catch Stardust"
+    },
+    {
+      "d": "2026-12-17",
+      "n": "Bergmite",
+      "b": "2x evolution XP"
+    },
+    {
+      "d": "2026-12-24",
+      "n": "Delibird",
+      "b": "2x catch XP"
+    },
+    {
+      "d": "2026-12-31",
+      "n": "Plusle and Minun",
+      "b": "2x catch Candy"
     }
   ],
   "raidHour": [
@@ -799,6 +1029,22 @@
     {
       "d": "2026-11-25",
       "n": "Deoxys (all four Formes)"
+    },
+    {
+      "d": "2026-12-02",
+      "n": "Regidrago"
+    },
+    {
+      "d": "2026-12-16",
+      "n": "Ho-Oh"
+    },
+    {
+      "d": "2026-12-23",
+      "n": "Lugia"
+    },
+    {
+      "d": "2026-12-30",
+      "n": "Tornadus (Therian) and Thundurus (Therian) and Landorus (Therian)"
     }
   ],
   "week": [
@@ -1037,6 +1283,61 @@
       "low": { "one": ["Pikachu"], "three": ["Espeon", "Umbreon"], "shadowOne": ["Shadow Larvitar", "Shadow Mudkip", "Shadow Makuhita", "Shadow Cranidos"], "shadowThree": ["Shadow Prinplup", "Shadow Piloswine", "Shadow Poliwhirl"], "observed": "2026-11-30", "source": "Pokémon GO Hub current raids", "sourceUrl": "https://pokemongohub.net/post/guide/current-go-raids/" },
       "rh": "Deoxys (all four Formes), Wed Nov 25",
       "sourceUrl": "https://leekduck.com/events/deoxys-normal-defense-attack-speed-formes-in-5-star-raid-battles-november-2026/"
+    },
+    {
+      "s": "2026-12-02T06:00",
+      "e": "2026-12-08T22:00",
+      "five": "Regidrago",
+      "mega": "Mega Slowbro",
+      "shadow": "Shadow Dialga",
+      "rh": "Regidrago, Wed Dec 2",
+      "sourceUrl": "https://leekduck.com/events/regidrago-in-5-star-raid-battles-december-2026/",
+      "megaSourceUrl": "https://leekduck.com/events/mega-slowbro-in-mega-raids-december-2026/",
+      "shadowSourceUrl": "https://leekduck.com/events/shadow-dialga-in-shadow-raids-december-2026/"
+    },
+    {
+      "s": "2026-12-09T06:00",
+      "e": "2026-12-15T22:00",
+      "five": "Latias and Latios and Heatran and Cobalion and Terrakion and Virizion and Regieleki and Regidrago",
+      "mega": "Mega Gengar",
+      "shadow": "Shadow Dialga",
+      "rh": "Wed Dec 9 (featured boss not announced yet)",
+      "sourceUrl": "https://leekduck.com/events/pokemon-champions-celebration-5-star-raid-battles-december-2026/",
+      "megaSourceUrl": "https://leekduck.com/events/mega-gengar-in-mega-raids-december-2026/",
+      "shadowSourceUrl": "https://leekduck.com/events/shadow-dialga-in-shadow-raids-december-2026/"
+    },
+    {
+      "s": "2026-12-16T06:00",
+      "e": "2026-12-22T22:00",
+      "five": "Ho-Oh",
+      "mega": "Mega Skarmory",
+      "shadow": "Shadow Dialga",
+      "rh": "Ho-Oh, Wed Dec 16",
+      "sourceUrl": "https://leekduck.com/events/ho-oh-in-5-star-raid-battles-december-2026/",
+      "megaSourceUrl": "https://leekduck.com/events/mega-skarmory-in-mega-raids-december-2026/",
+      "shadowSourceUrl": "https://leekduck.com/events/shadow-dialga-in-shadow-raids-december-2026/"
+    },
+    {
+      "s": "2026-12-23T06:00",
+      "e": "2026-12-29T22:00",
+      "five": "Lugia",
+      "mega": "Mega Glalie",
+      "shadow": "Shadow Dialga",
+      "rh": "Lugia, Wed Dec 23",
+      "sourceUrl": "https://leekduck.com/events/lugia-in-5-star-raid-battles-december-2026/",
+      "megaSourceUrl": "https://leekduck.com/events/mega-glalie-in-mega-raids-december-2026/",
+      "shadowSourceUrl": "https://leekduck.com/events/shadow-dialga-in-shadow-raids-december-2026/"
+    },
+    {
+      "s": "2026-12-30T06:00",
+      "e": "2027-01-05T22:00",
+      "five": "Tornadus (Therian) and Thundurus (Therian) and Landorus (Therian)",
+      "mega": "Mega Falinks",
+      "shadow": "Shadow Dialga, to Jan 5",
+      "rh": "Tornadus, Thundurus and Landorus (Therian Formes), Wed Dec 30",
+      "sourceUrl": "https://leekduck.com/events/tornadus-thundurus-landorus-therian-formes-in-5-star-raid-battles-december-2026/",
+      "megaSourceUrl": "https://leekduck.com/events/mega-falinks-in-mega-raids-december-2026/",
+      "shadowSourceUrl": "https://leekduck.com/events/shadow-dialga-in-shadow-raids-december-2026/"
     }
   ],
   "maxRosters": [
@@ -1141,6 +1442,26 @@
       "2026-11-30",
       "2026-12-06",
       "Cryogonal"
+    ],
+    [
+      "2026-12-07",
+      "2026-12-13",
+      "Deino"
+    ],
+    [
+      "2026-12-14",
+      "2026-12-20",
+      "Eevee"
+    ],
+    [
+      "2026-12-21",
+      "2026-12-27",
+      "Alolan Sandshrew"
+    ],
+    [
+      "2026-12-28",
+      "2027-01-03",
+      "Magikarp"
     ]
   ],
   "best": {
@@ -1273,7 +1594,12 @@
   },
   "raidNow": {
     "Mega Banette": "Mega raid Nov 16 to 24",
-    "Mega Metagross": "Mega raid Nov 25 to Dec 1"
+    "Mega Metagross": "Mega raid Nov 25 to Dec 1",
+    "Mega Slowbro": "Mega raid Dec 2 to 8",
+    "Mega Gengar": "Mega raid Dec 9 to 15",
+    "Mega Skarmory": "Mega raid Dec 16 to 22",
+    "Mega Glalie": "Mega raid Dec 23 to 29",
+    "Mega Falinks": "Mega raid Dec 30 to Jan 5"
   },
   "inPerson": [
     {
@@ -1456,6 +1782,24 @@
         "art": [
           "Regidrago",
           "Meltan"
+        ]
+      },
+      {
+        "kind": "Debut",
+        "name": "Pyukumuku",
+        "when": "Dec 1 to 7",
+        "note": "Pyukumuku debuts during Tropical Paradise in three-star raids and the event GO Pass. It can be Shiny from its debut.",
+        "art": [
+          "Pyukumuku"
+        ]
+      },
+      {
+        "kind": "Gigantamax",
+        "name": "Shiny Gigantamax Inteleon",
+        "when": "Sat Dec 5 · 2 pm to 5 pm",
+        "note": "Gigantamax Inteleon Max Battle Day: Shiny Gigantamax Inteleon for the first time, in six-star Max Battles.",
+        "art": [
+          "Gigantamax Inteleon"
         ]
       }
     ],

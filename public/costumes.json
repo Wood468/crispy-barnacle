@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T06:22:57.301Z",
+ "updated": "2026-12-01T11:44:30.915Z",
  "pictures": {
   "pikachu|astronaut": "/img/ext/25-pikachu-astronaut-00a1fb21.png",
   "pikachu|marathon visor": "/img/ext/025-marathon-8cf5be7d.png",
@@ -91,7 +91,9 @@
   "gigantamax toxtricity": "/img/ext/849-gi-79889614.png",
   "gigantamax urshifu": "/img/ext/892-gi-347f06d8.png"
  },
- "avatar": [],
+ "avatar": [
+  "tee|purple"
+ ],
  "missing": [
   "sinistea|bow",
   "pikachu (sun crown)|sun crown (no dex number)",
