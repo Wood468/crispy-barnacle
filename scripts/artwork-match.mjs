@@ -23,7 +23,8 @@ export function costumeLabelFromAlt(alt, species = '') {
 
 const IMG = /<img\b[^>]*>/gi;
 const attr = (tag, name) => { const m = new RegExp('\\b' + name + '\\s*=\\s*"([^"]*)"', 'i').exec(tag); return m ? m[1] : ''; };
-const ICON_URL = /^https:\/\/cdn\.leekduck\.com\/assets\/img\/pokemon_icons_crop\/(pm\d+(?:\.[A-Za-z0-9_]+)*\.icon\.png)$/;
+// Event pages use pokemon_icons_crop/; raid boss cards (event pages too, since late Nov 2026) use pokemon_icons/.
+const ICON_URL = /^https:\/\/cdn\.leekduck\.com\/assets\/img\/pokemon_icons(?:_crop)?\/(pm\d+(?:\.[A-Za-z0-9_]+)*\.icon\.png)$/;
 
 /** Every costumed Pokémon icon an event page names: { dex, prefix, code, shiny, alt, label, file, imageUrl }. */
 export function extractIconRefs(html) {

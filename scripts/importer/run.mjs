@@ -398,6 +398,18 @@ export function preserveUnfetchedResearchTasks(out, old, byEvent, { now: runAt =
 // Pokémon (which carry no per-source attribution, so only when this run produced none). Live events never reach it.
 const pageHost = url => { try { return new URL(url).host.toLowerCase(); } catch { return ""; } };
 const pageSlug = url => { try { return new URL(url).pathname.toLowerCase().split("/").filter(Boolean).pop() || ""; } catch { return ""; } };
+// An ended event cannot change its costumes, so a costume identity it published is never evidence-of-removal when a
+// still-listed page is re-read with a worse parse (Twilight Wishes, Dec 2026: Leek Duck moved its raid icons and the
+// exact costumes fell back to unreadable prose). Carry forward each missing costume Pokémon with its encounters.
+// Plain species and forms are left to the normal import.
+function keepEndedCostumes(now, before) {
+  const have = new Set((now.pokemon || []).map(p => p && p.key));
+  const missing = (before.pokemon || []).filter(p => p && p.costumeId && p.key && !have.has(p.key));
+  if (!missing.length) return;
+  const keys = new Set(missing.map(p => p.key));
+  now.pokemon = [...(now.pokemon || []), ...missing];
+  now.encounters = [...(now.encounters || []), ...(before.encounters || []).filter(e => e && keys.has(e.identityKey))];
+}
 export function preserveEndedSourceData(out, old, byEvent, { now: runAt = new Date().toISOString() } = {}) {
   const today = day(runAt);
   for (const [id, { event }] of byEvent) {
@@ -410,6 +422,7 @@ export function preserveEndedSourceData(out, old, byEvent, { now: runAt = new Da
     const present = new Set(current.map(source => normUrl(source.url)));
     const moved = source => current.some(kept => kept.id === source.id && pageHost(kept.url) === pageHost(source.url) && pageSlug(kept.url) === pageSlug(source.url));
     const lost = (before.sources || []).filter(source => source && !present.has(normUrl(source.url)) && !moved(source));
+    keepEndedCostumes(now, before);
     if (!lost.length) continue;
     const lostUrls = new Set(lost.map(source => normUrl(source.url)));
     // Rows carry the page URLs they came from (urls). Older rows without urls are restored only when their source id

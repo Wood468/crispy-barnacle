@@ -66,3 +66,19 @@ test('a costume icon does not hide the other names on the same list item', () =>
   assert.ok(!r.pokemon.some(p => p.key === '25:base:none'), 'the iconed species is not added a second time as a plain Pikachu');
   assert.ok(r.encounters.every(e => e.method === 'raid'));
 });
+
+test('Twilight Wishes raid cards (Dec 2026): pokemon_icons/ path, empty alt, "Sun Crown Pikachu" name resolve to exact costumes', async () => {
+  // Real strings from https://leekduck.com/events/twilight-wishes-2026/ (1 Dec 2026): raid boss cards are list items whose
+  // icon lives under pokemon_icons/ (not pokemon_icons_crop/) with alt="", plus a shiny badge and a weather icon.
+  const { costumeCodesFromManifest } = await import('../scripts/importer/run.mjs');
+  const manifest = JSON.parse(readFileSync(new URL('../public/artwork-manifest.json', import.meta.url), 'utf8'));
+  const card = (file, name, cp) => '<li><img src="https://cdn.leekduck.com/assets/img/pokemon_icons/' + file + '" alt=""><img src="https://cdn.leekduck.com/assets/img/icons/shiny-icon.png" alt="shiny"><div>' + name + '</div><div>100% IV CP</div><div>Level 20</div><div>' + cp + '</div><div>Weather boosted in <img src="https://leekduck.com/assets/img/weather/rainy.png" alt="Rainy"></div></li>';
+  const page = '<main><h2>Raids</h2><h3>One-Star Raids</h3><ul>' +
+    card('pm25.fGOFEST_2024_STIARA.icon.png', 'Sun Crown Pikachu', 536) + card('pm25.fGOFEST_2024_MTIARA.icon.png', 'Moon Crown Pikachu', 536) +
+    card('pm196.fGOFEST_2024_SSCARF.icon.png', 'Day Scarf Espeon', 1811) + card('pm197.fGOFEST_2024_MSCARF.icon.png', 'Night Scarf Umbreon', 1221) +
+    '</ul><h3>Mega Raids</h3><ul>' + card('pokemon_icon_015_51.png', 'Mega Beedrill', 1054) + '</ul></main>';
+  const r = extractEncounters(page, { dex: [...dex, [15, 'Beedrill']], costumeCodes: costumeCodesFromManifest(manifest) });
+  const raid = new Set(r.encounters.filter(e => e.method === 'raid').map(e => e.identityKey));
+  for (const key of ['25:base:suncrown', '25:base:mooncrown', '196:base:sunscarf', '197:base:moonscarf']) assert.ok(raid.has(key), key);
+  assert.ok(!r.pokemon.some(p => ['25:base:none', '196:base:none', '197:base:none'].includes(p.key)), 'no plain-species stand-ins');
+});
