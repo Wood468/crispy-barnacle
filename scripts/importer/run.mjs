@@ -398,23 +398,31 @@ export function preserveUnfetchedResearchTasks(out, old, byEvent, { now: runAt =
 // Pokémon (which carry no per-source attribution, so only when this run produced none). Live events never reach it.
 const pageHost = url => { try { return new URL(url).host.toLowerCase(); } catch { return ""; } };
 const pageSlug = url => { try { return new URL(url).pathname.toLowerCase().split("/").filter(Boolean).pop() || ""; } catch { return ""; } };
-// An ended event cannot change its costumes, so a costume identity it published is never evidence-of-removal when a
-// still-listed page is re-read with a worse parse (Twilight Wishes, Dec 2026: Leek Duck moved its raid icons and the
-// exact costumes fell back to unreadable prose). Carry forward each missing costume Pokémon with its encounters.
+// An ended event cannot change its costumes. When a still-listed page is re-read with a degraded parse that finds no
+// costume identity at all (Twilight Wishes, Dec 2026: Leek Duck moved its raid icons), carry forward the costume
+// Pokémon it published, with their encounters. A parse that names any costume is trusted, so a costume it drops goes.
 // Plain species and forms are left to the normal import.
+const encounterKey = e => [e.identityKey, e.method, e.activityId || "main"].join("|");
 function keepEndedCostumes(now, before) {
-  const have = new Set((now.pokemon || []).map(p => p && p.key));
-  const missing = (before.pokemon || []).filter(p => p && p.costumeId && p.key && !have.has(p.key));
+  if ((now.pokemon || []).some(p => p && p.costumeId)) return;
+  const missing = (before.pokemon || []).filter(p => p && p.costumeId && p.key);
   if (!missing.length) return;
-  const keys = new Set(missing.map(p => p.key));
+  const keys = new Set(missing.map(p => p.key)), seen = new Set((now.encounters || []).map(encounterKey));
   now.pokemon = [...(now.pokemon || []), ...missing];
-  now.encounters = [...(now.encounters || []), ...(before.encounters || []).filter(e => e && keys.has(e.identityKey))];
+  now.encounters = [...(now.encounters || [])];
+  for (const e of before.encounters || []) if (e && keys.has(e.identityKey) && !seen.has(encounterKey(e))) { seen.add(encounterKey(e)); now.encounters.push(e); }
 }
+// "Ended" for retention: the event's end date (a local wall-clock date) is at least one full day before the run's UTC
+// date, so it has ended in every time zone (UTC-12 to UTC+14) whatever its end time.
+export const endedBy = (end, runAt) => {
+  const last = day(end), run = day(runAt);
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(last) || !/^\d{4}-\d{2}-\d{2}$/.test(run)) return false;
+  return Date.parse(last + "T00:00:00Z") <= Date.parse(run + "T00:00:00Z") - 2 * 864e5;
+};
 export function preserveEndedSourceData(out, old, byEvent, { now: runAt = new Date().toISOString() } = {}) {
-  const today = day(runAt);
   for (const [id, { event }] of byEvent) {
     const now = out[id], before = old[id];
-    if (!now || !before || !event || !event.end || day(event.end) >= today) continue;
+    if (!now || !before || !event || !event.end || !endedBy(event.end, runAt)) continue;
     // Compare pages by URL, not source id: one id (e.g. "official") often covers several pages, and the event's own
     // page falling off while a related page of the same id remains must still count as a vanished source.
     // A page that only moved (same id, same host, same final path segment, e.g. /news/x/ -> /en/news/x/) is not vanished.

@@ -2,6 +2,7 @@
 // Narrative text remains prose. No substring species matching, costume guesses or blanket shiny boosts.
 import {isAllowedOgImage} from '../../src/image-policy.js';
 import {htmlToLines,decode} from './text.mjs';
+import {namesSpecies} from '../artwork-match.mjs';
 import adapter from '../../public/event-adapter.js';
 import contract from '../../public/event-contract.js';
 const HEADS=[['wild',/^(?:wild encounters|in the wild|wild pok[eé]mon|wild spawns|spawns|rotating habitat hours)$/i],['raid',/^(?:(?:(?:one|two|three|four|five|[1-5])-star |mega |shadow )?raids(?: encounters)?|raid hour(?::.*)?)$/i],['max',/^(?:(?:(?:one|two|three|four|five|[1-5])-star )?(?:max|dynamax|gigantamax) battles(?::.*)?)$/i],['egg',/^(?:(?:2|5|7|10|12)\s*km )?eggs(?: hatches)?$/i],['incense',/^(?:(?:mighty|ticket(?:[- ]?holders?|[- ]?only)|all trainers|free)\s+)*incense(?: encounters?| pok[eé]mon| spawns)?$/i],['lure',/^lure(?: encounters)?$/i],['research',/^research encounters$/i]];
@@ -42,7 +43,8 @@ export function extractEncounters(input,{dex=[],names=[],costumes=[],costumeCode
   // Exact costume identities named by icon file (pm25.fGOFEST_2024_STIARA) + alt text win over any bare species name on the same line.
   // Leek Duck also writes the alt as "Sun Crown Pikachu": then the exact icon code (dex|CODE) names the costume, but only
   // when that code is already a known costume (approved artwork manifest); an unknown code never invents one.
-  const iconed=(line.icons||[]).map(ref=>({ref:ref.label?ref:{...ref,label:costumeCodes.get(ref.dex+'|'+ref.code)||''},species:speciesByDex.get(ref.dex)})).filter(x=>x.species&&x.ref.label);
+  // pokemon_icons/ refs (raid boss cards, but also sidebars) count only when the item's own text names that species.
+  const iconed=(line.icons||[]).filter(ref=>ref.crop!==false||namesSpecies(line.text,speciesByDex.get(ref.dex))).map(ref=>({ref:ref.label?ref:{...ref,label:costumeCodes.get(ref.dex+'|'+ref.code)||''},species:speciesByDex.get(ref.dex)})).filter(x=>x.species&&x.ref.label);
   for(const {ref,species} of iconed){const p=adapter.pokemon({name:species,speciesId:String(ref.dex),costume:true,label:ref.label,collectionName:species+' ('+ref.label+')',shiny:'unknown',boostedShiny:null}),prior=pokemon.get(p.key);pokemon.set(p.key,prior?{...prior,...p}:p);encounters.push({identityKey:p.key,method,activityId:'main',access:method==='incense'?access:'unknown'});}
   // The icons name only their own species: other names on the same line are still read below, but a name for an
   // iconed species ("Sun Crown Pikachu", or a bare "Pikachu" beside the costume icon) is that icon, not a second identity.

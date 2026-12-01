@@ -82,3 +82,15 @@ test('Twilight Wishes raid cards (Dec 2026): pokemon_icons/ path, empty alt, "Su
   for (const key of ['25:base:suncrown', '25:base:mooncrown', '196:base:sunscarf', '197:base:moonscarf']) assert.ok(raid.has(key), key);
   assert.ok(!r.pokemon.some(p => ['25:base:none', '196:base:none', '197:base:none'].includes(p.key)), 'no plain-species stand-ins');
 });
+
+test('a costumed pokemon_icons/ icon in a sidebar or related-events widget is neither an encounter nor an artwork candidate', async () => {
+  const { candidatesFromPage } = await import('../scripts/artwork-match.mjs');
+  const costumeCodes = new Map([['25|GOFEST_2024_STIARA', 'sun crown']]);
+  const page = '<main><h2>Raids</h2><ul><li><img src="https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_605_00.png" alt="">Elgyem</li></ul>' +
+    '<aside><h3>Related events</h3><ul><li><img src="https://cdn.leekduck.com/assets/img/pokemon_icons/pm25.fGOFEST_2024_STIARA.icon.png" alt="Pikachu wearing a sun crown"><a href="/events/twilight-wishes-2026/">Twilight Wishes</a></li></ul></aside></main>';
+  const r = extractEncounters(page, { dex, costumeCodes });
+  assert.ok(!r.pokemon.some(p => p.speciesId === '25'), 'no encounter from the widget');
+  assert.deepEqual(candidatesFromPage({ html: page, pageUrl: 'https://leekduck.com/events/x/', dexNames: dex, index: null }), [], 'no artwork candidate from the widget');
+  const card = '<ul><li><img src="https://cdn.leekduck.com/assets/img/pokemon_icons/pm25.fGOFEST_2024_STIARA.icon.png" alt="Pikachu wearing a sun crown">Pikachu wearing a sun crown</li></ul>';
+  assert.equal(candidatesFromPage({ html: card, pageUrl: 'https://leekduck.com/events/x/', dexNames: dex, index: null }).length, 1, 'the same icon on the card that names Pikachu is a candidate');
+});
