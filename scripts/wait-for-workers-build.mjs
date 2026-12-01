@@ -1,5 +1,6 @@
 import { createHash } from "node:crypto";
-import { readFileSync } from "node:fs";
+import { execFileSync } from "node:child_process";
+import { appendFileSync, readFileSync } from "node:fs";
 import { resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -63,6 +64,118 @@ export async function productionServesCommit(options = {}) {
   return mismatched.length
     ? { match: false, reason: "production " + mismatched.join(", ") + " differs from this commit" }
     : { match: true, reason: "production sw.js and index.html are byte-identical to this commit" };
+}
+
+const SKIP_CI_PATTERN = /\[skip ci\]/i;
+const SHA_PATTERN = /^[0-9a-f]{7,40}$/;
+
+// Only the subject line counts, so a normal commit that mentions [skip ci] in its body is not skipped.
+export const isSkipCiMessage = message => SKIP_CI_PATTERN.test(String(message || "").split("\n", 1)[0]);
+
+// Reads a commit message from the local checkout without a shell. Returns null when the commit is not
+// available locally (shallow checkout) so the caller can fall back to the GitHub API.
+export function localCommitMessage(sha, run = (cmd, args, opts) => execFileSync(cmd, args, opts)) {
+  if (!SHA_PATTERN.test(String(sha || ""))) return null;
+  try {
+    return String(run("git", ["log", "-1", "--format=%B", sha], { encoding: "utf8", stdio: ["ignore", "pipe", "ignore"] }));
+  } catch {
+    return null;
+  }
+}
+export const MAX_SKIP_CI_ANCESTORS = 30;
+
+function githubHeaders(token) {
+  return {
+    Authorization: `Bearer ${token}`,
+    Accept: "application/vnd.github+json",
+    "X-GitHub-Api-Version": "2022-11-28",
+    "User-Agent": "go-field-notes-site-check"
+  };
+}
+
+// Cloudflare Workers Builds does not build "[skip ci]" commits, and bots push those to main
+// often (job health, data refreshes). A manual run on such a HEAD would wait forever for a check
+// run that never appears. In that case verify the newest first-parent ancestor that Cloudflare
+// builds: one that already has a Workers Builds check run, or that is not a [skip ci] commit.
+// Any other commit is returned unchanged, so normal push-triggered runs behave as before.
+export async function resolveBuildSha(options = {}) {
+  const repository = options.repository ?? process.env.GITHUB_REPOSITORY;
+  const sha = options.sha ?? process.env.GITHUB_SHA;
+  const token = options.token ?? process.env.GITHUB_TOKEN;
+  const fetchImpl = options.fetchImpl ?? globalThis.fetch;
+  const maxAncestors = options.maxAncestors ?? MAX_SKIP_CI_ANCESTORS;
+  const readMessage = options.readMessage ?? localCommitMessage;
+  const sleep = options.sleep ?? (ms => new Promise(resolveSleep => setTimeout(resolveSleep, ms)));
+  const retryDelayMs = options.pollIntervalMs ?? 10 * 1000;
+  const maxAttempts = options.maxAttempts ?? 5;
+  if (!repository || !sha || !token) {
+    throw new Error("GITHUB_REPOSITORY, GITHUB_SHA and GITHUB_TOKEN are required to verify the production build");
+  }
+  const parts = repository.split("/");
+  if (parts.length !== 2 || parts.some(part => !part)) {
+    throw new Error("GITHUB_REPOSITORY must be in owner/name form");
+  }
+  const base = `https://api.github.com/repos/${encodeURIComponent(parts[0])}/${encodeURIComponent(parts[1])}/commits/`;
+  // Same transient handling as waitForWorkersBuild: retry network errors, 429 and 5xx.
+  const getJson = async url => {
+    let lastError;
+    for (let attempt = 1; attempt <= maxAttempts; attempt += 1) {
+      let response;
+      try {
+        response = await fetchImpl(url, { headers: githubHeaders(token), signal: AbortSignal.timeout(15000) });
+      } catch (error) {
+        lastError = "request failed: " + (error && error.message || "network error");
+        if (attempt < maxAttempts) await sleep(retryDelayMs);
+        continue;
+      }
+      if (response.ok) return response.json();
+      if (response.status !== 429 && response.status < 500) {
+        throw new Error("GitHub API returned HTTP " + response.status + " for " + url);
+      }
+      lastError = "HTTP " + response.status;
+      if (attempt < maxAttempts) await sleep(retryDelayMs);
+    }
+    throw new Error("GitHub API " + lastError + " for " + url + " after " + maxAttempts + " attempts");
+  };
+  const hasWorkersCheck = async candidate => {
+    const payload = await getJson(base + encodeURIComponent(candidate) + "/check-runs?check_name=" +
+      encodeURIComponent(WORKERS_BUILD_CHECK_NAME) + "&per_page=100");
+    const runs = Array.isArray(payload.check_runs) ? payload.check_runs : [];
+    return runs.some(item => item && item.name === WORKERS_BUILD_CHECK_NAME);
+  };
+
+  let candidate = sha;
+  const skipped = [];
+  for (let step = 0; step <= maxAncestors; step += 1) {
+    // The checkout usually has the commit message, so a normal commit needs no API call.
+    const local = readMessage(candidate);
+    if (local !== null && local !== undefined && !isSkipCiMessage(local)) {
+      return { sha: candidate, requestedSha: sha, skipped };
+    }
+    const commit = await getJson(base + encodeURIComponent(candidate));
+    const message = String(commit && commit.commit && commit.commit.message || "");
+    if (!isSkipCiMessage(message) || await hasWorkersCheck(candidate)) {
+      return { sha: candidate, requestedSha: sha, skipped };
+    }
+    const parent = Array.isArray(commit.parents) && commit.parents[0] && commit.parents[0].sha;
+    if (!parent) break;
+    skipped.push(candidate);
+    candidate = parent;
+  }
+  throw new Error("No Cloudflare-built ancestor found within " + maxAncestors + " [skip ci] commits of " + sha.slice(0, 7));
+}
+
+// Reads a file as it is in a given commit (the checkout is shallow, so fetch that commit first).
+export function gitFileReader(sha, run = (cmd, args, opts) => execFileSync(cmd, args, opts)) {
+  if (!SHA_PATTERN.test(String(sha || ""))) throw new Error("A commit sha is required");
+  let fetched = false;
+  return path => {
+    if (!fetched) {
+      run("git", ["fetch", "--quiet", "--depth=1", "origin", sha], { stdio: "inherit" });
+      fetched = true;
+    }
+    return run("git", ["show", sha + ":" + path], { maxBuffer: 64 * 1024 * 1024 });
+  };
 }
 
 export async function waitForWorkersBuild(options = {}) {
@@ -154,7 +267,19 @@ export async function waitForWorkersBuild(options = {}) {
 }
 
 if (process.argv[1] && fileURLToPath(import.meta.url) === resolve(process.argv[1])) {
-  waitForWorkersBuild().then(result => {
+  (async () => {
+    const target = await resolveBuildSha();
+    if (target.sha !== target.requestedSha) {
+      console.log("HEAD " + target.requestedSha.slice(0, 7) + " is a [skip ci] commit that Cloudflare does not build; " +
+        "verifying newest built ancestor " + target.sha + " instead (skipped " + target.skipped.map(s => s.slice(0, 7)).join(", ") + ").");
+    } else {
+      console.log("Verifying Cloudflare build for " + target.sha + ".");
+    }
+    if (!SHA_PATTERN.test(target.sha)) throw new Error("Refusing to export an invalid commit sha: " + JSON.stringify(target.sha));
+    if (process.env.GITHUB_ENV) appendFileSync(process.env.GITHUB_ENV, "VERIFIED_SHA=" + target.sha + "\n");
+    const readLocal = target.sha !== target.requestedSha ? gitFileReader(target.sha) : undefined;
+    return waitForWorkersBuild({ sha: target.sha, ...(readLocal ? { readLocal } : {}) });
+  })().then(result => {
     console.log(result.verifiedBy === "content"
       ? "Cloudflare reported only a preview check; " + result.note + "."
       : "Cloudflare Workers production build succeeded" + (result.buildId ? " (" + result.buildId + ")" : "") + ".");
