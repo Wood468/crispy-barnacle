@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-10-10",
+  "updated": "2026-12-01",
   "source": "Curated from announced Pokémon GO releases; absence from this list does not guarantee availability.",
   "unreleased": [
     {
@@ -45,6 +45,11 @@
       "name": "Hisuian Goodra",
       "type": "form",
       "available": "2026-11-06"
+    },
+    {
+      "name": "Pyukumuku",
+      "type": "pokemon",
+      "available": "2026-12-01"
     }
   ]
 }

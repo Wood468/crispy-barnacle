@@ -277,6 +277,115 @@
     }
    ],
    "img_credit": "Pokémon GO (official)"
+  },
+  {
+   "id": "season:25",
+   "detailId": "leekduck:season-25-daydream-destinations",
+   "label": "Season",
+   "name": "Daydream Destinations",
+   "s": "2026-12-01T10:00",
+   "e": "2027-03-01T10:00",
+   "img": "",
+   "url": "https://leekduck.com/events/season-25-daydream-destinations/",
+   "notes": [
+    "Mega Froslass and Mega Drampa will feature in Raid Days; Gigantamax Inteleon and Gigantamax Toxtricity in Max Battle Days.",
+    "Dynamax Alolan Sandshrew, Dynamax Slowpoke, Dynamax Corphish and more join Max Battles.",
+    "Choose Your Path Timed Research: Dec 15 to 21, Jan 12 to 18, Jan 26 to Feb 1, Feb 16 to 21.",
+    "Community Days: 12–13 December, 2 January (Classic), 16 January, 6 February."
+   ],
+   "milestones": [
+    {
+     "rank": 1,
+     "items": [
+      "More XP from raising Friendship level.",
+      "2x Friendship bonus damage in raids."
+     ]
+    },
+    {
+     "rank": 25,
+     "items": [
+      "Higher limits for opening Gifts, receiving Gifts from PokéStops and Gym Photo Discs, and storing Gifts."
+     ]
+    },
+    {
+     "rank": 50,
+     "items": [
+      "Daily Adventure Incense lasts twice as long."
+     ]
+    },
+    {
+     "rank": 75,
+     "items": [
+      "More XP and Stardust from hatching Eggs."
+     ]
+    }
+   ],
+   "sections": [
+    {
+     "t": "Debuts",
+     "icon": "/ico/g/event.webp",
+     "items": [
+      "Mega Froslass and Mega Drampa will be featured in Raid Day events (details to come).",
+      "Gigantamax Inteleon and Gigantamax Toxtricity (Amped and Low Key Forms) will be featured in Max Battle Days."
+     ]
+    },
+    {
+     "t": "Max Battles",
+     "icon": "/ico/g/raid.webp",
+     "items": [
+      "Dynamax Alolan Sandshrew, Dynamax Slowpoke, Dynamax Corphish and more appear in Max Battles through the Season."
+     ]
+    },
+    {
+     "t": "Eggs",
+     "icon": "/ico/g/event.webp",
+     "items": [
+      "2 km: Vulpix, Swablu, Yamper. 5 km: Lickitung, Snom, Flittle. 7 km: Alolan Geodude, Galarian Corsola, Galarian Zigzagoon. 10 km: Honedge, Goomy, Charcadet.",
+      "Adventure Sync 5 km: Tyrogue, Happiny, Maschiff. Adventure Sync 10 km: Gible, Drampa, Frigibax. Other Pokémon also hatch."
+     ]
+    },
+    {
+     "t": "New this Season",
+     "icon": "/ico/pass.webp",
+     "items": [
+      "GO Tour: Alola: Los Angeles and Kaohsiung 19–21 February 2027, Global 27–28 February 2027.",
+      "GO Pass and GO Pass Deluxe continue; Research Breakthrough Field Research can unlock Season-themed encounters.",
+      "GO Battle League continues with the 2027 Europe International Championships Cup, Holiday Cup, Love Cup and more."
+     ]
+    },
+    {
+     "t": "Community Days",
+     "icon": "/ico/g/event.webp",
+     "items": [
+      "12–13 December, 2 January (Community Day Classic), 16 January and 6 February."
+     ]
+    }
+   ],
+   "img_credit": "Leek Duck"
+  },
+  {
+   "id": "season:pass-december",
+   "detailId": "leekduck:go-pass-december-2026",
+   "label": "GO Pass",
+   "name": "GO Pass: December",
+   "s": "2026-12-01T10:00",
+   "e": "2027-01-05T10:00",
+   "img": "https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-12-01-go-pass-december-2026/go-pass-december-2026.jpg",
+   "url": "https://leekduck.com/events/go-pass-december-2026/",
+   "sections": [
+    {
+     "t": "GO Pass",
+     "icon": "/ico/pass.webp",
+     "items": [
+      "GO Pass: December runs from 1 December 2026 at 10:00 am to 5 January 2027 at 10:00 am local time.",
+      "The free pass includes an encounter with Kyurem at Rank 100, a Premium Battle Pass and additional rewards.",
+      "GO Pass Deluxe (US$7.99) adds a Timed Incubator, a Super Incubator and additional encounters; Deluxe + 10 Ranks is US$9.99.",
+      "No daily GO Point limit from 2 January, 12:00 am to 3 January, 11:59 pm.",
+      "Claim all unlocked rewards by 7 January 2027 at 10:00 am local time."
+     ]
+    }
+   ],
+   "img_credit": "Leek Duck"
   }
  ],
  "deadlines": [
@@ -351,6 +460,36 @@
    "e": "2026-11-22T23:59",
    "source": "Leek Duck",
    "url": "https://leekduck.com/pokemon-go-wild-area/go-pass/"
+  },
+  {
+   "id": "go-pass-tropical-paradise-rewards",
+   "name": "GO Pass: Tropical Paradise rewards",
+   "title": "Rewards expire",
+   "action": "claim by",
+   "s": "2026-12-07T20:00",
+   "e": "2026-12-09T20:00",
+   "source": "Pokémon GO (official)",
+   "url": "https://pokemongo.com/news/tropical-paradise-2026"
+  },
+  {
+   "id": "go-pass-champions-celebration-rewards",
+   "name": "GO Pass: Pokémon Champions Celebration rewards",
+   "title": "Rewards expire",
+   "action": "claim by",
+   "s": "2026-12-14T20:00",
+   "e": "2026-12-16T20:00",
+   "source": "Pokémon GO (official)",
+   "url": "https://pokemongo.com/news/pokemon-champions-celebration-event-2026"
+  },
+  {
+   "id": "go-pass-december-rewards",
+   "name": "GO Pass: December rewards",
+   "title": "Rewards expire",
+   "action": "claim by",
+   "s": "2027-01-05T10:00",
+   "e": "2027-01-07T10:00",
+   "source": "Leek Duck",
+   "url": "https://leekduck.com/events/go-pass-december-2026/"
   }
  ]
 }
