@@ -10,6 +10,7 @@ const read = path => JSON.parse(readFileSync(new URL('../' + path, import.meta.u
 const published = read('public/world-events.json');
 const importer = read('data/importer-report.json');
 const duplicates = read('data/dup-audit.json');
+const scheduleAudit = read('data/schedule-audit.json');
 const publishedIds = new Set(published.events.map(event => event.id));
 
 test('published worldwide events have unique stable IDs and grounded source records', () => {
@@ -36,8 +37,15 @@ test('same-cycle importer world total reconciles exactly with deduplicated publi
   }
   assert.ok(Number.isSafeInteger(importer.worldEvents) && importer.worldEvents >= 0);
   assert.ok(Array.isArray(duplicates.joinedThisRun));
-  assert.equal(importer.worldEvents - duplicates.joinedThisRun.length, published.events.length,
-    'every raw world entry must remain published or have an explicit duplicate-join record');
+  // The importer workflow's later schedule audit (scripts/schedule-audit.mjs) adds Leek Duck events missing from the
+  // world list straight into world-events.json without changing its "updated" time. Those additions are recorded
+  // in data/schedule-audit.json; count them only when that audit ran in this same cycle, after the duplicate pass.
+  const auditAt = Date.parse(scheduleAudit.checked);
+  const added = Number.isFinite(auditAt) && auditAt >= dedupAt && auditAt - reportAt <= 300000 && Array.isArray(scheduleAudit.added)
+    ? scheduleAudit.added : [];
+  for (const entry of added) assert.ok(publishedIds.has(entry.id), 'a same-cycle schedule-audit addition is missing: ' + entry.id);
+  assert.equal(importer.worldEvents - duplicates.joinedThisRun.length + added.length, published.events.length,
+    'every raw world entry must remain published or have an explicit duplicate-join record; extras need a schedule-audit record');
   const dropped = new Set();
   for (const pair of duplicates.joinedThisRun) {
     assert.ok(typeof pair.kept === 'string' && typeof pair.dropped === 'string' && pair.kept !== pair.dropped,

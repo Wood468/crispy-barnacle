@@ -6,7 +6,7 @@ import adapter from '../../public/event-adapter.js';
 import contract from '../../public/event-contract.js';
 const HEADS=[['wild',/^(?:wild encounters|in the wild|wild pok[eé]mon|wild spawns|spawns|rotating habitat hours)$/i],['raid',/^(?:(?:(?:one|two|three|four|five|[1-5])-star |mega |shadow )?raids(?: encounters)?|raid hour(?::.*)?)$/i],['max',/^(?:(?:(?:one|two|three|four|five|[1-5])-star )?(?:max|dynamax|gigantamax) battles(?::.*)?)$/i],['egg',/^(?:(?:2|5|7|10|12)\s*km )?eggs(?: hatches)?$/i],['incense',/^(?:(?:mighty|ticket(?:[- ]?holders?|[- ]?only)|all trainers|free)\s+)*incense(?: encounters?| pok[eé]mon| spawns)?$/i],['lure',/^lure(?: encounters)?$/i],['research',/^research encounters$/i]];
 export function methodForHeading(text){return HEADS.find(([,pattern])=>pattern.test(text))?.[0]||null;}
-export function extractEncounters(input,{dex=[],names=[],costumes=[]}={}){
+export function extractEncounters(input,{dex=[],names=[],costumes=[],costumeCodes=new Map()}={}){
  adapter.configureSpecies(dex);adapter.configureCostumes(costumes);
  const known=new Map(dex.map(p=>[p[1].toLowerCase(),{name:p[1],speciesId:String(p[0])}]));
  // Supplementary artwork/reward names are candidate labels, not a new Dex.
@@ -40,7 +40,9 @@ export function extractEncounters(input,{dex=[],names=[],costumes=[]}={}){
   }
   if(!method||!['li','p'].includes(line.t))continue;
   // Exact costume identities named by icon file (pm25.fGOFEST_2024_STIARA) + alt text win over any bare species name on the same line.
-  const iconed=(line.icons||[]).map(ref=>({ref,species:speciesByDex.get(ref.dex)})).filter(x=>x.species&&x.ref.label);
+  // Leek Duck also writes the alt as "Sun Crown Pikachu": then the exact icon code (dex|CODE) names the costume, but only
+  // when that code is already a known costume (approved artwork manifest); an unknown code never invents one.
+  const iconed=(line.icons||[]).map(ref=>({ref:ref.label?ref:{...ref,label:costumeCodes.get(ref.dex+'|'+ref.code)||''},species:speciesByDex.get(ref.dex)})).filter(x=>x.species&&x.ref.label);
   if(iconed.length){for(const {ref,species} of iconed){const p=adapter.pokemon({name:species,speciesId:String(ref.dex),costume:true,label:ref.label,collectionName:species+' ('+ref.label+')',shiny:'unknown',boostedShiny:null}),prior=pokemon.get(p.key);pokemon.set(p.key,prior?{...prior,...p}:p);encounters.push({identityKey:p.key,method,activityId:'main',access:method==='incense'?access:'unknown'});}continue;}
   for(const item of line.text.split(/,\s*|\s+and\s+/i)){
    // Leek Duck rows append the stat card ("Registeel 100% IV CP Level 20 1398 Counters"): only the name is identity.

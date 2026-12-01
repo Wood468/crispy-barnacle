@@ -33,3 +33,13 @@ test("fresh encounters from this run are never overwritten", () => {
   const out = preserveEndedSourceData(fresh, oldRecord(), group("2026-11-15T18:00"), { now: NOW }).ev;
   assert.deepEqual(out.encounters.map(e => e.identityKey), ["2:base:none"]);
 });
+
+test("an ended event keeps a vanished page even when another page of the same source id remains", () => {
+  // Into the Wild (Dec 2026): its own official news page fell off discovery while a related official page stayed.
+  const OWN = { ...OFFICIAL, url: "https://pokemongo.com/news/into-the-wild-2026/" };
+  const before = { ev: { sources: [OWN, OFFICIAL], pokemon: [], encounters: [], fields: { featured: [row("Silver Bottle Cap", "official")] } } };
+  const now = { ev: { sources: [{ ...OFFICIAL, url: "https://pokemongo.com/news/x" }], pokemon: [], encounters: [], fields: { featured: [] } } };
+  const out = preserveEndedSourceData(now, before, group("2026-11-13T20:00"), { now: NOW }).ev;
+  assert.deepEqual(out.sources.map(s => s.url), ["https://pokemongo.com/news/x", OWN.url], "same page with or without a trailing slash is not lost");
+  assert.deepEqual(out.fields.featured.map(r => r.text), ["Silver Bottle Cap"]);
+});

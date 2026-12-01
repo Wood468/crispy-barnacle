@@ -401,8 +401,10 @@ export function preserveEndedSourceData(out, old, byEvent, { now: runAt = new Da
   for (const [id, { event }] of byEvent) {
     const now = out[id], before = old[id];
     if (!now || !before || !event || !event.end || day(event.end) >= today) continue;
-    const present = new Set((now.sources || []).map(source => source.id));
-    const lost = (before.sources || []).filter(source => source && !present.has(source.id) && !(now.sources || []).some(kept => kept.url === source.url));
+    // Compare pages by URL, not source id: one id (e.g. "official") often covers several pages, and the event's own
+    // page falling off while a related page of the same id remains must still count as a vanished source.
+    const present = new Set((now.sources || []).map(source => normUrl(source.url)));
+    const lost = (before.sources || []).filter(source => source && !present.has(normUrl(source.url)));
     if (!lost.length) continue;
     const ids = new Set(lost.map(source => source.id));
     now.sources = [...(now.sources || []), ...lost];
@@ -418,6 +420,16 @@ export function preserveEndedSourceData(out, old, byEvent, { now: runAt = new Da
       now.pokemon = before.pokemon || now.pokemon;
       if (before.encounterConflicts) now.encounterConflicts = before.encounterConflicts;
     }
+  }
+  return out;
+}
+
+// Approved costume artwork names the exact icon code of each known costume: "25|GOFEST_2024_STIARA" -> "sun crown".
+export function costumeCodesFromManifest(manifest) {
+  const out = new Map();
+  for (const [key, entry] of Object.entries((manifest && manifest.entries) || {})) {
+    const [dex, , kind] = key.split("|"), code = /^[fc]([A-Z0-9_]+)$/.exec((entry && entry.asset) || "");
+    if (kind === "costume" && code && entry.label && entry.status === "approved") out.set(dex + "|" + code[1], entry.label);
   }
   return out;
 }
@@ -466,6 +478,7 @@ async function main() {
   let artNames=[];try{artNames=Object.keys(JSON.parse(await readFile('public/art/index.json','utf8'))).map(url=>new URL(url,'https://app.invalid').searchParams.get('n')).filter(Boolean);}catch{/* optional asset aliases */}
   let costumeNames=[];try{const data=JSON.parse(await readFile('public/data.json','utf8'));const costumeDB=JSON.parse(await readFile('public/costumes.json','utf8'));eventAdapter.configureSpecies(dex);costumeNames=eventAdapter.costumeDescriptors(data,costumeDB);}catch{/* no inferred costumes */}
   let formData={f:[]};try{formData=JSON.parse(await readFile('public/forms.json','utf8'));}catch{/* undeclared forms remain source prose */}
+  let costumeCodes=new Map();try{costumeCodes=costumeCodesFromManifest(JSON.parse(await readFile('public/artwork-manifest.json','utf8')));}catch{/* coded icons need a "wearing" alt */}
   const rewardOptions=researchOptions({dex,names:artNames,costumes:costumeNames,forms:formData});
   for(const page of pages)page.fields=extractFields(page.html,rewardOptions);
   // Staging only: count additional verified-source claims for importer QA.
@@ -477,7 +490,7 @@ async function main() {
     if (!hit) { unmatched.push({ source: p.source, title: p.title, url: p.url }); continue; }
     const arr = byEvent.get(hit.event.id) || { event: hit.event, results: [] };
     const s = SOURCES.find(x => x.id === p.source);
-    p.fields.eventEncounters=extractEncounters(p.html,{dex,names:rewardOptions.pokemonNames,costumes:costumeNames});
+    p.fields.eventEncounters=extractEncounters(p.html,{dex,names:rewardOptions.pokemonNames,costumes:costumeNames,costumeCodes});
     arr.results.push({ image:posterFromHtml(p.html,p.url), source: { id: s.id, name: s.name, trust: s.trust, url: p.url }, fields: p.fields });
     byEvent.set(hit.event.id, arr);
   }
@@ -535,7 +548,7 @@ async function main() {
   }
   for (const [id, { event, results }] of byEvent) {
     const activitySchedule = sourceBackedActivitiesFor(id, event, curatedById);
-    const merged = { ...mergeSources(results), ...reconcileActivityEncounters(mergeEncounters(results), activitySchedule, {dex,names:rewardOptions.pokemonNames,costumes:costumeNames}) };
+    const merged = { ...mergeSources(results), ...reconcileActivityEncounters(mergeEncounters(results), activitySchedule, {dex,names:rewardOptions.pokemonNames,costumes:costumeNames,costumeCodes}) };
     const selected = selectArtwork(event, results, { retrievedAt: now });
     // A temporary source outage must not erase previously verified art for the same event.
     const previous = old[id];
@@ -554,7 +567,7 @@ async function main() {
   // Unmatched source articles are first-class announcements, not just diagnostics.
   for(const page of pages){
     if([...byEvent.values()].some(group=>group.results.some(result=>result.source.url===page.url)))continue;
-    const announcement=announcementFromPage(page,{dex,names:rewardOptions.pokemonNames,costumes:costumeNames});if(!announcement)continue;
+    const announcement=announcementFromPage(page,{dex,names:rewardOptions.pokemonNames,costumes:costumeNames,costumeCodes});if(!announcement)continue;
     const split=entriesFromPage(page),represented=split.length>0;
     const {native,...metadata}=announcement.internalValidation;
     const selectedArt=selectArtwork({t:announcement.title,start:announcement.schedule?.start,end:announcement.schedule?.end,link:page.url,place:announcement.location},[{image:announcement.image,source:announcement.sources[0]}],{retrievedAt:now});
