@@ -401,14 +401,18 @@ export function preserveWorldSources(current, previous = [], { watchUrls = new S
   });
 }
 
-export function keepOldWorld(o, { cutoff, today, now = Date.now(), watchUrls = new Set(), splitUrls = new Set() }) {
+export function keepOldWorld(o, { cutoff, today, now = Date.now(), watchUrls = new Set(), splitUrls = new Set(), listedIds = new Set() }) {
   const srcs = o.sources || [];
   if (!srcs.length || !srcs.some(x => /official/i.test(x.name || "") || x.auto) || /this week|news this week/i.test(o.name)) return false;
+  const ended = !!o.start && !(o.ongoing && !o.end) && (o.end || o.start) < cutoff;
+  // A source still lists this exact entry this run and only the cutoff removed it (e.g. an ended stop of a split multi-city
+  // page such as Pokémon RUN 30: Singapore). It is a city stop, not a stale pre-split alias, so the split rule below must not drop it.
+  if (ended && o.scope === "regional" && listedIds.has(o.id)) return true;
   const splitArticles = new Set([...splitUrls].map(sharedArticleKey));
   if (srcs.some(x => splitArticles.has(sharedArticleKey(x.url)))) return false; // includes translated country-only aliases
   // Ended in-person/regional events stay as history (the catalogue and its tests rely on them); the app hides ended events.
   // An ongoing event with no published end has not ended. Only ended global events age out after the cutoff.
-  if (o.start && !(o.ongoing && !o.end) && (o.end || o.start) < cutoff) return o.scope === "regional";
+  if (ended) return o.scope === "regional";
   if (now - Date.parse(o.seen || 0) < 30 * 864e5) return true;
   const notEnded = (o.ongoing && !o.end) || (!!o.start && (o.end || o.start) >= today);
   return notEnded && srcs.some(x => /official/i.test(x.name || "") && watchUrls.has(normUrl(x.url)));

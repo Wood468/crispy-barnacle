@@ -504,11 +504,12 @@ async function main() {
   const today = new Date().toISOString().slice(0, 10), cutoff = new Date(Date.now() - 14 * 864e5).toISOString().slice(0, 10);
   let oldWorld = []; try { oldWorld = JSON.parse(await readFile(WORLD_OUT, "utf8")).events || []; } catch { /* first run */ }
   let watchUrls = new Set(); try { watchUrls = new Set((JSON.parse(await readFile("data/watch-pages.json", "utf8")).pages || []).map(w => normUrl(w.url))); } catch { /* no watch list */ }
-  let world = mergeWorld(entries, SOURCE_NAMES).filter(w => w.ongoing || !w.start || (w.end || w.start) >= cutoff);
+  const listed = mergeWorld(entries, SOURCE_NAMES), listedIds = new Set(listed.map(w => w.id)); // ids sources still list, ended or not
+  let world = listed.filter(w => w.ongoing || !w.start || (w.end || w.start) >= cutoff);
   const stopRulings = sameWriteupRulings(world.filter(w => (w.sources || []).length === 1));
   // Detect split destinations from this run before retaining only explicitly watched prior sources.
   world = preserveWorldSources(world, oldWorld, { watchUrls });
-  for (const o of oldWorld) if (!world.some(w => w.id === o.id) && keepOldWorld(o, { cutoff, today, watchUrls, splitUrls })) world.push(o); // keep what a source stopped listing, for a while (until its end date when its official page is on the watch list)
+  for (const o of oldWorld) if (!world.some(w => w.id === o.id) && keepOldWorld(o, { cutoff, today, watchUrls, splitUrls, listedIds })) world.push(o); // keep what a source stopped listing, for a while (until its end date when its official page is on the watch list)
   let rules = null; try { rules = JSON.parse(await readFile("data/event-aliases.json", "utf8")); } catch { /* no rulings yet */ }
   rules = { ...(rules || {}), different: [...((rules || {}).different || []), ...stopRulings] };
   const collapsed = collapseWorld(world, rules); world = collapsed.events.map(normaliseLegacyStatuses); // one event, one entry, however many sources or old ids; migrate retained legacy labels

@@ -66,9 +66,14 @@ jobs:
         # Run after importing and deduplicating, before any generated files are committed.
         # Catch correct-looking raw source data that loses research rewards or Pokémon forms
         # on the universal Event Details and Battle path.
+        # Failing tests also become "Importer gate" error annotations (logs are not readable everywhere).
+        env:
+          TEST_ANNOTATION_TITLE: Importer gate
         run: |
-          node --test test/importer.test.mjs test/importer-world.test.mjs test/dedupe.test.mjs
-          node --test test/research-event-propagation.test.mjs test/into-wild-form-identity.test.mjs
+          node --test --test-reporter=spec --test-reporter-destination=stdout \
+            --test-reporter=./scripts/test-annotate-reporter.mjs --test-reporter-destination=stdout \
+            test/importer.test.mjs test/importer-world.test.mjs test/dedupe.test.mjs \
+            test/research-event-propagation.test.mjs test/into-wild-form-identity.test.mjs
       - name: Tell me on Telegram about newly found events
         continue-on-error: true
         env:

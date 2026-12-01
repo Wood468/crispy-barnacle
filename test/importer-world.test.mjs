@@ -622,6 +622,19 @@ test("ended in-person events stay in the world catalogue after the 14-day cutoff
     "an ongoing event with no published end has not ended");
 });
 
+test("an ended stop of a split multi-city page survives the cutoff while its source still lists it; a stale alias does not", async () => {
+  const { keepOldWorld, normUrl } = await import("../scripts/importer/world.mjs");
+  // Regression: from 23 Nov the hourly importer gate failed on "Pokémon RUN 30: Singapore exists in the primary world-event feed".
+  // The RUN 30 page splits into city stops, so the split rule dropped the ended stop it had itself just produced.
+  const url = "https://pokemongo.com/news/pokemon-run-30-2026/";
+  const opts = { cutoff: "2026-11-17", today: "2026-12-01", now: Date.parse("2026-12-01T00:00:00Z"), splitUrls: new Set([normUrl(url)]) };
+  const stop = { id: "w-pok-mon-run-30-singapore", name: "Pokémon RUN 30: Singapore", scope: "regional", start: "2026-11-07", end: "2026-11-08",
+    seen: "2026-11-19", sources: [{ id: "official", name: "Pokémon GO (official)", url }] };
+  assert.equal(keepOldWorld(stop, { ...opts, listedIds: new Set([stop.id]) }), true, "the source still lists this exact stop");
+  assert.equal(keepOldWorld(stop, opts), false, "an entry the split page no longer produces is a stale alias");
+  assert.equal(keepOldWorld({ ...stop, scope: "global" }, { ...opts, listedIds: new Set([stop.id]) }), false, "ended global events still age out");
+});
+
 test("an ongoing event with no end is kept while its official page is watched, even when last seen over 30 days ago", async () => {
   const { keepOldWorld, normUrl } = await import("../scripts/importer/world.mjs");
   const opts = { cutoff: "2026-11-17", today: "2026-12-01", now: Date.parse("2026-12-01T00:00:00Z") };
