@@ -1,5 +1,5 @@
 {
- "runAt": "2026-12-01T06:22:47.327Z",
+ "runAt": "2026-12-01T07:21:27.645Z",
  "artworkCoverage": {
   "selected": 36,
   "missing": 99,
@@ -725,13 +725,13 @@
    "error": ""
   },
   "hub": {
-   "listed": 12,
+   "listed": 13,
    "error": ""
   }
  },
  "pagesRead": 80,
  "events": 137,
- "worldEvents": 62,
+ "worldEvents": 66,
  "worldUndated": [
   "GO Wild Area Stamp Rally"
  ],

@@ -143,7 +143,7 @@ export async function main(fetchFn = fetch) {
     await writeFile("public/world-events.json", JSON.stringify(wf, null, 1) + "\n");
   }
   res.added = [];
-  if (world.length) { res.added = addMissing(world, res.missing); if (res.added.length) { wf.events = Array.isArray(wf) ? wf : world; await writeFile("public/world-events.json", JSON.stringify(wf, null, 1) + "\n"); res.missing = res.missing.filter(m => !res.added.some(a => a.sources[0].url.includes("/" + m.slug + "/"))); } }
+  if (world.length) { res.added = addMissing(world, res.missing); if (res.added.length) { wf.events = Array.isArray(wf) ? wf : world; if (!Array.isArray(wf)) wf.updated = new Date().toISOString(); /* new entries: a new world snapshot */ await writeFile("public/world-events.json", JSON.stringify(wf, null, 1) + "\n"); res.missing = res.missing.filter(m => !res.added.some(a => a.sources[0].url.includes("/" + m.slug + "/"))); } }
   await alert(res).catch(e => console.log("alert skipped: " + e.message));
   await mkdir("data", { recursive: true });
   await writeFile("data/schedule-audit.json", JSON.stringify({ checked: new Date().toISOString(), compared: theirs.length, ...res }, null, 1) + "\n");
