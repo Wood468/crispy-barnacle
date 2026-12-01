@@ -404,9 +404,11 @@ export function preserveWorldSources(current, previous = [], { watchUrls = new S
 export function keepOldWorld(o, { cutoff, today, now = Date.now(), watchUrls = new Set(), splitUrls = new Set() }) {
   const srcs = o.sources || [];
   if (!srcs.length || !srcs.some(x => /official/i.test(x.name || "") || x.auto) || /this week|news this week/i.test(o.name)) return false;
-  if (o.start && (o.end || o.start) < cutoff) return false;
   const splitArticles = new Set([...splitUrls].map(sharedArticleKey));
   if (srcs.some(x => splitArticles.has(sharedArticleKey(x.url)))) return false; // includes translated country-only aliases
+  // Ended in-person/regional events stay as history (the catalogue and its tests rely on them); the app hides ended events.
+  // An ongoing event with no published end has not ended. Only ended global events age out after the cutoff.
+  if (o.start && !(o.ongoing && !o.end) && (o.end || o.start) < cutoff) return o.scope === "regional";
   if (now - Date.parse(o.seen || 0) < 30 * 864e5) return true;
   return !!o.start && (o.end || o.start) >= today && srcs.some(x => /official/i.test(x.name || "") && watchUrls.has(normUrl(x.url)));
 }
