@@ -401,13 +401,18 @@ export function preserveWorldSources(current, previous = [], { watchUrls = new S
   });
 }
 
-export function keepOldWorld(o, { cutoff, today, now = Date.now(), watchUrls = new Set(), splitUrls = new Set(), listedIds = new Set() }) {
+// What sources list this run, minus entries past the cutoff. An ended regional (in-person) entry already in the catalogue
+// stays, in its fresh form, as history: e.g. Pokémon RUN 30: Singapore, a stop of the split RUN 30 page, which keepOldWorld's
+// split rule would otherwise drop. Ended regional entries not yet in the catalogue (old Serebii rows) are not added.
+export function currentWorld(listed, oldWorld, cutoff) {
+  const known = new Set((oldWorld || []).map(o => o.id));
+  return listed.filter(w => w.ongoing || !w.start || (w.end || w.start) >= cutoff || (w.scope === "regional" && known.has(w.id)));
+}
+
+export function keepOldWorld(o, { cutoff, today, now = Date.now(), watchUrls = new Set(), splitUrls = new Set() }) {
   const srcs = o.sources || [];
   if (!srcs.length || !srcs.some(x => /official/i.test(x.name || "") || x.auto) || /this week|news this week/i.test(o.name)) return false;
   const ended = !!o.start && !(o.ongoing && !o.end) && (o.end || o.start) < cutoff;
-  // A source still lists this exact entry this run and only the cutoff removed it (e.g. an ended stop of a split multi-city
-  // page such as Pokémon RUN 30: Singapore). It is a city stop, not a stale pre-split alias, so the split rule below must not drop it.
-  if (ended && o.scope === "regional" && listedIds.has(o.id)) return true;
   const splitArticles = new Set([...splitUrls].map(sharedArticleKey));
   if (srcs.some(x => splitArticles.has(sharedArticleKey(x.url)))) return false; // includes translated country-only aliases
   // Ended in-person/regional events stay as history (the catalogue and its tests rely on them); the app hides ended events.
