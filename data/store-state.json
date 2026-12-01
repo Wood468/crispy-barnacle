@@ -1,5 +1,20 @@
 {
  "items": {
+  "/purchase/item/web-event-pass-plusrank-december-26": {
+   "name": "GO Pass Deluxe: December + 10 Ranks",
+   "images": [
+    "https://assets.pgo.webstore.nianticlabs.com/pgo/image_variants/v1/sku_assets/genericbox_d2-25fd09b937a9/w256.webp",
+    "https://assets.pgo.webstore.nianticlabs.com/pgo/image_variants/v1/sku_assets/badge_event_0255-31c1e2c017e8/w64.webp",
+    "https://assets.pgo.webstore.nianticlabs.com/pgo/image_variants/v1/sku_assets/item_event_pass_point_monthly_01-4519eced2d84/w64.webp"
+   ],
+   "price": "A$14.99",
+   "section": "LIMITED_TIME",
+   "tag": "LIMITED-TIME ONLY",
+   "limit": "Can only be purchased 1 time.",
+   "firstSeen": "2026-12-01T02:05:34.761Z",
+   "lastSeen": "2026-12-01T02:05:34.761Z",
+   "endsAt": null
+  },
   "/purchase/item/web-event-pass-plusrank-november-26-ultra": {
    "name": "GO Pass Deluxe: November Ultra Box",
    "images": [
@@ -12,8 +27,53 @@
    "tag": "LIMITED-TIME ONLY",
    "limit": "Can only be purchased 1 time.",
    "firstSeen": "2026-11-17T21:47:40.917Z",
-   "lastSeen": "2026-11-30T11:36:44.359Z",
+   "lastSeen": "2026-12-01T02:05:34.761Z",
    "endsAt": "2026-12-01T05:36:44.359Z"
+  },
+  "/purchase/item/web-event-pass-plusrank-tropical-paradise-26": {
+   "name": "GO Pass Deluxe: Tropical Paradise + 6 Ranks",
+   "images": [
+    "https://assets.pgo.webstore.nianticlabs.com/pgo/image_variants/v1/sku_assets/bundle.general1.medium.1-5dc088785422/w256.webp",
+    "https://assets.pgo.webstore.nianticlabs.com/pgo/image_variants/v1/sku_assets/badge_event_0262-31c1e2c017e8/w64.webp",
+    "https://assets.pgo.webstore.nianticlabs.com/pgo/image_variants/v1/sku_assets/item_event_pass_point_live_ops_01-4519eced2d84/w64.webp"
+   ],
+   "price": "A$10.99",
+   "section": "LIMITED_TIME",
+   "tag": "LIMITED-TIME ONLY",
+   "limit": "Can only be purchased 1 time.",
+   "firstSeen": "2026-12-01T02:05:34.761Z",
+   "lastSeen": "2026-12-01T02:05:34.761Z",
+   "endsAt": null
+  },
+  "/purchase/item/web-event-pass-plusrank-december-26-ultra": {
+   "name": "GO Pass Deluxe: December Ultra Box",
+   "images": [
+    "https://assets.pgo.webstore.nianticlabs.com/pgo/image_variants/v1/sku_assets/genericbox_d3-9d537440a8a0/w256.webp",
+    "https://assets.pgo.webstore.nianticlabs.com/pgo/image_variants/v1/sku_assets/badge_event_0255-31c1e2c017e8/w64.webp",
+    "https://assets.pgo.webstore.nianticlabs.com/pgo/image_variants/v1/sku_assets/item_event_pass_point_monthly_01-4519eced2d84/w64.webp"
+   ],
+   "price": "A$22.99",
+   "section": "LIMITED_TIME",
+   "tag": "LIMITED-TIME ONLY",
+   "limit": "Can only be purchased 1 time.",
+   "firstSeen": "2026-12-01T02:05:34.761Z",
+   "lastSeen": "2026-12-01T02:05:34.761Z",
+   "endsAt": null
+  },
+  "/purchase/item/web-event-pass-base-december-26": {
+   "name": "GO Pass Deluxe: December",
+   "images": [
+    "https://assets.pgo.webstore.nianticlabs.com/pgo/image_variants/v1/sku_assets/genericbox_d1-a7a801673287/w256.webp",
+    "https://assets.pgo.webstore.nianticlabs.com/pgo/image_variants/v1/sku_assets/badge_event_0255-31c1e2c017e8/w64.webp",
+    "https://assets.pgo.webstore.nianticlabs.com/pgo/image_variants/v1/sku_assets/item_ultra_ball-cbbb04b4daf8/w64.webp"
+   ],
+   "price": "A$12.99",
+   "section": "LIMITED_TIME",
+   "tag": "LIMITED-TIME ONLY",
+   "limit": "Can only be purchased 1 time.",
+   "firstSeen": "2026-12-01T02:05:34.761Z",
+   "lastSeen": "2026-12-01T02:05:34.761Z",
+   "endsAt": null
   },
   "/purchase/item/web-event-pass-plusrank-november-26": {
    "name": "GO Pass Deluxe: November + 10 Ranks",
@@ -27,7 +87,22 @@
    "tag": "LIMITED-TIME ONLY",
    "limit": "Can only be purchased 1 time.",
    "firstSeen": "2026-11-17T21:47:40.917Z",
-   "lastSeen": "2026-11-30T11:36:44.359Z",
+   "lastSeen": "2026-12-01T02:05:34.761Z",
+   "endsAt": null
+  },
+  "/purchase/item/web-event-pass-plusrank-tropical-paradise-26-ultra": {
+   "name": "GO Pass Deluxe: Tropical Paradise Ultra Box",
+   "images": [
+    "https://assets.pgo.webstore.nianticlabs.com/pgo/image_variants/v1/sku_assets/bundle.general1.large.1-39af50aec453/w256.webp",
+    "https://assets.pgo.webstore.nianticlabs.com/pgo/image_variants/v1/sku_assets/badge_event_0262-31c1e2c017e8/w64.webp",
+    "https://assets.pgo.webstore.nianticlabs.com/pgo/image_variants/v1/sku_assets/item_event_pass_point_live_ops_01-4519eced2d84/w64.webp"
+   ],
+   "price": "A$13.99",
+   "section": "LIMITED_TIME",
+   "tag": "LIMITED-TIME ONLY",
+   "limit": "Can only be purchased 1 time.",
+   "firstSeen": "2026-12-01T02:05:34.761Z",
+   "lastSeen": "2026-12-01T02:05:34.761Z",
    "endsAt": null
   },
   "/purchase/item/web-event-pass-base-twilight-finale-26": {
@@ -42,7 +117,7 @@
    "tag": "LIMITED-TIME ONLY",
    "limit": "Can only be purchased 1 time.",
    "firstSeen": "2026-11-20T21:05:36.513Z",
-   "lastSeen": "2026-11-30T11:36:44.359Z",
+   "lastSeen": "2026-12-01T02:05:34.761Z",
    "endsAt": "2026-12-01T05:36:44.359Z"
   },
   "/purchase/item/web-event-pass-base-november-26": {
@@ -57,7 +132,7 @@
    "tag": "LIMITED-TIME ONLY",
    "limit": "Can only be purchased 1 time.",
    "firstSeen": "2026-11-17T21:47:40.917Z",
-   "lastSeen": "2026-11-30T11:36:44.359Z",
+   "lastSeen": "2026-12-01T02:05:34.761Z",
    "endsAt": "2026-12-01T05:36:44.359Z"
   },
   "/purchase/item/web-event-pass-plusrank-twilight-finale-26-ultra": {
@@ -72,8 +147,23 @@
    "tag": "LIMITED-TIME ONLY",
    "limit": "Can only be purchased 1 time.",
    "firstSeen": "2026-11-20T21:05:36.513Z",
-   "lastSeen": "2026-11-30T11:36:44.359Z",
+   "lastSeen": "2026-12-01T02:05:34.761Z",
    "endsAt": "2026-12-01T05:36:44.359Z"
+  },
+  "/purchase/item/web-event-pass-base-tropical-paradise-26": {
+   "name": "GO Pass Deluxe: Tropical Paradise",
+   "images": [
+    "https://assets.pgo.webstore.nianticlabs.com/pgo/image_variants/v1/sku_assets/bundle.general1.small.1-7b84574d59ea/w256.webp",
+    "https://assets.pgo.webstore.nianticlabs.com/pgo/image_variants/v1/sku_assets/badge_event_0262-31c1e2c017e8/w64.webp",
+    "https://assets.pgo.webstore.nianticlabs.com/pgo/image_variants/v1/sku_assets/item_ultra_ball-cbbb04b4daf8/w64.webp"
+   ],
+   "price": "A$7.99",
+   "section": "LIMITED_TIME",
+   "tag": "LIMITED-TIME ONLY",
+   "limit": "Can only be purchased 1 time.",
+   "firstSeen": "2026-12-01T02:05:34.761Z",
+   "lastSeen": "2026-12-01T02:05:34.761Z",
+   "endsAt": null
   },
   "/purchase/item/web-event-pass-plusrank-twilight-finale-26": {
    "name": "GO Pass Deluxe: Twilight Wishes + 6 Ranks",
@@ -87,7 +177,7 @@
    "tag": "LIMITED-TIME ONLY",
    "limit": "Can only be purchased 1 time.",
    "firstSeen": "2026-11-20T21:05:36.513Z",
-   "lastSeen": "2026-11-30T11:36:44.359Z",
+   "lastSeen": "2026-12-01T02:05:34.761Z",
    "endsAt": "2026-12-01T05:36:44.359Z"
   },
   "/purchase/item/web-luckyegg-bundle-8": {
@@ -101,7 +191,7 @@
    "tag": "",
    "limit": "",
    "firstSeen": "2026-11-17T21:47:40.917Z",
-   "lastSeen": "2026-11-30T11:36:44.359Z",
+   "lastSeen": "2026-12-01T02:05:34.761Z",
    "endsAt": null
   },
   "/purchase/item/web-starpiece-bundle": {
@@ -115,7 +205,7 @@
    "tag": "",
    "limit": "",
    "firstSeen": "2026-11-17T21:47:40.917Z",
-   "lastSeen": "2026-11-30T11:36:44.359Z",
+   "lastSeen": "2026-12-01T02:05:34.761Z",
    "endsAt": null
   },
   "/purchase/item/web-remote-raidpass-bundle": {
@@ -129,7 +219,7 @@
    "tag": "POPULAR",
    "limit": "",
    "firstSeen": "2026-11-17T21:47:40.917Z",
-   "lastSeen": "2026-11-30T11:36:44.359Z",
+   "lastSeen": "2026-12-01T02:05:34.761Z",
    "endsAt": null
   },
   "/purchase/item/web-pokemon-storage-bundle": {
@@ -143,7 +233,7 @@
    "tag": "POPULAR",
    "limit": "",
    "firstSeen": "2026-11-17T21:47:40.917Z",
-   "lastSeen": "2026-11-30T11:36:44.359Z",
+   "lastSeen": "2026-12-01T02:05:34.761Z",
    "endsAt": null
   },
   "/purchase/item/web-item-storage-bundle": {
@@ -157,7 +247,7 @@
    "tag": "POPULAR",
    "limit": "",
    "firstSeen": "2026-11-17T21:47:40.917Z",
-   "lastSeen": "2026-11-30T11:36:44.359Z",
+   "lastSeen": "2026-12-01T02:05:34.761Z",
    "endsAt": null
   },
   "/purchase/item/web-basic-incubator-3pack": {
@@ -171,7 +261,7 @@
    "tag": "",
    "limit": "",
    "firstSeen": "2026-11-17T21:47:40.917Z",
-   "lastSeen": "2026-11-30T11:36:44.359Z",
+   "lastSeen": "2026-12-01T02:05:34.761Z",
    "endsAt": null
   },
   "/purchase/item/web-nc-600-rrp-3": {
@@ -186,7 +276,7 @@
    "tag": "",
    "limit": "",
    "firstSeen": "2026-11-17T21:47:40.917Z",
-   "lastSeen": "2026-11-30T11:36:44.359Z",
+   "lastSeen": "2026-12-01T02:05:34.761Z",
    "endsAt": null
   },
   "/purchase/item/web-super-incubator-2pack": {
@@ -200,7 +290,7 @@
    "tag": "",
    "limit": "",
    "firstSeen": "2026-11-17T21:47:40.917Z",
-   "lastSeen": "2026-11-30T11:36:44.359Z",
+   "lastSeen": "2026-12-01T02:05:34.761Z",
    "endsAt": null
   },
   "/purchase/item/web-max-revive-6": {
@@ -214,7 +304,7 @@
    "tag": "",
    "limit": "",
    "firstSeen": "2026-11-17T21:47:40.917Z",
-   "lastSeen": "2026-11-30T11:36:44.359Z",
+   "lastSeen": "2026-12-01T02:05:34.761Z",
    "endsAt": null
   },
   "/purchase/item/web-nc-600": {
@@ -228,7 +318,7 @@
    "tag": "",
    "limit": "",
    "firstSeen": "2026-11-17T21:47:40.917Z",
-   "lastSeen": "2026-11-30T11:36:44.359Z",
+   "lastSeen": "2026-12-01T02:05:34.761Z",
    "endsAt": null
   },
   "/purchase/item/web-premium-battle-pass-3": {
@@ -242,7 +332,7 @@
    "tag": "",
    "limit": "",
    "firstSeen": "2026-11-17T21:47:40.917Z",
-   "lastSeen": "2026-11-30T11:36:44.359Z",
+   "lastSeen": "2026-12-01T02:05:34.761Z",
    "endsAt": null
   },
   "/purchase/item/web-mp-pack.6": {
@@ -256,7 +346,7 @@
    "tag": "",
    "limit": "",
    "firstSeen": "2026-11-17T21:47:40.917Z",
-   "lastSeen": "2026-11-30T11:36:44.359Z",
+   "lastSeen": "2026-12-01T02:05:34.761Z",
    "endsAt": null
   },
   "/purchase/item/web-max-mushroom-3": {
@@ -270,7 +360,7 @@
    "tag": "",
    "limit": "",
    "firstSeen": "2026-11-17T21:47:40.917Z",
-   "lastSeen": "2026-11-30T11:36:44.359Z",
+   "lastSeen": "2026-12-01T02:05:34.761Z",
    "endsAt": null
   },
   "/purchase/item/web-3mp-3rrp-bundle": {
@@ -285,7 +375,7 @@
    "tag": "",
    "limit": "",
    "firstSeen": "2026-11-17T21:47:40.917Z",
-   "lastSeen": "2026-11-30T11:36:44.359Z",
+   "lastSeen": "2026-12-01T02:05:34.761Z",
    "endsAt": null
   },
   "/purchase/item/web-1mp-1rrp-bundle": {
@@ -300,7 +390,7 @@
    "tag": "",
    "limit": "",
    "firstSeen": "2026-11-17T21:47:40.917Z",
-   "lastSeen": "2026-11-30T11:36:44.359Z",
+   "lastSeen": "2026-12-01T02:05:34.761Z",
    "endsAt": null
   },
   "/purchase/item/web-10-silver-pinap": {
@@ -314,7 +404,7 @@
    "tag": "",
    "limit": "",
    "firstSeen": "2026-11-17T21:47:40.917Z",
-   "lastSeen": "2026-11-30T11:36:44.359Z",
+   "lastSeen": "2026-12-01T02:05:34.761Z",
    "endsAt": null
   },
   "/purchase/item/web-15-gold-razz": {
@@ -328,7 +418,7 @@
    "tag": "",
    "limit": "",
    "firstSeen": "2026-11-17T21:47:40.917Z",
-   "lastSeen": "2026-11-30T11:36:44.359Z",
+   "lastSeen": "2026-12-01T02:05:34.761Z",
    "endsAt": null
   },
   "/purchase/item/web-10-max-potions": {
@@ -342,7 +432,7 @@
    "tag": "",
    "limit": "",
    "firstSeen": "2026-11-17T21:47:40.917Z",
-   "lastSeen": "2026-11-30T11:36:44.359Z",
+   "lastSeen": "2026-12-01T02:05:34.761Z",
    "endsAt": null
   },
   "/purchase/item/coin-bundle-xxsmall": {
@@ -355,7 +445,7 @@
    "tag": "",
    "limit": "",
    "firstSeen": "2026-11-17T21:47:40.917Z",
-   "lastSeen": "2026-11-30T11:36:44.359Z",
+   "lastSeen": "2026-12-01T02:05:34.761Z",
    "endsAt": null
   },
   "/purchase/item/coin-bundle-xsmall": {
@@ -368,7 +458,7 @@
    "tag": "",
    "limit": "",
    "firstSeen": "2026-11-17T21:47:40.917Z",
-   "lastSeen": "2026-11-30T11:36:44.359Z",
+   "lastSeen": "2026-12-01T02:05:34.761Z",
    "endsAt": null
   },
   "/purchase/item/coin-bundle-small_v2": {
@@ -381,7 +471,7 @@
    "tag": "",
    "limit": "",
    "firstSeen": "2026-11-17T21:47:40.917Z",
-   "lastSeen": "2026-11-30T11:36:44.359Z",
+   "lastSeen": "2026-12-01T02:05:34.761Z",
    "endsAt": null
   },
   "/purchase/item/coin-bundle-medium_v2": {
@@ -394,7 +484,7 @@
    "tag": "",
    "limit": "",
    "firstSeen": "2026-11-17T21:47:40.917Z",
-   "lastSeen": "2026-11-30T11:36:44.359Z",
+   "lastSeen": "2026-12-01T02:05:34.761Z",
    "endsAt": null
   },
   "/purchase/item/coin-bundle-large-v2": {
@@ -407,7 +497,7 @@
    "tag": "",
    "limit": "",
    "firstSeen": "2026-11-17T21:47:40.917Z",
-   "lastSeen": "2026-11-30T11:36:44.359Z",
+   "lastSeen": "2026-12-01T02:05:34.761Z",
    "endsAt": null
   },
   "/purchase/item/coin-bundle-xlarge": {
@@ -420,7 +510,7 @@
    "tag": "",
    "limit": "",
    "firstSeen": "2026-11-17T21:47:40.917Z",
-   "lastSeen": "2026-11-30T11:36:44.359Z",
+   "lastSeen": "2026-12-01T02:05:34.761Z",
    "endsAt": null
   }
  },
@@ -724,12 +814,12 @@
   }
  },
  "watchStart": "2026-10-13T06:44:45.476Z",
- "updated": "2026-11-30T11:36:44.359Z",
+ "updated": "2026-12-01T02:05:34.761Z",
  "currency": "A$",
- "lastPublishedAt": "2026-11-30T11:36:44.359Z",
- "lastCompleteAt": "2026-11-30T11:36:44.359Z",
+ "lastPublishedAt": "2026-12-01T02:05:34.761Z",
+ "lastCompleteAt": "2026-12-01T02:05:34.761Z",
  "lastObservation": {
-  "at": "2026-11-30T11:36:44.359Z",
+  "at": "2026-12-01T02:05:34.761Z",
   "status": "complete"
  }
 }

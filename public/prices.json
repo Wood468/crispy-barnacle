@@ -1190,6 +1190,78 @@
       "source": "Pokémon GO Web Store (explicit A$ snapshot)",
       "url": "https://store.pokemongo.com/purchase/item/web-coin-bundle-xlarge-thanksgiving-26",
       "observed": "2026-11-28"
+    },
+    {
+      "product": "store-auto-web-event-pass-plusrank-december-26",
+      "label": "GO Pass Deluxe: December + 10 Ranks",
+      "group": "Tickets",
+      "currency": "AUD",
+      "amount": 14.99,
+      "region": "AU",
+      "verified": true,
+      "source": "Pokémon GO Web Store (explicit A$ snapshot)",
+      "url": "https://store.pokemongo.com/purchase/item/web-event-pass-plusrank-december-26",
+      "observed": "2026-12-01"
+    },
+    {
+      "product": "store-auto-web-event-pass-plusrank-tropical-paradise-26",
+      "label": "GO Pass Deluxe: Tropical Paradise + 6 Ranks",
+      "group": "Tickets",
+      "currency": "AUD",
+      "amount": 10.99,
+      "region": "AU",
+      "verified": true,
+      "source": "Pokémon GO Web Store (explicit A$ snapshot)",
+      "url": "https://store.pokemongo.com/purchase/item/web-event-pass-plusrank-tropical-paradise-26",
+      "observed": "2026-12-01"
+    },
+    {
+      "product": "store-auto-web-event-pass-plusrank-december-26-ultra",
+      "label": "GO Pass Deluxe: December Ultra Box",
+      "group": "Tickets",
+      "currency": "AUD",
+      "amount": 22.99,
+      "region": "AU",
+      "verified": true,
+      "source": "Pokémon GO Web Store (explicit A$ snapshot)",
+      "url": "https://store.pokemongo.com/purchase/item/web-event-pass-plusrank-december-26-ultra",
+      "observed": "2026-12-01"
+    },
+    {
+      "product": "store-auto-web-event-pass-base-december-26",
+      "label": "GO Pass Deluxe: December",
+      "group": "Tickets",
+      "currency": "AUD",
+      "amount": 12.99,
+      "region": "AU",
+      "verified": true,
+      "source": "Pokémon GO Web Store (explicit A$ snapshot)",
+      "url": "https://store.pokemongo.com/purchase/item/web-event-pass-base-december-26",
+      "observed": "2026-12-01"
+    },
+    {
+      "product": "store-auto-web-event-pass-plusrank-tropical-paradise-26-ultra",
+      "label": "GO Pass Deluxe: Tropical Paradise Ultra Box",
+      "group": "Tickets",
+      "currency": "AUD",
+      "amount": 13.99,
+      "region": "AU",
+      "verified": true,
+      "source": "Pokémon GO Web Store (explicit A$ snapshot)",
+      "url": "https://store.pokemongo.com/purchase/item/web-event-pass-plusrank-tropical-paradise-26-ultra",
+      "observed": "2026-12-01"
+    },
+    {
+      "product": "store-auto-web-event-pass-base-tropical-paradise-26",
+      "label": "GO Pass Deluxe: Tropical Paradise",
+      "group": "Tickets",
+      "currency": "AUD",
+      "amount": 7.99,
+      "region": "AU",
+      "verified": true,
+      "source": "Pokémon GO Web Store (explicit A$ snapshot)",
+      "url": "https://store.pokemongo.com/purchase/item/web-event-pass-base-tropical-paradise-26",
+      "observed": "2026-12-01"
     }
   ],
   "tiers_au": {
