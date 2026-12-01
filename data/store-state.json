@@ -814,12 +814,18 @@
   }
  },
  "watchStart": "2026-10-13T06:44:45.476Z",
- "updated": "2026-12-01T02:05:34.761Z",
+ "updated": "2026-12-01T18:57:58.910Z",
  "currency": "A$",
  "lastPublishedAt": "2026-12-01T02:05:34.761Z",
  "lastCompleteAt": "2026-12-01T02:05:34.761Z",
  "lastObservation": {
-  "at": "2026-12-01T02:05:34.761Z",
-  "status": "complete"
+  "at": "2026-12-01T18:57:58.910Z",
+  "status": "held",
+  "reason": "awaiting-corroboration"
+ },
+ "pendingGone": {
+  "/purchase/item/web-event-pass-plusrank-november-26": {
+   "firstAbsentAt": "2026-12-01T18:57:58.910Z"
+  }
  }
 }
