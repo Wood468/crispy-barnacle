@@ -17534,6 +17534,58 @@
      "debut": null,
      "boostedShiny": null,
      "collectionName": "Rockruff"
+    },
+    {
+     "key": "25:base:suncrown",
+     "speciesId": "25",
+     "formId": null,
+     "costumeId": "suncrown",
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Pikachu",
+     "label": "sun crown",
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Pikachu (sun crown)"
+    },
+    {
+     "key": "25:base:mooncrown",
+     "speciesId": "25",
+     "formId": null,
+     "costumeId": "mooncrown",
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Pikachu",
+     "label": "moon crown",
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Pikachu (moon crown)"
+    },
+    {
+     "key": "196:base:sunscarf",
+     "speciesId": "196",
+     "formId": null,
+     "costumeId": "sunscarf",
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Espeon",
+     "label": "sun scarf",
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Espeon (sun scarf)"
+    },
+    {
+     "key": "197:base:moonscarf",
+     "speciesId": "197",
+     "formId": null,
+     "costumeId": "moonscarf",
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Umbreon",
+     "label": "moon scarf",
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Umbreon (moon scarf)"
     }
    ],
    "encounters": [
@@ -17636,6 +17688,30 @@
     {
      "identityKey": "744:base:none",
      "method": "wild",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "196:base:sunscarf",
+     "method": "raid",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "197:base:moonscarf",
+     "method": "raid",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "25:base:mooncrown",
+     "method": "raid",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "25:base:suncrown",
+     "method": "raid",
      "activityId": "main",
      "access": "unknown"
     }

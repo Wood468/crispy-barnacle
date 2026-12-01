@@ -23,7 +23,8 @@ export function costumeLabelFromAlt(alt, species = '') {
 
 const IMG = /<img\b[^>]*>/gi;
 const attr = (tag, name) => { const m = new RegExp('\\b' + name + '\\s*=\\s*"([^"]*)"', 'i').exec(tag); return m ? m[1] : ''; };
-const ICON_URL = /^https:\/\/cdn\.leekduck\.com\/assets\/img\/pokemon_icons_crop\/(pm\d+(?:\.[A-Za-z0-9_]+)*\.icon\.png)$/;
+// Event pages use pokemon_icons_crop/; raid boss cards (event pages too, since late Nov 2026) use pokemon_icons/.
+const ICON_URL = /^https:\/\/cdn\.leekduck\.com\/assets\/img\/pokemon_icons(?:_crop)?\/(pm\d+(?:\.[A-Za-z0-9_]+)*\.icon\.png)$/;
 
 /** Every costumed Pokémon icon an event page names: { dex, prefix, code, shiny, alt, label, file, imageUrl }. */
 export function extractIconRefs(html) {
@@ -32,7 +33,27 @@ export function extractIconRefs(html) {
     const src = attr(tag, 'src'), m = ICON_URL.exec(src); if (!m) continue;
     const r = parseIconPath('Images/Pokemon/Addressable Assets/' + m[1]); if (!r || !r.code) continue;
     const alt = attr(tag, 'alt'), key = m[1] + '|' + alt; if (seen.has(key)) continue; seen.add(key);
-    out.push({ dex: r.dex, prefix: r.prefix, code: r.code, shiny: r.shiny, alt, label: costumeLabelFromAlt(alt), file: m[1], imageUrl: src });
+    out.push({ dex: r.dex, prefix: r.prefix, code: r.code, shiny: r.shiny, alt, label: costumeLabelFromAlt(alt), file: m[1], imageUrl: src, crop: src.includes('/pokemon_icons_crop/') });
+  }
+  return out;
+}
+
+const plain = html => String(html || '').replace(/<[^>]*>/g, ' ').replace(/&amp;/g, '&').replace(/\s+/g, ' ').trim();
+/** True when text names the species as whole words ("Sun Crown Pikachu" names Pikachu). */
+export function namesSpecies(text, species) {
+  const words = ' ' + String(text || '').toLowerCase().replace(/[^a-z0-9.'’:-]+/g, ' ') + ' ';
+  return !!species && words.includes(' ' + String(species).toLowerCase() + ' ');
+}
+/**
+ * Icon refs that belong to the page's own content. pokemon_icons_crop/ refs are event-page art as before. pokemon_icons/
+ * refs (raid boss cards, but also sidebars and related-event widgets) count only inside a list item whose text names
+ * that species, so a costumed icon in an unrelated widget never becomes an encounter or an artwork candidate.
+ */
+export function scopedIconRefs(html, names) {
+  const out = extractIconRefs(html).filter(r => r.crop);
+  for (const m of String(html || '').matchAll(/<li\b[^>]*>([\s\S]*?)<\/li>/gi)) {
+    const text = plain(m[1]);
+    for (const r of extractIconRefs(m[1])) if (!r.crop && namesSpecies(text, names.get(r.dex)) && !out.some(o => o.file === r.file && o.alt === r.alt)) out.push(r);
   }
   return out;
 }
@@ -59,7 +80,7 @@ const speciesKey = n => String(n || '').toUpperCase().replace(/[^A-Z0-9]+/g, '_'
 export function candidatesFromPage({ html, pageUrl, dexNames, index, gm = null, known = new Set(), now = '' }) {
   const names = new Map((dexNames || []).map(p => [Number(p[0]), String(p[1])]));
   const out = [];
-  for (const r of extractIconRefs(html)) {
+  for (const r of scopedIconRefs(html, names)) {
     const species = names.get(r.dex); if (!species || !r.label) continue;
     const key = r.dex + '|' + slug(r.label) + '|' + r.prefix + r.code;
     if (known.has(key)) continue;

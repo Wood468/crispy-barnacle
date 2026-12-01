@@ -64,3 +64,48 @@ test("a row from a page that is still listed is not brought back when another pa
   const out = preserveEndedSourceData(now, before, group("2026-11-15T18:00"), { now: NOW }).ev;
   assert.deepEqual(out.fields.featured.map(r => r.text), ["from the vanished page"]);
 });
+
+test("an ended event keeps its published costume identities when its still-listed page parses worse", () => {
+  const costume = { key: "25:base:suncrown", speciesId: "25", costumeId: "suncrown", label: "sun crown" };
+  const before = { ev: { sources: [DUCK], pokemon: [costume, { key: "15:mega:none" }], fields: {},
+    encounters: [{ identityKey: "25:base:suncrown", method: "raid" }, { identityKey: "15:mega:none", method: "raid" }] } };
+  const now = { ev: { sources: [DUCK], pokemon: [{ key: "15:mega:none" }], fields: {}, encounters: [{ identityKey: "15:mega:none", method: "raid" }] } };
+  const out = preserveEndedSourceData(structuredClone(now), before, group("2026-11-15T18:00"), { now: NOW }).ev;
+  assert.deepEqual(out.pokemon.map(p => p.key), ["15:mega:none", "25:base:suncrown"]);
+  assert.deepEqual(out.encounters.map(e => e.identityKey + "|" + e.method), ["15:mega:none|raid", "25:base:suncrown|raid"]);
+  assert.deepEqual(out.sources, [DUCK]);
+  const live = preserveEndedSourceData(structuredClone(now), before, group("2026-11-20T18:00"), { now: NOW }).ev;
+  assert.deepEqual(live.pokemon.map(p => p.key), ["15:mega:none"], "a live event follows its source");
+});
+
+test("a parse that names some costumes is trusted: over two runs a dropped costume goes", () => {
+  const sun = { key: "25:base:suncrown", speciesId: "25", costumeId: "suncrown" }, moon = { key: "25:base:mooncrown", speciesId: "25", costumeId: "mooncrown" };
+  const published = { ev: { sources: [DUCK], fields: {}, pokemon: [sun, moon],
+    encounters: [{ identityKey: sun.key, method: "raid" }, { identityKey: moon.key, method: "raid" }] } };
+  const run1 = preserveEndedSourceData({ ev: { sources: [DUCK], fields: {}, pokemon: [sun], encounters: [{ identityKey: sun.key, method: "raid" }] } },
+    published, group("2026-11-15T18:00"), { now: NOW });
+  assert.deepEqual(run1.ev.pokemon.map(p => p.key), [sun.key]);
+  const run2 = preserveEndedSourceData({ ev: { sources: [DUCK], fields: {}, pokemon: [sun], encounters: [{ identityKey: sun.key, method: "raid" }] } },
+    run1, group("2026-11-15T18:00"), { now: "2026-11-18T12:00:00.000Z" });
+  assert.deepEqual(run2.ev.pokemon.map(p => p.key), [sun.key], "the dropped costume does not come back");
+});
+
+test("carried costume encounters are not duplicated", () => {
+  const sun = { key: "25:base:suncrown", speciesId: "25", costumeId: "suncrown" };
+  const before = { ev: { sources: [DUCK], fields: {}, pokemon: [sun], encounters: [{ identityKey: sun.key, method: "raid" }, { identityKey: sun.key, method: "raid", activityId: "main" }] } };
+  const out = preserveEndedSourceData({ ev: { sources: [DUCK], fields: {}, pokemon: [], encounters: [] } }, before, group("2026-11-15T18:00"), { now: NOW }).ev;
+  assert.deepEqual(out.encounters, [{ identityKey: sun.key, method: "raid" }]);
+});
+
+test("an event counts as ended only once its end date is a full day before the run's UTC date", async () => {
+  const { endedBy } = await import("../scripts/importer/run.mjs");
+  assert.equal(endedBy("2026-11-30T20:00", "2026-12-01T23:59:59.000Z"), false, "UTC-10 is still on Nov 30 or just past it");
+  assert.equal(endedBy("2026-11-30T20:00", "2026-12-02T00:00:00.000Z"), true);
+  assert.equal(endedBy("2026-11-30T23:59", "2026-12-02T00:00:00.000Z"), true);
+  assert.equal(endedBy("", "2026-12-02T00:00:00.000Z"), false);
+  const sun = { key: "25:base:suncrown", speciesId: "25", costumeId: "suncrown" };
+  const before = { ev: { sources: [DUCK], fields: {}, pokemon: [sun], encounters: [{ identityKey: sun.key, method: "raid" }] } };
+  const fresh = () => ({ ev: { sources: [DUCK], fields: {}, pokemon: [], encounters: [] } });
+  assert.deepEqual(preserveEndedSourceData(fresh(), before, group("2026-11-30T20:00"), { now: "2026-12-01T06:22:00.000Z" }).ev.pokemon, []);
+  assert.equal(preserveEndedSourceData(fresh(), before, group("2026-11-30T20:00"), { now: "2026-12-02T00:00:00.000Z" }).ev.pokemon.length, 1);
+});
