@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // Checks that the background jobs behind the app are still running, writes public/health.json for the app's
-// "Sources and freshness" panel, and tells you on Telegram when a job has gone quiet or is failing (once per episode).
+// "Sources and freshness" panel, and tells you on Telegram when a job has gone quiet or is failing (once when it starts, then at most once a day until it recovers).
 // Needs GITHUB_TOKEN and GITHUB_REPOSITORY (set by the workflow). Telegram is optional: TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID.
 import { readFile, writeFile } from "node:fs/promises";
 import { routed } from "../src/tgroute.js";
@@ -31,15 +31,30 @@ export function judge(job, runs, now = Date.now()) {
   if (!Number.isFinite(ok)) state = "never";
   else if (now - ok > limit) state = "stale";
   if (runs && runs.lastConclusion === "failure" && state === "fresh" && now - ok > job.everyH * 1.5 * HOUR) state = "failing";
-  return { id: job.id, name: job.name, everyH: job.everyH, lastSuccess: Number.isFinite(ok) ? new Date(ok).toISOString() : null, state };
+  const row = { id: job.id, name: job.name, everyH: job.everyH, lastSuccess: Number.isFinite(ok) ? new Date(ok).toISOString() : null, state };
+  // A job that keeps running but keeps failing also ends up "stale"; remember why, so the alert says "failing", not "gone quiet".
+  if (runs && runs.lastConclusion === "failure" && state !== "fresh") row.lastRunFailed = true;
+  return row;
 }
-// Which jobs to warn about now: bad, and not already warned about. Also which ones recovered.
-export function alerts(rows, prev) {
-  const was = new Set((prev && prev.alerted) || []);
-  const bad = rows.filter(r => r.state === "stale" || r.state === "failing");
-  return { warn: bad.filter(r => !was.has(r.id)), recovered: rows.filter(r => r.state === "fresh" && was.has(r.id)), alerted: bad.map(r => r.id) };
+// Which jobs to warn about now: newly bad (warn), still bad and last told at least remindH ago (remind), and recovered.
+// prev.alertAt keeps when each bad job was last sent; an alerted job with no time on record is reminded straight away.
+// Silent AI checks (AI_WATCH) have their own daily repeat in aiSilent, so they are left out here.
+// A job with no good run on record whose latest run failed counts as failing too. A job whose row could not be read this run
+// keeps its alerted state, so its "running again" message still comes later.
+const isBad = r => r.state === "stale" || r.state === "failing" || (r.state === "never" && r.lastRunFailed);
+export function alerts(rows, prev, now = Date.now(), remindH = 24) {
+  const was = new Set((prev && prev.alerted) || []), at = (prev && prev.alertAt) || {}, seen = new Set(rows.map(r => r.id));
+  const bad = rows.filter(r => isBad(r) && !AI_WATCH.includes(r.id));
+  const remind = bad.filter(r => was.has(r.id) && !(now - Date.parse(at[r.id]) < remindH * HOUR));
+  return { warn: bad.filter(r => !was.has(r.id)), remind, recovered: rows.filter(r => r.state === "fresh" && was.has(r.id)),
+    alerted: rows.filter(isBad).map(r => r.id).concat([...was].filter(id => !seen.has(id))) };
 }
-export const warnText = r => "⚠️ " + r.name + " has " + (r.state === "failing" ? "been failing" : "gone quiet") + (r.lastSuccess ? ". Last good run: " + r.lastSuccess.slice(0, 16).replace("T", " ") + " UTC." : ". It has no good run on record.");
+// What to save as alerted: unsent warnings are dropped (retried next run), recoveries Telegram refused are kept (retried next run).
+export const saveAlerted = (alerted, unsent, unrecovered) => alerted.filter(id => !unsent.has(id)).concat([...unrecovered]);
+const failingNow = r => r.state === "failing" || r.lastRunFailed;
+const lastGood = r => r.lastSuccess ? ". Last good run: " + r.lastSuccess.slice(0, 16).replace("T", " ") + " UTC." : ". It has no good run on record.";
+export const warnText = r => "⚠️ " + r.name + " has " + (failingNow(r) ? "been failing" : "gone quiet") + lastGood(r);
+export const remindText = r => "⚠️ Still " + (failingNow(r) ? "failing" : "quiet") + ": " + r.name + lastGood(r) + " I repeat this at most once a day.";
 
 async function gh(path) {
   const r = await fetch("https://api.github.com/repos/" + process.env.GITHUB_REPOSITORY + path, { headers: { authorization: "Bearer " + process.env.GITHUB_TOKEN, accept: "application/vnd.github+json", "user-agent": "go-field-notes-health" } });
@@ -129,7 +144,12 @@ export function newUnmatched(candidates, seen, now = Date.now(), waitH = 6) {
 }
 async function tg(text) {
   const t = process.env.TELEGRAM_BOT_TOKEN, c = process.env.TELEGRAM_CHAT_ID; if (!t || !c) { console.log("No Telegram: " + text); return; }
-  await routed(process.env, "system")("https://api.telegram.org/bot" + t + "/sendMessage", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ chat_id: c, text, disable_web_page_preview: true }) });
+  // Report whether Telegram took it, so a failed send is retried next run instead of being counted as told.
+  try {
+    const r = await routed(process.env, "system")("https://api.telegram.org/bot" + t + "/sendMessage", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ chat_id: c, text, disable_web_page_preview: true }) });
+    if (!r.ok) console.log("Telegram refused a message: HTTP " + r.status);
+    return r.ok;
+  } catch (e) { console.log("Telegram unavailable: " + (e && e.name || "error")); return false; }
 }
 async function main() {
   const rows = [];
@@ -152,14 +172,16 @@ async function main() {
   }
 
   const prev = await readJson("data/health-state.json", { alerted: [] });
-  const a = alerts(rows, prev);
-  for (const r of a.warn.filter(r => !AI_WATCH.includes(r.id))) await tg(warnText(r) + "\n\nhttps://pogo.michaelpuff.com");
-  for (const r of a.recovered) await tg("✅ " + r.name + " is running again.");
+  const a = alerts(rows, prev), alertAt = {}, unsent = new Set(), unrecovered = new Set();
+  for (const id of a.alerted) if (prev.alertAt && prev.alertAt[id]) alertAt[id] = prev.alertAt[id];
+  for (const r of a.warn) { if (await tg(warnText(r) + "\n\nhttps://pogo.michaelpuff.com")) alertAt[r.id] = new Date().toISOString(); else unsent.add(r.id); }
+  for (const r of a.remind) if (await tg(remindText(r) + "\n\nhttps://pogo.michaelpuff.com")) alertAt[r.id] = new Date().toISOString();
+  for (const r of a.recovered) if (!(await tg("✅ " + r.name + " is running again."))) unrecovered.add(r.id);
   const reg = await readJson("data/g47ix-infographics-review.json", {}), un = newUnmatched(reg.candidates, prev.unmatched);
   if (un.fresh.length) await tg("📌 " + un.fresh.length + " infographic" + (un.fresh.length > 1 ? "s match" : " matches") + " no event in the app: " + un.fresh.slice(0, 5).map(c => (c.title || c.id).slice(0, 60)).join("; ") + ".\nThe event may be missing from the app data.\n\nhttps://pogo.michaelpuff.com");
   const ai = aiSilent(rows, prev.aiAlertAt);
   if (ai.text) { if (process.env.DRY_RUN === "true") console.log("DRY_RUN would send:\n" + ai.text); else await tg(ai.text); }
-  await writeFile("data/health-state.json", JSON.stringify({ alerted: a.alerted, unmatched: un.all, aiAlertAt: ai.sent }, null, 1) + "\n");
+  await writeFile("data/health-state.json", JSON.stringify({ alerted: saveAlerted(a.alerted, unsent, unrecovered), alertAt, unmatched: un.all, aiAlertAt: ai.sent }, null, 1) + "\n");
   const old = await readJson("public/health.json", {});
   const same = JSON.stringify((old.jobs || []).map(j => [j.id, j.state])) === JSON.stringify(rows.map(j => [j.id, j.state]));
   const ageH = old.updated ? (Date.now() - Date.parse(old.updated)) / HOUR : 99;

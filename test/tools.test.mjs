@@ -99,3 +99,56 @@ test("job health: fresh, stale, failing, and one warning per episode", () => {
   assert.deepEqual(alerts([{ id: "a", name: "A", state: "fresh" }], { alerted: ["a"] }).recovered.map(r => r.id), ["a"]);
   assert.match(warnText(rows[0]), /gone quiet/);
 });
+
+import { remindText } from "../scripts/health.mjs";
+import { readFileSync } from "node:fs";
+test("job health: a job that keeps failing is reported as failing, reminded daily, and announced when it recovers", () => {
+  const now = Date.parse("2026-11-30T12:00:00Z"), H = 36e5, job = { id: "event-importer.yml", name: "Event importer", everyH: 1 };
+  // 19 Nov regression: hourly runs all failed the verify gate, so the job went "stale" but the alert said "gone quiet".
+  const row = judge(job, { lastSuccess: "2026-11-19T19:12:09Z", lastConclusion: "failure" }, now);
+  assert.equal(row.state, "stale");
+  assert.equal(row.lastRunFailed, true);
+  assert.match(warnText(row), /Event importer has been failing\. Last good run: 2026-11-19 19:12 UTC/);
+  assert.match(remindText(row), /Still failing: Event importer/);
+  assert.equal(judge(job, { lastSuccess: "2026-11-19T19:12:09Z", lastConclusion: "success" }, now).lastRunFailed, undefined);
+  // Once when it starts, then at most once every 24 hours while it stays bad.
+  const first = alerts([row], { alerted: [] }, now);
+  assert.deepEqual([first.warn.length, first.remind.length], [1, 0]);
+  const at = t => ({ alerted: [row.id], alertAt: { [row.id]: new Date(t).toISOString() } });
+  assert.equal(alerts([row], at(now - 23 * H), now).remind.length, 0);
+  assert.equal(alerts([row], at(now - 24 * H), now).remind.length, 1);
+  assert.equal(alerts([row], at(now - 24 * H), now).warn.length, 0);
+  // Alerted before this change (no time on record): reminded at once, so a long outage is not left silent.
+  assert.equal(alerts([row], { alerted: [row.id] }, now).remind.length, 1);
+  assert.deepEqual(alerts([{ ...row, state: "fresh" }], at(now - H), now).recovered.map(r => r.id), [row.id]);
+  // Silent AI checks keep their own daily repeat (aiSilent), so they are not warned or reminded twice.
+  const ai = { id: "ai-heartbeat-shiny", name: "AI shiny", state: "stale", lastSuccess: null };
+  assert.deepEqual([alerts([ai], { alerted: [] }, now).warn.length, alerts([ai], { alerted: [ai.id] }, now).remind.length], [0, 0]);
+  assert.deepEqual(alerts([ai], { alerted: [] }, now).alerted, [ai.id]);
+});
+test("job health also runs straight after each importer run", () => {
+  const wf = readFileSync(new URL("../.github/workflows/health.yml", import.meta.url), "utf8");
+  assert.match(wf, /workflow_run:\s*\n\s*workflows: \["Event details importer"\]\s*\n\s*types: \[completed\]/);
+  assert.match(readFileSync(new URL("../.github/workflows/event-importer.yml", import.meta.url), "utf8"), /^name: Event details importer$/m);
+});
+import { saveAlerted } from "../scripts/health.mjs";
+test("job health: unread jobs keep their alert state, never-good failing jobs alert, refused recoveries retry", () => {
+  const now = Date.parse("2026-11-30T12:00:00Z"), prev = { alerted: ["a"], alertAt: { a: "2026-11-30T10:00:00Z" } };
+  // ENG-2: a GitHub error left no row for "a" this run; it stays alerted, so a later fresh row still says "running again".
+  const gap = alerts([], prev, now);
+  assert.deepEqual(gap.alerted, ["a"]);
+  assert.deepEqual(alerts([{ id: "a", name: "A", state: "fresh" }], { alerted: gap.alerted }, now).recovered.map(r => r.id), ["a"]);
+  // ENG-3: no good run on record and the latest run failed.
+  const never = judge({ id: "n.yml", name: "New job", everyH: 1 }, { lastSuccess: null, lastConclusion: "failure" }, now);
+  assert.equal(never.state, "never");
+  assert.deepEqual(alerts([never], { alerted: [] }, now).warn.map(r => r.id), ["n.yml"]);
+  assert.match(warnText(never), /New job has been failing\. It has no good run on record\./);
+  assert.deepEqual(alerts([judge({ id: "n.yml", name: "New job", everyH: 1 }, { lastSuccess: null, lastConclusion: null }, now)], { alerted: [] }, now).warn, []);
+  // ENG-4: a "running again" message Telegram refused keeps the id, so it is sent next run; unsent warnings are dropped.
+  assert.deepEqual(saveAlerted(["b", "c"], new Set(["c"]), new Set(["a"])), ["b", "a"]);
+  assert.deepEqual(alerts([{ id: "a", name: "A", state: "fresh" }], { alerted: saveAlerted([], new Set(), new Set(["a"])) }, now).recovered.map(r => r.id), ["a"]);
+});
+test("job health retries its state push up to 3 times", () => {
+  const wf = readFileSync(new URL("../.github/workflows/health.yml", import.meta.url), "utf8");
+  assert.match(wf, /for try in 1 2 3; do\s*\n\s*git pull -q --rebase origin main\s*\n\s*node scripts\/validate-public-data\.mjs\s*\n\s*if git push origin HEAD:main; then break; fi/);
+});

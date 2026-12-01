@@ -4,6 +4,11 @@ on:
   schedule:
     # Check hourly on an off-peak minute so missed importer schedules recover sooner.
     - cron: "23 * * * *"
+  # GitHub often skips the hourly cron, so also check straight after each importer run:
+  # a failing importer is reported within the hour, and "running again" as soon as it recovers.
+  workflow_run:
+    workflows: ["Event details importer"]
+    types: [completed]
   workflow_dispatch:
 
 permissions:
@@ -45,7 +50,12 @@ jobs:
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
             git commit -m "Job health: update [skip ci]"
-            git pull -q --rebase origin main
-            node scripts/validate-public-data.mjs
-            git push origin HEAD:main
+            # The alert state only lasts if this push lands, so retry when main moved meanwhile.
+            for try in 1 2 3; do
+              git pull -q --rebase origin main
+              node scripts/validate-public-data.mjs
+              if git push origin HEAD:main; then break; fi
+              if [ "$try" = 3 ]; then exit 1; fi
+              sleep $((try * 5))
+            done
           fi
