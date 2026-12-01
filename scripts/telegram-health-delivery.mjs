@@ -44,9 +44,9 @@ export async function sendCritical(env, text, fetchImpl = globalThis.fetch) {
 }
 
 // Preserve existing System routing, including its configured quiet hours.
-export async function sendSystem(env, text, fetchImpl = globalThis.fetch) {
+export async function sendSystem(env, text, fetchImpl = globalThis.fetch, { silent = false } = {}) {
   const chat = String(env.TELEGRAM_CHAT_ID || "").trim();
   if (!chat) return false;
-  return (await post(env, { chat_id: chat, text, disable_web_page_preview: true },
+  return (await post(env, { chat_id: chat, text, disable_web_page_preview: true, ...(silent ? { disable_notification: true } : {}) },
     routed(env, "system", fetchImpl))).ok;
 }
