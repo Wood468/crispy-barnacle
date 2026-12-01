@@ -14535,7 +14535,7 @@
     },
     "imageReviewed": true,
     "contentHash": "9c1e84fa3e57a9dc254240da56abb3e0fe3ea75b86697d72cfd7a5408efad52a",
-    "revision": 252,
+    "revision": 254,
     "amended": true,
     "native": false,
     "collection": "events"
@@ -47695,7 +47695,7 @@
     },
     "imageReviewed": true,
     "contentHash": "5ef2469d0bea8fc2039b70990141252fa3192ca3c7909b2b4a02b856cb222a87",
-    "revision": 267,
+    "revision": 269,
     "amended": true,
     "native": false,
     "collection": "source-details"
@@ -84287,7 +84287,7 @@
        "status": "single"
       },
       {
-       "text": "Catch 20 Grass‑ or Water‑type Pokémon POSSIBLE REWARDS Breloom Max CP 1126 Min CP 1071 Slowbro Max CP 1090 Min CP 1037",
+       "text": "Catch 20 Grass‑ or Water‑type Pokémon POSSIBLE REWARDS Breloom Max CP 1126 Min CP 1071 Ludicolo Max CP 995 Min CP 944 Slowbro Max CP 1090 Min CP 1037",
        "sources": [
         "leekduck"
        ],
@@ -84466,6 +84466,16 @@
        "status": "single"
       },
       {
+       "text": "Catch 10 Water-type Pokémon 100 PTS",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/tropical-paradise-2026/"
+       ],
+       "status": "single"
+      },
+      {
        "text": "Win a raid 100 PTS",
        "sources": [
         "leekduck"
@@ -84477,16 +84487,6 @@
       },
       {
        "text": "Hatch an Egg 40 PTS",
-       "sources": [
-        "leekduck"
-       ],
-       "urls": [
-        "https://leekduck.com/events/tropical-paradise-2026/"
-       ],
-       "status": "single"
-      },
-      {
-       "text": "Catch a Pokémon 5 PTS",
        "sources": [
         "leekduck"
        ],
@@ -84850,8 +84850,8 @@
      "end": "2026-12-07T20:00"
     },
     "imageReviewed": true,
-    "contentHash": "c46e0bc9d693096645231524ea365f39ac79b7d97e256f2e57b5ca7fd32ae552",
-    "revision": 2,
+    "contentHash": "398e091e6b308cc65cd2ff2ac3642deb3e8d39a2c54421377a5d70a2d90ad94a",
+    "revision": 3,
     "amended": false,
     "native": false,
     "collection": "events"
@@ -84956,6 +84956,13 @@
        "name": "Breloom",
        "cpMin": 1071,
        "cpMax": 1126
+      },
+      {
+       "type": "encounter",
+       "quantity": 1,
+       "name": "Ludicolo",
+       "cpMin": 944,
+       "cpMax": 995
       },
       {
        "type": "encounter",
@@ -85094,7 +85101,7 @@
      "status": "single"
     },
     {
-     "text": "Catch 20 Grass‑ or Water‑type Pokémon POSSIBLE REWARDS Breloom Max CP 1126 Min CP 1071 Slowbro Max CP 1090 Min CP 1037",
+     "text": "Catch 20 Grass‑ or Water‑type Pokémon POSSIBLE REWARDS Breloom Max CP 1126 Min CP 1071 Ludicolo Max CP 995 Min CP 944 Slowbro Max CP 1090 Min CP 1037",
      "sources": [
       "leekduck"
      ],
@@ -85746,6 +85753,16 @@
      "status": "single"
     },
     {
+     "text": "Catch 10 Water-type Pokémon 100 PTS",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/tropical-paradise-2026/"
+     ],
+     "status": "single"
+    },
+    {
      "text": "Win a raid 100 PTS",
      "sources": [
       "leekduck"
@@ -85757,16 +85774,6 @@
     },
     {
      "text": "Hatch an Egg 40 PTS",
-     "sources": [
-      "leekduck"
-     ],
-     "urls": [
-      "https://leekduck.com/events/tropical-paradise-2026/"
-     ],
-     "status": "single"
-    },
-    {
-     "text": "Catch a Pokémon 5 PTS",
      "sources": [
       "leekduck"
      ],
@@ -105848,7 +105855,7 @@
      "end": "2027-04-11"
     },
     "contentHash": "84950064738e11a798ef98f9fd6ab913640b138fb1594e38612f64db09c4dd24",
-    "revision": 238,
+    "revision": 240,
     "amended": true,
     "native": false,
     "collection": "world-events"
@@ -107475,7 +107482,7 @@
        "status": "single"
       },
       {
-       "text": "Catch 20 Grass‑ or Water‑type Pokémon POSSIBLE REWARDS Breloom Max CP 1126 Min CP 1071 Slowbro Max CP 1090 Min CP 1037",
+       "text": "Catch 20 Grass‑ or Water‑type Pokémon POSSIBLE REWARDS Breloom Max CP 1126 Min CP 1071 Ludicolo Max CP 995 Min CP 944 Slowbro Max CP 1090 Min CP 1037",
        "sources": [
         "leekduck"
        ],
@@ -107654,6 +107661,16 @@
        "status": "single"
       },
       {
+       "text": "Catch 10 Water-type Pokémon 100 PTS",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/tropical-paradise-2026/"
+       ],
+       "status": "single"
+      },
+      {
        "text": "Win a raid 100 PTS",
        "sources": [
         "leekduck"
@@ -107665,16 +107682,6 @@
       },
       {
        "text": "Hatch an Egg 40 PTS",
-       "sources": [
-        "leekduck"
-       ],
-       "urls": [
-        "https://leekduck.com/events/tropical-paradise-2026/"
-       ],
-       "status": "single"
-      },
-      {
-       "text": "Catch a Pokémon 5 PTS",
        "sources": [
         "leekduck"
        ],
@@ -108036,8 +108043,8 @@
      "end": "2026-12-07"
     },
     "imageReviewed": true,
-    "contentHash": "cdacf054e2ca5ba23604fb634787bf7549e256a8b51ad063c490193f807be17e",
-    "revision": 3,
+    "contentHash": "345958e508db098e4d7f1c696bbfdb381ef250d9f3e653868cd19006e01bc3e6",
+    "revision": 4,
     "amended": false,
     "native": false,
     "collection": "world-events"
@@ -108140,6 +108147,13 @@
        "name": "Breloom",
        "cpMin": 1071,
        "cpMax": 1126
+      },
+      {
+       "type": "encounter",
+       "quantity": 1,
+       "name": "Ludicolo",
+       "cpMin": 944,
+       "cpMax": 995
       },
       {
        "type": "encounter",
@@ -108278,7 +108292,7 @@
      "status": "single"
     },
     {
-     "text": "Catch 20 Grass‑ or Water‑type Pokémon POSSIBLE REWARDS Breloom Max CP 1126 Min CP 1071 Slowbro Max CP 1090 Min CP 1037",
+     "text": "Catch 20 Grass‑ or Water‑type Pokémon POSSIBLE REWARDS Breloom Max CP 1126 Min CP 1071 Ludicolo Max CP 995 Min CP 944 Slowbro Max CP 1090 Min CP 1037",
      "sources": [
       "leekduck"
      ],
@@ -108930,6 +108944,16 @@
      "status": "single"
     },
     {
+     "text": "Catch 10 Water-type Pokémon 100 PTS",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/tropical-paradise-2026/"
+     ],
+     "status": "single"
+    },
+    {
      "text": "Win a raid 100 PTS",
      "sources": [
       "leekduck"
@@ -108941,16 +108965,6 @@
     },
     {
      "text": "Hatch an Egg 40 PTS",
-     "sources": [
-      "leekduck"
-     ],
-     "urls": [
-      "https://leekduck.com/events/tropical-paradise-2026/"
-     ],
-     "status": "single"
-    },
-    {
-     "text": "Catch a Pokémon 5 PTS",
      "sources": [
       "leekduck"
      ],
