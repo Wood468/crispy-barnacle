@@ -20,7 +20,9 @@
     ]).then(function (a) {
       var items = (a[0] && a[0].items) || [], dec = (a[1] && a[1].decisions) || [];
       if (Array.isArray(a[0].items)) {
-        IMAGE_HASHES = new Map(items.filter(function (item) { return item && safe(item.image) && /^[a-f\d]{64}$/.test(item.imageHash); })
+        IMAGE_HASHES = new Map(items.filter(function (item) {
+          return item && safe(item.image) && typeof item.imageHash === 'string' && /^[a-f0-9]{64}$/.test(item.imageHash);
+        })
           .map(function (item) { return [item.image, item.imageHash]; }));
       }
       PENDING = [];

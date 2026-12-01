@@ -56,6 +56,8 @@ test("approved queue rows carry verified image bytes without stale event or seas
   assert.equal(row.linked, true);
   assert.deepEqual(row.guesses, []);
   assert.equal(row.seasonGuess, undefined);
+  approved.stagedHash = "not a digest";
+  assert.equal(buildQueue({ candidates: [approved] }).items[0].imageHash, undefined);
 });
 
 test("season suggestions use catalogue IDs, learn a new announcement and roll over", () => {

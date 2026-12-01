@@ -509,7 +509,7 @@ export function buildQueue(reg, events) {
     linked: c.reviewStatus === "published",
     id: c.id, title: String(c.title || "").slice(0, 160), image: c.stagedPath, post: publicSourceUrl(c.url), creator: c.creator || "", source: c.source || "unknown", publishedAt: c.publishedAt || "",
     note: c.reviewNote || "", history: !!c.history, signals: c.signals || [], text: String(c.ocrText || "").slice(0, 700),
-    ...(c.stagedHash ? { imageHash: c.stagedHash } : {}),
+    ...(typeof c.stagedHash === "string" && /^[a-f0-9]{64}$/.test(c.stagedHash) ? { imageHash: c.stagedHash } : {}),
     ...(c.seasonGuess && c.reviewStatus !== "published" ? { seasonGuess: c.seasonGuess } : {}),
     ...(c.replacementFor ? { replacementFor: c.replacementFor } : {}),
     guesses: c.reviewStatus === "published" ? [] : withAi(c, (c.eventMatch && c.eventMatch.alternatives) || (c.eventMatch ? [{ eventId: c.eventMatch.eventId, eventTitle: c.eventMatch.eventTitle, score: c.eventMatch.score }] : []), events)
@@ -551,9 +551,11 @@ async function main() {
   });
   if (healed.restored.length) console.log("Fetched again " + healed.restored.length + " staged picture(s) missing from R2: " + healed.restored.join(", "));
   for (const f of healed.failed) console.log("::warning title=G47IX::could not fetch a missing staged picture again: " + f);
+  const restored = new Set(healed.restored);
   const recent = Date.now() - 30 * 864e5;
   for (const c of reg.candidates || []) {
     if (!c.stagedPath || c.decision === "rejected") continue;
+    if (restored.has(c.id)) { delete c.stagedHash; delete c.contentHash; }
     const activeApproval = events.some(event => approvedFor(c, event, info));
     if (!activeApproval && Date.parse(c.publishedAt || c.discoveredAt || "") < recent) continue;
     if (!c.stagedHash && /^\/infographics\/g47ix\/[a-z0-9.-]+$/i.test(c.stagedPath)) {
