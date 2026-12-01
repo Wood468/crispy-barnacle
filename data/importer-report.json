@@ -1,5 +1,5 @@
 {
- "runAt": "2026-12-01T07:21:27.645Z",
+ "runAt": "2026-12-01T09:35:25.881Z",
  "artworkCoverage": {
   "selected": 36,
   "missing": 99,
@@ -30,13 +30,6 @@
     "sources": [
      "https://pokemongo.com/news/clone-special-raid-day-2026/",
      "https://leekduck.com/events/clone-special-raid-day-2026/"
-    ]
-   },
-   {
-    "id": "leekduck:max-mondays-2026-11-30",
-    "name": "Dynamax Cryogonal during Max Monday",
-    "sources": [
-     "https://leekduck.com/events/max-mondays-2026-11-30/"
     ]
    },
    {
@@ -303,6 +296,13 @@
     "name": "Choose Your Path: Daydream Destinations (January 26, 2027)",
     "sources": [
      "https://leekduck.com/events/choose-your-path-daydream-destinations-2027-01-26/"
+    ]
+   },
+   {
+    "id": "leekduck:max-mondays-2026-11-30",
+    "name": "Dynamax Cryogonal during Max Monday",
+    "sources": [
+     "https://leekduck.com/events/max-mondays-2026-11-30/"
     ]
    },
    {
@@ -870,6 +870,11 @@
   },
   {
    "source": "leekduck",
+   "title": "Dynamax Cryogonal during Max Monday",
+   "url": "https://leekduck.com/events/max-mondays-2026-11-30/"
+  },
+  {
+   "source": "leekduck",
    "title": "New Year's 2027",
    "url": "https://leekduck.com/events/new-years-2027/"
   }
@@ -1356,8 +1361,8 @@
   "canonicalLinks": {
    "publication": "staging-only",
    "eligiblePages": 54,
-   "linkedPages": 53,
-   "unlinkedPages": 1,
+   "linkedPages": 51,
+   "unlinkedPages": 3,
    "ambiguousPages": 0,
    "duplicatePages": 0,
    "rejectedPages": 0,
@@ -1365,6 +1370,14 @@
     {
      "sourceUrl": "https://leekduck.com/events/clone-special-raid-day-2026",
      "expectedAlias": "leekduck:clone-special-raid-day-2026"
+    },
+    {
+     "sourceUrl": "https://leekduck.com/events/max-mondays-2026-11-30",
+     "expectedAlias": "leekduck:max-mondays-2026-11-30"
+    },
+    {
+     "sourceUrl": "https://leekduck.com/events/twilight-wishes-2026",
+     "expectedAlias": "leekduck:twilight-wishes-2026"
     }
    ],
    "ambiguousExamples": [],
@@ -1505,15 +1518,6 @@
      "researchPrograms": 0
     },
     {
-     "eventId": "leekduck:max-mondays-2026-11-30",
-     "sourceUrls": [
-      "https://leekduck.com/events/max-mondays-2026-11-30/"
-     ],
-     "benefits": 0,
-     "featuredMoves": 0,
-     "researchPrograms": 0
-    },
-    {
      "eventId": "leekduck:max-mondays-2026-12-07",
      "sourceUrls": [
       "https://leekduck.com/events/max-mondays-2026-12-07/"
@@ -1548,13 +1552,22 @@
      "benefits": 0,
      "featuredMoves": 0,
      "researchPrograms": 0
+    },
+    {
+     "eventId": "leekduck:mega-falinks-in-mega-raids-december-2026",
+     "sourceUrls": [
+      "https://leekduck.com/events/mega-falinks-in-mega-raids-december-2026/"
+     ],
+     "benefits": 0,
+     "featuredMoves": 0,
+     "researchPrograms": 0
     }
    ],
    "normalizedCounts": {
-    "events": 53,
+    "events": 51,
     "benefits": 50,
     "featuredMoves": 0,
-    "researchPrograms": 25,
+    "researchPrograms": 24,
     "disputed": 0,
     "unconfirmed": 0,
     "warnings": 0
