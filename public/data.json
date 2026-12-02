@@ -857,6 +857,7 @@
     {
       "id": "deccd",
       "detailIds": [
+        "deccd",
         "leekduck:december-communityday2026"
       ],
       "t": "December Community Day",
@@ -868,26 +869,102 @@
         "Background"
       ],
       "p": [
-        "Two days, 2 pm to 5 pm local time each day (featured Pokémon can also appear 9 am to 9 pm). Sat Dec 12: Vulpix, Alolan Vulpix, Grookey, Scorbunny, Lechonk and Tinkatink, maybe Piplup. Sun Dec 13: Zorua, Pawniard, Sobble, Nickit and Frigibax, maybe Gible and Deino.",
-        "Evolve from Sat 9 am to Sun 9 pm for the 2026 Community Day moves (e.g. Kingambit Kowtow Cleave, Baxcalibur Glaive Rush, Zoroark Sucker Punch). Bisharp evolves into Kingambit after beating one Dark- or Steel-type Raid Boss as your buddy.",
-        "2 pm to 5 pm: 2x catch XP, Stardust and Candy, 2x Candy XL chance (level 31+), half Egg hatch distance, 3-hour Incense. Sat 9 am to Sun 9 pm: 1-hour Lures, up to two Special Trades a day, trades cost 50% less Stardust. Special Research US$4.99 (tickets not on sale yet)."
+        "Two days, 2 pm to 5 pm local time each day. Outside those hours, any of the featured Pokémon from either day may appear from 9 am to 9 pm local time on Saturday or Sunday. All featured Pokémon can be Shiny.",
+        "Sat Dec 12: Vulpix, Alolan Vulpix, Grookey, Scorbunny, Lechonk and Tinkatink. You might even encounter Piplup.",
+        "Sun Dec 13: Zorua, Pawniard, Sobble, Nickit and Frigibax. You might even encounter Gible and Deino.",
+        "Featured attacks when evolving from Sat Dec 12, 9 am to Sun Dec 13, 9 pm local time, including: Evolve Alolan Vulpix to get an Alolan Ninetales that knows the Charged Attack Chilling Water. Evolve Drizzile to get an Inteleon that knows the Charged Attack Hydro Cannon. Evolve Bisharp to get a Kingambit that knows the Charged Attack Kowtow Cleave. Evolve Arctibax to get a Baxcalibur that knows the Charged Attack Glaive Rush. Bisharp evolves into Kingambit after defeating one Dark- or Steel-type Raid Boss with Bisharp as your buddy.",
+        "2 pm to 5 pm: 2x catch XP, Stardust and Candy, 2x chance of Candy XL (level 31+), half Egg hatch distance, 3-hour Incense. Sat 9 am to Sun 9 pm: 1-hour Lures, up to two Special Trades a day, trades cost 50% less Stardust.",
+        "Special Research (US$4.99; tickets not on sale yet): encounters with 2026 Community Day Pokémon with Special Backgrounds, one Elite Charged TM, one Elite Fast TM and one Rocket Radar. Free Field Research leads to 2026 Community Day Pokémon. Check in to a Community Ambassador event for Timed Research with more 2026 Community Day encounters (Special Backgrounds) and premium items."
       ],
       "art": [
         "Vulpix",
         "Alolan Vulpix",
+        "Grookey",
+        "Scorbunny",
+        "Lechonk",
+        "Tinkatink",
+        "Piplup",
         "Zorua",
         "Pawniard",
+        "Sobble",
+        "Nickit",
         "Frigibax",
-        "Tinkatink"
+        "Gible",
+        "Deino"
       ],
       "bonuses": [
         "2x Catch XP",
         "2x Catch Stardust",
         "2x Catch Candy",
+        "2x Candy XL chance (level 31+)",
         "Half egg hatch distance",
         "3-hour Incense",
         "1-hour Lures (Sat 9 am to Sun 9 pm)",
+        "Up to 2 Special Trades a day (Sat 9 am to Sun 9 pm)",
         "Trades cost 50% less Stardust"
+      ],
+      "activities": [
+        {
+          "id": "deccd-sat-20261212",
+          "kind": "community-day",
+          "presentation": "schedule",
+          "title": "Saturday featured Pokémon",
+          "schedule": {
+            "start": "2026-12-12T14:00",
+            "end": "2026-12-12T17:00",
+            "timeBasis": "player-local"
+          },
+          "encounterMethod": "wild",
+          "pokemonRefs": [
+            "37:base:none",
+            "37:alola:none",
+            "810:base:none",
+            "813:base:none",
+            "915:base:none",
+            "957:base:none"
+          ],
+          "sourceUrl": "https://pokemongo.com/news/community-day-december-2026"
+        },
+        {
+          "id": "deccd-sun-20261213",
+          "kind": "community-day",
+          "presentation": "schedule",
+          "title": "Sunday featured Pokémon",
+          "schedule": {
+            "start": "2026-12-13T14:00",
+            "end": "2026-12-13T17:00",
+            "timeBasis": "player-local"
+          },
+          "encounterMethod": "wild",
+          "pokemonRefs": [
+            "570:base:none",
+            "624:base:none",
+            "816:base:none",
+            "827:base:none",
+            "996:base:none"
+          ],
+          "sourceUrl": "https://pokemongo.com/news/community-day-december-2026"
+        }
+      ],
+      "encounters": [
+        {
+          "identityKey": "393:base:none",
+          "method": "wild",
+          "activityId": "deccd-sat-20261212",
+          "access": "If you're lucky"
+        },
+        {
+          "identityKey": "443:base:none",
+          "method": "wild",
+          "activityId": "deccd-sun-20261213",
+          "access": "If you're lucky"
+        },
+        {
+          "identityKey": "633:base:none",
+          "method": "wild",
+          "activityId": "deccd-sun-20261213",
+          "access": "If you're lucky"
+        }
       ],
       "sourceUrl": "https://pokemongo.com/news/community-day-december-2026",
       "source": "Official Pokémon GO announcement"
