@@ -67,3 +67,11 @@ test('a retained banner must be revalidated for a later event year', () => {
   const retained = selectArtwork(later, [{ image: previous.image, source: { id: 'leekduck', name: previous.imageProvenance.source, url: previous.imageProvenance.sourceUrl } }]);
   assert.equal(retained.image, null);
 });
+
+test('never selects an image from a rejected (community photography) page, even as the page\'s own announcement', () => {
+  const url = 'https://pokemongo.com/news/community-meetups-go-wild-area-2026-details-asia-pacific/';
+  const meetup = { t: 'Get ready for Pokémon GO Wild Area 2026: Global Community meetups in the Asia-Pacific region!', link: url };
+  const selected = selectArtwork(meetup, [{ image: 'https://lh3.googleusercontent.com/meetup-photo', source: { id: 'official', name: 'Pokémon GO (official)', url } }]);
+  assert.equal(selected.image, null);
+  assert.equal(selected.imageProvenance, null);
+});
