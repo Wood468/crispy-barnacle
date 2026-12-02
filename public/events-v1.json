@@ -14535,7 +14535,7 @@
     },
     "imageReviewed": true,
     "contentHash": "9c1e84fa3e57a9dc254240da56abb3e0fe3ea75b86697d72cfd7a5408efad52a",
-    "revision": 258,
+    "revision": 260,
     "amended": true,
     "native": false,
     "collection": "events"
@@ -47691,7 +47691,7 @@
     },
     "imageReviewed": true,
     "contentHash": "5ef2469d0bea8fc2039b70990141252fa3192ca3c7909b2b4a02b856cb222a87",
-    "revision": 273,
+    "revision": 275,
     "amended": true,
     "native": false,
     "collection": "source-details"
@@ -60250,9 +60250,9 @@
      "end": ""
     },
     "imageReviewed": true,
-    "contentHash": "f94fba689222fb8066f0545f1a1f2daac857d842baf6ae6e2d29e4c794b6a8da",
+    "contentHash": "22591e63a9c9c7359ef88ebf26d285dbde7dee54c2a54e4afdff16947895d9b1",
     "revision": 4,
-    "amended": true,
+    "amended": false,
     "native": false,
     "collection": "source-details"
    },
@@ -106753,7 +106753,7 @@
      "end": "2027-04-11"
     },
     "contentHash": "84950064738e11a798ef98f9fd6ab913640b138fb1594e38612f64db09c4dd24",
-    "revision": 244,
+    "revision": 246,
     "amended": true,
     "native": false,
     "collection": "world-events"
