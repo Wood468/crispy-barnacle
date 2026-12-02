@@ -1,5 +1,14 @@
 import artwork from '../../public/event-art.js';
 import { posterFromHtml } from './encounters.mjs';
+import { readFileSync } from 'node:fs';
+
+// Reviewed rejections (data/artwork-policy.json): pages whose image is community photography, never event artwork.
+// Applied here so the importer never publishes them, matching build-catalogue's rule.
+let defaultPolicy = {};
+try { defaultPolicy = JSON.parse(readFileSync(new URL('../../data/artwork-policy.json', import.meta.url), 'utf8')); } catch (error) { if (error.code !== 'ENOENT') throw error; }
+export function rejectedArtworkPage(url, policy = defaultPolicy) {
+  return ((policy && policy.rejectPages) || []).some(rule => { try { return new RegExp(rule.pattern, 'i').test(String(url || '')); } catch { return false; } });
+}
 
 const normalize = url => String(url || '').replace(/\/?$/, '/');
 function officialPageMatches(event, sourceUrl) {
@@ -18,11 +27,12 @@ function officialPageMatches(event, sourceUrl) {
 
 // An image belongs to its source article, not to every event mentioned by it.
 // Opaque official CDN filenames need the event's own linked article as evidence.
-export function selectArtwork(event, results, { retrievedAt = null } = {}) {
+export function selectArtwork(event, results, { retrievedAt = null, policy = defaultPolicy } = {}) {
   const subject = { name: event.t || event.name, start: event.start, end: event.end, region: event.region || event.place || '' };
   const candidates = results.flatMap(result => {
     const { image, source } = result;
     if (!image || !source) return [];
+    if (rejectedArtworkPage(source.url, policy)) return [];
     if (/^https:\/\/cdn\.leekduck\.com\//i.test(image) && source.id !== 'leekduck') return [];
     const opaque = /^https:\/\/(?:lh3\.googleusercontent\.com|cdn\.pokemongolive\.com|storage\.googleapis\.com\/pokemongolive)\//i.test(image);
     if (opaque && (source.id !== 'official' || !officialPageMatches(event, source.url))) return [];
