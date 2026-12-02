@@ -4,7 +4,7 @@
   'use strict';
   var $ = function (id) { return document.getElementById(id); };
   var esc = window.GOLIB.esc;
-  var items = [], decided = {}, decs = {}, msg = '', shown = 10, loadToken = 0, loadedForOwner = false, undos = [], decsOk = false, chains = {}, capped = false, pendingDiscard = {}, recheck = {}, queueFailed = false;
+  var items = [], decided = {}, decs = {}, msg = '', msgFor = '', msgScroll = false, shown = 10, loadToken = 0, loadedForOwner = false, undos = [], decsOk = false, chains = {}, capped = false, pendingDiscard = {}, recheck = {}, queueFailed = false;
   /* GET /api/ig-decisions returns only the newest rows: src/worker.js igDecisions() runs "ORDER BY at DESC LIMIT 500" and has no per-picture query.
      A list this long may be cut off, so a picture missing from it is UNKNOWN (it may hold an older decision), never "nothing stored". */
   var DECISIONS_CAP = 500;
@@ -22,7 +22,7 @@
   function pin() { try { return localStorage.getItem('gofn-pin') || ''; } catch (e) { return ''; } }
   function isOwner() { return document.documentElement.getAttribute('data-role') === 'owner'; }
   function hideOwnerUi() {
-    loadToken++; loadedForOwner = false; items = []; decided = {}; decs = {}; msg = ''; decsOk = false; capped = false; queueFailed = false; pendingDiscard = {}; recheck = {}; clearUndo();
+    loadToken++; loadedForOwner = false; items = []; decided = {}; decs = {}; msg = ''; msgFor = ''; decsOk = false; capped = false; queueFailed = false; pendingDiscard = {}; recheck = {}; clearUndo();
     var a = $('hireview'); if (a) a.hidden = true;
     var c = $('igcount'); if (c) c.hidden = true;
     var b = $('igbanner'); if (b) b.remove();
@@ -189,7 +189,8 @@
     return '<div class="igr-o"><label>Season<select data-ig-season-choice aria-label="Choose a season"><option value="">Choose a season…</option>'
       + choices.map(function (item) {
         return '<option value="' + esc(item.id) + '"' + (suggested === item.id ? ' selected' : '') + '>' + esc(item.name) + '</option>';
-      }).join('') + '</select></label><button type="button" class="pill" data-ig-season-save>Attach to Season</button></div>';
+      }).join('') + '</select></label><button type="button" class="pill" data-ig-season-save>Attach to Season</button>'
+      + (it.creator ? '' : '<small>No creator credit on this picture, so it cannot be attached to a season yet.</small>') + '</div>';
   }
   function bossName(id) {
     var match = pokemonCatalogue.filter(function (p) { return String(p[0]).padStart(3,'0') === String(id); })[0];
@@ -277,6 +278,16 @@
       + '<p class="note" style="margin:0 0 8px">Discord and Telegram pictures appear here until you link them. Check the image text and date before approving; Event, Pokémon and Season attachments require your approval.</p>'
       + capNote + (msg ? '<p class="igr-msg" role="status">' + esc(msg) + '</p>' : '') + open.slice(0, shown).map(function (it) { return card(it, eligibleBosses, eligibleEvents); }).join('') + (open.length > shown ? '<button type="button" class="pill all" data-ig-more="1">Show 10 more (' + (open.length - shown) + ' left)</button>' : '') + queueRetry + '</div></details>'
       + (linked.length ? '<details class="dd"' + (keepLinked ? ' open' : '') + ' id="iglinked"><summary>Linked infographics <span class="cnt">' + linked.length + '</span></summary><div class="body"><p class="note" style="margin:0 0 8px">Tap ✕ to unlink from one event, add more events, or discard. Changes reach the event within a few hours.</p>' + linked.map(function (it) { return linkedCard(it, eligibleBosses, eligibleEvents); }).join('') + '</div></details>' : '');
+    showMsgByCard(host);
+  }
+  /* The list-top message is off-screen on a phone, so a card button that only set it looked like it did nothing.
+     Show it on the card that was tapped, or scroll to it when that card has moved (for example into the closed Linked list). */
+  function showMsgByCard(host) {
+    var top = host.querySelector('.igr-msg[role="status"]:not(.igr-cap)');
+    if (!top || !msgFor) return;
+    var card = Array.prototype.filter.call(host.querySelectorAll('.igr'), function (c) { return c.getAttribute('data-id') === msgFor && !c.closest('details:not([open])'); })[0];
+    if (card) card.querySelector('.igr-b').insertBefore(top, card.querySelector('.igr-b').children[1] || null);
+    if (msgScroll) { msgScroll = false; top.scrollIntoView({ block: 'nearest' }); }
   }
   function send(it, status, eventId, title, note, specifiedTargets) {
     if (!isOwner()) { hideOwnerUi(); return; }
@@ -329,6 +340,8 @@
   document.addEventListener('click', function (e) { if (e.target.closest && (e.target.closest('#igbanner') || e.target.closest('#hireview'))) gotoReview(); });
   window.addEventListener('hashchange', function () { if (location.hash === '#review') gotoReview(); });
   document.addEventListener('click', function (e) {
+    var tapped = e.target.closest && e.target.closest('.igr button');
+    if (tapped) { msgFor = tapped.closest('.igr').getAttribute('data-id'); msgScroll = true; } else if (e.target.closest && e.target.closest('button')) msgFor = '';
     if (e.target.closest && e.target.closest('[data-ig-undo]')) return undoDiscard();
     if (e.target.closest && e.target.closest('[data-ig-retry]')) return retryLoad();
     if (e.target.closest && e.target.closest('[data-ig-more]')) { shown += 10; return render(); }
@@ -382,7 +395,7 @@
         targets = targets.filter(function (t) { return t.seasonId !== seasonRemove.getAttribute('data-ig-season-unlink'); });
       }
       return targets.length || saved.eventId
-        ? send(it, 'approved', saved.eventId || '', saved.eventTitle || '', undefined, targets)
+        ? send(it, 'approved', saved.eventId || '', saved.eventTitle || '', seasonSave ? 'Attached to the season. It shows on the season after the next scheduled update.' : undefined, targets)
         : send(it, 'unlinked');
     }
     var un = e.target.closest('[data-ig-unlink]');

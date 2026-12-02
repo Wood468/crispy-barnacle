@@ -30,6 +30,10 @@ def check(browser, width):
     queue = {"items": [{"id": "research", "title": incoming["alt"], "image": incoming["url"],
                         "creator": "Creator", "source": "discord", "publishedAt": "2026-12-10",
                         "seasonGuess": {"seasonId": FIRST["id"], "title": FIRST["name"]}},
+                       # Live Discord and Telegram pictures arrive without a creator credit.
+                       {"id": "uncredited", "title": "Uncredited season eggs", "image": "/infographics/g47ix/uncredited.webp",
+                        "creator": "", "source": "telegram", "publishedAt": "2026-12-09",
+                        "seasonGuess": {"seasonId": FIRST["id"], "title": FIRST["name"]}},
                        *[{"id": id, "linked": True, "image": old[index]["url"], "imageHash": "a" * 64}
                          for id, index in [("bonuses", 0), ("bonuses-repost", 2)]]]}
     info = {"events": {}, "seasons": {
@@ -82,9 +86,22 @@ def check(browser, width):
     page.locator("#hmenu").click()
     pick = page.locator('#igreview article[data-id="research"]')
     pick.wait_for()
+    # Regression: tapping Attach to Season on an uncredited picture must say why, on screen, next to the button.
+    uncredited = page.locator('#igreview article[data-id="uncredited"]')
+    uncredited.locator("[data-ig-season-save]").scroll_into_view_if_needed()
+    uncredited.locator("[data-ig-season-save]").tap()
+    refusal = uncredited.locator(".igr-msg")
+    refusal.wait_for()
+    assert "creator" in refusal.inner_text().lower()
+    assert refusal.evaluate("el => { const r = el.getBoundingClientRect(); return r.bottom > 0 && r.top < innerHeight; }")
+    assert page.locator("#igreview .igr-msg[role=status]").count() == 1
+    assert "uncredited" not in decisions
     assert pick.locator("[data-ig-season-choice]").input_value() == FIRST["id"]
     pick.locator("[data-ig-season-save]").click()
     page.locator('[data-ig-season-unlink="season:25"]').wait_for(state="attached")
+    done = page.locator("#igreview .igr-msg[role=status]")
+    assert "Attached to the season" in done.inner_text()
+    assert done.evaluate("el => { const r = el.getBoundingClientRect(); return r.bottom > 0 && r.top < innerHeight; }")
     assert decisions["research"]["targets"] == [SEASON]
     page.reload(wait_until="domcontentloaded")
     page.wait_for_function("window.GOINFOGRAPHIC && window.GOSEASON")
