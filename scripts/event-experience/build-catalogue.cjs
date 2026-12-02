@@ -140,14 +140,18 @@ function buildCatalogue(input){
     page with a current record are dropped; other retained records are untouched. */
  const redirects=new Map(Object.entries(input.redirects||{}).map(([from,to])=>[key(from),key(to)]));
  /* The owner is the current event that names the old ID as its detail; failing that, one that cites its page
-    (a curated or season record before a world-list or source-details copy). */
- const rank=e=>({'world-events':1,'source-details':2}[e.internalValidation?.collection]||0);
- const current=[...out.values()].sort((a,b)=>rank(a)-rank(b));
- const cited=new Map();for(const e of current)for(const s of e.sources||[]){const u=s&&s.url&&key(s.url);if(u&&!cited.has(u))cited.set(u,e.eventId);}
+    (a curated or season record before a source-details copy). A world-list entry is never the owner: it is itself a copy. */
+ const rank=e=>({'source-details':1}[e.internalValidation?.collection]||0);
+ const current=[...out.values()].filter(e=>e.internalValidation?.collection!=='world-events').sort((a,b)=>rank(a)-rank(b));
+ const cited=new Map();for(const e of current)for(const s of e.sources||[]){const u=s&&s.url&&key(s.url);if(!u)continue;if(!cited.has(u))cited.set(u,[]);cited.get(u).push(e);}
+ /* A shared page alone is not identity (the Into the Wild record also cites the Gigantamax Machamp Timed Research page,
+    6-15 Nov, and the GO Pass 9-15 Nov): both must run over the same days. Undated records never fold this way. */
+ const span=e=>{const s=e.schedule||{},l=e.internalValidation?.legacyDates||{},a=String(s.start||l.start||'').slice(0,10),b=String(s.end||l.end||s.start||l.start||'').slice(0,10);return /^\d{4}-\d{2}-\d{2}$/.test(a)&&/^\d{4}-\d{2}-\d{2}$/.test(b)?[a,b]:null;};
+ const overlaps=(a,b)=>{const x=span(a),y=span(b);return !!x&&!!y&&x[0]===y[0]&&x[1]===y[1];};
  const supersededBy=e=>{const iv=e.internalValidation||{};if(iv.collection!=='source-details'||!/^(?:leekduck|official|hub):/.test(e.eventId))return null;
   const refs=iv.detailRefs&&iv.detailRefs.length?iv.detailRefs:[e.eventId];if(refs.some(id=>details[id]))return null;
   const named=current.find(x=>(x.internalValidation?.detailRefs||[]).includes(e.eventId));if(named)return named.eventId;
-  for(const s of e.sources||[]){const u=s&&s.url&&key(s.url);const owner=u&&(cited.get(u)||cited.get(redirects.get(u)));if(owner)return owner;}return null;};
+  for(const s of e.sources||[]){const u=s&&s.url&&key(s.url);const owner=u&&[...(cited.get(u)||[]),...(cited.get(redirects.get(u))||[])].find(x=>overlaps(x,e));if(owner)return owner.eventId;}return null;};
  previous.forEach(e=>{if(out.has(e.eventId)||consumed.has(e.eventId))return;const owner=supersededBy(e);
   /* Folded into the event that holds its page: the old ID stays as an alias, so saved links still resolve. */
   if(owner){const keep=out.get(owner);out.set(owner,C.normalize({...keep,aliases:[...new Set([...(keep.aliases||[]),e.eventId,...(e.aliases||[])])]}));return;}

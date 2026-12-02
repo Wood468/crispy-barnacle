@@ -21364,13 +21364,17 @@
      "end": ""
     },
     "imageReviewed": true,
-    "contentHash": "bcd90b8a25282b0431e10fb5f0a1a551aa1ed9ae832048a647bbbb913f788a4c",
+    "contentHash": "8ae815bae72bb43d9c344aeeecc1af62072e491b431ddae6e8ce2fcfe2a189b8",
     "revision": 1,
     "amended": false,
     "native": false,
     "collection": "source-details"
    },
-   "schedule": null,
+   "schedule": {
+    "start": "2026-11-06T00:00",
+    "end": "2026-11-08T23:59",
+    "timeBasis": "player-local"
+   },
    "activities": [],
    "bonuses": [],
    "research": [],
@@ -22274,7 +22278,6 @@
    "schemaVersion": 1,
    "eventId": "into",
    "aliases": [
-    "leekduck:go-wild-area-gigantamax-machamp-power-up-timed-research",
     "leekduck:into-the-wild-2026",
     "w-into-the-wild"
    ],
@@ -26589,13 +26592,17 @@
      "start": "",
      "end": ""
     },
-    "contentHash": "f95f470cb5e73be5001ac6a879584cdc40182dc94abca7189d6ae03633d042cd",
+    "contentHash": "d5c58373026839a6cc4513705fabfd3a845adb85c1f6712a6cf73b15d073e8df",
     "revision": 2,
     "amended": false,
     "native": false,
     "collection": "source-details"
    },
-   "schedule": null,
+   "schedule": {
+    "start": "2026-10-31T14:00",
+    "end": "2026-10-31T17:00",
+    "timeBasis": "player-local"
+   },
    "activities": [],
    "bonuses": [],
    "research": [],
@@ -26691,13 +26698,17 @@
      "end": ""
     },
     "imageReviewed": true,
-    "contentHash": "451c722b2f20703696a5cd3f17c34f3e23f9820a729a3e98b1aa320560f36cd3",
+    "contentHash": "dd741167a7dbd140d1cb3e24120504e93fd4dd437e7114a52cb910dd5083ba7b",
     "revision": 2,
     "amended": false,
     "native": false,
     "collection": "source-details"
    },
-   "schedule": null,
+   "schedule": {
+    "start": "2027-01-12T00:00",
+    "end": "2027-01-12T23:59",
+    "timeBasis": "player-local"
+   },
    "activities": [],
    "bonuses": [],
    "research": [
@@ -26776,13 +26787,17 @@
      "end": ""
     },
     "imageReviewed": true,
-    "contentHash": "e1b0e05598d8caa0ff10e8bf9cb8c61140b6b99963340d513824807623bb9bd9",
+    "contentHash": "5691a7ece49d4a8b5b0bd0602ea854b82cb5d271079d5f8fbb5ee9ad4b94f2cf",
     "revision": 2,
     "amended": false,
     "native": false,
     "collection": "source-details"
    },
-   "schedule": null,
+   "schedule": {
+    "start": "2027-01-26T00:00",
+    "end": "2027-01-26T23:59",
+    "timeBasis": "player-local"
+   },
    "activities": [],
    "bonuses": [],
    "research": [
@@ -26895,13 +26910,17 @@
      "end": ""
     },
     "imageReviewed": true,
-    "contentHash": "e6032e0d4ec1758dcafbc4f1cfa689169ee1b0eba9cb6d02264f268e0fbe229d",
+    "contentHash": "04f25c72f06e3c36c5c4fc671ebae9bbe8429e71180d5d8283f738a7a2557f8a",
     "revision": 4,
     "amended": false,
     "native": false,
     "collection": "source-details"
    },
-   "schedule": null,
+   "schedule": {
+    "start": "2026-11-16T00:00",
+    "end": "2026-11-24T23:59",
+    "timeBasis": "player-local"
+   },
    "activities": [],
    "bonuses": [],
    "research": [],
@@ -27122,13 +27141,17 @@
      "end": ""
     },
     "imageReviewed": true,
-    "contentHash": "315bd32d521c994c1a01663c93125c692a9ffc7e442778cae2401a1fa5891b17",
+    "contentHash": "b93e0e413fd34ac91567bdad32d6d89125d3b5036a7d64b19e31424da3e2f6a7",
     "revision": 5,
     "amended": false,
     "native": false,
     "collection": "source-details"
    },
-   "schedule": null,
+   "schedule": {
+    "start": "2026-11-25T00:00",
+    "end": "2026-12-01T23:59",
+    "timeBasis": "player-local"
+   },
    "activities": [],
    "bonuses": [],
    "research": [],
@@ -27332,13 +27355,17 @@
      "start": "",
      "end": ""
     },
-    "contentHash": "f9f5cacea4410e5a2f2ce2d245d3e039a2ddcd01dace5695f894c6221bf8dac3",
+    "contentHash": "6e580c83e7531e9816a04687d54ed11243604f55a488fe744d0a024fc0c4785a",
     "revision": 2,
     "amended": false,
     "native": false,
     "collection": "source-details"
    },
-   "schedule": null,
+   "schedule": {
+    "start": "2026-10-14T00:00",
+    "end": "2026-10-20T23:59",
+    "timeBasis": "player-local"
+   },
    "activities": [],
    "bonuses": [],
    "research": [],
@@ -27773,13 +27800,17 @@
      "start": "",
      "end": ""
     },
-    "contentHash": "03a8f38e42da845e266f40bf78ef3d83b3f3d7a6ca6cd124a7b23b73901161f1",
+    "contentHash": "e8d035a41f6cf995b16a3d29f54550987ec2f7e82ee3494e397584e09f9ae1d9",
     "revision": 2,
     "amended": false,
     "native": false,
     "collection": "source-details"
    },
-   "schedule": null,
+   "schedule": {
+    "start": "2026-10-24T14:00",
+    "end": "2026-10-24T17:00",
+    "timeBasis": "player-local"
+   },
    "activities": [],
    "bonuses": [
     {
@@ -28103,13 +28134,17 @@
      "start": "",
      "end": ""
     },
-    "contentHash": "dcc0fca1ba2cf71f83c2f15edeb5698f203c77f1633b192729142aa1194610f5",
+    "contentHash": "3cbdb95fe13ed446317bd370ab07c6b7e41702af854107b47fec723f38461a77",
     "revision": 2,
     "amended": false,
     "native": false,
     "collection": "source-details"
    },
-   "schedule": null,
+   "schedule": {
+    "start": "2026-10-13T00:00",
+    "end": "2026-10-19T23:59",
+    "timeBasis": "player-local"
+   },
    "activities": [],
    "bonuses": [
     {
@@ -28268,13 +28303,17 @@
      "end": ""
     },
     "imageReviewed": true,
-    "contentHash": "f6b25d627ffca4b8c9285357dd0c24c246144abc02d4726103f5360be5ed8a36",
+    "contentHash": "23b01530c2eb71920f7a3a219013ba98a6f075f4e36d315329b1a2db6a9282b8",
     "revision": 2,
     "amended": false,
     "native": false,
     "collection": "source-details"
    },
-   "schedule": null,
+   "schedule": {
+    "start": "2027-02-06T14:00",
+    "end": "2027-02-06T17:00",
+    "timeBasis": "player-local"
+   },
    "activities": [],
    "bonuses": [],
    "research": [],
@@ -28339,13 +28378,17 @@
      "end": ""
     },
     "imageReviewed": true,
-    "contentHash": "3b5e6dacf7c77407cd450b017c94ab30a6adc70172d3702fee9b73d4005e6d02",
+    "contentHash": "3981ea57caa1da661fd8ce19a1d42fbc6c31f2ca6677a5426ed23fc05f562c99",
     "revision": 1,
     "amended": false,
     "native": false,
     "collection": "source-details"
    },
-   "schedule": null,
+   "schedule": {
+    "start": "2026-11-10T00:00",
+    "end": "2026-11-17T23:59",
+    "timeBasis": "player-local"
+   },
    "activities": [],
    "bonuses": [],
    "research": [],
@@ -28410,13 +28453,17 @@
      "end": ""
     },
     "imageReviewed": true,
-    "contentHash": "3ffc6408943d3f7e6d61fa8b2cbd38675065870d68fbb47bdd37f972b4256c68",
+    "contentHash": "986217d79d6e6c7f3ab9125d374e553faa64f648310dc424fde85dfee600b6f8",
     "revision": 1,
     "amended": false,
     "native": false,
     "collection": "source-details"
    },
-   "schedule": null,
+   "schedule": {
+    "start": "2026-11-03T00:00",
+    "end": "2026-11-10T23:59",
+    "timeBasis": "player-local"
+   },
    "activities": [],
    "bonuses": [],
    "research": [],
@@ -28481,13 +28528,17 @@
      "end": ""
     },
     "imageReviewed": true,
-    "contentHash": "0ab8b9ea59c9cfc51560bfca4124ebe1a34be270c677d0d94755465ac9293654",
+    "contentHash": "382ac93f97176c834cf08de6a27a0f00f420696e16329c11a10b94c952c3effc",
     "revision": 1,
     "amended": false,
     "native": false,
     "collection": "source-details"
    },
-   "schedule": null,
+   "schedule": {
+    "start": "2026-11-24T00:00",
+    "end": "2026-12-01T23:59",
+    "timeBasis": "player-local"
+   },
    "activities": [],
    "bonuses": [],
    "research": [],
@@ -28552,13 +28603,17 @@
      "end": ""
     },
     "imageReviewed": true,
-    "contentHash": "bbcf8a6f2c912c410880e74748ef1ab104ba417d3de3a2589bbc0d03c67bafe3",
+    "contentHash": "a905e6b903bd45daf92f20ec71361191f68adeb4ac263d708466c76af6a72c46",
     "revision": 1,
     "amended": false,
     "native": false,
     "collection": "source-details"
    },
-   "schedule": null,
+   "schedule": {
+    "start": "2026-11-18T00:00",
+    "end": "2026-11-25T23:59",
+    "timeBasis": "player-local"
+   },
    "activities": [],
    "bonuses": [],
    "research": [],
@@ -28682,13 +28737,17 @@
      "end": ""
     },
     "imageReviewed": true,
-    "contentHash": "bc9cd6db78bd332253025fa3fbb87859db7b9995faabf69258a3c02848b5bf66",
+    "contentHash": "7d67ea1e410d2aa552b4a70d8de682016896017c753efeecc2a65eff9f41ffc0",
     "revision": 4,
     "amended": false,
     "native": false,
     "collection": "source-details"
    },
-   "schedule": null,
+   "schedule": {
+    "start": "2026-11-04T00:00",
+    "end": "2026-11-08T23:59",
+    "timeBasis": "player-local"
+   },
    "activities": [],
    "bonuses": [],
    "research": [],
@@ -28787,13 +28846,17 @@
      "start": "",
      "end": ""
     },
-    "contentHash": "674ba8f2021a7d74cc80350caf027e41ac88003de484b8a3f41f26b408e06cc2",
+    "contentHash": "cd57d54f46c32450d20f66984ec0fe1bd56338921a4f80c9185fada782152185",
     "revision": 2,
     "amended": false,
     "native": false,
     "collection": "source-details"
    },
-   "schedule": null,
+   "schedule": {
+    "start": "2026-10-28T00:00",
+    "end": "2026-11-03T23:59",
+    "timeBasis": "player-local"
+   },
    "activities": [],
    "bonuses": [],
    "research": [],
@@ -29124,13 +29187,17 @@
      "start": "",
      "end": ""
     },
-    "contentHash": "b7acd14198bee593a12ec8b8772f357c46be036d5ff22d0352d6b21b0103a477",
+    "contentHash": "88bc6d1bdf7590878a5b74c65c55fe214787bf9281fa8034a4374ea6dd11bdf3",
     "revision": 2,
     "amended": false,
     "native": false,
     "collection": "source-details"
    },
-   "schedule": null,
+   "schedule": {
+    "start": "2026-10-06T00:00",
+    "end": "2026-11-03T23:59",
+    "timeBasis": "player-local"
+   },
    "activities": [],
    "bonuses": [
     {
@@ -29341,6 +29408,147 @@
   },
   {
    "schemaVersion": 1,
+   "eventId": "leekduck:go-wild-area-gigantamax-machamp-power-up-timed-research",
+   "aliases": [],
+   "family": "max-battles",
+   "title": "GO Wild Area: Gigantamax Machamp Power Up! Timed Research",
+   "dateText": "",
+   "completeness": "partial",
+   "lifecycle": "reference",
+   "attendance": "",
+   "location": null,
+   "image": "https://lh3.googleusercontent.com/xQzYXbxguNWaaSXG5thVM5x44Luvbb5Pi8rPlYSPIV6kePCzoS_5NWzlM0yzNGIVs1NzhXIPLcg2HKS0iuizGsHZUvSS_ZcemC5-i4My5yA",
+   "notes": [],
+   "internalValidation": {
+    "warnings": [],
+    "lifecycleDeclared": true,
+    "conflicts": [],
+    "fields": {
+     "bonuses": [],
+     "featured": [],
+     "raids": [
+      {
+       "text": "Event-exclusive Timed Research",
+       "sources": [
+        "leekduck"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "There will be Timed Research available to Trainers starting Friday, November 6, at 10:00 a.m. to Sunday, November 15, 2026, at 11:59 p.m. local time.",
+       "sources": [
+        "leekduck"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Complete the Timed Research to encounter Gigantamax Machamp and earn Machop Candy, Machop Candy XL, and Max Particles to help power it up. Timed Research tasks will also award Stardust, Ultra Balls, and more!",
+       "sources": [
+        "leekduck"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Gigantamax Machamp from this research has a 5% (1 in 20) chance of being Shiny .",
+       "sources": [
+        "leekduck"
+       ],
+       "status": "single"
+      }
+     ],
+     "eggs": [],
+     "research": [
+      {
+       "text": "There will be Timed Research available to Trainers starting Friday, November 6, at 10:00 a.m. to Sunday, November 15, 2026, at 11:59 p.m. local time.",
+       "sources": [
+        "leekduck"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Complete the Timed Research to encounter Gigantamax Machamp and earn Machop Candy, Machop Candy XL, and Max Particles to help power it up. Timed Research tasks will also award Stardust, Ultra Balls, and more!",
+       "sources": [
+        "leekduck"
+       ],
+       "status": "single"
+      }
+     ],
+     "shiny": [
+      {
+       "text": "Gigantamax Machamp from this research has a 5% (1 in 20) chance of being Shiny .",
+       "sources": [
+        "leekduck"
+       ],
+       "status": "single"
+      }
+     ],
+     "moves": [],
+     "costumes": [],
+     "tickets": [],
+     "dates": [
+      {
+       "text": "There will be Timed Research available to Trainers starting Friday, November 6, at 10:00 a.m. to Sunday, November 15, 2026, at 11:59 p.m. local time.",
+       "sources": [
+        "leekduck"
+       ],
+       "status": "single"
+      }
+     ]
+    },
+    "info": [],
+    "detailRefs": [
+     "leekduck:go-wild-area-gigantamax-machamp-power-up-timed-research"
+    ],
+    "legacyDates": {
+     "start": "",
+     "end": ""
+    },
+    "imageReviewed": true,
+    "contentHash": "6233e459b7d0600a984239a8178482d30eabd342e8e461b21fb80ea73d59da2d",
+    "revision": 6,
+    "amended": false,
+    "native": false,
+    "collection": "source-details"
+   },
+   "schedule": {
+    "start": "2026-11-06T00:00",
+    "end": "2026-11-15T23:59",
+    "timeBasis": "player-local"
+   },
+   "activities": [],
+   "bonuses": [],
+   "research": [
+    {
+     "text": "There will be Timed Research available to Trainers starting Friday, November 6, at 10:00 a.m. to Sunday, November 15, 2026, at 11:59 p.m. local time.",
+     "sources": [
+      "leekduck"
+     ],
+     "status": "single"
+    },
+    {
+     "text": "Complete the Timed Research to encounter Gigantamax Machamp and earn Machop Candy, Machop Candy XL, and Max Particles to help power it up. Timed Research tasks will also award Stardust, Ultra Balls, and more!",
+     "sources": [
+      "leekduck"
+     ],
+     "status": "single"
+    }
+   ],
+   "passes": [],
+   "tickets": [],
+   "sources": [
+    {
+     "id": "leekduck",
+     "name": "Leek Duck",
+     "trust": "community",
+     "url": "https://leekduck.com/events/go-wild-area-gigantamax-machamp-power-up-timed-research/"
+    }
+   ],
+   "pokemon": [],
+   "encounters": [],
+   "groups": {}
+  },
+  {
+   "schemaVersion": 1,
    "eventId": "leekduck:hatch-day-december-2026",
    "aliases": [],
    "family": "other",
@@ -29400,13 +29608,17 @@
      "end": ""
     },
     "imageReviewed": true,
-    "contentHash": "5371200a3d096aa911aefaf19ef4ac5713a8ac735b10b53a03ae173b194b5fd3",
+    "contentHash": "108eedbf04bb6f53f70993628468a4e73a7f2bf8014f658c28ba12ba0820742f",
     "revision": 1,
     "amended": false,
     "native": false,
     "collection": "source-details"
    },
-   "schedule": null,
+   "schedule": {
+    "start": "2026-12-26T11:00",
+    "end": "2026-12-26T17:00",
+    "timeBasis": "player-local"
+   },
    "activities": [],
    "bonuses": [],
    "research": [],
@@ -29526,13 +29738,17 @@
      "end": ""
     },
     "imageReviewed": true,
-    "contentHash": "cdc08f056608141a7f798757b91a8591e5330e089b2564396ba9286a4ed625e0",
+    "contentHash": "ef9a46efa5dda645210fbb123181f76404acf79ab3392d98c9ec4710c6a7cf7d",
     "revision": 1,
     "amended": false,
     "native": false,
     "collection": "source-details"
    },
-   "schedule": null,
+   "schedule": {
+    "start": "2026-12-16T00:00",
+    "end": "2026-12-22T23:59",
+    "timeBasis": "player-local"
+   },
    "activities": [],
    "bonuses": [],
    "research": [],
@@ -29630,13 +29846,17 @@
      "end": ""
     },
     "imageReviewed": true,
-    "contentHash": "66455e35d74b0b5856ef80fe63287d6d6131f30840686484a59f1d1383e92cf9",
+    "contentHash": "08cf1d35ad5febed9b29dcb79879cbcce9f3f248b76ee9f2b3cacd8bd3e8e50f",
     "revision": 2,
     "amended": false,
     "native": false,
     "collection": "source-details"
    },
-   "schedule": null,
+   "schedule": {
+    "start": "2027-01-16T14:00",
+    "end": "2027-01-16T17:00",
+    "timeBasis": "player-local"
+   },
    "activities": [],
    "bonuses": [],
    "research": [],
@@ -29704,13 +29924,17 @@
      "end": ""
     },
     "imageReviewed": true,
-    "contentHash": "57cd7ab01c5be49989e4b6cfdd62183ce78bbcd379f78c342a218e2c83e09b0f",
+    "contentHash": "13e26159ff7659f5e2cab894e6efb87e11f07754c68652ac4c26c234fbc0aaf8",
     "revision": 2,
     "amended": false,
     "native": false,
     "collection": "source-details"
    },
-   "schedule": null,
+   "schedule": {
+    "start": "2027-01-02T14:00",
+    "end": "2027-01-02T17:00",
+    "timeBasis": "player-local"
+   },
    "activities": [],
    "bonuses": [],
    "research": [],
@@ -29830,13 +30054,17 @@
      "end": ""
     },
     "imageReviewed": true,
-    "contentHash": "8460fbb00c4936e59b4c2e16d3c0fcb9f23facb9fa817aedfef9ce43c5db58a7",
+    "contentHash": "ae0f7b8e5ab0c74f1dfebecfc030216301b192c7568fce45c7dda24d5e683da3",
     "revision": 1,
     "amended": false,
     "native": false,
     "collection": "source-details"
    },
-   "schedule": null,
+   "schedule": {
+    "start": "2026-12-23T00:00",
+    "end": "2026-12-29T23:59",
+    "timeBasis": "player-local"
+   },
    "activities": [],
    "bonuses": [],
    "research": [],
@@ -29945,13 +30173,17 @@
      "end": ""
     },
     "imageReviewed": true,
-    "contentHash": "b9ba083aa39fe638a8396d49532ce5497b422d73d026a3c5be537f3cae1fe4c8",
+    "contentHash": "deb7b53c9f9b267444d725e77ee2bbdf83312771389dbe63ba88c8c280da0f6b",
     "revision": 1,
     "amended": false,
     "native": false,
     "collection": "source-details"
    },
-   "schedule": null,
+   "schedule": {
+    "start": "2027-01-23T14:00",
+    "end": "2027-01-23T17:00",
+    "timeBasis": "player-local"
+   },
    "activities": [],
    "bonuses": [],
    "research": [],
@@ -30064,7 +30296,11 @@
     "native": false,
     "collection": "source-details"
    },
-   "schedule": null,
+   "schedule": {
+    "start": "2026-10-12T06:00",
+    "end": "2026-10-12T21:00",
+    "timeBasis": "player-local"
+   },
    "activities": [],
    "bonuses": [],
    "research": [],
@@ -30171,13 +30407,17 @@
      "start": "",
      "end": ""
     },
-    "contentHash": "331cd4fd7ad33d27f668311477637c961bd297ef7754a991108e294ebd2803a0",
+    "contentHash": "5b04a58a4a32e6659077910e8a09beaca52508d8edf3e4a1cbff6c847f35a035",
     "revision": 2,
     "amended": false,
     "native": false,
     "collection": "source-details"
    },
-   "schedule": null,
+   "schedule": {
+    "start": "2026-10-19T06:00",
+    "end": "2026-10-19T21:00",
+    "timeBasis": "player-local"
+   },
    "activities": [],
    "bonuses": [],
    "research": [],
@@ -30462,13 +30702,17 @@
      "start": "",
      "end": ""
     },
-    "contentHash": "b7b30da84b0fb713f3451b1f1a1436505dbd371118d9637651aa415717faa2c4",
+    "contentHash": "d249b8b602a2b7f583c792ae8f8f1cdeab1acb6f80f84524076e36b5dd599f1c",
     "revision": 2,
     "amended": false,
     "native": false,
     "collection": "source-details"
    },
-   "schedule": null,
+   "schedule": {
+    "start": "2026-10-26T06:00",
+    "end": "2026-10-26T21:00",
+    "timeBasis": "player-local"
+   },
    "activities": [],
    "bonuses": [
     {
@@ -30780,13 +31024,17 @@
      "start": "",
      "end": ""
     },
-    "contentHash": "3a4af56f73e90cce75e32dcec8555e8fe029c2facf4c8434d7c96f8720f91afe",
+    "contentHash": "0b40e2cca5e766090f55e59ffd0e39a02e0ddb4acd060068eef2ce9c3c8f130b",
     "revision": 2,
     "amended": false,
     "native": false,
     "collection": "source-details"
    },
-   "schedule": null,
+   "schedule": {
+    "start": "2026-11-02T06:00",
+    "end": "2026-11-02T21:00",
+    "timeBasis": "player-local"
+   },
    "activities": [],
    "bonuses": [
     {
@@ -30911,14 +31159,14 @@
    "title": "[Canceled] Max Monday",
    "dateText": "There is no Max Monday on November 16, 2026. The Dynamax Trails event is happening instead, so there are no Max Monday-specific bonuses, such as the guaranteed Rare Candy XL.",
    "completeness": "partial",
-   "lifecycle": "announced",
+   "lifecycle": "cancelled",
    "attendance": "",
    "location": null,
    "image": null,
    "notes": [],
    "internalValidation": {
     "warnings": [],
-    "lifecycleDeclared": false,
+    "lifecycleDeclared": true,
     "native": true,
     "fields": {
      "bonuses": [],
@@ -30942,12 +31190,16 @@
     },
     "conflicts": [],
     "imageReviewed": true,
-    "contentHash": "8f6f8c0abb7ce2cbee7fc1c2a050e163ecfa0f84201c6c9168ce63a92a41ea0f",
+    "contentHash": "564b12cf2495f77861c7bbbfc0b078b9a03cd31e98d4f5896337c7eb2eff5258",
     "revision": 6,
     "amended": false,
     "collection": "source-details"
    },
-   "schedule": null,
+   "schedule": {
+    "start": "2026-11-16T00:00",
+    "end": "2026-11-16T23:59",
+    "timeBasis": "player-local"
+   },
    "activities": [],
    "bonuses": [],
    "research": [],
@@ -31055,13 +31307,17 @@
      "end": ""
     },
     "imageReviewed": true,
-    "contentHash": "d7c05b5b9640c3f7d84d9e6f611e5a4f00a89a0c1340856410a9f5c80958eafb",
+    "contentHash": "02c7bc6ffe6350cdcda96215ac988c3c385b95290d41407700b33b9b8a8fa9d0",
     "revision": 4,
     "amended": false,
     "native": false,
     "collection": "source-details"
    },
-   "schedule": null,
+   "schedule": {
+    "start": "2026-11-23T06:00",
+    "end": "2026-11-23T21:00",
+    "timeBasis": "player-local"
+   },
    "activities": [],
    "bonuses": [],
    "research": [],
@@ -31137,12 +31393,16 @@
     },
     "conflicts": [],
     "imageReviewed": true,
-    "contentHash": "3a0b118a1d828867b79fbf3573053608a15a3d6d4f9b8d9d9e2e0f68ef91f584",
+    "contentHash": "b9acade437048353721fc0d261fb209e8dcafd7510f3f0976f12df1b257a2eda",
     "revision": 5,
     "amended": false,
     "collection": "source-details"
    },
-   "schedule": null,
+   "schedule": {
+    "start": "2026-11-30T06:00",
+    "end": "2026-11-30T21:00",
+    "timeBasis": "player-local"
+   },
    "activities": [],
    "bonuses": [],
    "research": [],
@@ -31271,13 +31531,17 @@
      "end": ""
     },
     "imageReviewed": true,
-    "contentHash": "7e7678a64675cbcf30c0aeb746fe4dcc9fcbef2c47e9059999d7fea00a2c1715",
+    "contentHash": "9ebeab5cddbc6e93470dec92c563be9bdd23cad6c0dad652dc1e951ad69df2e7",
     "revision": 1,
     "amended": false,
     "native": false,
     "collection": "source-details"
    },
-   "schedule": null,
+   "schedule": {
+    "start": "2026-12-07T06:00",
+    "end": "2026-12-07T21:00",
+    "timeBasis": "player-local"
+   },
    "activities": [],
    "bonuses": [],
    "research": [],
@@ -31406,13 +31670,17 @@
      "end": ""
     },
     "imageReviewed": true,
-    "contentHash": "cb57e2b32588a7fb7cf496b977c76a564affe03ec1b6dfa66942e0d0402402b0",
+    "contentHash": "9798f73792ac7b40041da1295a7ae874e27162b641d6fa085f33147e4a32960f",
     "revision": 1,
     "amended": false,
     "native": false,
     "collection": "source-details"
    },
-   "schedule": null,
+   "schedule": {
+    "start": "2026-12-14T06:00",
+    "end": "2026-12-14T21:00",
+    "timeBasis": "player-local"
+   },
    "activities": [],
    "bonuses": [],
    "research": [],
@@ -31541,13 +31809,17 @@
      "end": ""
     },
     "imageReviewed": true,
-    "contentHash": "e82e0a5e4cd252ad28aef805e5813072314fd53af898fc64aae0102b64d7b2df",
+    "contentHash": "c359632bc441e4d1fa4681bc83dac2d947b8453a9aaec39e96cc658458a3df54",
     "revision": 1,
     "amended": false,
     "native": false,
     "collection": "source-details"
    },
-   "schedule": null,
+   "schedule": {
+    "start": "2026-12-21T06:00",
+    "end": "2026-12-21T21:00",
+    "timeBasis": "player-local"
+   },
    "activities": [],
    "bonuses": [],
    "research": [],
@@ -31676,13 +31948,17 @@
      "end": ""
     },
     "imageReviewed": true,
-    "contentHash": "84f513ade1bd05bcb2745520ea4a2a795601c7d3c2bd1aa966d888b793539905",
+    "contentHash": "2549e61e9b74ed2cc21cc1c0eab0849f07765af5c6ba135b3f227edc1413ad5a",
     "revision": 1,
     "amended": false,
     "native": false,
     "collection": "source-details"
    },
-   "schedule": null,
+   "schedule": {
+    "start": "2026-12-28T06:00",
+    "end": "2026-12-28T21:00",
+    "timeBasis": "player-local"
+   },
    "activities": [],
    "bonuses": [],
    "research": [],
@@ -31777,13 +32053,17 @@
      "end": ""
     },
     "imageReviewed": true,
-    "contentHash": "4e51f03189fdce4ab8c2e37675e02dd0fe50380503e707feddc906d687c97d23",
+    "contentHash": "c74c7c5eba41fd44ce53e6e2b177504601b2f7f72282b9ebebf3d9291b369c6c",
     "revision": 4,
     "amended": false,
     "native": false,
     "collection": "source-details"
    },
-   "schedule": null,
+   "schedule": {
+    "start": "2026-11-16T00:00",
+    "end": "2026-11-24T23:59",
+    "timeBasis": "player-local"
+   },
    "activities": [],
    "bonuses": [],
    "research": [],
@@ -31913,7 +32193,11 @@
     "native": false,
     "collection": "source-details"
    },
-   "schedule": null,
+   "schedule": {
+    "start": "2026-10-07T00:00",
+    "end": "2026-10-13T23:59",
+    "timeBasis": "player-local"
+   },
    "activities": [],
    "bonuses": [],
    "research": [],
@@ -32007,13 +32291,17 @@
      "start": "",
      "end": ""
     },
-    "contentHash": "f82f9111bd3313cee5124b3ee63d42ca3c5a60358661ee46a24bc0aec3cbb67f",
+    "contentHash": "ddf70ff88ed158a73fcf3077ec0df60b0448fd4a256990435bcb1e43012118ec",
     "revision": 2,
     "amended": false,
     "native": false,
     "collection": "source-details"
    },
-   "schedule": null,
+   "schedule": {
+    "start": "2026-10-21T00:00",
+    "end": "2026-10-27T23:59",
+    "timeBasis": "player-local"
+   },
    "activities": [],
    "bonuses": [],
    "research": [],
@@ -32112,13 +32400,17 @@
      "start": "",
      "end": ""
     },
-    "contentHash": "5a74712d9bb0b5f4eaf7231a86ba10c82cb482d466597e9bf098e8159b152986",
+    "contentHash": "73301bb2882a435422850842102c70bd6f0e91c31a377b6325ae9d5c54a4df73",
     "revision": 2,
     "amended": false,
     "native": false,
     "collection": "source-details"
    },
-   "schedule": null,
+   "schedule": {
+    "start": "2026-10-14T00:00",
+    "end": "2026-10-20T23:59",
+    "timeBasis": "player-local"
+   },
    "activities": [],
    "bonuses": [],
    "research": [],
@@ -32233,13 +32525,17 @@
      "end": ""
     },
     "imageReviewed": true,
-    "contentHash": "5e779bc8e2b0f6f0289fbd320d131bf274e9d14c3bbb0d0130b4029e0b1345ef",
+    "contentHash": "e48be1813582a5a770b5cd1ccbfe0c91c6094223b6c94ec488f1fb1836ab2477",
     "revision": 1,
     "amended": false,
     "native": false,
     "collection": "source-details"
    },
-   "schedule": null,
+   "schedule": {
+    "start": "2026-12-30T00:00",
+    "end": "2027-01-05T23:59",
+    "timeBasis": "player-local"
+   },
    "activities": [],
    "bonuses": [],
    "research": [],
@@ -32379,13 +32675,17 @@
      "end": ""
     },
     "imageReviewed": true,
-    "contentHash": "3fa5894b531273c5c859eca5df27fd9fb54d7a3eca7baa2404e88f28c3c37440",
+    "contentHash": "0a6c7b66f1c647e305262203511537667514a1eeea49d639db78eb02108e5644",
     "revision": 1,
     "amended": false,
     "native": false,
     "collection": "source-details"
    },
-   "schedule": null,
+   "schedule": {
+    "start": "2026-12-09T00:00",
+    "end": "2026-12-15T23:59",
+    "timeBasis": "player-local"
+   },
    "activities": [],
    "bonuses": [],
    "research": [],
@@ -32525,13 +32825,17 @@
      "end": ""
     },
     "imageReviewed": true,
-    "contentHash": "b7e06e24050bb5569a0b5c1ed76c459ec30c12fde741360016d533066b344ee3",
+    "contentHash": "7d3ab7a5cee27df58322dd37fda8e6bda8bbaac5183f3a0496c5d77c3fd02902",
     "revision": 1,
     "amended": false,
     "native": false,
     "collection": "source-details"
    },
-   "schedule": null,
+   "schedule": {
+    "start": "2026-12-23T00:00",
+    "end": "2026-12-29T23:59",
+    "timeBasis": "player-local"
+   },
    "activities": [],
    "bonuses": [],
    "research": [],
@@ -32671,13 +32975,17 @@
      "end": ""
     },
     "imageReviewed": true,
-    "contentHash": "4ef535665c1617aaeb34e294bf1debb15bb9d626c28b4e86c441525089fcdb12",
+    "contentHash": "408abefb0161f523d15a93ac7457dfa3b146da77862d0b75240ab507a33be4c1",
     "revision": 4,
     "amended": false,
     "native": false,
     "collection": "source-details"
    },
-   "schedule": null,
+   "schedule": {
+    "start": "2026-11-25T00:00",
+    "end": "2026-12-01T23:59",
+    "timeBasis": "player-local"
+   },
    "activities": [],
    "bonuses": [],
    "research": [],
@@ -32796,13 +33104,17 @@
      "end": ""
     },
     "imageReviewed": true,
-    "contentHash": "96a5553ad5af21f2b195720d1c1520efd8d0c796ddbdb5e0b6d71a364f65970b",
+    "contentHash": "a61a4dbbb35dc836cfd1c107a02c634cf22139191b7de88c58bfa0f837f8e5b0",
     "revision": 4,
     "amended": false,
     "native": false,
     "collection": "source-details"
    },
-   "schedule": null,
+   "schedule": {
+    "start": "2026-10-28T00:00",
+    "end": "2026-11-08T23:59",
+    "timeBasis": "player-local"
+   },
    "activities": [],
    "bonuses": [],
    "research": [],
@@ -32942,13 +33254,17 @@
      "end": ""
     },
     "imageReviewed": true,
-    "contentHash": "2be825f0302a0bc47a594c7b92929e7acf5ee45f3ff82f2fef6fcbee304c6550",
+    "contentHash": "bdbee8d7d7c900af28ce0bfa8662928913bff41a65a0d165c85bb1767bcccdbe",
     "revision": 1,
     "amended": false,
     "native": false,
     "collection": "source-details"
    },
-   "schedule": null,
+   "schedule": {
+    "start": "2026-12-16T00:00",
+    "end": "2026-12-22T23:59",
+    "timeBasis": "player-local"
+   },
    "activities": [],
    "bonuses": [],
    "research": [],
@@ -33088,13 +33404,17 @@
      "end": ""
     },
     "imageReviewed": true,
-    "contentHash": "06a789c4c27fb5798882f544614de98e8a210c157fa8b3c1bb592f82c62693e9",
+    "contentHash": "ed6d4b65edcc577ce33b24061e1c5b82d6e52ea634c93b81e1f0f3a70ad4c715",
     "revision": 1,
     "amended": false,
     "native": false,
     "collection": "source-details"
    },
-   "schedule": null,
+   "schedule": {
+    "start": "2026-12-02T00:00",
+    "end": "2026-12-08T23:59",
+    "timeBasis": "player-local"
+   },
    "activities": [],
    "bonuses": [],
    "research": [],
@@ -33253,13 +33573,17 @@
      "end": ""
     },
     "imageReviewed": true,
-    "contentHash": "ce894845b322b3b352baf8b2b2ff53d49d89a004b10b6e70cf6a9eef143ea0e0",
+    "contentHash": "7af48abd2f5da53122df07d9e4fe0b310dd356c2aafa93b9facc57c41dc820c7",
     "revision": 4,
     "amended": false,
     "native": false,
     "collection": "source-details"
    },
-   "schedule": null,
+   "schedule": {
+    "start": "2027-05-03T00:00",
+    "end": "2027-05-08T23:59",
+    "timeBasis": "player-local"
+   },
    "activities": [],
    "bonuses": [],
    "research": [],
@@ -33381,13 +33705,17 @@
      "end": ""
     },
     "imageReviewed": true,
-    "contentHash": "c4fa335bba0c0f00eaa79c4e3ca2dfc5c70a69a4d11dbec1fd827eeadeb29310",
+    "contentHash": "faea3136942f32a85429c52d633b1b6edce86c18b245f0bd504b578c0cac5367",
     "revision": 4,
     "amended": false,
     "native": false,
     "collection": "source-details"
    },
-   "schedule": null,
+   "schedule": {
+    "start": "2027-08-10T00:00",
+    "end": "2027-08-15T23:59",
+    "timeBasis": "player-local"
+   },
    "activities": [],
    "bonuses": [],
    "research": [],
@@ -33516,13 +33844,17 @@
      "end": ""
     },
     "imageReviewed": true,
-    "contentHash": "78331e75ce106453ca7d3015914b8c80b0789d44905560c5a89ebf15dbaf7891",
+    "contentHash": "ad79ff9847ec2bc003bfce68c4e8c264dc49ce5fe27c0a278df0091e4744bca8",
     "revision": 4,
     "amended": false,
     "native": false,
     "collection": "source-details"
    },
-   "schedule": null,
+   "schedule": {
+    "start": "2027-07-28T00:00",
+    "end": "2027-08-02T23:59",
+    "timeBasis": "player-local"
+   },
    "activities": [],
    "bonuses": [],
    "research": [],
@@ -33588,13 +33920,17 @@
      "end": ""
     },
     "imageReviewed": true,
-    "contentHash": "4c5a7d886718ef55280a42b76e6e96d5b48922dd83747347f4b7aa97d4a5cadc",
+    "contentHash": "d99cfaa2154af86fad1d3c2da330659c1acda15a131db5fa3b4e94bfa2c2a9eb",
     "revision": 1,
     "amended": false,
     "native": false,
     "collection": "source-details"
    },
-   "schedule": null,
+   "schedule": {
+    "start": "2027-12-29T00:00",
+    "end": "2027-12-29T23:59",
+    "timeBasis": "player-local"
+   },
    "activities": [],
    "bonuses": [],
    "research": [],
@@ -33789,13 +34125,17 @@
      "end": ""
     },
     "imageReviewed": true,
-    "contentHash": "d6a193daa422bd04fe87f5c52c8a85dc3f54b15c6024a6a23069abba2c7b59db",
+    "contentHash": "5a3ef6292727a3cdc04968ea7db0f0e5beaa636256bb18524f50a84fc39fa166",
     "revision": 16,
     "amended": false,
     "native": false,
     "collection": "source-details"
    },
-   "schedule": null,
+   "schedule": {
+    "start": "2026-11-21T14:00",
+    "end": "2026-11-21T17:00",
+    "timeBasis": "player-local"
+   },
    "activities": [],
    "bonuses": [
     {
@@ -34501,13 +34841,17 @@
      "start": "",
      "end": ""
     },
-    "contentHash": "91dbdf5a601ff10f1dc9cfd91210f80c401d08c4916bceed269249dd266c3238",
+    "contentHash": "3c6ac1c99b7200c0a5a156d0b25c51ca00dd0d13a8e30de09fa71b61d4493238",
     "revision": 2,
     "amended": false,
     "native": false,
     "collection": "source-details"
    },
-   "schedule": null,
+   "schedule": {
+    "start": "2026-10-21T00:00",
+    "end": "2026-10-27T23:59",
+    "timeBasis": "player-local"
+   },
    "activities": [],
    "bonuses": [],
    "research": [],
@@ -34627,13 +34971,17 @@
      "end": ""
     },
     "imageReviewed": true,
-    "contentHash": "617ecbe52207e69e882834629d5a5daa12974d6532be67d2f102efee82e03519",
+    "contentHash": "737906f0948cc74f6baedf930d8183d28bbafa6bd129bf78eff5335e20bc7caa",
     "revision": 1,
     "amended": false,
     "native": false,
     "collection": "source-details"
    },
-   "schedule": null,
+   "schedule": {
+    "start": "2026-12-09T18:00",
+    "end": "2026-12-09T19:00",
+    "timeBasis": "player-local"
+   },
    "activities": [],
    "bonuses": [],
    "research": [],
@@ -35013,13 +35361,17 @@
      "start": "",
      "end": ""
     },
-    "contentHash": "a122bfa13febed1ebb836ee3ddf20a8bc89b76c49c3e41a27c9d1dee497cc0fd",
+    "contentHash": "71d5ddeb15cbc3616a33c3c23b51991eb66ddeb57d7922040744d554c64ac754",
     "revision": 2,
     "amended": false,
     "native": false,
     "collection": "source-details"
    },
-   "schedule": null,
+   "schedule": {
+    "start": "2026-10-24T10:00",
+    "end": "2026-10-25T18:00",
+    "timeBasis": "player-local"
+   },
    "activities": [],
    "bonuses": [
     {
@@ -35155,13 +35507,17 @@
      "end": ""
     },
     "imageReviewed": true,
-    "contentHash": "2a5efcedf53b8cd1a695db2f8945725cb0791a62b94a60fada035d85392d0f1e",
+    "contentHash": "c2a7613f03e4af6c79e8c19263a55a7349a3a74995f35527de1bcfb545357683",
     "revision": 4,
     "amended": false,
     "native": false,
     "collection": "source-details"
    },
-   "schedule": null,
+   "schedule": {
+    "start": "2027-02-27T00:00",
+    "end": "2027-02-28T23:59",
+    "timeBasis": "player-local"
+   },
    "activities": [],
    "bonuses": [],
    "research": [],
@@ -35226,13 +35582,17 @@
      "end": ""
     },
     "imageReviewed": true,
-    "contentHash": "d9cef92a6b280012d6d6aa3eb4529a34d8b23bf7ead136793f225626b378ca53",
+    "contentHash": "cac12883816e87085bda7b8c418d7bef012998d43b6209e4ee768d3be695341b",
     "revision": 4,
     "amended": false,
     "native": false,
     "collection": "source-details"
    },
-   "schedule": null,
+   "schedule": {
+    "start": "2027-02-19T00:00",
+    "end": "2027-02-21T23:59",
+    "timeBasis": "player-local"
+   },
    "activities": [],
    "bonuses": [],
    "research": [],
@@ -35297,13 +35657,17 @@
      "end": ""
     },
     "imageReviewed": true,
-    "contentHash": "cc66366783d95736efe5f8e761a0cc9780df6868cced0abaf71a441b65104a0f",
+    "contentHash": "d004039ecb02de947c91b34cea8528481c5fdc24c7709fd6283eff99cd8aa95c",
     "revision": 4,
     "amended": false,
     "native": false,
     "collection": "source-details"
    },
-   "schedule": null,
+   "schedule": {
+    "start": "2027-02-19T00:00",
+    "end": "2027-02-21T23:59",
+    "timeBasis": "player-local"
+   },
    "activities": [],
    "bonuses": [],
    "research": [],
@@ -39087,13 +39451,17 @@
      "start": "",
      "end": ""
     },
-    "contentHash": "7898bba1e40a938948e52b9729488a33507d7ecdaf42b88f4f665d3b5799d040",
+    "contentHash": "35727bebeaf63bad8a777ae88ce48ff0f30392699ca81798ce4dc047bd02db0e",
     "revision": 2,
     "amended": false,
     "native": false,
     "collection": "source-details"
    },
-   "schedule": null,
+   "schedule": {
+    "start": "2026-10-24T00:00",
+    "end": "2026-10-24T23:59",
+    "timeBasis": "player-local"
+   },
    "activities": [],
    "bonuses": [
     {
@@ -39412,7 +39780,11 @@
     "native": false,
     "collection": "source-details"
    },
-   "schedule": null,
+   "schedule": {
+    "start": "2026-10-15T00:00",
+    "end": "2026-10-15T23:59",
+    "timeBasis": "player-local"
+   },
    "activities": [],
    "bonuses": [],
    "research": [],
@@ -39481,13 +39853,17 @@
      "start": "",
      "end": ""
     },
-    "contentHash": "a15f20f0d879d6c5738ce0294de9c406768a4a366acce31d9fa0772eb4684e9c",
+    "contentHash": "f28076ab1f393afe9068115dfc6ca245673f4d74e57244a7e2c354808f42de6b",
     "revision": 2,
     "amended": false,
     "native": false,
     "collection": "source-details"
    },
-   "schedule": null,
+   "schedule": {
+    "start": "2026-10-22T00:00",
+    "end": "2026-10-22T23:59",
+    "timeBasis": "player-local"
+   },
    "activities": [],
    "bonuses": [],
    "research": [],
@@ -39556,13 +39932,17 @@
      "start": "",
      "end": ""
     },
-    "contentHash": "b5a4e3187a58242583bbdd65472e5a02e4cd924614018fdda11e952ae34e3c4d",
+    "contentHash": "453fdfd1de8415ad4051c55807ecd6a7ad63faff2d524f40e0a6c5ed6a024a07",
     "revision": 2,
     "amended": false,
     "native": false,
     "collection": "source-details"
    },
-   "schedule": null,
+   "schedule": {
+    "start": "2026-10-29T00:00",
+    "end": "2026-10-29T23:59",
+    "timeBasis": "player-local"
+   },
    "activities": [],
    "bonuses": [],
    "research": [],
@@ -39637,12 +40017,16 @@
     },
     "conflicts": [],
     "imageUnattributed": true,
-    "contentHash": "1d5a2ff8d2a36f4303e462e93dfcba6c078a41a679531a0e71c3dcea6fe032c3",
+    "contentHash": "438eed9cd13ec2945552f1c641d7b143eb2164d63df2464240179b9fff46c32f",
     "revision": 3,
     "amended": false,
     "collection": "source-details"
    },
-   "schedule": null,
+   "schedule": {
+    "start": "2026-11-05T00:00",
+    "end": "2026-11-05T23:59",
+    "timeBasis": "player-local"
+   },
    "activities": [],
    "bonuses": [],
    "research": [],
@@ -39885,13 +40269,17 @@
      "end": ""
     },
     "imageReviewed": true,
-    "contentHash": "b470ba3c18816625123ab952d0547d46b28b298e2e5f1f7cb7b315d32e9fce62",
+    "contentHash": "ad889b61d3efb3337516e19ad773abf04cfb812d64d0b3c696977a7efb8b7bb1",
     "revision": 6,
     "amended": false,
     "native": false,
     "collection": "source-details"
    },
-   "schedule": null,
+   "schedule": {
+    "start": "2026-11-19T00:00",
+    "end": "2026-11-19T23:59",
+    "timeBasis": "player-local"
+   },
    "activities": [],
    "bonuses": [
     {
@@ -40113,13 +40501,17 @@
      "end": ""
     },
     "imageReviewed": true,
-    "contentHash": "da6c0609e0fb5682e532412ba30f4a8461234d89a7abbd95f7109f303aa6098a",
+    "contentHash": "364b7aeacf6cf54059f9b7608fd563e00521e94de7b6fac3c6bc3fade4618529",
     "revision": 5,
     "amended": false,
     "native": false,
     "collection": "source-details"
    },
-   "schedule": null,
+   "schedule": {
+    "start": "2026-11-26T00:00",
+    "end": "2026-11-26T23:59",
+    "timeBasis": "player-local"
+   },
    "activities": [],
    "bonuses": [],
    "research": [],
@@ -40217,13 +40609,17 @@
      "end": ""
     },
     "imageReviewed": true,
-    "contentHash": "57ad0c546859e468f8298d27cabd11b2452c23aa9d0214daf2b1e74079520a6c",
+    "contentHash": "7d0af066a15637f479fc5a44ce0480f81fe61bf8c82ce0f8e64a87259167c64e",
     "revision": 1,
     "amended": false,
     "native": false,
     "collection": "source-details"
    },
-   "schedule": null,
+   "schedule": {
+    "start": "2026-12-03T00:00",
+    "end": "2026-12-03T23:59",
+    "timeBasis": "player-local"
+   },
    "activities": [],
    "bonuses": [],
    "research": [],
@@ -40321,13 +40717,17 @@
      "end": ""
     },
     "imageReviewed": true,
-    "contentHash": "6484b7951712333c42ff71162fb2e177fbbd04563fc76e7d2443fee347e23bd5",
+    "contentHash": "cee2a81f578a30b1d8af9fadcefabb0b4d6ed3c2103cdd5da9ed61b95395835c",
     "revision": 1,
     "amended": false,
     "native": false,
     "collection": "source-details"
    },
-   "schedule": null,
+   "schedule": {
+    "start": "2026-12-10T00:00",
+    "end": "2026-12-10T23:59",
+    "timeBasis": "player-local"
+   },
    "activities": [],
    "bonuses": [],
    "research": [],
@@ -40425,13 +40825,17 @@
      "end": ""
     },
     "imageReviewed": true,
-    "contentHash": "510f4d835c8ec342d54e0b4a0f01276003c615be6416f37650645a056f4f80d6",
+    "contentHash": "247b94781520dae4eece7670007eaeaa17b150363f4c3c109343af743e8466db",
     "revision": 1,
     "amended": false,
     "native": false,
     "collection": "source-details"
    },
-   "schedule": null,
+   "schedule": {
+    "start": "2026-12-17T00:00",
+    "end": "2026-12-17T23:59",
+    "timeBasis": "player-local"
+   },
    "activities": [],
    "bonuses": [],
    "research": [],
@@ -40529,13 +40933,17 @@
      "end": ""
     },
     "imageReviewed": true,
-    "contentHash": "c86556cdb15ce718fc9f542981666837b2aaca1ecd7004f96c91b7eacbe07006",
+    "contentHash": "eee77cdc41257ecce8f647b446888a8c867fe963445df53e15dc19c2996a33a2",
     "revision": 1,
     "amended": false,
     "native": false,
     "collection": "source-details"
    },
-   "schedule": null,
+   "schedule": {
+    "start": "2026-12-24T00:00",
+    "end": "2026-12-24T23:59",
+    "timeBasis": "player-local"
+   },
    "activities": [],
    "bonuses": [],
    "research": [],
@@ -40633,13 +41041,17 @@
      "end": ""
     },
     "imageReviewed": true,
-    "contentHash": "41ef8450a77e4f1087c5bceec1e274c4cb79038ac4803de03bff24836df625e0",
+    "contentHash": "560cb3ee50d4f0962de843845e2c80d6bc55d9e34255b62fd7371c97e2f900b1",
     "revision": 1,
     "amended": false,
     "native": false,
     "collection": "source-details"
    },
-   "schedule": null,
+   "schedule": {
+    "start": "2026-12-31T00:00",
+    "end": "2026-12-31T23:59",
+    "timeBasis": "player-local"
+   },
    "activities": [],
    "bonuses": [],
    "research": [],
@@ -40767,13 +41179,17 @@
      "end": ""
     },
     "imageReviewed": true,
-    "contentHash": "4a84d804547a4cd1bbdc5a4a672c7ac15a8a654dd3a8802da4979654d05cba8b",
+    "contentHash": "84ee12d98484f566b45d33162d69e2419e2b599e579ac465d2728a28a0d50558",
     "revision": 2,
     "amended": false,
     "native": false,
     "collection": "source-details"
    },
-   "schedule": null,
+   "schedule": {
+    "start": "2027-02-13T14:00",
+    "end": "2027-02-13T17:00",
+    "timeBasis": "player-local"
+   },
    "activities": [],
    "bonuses": [],
    "research": [],
@@ -40851,7 +41267,11 @@
     "native": false,
     "collection": "source-details"
    },
-   "schedule": null,
+   "schedule": {
+    "start": "2026-10-14T18:00",
+    "end": "2026-10-14T19:00",
+    "timeBasis": "player-local"
+   },
    "activities": [],
    "bonuses": [],
    "research": [],
@@ -40923,13 +41343,17 @@
      "start": "",
      "end": ""
     },
-    "contentHash": "9c277e364d06d632416e394d6006577fec228199ede6aa0f5f2e3c0101bafcc2",
+    "contentHash": "08c21a6b03c306bd351e3836b019635cac3e7a242c5aad4bd549ebcff56d5578",
     "revision": 2,
     "amended": false,
     "native": false,
     "collection": "source-details"
    },
-   "schedule": null,
+   "schedule": {
+    "start": "2026-10-21T18:00",
+    "end": "2026-10-21T19:00",
+    "timeBasis": "player-local"
+   },
    "activities": [],
    "bonuses": [],
    "research": [],
@@ -41001,13 +41425,17 @@
      "start": "",
      "end": ""
     },
-    "contentHash": "edc3bc24b377bdc62ef38d5dce35469de2741f3b2f86753cd4d7ba62fba98fd0",
+    "contentHash": "44c9b0491088a8309b3f939f9561a0d13546491f69ed0b03a91fdd0d35f665b7",
     "revision": 2,
     "amended": false,
     "native": false,
     "collection": "source-details"
    },
-   "schedule": null,
+   "schedule": {
+    "start": "2026-10-28T18:00",
+    "end": "2026-10-28T19:00",
+    "timeBasis": "player-local"
+   },
    "activities": [],
    "bonuses": [],
    "research": [],
@@ -41079,13 +41507,17 @@
      "start": "",
      "end": ""
     },
-    "contentHash": "5b4979f2df199e5251eff15411dae70571bcfe05d085350fd387b16c5a9f8038",
+    "contentHash": "1d5d786140e6a95b15c9baa0d2d1267951eb09373cea8455c40808ec098bcfe9",
     "revision": 2,
     "amended": false,
     "native": false,
     "collection": "source-details"
    },
-   "schedule": null,
+   "schedule": {
+    "start": "2026-11-04T18:00",
+    "end": "2026-11-04T19:00",
+    "timeBasis": "player-local"
+   },
    "activities": [],
    "bonuses": [],
    "research": [],
@@ -41146,12 +41578,16 @@
     },
     "conflicts": [],
     "imageReviewed": true,
-    "contentHash": "9ccdb354aae4b02f0a3880237327cb1fcc6490da353e9ba43c7b4e9d4a8ec58b",
+    "contentHash": "02b0c669fa026324468fb7fedf9063df82c9acde5d8cb16f5eef92511de4266c",
     "revision": 5,
     "amended": false,
     "collection": "source-details"
    },
-   "schedule": null,
+   "schedule": {
+    "start": "2026-11-18T18:00",
+    "end": "2026-11-18T19:00",
+    "timeBasis": "player-local"
+   },
    "activities": [],
    "bonuses": [],
    "research": [],
@@ -41224,13 +41660,17 @@
      "end": ""
     },
     "imageReviewed": true,
-    "contentHash": "d7f875ecf1e1483e35fc422473f4afaab450558e1ddb7ebefba77769afabca42",
+    "contentHash": "aa057b81f749da51cc5232af1dde3b78f04ca57c3c91a849948c67e65e8f6621",
     "revision": 4,
     "amended": false,
     "native": false,
     "collection": "source-details"
    },
-   "schedule": null,
+   "schedule": {
+    "start": "2026-11-25T18:00",
+    "end": "2026-11-25T19:00",
+    "timeBasis": "player-local"
+   },
    "activities": [],
    "bonuses": [],
    "research": [],
@@ -41309,13 +41749,17 @@
      "end": ""
     },
     "imageReviewed": true,
-    "contentHash": "e8debdb64a35e724e8ea260204c5b0cf26b12c2244b19ca4e251e9f10d1ff940",
+    "contentHash": "db5df6d06648072fbd300d28af490e18dbf3078f0b29d56d26825bc433707e1a",
     "revision": 1,
     "amended": false,
     "native": false,
     "collection": "source-details"
    },
-   "schedule": null,
+   "schedule": {
+    "start": "2026-12-02T18:00",
+    "end": "2026-12-02T19:00",
+    "timeBasis": "player-local"
+   },
    "activities": [],
    "bonuses": [],
    "research": [],
@@ -41394,13 +41838,17 @@
      "end": ""
     },
     "imageReviewed": true,
-    "contentHash": "c43aa144f53722839333e3361a2735e9f6195584b418b3b3118f9b684d1220bd",
+    "contentHash": "9b00a52c7ed7ad0f768dcc6748c29a6e4ea500cb5b7e0ba4dd465b3667e74558",
     "revision": 1,
     "amended": false,
     "native": false,
     "collection": "source-details"
    },
-   "schedule": null,
+   "schedule": {
+    "start": "2026-12-09T18:00",
+    "end": "2026-12-09T19:00",
+    "timeBasis": "player-local"
+   },
    "activities": [],
    "bonuses": [],
    "research": [],
@@ -41479,13 +41927,17 @@
      "end": ""
     },
     "imageReviewed": true,
-    "contentHash": "f2098c83761247acd0d3536fe017e9a200a7aae68ce6e08f30e1d590ea7d0683",
+    "contentHash": "77e4be9c6a97172981ae2b365311f47d00cfaa6e30db22f0207fa02adbb79e9c",
     "revision": 1,
     "amended": false,
     "native": false,
     "collection": "source-details"
    },
-   "schedule": null,
+   "schedule": {
+    "start": "2026-12-16T18:00",
+    "end": "2026-12-16T19:00",
+    "timeBasis": "player-local"
+   },
    "activities": [],
    "bonuses": [],
    "research": [],
@@ -41564,13 +42016,17 @@
      "end": ""
     },
     "imageReviewed": true,
-    "contentHash": "65e8f8c4265395e22b43a128817247f7bc72941ff520bc308980e537e80231c2",
+    "contentHash": "53b37aa0fd44e64e6649c9248466c91c7769c0034d666766735fff4ca17aa0d1",
     "revision": 1,
     "amended": false,
     "native": false,
     "collection": "source-details"
    },
-   "schedule": null,
+   "schedule": {
+    "start": "2026-12-23T18:00",
+    "end": "2026-12-23T19:00",
+    "timeBasis": "player-local"
+   },
    "activities": [],
    "bonuses": [],
    "research": [],
@@ -41627,13 +42083,17 @@
      "end": ""
     },
     "imageReviewed": true,
-    "contentHash": "bebda321222eb7c1c21abd8ab299c29f961488796884278b4c589c8f94bd176e",
+    "contentHash": "673637b4f3c38dba4ac158b0f03b547274d337894f991fe4bfdf42f00aab4225",
     "revision": 1,
     "amended": false,
     "native": false,
     "collection": "source-details"
    },
-   "schedule": null,
+   "schedule": {
+    "start": "2026-12-30T00:00",
+    "end": "2026-12-30T23:59",
+    "timeBasis": "player-local"
+   },
    "activities": [],
    "bonuses": [],
    "research": [],
@@ -41753,13 +42213,17 @@
      "end": ""
     },
     "imageReviewed": true,
-    "contentHash": "ead771bb7e37c0fc05b7098bb949a57cca7122b20506b7e98404d569a9c64a17",
+    "contentHash": "79b7bf703ac6d3ef9e428d1975712a80b43043defb5e3c3e2a417aa3ce629abc",
     "revision": 1,
     "amended": false,
     "native": false,
     "collection": "source-details"
    },
-   "schedule": null,
+   "schedule": {
+    "start": "2026-12-02T00:00",
+    "end": "2026-12-08T23:59",
+    "timeBasis": "player-local"
+   },
    "activities": [],
    "bonuses": [],
    "research": [],
@@ -42047,7 +42511,11 @@
     "native": false,
     "collection": "source-details"
    },
-   "schedule": null,
+   "schedule": {
+    "start": "2026-10-17T11:00",
+    "end": "2026-10-17T17:00",
+    "timeBasis": "player-local"
+   },
    "activities": [],
    "bonuses": [
     {
@@ -43162,13 +43630,17 @@
      "end": ""
     },
     "imageReviewed": true,
-    "contentHash": "0eccc37cecf0d271e6969b67051f23ab203778bf6327c3bd9fd7567e66572798",
+    "contentHash": "7f9fe9a053398b21cfe42293b37918fc30f0e440a2329999d40c733623cdba76",
     "revision": 1,
     "amended": false,
     "native": false,
     "collection": "source-details"
    },
-   "schedule": null,
+   "schedule": {
+    "start": "2026-12-02T00:00",
+    "end": "2027-01-05T23:59",
+    "timeBasis": "player-local"
+   },
    "activities": [],
    "bonuses": [],
    "research": [],
@@ -43278,13 +43750,17 @@
      "start": "",
      "end": ""
     },
-    "contentHash": "8a8a635bd9e2c09e86e4683b57281d40500eafd66558f6b19cc0b7f00ee69b87",
+    "contentHash": "3965559603a42b53489185dcbc4fe3c76532cec8721191f971e10785b2d67bfd",
     "revision": 2,
     "amended": false,
     "native": false,
     "collection": "source-details"
    },
-   "schedule": null,
+   "schedule": {
+    "start": "2026-10-07T00:00",
+    "end": "2026-11-03T23:59",
+    "timeBasis": "player-local"
+   },
    "activities": [],
    "bonuses": [],
    "research": [],
@@ -43357,12 +43833,16 @@
     },
     "conflicts": [],
     "imageReviewed": true,
-    "contentHash": "b34bb9c795c2b3522e84fe459cc0b706657771dbf48d5c6639639386a903863d",
+    "contentHash": "95bb4441de07d43c234bf23d48fb78b3a85bc015d466d860c09a05b2e6f41e4b",
     "revision": 7,
     "amended": false,
     "collection": "source-details"
    },
-   "schedule": null,
+   "schedule": {
+    "start": "2026-11-16T00:00",
+    "end": "2026-12-01T23:59",
+    "timeBasis": "player-local"
+   },
    "activities": [],
    "bonuses": [],
    "research": [],
@@ -43459,12 +43939,16 @@
     },
     "conflicts": [],
     "imageReviewed": true,
-    "contentHash": "e0c18cd034001a4114d5f877bb0721fe50604b8b6d7ce2ce47c79ab50c0dbefa",
+    "contentHash": "b78172ff4d3e7a785509f5455eb2380167e5bc9ca33e77ae607f5c880aeae0bc",
     "revision": 5,
     "amended": false,
     "collection": "source-details"
    },
-   "schedule": null,
+   "schedule": {
+    "start": "2026-11-04T00:00",
+    "end": "2026-11-08T23:59",
+    "timeBasis": "player-local"
+   },
    "activities": [],
    "bonuses": [],
    "research": [],
@@ -43543,13 +44027,17 @@
      "end": ""
     },
     "imageReviewed": true,
-    "contentHash": "26f7168e1b8a61b036f435c15282309edc6df65bb0a98a173d97b6f243dfb78c",
+    "contentHash": "92e86dd0ddabe9490eb07267eed26a81933be6bbdda015236c0de52d4373fd59",
     "revision": 2,
     "amended": false,
     "native": false,
     "collection": "source-details"
    },
-   "schedule": null,
+   "schedule": {
+    "start": "2027-01-09T14:00",
+    "end": "2027-01-09T17:00",
+    "timeBasis": "player-local"
+   },
    "activities": [],
    "bonuses": [],
    "research": [],
@@ -43628,13 +44116,17 @@
      "end": ""
     },
     "imageReviewed": true,
-    "contentHash": "ec420e56ec6c02e60330c0a93bc5875f486396c8816f5f4011a3e6b98382b83b",
+    "contentHash": "f014a09bff6a9fd63e234192346d9050b06989cd91a59857578f98e831386a29",
     "revision": 2,
     "amended": false,
     "native": false,
     "collection": "source-details"
    },
-   "schedule": null,
+   "schedule": {
+    "start": "2027-01-30T14:00",
+    "end": "2027-01-30T17:00",
+    "timeBasis": "player-local"
+   },
    "activities": [],
    "bonuses": [],
    "research": [],
@@ -43784,13 +44276,17 @@
      "end": ""
     },
     "imageReviewed": true,
-    "contentHash": "c5716ecfd4cfab801453f45f0a4f7ffd917a13b60792a0b8c853b11a4fa6e616",
+    "contentHash": "fb481084cca309ff22a26295dfb820f1987334e0af139efeeaced3c46ef63a2a",
     "revision": 1,
     "amended": false,
     "native": false,
     "collection": "source-details"
    },
-   "schedule": null,
+   "schedule": {
+    "start": "2026-12-30T00:00",
+    "end": "2027-01-05T23:59",
+    "timeBasis": "player-local"
+   },
    "activities": [],
    "bonuses": [],
    "research": [],
@@ -43938,13 +44434,17 @@
      "end": ""
     },
     "imageReviewed": true,
-    "contentHash": "607e797764eed6c20191618a1eb58ec6fb532c300c8b6e03f586b68654186d20",
+    "contentHash": "6fe09d7647153b3276cdbd902b9629d8e61e0170586f4b87cec54a2519729067",
     "revision": 1,
     "amended": false,
     "native": false,
     "collection": "source-details"
    },
-   "schedule": null,
+   "schedule": {
+    "start": "2026-12-22T00:00",
+    "end": "2026-12-28T23:59",
+    "timeBasis": "player-local"
+   },
    "activities": [],
    "bonuses": [],
    "research": [],
@@ -44044,7 +44544,11 @@
     "native": false,
     "collection": "source-details"
    },
-   "schedule": null,
+   "schedule": {
+    "start": "2026-10-07T00:00",
+    "end": "2026-10-13T23:59",
+    "timeBasis": "player-local"
+   },
    "activities": [],
    "bonuses": [],
    "research": [],
@@ -44203,13 +44707,17 @@
      "end": ""
     },
     "imageReviewed": true,
-    "contentHash": "3c35a2275517c7fb87a9b6f3053ce63a9191a06ef59bc1c2d64c32dcfe1ea8b7",
+    "contentHash": "7957ea82d4e23e096d778acf757e5b034e21b439709f3f3884ac8f0068476e14",
     "revision": 1,
     "amended": false,
     "native": false,
     "collection": "source-details"
    },
-   "schedule": null,
+   "schedule": {
+    "start": "2026-11-09T00:00",
+    "end": "2026-11-13T23:59",
+    "timeBasis": "player-local"
+   },
    "activities": [],
    "bonuses": [],
    "research": [],
@@ -47107,8 +47615,8 @@
      "end": ""
     },
     "contentHash": "ca92d61c7390e1419ad415f06852c252541faed97690256a47d1db3e160a932c",
-    "revision": 2,
-    "amended": true,
+    "revision": 1,
+    "amended": false,
     "native": false,
     "collection": "source-details"
    },
@@ -47186,13 +47694,17 @@
      "end": ""
     },
     "imageReviewed": true,
-    "contentHash": "f94fba689222fb8066f0545f1a1f2daac857d842baf6ae6e2d29e4c794b6a8da",
+    "contentHash": "fa022ab7d4e2fa0a3dd343b0d5f16fb6a0acd5c5f2b8dac83c414971cf16a45e",
     "revision": 5,
     "amended": true,
     "native": false,
     "collection": "source-details"
    },
-   "schedule": null,
+   "schedule": {
+    "start": "2026-11-14T10:00",
+    "end": "2026-11-15T18:00",
+    "timeBasis": "player-local"
+   },
    "activities": [],
    "bonuses": [],
    "research": [],
@@ -47280,13 +47792,17 @@
      "end": ""
     },
     "imageReviewed": true,
-    "contentHash": "875a6417602afc4c91856ace3a7599f4a9b5f1c0a7fc9da4cfee3182eedf8684",
+    "contentHash": "2331f519c4c9500ef0322558616a75ff256a1651de836d1dd61711fd5750a53b",
     "revision": 1,
     "amended": false,
     "native": false,
     "collection": "source-details"
    },
-   "schedule": null,
+   "schedule": {
+    "start": "2026-10-04T00:00",
+    "end": "2027-04-30T23:59",
+    "timeBasis": "player-local"
+   },
    "activities": [],
    "bonuses": [],
    "research": [],
@@ -47463,13 +47979,17 @@
      "end": ""
     },
     "imageReviewed": true,
-    "contentHash": "07ebddaf5cc610d46cd171a0d08de25b9ccdeae64b089c7edb2e1dccba8c825f",
+    "contentHash": "62da86243569e2515510f61afedc496241e08bfa0d71e907a1488155a03c2332",
     "revision": 2,
     "amended": true,
     "native": false,
     "collection": "source-details"
    },
-   "schedule": null,
+   "schedule": {
+    "start": "2026-11-06T00:00",
+    "end": "2026-11-08T23:59",
+    "timeBasis": "player-local"
+   },
    "activities": [],
    "bonuses": [
     {
@@ -47586,13 +48106,17 @@
      "end": ""
     },
     "imageReviewed": true,
-    "contentHash": "11c46334adf775ffc3652b57aecba62b2726c55f6587221c221099c735835477",
+    "contentHash": "c67ff2b6fdaf3edb5b4396c5f2db9fb0262fccedf3bb1a7e284e5508b0bd2de4",
     "revision": 2,
     "amended": true,
     "native": false,
     "collection": "source-details"
    },
-   "schedule": null,
+   "schedule": {
+    "start": "2026-11-06T00:00",
+    "end": "2026-11-08T23:59",
+    "timeBasis": "player-local"
+   },
    "activities": [],
    "bonuses": [],
    "research": [
@@ -47687,13 +48211,17 @@
      "end": ""
     },
     "imageReviewed": true,
-    "contentHash": "54b5f0f5697679c7b80f0fa05808b4341d96044871b53c958b3cb23938ab49d9",
+    "contentHash": "0fd2334a426191da7bce6811cc96fa8a41c9e861305ea7f91f956c387abb2ef7",
     "revision": 1,
     "amended": false,
     "native": false,
     "collection": "source-details"
    },
-   "schedule": null,
+   "schedule": {
+    "start": "2026-11-14T00:00",
+    "end": "2026-11-15T23:59",
+    "timeBasis": "player-local"
+   },
    "activities": [],
    "bonuses": [],
    "research": [],
@@ -47766,13 +48294,17 @@
      "end": ""
     },
     "imageReviewed": true,
-    "contentHash": "3b419cb966911471b50fa3375195f21ed2e187dc4006098107a5934e72d5460c",
+    "contentHash": "8a953f93ce4c0dbc2a749cd791f4d365de77ba794c320558ec3d066c8d335517",
     "revision": 1,
     "amended": false,
     "native": false,
     "collection": "source-details"
    },
-   "schedule": null,
+   "schedule": {
+    "start": "2026-11-06T12:00",
+    "end": "2026-11-06T14:00",
+    "timeBasis": "player-local"
+   },
    "activities": [],
    "bonuses": [],
    "research": [],
@@ -48251,13 +48783,17 @@
      "end": ""
     },
     "imageReviewed": true,
-    "contentHash": "7a6af0ed6d9879d8c4e3f2ba8d14dcd2ce97f5b76227346f407ddded71c8b697",
+    "contentHash": "8e59f9dbbcdcc1a3b412ffda88fc01518a34abef5e86f6cc171245389cecd612",
     "revision": 2,
     "amended": true,
     "native": false,
     "collection": "source-details"
    },
-   "schedule": null,
+   "schedule": {
+    "start": "2026-10-03T00:00",
+    "end": "2026-10-04T23:59",
+    "timeBasis": "player-local"
+   },
    "activities": [],
    "bonuses": [
     {
@@ -48430,10 +48966,10 @@
    "eventId": "official:save-the-date-s25",
    "aliases": [],
    "family": "community-day",
-   "title": "Save the dates for next Season’s Community Days! — Pokémon GO",
+   "title": "Save the dates for next Season’s Community Days!",
    "dateText": "Saturday and Sunday, December 12–13, 2026",
    "completeness": "partial",
-   "lifecycle": "announced",
+   "lifecycle": "reference",
    "attendance": "",
    "location": null,
    "image": "https://lh3.googleusercontent.com/GMESDlJRw5GMsmroW_oK6TLXA4OerLjNY43b0JkjCoSXrez97CwCflnTBTh-uzMhJZYQvQbtA8nK8YPEknYHu0tearwDyBVUoi8",
@@ -48464,7 +49000,7 @@
     },
     "conflicts": [],
     "imageReviewed": true,
-    "contentHash": "0963c6c1dd2fab5b1226600bb68efe1b06b3905a7ae2ef5a836fa53c40cfe4f1",
+    "contentHash": "04124f622556b2a43eb2d799878594f7b8eec431265f876eff5394122f9fb945",
     "revision": 1,
     "amended": false,
     "collection": "source-details"
@@ -49319,7 +49855,11 @@
     "native": false,
     "collection": "source-details"
    },
-   "schedule": null,
+   "schedule": {
+    "start": "2026-11-09T00:00",
+    "end": "2026-11-13T23:59",
+    "timeBasis": "player-local"
+   },
    "activities": [],
    "bonuses": [],
    "research": [],
@@ -49447,7 +49987,11 @@
     "native": false,
     "collection": "source-details"
    },
-   "schedule": null,
+   "schedule": {
+    "start": "2026-11-09T00:00",
+    "end": "2026-11-13T23:59",
+    "timeBasis": "player-local"
+   },
    "activities": [],
    "bonuses": [],
    "research": [],
@@ -92736,6 +93280,16 @@
         "https://pokemongo.com/news/pokemon-champions-celebration-event-2026/"
        ],
        "status": "official"
+      },
+      {
+       "text": "Bagon 100% IV CP Level 20 660 Level 25 826 Weather boosted in",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-champions-celebration-event-2026/"
+       ],
+       "status": "single"
       }
      ],
      "eggs": [],
@@ -92751,6 +93305,16 @@
         "https://leekduck.com/events/pokemon-champions-celebration-event-2026/"
        ],
        "status": "official"
+      },
+      {
+       "text": "??? REWARD ×? Rare Candy ×?",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-champions-celebration-event-2026/"
+       ],
+       "status": "single"
       }
      ],
      "shiny": [
@@ -92873,9 +93437,9 @@
      "end": "2026-12-14"
     },
     "imageReviewed": true,
-    "contentHash": "57cdfb84a0c7667f6226735e267abecaf10577b763571869a28b318e9e40c957",
-    "revision": 3,
-    "amended": true,
+    "contentHash": "a25e2b4a9096efd68625e5ac6e0327aa388e5cdba9e00f63f3176c078ad7cf15",
+    "revision": 2,
+    "amended": false,
     "native": false,
     "collection": "world-events"
    },
@@ -92967,6 +93531,16 @@
       "https://leekduck.com/events/pokemon-champions-celebration-event-2026/"
      ],
      "status": "official"
+    },
+    {
+     "text": "??? REWARD ×? Rare Candy ×?",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/pokemon-champions-celebration-event-2026/"
+     ],
+     "status": "single"
     }
    ],
    "passes": [],
@@ -94804,6 +95378,16 @@
        "status": "official"
       },
       {
+       "text": "Super Max Debut",
+       "sources": [
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/tropical-paradise-2026/"
+       ],
+       "status": "official"
+      },
+      {
        "text": "Starting with the Tropical Paradise event, you’ll be able to increase Mega Slowbro’s Mega Level all the way up to Super Max Level for the first time in Pokémon GO! Learn more here .",
        "sources": [
         "official"
@@ -94815,6 +95399,26 @@
       },
       {
        "text": "Slowbro will now be able to use an additional Charged Attack, Chilling Water+, when it’s Mega Evolved.",
+       "sources": [
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/tropical-paradise-2026/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Trainer Battles : 45 power and guaranteed chance to decrease the opponent’s Attack by one stage.",
+       "sources": [
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/tropical-paradise-2026/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Raid Battles : 160 power",
        "sources": [
         "official"
        ],
@@ -94920,6 +95524,26 @@
         "https://pokemongo.com/news/tropical-paradise-2026/"
        ],
        "status": "official"
+      },
+      {
+       "text": "Alolan Diglett 100% IV CP Level 20 389 Level 25 486 Weather boosted in",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/tropical-paradise-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Frillish (Female) 100% IV CP Level 20 718 Level 25 898 Weather boosted in",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/tropical-paradise-2026/"
+       ],
+       "status": "single"
       },
       {
        "text": "Mega Slowbro is in Mega Raids from December 2 at 6:00 a.m. to December 8 at 10:00 p.m. local time.",
@@ -95043,26 +95667,6 @@
        "urls": [
         "https://pokemongo.com/news/tropical-paradise-2026/",
         "https://leekduck.com/events/tropical-paradise-2026/"
-       ],
-       "status": "official"
-      },
-      {
-       "text": "Trainer Battles : 45 power and guaranteed chance to decrease the opponent’s Attack by one stage.",
-       "sources": [
-        "official"
-       ],
-       "urls": [
-        "https://pokemongo.com/news/tropical-paradise-2026/"
-       ],
-       "status": "official"
-      },
-      {
-       "text": "Raid Battles : 160 power",
-       "sources": [
-        "official"
-       ],
-       "urls": [
-        "https://pokemongo.com/news/tropical-paradise-2026/"
        ],
        "status": "official"
       }
@@ -95538,9 +96142,9 @@
      "end": "2026-12-07"
     },
     "imageReviewed": true,
-    "contentHash": "ed6423db4d0e80849dc1b57ba8a1aeaf0c89e86961e3ccc792ebc89c309fb764",
-    "revision": 6,
-    "amended": true,
+    "contentHash": "ed2e7475aa74b57813590ceb42fbe7f2d84126d6e9f5648d7856bad99e7baf36",
+    "revision": 5,
+    "amended": false,
     "native": false,
     "collection": "world-events"
    },
@@ -96599,19 +97203,6 @@
      "collectionName": "Alolan Diglett"
     },
     {
-     "key": "592:base:none",
-     "speciesId": "592",
-     "formId": null,
-     "costumeId": null,
-     "shiny": "unknown",
-     "assetKey": null,
-     "name": "Frillish",
-     "label": null,
-     "debut": null,
-     "boostedShiny": null,
-     "collectionName": "Frillish"
-    },
-    {
      "key": "722:base:none",
      "speciesId": "722",
      "formId": null,
@@ -96668,11 +97259,11 @@
      "speciesId": "771",
      "formId": null,
      "costumeId": null,
-     "shiny": "yes",
+     "shiny": "unknown",
      "assetKey": null,
      "name": "Pyukumuku",
      "label": null,
-     "debut": true,
+     "debut": null,
      "boostedShiny": null,
      "collectionName": "Pyukumuku"
     },
@@ -96719,12 +97310,6 @@
    "encounters": [
     {
      "identityKey": "50:alola:none",
-     "method": "raid",
-     "activityId": "main",
-     "access": "unknown"
-    },
-    {
-     "identityKey": "592:base:none",
      "method": "raid",
      "activityId": "main",
      "access": "unknown"
@@ -96830,12 +97415,6 @@
     "raid": [
      {
       "identityKey": "50:alola:none",
-      "method": "raid",
-      "activityId": "main",
-      "access": "unknown"
-     },
-     {
-      "identityKey": "592:base:none",
       "method": "raid",
       "activityId": "main",
       "access": "unknown"
@@ -105365,7 +105944,7 @@
   },
   {
    "collection": "world-events",
-   "records": 63
+   "records": 59
   },
   {
    "collection": "regional-events",

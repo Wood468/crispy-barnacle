@@ -64,13 +64,21 @@ function placeOfStop(t) {
 }
 export const IN_PERSON = /pok[eé]mon[ -]run|city safari|safari zone|wild area|go fest|go tour|pok[eé]xciting|airport|in[- ]person|taking place at|venue|know before you go|anniversary|collaborat|partners? with|museum|stadium|pok[eé]mon center|go lab|\blab\b|tour\b|festival of lights|exclusive|only available in|limited to|stamp rall(?:y|ies)/i;
 export const SKIP_NEWS = /this week in|news this week|weekly roundup|pok[eé]mon news/i;
-// News about the game or its services, not an event a Trainer can attend: ticketing, app or feature changes,
-// "improvements", "a refreshed ... experience", gameplay notices. Checked on the title and the page address, so a
-// post with a non-English title is caught by its slug ("live-events-ticketing-improvements-2026").
-export const NOT_AN_EVENT = /\bticketing\b|\bimprovements?\b|\brefreshed\b|\b(?:app|feature|features|experience|gameplay)\s+(?:update|updates|improvements?|changes?|is here)\b|\bnew features?\b|\bnotice regarding\b/i;
+// News about the game or its services, not an event a Trainer can attend. Only the shapes seen so far: ticketing posts
+// ("A refreshed ticketing experience is here", "live-events-ticketing-improvements"), and app/feature updates that name
+// no venue, Wild Area, Global, Fest, Tour or city. Notices about a real event ("Notice Regarding Gameplay in Osaka During
+// ... Wild Area: Global", "Friday experience update for ... Wild Area: Mexico City") are not caught. Checked on the title
+// and the page address, so a post with a non-English title is caught by its slug.
+const TICKETING = /\bticketing\b/i;
+const APP_UPDATE = /\b(?:app|feature|features)\s+(?:update|updates|improvements?|changes?)\b|\bnew features?\b/i;
+const EVENT_SIGNAL = /\bwild area\b|\bglobal\b|\bfest\b|\btour\b|\bsafari\b|\bcity\b/i;
+function newsText(text) {
+  const t = String(text || "");
+  return TICKETING.test(t) || (APP_UPDATE.test(t) && !EVENT_SIGNAL.test(t) && !placeOf(t, ""));
+}
 export function isNewsNotEvent(title, url = "") {
   let slug = ""; try { slug = new URL(url).pathname.split("/").filter(Boolean).pop() || ""; } catch { /* no address */ }
-  return NOT_AN_EVENT.test(String(title || "")) || NOT_AN_EVENT.test(slug.replace(/[-_]+/g, " "));
+  return newsText(title) || newsText(slug.replace(/[-_]+/g, " "));
 }
 const SKIP = /community day|spotlight hour|raid hour|raid day|max monday|battle league|go pass|season |research breakthrough|shadow raid/i;
 

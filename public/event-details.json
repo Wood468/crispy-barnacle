@@ -23064,10 +23064,10 @@
     "eventId": "official:save-the-date-s25",
     "aliases": [],
     "family": "community-day",
-    "title": "Save the dates for next Season’s Community Days! — Pokémon GO",
+    "title": "Save the dates for next Season’s Community Days!",
     "dateText": "Saturday and Sunday, December 12–13, 2026",
     "completeness": "partial",
-    "lifecycle": "announced",
+    "lifecycle": "reference",
     "attendance": "",
     "location": null,
     "image": "https://lh3.googleusercontent.com/GMESDlJRw5GMsmroW_oK6TLXA4OerLjNY43b0JkjCoSXrez97CwCflnTBTh-uzMhJZYQvQbtA8nK8YPEknYHu0tearwDyBVUoi8",
@@ -23560,7 +23560,11 @@
      },
      "conflicts": []
     },
-    "schedule": null,
+    "schedule": {
+     "start": "2026-11-30T06:00",
+     "end": "2026-11-30T21:00",
+     "timeBasis": "player-local"
+    },
     "activities": [],
     "bonuses": [],
     "research": [],
@@ -24548,7 +24552,11 @@
      },
      "conflicts": []
     },
-    "schedule": null,
+    "schedule": {
+     "start": "2026-11-16T00:00",
+     "end": "2026-12-01T23:59",
+     "timeBasis": "player-local"
+    },
     "activities": [],
     "bonuses": [],
     "research": [],
@@ -28081,14 +28089,14 @@
     "title": "[Canceled] Max Monday",
     "dateText": "There is no Max Monday on November 16, 2026. The Dynamax Trails event is happening instead, so there are no Max Monday-specific bonuses, such as the guaranteed Rare Candy XL.",
     "completeness": "partial",
-    "lifecycle": "announced",
+    "lifecycle": "cancelled",
     "attendance": "",
     "location": null,
     "image": null,
     "notes": [],
     "internalValidation": {
      "warnings": [],
-     "lifecycleDeclared": false,
+     "lifecycleDeclared": true,
      "native": true,
      "fields": {
       "bonuses": [],
@@ -28112,7 +28120,11 @@
      },
      "conflicts": []
     },
-    "schedule": null,
+    "schedule": {
+     "start": "2026-11-16T00:00",
+     "end": "2026-11-16T23:59",
+     "timeBasis": "player-local"
+    },
     "activities": [],
     "bonuses": [],
     "research": [],
@@ -28244,7 +28256,11 @@
      },
      "conflicts": []
     },
-    "schedule": null,
+    "schedule": {
+     "start": "2026-11-18T18:00",
+     "end": "2026-11-18T19:00",
+     "timeBasis": "player-local"
+    },
     "activities": [],
     "bonuses": [],
     "research": [],
@@ -29793,7 +29809,11 @@
      },
      "conflicts": []
     },
-    "schedule": null,
+    "schedule": {
+     "start": "2026-11-04T00:00",
+     "end": "2026-11-08T23:59",
+     "timeBasis": "player-local"
+    },
     "activities": [],
     "bonuses": [],
     "research": [],
@@ -30576,7 +30596,11 @@
       "end": ""
      }
     },
-    "schedule": null,
+    "schedule": {
+     "start": "2026-11-05T00:00",
+     "end": "2026-11-05T23:59",
+     "timeBasis": "player-local"
+    },
     "activities": [],
     "bonuses": [],
     "research": [],

@@ -15,7 +15,7 @@ import { failRun } from "../fail-run.mjs";
 import { extractEncounters, mergeEncounters, reconcileActivityEncounters, posterFromHtml } from "./encounters.mjs";
 import catalogue from "../event-experience/build-catalogue.cjs";
 import eventAdapter from "../../public/event-adapter.js";
-import { announcementFromPage } from "./announcements.mjs";
+import { announcementFromPage, refineDetail } from "./announcements.mjs";
 import { selectArtwork } from "./artwork.mjs";
 import { applyLineCorrections } from "./corrections.mjs";
 import { pageArtworkIndex } from "./artwork.mjs";
@@ -121,7 +121,8 @@ const spanDays = (start, end) => (Date.parse(end + "T00:00:00Z") - Date.parse(st
 export function pageIsSubWindowOf(page, event) {
   const window = eventWindow(event);
   if (!window || spanDays(window.start, window.end) < LONG_EVENT_DAYS) return false;
-  const ranges = pageDateRanges(page, window.start);
+  // Only the page's own dates (its Dates section), never a date that happens to appear in its opening lines.
+  const ranges = pageDateRanges({ fields: page.fields, lines: [] }, window.start);
   return ranges.length > 0 && ranges.every(range => range.start >= window.start && range.end <= window.end &&
     spanDays(range.start, range.end) * 2 < spanDays(window.start, window.end));
 }
@@ -502,6 +503,39 @@ export function redirectedInto(record, { claimedUrls = new Set(), redirects = ne
   return urls.length > 0 && urls.every(url => redirects.has(url) && claimedUrls.has(redirects.get(url)));
 }
 
+// A page that now lands on a list or home page is gone, not moved: an event page that lost its detail ID, or any page
+// (official news included) served from a shorter path ("/news/x/" -> "/news/" or "/").
+const pathDepth = url => { try { return new URL(url).pathname.split("/").filter(Boolean).length; } catch { return 0; } };
+export function redirectedToListing(page, served) {
+  if (pageDetailId({ source: page.source, url: page.url }) && !pageDetailId({ source: page.source, url: served })) return true;
+  return pathDepth(served) < pathDepth(page.url);
+}
+
+// Redirect checks run before anything is written, so they are bounded: about 5 s per page and 60 s in all. A page not
+// checked in time is simply kept this run (unknown), never dropped.
+export async function probeRedirects(unread, redirects, { getPage: fetchPage, budgetMs = 60000, perCheckMs = 5000, delayMs = 400 } = {}) {
+  const started = Date.now(), entries = [...unread];
+  let checked = 0;
+  const within = (promise, ms) => new Promise((resolve, reject) => {
+    const timer = setTimeout(() => reject(new Error("timeout")), Math.max(0, ms));
+    Promise.resolve(promise).then(value => { clearTimeout(timer); resolve(value); }, error => { clearTimeout(timer); reject(error); });
+  });
+  for (const [key, url] of entries) {
+    const left = budgetMs - (Date.now() - started);
+    if (left <= 0) break;
+    try { const { url: served } = await within(fetchPage(url, perCheckMs), Math.min(perCheckMs, left)); if (normUrl(served) !== key) redirects.set(key, normUrl(served)); } catch { /* gone, unreachable or slow: unknown, keep */ }
+    checked++;
+    if (delayMs && checked < entries.length) await new Promise(r => setTimeout(r, Math.min(delayMs, Math.max(0, budgetMs - (Date.now() - started)))));
+  }
+  return { checked, skipped: entries.length - checked };
+}
+
+export function ownedByCurated(record, events) {
+  const owned = new Set((events || []).flatMap(e => Array.isArray(e.detailIds) ? e.detailIds : []));
+  const ids = (record.sources || []).map(source => pageDetailId({ source: sourceFor(source.url || "")?.id, url: source.url || "" }));
+  return ids.length > 0 && ids.every(id => id && owned.has(id));
+}
+
 export const isWorldNews = w => isNewsNotEvent(w.name) || ((w.sources || []).length > 0 && (w.sources || []).every(source => isNewsNotEvent("", source.url)));
 
 export function sourceBackedActivitiesFor(id, event, curatedById) {
@@ -540,7 +574,7 @@ async function main() {
       const served = servedUrl.replace(/[?#].*$/, "").replace(/\/?$/, "/");
       if (normUrl(served) !== normUrl(f.url)) {
         // An event page that now lands on a list or home page is gone, not moved: never read the list as the event.
-        if (pageDetailId({ source: f.source, url: f.url }) && !pageDetailId({ source: f.source, url: served })) continue;
+        if (redirectedToListing(f, served)) continue;
         redirects.set(normUrl(f.url), normUrl(served));
         if (pages.some(p => normUrl(p.url) === normUrl(served))) continue;
         f.url = served;
@@ -603,8 +637,9 @@ async function main() {
   for (const o of oldWorld) if (!world.some(w => w.id === o.id) && keepOldWorld(o, { cutoff, today, watchUrls, splitUrls })) world.push(o); // keep what a source stopped listing, for a while (until its end date when its official page is on the watch list)
   let rules = null; try { rules = JSON.parse(await readFile("data/event-aliases.json", "utf8")); } catch { /* no rulings yet */ }
   rules = { ...(rules || {}), different: [...((rules || {}).different || []), ...stopRulings] };
-  // News kept from earlier runs (ticketing, app or gameplay notices) is not an event either.
-  world = world.filter(w => !isWorldNews(w));
+  // News kept from earlier runs (ticketing, app or gameplay notices) is not an event either, and a world entry whose
+  // only pages are a curated event's own detail pages ("Raid Day December" = Clone Special Raid Day) is that event.
+  world = world.filter(w => !isWorldNews(w) && !ownedByCurated(w, events));
   const collapsed = collapseWorld(world, rules); world = collapsed.events.map(normaliseLegacyStatuses); // one event, one entry, however many sources or old ids; migrate retained legacy labels
   if (collapsed.merged.length) console.log("Joined duplicate events: " + collapsed.merged.map(m => m.dropped + " into " + m.kept).join("; "));
   // Short, readable names: headline-style titles from official news are tidied; data/name-overrides.json ({ id: name }) always wins.
@@ -633,10 +668,8 @@ async function main() {
   for (const w of world) if (String(w.end || w.start || "9999") >= today) consider(w.sources);
   for (const [id, v] of Object.entries(old).sort(([, a], [, b]) => String(b.updated || "").localeCompare(String(a.updated || ""))))
     if (!byEvent.has(id) && recentDetail(v) && !absorbedRecord(v, id, { claimedUrls, redirects })) consider(v.sources);
-  for (const [key, url] of unread) {
-    try { const { url: served } = await getPage(url); if (normUrl(served) !== key) redirects.set(key, normUrl(served)); } catch { /* gone or unreachable: unknown, keep */ }
-    await new Promise(r => setTimeout(r, 400));
-  }
+  const probe = await probeRedirects(unread, redirects, { getPage });
+  if (probe.skipped) console.log(`Redirect checks: ${probe.checked} done, ${probe.skipped} left for a later run (time budget).`);
   const redirectedWorld = world.filter(w => redirectedInto(w, { claimedUrls, redirects }));
   if (redirectedWorld.length) console.log("Dropped world entries whose page now redirects to a read event: " + redirectedWorld.map(w => w.id).join(", "));
   world = world.filter(w => !redirectedWorld.includes(w));
@@ -726,6 +759,7 @@ async function main() {
   const twinOfCurated = id => sameRulings.some(pair => Array.isArray(pair) && pair.includes(id) && pair.some(other => other !== id && out[other] && byEvent.has(other)));
   for (const [id, v] of Object.entries(old)) if (!out[id] && !absorbedRecord(v, id, { claimedUrls, redirects, twinOfCurated }) && recentDetail(v)) out[id] = normaliseLegacyStatuses(v); // keep recent entries a source stopped listing, with current terminology
   try { applyLineCorrections(out, JSON.parse(await readFile("data/line-corrections.json", "utf8")).lines); } catch { /* optional */ }
+  for (const detail of Object.values(out)) refineDetail(detail, { today: now.slice(0, 10) }); // names, cancelled, news, written dates
   await mkdir("data", { recursive: true });
   await writeFile(OUT, JSON.stringify({ updated: now, events: out }, null, 1) + "\n");
   if (OUT === "public/event-details.json" && WORLD_OUT === "public/world-events.json") await catalogue.publish(undefined, { redirects: Object.fromEntries(redirects) });

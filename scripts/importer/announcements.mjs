@@ -1,8 +1,8 @@
 // Publish newly discovered event articles even when no curated event or venue exists yet.
 import {isAllowedOgImage} from '../../src/image-policy.js';
 import {sourceFor} from './sources.mjs';
-import {decode} from './text.mjs';
-import {isNewsNotEvent} from './world.mjs';
+import {decode,stripSiteSuffix} from './text.mjs';
+import {isNewsNotEvent,parseDateRange} from './world.mjs';
 import {extractEncounters,posterFromHtml,methodForHeading} from './encounters.mjs';
 import adapter from '../../public/event-adapter.js';
 import contract from '../../public/event-contract.js';
@@ -50,4 +50,41 @@ export function announcementFromPage(page,options={}){
  for(const activity of raw.activities){if(activity.schedule){try{clock.validateSchedule(activity.schedule);}catch(error){raw.internalValidation.warnings.push(activity.id+': '+error.message);activity.schedule=null;}}}
  // Invalid dates do not erase a newly announced event or invent an interval.
  try{return contract.normalize(raw);}catch(error){if(!/schedule|IANA|boundary|offset|local/i.test(error.message))throw error;raw.schedule=null;raw.internalValidation.warnings.push(error.message);return contract.normalize(raw);}
+}
+
+// Dates a source wrote in words but no structured schedule carried ("The Max Battle Day event will take place on
+// December 5, 2026 from 2 pm to 5 pm", or a Leek Duck address such as raidhour20261118 with "6:00 p.m. to 7:00 p.m.").
+// Player-local; without a time of day the whole days are used. Null when no date is found.
+const TIMES=/(\d{1,2})(?::(\d\d))?\s*([ap])\.?\s*m\.?(?:\s+local time)?\s*(?:to|until|–|-)\s*(?:approximately\s+)?(\d{1,2})(?::(\d\d))?\s*([ap])\.?\s*m\b/i;
+const clockOf=(h,m,ap)=>String((+h%12)+(ap.toLowerCase()==='p'?12:0)).padStart(2,'0')+':'+(m||'00');
+export function scheduleFromText(texts,url='',today=new Date().toISOString().slice(0,10)){
+ const lines=(texts||[]).map(t=>String(t||'')).filter(Boolean);
+ let dates=null,timeText='';
+ for(const text of lines){const r=parseDateRange(text,+today.slice(0,4));if(r){dates=r;timeText=text;break;}}
+ if(!dates){let slug='';try{slug=new URL(url).pathname.split('/').filter(Boolean).pop()||'';}catch{}
+  const m=/(20\d\d)-?(0[1-9]|1[0-2])-?(0[1-9]|[12]\d|3[01])(?!\d)/.exec(slug);if(!m)return null;
+  dates={start:m[1]+'-'+m[2]+'-'+m[3],end:m[1]+'-'+m[2]+'-'+m[3]};timeText=lines.find(t=>TIMES.test(t))||'';}
+ const t=TIMES.exec(timeText);
+ const schedule={start:dates.start+'T'+(t?clockOf(t[1],t[2],t[3]):'00:00'),end:dates.end+'T'+(t?clockOf(t[4],t[5],t[6]):'23:59'),timeBasis:'player-local'};
+ try{clock.validateSchedule(schedule);}catch{return null;}
+ return schedule.end>schedule.start?schedule:null;
+}
+// Applied to every published detail with an announcement model, each run: the official " — Pokémon GO" suffix goes,
+// a "[Canceled]" title is cancelled, a round-up of several events' dates ("Save the dates for next Season's Community
+// Days!") or ticketing/app news is reference material rather than an event, and dates written in the source are used.
+export function refineDetail(detail,{today=new Date().toISOString().slice(0,10)}={}){
+ if(!detail||typeof detail!=='object')return detail;
+ if(typeof detail.name==='string')detail.name=stripSiteSuffix(detail.name);
+ const model=detail.normalizedEvent;if(!model||typeof model!=='object')return detail;
+ model.title=stripSiteSuffix(model.title);
+ const url=((model.sources||[]).find(x=>x&&x.url)||{}).url||'';
+ const news=/\bsave the dates\b/i.test(model.title)||isNewsNotEvent(model.title,url);
+ if(/^\s*\[\s*cancell?ed\s*\]|^\s*cancell?ed\s*:/i.test(model.title)){model.lifecycle='cancelled';model.internalValidation={...(model.internalValidation||{}),lifecycleDeclared:true};}
+ else if(news)model.lifecycle='reference';
+ if(!model.schedule&&!news){
+  const texts=[model.dateText,...((detail.fields&&detail.fields.dates)||[]).map(row=>typeof row==='string'?row:row&&row.text)];
+  const schedule=scheduleFromText(texts,url,today);
+  if(schedule)model.schedule=schedule;
+ }
+ return detail;
 }
