@@ -1,12 +1,12 @@
 {
- "runAt": "2026-12-02T10:21:38.751Z",
+ "runAt": "2026-12-02T12:06:25.909Z",
  "artworkCoverage": {
-  "selected": 36,
-  "missing": 98,
+  "selected": 35,
+  "missing": 99,
   "legacyUnattributed": 2,
   "bySource": {
    "Leek Duck": 7,
-   "Pokémon GO (official)": 29
+   "Pokémon GO (official)": 28
   },
   "missingEvents": [
    {
@@ -274,6 +274,13 @@
     "name": "A refreshed ticketing experience is here—just in time for Pokémon GO Tour: Alola!",
     "sources": [
      "https://pokemongo.com/news/live-events-ticketing-improvements-2026/"
+    ]
+   },
+   {
+    "id": "official:community-meetups-go-wild-area-2026-details-asia-pacific",
+    "name": "Get ready for Pokémon GO Wild Area 2026: Global Community meetups in the Asia-Pacific region!",
+    "sources": [
+     "https://pokemongo.com/news/community-meetups-go-wild-area-2026-details-asia-pacific/"
     ]
    },
    {
@@ -723,7 +730,7 @@
  "pagesRead": 80,
  "events": 136,
  "worldEvents": 70,
- "worldSnapshotUpdated": "2026-12-02T10:21:38.746Z",
+ "worldSnapshotUpdated": "2026-12-02T12:06:25.901Z",
  "worldIds": [
   "w-pokemon-fossil-museum-2026",
   "w-pok-mon-fossil-museum-2026",
