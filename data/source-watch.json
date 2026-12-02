@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-02T05:03:58.595Z",
+ "updated": "2026-12-02T15:07:48.685Z",
  "status": [
   {
    "id": "hub",
    "state": "ok",
-   "items": 5
+   "items": 4
   },
   {
    "id": "miners-assets",
@@ -76,20 +76,6 @@
    "summary": "Gigantamax Inteleon returns to Pokémon GO for a Max Battle Day on Saturday, December 5, 2026, from 2:00 p.m. to 5:00 p.m. local time. For the first time, you could encounter a Shiny Gigantamax Inteleo",
    "pokemon": [
     "Inteleon"
-   ],
-   "notInOurData": []
-  },
-  {
-   "source": "hub",
-   "trust": "community",
-   "title": "Pokémon GO Twilight Wishes (2026)",
-   "link": "https://pokemongohub.net/post/event/twilight-wishes-2026/",
-   "date": "2026-11-24T08:55:29.000Z",
-   "summary": "Pokémon GO&#8217;s Twilight Wishes event runs from November 24 at 10:00 a.m. to November 30, 2026, at 8:00 p.m. local time, bringing back Sun Scarf Espeon and Moon Scarf Umbreon alongside Sun Crown an",
-   "pokemon": [
-    "Pikachu",
-    "Umbreon",
-    "Espeon"
    ],
    "notInOurData": []
   }

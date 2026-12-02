@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T05:04:00.761Z",
+ "updated": "2026-12-02T15:07:49.659Z",
  "recorded": [
   "pokemon-us",
   "pokemon-uk",
@@ -15,7 +15,7 @@
   {
    "id": "pokemon-uk",
    "state": "ok",
-   "links": 4
+   "links": 3
   },
   {
    "id": "pokemon-jp",
