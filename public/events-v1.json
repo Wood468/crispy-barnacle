@@ -14535,7 +14535,7 @@
     },
     "imageReviewed": true,
     "contentHash": "9c1e84fa3e57a9dc254240da56abb3e0fe3ea75b86697d72cfd7a5408efad52a",
-    "revision": 254,
+    "revision": 256,
     "amended": true,
     "native": false,
     "collection": "events"
@@ -44682,8 +44682,8 @@
      "end": "2026-11-08"
     },
     "imageReviewed": true,
-    "contentHash": "08b62b10a0591129bdbbc86622a9504fa51119de4f9b0c8c58200b66c8b0134d",
-    "revision": 22,
+    "contentHash": "0c9e31cd23cd0957303895380bfce71b8b40ac53f13b00b0bad157a0eadbfaef",
+    "revision": 23,
     "amended": false,
     "native": false,
     "collection": "worldEvents"
@@ -44783,7 +44783,7 @@
       "start": null,
       "end": null
      },
-     "checkedAt": "2026-12-01"
+     "checkedAt": "2026-12-02"
     },
     {
      "task": "Power up Dragon‑type Pokémon 5 times",
@@ -44818,7 +44818,7 @@
       "start": null,
       "end": null
      },
-     "checkedAt": "2026-12-01"
+     "checkedAt": "2026-12-02"
     },
     {
      "task": "Win 2 raids",
@@ -44857,7 +44857,7 @@
       "start": null,
       "end": null
      },
-     "checkedAt": "2026-12-01"
+     "checkedAt": "2026-12-02"
     },
     {
      "task": "Win a Max Battle",
@@ -44896,7 +44896,7 @@
       "start": null,
       "end": null
      },
-     "checkedAt": "2026-12-01"
+     "checkedAt": "2026-12-02"
     },
     {
      "task": "Catch 10 Steel‑type Pokémon",
@@ -44927,7 +44927,7 @@
       "start": null,
       "end": null
      },
-     "checkedAt": "2026-12-01"
+     "checkedAt": "2026-12-02"
     },
     {
      "task": "Catch a Hisuian Sliggoo",
@@ -44948,7 +44948,7 @@
       "start": null,
       "end": null
      },
-     "checkedAt": "2026-12-01"
+     "checkedAt": "2026-12-02"
     },
     {
      "task": "Hatch an Egg",
@@ -44976,7 +44976,7 @@
       "start": null,
       "end": null
      },
-     "checkedAt": "2026-12-01"
+     "checkedAt": "2026-12-02"
     },
     {
      "task": "Power up Steel‑type Pokémon 5 times",
@@ -45011,7 +45011,7 @@
       "start": null,
       "end": null
      },
-     "checkedAt": "2026-12-01"
+     "checkedAt": "2026-12-02"
     },
     {
      "task": "Use a Steel‑type Charged Attack in a battle",
@@ -45040,7 +45040,7 @@
       "start": null,
       "end": null
      },
-     "checkedAt": "2026-12-01"
+     "checkedAt": "2026-12-02"
     },
     {
      "task": "Explore 2 km",
@@ -45063,7 +45063,7 @@
       "start": null,
       "end": null
      },
-     "checkedAt": "2026-12-01"
+     "checkedAt": "2026-12-02"
     },
     {
      "task": "Use a Dragon‑type Charged Attack in a battle",
@@ -45085,7 +45085,7 @@
       "start": null,
       "end": null
      },
-     "checkedAt": "2026-12-01"
+     "checkedAt": "2026-12-02"
     },
     {
      "task": "Make an Excellent Throw",
@@ -45118,7 +45118,7 @@
       "start": null,
       "end": null
      },
-     "checkedAt": "2026-12-01"
+     "checkedAt": "2026-12-02"
     },
     {
      "text": "Two Timed Research experiences guide you through specially decorated PokéStops across the city. Spin the corresponding stops to progress; these can also help you navigate between Stamp Rally locations.",
@@ -47695,7 +47695,7 @@
     },
     "imageReviewed": true,
     "contentHash": "5ef2469d0bea8fc2039b70990141252fa3192ca3c7909b2b4a02b856cb222a87",
-    "revision": 269,
+    "revision": 271,
     "amended": true,
     "native": false,
     "collection": "source-details"
@@ -52197,18 +52197,12 @@
        "sources": [
         "leekduck"
        ],
-       "urls": [
-        "https://leekduck.com/events/season-24-twilight-trails/"
-       ],
        "status": "single"
       },
       {
        "text": "Rank 1: One additional Candy for trading Pokémon",
        "sources": [
         "leekduck"
-       ],
-       "urls": [
-        "https://leekduck.com/events/season-24-twilight-trails/"
        ],
        "status": "single"
       },
@@ -52217,9 +52211,6 @@
        "sources": [
         "leekduck"
        ],
-       "urls": [
-        "https://leekduck.com/events/season-24-twilight-trails/"
-       ],
        "status": "single"
       },
       {
@@ -52227,18 +52218,12 @@
        "sources": [
         "leekduck"
        ],
-       "urls": [
-        "https://leekduck.com/events/season-24-twilight-trails/"
-       ],
        "status": "single"
       },
       {
        "text": "Rank 75: Increased XP and Stardust from hatching Eggs",
        "sources": [
         "leekduck"
-       ],
-       "urls": [
-        "https://leekduck.com/events/season-24-twilight-trails/"
        ],
        "status": "single"
       }
@@ -52249,18 +52234,12 @@
        "sources": [
         "leekduck"
        ],
-       "urls": [
-        "https://leekduck.com/events/season-24-twilight-trails/"
-       ],
        "status": "single"
       },
       {
        "text": "Be on the lookout for Maschiff , Mabosstiff , and more!",
        "sources": [
         "leekduck"
-       ],
-       "urls": [
-        "https://leekduck.com/events/season-24-twilight-trails/"
        ],
        "status": "single"
       },
@@ -52269,9 +52248,6 @@
        "sources": [
         "leekduck"
        ],
-       "urls": [
-        "https://leekduck.com/events/season-24-twilight-trails/"
-       ],
        "status": "single"
       },
       {
@@ -52279,18 +52255,12 @@
        "sources": [
         "leekduck"
        ],
-       "urls": [
-        "https://leekduck.com/events/season-24-twilight-trails/"
-       ],
        "status": "single"
       },
       {
        "text": "As the Seasons change, you may find different Pokémon appearing in your area. Explore during Twilight Trails to see what discoveries await!",
        "sources": [
         "leekduck"
-       ],
-       "urls": [
-        "https://leekduck.com/events/season-24-twilight-trails/"
        ],
        "status": "single"
       }
@@ -52302,18 +52272,12 @@
        "sources": [
         "leekduck"
        ],
-       "urls": [
-        "https://leekduck.com/events/season-24-twilight-trails/"
-       ],
        "status": "single"
       },
       {
        "text": "There are more Pokémon appearing in Eggs than the ones listed.",
        "sources": [
         "leekduck"
-       ],
-       "urls": [
-        "https://leekduck.com/events/season-24-twilight-trails/"
        ],
        "status": "single"
       },
@@ -52322,18 +52286,12 @@
        "sources": [
         "leekduck"
        ],
-       "urls": [
-        "https://leekduck.com/events/season-24-twilight-trails/"
-       ],
        "status": "single"
       },
       {
        "text": "Indeedee (Male)",
        "sources": [
         "leekduck"
-       ],
-       "urls": [
-        "https://leekduck.com/events/season-24-twilight-trails/"
        ],
        "status": "single"
       },
@@ -52342,18 +52300,12 @@
        "sources": [
         "leekduck"
        ],
-       "urls": [
-        "https://leekduck.com/events/season-24-twilight-trails/"
-       ],
        "status": "single"
       },
       {
        "text": "Galarian Meowth",
        "sources": [
         "leekduck"
-       ],
-       "urls": [
-        "https://leekduck.com/events/season-24-twilight-trails/"
        ],
        "status": "single"
       },
@@ -52362,18 +52314,12 @@
        "sources": [
         "leekduck"
        ],
-       "urls": [
-        "https://leekduck.com/events/season-24-twilight-trails/"
-       ],
        "status": "single"
       },
       {
        "text": "Galarian Stunfisk",
        "sources": [
         "leekduck"
-       ],
-       "urls": [
-        "https://leekduck.com/events/season-24-twilight-trails/"
        ],
        "status": "single"
       },
@@ -52382,18 +52328,12 @@
        "sources": [
         "leekduck"
        ],
-       "urls": [
-        "https://leekduck.com/events/season-24-twilight-trails/"
-       ],
        "status": "single"
       },
       {
        "text": "Galarian Slowpoke",
        "sources": [
         "leekduck"
-       ],
-       "urls": [
-        "https://leekduck.com/events/season-24-twilight-trails/"
        ],
        "status": "single"
       },
@@ -52402,18 +52342,12 @@
        "sources": [
         "leekduck"
        ],
-       "urls": [
-        "https://leekduck.com/events/season-24-twilight-trails/"
-       ],
        "status": "single"
       },
       {
        "text": "Galarian Corsola",
        "sources": [
         "leekduck"
-       ],
-       "urls": [
-        "https://leekduck.com/events/season-24-twilight-trails/"
        ],
        "status": "single"
       }
@@ -52423,9 +52357,6 @@
        "text": "Complete Field Research to unlock Research Breakthrough encounters with one of a variety of Season-themed Pokémon. Find out where your trail leads you each week!",
        "sources": [
         "leekduck"
-       ],
-       "urls": [
-        "https://leekduck.com/events/season-24-twilight-trails/"
        ],
        "status": "single"
       }
@@ -52439,9 +52370,6 @@
        "sources": [
         "leekduck"
        ],
-       "urls": [
-        "https://leekduck.com/events/season-24-twilight-trails/"
-       ],
        "status": "single"
       },
       {
@@ -52449,18 +52377,12 @@
        "sources": [
         "leekduck"
        ],
-       "urls": [
-        "https://leekduck.com/events/season-24-twilight-trails/"
-       ],
        "status": "single"
       },
       {
        "text": "The GO Pass Deluxe , a paid version of the GO Pass, will be available for Trainers looking for upgraded rewards and faster progression.",
        "sources": [
         "leekduck"
-       ],
-       "urls": [
-        "https://leekduck.com/events/season-24-twilight-trails/"
        ],
        "status": "single"
       }
@@ -52471,12 +52393,10 @@
        "sources": [
         "leekduck"
        ],
-       "urls": [
-        "https://leekduck.com/events/season-24-twilight-trails/"
-       ],
        "status": "single"
       }
-     ]
+     ],
+     "researchTasks": []
     },
     "info": [],
     "detailRefs": [
@@ -52487,8 +52407,8 @@
      "end": ""
     },
     "imageReviewed": true,
-    "contentHash": "1ff725ac746356538200fae5e71319b74088b536eeabdd5c6340525d75b4847e",
-    "revision": 5,
+    "contentHash": "8fe276646d3548a64bc2a0f3bd6a416bccff1cb06aad28c52d41633b50d963ee",
+    "revision": 6,
     "amended": false,
     "native": false,
     "collection": "source-details"
@@ -52501,18 +52421,12 @@
      "sources": [
       "leekduck"
      ],
-     "urls": [
-      "https://leekduck.com/events/season-24-twilight-trails/"
-     ],
      "status": "single"
     },
     {
      "text": "Rank 1: One additional Candy for trading Pokémon",
      "sources": [
       "leekduck"
-     ],
-     "urls": [
-      "https://leekduck.com/events/season-24-twilight-trails/"
      ],
      "status": "single"
     },
@@ -52521,9 +52435,6 @@
      "sources": [
       "leekduck"
      ],
-     "urls": [
-      "https://leekduck.com/events/season-24-twilight-trails/"
-     ],
      "status": "single"
     },
     {
@@ -52531,18 +52442,12 @@
      "sources": [
       "leekduck"
      ],
-     "urls": [
-      "https://leekduck.com/events/season-24-twilight-trails/"
-     ],
      "status": "single"
     },
     {
      "text": "Rank 75: Increased XP and Stardust from hatching Eggs",
      "sources": [
       "leekduck"
-     ],
-     "urls": [
-      "https://leekduck.com/events/season-24-twilight-trails/"
      ],
      "status": "single"
     }
@@ -52552,9 +52457,6 @@
      "text": "Complete Field Research to unlock Research Breakthrough encounters with one of a variety of Season-themed Pokémon. Find out where your trail leads you each week!",
      "sources": [
       "leekduck"
-     ],
-     "urls": [
-      "https://leekduck.com/events/season-24-twilight-trails/"
      ],
      "status": "single"
     }
@@ -52566,9 +52468,6 @@
      "sources": [
       "leekduck"
      ],
-     "urls": [
-      "https://leekduck.com/events/season-24-twilight-trails/"
-     ],
      "status": "single"
     },
     {
@@ -52576,18 +52475,12 @@
      "sources": [
       "leekduck"
      ],
-     "urls": [
-      "https://leekduck.com/events/season-24-twilight-trails/"
-     ],
      "status": "single"
     },
     {
      "text": "The GO Pass Deluxe , a paid version of the GO Pass, will be available for Trainers looking for upgraded rewards and faster progression.",
      "sources": [
       "leekduck"
-     ],
-     "urls": [
-      "https://leekduck.com/events/season-24-twilight-trails/"
      ],
      "status": "single"
     }
@@ -58512,8 +58405,8 @@
      "end": "2026-10-24T23:59"
     },
     "imageReviewed": true,
-    "contentHash": "8db08afaddf560bc1a02fe9a812dd236be68aa6105cfbcd0f28885a7adc4d9cf",
-    "revision": 15,
+    "contentHash": "a336a173227f55696a4e2420cb3da0e71c815117d22ac4f13f589f42dfdf1556",
+    "revision": 16,
     "amended": false,
     "native": false,
     "collection": "events"
@@ -58634,7 +58527,7 @@
       "start": "2026-10-19T17:00",
       "end": "2026-10-24T23:59"
      },
-     "checkedAt": "2026-12-01"
+     "checkedAt": "2026-12-02"
     },
     {
      "task": "Use a Star Piece",
@@ -58665,7 +58558,7 @@
       "start": "2026-10-19T17:00",
       "end": "2026-10-24T23:59"
      },
-     "checkedAt": "2026-12-01"
+     "checkedAt": "2026-12-02"
     },
     {
      "task": "Claim Reward!",
@@ -58696,7 +58589,7 @@
       "start": "2026-10-19T17:00",
       "end": "2026-10-24T23:59"
      },
-     "checkedAt": "2026-12-01"
+     "checkedAt": "2026-12-02"
     },
     {
      "task": "Use a Star Piece",
@@ -58727,7 +58620,7 @@
       "start": "2026-10-19T17:00",
       "end": "2026-10-24T23:59"
      },
-     "checkedAt": "2026-12-01"
+     "checkedAt": "2026-12-02"
     },
     {
      "task": "Use a Star Piece",
@@ -58758,7 +58651,7 @@
       "start": "2026-10-19T17:00",
       "end": "2026-10-24T23:59"
      },
-     "checkedAt": "2026-12-01"
+     "checkedAt": "2026-12-02"
     },
     {
      "task": "Use a Star Piece",
@@ -58789,7 +58682,7 @@
       "start": "2026-10-19T17:00",
       "end": "2026-10-24T23:59"
      },
-     "checkedAt": "2026-12-01"
+     "checkedAt": "2026-12-02"
     },
     {
      "task": "Use a Star Piece",
@@ -58820,7 +58713,7 @@
       "start": "2026-10-19T17:00",
       "end": "2026-10-24T23:59"
      },
-     "checkedAt": "2026-12-01"
+     "checkedAt": "2026-12-02"
     },
     {
      "task": "Use a Star Piece",
@@ -58851,7 +58744,7 @@
       "start": "2026-10-19T17:00",
       "end": "2026-10-24T23:59"
      },
-     "checkedAt": "2026-12-01"
+     "checkedAt": "2026-12-02"
     },
     {
      "text": "Free Timed Research is available during Minior Showers, rewarding a Star Piece and a total of 116,100 Stardust .",
@@ -60313,6 +60206,93 @@
   },
   {
    "schemaVersion": 1,
+   "eventId": "official:community-meetups-go-wild-area-2026-details-asia-pacific",
+   "aliases": [],
+   "family": "wild-area",
+   "title": "Get ready for Pokémon GO Wild Area 2026: Global Community meetups in the Asia-Pacific region!",
+   "dateText": "",
+   "completeness": "partial",
+   "lifecycle": "reference",
+   "attendance": "",
+   "location": null,
+   "image": null,
+   "notes": [],
+   "internalValidation": {
+    "warnings": [],
+    "lifecycleDeclared": true,
+    "highlights": [],
+    "conflicts": [],
+    "fields": {
+     "bonuses": [],
+     "featured": [],
+     "raids": [],
+     "eggs": [],
+     "research": [],
+     "shiny": [],
+     "moves": [],
+     "costumes": [
+      {
+       "text": "The best way to experience Pokémon GO Wild Area is in-person. Meet you out there, Trainers!",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "—The Pokémon GO team",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      }
+     ],
+     "tickets": [],
+     "dates": [
+      {
+       "text": "Suwon, Korea Date: November 14 and November 15, 2026 Location: Time Villas Suwon, 134 Sehwa-ro, Gwonseon-gu, Suwon-si, Gyeonggi-do, South Korea Time: 10:00 a.m. – 6:00 p.m. (local time) *Event details can be found here .",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      }
+     ],
+     "researchTasks": []
+    },
+    "info": [],
+    "detailRefs": [
+     "official:community-meetups-go-wild-area-2026-details-asia-pacific"
+    ],
+    "legacyDates": {
+     "start": "",
+     "end": ""
+    },
+    "imageReviewed": true,
+    "contentHash": "f94fba689222fb8066f0545f1a1f2daac857d842baf6ae6e2d29e4c794b6a8da",
+    "revision": 2,
+    "amended": true,
+    "native": false,
+    "collection": "source-details"
+   },
+   "schedule": null,
+   "activities": [],
+   "bonuses": [],
+   "research": [],
+   "passes": [],
+   "tickets": [],
+   "sources": [
+    {
+     "id": "official",
+     "name": "Pokémon GO (official)",
+     "trust": "official",
+     "url": "https://pokemongo.com/news/community-meetups-go-wild-area-2026-details-asia-pacific/"
+    }
+   ],
+   "pokemon": [],
+   "encounters": [],
+   "groups": {}
+  },
+  {
+   "schemaVersion": 1,
    "eventId": "official:european-space-agency-event",
    "aliases": [],
    "family": "other",
@@ -60913,6 +60893,276 @@
      "name": "Pokémon GO (official)",
      "trust": "official",
      "url": "https://pokemongo.com/news/gowildarea-mexicocity-friday-update/"
+    }
+   ],
+   "pokemon": [],
+   "encounters": [],
+   "groups": {}
+  },
+  {
+   "schemaVersion": 1,
+   "eventId": "official:live-events-ticketing-improvements-2026",
+   "aliases": [],
+   "family": "go-tour",
+   "title": "A refreshed ticketing experience is here—just in time for Pokémon GO Tour: Alola!",
+   "dateText": "",
+   "completeness": "partial",
+   "lifecycle": "reference",
+   "attendance": "",
+   "location": null,
+   "image": null,
+   "notes": [],
+   "internalValidation": {
+    "warnings": [],
+    "lifecycleDeclared": true,
+    "highlights": [],
+    "conflicts": [],
+    "fields": {
+     "bonuses": [],
+     "featured": [],
+     "raids": [],
+     "eggs": [],
+     "research": [],
+     "shiny": [],
+     "moves": [],
+     "costumes": [
+      {
+       "text": "A new look doesn’t mean relearning everything. The following are unchanged.",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Your account . Sign in with the same Pokémon GO account you use today, and your past purchases come with you.",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Event formats and ticket types . Park Experience and City Explorer tickets, add-ons, and the events you love work the way they always have.",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Purchase restrictions . Ticket limits and child-account rules are the same as before.",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Payment . Checkout is still handled securely.",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      }
+     ],
+     "tickets": [
+      {
+       "text": "We’ve streamlined the purchase flow so you can get from “I want to go” to “I’m going” in fewer steps. Here’s how it works now.",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Pick your experience. Choose the ticket type you want, such as a Park Experience or a City Explorer ticket.",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Pick your day and time slot. Available options are shown clearly; anything sold out is grayed out so you don’t waste a click.",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Choose your ticket option. If there’s more than one ticket available for an event, you’ll see a short description of each so you know exactly what you’re getting.",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Add your ticket. Your own ticket is added automatically, and a cart appears so you can keep track as you go.",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "The same goes for add-ons—if some quantities aren’t available, we’ll keep your ticket purchase on track, remove what’s gone, and let you reallocate what’s left among your group before you pay.",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "A few quick tips to make sure your purchase goes smoothly for Pokémon GO Tour: Alola.",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Sign in early . Visit pokemongo.com/tickets before sales begin and make sure you can sign in. If you prefer, link the Pokémon GO app sign-in now so it’s one tap on the day.",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Know your crew . If you’re buying tickets for others, have your friends’ exact Trainer names handy so you can add them quickly.",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Decide before you check out . Pick your experience, day, and time slot ahead of time so your reserved window is all about paying, not debating.",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Keep an eye on the timer . You have four minutes to review and 10 minutes to pay once you’re in checkout. If it expires, don’t panic—you’ll be sent straight back to ticket selection.",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Check My Events afterward. Confirm your ticket, grab add-ons, and find your 2D code for pickup, all in one place.",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      }
+     ],
+     "dates": [],
+     "researchTasks": []
+    },
+    "info": [],
+    "detailRefs": [
+     "official:live-events-ticketing-improvements-2026"
+    ],
+    "legacyDates": {
+     "start": "",
+     "end": ""
+    },
+    "imageReviewed": true,
+    "contentHash": "d3a3b4718371ed6902f4d743f3c07b89e08d561bafe05fb7b27ce9eff7e37949",
+    "revision": 1,
+    "amended": false,
+    "native": false,
+    "collection": "source-details"
+   },
+   "schedule": null,
+   "activities": [],
+   "bonuses": [],
+   "research": [],
+   "passes": [],
+   "tickets": [
+    {
+     "text": "We’ve streamlined the purchase flow so you can get from “I want to go” to “I’m going” in fewer steps. Here’s how it works now.",
+     "sources": [
+      "official"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Pick your experience. Choose the ticket type you want, such as a Park Experience or a City Explorer ticket.",
+     "sources": [
+      "official"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Pick your day and time slot. Available options are shown clearly; anything sold out is grayed out so you don’t waste a click.",
+     "sources": [
+      "official"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Choose your ticket option. If there’s more than one ticket available for an event, you’ll see a short description of each so you know exactly what you’re getting.",
+     "sources": [
+      "official"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Add your ticket. Your own ticket is added automatically, and a cart appears so you can keep track as you go.",
+     "sources": [
+      "official"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "The same goes for add-ons—if some quantities aren’t available, we’ll keep your ticket purchase on track, remove what’s gone, and let you reallocate what’s left among your group before you pay.",
+     "sources": [
+      "official"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "A few quick tips to make sure your purchase goes smoothly for Pokémon GO Tour: Alola.",
+     "sources": [
+      "official"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Sign in early . Visit pokemongo.com/tickets before sales begin and make sure you can sign in. If you prefer, link the Pokémon GO app sign-in now so it’s one tap on the day.",
+     "sources": [
+      "official"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Know your crew . If you’re buying tickets for others, have your friends’ exact Trainer names handy so you can add them quickly.",
+     "sources": [
+      "official"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Decide before you check out . Pick your experience, day, and time slot ahead of time so your reserved window is all about paying, not debating.",
+     "sources": [
+      "official"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Keep an eye on the timer . You have four minutes to review and 10 minutes to pay once you’re in checkout. If it expires, don’t panic—you’ll be sent straight back to ticket selection.",
+     "sources": [
+      "official"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Check My Events afterward. Confirm your ticket, grab add-ons, and find your 2D code for pickup, all in one place.",
+     "sources": [
+      "official"
+     ],
+     "status": "official"
+    }
+   ],
+   "sources": [
+    {
+     "id": "official",
+     "name": "Pokémon GO (official)",
+     "trust": "official",
+     "url": "https://pokemongo.com/news/live-events-ticketing-improvements-2026/"
     }
    ],
    "pokemon": [],
@@ -69820,18 +70070,12 @@
        "sources": [
         "leekduck"
        ],
-       "urls": [
-        "https://leekduck.com/events/season-24-twilight-trails/"
-       ],
        "status": "single"
       },
       {
        "text": "Rank 1: One additional Candy for trading Pokémon",
        "sources": [
         "leekduck"
-       ],
-       "urls": [
-        "https://leekduck.com/events/season-24-twilight-trails/"
        ],
        "status": "single"
       },
@@ -69840,9 +70084,6 @@
        "sources": [
         "leekduck"
        ],
-       "urls": [
-        "https://leekduck.com/events/season-24-twilight-trails/"
-       ],
        "status": "single"
       },
       {
@@ -69850,18 +70091,12 @@
        "sources": [
         "leekduck"
        ],
-       "urls": [
-        "https://leekduck.com/events/season-24-twilight-trails/"
-       ],
        "status": "single"
       },
       {
        "text": "Rank 75: Increased XP and Stardust from hatching Eggs",
        "sources": [
         "leekduck"
-       ],
-       "urls": [
-        "https://leekduck.com/events/season-24-twilight-trails/"
        ],
        "status": "single"
       }
@@ -69872,18 +70107,12 @@
        "sources": [
         "leekduck"
        ],
-       "urls": [
-        "https://leekduck.com/events/season-24-twilight-trails/"
-       ],
        "status": "single"
       },
       {
        "text": "Be on the lookout for Maschiff , Mabosstiff , and more!",
        "sources": [
         "leekduck"
-       ],
-       "urls": [
-        "https://leekduck.com/events/season-24-twilight-trails/"
        ],
        "status": "single"
       },
@@ -69892,9 +70121,6 @@
        "sources": [
         "leekduck"
        ],
-       "urls": [
-        "https://leekduck.com/events/season-24-twilight-trails/"
-       ],
        "status": "single"
       },
       {
@@ -69902,18 +70128,12 @@
        "sources": [
         "leekduck"
        ],
-       "urls": [
-        "https://leekduck.com/events/season-24-twilight-trails/"
-       ],
        "status": "single"
       },
       {
        "text": "As the Seasons change, you may find different Pokémon appearing in your area. Explore during Twilight Trails to see what discoveries await!",
        "sources": [
         "leekduck"
-       ],
-       "urls": [
-        "https://leekduck.com/events/season-24-twilight-trails/"
        ],
        "status": "single"
       }
@@ -69925,18 +70145,12 @@
        "sources": [
         "leekduck"
        ],
-       "urls": [
-        "https://leekduck.com/events/season-24-twilight-trails/"
-       ],
        "status": "single"
       },
       {
        "text": "There are more Pokémon appearing in Eggs than the ones listed.",
        "sources": [
         "leekduck"
-       ],
-       "urls": [
-        "https://leekduck.com/events/season-24-twilight-trails/"
        ],
        "status": "single"
       },
@@ -69945,18 +70159,12 @@
        "sources": [
         "leekduck"
        ],
-       "urls": [
-        "https://leekduck.com/events/season-24-twilight-trails/"
-       ],
        "status": "single"
       },
       {
        "text": "Indeedee (Male)",
        "sources": [
         "leekduck"
-       ],
-       "urls": [
-        "https://leekduck.com/events/season-24-twilight-trails/"
        ],
        "status": "single"
       },
@@ -69965,18 +70173,12 @@
        "sources": [
         "leekduck"
        ],
-       "urls": [
-        "https://leekduck.com/events/season-24-twilight-trails/"
-       ],
        "status": "single"
       },
       {
        "text": "Galarian Meowth",
        "sources": [
         "leekduck"
-       ],
-       "urls": [
-        "https://leekduck.com/events/season-24-twilight-trails/"
        ],
        "status": "single"
       },
@@ -69985,18 +70187,12 @@
        "sources": [
         "leekduck"
        ],
-       "urls": [
-        "https://leekduck.com/events/season-24-twilight-trails/"
-       ],
        "status": "single"
       },
       {
        "text": "Galarian Stunfisk",
        "sources": [
         "leekduck"
-       ],
-       "urls": [
-        "https://leekduck.com/events/season-24-twilight-trails/"
        ],
        "status": "single"
       },
@@ -70005,18 +70201,12 @@
        "sources": [
         "leekduck"
        ],
-       "urls": [
-        "https://leekduck.com/events/season-24-twilight-trails/"
-       ],
        "status": "single"
       },
       {
        "text": "Galarian Slowpoke",
        "sources": [
         "leekduck"
-       ],
-       "urls": [
-        "https://leekduck.com/events/season-24-twilight-trails/"
        ],
        "status": "single"
       },
@@ -70025,18 +70215,12 @@
        "sources": [
         "leekduck"
        ],
-       "urls": [
-        "https://leekduck.com/events/season-24-twilight-trails/"
-       ],
        "status": "single"
       },
       {
        "text": "Galarian Corsola",
        "sources": [
         "leekduck"
-       ],
-       "urls": [
-        "https://leekduck.com/events/season-24-twilight-trails/"
        ],
        "status": "single"
       }
@@ -70046,9 +70230,6 @@
        "text": "Complete Field Research to unlock Research Breakthrough encounters with one of a variety of Season-themed Pokémon. Find out where your trail leads you each week!",
        "sources": [
         "leekduck"
-       ],
-       "urls": [
-        "https://leekduck.com/events/season-24-twilight-trails/"
        ],
        "status": "single"
       }
@@ -70062,9 +70243,6 @@
        "sources": [
         "leekduck"
        ],
-       "urls": [
-        "https://leekduck.com/events/season-24-twilight-trails/"
-       ],
        "status": "single"
       },
       {
@@ -70072,18 +70250,12 @@
        "sources": [
         "leekduck"
        ],
-       "urls": [
-        "https://leekduck.com/events/season-24-twilight-trails/"
-       ],
        "status": "single"
       },
       {
        "text": "The GO Pass Deluxe , a paid version of the GO Pass, will be available for Trainers looking for upgraded rewards and faster progression.",
        "sources": [
         "leekduck"
-       ],
-       "urls": [
-        "https://leekduck.com/events/season-24-twilight-trails/"
        ],
        "status": "single"
       }
@@ -70094,12 +70266,10 @@
        "sources": [
         "leekduck"
        ],
-       "urls": [
-        "https://leekduck.com/events/season-24-twilight-trails/"
-       ],
        "status": "single"
       }
-     ]
+     ],
+     "researchTasks": []
     },
     "info": [],
     "detailRefs": [],
@@ -70108,8 +70278,8 @@
      "end": "2026-12-01T10:00"
     },
     "imageReviewed": true,
-    "contentHash": "40733607c5d67fa9b9fdc20a3ff3ee1d81a8b9baa50485febc0980b683b9210b",
-    "revision": 5,
+    "contentHash": "e46d858a4fbdd3b7df22b9068dcb0d1350afba3f21112c2ceec926fb4e4f8a84",
+    "revision": 6,
     "amended": false,
     "native": false,
     "collection": "season"
@@ -70126,18 +70296,12 @@
      "sources": [
       "leekduck"
      ],
-     "urls": [
-      "https://leekduck.com/events/season-24-twilight-trails/"
-     ],
      "status": "single"
     },
     {
      "text": "Rank 1: One additional Candy for trading Pokémon",
      "sources": [
       "leekduck"
-     ],
-     "urls": [
-      "https://leekduck.com/events/season-24-twilight-trails/"
      ],
      "status": "single"
     },
@@ -70146,9 +70310,6 @@
      "sources": [
       "leekduck"
      ],
-     "urls": [
-      "https://leekduck.com/events/season-24-twilight-trails/"
-     ],
      "status": "single"
     },
     {
@@ -70156,18 +70317,12 @@
      "sources": [
       "leekduck"
      ],
-     "urls": [
-      "https://leekduck.com/events/season-24-twilight-trails/"
-     ],
      "status": "single"
     },
     {
      "text": "Rank 75: Increased XP and Stardust from hatching Eggs",
      "sources": [
       "leekduck"
-     ],
-     "urls": [
-      "https://leekduck.com/events/season-24-twilight-trails/"
      ],
      "status": "single"
     }
@@ -70177,9 +70332,6 @@
      "text": "Complete Field Research to unlock Research Breakthrough encounters with one of a variety of Season-themed Pokémon. Find out where your trail leads you each week!",
      "sources": [
       "leekduck"
-     ],
-     "urls": [
-      "https://leekduck.com/events/season-24-twilight-trails/"
      ],
      "status": "single"
     }
@@ -70191,9 +70343,6 @@
      "sources": [
       "leekduck"
      ],
-     "urls": [
-      "https://leekduck.com/events/season-24-twilight-trails/"
-     ],
      "status": "single"
     },
     {
@@ -70201,18 +70350,12 @@
      "sources": [
       "leekduck"
      ],
-     "urls": [
-      "https://leekduck.com/events/season-24-twilight-trails/"
-     ],
      "status": "single"
     },
     {
      "text": "The GO Pass Deluxe , a paid version of the GO Pass, will be available for Trainers looking for upgraded rewards and faster progression.",
      "sources": [
       "leekduck"
-     ],
-     "urls": [
-      "https://leekduck.com/events/season-24-twilight-trails/"
      ],
      "status": "single"
     }
@@ -77434,8 +77577,8 @@
      "end": "2026-11-08"
     },
     "imageReviewed": true,
-    "contentHash": "7a50356a4925d574a2ec5886d9bc939e24adacfd0ecf844808fc3076cdddd2d3",
-    "revision": 25,
+    "contentHash": "e16de47bb95330ccd213b2e00c226506fd3aefa6a53f1efe13c4cab29820ff2a",
+    "revision": 26,
     "amended": false,
     "native": false,
     "collection": "events"
@@ -77561,7 +77704,7 @@
       "start": "2026-11-06T10:00",
       "end": "2026-11-08T18:00"
      },
-     "checkedAt": "2026-12-01"
+     "checkedAt": "2026-12-02"
     },
     {
      "task": "Catch 10 Steel‑type Pokémon",
@@ -77604,7 +77747,7 @@
       "start": "2026-11-06T10:00",
       "end": "2026-11-08T18:00"
      },
-     "checkedAt": "2026-12-01"
+     "checkedAt": "2026-12-02"
     },
     {
      "task": "Catch a Hisuian Sliggoo",
@@ -77637,7 +77780,7 @@
       "start": "2026-11-06T10:00",
       "end": "2026-11-08T18:00"
      },
-     "checkedAt": "2026-12-01"
+     "checkedAt": "2026-12-02"
     },
     {
      "task": "Explore 2 km",
@@ -77672,7 +77815,7 @@
       "start": "2026-11-06T10:00",
       "end": "2026-11-08T18:00"
      },
-     "checkedAt": "2026-12-01"
+     "checkedAt": "2026-12-02"
     },
     {
      "task": "Hatch an Egg",
@@ -77712,7 +77855,7 @@
       "start": "2026-11-06T10:00",
       "end": "2026-11-08T18:00"
      },
-     "checkedAt": "2026-12-01"
+     "checkedAt": "2026-12-02"
     },
     {
      "task": "Make an Excellent Throw",
@@ -77748,7 +77891,7 @@
       "start": "2026-11-06T10:00",
       "end": "2026-11-08T18:00"
      },
-     "checkedAt": "2026-12-01"
+     "checkedAt": "2026-12-02"
     },
     {
      "task": "Power up Dragon‑type Pokémon 5 times",
@@ -77781,7 +77924,7 @@
       "start": "2026-11-06T10:00",
       "end": "2026-11-08T18:00"
      },
-     "checkedAt": "2026-12-01"
+     "checkedAt": "2026-12-02"
     },
     {
      "task": "Power up Steel‑type Pokémon 5 times",
@@ -77828,7 +77971,7 @@
       "start": "2026-11-06T10:00",
       "end": "2026-11-08T18:00"
      },
-     "checkedAt": "2026-12-01"
+     "checkedAt": "2026-12-02"
     },
     {
      "task": "Use a Dragon‑type Charged Attack in a battle",
@@ -77862,7 +78005,7 @@
       "start": "2026-11-06T10:00",
       "end": "2026-11-08T18:00"
      },
-     "checkedAt": "2026-12-01"
+     "checkedAt": "2026-12-02"
     },
     {
      "task": "Use a Steel‑type Charged Attack in a battle",
@@ -77903,7 +78046,7 @@
       "start": "2026-11-06T10:00",
       "end": "2026-11-08T18:00"
      },
-     "checkedAt": "2026-12-01"
+     "checkedAt": "2026-12-02"
     },
     {
      "task": "Win 2 raids",
@@ -77946,7 +78089,7 @@
       "start": "2026-11-06T10:00",
       "end": "2026-11-08T18:00"
      },
-     "checkedAt": "2026-12-01"
+     "checkedAt": "2026-12-02"
     },
     {
      "task": "Win a Max Battle",
@@ -77988,7 +78131,7 @@
       "start": "2026-11-06T10:00",
       "end": "2026-11-08T18:00"
      },
-     "checkedAt": "2026-12-01"
+     "checkedAt": "2026-12-02"
     },
     {
      "text": "Two Timed Research experiences guide you through specially decorated PokéStops across the city. Spin the corresponding stops to progress; these can also help you navigate between Stamp Rally locations.",
@@ -84850,8 +84993,8 @@
      "end": "2026-12-07T20:00"
     },
     "imageReviewed": true,
-    "contentHash": "398e091e6b308cc65cd2ff2ac3642deb3e8d39a2c54421377a5d70a2d90ad94a",
-    "revision": 3,
+    "contentHash": "1b0d79d3bad28dfd0026ad7c6d7ea3b51ea5204c8555fe25f2aabaad04d8ce7e",
+    "revision": 4,
     "amended": false,
     "native": false,
     "collection": "events"
@@ -84944,7 +85087,7 @@
       "start": "2026-12-01T10:00",
       "end": "2026-12-07T20:00"
      },
-     "checkedAt": "2026-12-01"
+     "checkedAt": "2026-12-02"
     },
     {
      "task": "Catch 20 Grass‑ or Water‑type Pokémon",
@@ -84991,7 +85134,7 @@
       "start": "2026-12-01T10:00",
       "end": "2026-12-07T20:00"
      },
-     "checkedAt": "2026-12-01"
+     "checkedAt": "2026-12-02"
     },
     {
      "task": "Power up Water‑type Pokémon 10 times",
@@ -85022,7 +85165,7 @@
       "start": "2026-12-01T10:00",
       "end": "2026-12-07T20:00"
      },
-     "checkedAt": "2026-12-01"
+     "checkedAt": "2026-12-02"
     },
     {
      "task": "Win a raid",
@@ -85076,7 +85219,7 @@
       "start": "2026-12-01T10:00",
       "end": "2026-12-07T20:00"
      },
-     "checkedAt": "2026-12-01"
+     "checkedAt": "2026-12-02"
     },
     {
      "text": "Event-themed Field Research tasks will be available.",
@@ -86729,8 +86872,8 @@
      "end": "2026-11-30T20:00"
     },
     "imageReviewed": true,
-    "contentHash": "71f64d91f0ade7e3a692b41b6ad36216a9bfbf9cda54d537eb26da6478755eeb",
-    "revision": 10,
+    "contentHash": "392cd058431304714ef4228f9f26024186c172bfcdf1b6a90674ed1c291d96c3",
+    "revision": 11,
     "amended": false,
     "native": false,
     "collection": "events"
@@ -86857,7 +87000,7 @@
       "start": "2026-11-24T10:00",
       "end": "2026-11-30T20:00"
      },
-     "checkedAt": "2026-12-01"
+     "checkedAt": "2026-12-02"
     },
     {
      "task": "Explore 1 km",
@@ -86897,7 +87040,7 @@
       "start": "2026-11-24T10:00",
       "end": "2026-11-30T20:00"
      },
-     "checkedAt": "2026-12-01"
+     "checkedAt": "2026-12-02"
     },
     {
      "task": "Hatch an Egg",
@@ -86930,7 +87073,7 @@
       "start": "2026-11-24T10:00",
       "end": "2026-11-30T20:00"
      },
-     "checkedAt": "2026-12-01"
+     "checkedAt": "2026-12-02"
     },
     {
      "task": "Spin a PokéStop you haven't visited before",
@@ -86966,7 +87109,7 @@
       "start": "2026-11-24T10:00",
       "end": "2026-11-30T20:00"
      },
-     "checkedAt": "2026-12-01"
+     "checkedAt": "2026-12-02"
     },
     {
      "task": "Use a Lure Module at a PokéStop",
@@ -86999,7 +87142,7 @@
       "start": "2026-11-24T10:00",
       "end": "2026-11-30T20:00"
      },
-     "checkedAt": "2026-12-01"
+     "checkedAt": "2026-12-02"
     },
     {
      "task": "Use an Incense",
@@ -87032,7 +87175,7 @@
       "start": "2026-11-24T10:00",
       "end": "2026-11-30T20:00"
      },
-     "checkedAt": "2026-12-01"
+     "checkedAt": "2026-12-02"
     },
     {
      "task": "Win a raid",
@@ -87065,7 +87208,7 @@
       "start": "2026-11-24T10:00",
       "end": "2026-11-30T20:00"
      },
-     "checkedAt": "2026-12-01"
+     "checkedAt": "2026-12-02"
     },
     {
      "text": "Complete event-themed Field Research tasks to earn Mega Energy and encounters with event-themed Pokémon, including Staryu, Elgyem, and more!",
@@ -88023,6 +88166,283 @@
      }
     ]
    }
+  },
+  {
+   "schemaVersion": 1,
+   "eventId": "w-a-refreshed-ticketing-experience-is-here-just-in-t",
+   "aliases": [],
+   "family": "go-tour",
+   "title": "A refreshed ticketing experience is here—just in time for Pokémon GO Tour: Alola",
+   "dateText": "",
+   "completeness": "partial",
+   "lifecycle": "announced",
+   "attendance": "in-person",
+   "location": "Kaohsiung, Taiwan",
+   "image": null,
+   "notes": [],
+   "internalValidation": {
+    "warnings": [],
+    "lifecycleDeclared": false,
+    "highlights": [],
+    "conflicts": [],
+    "fields": {
+     "bonuses": [],
+     "featured": [],
+     "raids": [],
+     "eggs": [],
+     "research": [],
+     "shiny": [],
+     "moves": [],
+     "costumes": [
+      {
+       "text": "A new look doesn’t mean relearning everything. The following are unchanged.",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Your account . Sign in with the same Pokémon GO account you use today, and your past purchases come with you.",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Event formats and ticket types . Park Experience and City Explorer tickets, add-ons, and the events you love work the way they always have.",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Purchase restrictions . Ticket limits and child-account rules are the same as before.",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Payment . Checkout is still handled securely.",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      }
+     ],
+     "tickets": [
+      {
+       "text": "We’ve streamlined the purchase flow so you can get from “I want to go” to “I’m going” in fewer steps. Here’s how it works now.",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Pick your experience. Choose the ticket type you want, such as a Park Experience or a City Explorer ticket.",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Pick your day and time slot. Available options are shown clearly; anything sold out is grayed out so you don’t waste a click.",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Choose your ticket option. If there’s more than one ticket available for an event, you’ll see a short description of each so you know exactly what you’re getting.",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Add your ticket. Your own ticket is added automatically, and a cart appears so you can keep track as you go.",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "The same goes for add-ons—if some quantities aren’t available, we’ll keep your ticket purchase on track, remove what’s gone, and let you reallocate what’s left among your group before you pay.",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "A few quick tips to make sure your purchase goes smoothly for Pokémon GO Tour: Alola.",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Sign in early . Visit pokemongo.com/tickets before sales begin and make sure you can sign in. If you prefer, link the Pokémon GO app sign-in now so it’s one tap on the day.",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Know your crew . If you’re buying tickets for others, have your friends’ exact Trainer names handy so you can add them quickly.",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Decide before you check out . Pick your experience, day, and time slot ahead of time so your reserved window is all about paying, not debating.",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Keep an eye on the timer . You have four minutes to review and 10 minutes to pay once you’re in checkout. If it expires, don’t panic—you’ll be sent straight back to ticket selection.",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Check My Events afterward. Confirm your ticket, grab add-ons, and find your 2D code for pickup, all in one place.",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      }
+     ],
+     "dates": [],
+     "researchTasks": []
+    },
+    "info": [],
+    "detailRefs": [],
+    "legacyDates": {
+     "start": "2026-12-02",
+     "end": "2026-12-02"
+    },
+    "imageReviewed": true,
+    "contentHash": "1ea9e0e5bcf34f5ebe5dbe2e8137a2d1430f9c9f8670f89fb753bef07935b90a",
+    "revision": 1,
+    "amended": false,
+    "native": false,
+    "collection": "world-events"
+   },
+   "schedule": null,
+   "activities": [],
+   "bonuses": [],
+   "research": [],
+   "passes": [],
+   "tickets": [
+    {
+     "text": "We’ve streamlined the purchase flow so you can get from “I want to go” to “I’m going” in fewer steps. Here’s how it works now.",
+     "sources": [
+      "official"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Pick your experience. Choose the ticket type you want, such as a Park Experience or a City Explorer ticket.",
+     "sources": [
+      "official"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Pick your day and time slot. Available options are shown clearly; anything sold out is grayed out so you don’t waste a click.",
+     "sources": [
+      "official"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Choose your ticket option. If there’s more than one ticket available for an event, you’ll see a short description of each so you know exactly what you’re getting.",
+     "sources": [
+      "official"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Add your ticket. Your own ticket is added automatically, and a cart appears so you can keep track as you go.",
+     "sources": [
+      "official"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "The same goes for add-ons—if some quantities aren’t available, we’ll keep your ticket purchase on track, remove what’s gone, and let you reallocate what’s left among your group before you pay.",
+     "sources": [
+      "official"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "A few quick tips to make sure your purchase goes smoothly for Pokémon GO Tour: Alola.",
+     "sources": [
+      "official"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Sign in early . Visit pokemongo.com/tickets before sales begin and make sure you can sign in. If you prefer, link the Pokémon GO app sign-in now so it’s one tap on the day.",
+     "sources": [
+      "official"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Know your crew . If you’re buying tickets for others, have your friends’ exact Trainer names handy so you can add them quickly.",
+     "sources": [
+      "official"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Decide before you check out . Pick your experience, day, and time slot ahead of time so your reserved window is all about paying, not debating.",
+     "sources": [
+      "official"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Keep an eye on the timer . You have four minutes to review and 10 minutes to pay once you’re in checkout. If it expires, don’t panic—you’ll be sent straight back to ticket selection.",
+     "sources": [
+      "official"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Check My Events afterward. Confirm your ticket, grab add-ons, and find your 2D code for pickup, all in one place.",
+     "sources": [
+      "official"
+     ],
+     "status": "official"
+    }
+   ],
+   "sources": [
+    {
+     "id": "official",
+     "name": "Pokémon GO (official)",
+     "url": "https://pokemongo.com/news/live-events-ticketing-improvements-2026/"
+    },
+    {
+     "id": "official",
+     "name": "Pokémon GO (official)",
+     "trust": "official",
+     "url": "https://pokemongo.com/news/live-events-ticketing-improvements-2026/"
+    },
+    {
+     "url": "https://pokemongo.com/news/live-events-ticketing-improvements-2026/",
+     "name": "Event source"
+    }
+   ],
+   "pokemon": [],
+   "encounters": [],
+   "groups": {}
   },
   {
    "schemaVersion": 1,
@@ -98913,6 +99333,58 @@
   },
   {
    "schemaVersion": 1,
+   "eventId": "w-live-events-ticketing-improvements",
+   "aliases": [],
+   "family": "other",
+   "title": "Live Events Ticketing Improvements",
+   "dateText": "",
+   "completeness": "partial",
+   "lifecycle": "announced",
+   "attendance": "in-person",
+   "location": "South Korea",
+   "image": null,
+   "notes": [],
+   "internalValidation": {
+    "warnings": [],
+    "lifecycleDeclared": false,
+    "highlights": [],
+    "conflicts": [],
+    "fields": {},
+    "info": [],
+    "detailRefs": [],
+    "legacyDates": {
+     "start": "2026-12-03",
+     "end": "2026-12-03"
+    },
+    "contentHash": "b7f6561909a3a684c76bf352b6e0a90f15e9fbeaa1f5f69251c086ea6243e066",
+    "revision": 1,
+    "amended": false,
+    "native": false,
+    "collection": "world-events"
+   },
+   "schedule": null,
+   "activities": [],
+   "bonuses": [],
+   "research": [],
+   "passes": [],
+   "tickets": [],
+   "sources": [
+    {
+     "id": "official",
+     "name": "Pokémon GO (official)",
+     "url": "https://pokemongo.com/ko/news/live-events-ticketing-improvements-2026/"
+    },
+    {
+     "url": "https://pokemongo.com/ko/news/live-events-ticketing-improvements-2026/",
+     "name": "Event source"
+    }
+   ],
+   "pokemon": [],
+   "encounters": [],
+   "groups": {}
+  },
+  {
+   "schemaVersion": 1,
    "eventId": "w-max-battle-day",
    "aliases": [],
    "family": "max-battles",
@@ -105855,7 +106327,7 @@
      "end": "2027-04-11"
     },
     "contentHash": "84950064738e11a798ef98f9fd6ab913640b138fb1594e38612f64db09c4dd24",
-    "revision": 240,
+    "revision": 242,
     "amended": true,
     "native": false,
     "collection": "world-events"
@@ -108043,8 +108515,8 @@
      "end": "2026-12-07"
     },
     "imageReviewed": true,
-    "contentHash": "345958e508db098e4d7f1c696bbfdb381ef250d9f3e653868cd19006e01bc3e6",
-    "revision": 4,
+    "contentHash": "ed2e7475aa74b57813590ceb42fbe7f2d84126d6e9f5648d7856bad99e7baf36",
+    "revision": 5,
     "amended": false,
     "native": false,
     "collection": "world-events"
@@ -108135,7 +108607,7 @@
       "start": "2026-12-01T10:00",
       "end": "2026-12-07T20:00"
      },
-     "checkedAt": "2026-12-01"
+     "checkedAt": "2026-12-02"
     },
     {
      "task": "Catch 20 Grass‑ or Water‑type Pokémon",
@@ -108182,7 +108654,7 @@
       "start": "2026-12-01T10:00",
       "end": "2026-12-07T20:00"
      },
-     "checkedAt": "2026-12-01"
+     "checkedAt": "2026-12-02"
     },
     {
      "task": "Power up Water‑type Pokémon 10 times",
@@ -108213,7 +108685,7 @@
       "start": "2026-12-01T10:00",
       "end": "2026-12-07T20:00"
      },
-     "checkedAt": "2026-12-01"
+     "checkedAt": "2026-12-02"
     },
     {
      "task": "Win a raid",
@@ -108267,7 +108739,7 @@
       "start": "2026-12-01T10:00",
       "end": "2026-12-07T20:00"
      },
-     "checkedAt": "2026-12-01"
+     "checkedAt": "2026-12-02"
     },
     {
      "text": "Event-themed Field Research tasks will be available.",
@@ -110216,8 +110688,7 @@
         "official"
        ],
        "urls": [
-        "https://pokemongo.com/en/gowildarea/global/",
-        "https://pokemongo.com/news/community-meetups-go-wild-area-2026-details-asia-pacific/"
+        "https://pokemongo.com/en/gowildarea/global/"
        ],
        "status": "official"
       },
@@ -114294,8 +114765,7 @@
         "official"
        ],
        "urls": [
-        "https://pokemongo.com/en/gowildarea/global/",
-        "https://pokemongo.com/news/community-meetups-go-wild-area-2026-details-asia-pacific/"
+        "https://pokemongo.com/en/gowildarea/global/"
        ],
        "status": "official"
       },
@@ -117879,7 +118349,7 @@
   },
   {
    "collection": "world-events",
-   "records": 63
+   "records": 65
   },
   {
    "collection": "regional-events",

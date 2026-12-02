@@ -1,12 +1,12 @@
 {
- "runAt": "2026-12-01T18:51:22.799Z",
+ "runAt": "2026-12-02T05:03:11.889Z",
  "artworkCoverage": {
-  "selected": 35,
+  "selected": 36,
   "missing": 98,
   "legacyUnattributed": 2,
   "bySource": {
    "Leek Duck": 7,
-   "Pokémon GO (official)": 28
+   "Pokémon GO (official)": 29
   },
   "missingEvents": [
    {
@@ -288,6 +288,13 @@
     "name": "Choose Your Path: Daydream Destinations (January 26, 2027)",
     "sources": [
      "https://leekduck.com/events/choose-your-path-daydream-destinations-2027-01-26/"
+    ]
+   },
+   {
+    "id": "official:live-events-ticketing-improvements-2026",
+    "name": "A refreshed ticketing experience is here—just in time for Pokémon GO Tour: Alola!",
+    "sources": [
+     "https://pokemongo.com/news/live-events-ticketing-improvements-2026/"
     ]
    },
    {
@@ -696,14 +703,6 @@
     "sources": [
      "https://pokemongo.com/news/world-space-week-2026/"
     ]
-   },
-   {
-    "id": "leekduck:sandile-hatch-day-2026",
-    "name": "Sandile Hatch Day",
-    "sources": [
-     "https://leekduck.com/events/sandile-hatch-day-2026/",
-     "https://pokemongohub.net/post/event/sandile-hatch-day/"
-    ]
    }
   ]
  },
@@ -717,14 +716,14 @@
    "error": ""
   },
   "hub": {
-   "listed": 12,
+   "listed": 11,
    "error": ""
   }
  },
  "pagesRead": 80,
- "events": 135,
- "worldEvents": 66,
- "worldSnapshotUpdated": "2026-12-01T18:51:22.792Z",
+ "events": 136,
+ "worldEvents": 68,
+ "worldSnapshotUpdated": "2026-12-02T05:03:11.882Z",
  "worldIds": [
   "w-pokemon-fossil-museum-2026",
   "w-pok-mon-fossil-museum-2026",
@@ -764,6 +763,8 @@
   "w-pok-mon-30th-anniversary-mall-exploration-sm-south",
   "w-pok-mon-run-30-malaysia",
   "w-tropical-paradise",
+  "w-a-refreshed-ticketing-experience-is-here-just-in-t",
+  "w-live-events-ticketing-improvements",
   "w-max-battle-day-december",
   "w-pokemon-champions-celebration-event",
   "w-pok-mon-30th-anniversary-mall-exploration-sm-north",
@@ -811,24 +812,6 @@
      "candidateRows": 0,
      "headings": 0,
      "table": false
-    },
-    {
-     "url": "https://pokemongo.com/news/community-meetups-go-wild-area-2026-details-asia-pacific/",
-     "status": "none",
-     "truncated": false,
-     "candidateRows": 0,
-     "headings": 0,
-     "table": false,
-     "sample": "body_13f4f_161 _markdown_13f4f_273\"><p>Get ready for a Pokémon GO pop-up event with interactive fun and giveaways, available while supplies last! There will be photo opportunities to capture the memo Timed Research when you check in, with rewards like a Pokémon encounter and items! </p><p>The best way to experience Pokémon GO Wild Area is in-person. Meet you out there, Trainers! </p></div><div class=\"_IconFootnotesBlock_v388d_2\"><div class=\"_IconFootnotesBlockFootnote_v388d_8\"></div></div></div></div><div class=\"_containerBlock_1p4ol_2\"><div class=\"_size:body_13f4f_161 _markdown_13f4f_273\"><p>"
-    },
-    {
-     "url": "https://pokemongo.com/news/gowa-global-europe-2026/",
-     "status": "none",
-     "truncated": false,
-     "candidateRows": 0,
-     "headings": 0,
-     "table": false,
-     "sample": "<li>Photo opportunities to capture the memories </li><li>Fun activities with local Community Ambassadors and their communities </li><li>Pokémon GO event pins and prints (while supplies last) </li><li>Timed Research when you check in at the official meetup </li></ul><p>We are also partnering with local Community Ambassadors to add more PokéStops, Gyms, and Powerspots near the event area for these community meetups. </p></div></div><div class=\"_containerBlock_1p4ol_2\"><div class=\"_headlineWrapper_1p4ol_37\"><h2 class=\"_containerHeadline_1p4ol_53 _size:blog-heading-h2_\">Karlsruhe Timetable </h2></"
     }
    ]
   },
@@ -906,6 +889,11 @@
   },
   {
    "source": "official",
+   "title": "A refreshed ticketing experience is here—just in time for Pokémon GO Tour: Alola!",
+   "url": "https://pokemongo.com/news/live-events-ticketing-improvements-2026/"
+  },
+  {
+   "source": "official",
    "title": "Notice Regarding Gameplay in Osaka During Pokémon GO Wild Area: Global",
    "url": "https://pokemongo.com/news/gowildarea-global-2026-osaka-gameplay-update/"
   },
@@ -925,9 +913,19 @@
    "url": "https://pokemongo.com/news/gowildarea-mexicocity-friday-update/"
   },
   {
+   "source": "official",
+   "title": "Get ready for Pokémon GO Wild Area 2026: Global Community meetups in the Asia-Pacific region!",
+   "url": "https://pokemongo.com/news/community-meetups-go-wild-area-2026-details-asia-pacific/"
+  },
+  {
    "source": "leekduck",
    "title": "Dynamax Cryogonal during Max Monday",
    "url": "https://leekduck.com/events/max-mondays-2026-11-30/"
+  },
+  {
+   "source": "leekduck",
+   "title": "Twilight Trails",
+   "url": "https://leekduck.com/events/season-24-twilight-trails/"
   },
   {
    "source": "leekduck",
@@ -1072,16 +1070,6 @@
    "missingFrom": [
     "official"
    ]
-  },
-  {
-   "event": "GO Wild Area: Global",
-   "field": "shiny",
-   "missingFrom": []
-  },
-  {
-   "event": "GO Wild Area: Global",
-   "field": "dates",
-   "missingFrom": []
   },
   {
    "event": "Clone Special Raid Day",
@@ -1313,41 +1301,6 @@
     "official",
     "official"
    ]
-  },
-  {
-   "event": "Sandile Hatch Day",
-   "field": "bonuses",
-   "missingFrom": [
-    "leekduck"
-   ]
-  },
-  {
-   "event": "Sandile Hatch Day",
-   "field": "featured",
-   "missingFrom": [
-    "hub"
-   ]
-  },
-  {
-   "event": "Sandile Hatch Day",
-   "field": "research",
-   "missingFrom": [
-    "leekduck"
-   ]
-  },
-  {
-   "event": "Sandile Hatch Day",
-   "field": "tickets",
-   "missingFrom": [
-    "hub"
-   ]
-  },
-  {
-   "event": "Sandile Hatch Day",
-   "field": "dates",
-   "missingFrom": [
-    "hub"
-   ]
   }
  ],
  "errors": [
@@ -1445,8 +1398,8 @@
   "canonicalLinks": {
    "publication": "staging-only",
    "eligiblePages": 54,
-   "linkedPages": 51,
-   "unlinkedPages": 3,
+   "linkedPages": 50,
+   "unlinkedPages": 4,
    "ambiguousPages": 0,
    "duplicatePages": 0,
    "rejectedPages": 0,
@@ -1458,6 +1411,10 @@
     {
      "sourceUrl": "https://leekduck.com/events/max-mondays-2026-11-30",
      "expectedAlias": "leekduck:max-mondays-2026-11-30"
+    },
+    {
+     "sourceUrl": "https://leekduck.com/events/season-24-twilight-trails",
+     "expectedAlias": "leekduck:season-24-twilight-trails"
     },
     {
      "sourceUrl": "https://leekduck.com/events/twilight-wishes-2026",
@@ -1648,7 +1605,7 @@
     }
    ],
    "normalizedCounts": {
-    "events": 51,
+    "events": 50,
     "benefits": 50,
     "featuredMoves": 0,
     "researchPrograms": 24,
