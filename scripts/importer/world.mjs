@@ -10,7 +10,8 @@ const MONRE = "(jan(?:uary)?|feb(?:ruary)?|mar(?:ch)?|apr(?:il)?|may|june?|july?
 const iso = (y, m, d) => `${y}-${String(m + 1).padStart(2, "0")}-${String(d).padStart(2, "0")}`;
 
 // First date range in the text: "Oct 24 and 25", "October 24–25, 2026", "Tuesday, October 27, at 10 a.m. to Sunday, November 1, 2026".
-// With no year written: a range that ends before it starts crosses New Year ("December 28 – January 3"), and when
+// A range whose end has no year and falls before its start crosses New Year ("December 28 – January 3"); a start
+// without a year takes the end's ("December 28 – January 3, 2027" starts in 2026). With no year written at all, and when
 // `today` (YYYY-MM-DD) is given, a date more than about six months before it is next year's ("January 16", read in December).
 export function parseDateRange(text, yearHint = new Date().getUTCFullYear(), today = "") {
   const t = String(text || "");
@@ -34,9 +35,13 @@ export function parseDateRange(text, yearHint = new Date().getUTCFullYear(), tod
   let start = iso(a.y || y0, a.mo, a.d), end = start;
   if (a.d2 && a.d2 >= a.d) end = iso(a.y || y0, a.mo, a.d2);
   else if (b) {
-    const e = iso(b.y || a.y || y0, b.mo, b.d);
+    // Only the end has a year ("December 28 – January 3, 2027"): the start is that year, or the one before.
+    if (!a.y && b.y) start = iso(b.mo < a.mo || (b.mo === a.mo && b.d < a.d) ? b.y - 1 : b.y, a.mo, a.d);
+    const sy = +start.slice(0, 4);
+    const e = iso(b.y || sy, b.mo, b.d);
     if (e >= start) end = e;
-    else if (!written) end = iso((a.y || y0) + 1, b.mo, b.d);
+    // The end has no year of its own ("December 28, 2026 – January 3"): it crosses New Year.
+    else if (!b.y) end = iso(sy + 1, b.mo, b.d);
   }
   if (!written && /^\d{4}-\d{2}-\d{2}$/.test(today) && Date.parse(start) < Date.parse(today) - 183 * 864e5) {
     const next = value => (+value.slice(0, 4) + 1) + value.slice(4);

@@ -516,9 +516,9 @@ export function redirectedToListing(page, served) {
 
 // Redirect checks run before anything is written, so they are bounded: about 5 s per page and 60 s in all. A page not
 // checked in time is simply kept this run (unknown), never dropped.
-// At most `max` pages a run; the window starts at a different place each hour (`offset`, the UTC hour by default), so
-// a long list's tail is reached over the day instead of never.
-export async function probeRedirects(unread, redirects, { getPage: fetchPage, budgetMs = 60000, perCheckMs = 5000, delayMs = 400, max = 40, offset = new Date().getUTCHours() } = {}) {
+// At most `max` pages a run; the window starts at a different place each hour (`offset`, hours since 1970 by default),
+// so every page of a long list is reached within ceil(n / max) hours, however long the list.
+export async function probeRedirects(unread, redirects, { getPage: fetchPage, budgetMs = 60000, perCheckMs = 5000, delayMs = 400, max = 40, offset = Math.floor(Date.now() / 36e5) } = {}) {
   const all = [...unread], first = all.length > max ? (offset * max) % all.length : 0;
   const started = Date.now(), entries = all.slice(first).concat(all.slice(0, first)).slice(0, max);
   let checked = 0;

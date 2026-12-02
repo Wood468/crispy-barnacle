@@ -813,7 +813,10 @@ test("dates without a year roll over New Year, and a long-past yearless date is 
   assert.deepEqual(parseDateRange("January 16 from 2 p.m. to 5 p.m.", 2026, "2026-12-03"), { start: "2027-01-16", end: "2027-01-16" }, "read in December, a January date is next year's");
   assert.deepEqual(parseDateRange("November 21", 2026, "2026-12-03"), { start: "2026-11-21", end: "2026-11-21" }, "a recent past date keeps its year");
   assert.deepEqual(parseDateRange("January 16, 2026", 2026, "2026-12-03"), { start: "2026-01-16", end: "2026-01-16" }, "a written year is never changed");
-  assert.deepEqual(parseDateRange("December 28, 2026 – January 3", 2026), { start: "2026-12-28", end: "2026-12-28" }, "a written year that contradicts the range is not guessed at");
+  assert.deepEqual(parseDateRange("December 28, 2026 – January 3", 2026), { start: "2026-12-28", end: "2027-01-03" }, "an end with no year of its own crosses New Year (review 3 R3-2)");
+  assert.deepEqual(parseDateRange("December 28 – January 3, 2027", 2027), { start: "2026-12-28", end: "2027-01-03" }, "a start with no year takes the end's, minus one across New Year (review 3 R3-1)");
+  assert.deepEqual(parseDateRange("November 6 to November 15, 2026", 2027), { start: "2026-11-06", end: "2026-11-15" }, "a start with no year takes the end's year");
+  assert.deepEqual(parseDateRange("December 28, 2026 – January 3, 2026", 2026), { start: "2026-12-28", end: "2026-12-28" }, "two written years that contradict the range are not guessed at");
 });
 test("the schedule comes from the event's own dates, not ticketing, sale or expiry lines; overnight hours end next day (review 2 ENG-2, ENG-9)", () => {
   assert.deepEqual(scheduleFromText(["Ticketing opens Friday, November 20, 2026, at 10:00 a.m. local time.", "Saturday, December 12, 2026, from 2:00 p.m. to 5:00 p.m. local time"], "", "2026-12-03"),
@@ -833,4 +836,24 @@ test("only round-ups of several events' dates are reference; a dated event post 
   const fest = refineDetail(detailOf("official:save-the-dates-go-fest-2027-osaka", "Save the Dates: GO Fest 2027 Osaka", "https://pokemongo.com/news/save-the-dates-go-fest-2027-osaka/", ["Friday, May 28, to Sunday, May 30, 2027"]), { today: "2026-12-03" });
   assert.equal(fest.normalizedEvent.lifecycle, "announced");
   assert.equal(fest.normalizedEvent.schedule.start, "2027-05-28T00:00");
+});
+
+// Third review (Dec 2026).
+test("a sale line that gives the event's own hours is still read (review 3 R3-5)", () => {
+  assert.deepEqual(scheduleFromText(["Tickets on sale now: Saturday, December 5, 2026, 2 to 5 pm"], "", "2026-12-03"),
+    { start: "2026-12-05T14:00", end: "2026-12-05T17:00", timeBasis: "player-local" });
+  assert.deepEqual(scheduleFromText(["Saturday, December 5, 2026, 11 to 2 pm"], "", "2026-12-03"),
+    { start: "2026-12-05T11:00", end: "2026-12-05T14:00", timeBasis: "player-local" }, "11 to 2 pm starts in the morning");
+  assert.deepEqual(scheduleFromText(["Ticketing opens Friday, November 20, 2026.", "Saturday, December 12, 2026"], "", "2026-12-03"),
+    { start: "2026-12-12T00:00", end: "2026-12-12T23:59", timeBasis: "player-local" }, "a sale line without hours is still skipped");
+});
+test("the redirect-check window reaches every page of a long list in ceil(n / 40) hours (review 3 R3-3)", async () => {
+  const unread = new Map(Array.from({ length: 2000 }, (_, i) => ["https://leekduck.com/events/p" + i + "/", "https://leekduck.com/events/p" + i + "/"]));
+  const asked = new Set(), base = 492000;
+  for (let hour = base; hour < base + 50; hour++)
+    await probeRedirects(unread, new Map(), { getPage: async url => { asked.add(url); return { url }; }, delayMs: 0, offset: hour });
+  assert.equal(asked.size, 2000, "50 hourly windows of 40 cover all 2000 pages");
+  const defaults = [];
+  await probeRedirects(new Map([["https://leekduck.com/events/x/", "https://leekduck.com/events/x/"]]), new Map(), { getPage: async url => { defaults.push(url); return { url }; }, delayMs: 0 });
+  assert.equal(defaults.length, 1);
 });
