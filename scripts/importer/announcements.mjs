@@ -97,7 +97,9 @@ export function refineDetail(detail,{today=new Date().toISOString().slice(0,10)}
  const news=isRoundupNews(model.title)||isNewsNotEvent(model.title,url);
  if(/^\s*\[\s*cancell?ed\s*\]|^\s*cancell?ed\s*:/i.test(model.title)){model.lifecycle='cancelled';model.internalValidation={...(model.internalValidation||{}),lifecycleDeclared:true};}
  else if(news)model.lifecycle='reference';
- if(!model.schedule&&!news){
+ // Reference records (source pages, not listed events) get no derived schedule: the app would lay it over any card
+ // that shares one of their IDs (a 5-day raid window over that week's Raid Hour).
+ if(!model.schedule&&!news&&model.lifecycle!=='reference'){
   const texts=[model.dateText,...((detail.fields&&detail.fields.dates)||[]).map(row=>typeof row==='string'?row:row&&row.text)];
   const schedule=scheduleFromText(texts,url,today);
   if(schedule)model.schedule=schedule;

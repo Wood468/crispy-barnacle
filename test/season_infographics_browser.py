@@ -9,7 +9,9 @@ from playwright.sync_api import sync_playwright
 BASE = "http://127.0.0.1:8791"
 ICON = (Path(__file__).resolve().parents[1] / "public/icon-192.png").read_bytes()
 FIRST = {"id": "season:25", "label": "Season", "name": "Daydream Destinations",
-         "s": "2026-12-01T10:00", "e": "2027-03-01T10:00", "img": "/img/ext/season-banner.png"}
+         "s": "2026-12-01T10:00", "e": "2027-03-01T10:00", "img": "/img/ext/daydream-destinations-season-banner.png"}
+# The season's own banner: its file name carries the season's name, so it passes the exact-event artwork check on its
+# own, without leaning on whatever image the published catalogue holds for season:25.
 NEXT = {"id": "season:26", "label": "Season", "name": "Future Horizons",
         "s": "2027-03-01T10:00", "e": "2027-06-01T10:00"}
 SEASON = {"type": "season", "seasonId": FIRST["id"]}
@@ -53,7 +55,7 @@ def check(browser, width):
     page.route("**/event-info.json*", lambda route: route.fulfill(json=info))
     page.route("**/season.json*", lambda route: route.fulfill(json={"items": [FIRST, NEXT]}))
     page.route("**/infographic-queue.json*", lambda route: route.fulfill(json=queue))
-    for mask in ("**/infographic-thumbs/**", "**/infographics/**", "**/img/ext/season-banner.png"):
+    for mask in ("**/infographic-thumbs/**", "**/infographics/**", "**/img/ext/daydream-destinations-season-banner.png"):
         page.route(mask, lambda route: route.fulfill(body=ICON, content_type="image/png"))
 
     page.goto(BASE + "/", wait_until="domcontentloaded")
@@ -65,7 +67,7 @@ def check(browser, width):
     gallery = page.locator('#evd [data-season-infographics="season:25"]')
     gallery.wait_for()
     assert gallery.locator("button").count() == 2
-    assert page.locator("#evd img[src*='season-banner.png']").count() == 1
+    assert page.locator("#evd img[src*='daydream-destinations-season-banner.png']").count() == 1
     gallery.get_by_role("button", name="Season eggs Creator").click()
     viewer = page.get_by_role("dialog", name="Season infographics")
     viewer.wait_for()

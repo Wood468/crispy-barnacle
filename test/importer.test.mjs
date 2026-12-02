@@ -857,3 +857,9 @@ test("the redirect-check window reaches every page of a long list in ceil(n / 40
   await probeRedirects(new Map([["https://leekduck.com/events/x/", "https://leekduck.com/events/x/"]]), new Map(), { getPage: async url => { defaults.push(url); return { url }; }, delayMs: 0 });
   assert.equal(defaults.length, 1);
 });
+test("a reference record gets no derived schedule, so it can never move a card that shares its ID (CI browser d)", () => {
+  const ref = detailOf("leekduck:zacian-crowned-sword-zamazenta-crowned-shield-in-5-star-raid-battles-november-2026", "Zacian (Crowned Sword) and Zamazenta (Crowned Shield) in 5-star Raid Battles",
+    "https://leekduck.com/events/zacian-crowned-sword-zamazenta-crowned-shield-in-5-star-raid-battles-november-2026/", ["Monday, November 9, 2026, to Friday, November 13, 2026"]);
+  ref.normalizedEvent.lifecycle = "reference";
+  assert.equal(refineDetail(ref, { today: "2026-11-09" }).normalizedEvent.schedule, null);
+});
