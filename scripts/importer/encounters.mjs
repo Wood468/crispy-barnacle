@@ -39,17 +39,22 @@ export function extractEncounters(input,{dex=[],names=[],costumes=[],costumeCode
     const explicit=incenseAccessText(line.text);
     if(explicit!=='unknown')access=explicit;
   }
-  if(!method||!['li','p'].includes(line.t))continue;
+  // Official lists may run a tier label and its Pokémon together in one line ("One-Star Raids Alolan Diglett* Female Frillish*"):
+  // the label sets the method for that line only.
+  let lineMethod=method,text=line.text;
+  const tier=/^((?:(?:one|two|three|four|five|six|[1-6])-star|mega|shadow|super mega)\s+(?:raids|max battles))\s+(?=\S)/i.exec(text);
+  if(tier&&['li','p'].includes(line.t)){lineMethod=methodForHeading(tier[1]);text=text.slice(tier[0].length);}
+  if(!lineMethod||!['li','p'].includes(line.t))continue;
   // Exact costume identities named by icon file (pm25.fGOFEST_2024_STIARA) + alt text win over any bare species name on the same line.
   // Leek Duck also writes the alt as "Sun Crown Pikachu": then the exact icon code (dex|CODE) names the costume, but only
   // when that code is already a known costume (approved artwork manifest); an unknown code never invents one.
   // pokemon_icons/ refs (raid boss cards, but also sidebars) count only when the item's own text names that species.
-  const iconed=(line.icons||[]).filter(ref=>ref.crop!==false||namesSpecies(line.text,speciesByDex.get(ref.dex))).map(ref=>({ref:ref.label?ref:{...ref,label:costumeCodes.get(ref.dex+'|'+ref.code)||''},species:speciesByDex.get(ref.dex)})).filter(x=>x.species&&x.ref.label);
-  for(const {ref,species} of iconed){const p=adapter.pokemon({name:species,speciesId:String(ref.dex),costume:true,label:ref.label,collectionName:species+' ('+ref.label+')',shiny:'unknown',boostedShiny:null}),prior=pokemon.get(p.key);pokemon.set(p.key,prior?{...prior,...p}:p);encounters.push({identityKey:p.key,method,activityId:'main',access:method==='incense'?access:'unknown'});}
+  const iconed=(line.icons||[]).filter(ref=>ref.crop!==false||namesSpecies(text,speciesByDex.get(ref.dex))).map(ref=>({ref:ref.label?ref:{...ref,label:costumeCodes.get(ref.dex+'|'+ref.code)||''},species:speciesByDex.get(ref.dex)})).filter(x=>x.species&&x.ref.label);
+  for(const {ref,species} of iconed){const p=adapter.pokemon({name:species,speciesId:String(ref.dex),costume:true,label:ref.label,collectionName:species+' ('+ref.label+')',shiny:'unknown',boostedShiny:null}),prior=pokemon.get(p.key);pokemon.set(p.key,prior?{...prior,...p}:p);encounters.push({identityKey:p.key,method:lineMethod,activityId:'main',access:lineMethod==='incense'?access:'unknown'});}
   // The icons name only their own species: other names on the same line are still read below, but a name for an
   // iconed species ("Sun Crown Pikachu", or a bare "Pikachu" beside the costume icon) is that icon, not a second identity.
   const iconSpecies=iconed.map(x=>x.species.toLowerCase());
-  for(const item of line.text.split(/,\s*|\s+and\s+/i)){
+  for(const item of text.split(/,\s*|\s+and\s+|\*\s*/i)){
    // Leek Duck rows append the stat card ("Registeel 100% IV CP Level 20 1398 Counters"): only the name is identity.
    let label=item.replace(/\s+\d+%\s*IV\s+CP\b.*$/i,'').replace(/\s+Counters$/i,'').trim(),shiny='unknown',boostedShiny=null;
    if(iconSpecies.length){const words=' '+label.toLowerCase().replace(/[^a-z0-9.'’:-]+/g,' ')+' ';if(iconSpecies.some(name=>words.includes(' '+name+' ')))continue;}
@@ -67,7 +72,7 @@ export function extractEncounters(input,{dex=[],names=[],costumes=[],costumeCode
     if(base&&base.speciesId&&!base.costume)declared={name:label,speciesId:base.speciesId};
     // Dynamax / Gigantamax rows name the species; the Max Battle heading is the evidence for the treatment.
     const dyn=/^(dynamax|gigantamax)\s+(.+)$/i.exec(label),dbase=dyn&&known.get(dyn[2].toLowerCase());
-    if(!declared&&dbase&&dbase.speciesId&&!dbase.costume&&method==='max')declared={name:label,speciesId:dbase.speciesId};
+    if(!declared&&dbase&&dbase.speciesId&&!dbase.costume&&lineMethod==='max')declared={name:label,speciesId:dbase.speciesId};
    }
    if(!declared){
     // Published Crowned Sword Zacian / Crowned Shield Zamazenta names are
@@ -82,19 +87,36 @@ export function extractEncounters(input,{dex=[],names=[],costumes=[],costumeCode
      const unown=/^Unown\s+([A-Z!?])$/i.exec(label),base=unown&&known.get('unown');
      if(base&&base.speciesId&&!base.costume)declared={name:label,speciesId:base.speciesId,formId:unown[1].toLowerCase(),collectionName:label};
    }
+   if(!declared){
+     // "Female Frillish", "Frillish (Male)", "Frillish ♀": the catalogue has no gender forms, so the species is the identity.
+     const g=/^(?:(?:female|male)\s+(.+)|(.+?)\s*\((?:female|male)\)|(.+?)\s*[♀♂])$/i.exec(label),base=g&&known.get((g[1]||g[2]||g[3]).toLowerCase());
+     if(base&&base.speciesId&&!base.costume)declared={name:base.name,speciesId:base.speciesId};
+   }
    if(!declared)declared=candidate||null;
    if(!declared)continue;
-   if(method==='max'&&!declared.costume&&declared.speciesId&&!/^(?:dynamax|gigantamax)\b|\(/i.test(declared.name))declared={...declared,name:'Dynamax '+declared.name};
+   if(lineMethod==='max'&&!declared.costume&&declared.speciesId&&!/^(?:dynamax|gigantamax)\b|\(/i.test(declared.name))declared={...declared,name:'Dynamax '+declared.name};
    const p=adapter.pokemon({...declared,shiny,boostedShiny}),prior=pokemon.get(p.key);
    pokemon.set(p.key,prior?{...prior,...p,shiny:p.shiny==='unknown'?prior.shiny:p.shiny}:p);
-   encounters.push({identityKey:p.key,method,activityId:'main',access:method==='incense'?access:'unknown'});
+   encounters.push({identityKey:p.key,method:lineMethod,activityId:'main',access:lineMethod==='incense'?access:'unknown'});
   }
+ }
+ // "Pyukumuku, originally discovered in the Alola region, makes its Pokémon GO debut. ... and it can be Shiny if you're lucky!"
+ // One named Pokémon this page already lists, as the subject of a singular debut sentence: debut, and Shiny when the same
+ // line says "it can be Shiny". Plural or unnamed claims ("Both can be Shiny", "The following Pokémon") stay prose.
+ for(const line of lines){
+  if(line.t==='h')continue;
+  const m=/^([^,.!?]+?)(?:,[^.!?]*,)?\s+(?:makes|will make) its Pok[eé]mon GO debut\b/i.exec(String(line.text||''));
+  if(!m)continue;
+  const named=[...pokemon.values()].filter(p=>!p.costumeId&&String(p.name).toLowerCase()===m[1].trim().toLowerCase());
+  if(named.length!==1)continue;
+  const p=named[0],shiny=/\bit can be shiny\b/i.test(line.text)&&!/\bnot\b[^.!?]*\bshiny\b/i.test(line.text);
+  pokemon.set(p.key,{...p,debut:true,...(shiny&&p.shiny==='unknown'?{shiny:'yes'}:{})});
  }
  return {pokemon:[...pokemon.values()],encounters};
 }
 export function mergeEncounters(results){
  const pokemon=new Map(),encounters=[],conflicts=[],disputed=new Set();
- for(const result of results){for(const p of result.fields?.eventEncounters?.pokemon||[]){const old=pokemon.get(p.key);if(old&&old.shiny!=='unknown'&&p.shiny!=='unknown'&&old.shiny!==p.shiny){pokemon.set(p.key,{...old,shiny:'unknown',boostedShiny:null});conflicts.push({field:'shiny',identityKey:p.key});disputed.add(p.key);}else pokemon.set(p.key,old?{...old,...p,shiny:p.shiny==='unknown'?old.shiny:p.shiny}:p);}encounters.push(...(result.fields?.eventEncounters?.encounters||[]));}
+ for(const result of results){for(const p of result.fields?.eventEncounters?.pokemon||[]){const old=pokemon.get(p.key);if(old&&old.shiny!=='unknown'&&p.shiny!=='unknown'&&old.shiny!==p.shiny){pokemon.set(p.key,{...old,shiny:'unknown',boostedShiny:null});conflicts.push({field:'shiny',identityKey:p.key});disputed.add(p.key);}else pokemon.set(p.key,old?{...old,...p,shiny:p.shiny==='unknown'?old.shiny:p.shiny,debut:typeof p.debut==='boolean'?p.debut:old.debut??null}:p);}encounters.push(...(result.fields?.eventEncounters?.encounters||[]));}
  disputed.forEach(key=>{const p=pokemon.get(key);pokemon.set(key,{...p,shiny:'unknown',boostedShiny:null});});
  // Validation and deduplication share the exact runtime contract.
  // An explicit, source-backed free/ticket access for the same Pokémon,

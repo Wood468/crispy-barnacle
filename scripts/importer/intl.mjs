@@ -4,7 +4,7 @@
 // pulls the dates from the local date formats. The name is made from the page address; the daily AI check replaces it with the real
 // title (same convention as the other auto-added events), and a hand-written entry for the same page is never duplicated.
 import { linksFrom, get } from "./discover.mjs";
-import { cleanTitle, placeOf } from "./world.mjs";
+import { cleanTitle, placeOf, isNewsNotEvent } from "./world.mjs";
 
 export const INTL = [
   { locale: "ja", list: "https://pokemongo.com/ja/news", place: "Japan", area: "Asia" },
@@ -98,7 +98,7 @@ export function parseWesternRange(text, yr = new Date().getFullYear()) {
 export function entryFromIntlPage(page, today = new Date().toISOString().slice(0, 10)) {
   const m = INTL_PATTERN.exec(String(page.url)); if (!m) return null;
   const cfg = INTL.find(x => x.locale === m[1].toLowerCase().replace("-", "_")), slug = m[2];
-  if (!cfg || SKIP_SLUG.test(slug)) return null;
+  if (!cfg || SKIP_SLUG.test(slug) || isNewsNotEvent(page.title, page.url)) return null;
   const text = (page.lines || []).map(l => l.text).join(" ");
   const title = cleanTitle(page.title || "");
   if (!(IN_PERSON_TEXT.test(title) || IN_PERSON_TEXT.test(text.slice(0, 1500)) || IN_PERSON_WESTERN.test(text.slice(0, 3000)) || IN_PERSON_SLUG.test(slug))) return null;

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T10:21:38.746Z",
+ "updated": "2026-12-02T11:45:00.000Z",
  "events": [
   {
    "id": "w-pokemon-fossil-museum-2026",
@@ -569,30 +569,6 @@
    "seen": "2026-12-02"
   },
   {
-   "id": "w-gowildarea-global-osaka-gameplay-update",
-   "name": "Gowildarea Global Osaka Gameplay Update",
-   "place": "Osaka, Japan",
-   "area": "Asia",
-   "scope": "regional",
-   "start": "2026-11-14",
-   "end": "2026-11-14",
-   "datesKnown": true,
-   "sources": [
-    {
-     "id": "official",
-     "name": "Pokémon GO (official)",
-     "url": "https://pokemongo.com/ja/news/gowildarea-global-2026-osaka-gameplay-update/"
-    },
-    {
-     "id": "official",
-     "name": "Pokémon GO (official)",
-     "url": "https://pokemongo.com/news/gowildarea-global-2026-osaka-gameplay-update/"
-    }
-   ],
-   "status": "official",
-   "seen": "2026-11-11"
-  },
-  {
    "id": "w-community-meetups-go-wild-area-details-asia-pacifi",
    "name": "Community Meetups Go Wild Area Details Asia Pacific",
    "place": "Taipei, Taiwan",
@@ -763,64 +739,6 @@
    ],
    "status": "single",
    "seen": "2026-12-01"
-  },
-  {
-   "id": "w-a-refreshed-ticketing-experience-is-here-just-in-t",
-   "name": "A refreshed ticketing experience is here—just in time for Pokémon GO Tour: Alola",
-   "place": "Kaohsiung, Taiwan",
-   "area": "Asia",
-   "scope": "regional",
-   "start": "2026-12-02",
-   "end": "2026-12-02",
-   "datesKnown": true,
-   "sources": [
-    {
-     "id": "official",
-     "name": "Pokémon GO (official)",
-     "url": "https://pokemongo.com/news/live-events-ticketing-improvements-2026/"
-    }
-   ],
-   "status": "official",
-   "seen": "2026-12-02"
-  },
-  {
-   "id": "w-live-events-ticketing-improvements",
-   "name": "Live Events Ticketing Improvements",
-   "place": "South Korea",
-   "area": "Asia",
-   "scope": "regional",
-   "start": "2026-12-03",
-   "end": "2026-12-03",
-   "datesKnown": true,
-   "sources": [
-    {
-     "id": "official",
-     "name": "Pokémon GO (official)",
-     "url": "https://pokemongo.com/ko/news/live-events-ticketing-improvements-2026/"
-    }
-   ],
-   "status": "official",
-   "seen": "2026-12-02"
-  },
-  {
-   "id": "w-max-battle-day-december",
-   "name": "Max Battle Day December",
-   "place": "",
-   "area": "Worldwide",
-   "scope": "global",
-   "start": "2026-12-05",
-   "end": "2026-12-05",
-   "datesKnown": true,
-   "sources": [
-    {
-     "id": "leekduck",
-     "name": "Leek Duck",
-     "url": "https://leekduck.com/events/max-battle-day-december-2026/",
-     "auto": true
-    }
-   ],
-   "status": "single",
-   "seen": "2026-11-10"
   },
   {
    "id": "w-pokemon-champions-celebration-event",

@@ -2,6 +2,7 @@
 import {isAllowedOgImage} from '../../src/image-policy.js';
 import {sourceFor} from './sources.mjs';
 import {decode} from './text.mjs';
+import {isNewsNotEvent} from './world.mjs';
 import {extractEncounters,posterFromHtml,methodForHeading} from './encounters.mjs';
 import adapter from '../../public/event-adapter.js';
 import contract from '../../public/event-contract.js';
@@ -14,6 +15,8 @@ export function announcementFromPage(page,options={}){
  const officialEvent=source.id==='official'&&(contract.classify(title)!=='other'||/\bevent\b/i.test(title)||/<h[1-4][^>]*>\s*(?:Event bonuses|Wild encounters|Raids)\s*</i.test(page.html||''));
  if(!event&&!eventPath&&!officialEvent)return null;
  if(!title||/\b(?:monthly events|event calendar|events (?:in|for)|round.?up)\b/i.test(title))return null;
+ // Ticketing, app and feature news is not an event, even when it names one ("... just in time for Pokémon GO Tour: Alola").
+ if(!event&&isNewsNotEvent(title,page.url))return null;
  const slug=url.pathname.split('/').filter(Boolean).pop(),id=source.id+':'+slug;
  const fields=page.fields||{},extracted=extractEncounters(page.html,options);
  const location=event&&event.location,place=typeof location==='string'?location:location&&typeof location.name==='string'?location.name:null;

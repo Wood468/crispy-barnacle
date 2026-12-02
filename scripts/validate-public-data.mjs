@@ -6,6 +6,7 @@ import { join, relative, resolve, sep } from "node:path";
 import { IMAGE_CSP_HOSTS } from '../src/image-policy.js';
 import Catalogue from '../public/event-catalogue.js';
 import { validateManifest } from './validate-artwork-manifest.mjs';
+import { isJunkRow, isMoveStatRow } from './importer/extract.mjs';
 const ROOT = process.cwd();
 const PUBLIC = join(ROOT, "public");
 const errors = [];
@@ -42,6 +43,14 @@ function checkImages(value,path){
   try{const u=new URL(value);if(u.protocol!=='https:'||!IMAGE_CSP_HOSTS.includes(u.origin)||u.username||u.password)fail(path,'image origin is not permitted by the existing CSP');}catch(error){fail(path,'invalid image URL');}
 }
 for(const name of ['event-info','event-details','events-v1','infographic-queue','world-events','regional-events','season','weekly'])checkImages(parsed.get('public/'+name+'.json'),'public/'+name+'.json');
+// Imported detail rows must be event facts: no sign-offs, link stubs, "???" placeholders, raid-card CP text, bare debut
+// headings, or move stats outside Moves (importer extractFields filters these; this holds the published file to it).
+for(const [id,detail] of Object.entries(parsed.get('public/event-details.json')?.events||{}))for(const [field,rows] of Object.entries(detail?.fields||{})){
+ if(!Array.isArray(rows))continue;
+ for(const row of rows){const text=typeof row==='string'?row:row&&row.text;if(typeof text!=='string')continue;
+  if(isJunkRow(text))fail('public/event-details.json',`${id}.fields.${field} has a junk row: ${text.slice(0,80)}`);
+  else if(field!=='moves'&&isMoveStatRow(text))fail('public/event-details.json',`${id}.fields.${field} has a move-stat row outside moves: ${text.slice(0,80)}`);}
+}
 const catalogue=parsed.get('public/events-v1.json');
 if(catalogue){const result=Catalogue.validate(catalogue);if(!result.valid)fail('public/events-v1.json',JSON.stringify(result.diagnostics));}
 

@@ -3,9 +3,14 @@ import { decode } from "./text.mjs";
 
 const UA = "GO-Field-Notes-Importer/1.0 (+https://pogo.michaelpuff.com; reads public event write-ups, links back to every source)";
 export async function get(url, ms = 20000) {
+  return (await getPage(url, ms)).html;
+}
+// The page and the address it finally came from: a source page that redirects (Leek Duck folds a placeholder
+// "max-battle-day-december-2026" into the named event's page) shows where the event now lives.
+export async function getPage(url, ms = 20000) {
   const r = await fetch(url, { headers: { "user-agent": UA, accept: "text/html,application/xhtml+xml,application/xml" }, signal: AbortSignal.timeout(ms), redirect: "follow" });
   if (!r.ok) throw new Error("HTTP " + r.status);
-  return (await r.text()).slice(0, 900000);
+  return { html: (await r.text()).slice(0, 900000), url: r.url || url };
 }
 export function linksFrom(body, base) {
   const out = [], seen = new Set();

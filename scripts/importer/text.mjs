@@ -44,7 +44,13 @@ export function htmlToLines(html) {
   return out;
 }
 export function pageTitle(html) {
-  const og = String(html).match(/<meta[^>]+property=["']og:title["'][^>]+content=["']([^"']+)["']/i);
+  // og:title in either attribute order; the official site writes content= first.
+  const og = String(html).match(/<meta[^>]+property=["']og:title["'][^>]+content=["']([^"']+)["']/i) ||
+    String(html).match(/<meta[^>]+content=["']([^"']+)["'][^>]+property=["']og:title["']/i);
   const t = og ? og[1] : (String(html).match(/<title[^>]*>([\s\S]*?)<\/title>/i) || [])[1] || "";
-  return clean(t).replace(/\s*[|–-]\s*(Leek Duck|Pokémon GO Hub|Pokemon GO Hub|Pokémon GO).*$/i, "");
+  // Site-name suffixes, including the official " — Pokémon GO" (em dash).
+  return stripSiteSuffix(clean(t));
+}
+export function stripSiteSuffix(title) {
+  return String(title || "").replace(/\s*[|–—-]\s*(Leek Duck|Pokémon GO Hub|Pokemon GO Hub|Pokémon GO).*$/i, "");
 }
