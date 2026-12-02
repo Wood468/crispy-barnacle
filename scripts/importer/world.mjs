@@ -10,7 +10,9 @@ const MONRE = "(jan(?:uary)?|feb(?:ruary)?|mar(?:ch)?|apr(?:il)?|may|june?|july?
 const iso = (y, m, d) => `${y}-${String(m + 1).padStart(2, "0")}-${String(d).padStart(2, "0")}`;
 
 // First date range in the text: "Oct 24 and 25", "October 24–25, 2026", "Tuesday, October 27, at 10 a.m. to Sunday, November 1, 2026".
-export function parseDateRange(text, yearHint = new Date().getUTCFullYear()) {
+// With no year written: a range that ends before it starts crosses New Year ("December 28 – January 3"), and when
+// `today` (YYYY-MM-DD) is given, a date more than about six months before it is next year's ("January 16", read in December).
+export function parseDateRange(text, yearHint = new Date().getUTCFullYear(), today = "") {
   const t = String(text || "");
   const found = [];
   const mdy = new RegExp("\\b" + MONRE + "\\.?\\s+(\\d{1,2})(?:st|nd|rd|th)?(?!\\d|:)(?:,?\\s+(20\\d\\d))?", "gi");
@@ -27,11 +29,18 @@ export function parseDateRange(text, yearHint = new Date().getUTCFullYear()) {
   if (!found.length) return null;
   const y0 = found.find(f => f.y)?.y || yearHint;
   const a = found[0];
+  const b = a.d2 && a.d2 >= a.d ? null : found.find(f => f !== a && f.idx - a.idx < 140);
+  const written = !!(a.y || (b && b.y));
   let start = iso(a.y || y0, a.mo, a.d), end = start;
   if (a.d2 && a.d2 >= a.d) end = iso(a.y || y0, a.mo, a.d2);
-  else {
-    const b = found.find(f => f !== a && f.idx - a.idx < 140);
-    if (b) { const e = iso(b.y || a.y || y0, b.mo, b.d); if (e >= start) end = e; }
+  else if (b) {
+    const e = iso(b.y || a.y || y0, b.mo, b.d);
+    if (e >= start) end = e;
+    else if (!written) end = iso((a.y || y0) + 1, b.mo, b.d);
+  }
+  if (!written && /^\d{4}-\d{2}-\d{2}$/.test(today) && Date.parse(start) < Date.parse(today) - 183 * 864e5) {
+    const next = value => (+value.slice(0, 4) + 1) + value.slice(4);
+    start = next(start); end = next(end);
   }
   return { start, end };
 }
@@ -76,6 +85,14 @@ function newsText(text) {
   const t = String(text || "");
   return TICKETING.test(t) || (APP_UPDATE.test(t) && !EVENT_SIGNAL.test(t) && !placeOf(t, ""));
 }
+// A venue, city or named in-person series: the post is about an event, whatever else its wording says.
+export function hasEventSignal(text) { return EVENT_SIGNAL.test(String(text || "")) || !!placeOf(String(text || ""), ""); }
+// A round-up of several upcoming events' dates ("Save the dates for next Season's Community Days!"), not one event.
+export function isRoundupNews(title) {
+  const t = String(title || "");
+  // Plural dates for what comes next; "Celebrate the year with every Pokémon from Community Days" is an event.
+  return /\b(?:save the )?dates for (?:the )?(?:next|upcoming|this)\b/i.test(t) && !hasEventSignal(t);
+}
 export function isNewsNotEvent(title, url = "") {
   let slug = ""; try { slug = new URL(url).pathname.split("/").filter(Boolean).pop() || ""; } catch { /* no address */ }
   return newsText(title) || newsText(slug.replace(/[-_]+/g, " "));
@@ -108,7 +125,7 @@ function ongoingStart(page, today) {
   const date = new RegExp("\\b(?:beginning|starting(?:\\s+on)?|available\\s+from|since)\\s+(" +
     MONRE + "\\.?\\s+\\d{1,2}(?:st|nd|rd|th)?\\s*,?\\s*20\\d{2})\\b", "i").exec(text);
   if (!date) return { start: "", datesKnown: false };
-  const range = parseDateRange(date[1], +today.slice(0, 4));
+  const range = parseDateRange(date[1], +today.slice(0, 4), today);
   if (!range) return { start: "", datesKnown: false };
   let start = range.start;
   const after = text.slice(date.index + date[0].length, date.index + date[0].length + 70);
@@ -162,7 +179,7 @@ export function fromPage(page, today = new Date().toISOString().slice(0, 10)) {
     /\b(?:jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\.?\s+\d{1,2}\s*(?:–|—|-|to|through)\s*\d{1,2}\b/i.test(line)
   );
   const ongoing = ongoingStart(page, today);
-  const range = ongoing ? null : parseDateRange(explicitWindow || dateText, +today.slice(0, 4));
+  const range = ongoing ? null : parseDateRange(explicitWindow || dateText, +today.slice(0, 4), today);
   const where = placeOf(title, text);
   // A global stream can mention the physical venue it celebrates; its own title takes precedence.
   // Do not turn an online Twitch broadcast into a second in-person stop at that venue.
@@ -193,7 +210,7 @@ export function stopsFromPage(page, today = new Date().toISOString().slice(0, 10
     for (const segment of segments) {
       const t = String(segment || "").trim();
       if (t.length < 12 || t.length > 220) continue;
-      const range = parseDateRange(t, +today.slice(0, 4)), where = range && placeOfStop(t);
+      const range = parseDateRange(t, +today.slice(0, 4), today), where = range && placeOfStop(t);
       if (!where) continue;
       const key = where.place + "|" + range.start;
       if (seen.has(key)) continue;
@@ -220,7 +237,7 @@ export function venueStopsFromPage(page, today = new Date().toISOString().slice(
     if (head.length >= 3 && head.length <= 30 && !/[\d:]/.test(head)) { const w = placeOf(head, ""); ctx = w && w.place.toLowerCase().includes(head.toLowerCase().split(/\s+/)[0]) ? w : null; continue; }
     const m = ctx && /^([^:]{3,50}):\s+(.{6,90})$/.exec(t);
     if (!m || /\d/.test(m[1])) continue;
-    const range = parseDateRange(m[2], +today.slice(0, 4));
+    const range = parseDateRange(m[2], +today.slice(0, 4), today);
     if (!range) continue;
     const venue = /^[^a-z]+$/.test(m[1]) ? m[1].toLowerCase().replace(/\b[a-z]/g, c => c.toUpperCase()) : m[1].trim();
     const key = ctx.place + "|" + venue;

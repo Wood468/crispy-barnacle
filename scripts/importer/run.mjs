@@ -57,7 +57,7 @@ export function serebiiEvents(html, today = new Date().toISOString().slice(0, 10
   for (const l of htmlToLines(html)) {
     if (!l.text.includes(" | ")) continue;
     const cells = l.text.split(" | ").map(c => c.trim()).filter(Boolean);
-    const range = parseDateRange(cells.slice(1).join(" . "), +today.slice(0, 4));
+    const range = parseDateRange(cells.slice(1).join(" . "), +today.slice(0, 4), today);
     if (!range || cells[0].length < 4) continue;
     if (!placeOf(cells.join(" "), "")) continue; // no place we can pin to an area: leave it out rather than guess
     const where = placeOf(cells.join(" "), ""), plain = cells.slice(1).find(c => !/\d{4}|\b(?:jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\b/i.test(c)) || "";
@@ -72,7 +72,7 @@ export function serebiiSkipped(html, today = new Date().toISOString().slice(0, 1
   for (const l of htmlToLines(html)) {
     if (!l.text.includes(" | ")) continue;
     const cells = l.text.split(" | ").map(c => c.trim()).filter(Boolean);
-    if (cells[0].length >= 4 && parseDateRange(cells.slice(1).join(" . "), +today.slice(0, 4)) && !placeOf(cells.join(" "), "")) out.push(l.text.slice(0, 160));
+    if (cells[0].length >= 4 && parseDateRange(cells.slice(1).join(" . "), +today.slice(0, 4), today) && !placeOf(cells.join(" "), "")) out.push(l.text.slice(0, 160));
   }
   return out;
 }
@@ -503,18 +503,24 @@ export function redirectedInto(record, { claimedUrls = new Set(), redirects = ne
   return urls.length > 0 && urls.every(url => redirects.has(url) && claimedUrls.has(redirects.get(url)));
 }
 
-// A page that now lands on a list or home page is gone, not moved: an event page that lost its detail ID, or any page
-// (official news included) served from a shorter path ("/news/x/" -> "/news/" or "/").
-const pathDepth = url => { try { return new URL(url).pathname.split("/").filter(Boolean).length; } catch { return 0; } };
+// A page that now lands on a list or home page is gone, not moved: "/", "/news/", "/events/" or "/post/event/",
+// after any leading locale ("/en/", "/es_MX/"). Moving to another article or a locale copy is a move.
+const LISTING = new Set(["", "news", "events", "post", "post/event"]);
 export function redirectedToListing(page, served) {
-  if (pageDetailId({ source: page.source, url: page.url }) && !pageDetailId({ source: page.source, url: served })) return true;
-  return pathDepth(served) < pathDepth(page.url);
+  try {
+    const parts = new URL(served).pathname.split("/").filter(Boolean);
+    if (parts.length && /^[a-z]{2}(?:[-_][a-z]{2})?$/i.test(parts[0])) parts.shift();
+    return LISTING.has(parts.join("/").toLowerCase());
+  } catch { return false; }
 }
 
 // Redirect checks run before anything is written, so they are bounded: about 5 s per page and 60 s in all. A page not
 // checked in time is simply kept this run (unknown), never dropped.
-export async function probeRedirects(unread, redirects, { getPage: fetchPage, budgetMs = 60000, perCheckMs = 5000, delayMs = 400 } = {}) {
-  const started = Date.now(), entries = [...unread];
+// At most `max` pages a run; the window starts at a different place each hour (`offset`, the UTC hour by default), so
+// a long list's tail is reached over the day instead of never.
+export async function probeRedirects(unread, redirects, { getPage: fetchPage, budgetMs = 60000, perCheckMs = 5000, delayMs = 400, max = 40, offset = new Date().getUTCHours() } = {}) {
+  const all = [...unread], first = all.length > max ? (offset * max) % all.length : 0;
+  const started = Date.now(), entries = all.slice(first).concat(all.slice(0, first)).slice(0, max);
   let checked = 0;
   const within = (promise, ms) => new Promise((resolve, reject) => {
     const timer = setTimeout(() => reject(new Error("timeout")), Math.max(0, ms));
@@ -527,7 +533,7 @@ export async function probeRedirects(unread, redirects, { getPage: fetchPage, bu
     checked++;
     if (delayMs && checked < entries.length) await new Promise(r => setTimeout(r, Math.min(delayMs, Math.max(0, budgetMs - (Date.now() - started)))));
   }
-  return { checked, skipped: entries.length - checked };
+  return { checked, skipped: all.length - checked };
 }
 
 export function ownedByCurated(record, events) {
@@ -661,15 +667,15 @@ async function main() {
   const consider = sources => { for (const source of sources || []) {
     const url = String(source.url || ""), key = normUrl(url);
     // Only per-event pages (Leek Duck /events/<slug>/, Hub /post/event/<slug>/) fold into another event's page.
-    if (/^https:\/\//.test(url) && pageDetailId({ source: sourceFor(url)?.id, url }) && !claimedUrls.has(key) && !redirects.has(key) && unread.size < 40) unread.set(key, url);
+    if (/^https:\/\//.test(url) && pageDetailId({ source: sourceFor(url)?.id, url }) && !claimedUrls.has(key) && !redirects.has(key)) unread.set(key, url);
   } };
-  // Bounded: world entries that have not ended first, then detail entries most recently refreshed first (an
-  // entry last read weeks ago is usually a finished event whose page is gone, not one that moved).
+  // Ordered: world entries that have not ended, then detail entries most recently refreshed first (an entry last
+  // read weeks ago is usually a finished event whose page is gone). probeRedirects checks a rotating window of them.
   for (const w of world) if (String(w.end || w.start || "9999") >= today) consider(w.sources);
   for (const [id, v] of Object.entries(old).sort(([, a], [, b]) => String(b.updated || "").localeCompare(String(a.updated || ""))))
     if (!byEvent.has(id) && recentDetail(v) && !absorbedRecord(v, id, { claimedUrls, redirects })) consider(v.sources);
   const probe = await probeRedirects(unread, redirects, { getPage });
-  if (probe.skipped) console.log(`Redirect checks: ${probe.checked} done, ${probe.skipped} left for a later run (time budget).`);
+  if (probe.skipped) console.log(`Redirect checks: ${probe.checked} done, ${probe.skipped} left for later runs (hourly window and time budget).`);
   const redirectedWorld = world.filter(w => redirectedInto(w, { claimedUrls, redirects }));
   if (redirectedWorld.length) console.log("Dropped world entries whose page now redirects to a read event: " + redirectedWorld.map(w => w.id).join(", "));
   world = world.filter(w => !redirectedWorld.includes(w));

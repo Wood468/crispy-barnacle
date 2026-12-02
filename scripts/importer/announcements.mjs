@@ -2,7 +2,7 @@
 import {isAllowedOgImage} from '../../src/image-policy.js';
 import {sourceFor} from './sources.mjs';
 import {decode,stripSiteSuffix} from './text.mjs';
-import {isNewsNotEvent,parseDateRange} from './world.mjs';
+import {isNewsNotEvent,isRoundupNews,parseDateRange} from './world.mjs';
 import {extractEncounters,posterFromHtml,methodForHeading} from './encounters.mjs';
 import adapter from '../../public/event-adapter.js';
 import contract from '../../public/event-contract.js';
@@ -57,28 +57,39 @@ export function announcementFromPage(page,options={}){
 // Player-local; without a time of day the whole days are used. Null when no date is found.
 const TIMES=/(\d{1,2})(?::(\d\d))?\s*([ap])\.?\s*m\.?(?:\s+local time)?\s*(?:to|until|–|-)\s*(?:approximately\s+)?(\d{1,2})(?::(\d\d))?\s*([ap])\.?\s*m\b/i;
 const clockOf=(h,m,ap)=>String((+h%12)+(ap.toLowerCase()==='p'?12:0)).padStart(2,'0')+':'+(m||'00');
+// Lines about buying, ticket sales or expiry give other dates than the event's own ("Ticketing opens November 20",
+// "Expires January 31, 2027"), so they are never the schedule.
+const NOT_EVENT_DATE=/\bticketing\b|\bon sale\b|\bsales?\b|\bpurchas|\bbuy\b|\bexpir(?:e|es|ed|y|ation)\b|\bredeem|\bclaim (?:it |them )?by\b/i;
 export function scheduleFromText(texts,url='',today=new Date().toISOString().slice(0,10)){
- const lines=(texts||[]).map(t=>String(t||'')).filter(Boolean);
+ const lines=(texts||[]).map(t=>String(t||'')).filter(t=>t&&!NOT_EVENT_DATE.test(t));
+ // The caller's order is kept (Dates rows first); within it a line with both a date and a time range wins.
  let dates=null,timeText='';
- for(const text of lines){const r=parseDateRange(text,+today.slice(0,4));if(r){dates=r;timeText=text;break;}}
+ for(const pass of [t=>TIMES.test(t),()=>true]){
+  for(const text of lines){if(!pass(text))continue;const r=parseDateRange(text,+today.slice(0,4),today);if(r){dates=r;timeText=text;break;}}
+  if(dates)break;
+ }
  if(!dates){let slug='';try{slug=new URL(url).pathname.split('/').filter(Boolean).pop()||'';}catch{}
   const m=/(20\d\d)-?(0[1-9]|1[0-2])-?(0[1-9]|[12]\d|3[01])(?!\d)/.exec(slug);if(!m)return null;
   dates={start:m[1]+'-'+m[2]+'-'+m[3],end:m[1]+'-'+m[2]+'-'+m[3]};timeText=lines.find(t=>TIMES.test(t))||'';}
  const t=TIMES.exec(timeText);
- const schedule={start:dates.start+'T'+(t?clockOf(t[1],t[2],t[3]):'00:00'),end:dates.end+'T'+(t?clockOf(t[4],t[5],t[6]):'23:59'),timeBasis:'player-local'};
+ let endDate=dates.end;
+ const startClock=t?clockOf(t[1],t[2],t[3]):'00:00',endClock=t?clockOf(t[4],t[5],t[6]):'23:59';
+ // "9:00 p.m. to 1:00 a.m." on one day runs overnight into the next.
+ if(t&&dates.start===dates.end&&endClock<=startClock)endDate=new Date(Date.parse(dates.end+'T00:00:00Z')+864e5).toISOString().slice(0,10);
+ const schedule={start:dates.start+'T'+startClock,end:endDate+'T'+endClock,timeBasis:'player-local'};
  try{clock.validateSchedule(schedule);}catch{return null;}
  return schedule.end>schedule.start?schedule:null;
 }
 // Applied to every published detail with an announcement model, each run: the official " — Pokémon GO" suffix goes,
 // a "[Canceled]" title is cancelled, a round-up of several events' dates ("Save the dates for next Season's Community
-// Days!") or ticketing/app news is reference material rather than an event, and dates written in the source are used.
+// Days!", never one naming a venue, Fest, Tour or Wild Area) or ticketing/app news is reference material rather than an event, and dates written in the source are used.
 export function refineDetail(detail,{today=new Date().toISOString().slice(0,10)}={}){
  if(!detail||typeof detail!=='object')return detail;
  if(typeof detail.name==='string')detail.name=stripSiteSuffix(detail.name);
  const model=detail.normalizedEvent;if(!model||typeof model!=='object')return detail;
  model.title=stripSiteSuffix(model.title);
  const url=((model.sources||[]).find(x=>x&&x.url)||{}).url||'';
- const news=/\bsave the dates\b/i.test(model.title)||isNewsNotEvent(model.title,url);
+ const news=isRoundupNews(model.title)||isNewsNotEvent(model.title,url);
  if(/^\s*\[\s*cancell?ed\s*\]|^\s*cancell?ed\s*:/i.test(model.title)){model.lifecycle='cancelled';model.internalValidation={...(model.internalValidation||{}),lifecycleDeclared:true};}
  else if(news)model.lifecycle='reference';
  if(!model.schedule&&!news){

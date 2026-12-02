@@ -152,7 +152,15 @@ function buildCatalogue(input){
   const refs=iv.detailRefs&&iv.detailRefs.length?iv.detailRefs:[e.eventId];if(refs.some(id=>details[id]))return null;
   const named=current.find(x=>(x.internalValidation?.detailRefs||[]).includes(e.eventId));if(named)return named.eventId;
   for(const s of e.sources||[]){const u=s&&s.url&&key(s.url);const owner=u&&[...(cited.get(u)||[]),...(cited.get(redirects.get(u))||[])].find(x=>overlaps(x,e));if(owner)return owner.eventId;}return null;};
- previous.forEach(e=>{if(out.has(e.eventId)||consumed.has(e.eventId))return;const owner=supersededBy(e);
+ /* A world-list copy kept from an earlier snapshot whose every page is a current event's own detail page ("Raid Day
+    December" = the Leek Duck page Clone Special Raid Day names as its detail) is that event: fold it too. */
+ const pageDetail=u=>{const m=/^https?:\/\/(?:www\.)?leekduck\.com\/events\/([^/?#]+)\/?$/i.exec(String(u||''))||null;if(m)return 'leekduck:'+m[1];const h=/^https?:\/\/(?:www\.)?pokemongohub\.net\/post\/event\/([^/?#]+)\/?$/i.exec(String(u||''));return h?'hub:'+h[1]:'';};
+ const worldOwner=e=>{if(e.internalValidation?.collection!=='world-events')return null;const urls=(e.sources||[]).map(s=>s&&s.url).filter(Boolean);const ids=urls.map(pageDetail).filter(Boolean);if(!ids.length)return null;
+  const owners=new Set(ids.map(id=>(current.find(x=>(x.internalValidation?.detailRefs||[]).includes(id))||{}).eventId));if(owners.size!==1||owners.has(undefined))return null;
+  /* Any other page it cites (the official post) must be the owner's too. */
+  const owner=out.get([...owners][0]),own=new Set((owner.sources||[]).map(s=>s&&s.url&&key(s.url)).filter(Boolean));
+  return urls.every(u=>pageDetail(u)||own.has(key(u)))?owner.eventId:null;};
+ previous.forEach(e=>{if(out.has(e.eventId)||consumed.has(e.eventId))return;const owner=supersededBy(e)||worldOwner(e);
   /* Folded into the event that holds its page: the old ID stays as an alias, so saved links still resolve. */
   if(owner){const keep=out.get(owner);out.set(owner,C.normalize({...keep,aliases:[...new Set([...(keep.aliases||[]),e.eventId,...(e.aliases||[])])]}));return;}
   out.set(e.eventId,e);});
