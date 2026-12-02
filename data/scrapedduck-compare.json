@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T16:05:21.202Z",
+ "updated": "2026-12-02T05:03:58.750Z",
  "state": "ok",
  "scrapedDuckEvents": 75,
  "missingHere": [
@@ -17,11 +17,6 @@
   }
  ],
  "missingThere": [
-  {
-   "id": "gopassnov",
-   "name": "GO Pass: November",
-   "start": "2026-11-03T10:00"
-  },
   {
    "id": "gopassdec",
    "name": "GO Pass: December",
@@ -86,6 +81,16 @@
    "id": "w-pok-mon-30th-anniversary-mall-exploration-jewel",
    "name": "Pokémon 30th Anniversary Mall Exploration: Jewel",
    "start": "2026-11-07"
+  },
+  {
+   "id": "w-a-refreshed-ticketing-experience-is-here-just-in-t",
+   "name": "A refreshed ticketing experience is here—just in time for Pokémon GO Tour: Alola",
+   "start": "2026-12-02"
+  },
+  {
+   "id": "w-live-events-ticketing-improvements",
+   "name": "Live Events Ticketing Improvements",
+   "start": "2026-12-03"
   },
   {
    "id": "w-pok-mon-30th-anniversary-mall-exploration-sm-north",
