@@ -58,7 +58,8 @@ function addToSeason(info, target, candidate) {
   info.seasons ||= {};
   const season = info.seasons[target.seasonId] ||= { infographics: [] };
   if (season.infographics.some(image => image.url === candidate.stagedPath)) return;
-  const source = candidate.creator || "G47IX", sourceUrl = publicSourceUrl(candidate.url);
+  // Season art may be approved without a named creator; credit the creator when known, never guess one.
+  const source = candidate.creator || "Community infographic", sourceUrl = publicSourceUrl(candidate.url);
   season.infographics.push({ url: candidate.stagedPath, label: candidate.title || "Season infographic",
     source, ...(sourceUrl ? { sourceUrl } : {}), alt: candidate.title || "Season infographic" });
 }
@@ -99,7 +100,6 @@ export function applyDecisions(reg, info, decisions, today = new Date().toISOStr
     const seasonTargets = exactTargets.filter(t => t.type === "season");
     const bossTargets = exactTargets.filter(t => t.type === "raid-boss");
     if (seasonTargets.some(target => !seasonOf(target.seasonId))) { out.skipped.push(d.id); continue; }
-    if (seasonTargets.length && !c.creator) { out.skipped.push(d.id); continue; }
     if (c.decision === "rejected" && c.reviewStatus === "rejected") { out.skipped.push(d.id); continue; }
     const want = targets.filter(t => t.type === "event").map(t => t.eventId), titles = titlesOf(d);
     if (wasLive && want.length === was.length && want.every(x => was.includes(x)) &&

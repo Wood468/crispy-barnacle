@@ -7,6 +7,7 @@ from pathlib import Path
 from playwright.sync_api import sync_playwright
 
 BASE = "http://127.0.0.1:8791"
+VISIBLE = "el => { const r = el.getBoundingClientRect(); return r.width > 0 && r.bottom > 0 && r.top < innerHeight; }"
 ICON = (Path(__file__).resolve().parents[1] / "public/icon-192.png").read_bytes()
 FIRST = {"id": "season:25", "label": "Season", "name": "Daydream Destinations",
          "s": "2026-12-01T10:00", "e": "2027-03-01T10:00", "img": "/img/ext/season-banner.png"}
@@ -30,20 +31,27 @@ def check(browser, width):
     queue = {"items": [{"id": "research", "title": incoming["alt"], "image": incoming["url"],
                         "creator": "Creator", "source": "discord", "publishedAt": "2026-12-10",
                         "seasonGuess": {"seasonId": FIRST["id"], "title": FIRST["name"]}},
+                       # Live Discord and Telegram pictures arrive without a creator credit; they attach all the same.
+                       {"id": "uncredited", "title": "Uncredited season eggs", "image": "/infographics/g47ix/uncredited.webp",
+                        "creator": "", "source": "telegram", "publishedAt": "2026-12-09",
+                        "seasonGuess": {"seasonId": FIRST["id"], "title": FIRST["name"]}},
                        *[{"id": id, "linked": True, "image": old[index]["url"], "imageHash": "a" * 64}
                          for id, index in [("bonuses", 0), ("bonuses-repost", 2)]]]}
     info = {"events": {}, "seasons": {
         FIRST["id"]: {"infographics": old},
         NEXT["id"]: {"infographics": [image("future", "Next season spawns")]}
     }}
-    decisions = {}
+    decisions, held, hold = {}, [], {"on": False}
 
     def handler(route):
         if route.request.method == "POST":
             body = route.request.post_data_json
             assert route.request.headers["x-pin"] == "test-season-pin"
             decisions[body["id"]] = body
-            route.fulfill(json={"ok": True})
+            if hold["on"]:
+                held.append(route)
+            else:
+                route.fulfill(json={"ok": True})
         else:
             route.fulfill(json={"decisions": list(decisions.values())})
 
@@ -82,16 +90,50 @@ def check(browser, width):
     page.locator("#hmenu").click()
     pick = page.locator('#igreview article[data-id="research"]')
     pick.wait_for()
+    # Regression: a card button's message is shown on that card, on screen, not at the off-screen top of the list.
+    uncredited = page.locator('#igreview article[data-id="uncredited"]')
+    uncredited.locator("[data-ig-season-choice]").select_option("")
+    uncredited.locator("[data-ig-season-save]").scroll_into_view_if_needed()
+    uncredited.locator("[data-ig-season-save]").tap()
+    refusal = uncredited.locator(".igr-msg")
+    refusal.wait_for()
+    assert "Choose a current or upcoming season" in refusal.inner_text()
+    assert refusal.evaluate(VISIBLE)
+    assert page.locator("#igreview .igr-msg[role=status]").count() == 1
+    assert "uncredited" not in decisions
+    # A picture with no creator credit attaches; the card moves into the closed Linked list and the
+    # confirmation stays on screen where the card was.
+    uncredited.locator("[data-ig-season-choice]").select_option(FIRST["id"])
+    uncredited.locator("[data-ig-season-save]").tap()
+    page.locator('#iglinked:not([open]) article[data-id="uncredited"]').wait_for(state="attached")
+    done = page.locator('#igreview .igr-msg[data-ig-msg-for="uncredited"]')
+    assert "Attached to the season" in done.inner_text()
+    assert done.evaluate(VISIBLE)
+    assert page.locator('#iglinked:not([open]) article[data-id="uncredited"]').count() == 1
+    assert decisions["uncredited"]["targets"] == [SEASON]
+    # A slow reply never moves the page: the owner has scrolled away by the time it arrives.
+    hold["on"] = True
     assert pick.locator("[data-ig-season-choice]").input_value() == FIRST["id"]
     pick.locator("[data-ig-season-save]").click()
-    page.locator('[data-ig-season-unlink="season:25"]').wait_for(state="attached")
+    while not held:
+        page.wait_for_timeout(50)
+    away = page.evaluate("window.scrollTo(0, document.documentElement.scrollHeight); window.scrollY")
+    assert away > 0
+    hold["on"] = False
+    held.pop().fulfill(json={"ok": True})
+    page.locator('#iglinked article[data-id="research"]').wait_for(state="attached")
+    assert "Attached to the season" in page.locator("#igreview .igr-msg[role=status]").inner_text()
+    # The list got shorter, so the browser may clamp or anchor the position; what matters is that the page
+    # was not scrolled to bring the late message into view.
+    late = page.locator('#igreview .igr-msg[role=status]')
+    assert late.evaluate("el => el.getBoundingClientRect().bottom <= 0"), "a late reply must not scroll the page"
     assert decisions["research"]["targets"] == [SEASON]
     page.reload(wait_until="domcontentloaded")
     page.wait_for_function("window.GOINFOGRAPHIC && window.GOSEASON")
     page.locator('#tabs [data-tab="now"]').click()
     page.locator('#t1-season [data-open="season:25"]').click()
     gallery.wait_for()
-    assert gallery.locator("button").count() == 3, "Saved owner decision is shown while publication is pending"
+    assert gallery.locator("button").count() == 4, "Saved owner decisions, credited or not, are shown while publication is pending"
     page.locator("#evd-x").click()
 
     page.clock.set_fixed_time(dt.datetime(2027, 3, 5, 5, tzinfo=dt.timezone.utc))

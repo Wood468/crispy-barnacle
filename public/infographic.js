@@ -31,9 +31,8 @@
         if (!it || !safe(it.image)) return;
         var ids = String(d.eventId || '').split(',').filter(Boolean), ts = String(d.eventTitle || '').split(' | ');
         (d.targets || []).filter(function (target) { return target.type === 'season'; }).forEach(function (target) {
-          if (!it.creator) return;
           PENDING.push({ seasonId: target.seasonId, img: { label: it.title || 'Season infographic',
-            url: it.image, source: it.creator, sourceUrl: GOLIB.publicLink(it.post), alt: it.title || 'Season infographic' } });
+            url: it.image, source: it.creator || 'Community infographic', sourceUrl: GOLIB.publicLink(it.post), alt: it.title || 'Season infographic' } });
         });
         ids.forEach(function (id, n) {
           var title = ts[n] || id;
