@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T05:03:11.882Z",
+ "updated": "2026-12-02T10:21:38.746Z",
  "events": [
   {
    "id": "w-pokemon-fossil-museum-2026",
@@ -704,6 +704,44 @@
     }
    ],
    "status": "official",
+   "seen": "2026-12-02"
+  },
+  {
+   "id": "w-deoxys-normal-defense-attack-and-speed-formes-in-5",
+   "name": "Deoxys (Normal, Defense, Attack, and Speed Formes) in 5-star Raid Battles",
+   "place": "",
+   "area": "Worldwide",
+   "scope": "global",
+   "start": "2026-11-25",
+   "end": "2026-12-01",
+   "datesKnown": true,
+   "sources": [
+    {
+     "id": "leekduck",
+     "name": "Leek Duck",
+     "url": "https://leekduck.com/events/deoxys-normal-defense-attack-speed-formes-in-5-star-raid-battles-november-2026/"
+    }
+   ],
+   "status": "single",
+   "seen": "2026-12-02"
+  },
+  {
+   "id": "w-mega-metagross-in-mega-raids",
+   "name": "Mega Metagross in Mega Raids",
+   "place": "",
+   "area": "Worldwide",
+   "scope": "global",
+   "start": "2026-11-25",
+   "end": "2026-12-01",
+   "datesKnown": true,
+   "sources": [
+    {
+     "id": "leekduck",
+     "name": "Leek Duck",
+     "url": "https://leekduck.com/events/mega-metagross-in-mega-raids-november-2026/"
+    }
+   ],
+   "status": "single",
    "seen": "2026-12-02"
   },
   {

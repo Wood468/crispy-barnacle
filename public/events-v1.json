@@ -14535,7 +14535,7 @@
     },
     "imageReviewed": true,
     "contentHash": "9c1e84fa3e57a9dc254240da56abb3e0fe3ea75b86697d72cfd7a5408efad52a",
-    "revision": 256,
+    "revision": 258,
     "amended": true,
     "native": false,
     "collection": "events"
@@ -28108,18 +28108,12 @@
        "sources": [
         "leekduck"
        ],
-       "urls": [
-        "https://leekduck.com/events/deoxys-normal-defense-attack-speed-formes-in-5-star-raid-battles-november-2026/"
-       ],
        "status": "single"
       },
       {
        "text": "Raid bosses change at 6:00 a.m. local time.",
        "sources": [
         "leekduck"
-       ],
-       "urls": [
-        "https://leekduck.com/events/deoxys-normal-defense-attack-speed-formes-in-5-star-raid-battles-november-2026/"
        ],
        "status": "single"
       },
@@ -28128,8 +28122,40 @@
        "sources": [
         "leekduck"
        ],
-       "urls": [
-        "https://leekduck.com/events/deoxys-normal-defense-attack-speed-formes-in-5-star-raid-battles-november-2026/"
+       "status": "single"
+      },
+      {
+       "text": "Deoxys (Normal), Deoxys (Defense), Deoxys (Attack), and Deoxys (Speed) will be in five-star raid battles.",
+       "sources": [
+        "leekduck"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Deoxys (Normal)",
+       "sources": [
+        "leekduck"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Deoxys (Defense)",
+       "sources": [
+        "leekduck"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Deoxys (Attack)",
+       "sources": [
+        "leekduck"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Deoxys (Speed)",
+       "sources": [
+        "leekduck"
        ],
        "status": "single"
       }
@@ -28142,18 +28168,12 @@
        "sources": [
         "leekduck"
        ],
-       "urls": [
-        "https://leekduck.com/events/deoxys-normal-defense-attack-speed-formes-in-5-star-raid-battles-november-2026/"
-       ],
        "status": "single"
       },
       {
        "text": "Deoxys (Normal)",
        "sources": [
         "leekduck"
-       ],
-       "urls": [
-        "https://leekduck.com/events/deoxys-normal-defense-attack-speed-formes-in-5-star-raid-battles-november-2026/"
        ],
        "status": "single"
       },
@@ -28162,9 +28182,6 @@
        "sources": [
         "leekduck"
        ],
-       "urls": [
-        "https://leekduck.com/events/deoxys-normal-defense-attack-speed-formes-in-5-star-raid-battles-november-2026/"
-       ],
        "status": "single"
       },
       {
@@ -28172,18 +28189,12 @@
        "sources": [
         "leekduck"
        ],
-       "urls": [
-        "https://leekduck.com/events/deoxys-normal-defense-attack-speed-formes-in-5-star-raid-battles-november-2026/"
-       ],
        "status": "single"
       },
       {
        "text": "Deoxys (Speed)",
        "sources": [
         "leekduck"
-       ],
-       "urls": [
-        "https://leekduck.com/events/deoxys-normal-defense-attack-speed-formes-in-5-star-raid-battles-november-2026/"
        ],
        "status": "single"
       }
@@ -28197,9 +28208,6 @@
        "sources": [
         "leekduck"
        ],
-       "urls": [
-        "https://leekduck.com/events/deoxys-normal-defense-attack-speed-formes-in-5-star-raid-battles-november-2026/"
-       ],
        "status": "single"
       },
       {
@@ -28207,12 +28215,10 @@
        "sources": [
         "leekduck"
        ],
-       "urls": [
-        "https://leekduck.com/events/deoxys-normal-defense-attack-speed-formes-in-5-star-raid-battles-november-2026/"
-       ],
        "status": "single"
       }
-     ]
+     ],
+     "researchTasks": []
     },
     "info": [],
     "detailRefs": [
@@ -38436,18 +38442,12 @@
        "sources": [
         "leekduck"
        ],
-       "urls": [
-        "https://leekduck.com/events/mega-metagross-in-mega-raids-november-2026/"
-       ],
        "status": "single"
       },
       {
        "text": "Raid bosses change at 6:00 a.m. local time.",
        "sources": [
         "leekduck"
-       ],
-       "urls": [
-        "https://leekduck.com/events/mega-metagross-in-mega-raids-november-2026/"
        ],
        "status": "single"
       },
@@ -38456,8 +38456,12 @@
        "sources": [
         "leekduck"
        ],
-       "urls": [
-        "https://leekduck.com/events/mega-metagross-in-mega-raids-november-2026/"
+       "status": "single"
+      },
+      {
+       "text": "Mega Metagross",
+       "sources": [
+        "leekduck"
        ],
        "status": "single"
       }
@@ -38470,18 +38474,12 @@
        "sources": [
         "leekduck"
        ],
-       "urls": [
-        "https://leekduck.com/events/mega-metagross-in-mega-raids-november-2026/"
-       ],
        "status": "single"
       },
       {
        "text": "Mega Metagross",
        "sources": [
         "leekduck"
-       ],
-       "urls": [
-        "https://leekduck.com/events/mega-metagross-in-mega-raids-november-2026/"
        ],
        "status": "single"
       }
@@ -38495,12 +38493,10 @@
        "sources": [
         "leekduck"
        ],
-       "urls": [
-        "https://leekduck.com/events/mega-metagross-in-mega-raids-november-2026/"
-       ],
        "status": "single"
       }
-     ]
+     ],
+     "researchTasks": []
     },
     "info": [],
     "detailRefs": [
@@ -47695,7 +47691,7 @@
     },
     "imageReviewed": true,
     "contentHash": "5ef2469d0bea8fc2039b70990141252fa3192ca3c7909b2b4a02b856cb222a87",
-    "revision": 271,
+    "revision": 273,
     "amended": true,
     "native": false,
     "collection": "source-details"
@@ -53430,7 +53426,7 @@
    "aliases": [],
    "family": "other",
    "title": "Shadow Tornadus (Incarnate Forme) in Shadow Raids",
-   "dateText": "",
+   "dateText": "Shadow Tornadus (Incarnate Forme) will appear in five-star Shadow Raids every weekend from November 16, 2026 to December 1, 2026.",
    "completeness": "partial",
    "lifecycle": "announced",
    "attendance": "",
@@ -53439,22 +53435,20 @@
    "notes": [],
    "internalValidation": {
     "warnings": [],
-    "lifecycleDeclared": true,
-    "highlights": [],
-    "conflicts": [],
+    "lifecycleDeclared": false,
+    "native": true,
     "fields": {
      "bonuses": [],
      "featured": [],
      "raids": [
       {
-       "text": "Shadow Tornadus (Incarnate Forme) will appear in five-star Shadow Raids every weekend from November 16, 2026 to December 1, 2026.",
-       "sources": [
-        "leekduck"
-       ],
-       "urls": [
-        "https://leekduck.com/events/shadow-tornadus-incarnate-forme-in-shadow-raids-november-16-2026/"
-       ],
-       "status": "single"
+       "text": "Shadow Tornadus (Incarnate Forme) will appear in five-star Shadow Raids every weekend from November 16, 2026 to December 1, 2026."
+      },
+      {
+       "text": "Shadow Tornadus (Incarnate Forme) will appear in Shadow Raids."
+      },
+      {
+       "text": "Tornadus (Incarnate)"
       }
      ],
      "eggs": [],
@@ -53465,30 +53459,19 @@
      "tickets": [],
      "dates": [
       {
-       "text": "Shadow Tornadus (Incarnate Forme) will appear in five-star Shadow Raids every weekend from November 16, 2026 to December 1, 2026.",
-       "sources": [
-        "leekduck"
-       ],
-       "urls": [
-        "https://leekduck.com/events/shadow-tornadus-incarnate-forme-in-shadow-raids-november-16-2026/"
-       ],
-       "status": "single"
+       "text": "Shadow Tornadus (Incarnate Forme) will appear in five-star Shadow Raids every weekend from November 16, 2026 to December 1, 2026."
       }
      ]
     },
-    "info": [],
-    "detailRefs": [
-     "leekduck:shadow-tornadus-incarnate-forme-in-shadow-raids-november-16-2026"
-    ],
     "legacyDates": {
      "start": "",
      "end": ""
     },
+    "conflicts": [],
     "imageReviewed": true,
-    "contentHash": "3e34b9b52764fd2860c7974d4bb13e145899a000729fc37a7eb07b7a266bf15d",
-    "revision": 6,
+    "contentHash": "b34bb9c795c2b3522e84fe459cc0b706657771dbf48d5c6639639386a903863d",
+    "revision": 7,
     "amended": false,
-    "native": false,
     "collection": "source-details"
    },
    "schedule": null,
@@ -60268,7 +60251,7 @@
     },
     "imageReviewed": true,
     "contentHash": "f94fba689222fb8066f0545f1a1f2daac857d842baf6ae6e2d29e4c794b6a8da",
-    "revision": 2,
+    "revision": 4,
     "amended": true,
     "native": false,
     "collection": "source-details"
@@ -68210,18 +68193,12 @@
        "sources": [
         "leekduck"
        ],
-       "urls": [
-        "https://leekduck.com/events/deoxys-normal-defense-attack-speed-formes-in-5-star-raid-battles-november-2026/"
-       ],
        "status": "single"
       },
       {
        "text": "Raid bosses change at 6:00 a.m. local time.",
        "sources": [
         "leekduck"
-       ],
-       "urls": [
-        "https://leekduck.com/events/deoxys-normal-defense-attack-speed-formes-in-5-star-raid-battles-november-2026/"
        ],
        "status": "single"
       },
@@ -68230,8 +68207,40 @@
        "sources": [
         "leekduck"
        ],
-       "urls": [
-        "https://leekduck.com/events/deoxys-normal-defense-attack-speed-formes-in-5-star-raid-battles-november-2026/"
+       "status": "single"
+      },
+      {
+       "text": "Deoxys (Normal), Deoxys (Defense), Deoxys (Attack), and Deoxys (Speed) will be in five-star raid battles.",
+       "sources": [
+        "leekduck"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Deoxys (Normal)",
+       "sources": [
+        "leekduck"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Deoxys (Defense)",
+       "sources": [
+        "leekduck"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Deoxys (Attack)",
+       "sources": [
+        "leekduck"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Deoxys (Speed)",
+       "sources": [
+        "leekduck"
        ],
        "status": "single"
       }
@@ -68244,18 +68253,12 @@
        "sources": [
         "leekduck"
        ],
-       "urls": [
-        "https://leekduck.com/events/deoxys-normal-defense-attack-speed-formes-in-5-star-raid-battles-november-2026/"
-       ],
        "status": "single"
       },
       {
        "text": "Deoxys (Normal)",
        "sources": [
         "leekduck"
-       ],
-       "urls": [
-        "https://leekduck.com/events/deoxys-normal-defense-attack-speed-formes-in-5-star-raid-battles-november-2026/"
        ],
        "status": "single"
       },
@@ -68264,9 +68267,6 @@
        "sources": [
         "leekduck"
        ],
-       "urls": [
-        "https://leekduck.com/events/deoxys-normal-defense-attack-speed-formes-in-5-star-raid-battles-november-2026/"
-       ],
        "status": "single"
       },
       {
@@ -68274,18 +68274,12 @@
        "sources": [
         "leekduck"
        ],
-       "urls": [
-        "https://leekduck.com/events/deoxys-normal-defense-attack-speed-formes-in-5-star-raid-battles-november-2026/"
-       ],
        "status": "single"
       },
       {
        "text": "Deoxys (Speed)",
        "sources": [
         "leekduck"
-       ],
-       "urls": [
-        "https://leekduck.com/events/deoxys-normal-defense-attack-speed-formes-in-5-star-raid-battles-november-2026/"
        ],
        "status": "single"
       }
@@ -68299,9 +68293,6 @@
        "sources": [
         "leekduck"
        ],
-       "urls": [
-        "https://leekduck.com/events/deoxys-normal-defense-attack-speed-formes-in-5-star-raid-battles-november-2026/"
-       ],
        "status": "single"
       },
       {
@@ -68309,12 +68300,10 @@
        "sources": [
         "leekduck"
        ],
-       "urls": [
-        "https://leekduck.com/events/deoxys-normal-defense-attack-speed-formes-in-5-star-raid-battles-november-2026/"
-       ],
        "status": "single"
       }
-     ]
+     ],
+     "researchTasks": []
     },
     "info": [],
     "detailRefs": [],
@@ -90228,6 +90217,290 @@
   },
   {
    "schemaVersion": 1,
+   "eventId": "w-deoxys-normal-defense-attack-and-speed-formes-in-5",
+   "aliases": [],
+   "family": "other",
+   "title": "Deoxys (Normal, Defense, Attack, and Speed Formes) in 5-star Raid Battles",
+   "dateText": "",
+   "completeness": "partial",
+   "lifecycle": "announced",
+   "attendance": "",
+   "location": null,
+   "image": null,
+   "notes": [],
+   "internalValidation": {
+    "warnings": [],
+    "lifecycleDeclared": false,
+    "highlights": [],
+    "conflicts": [],
+    "fields": {
+     "bonuses": [],
+     "featured": [],
+     "raids": [
+      {
+       "text": "Deoxys (Normal), Deoxys (Defense), Deoxys (Attack), and Deoxys (Speed) will be in five-star raid battles from November 25, 2026 to December 1, 2026.",
+       "sources": [
+        "leekduck"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Raid bosses change at 6:00 a.m. local time.",
+       "sources": [
+        "leekduck"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "There will also be a Raid Hour featuring Deoxys (Normal, Defense, Attack, and Speed Formes) from 6:00 p.m. to 7:00 p.m. local time on November 25.",
+       "sources": [
+        "leekduck"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Deoxys (Normal), Deoxys (Defense), Deoxys (Attack), and Deoxys (Speed) will be in five-star raid battles.",
+       "sources": [
+        "leekduck"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Deoxys (Normal)",
+       "sources": [
+        "leekduck"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Deoxys (Defense)",
+       "sources": [
+        "leekduck"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Deoxys (Attack)",
+       "sources": [
+        "leekduck"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Deoxys (Speed)",
+       "sources": [
+        "leekduck"
+       ],
+       "status": "single"
+      }
+     ],
+     "eggs": [],
+     "research": [],
+     "shiny": [
+      {
+       "text": "If you’re lucky, you may encounter Shiny forms of these Pokémon.",
+       "sources": [
+        "leekduck"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Deoxys (Normal)",
+       "sources": [
+        "leekduck"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Deoxys (Defense)",
+       "sources": [
+        "leekduck"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Deoxys (Attack)",
+       "sources": [
+        "leekduck"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Deoxys (Speed)",
+       "sources": [
+        "leekduck"
+       ],
+       "status": "single"
+      }
+     ],
+     "moves": [],
+     "costumes": [],
+     "tickets": [],
+     "dates": [
+      {
+       "text": "Deoxys (Normal), Deoxys (Defense), Deoxys (Attack), and Deoxys (Speed) will be in five-star raid battles from November 25, 2026 to December 1, 2026.",
+       "sources": [
+        "leekduck"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "There will also be a Raid Hour featuring Deoxys (Normal, Defense, Attack, and Speed Formes) from 6:00 p.m. to 7:00 p.m. local time on November 25.",
+       "sources": [
+        "leekduck"
+       ],
+       "status": "single"
+      }
+     ],
+     "researchTasks": []
+    },
+    "info": [],
+    "detailRefs": [],
+    "legacyDates": {
+     "start": "2026-11-25",
+     "end": "2026-12-01"
+    },
+    "imageReviewed": true,
+    "contentHash": "4b9d7d9e9d597936cd9223021c5344830d5ba41632ed232e9200fa65fa04e3df",
+    "revision": 1,
+    "amended": false,
+    "native": false,
+    "collection": "world-events"
+   },
+   "schedule": null,
+   "activities": [],
+   "bonuses": [],
+   "research": [],
+   "passes": [],
+   "tickets": [],
+   "sources": [
+    {
+     "id": "leekduck",
+     "name": "Leek Duck",
+     "url": "https://leekduck.com/events/deoxys-normal-defense-attack-speed-formes-in-5-star-raid-battles-november-2026/"
+    },
+    {
+     "id": "leekduck",
+     "name": "Leek Duck",
+     "trust": "community",
+     "url": "https://leekduck.com/events/deoxys-normal-defense-attack-speed-formes-in-5-star-raid-battles-november-2026/"
+    },
+    {
+     "url": "https://leekduck.com/events/deoxys-normal-defense-attack-speed-formes-in-5-star-raid-battles-november-2026/",
+     "name": "Event source"
+    }
+   ],
+   "pokemon": [
+    {
+     "key": "386:attack:none",
+     "speciesId": "386",
+     "formId": "attack",
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Deoxys (Attack)",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Deoxys (Attack)"
+    },
+    {
+     "key": "386:defense:none",
+     "speciesId": "386",
+     "formId": "defense",
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Deoxys (Defense)",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Deoxys (Defense)"
+    },
+    {
+     "key": "386:normal:none",
+     "speciesId": "386",
+     "formId": "normal",
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Deoxys (Normal)",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Deoxys (Normal)"
+    },
+    {
+     "key": "386:speed:none",
+     "speciesId": "386",
+     "formId": "speed",
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Deoxys (Speed)",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Deoxys (Speed)"
+    }
+   ],
+   "encounters": [
+    {
+     "identityKey": "386:attack:none",
+     "method": "raid",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "386:defense:none",
+     "method": "raid",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "386:normal:none",
+     "method": "raid",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "386:speed:none",
+     "method": "raid",
+     "activityId": "main",
+     "access": "unknown"
+    }
+   ],
+   "groups": {
+    "raid": [
+     {
+      "identityKey": "386:attack:none",
+      "method": "raid",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "386:defense:none",
+      "method": "raid",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "386:normal:none",
+      "method": "raid",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "386:speed:none",
+      "method": "raid",
+      "activityId": "main",
+      "access": "unknown"
+     }
+    ]
+   }
+  },
+  {
+   "schemaVersion": 1,
    "eventId": "w-dynamax-trails",
    "aliases": [],
    "family": "max-battles",
@@ -99737,6 +100010,159 @@
   },
   {
    "schemaVersion": 1,
+   "eventId": "w-mega-metagross-in-mega-raids",
+   "aliases": [],
+   "family": "other",
+   "title": "Mega Metagross in Mega Raids",
+   "dateText": "",
+   "completeness": "partial",
+   "lifecycle": "announced",
+   "attendance": "",
+   "location": null,
+   "image": null,
+   "notes": [],
+   "internalValidation": {
+    "warnings": [],
+    "lifecycleDeclared": false,
+    "highlights": [],
+    "conflicts": [],
+    "fields": {
+     "bonuses": [],
+     "featured": [],
+     "raids": [
+      {
+       "text": "Mega Metagross will be in Mega Raids from November 25, 2026 at 6 am to December 1, 2026 at 10 pm local time.",
+       "sources": [
+        "leekduck"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Raid bosses change at 6:00 a.m. local time.",
+       "sources": [
+        "leekduck"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Mega Metagross will be in Mega Raids.",
+       "sources": [
+        "leekduck"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Mega Metagross",
+       "sources": [
+        "leekduck"
+       ],
+       "status": "single"
+      }
+     ],
+     "eggs": [],
+     "research": [],
+     "shiny": [
+      {
+       "text": "If you’re lucky, you may encounter Shiny Metagross.",
+       "sources": [
+        "leekduck"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Mega Metagross",
+       "sources": [
+        "leekduck"
+       ],
+       "status": "single"
+      }
+     ],
+     "moves": [],
+     "costumes": [],
+     "tickets": [],
+     "dates": [
+      {
+       "text": "Mega Metagross will be in Mega Raids from November 25, 2026 at 6 am to December 1, 2026 at 10 pm local time.",
+       "sources": [
+        "leekduck"
+       ],
+       "status": "single"
+      }
+     ],
+     "researchTasks": []
+    },
+    "info": [],
+    "detailRefs": [],
+    "legacyDates": {
+     "start": "2026-11-25",
+     "end": "2026-12-01"
+    },
+    "imageReviewed": true,
+    "contentHash": "2e26e5c5c207fb3ebe1c71252d29aa54deaf7524a38211375e63bae42b034bbc",
+    "revision": 1,
+    "amended": false,
+    "native": false,
+    "collection": "world-events"
+   },
+   "schedule": null,
+   "activities": [],
+   "bonuses": [],
+   "research": [],
+   "passes": [],
+   "tickets": [],
+   "sources": [
+    {
+     "id": "leekduck",
+     "name": "Leek Duck",
+     "url": "https://leekduck.com/events/mega-metagross-in-mega-raids-november-2026/"
+    },
+    {
+     "id": "leekduck",
+     "name": "Leek Duck",
+     "trust": "community",
+     "url": "https://leekduck.com/events/mega-metagross-in-mega-raids-november-2026/"
+    },
+    {
+     "url": "https://leekduck.com/events/mega-metagross-in-mega-raids-november-2026/",
+     "name": "Event source"
+    }
+   ],
+   "pokemon": [
+    {
+     "key": "376:mega:none",
+     "speciesId": "376",
+     "formId": "mega",
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Mega Metagross",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Mega Metagross"
+    }
+   ],
+   "encounters": [
+    {
+     "identityKey": "376:mega:none",
+     "method": "raid",
+     "activityId": "main",
+     "access": "unknown"
+    }
+   ],
+   "groups": {
+    "raid": [
+     {
+      "identityKey": "376:mega:none",
+      "method": "raid",
+      "activityId": "main",
+      "access": "unknown"
+     }
+    ]
+   }
+  },
+  {
+   "schemaVersion": 1,
    "eventId": "w-mega-sableye-in-mega-raids",
    "aliases": [],
    "family": "other",
@@ -106327,7 +106753,7 @@
      "end": "2027-04-11"
     },
     "contentHash": "84950064738e11a798ef98f9fd6ab913640b138fb1594e38612f64db09c4dd24",
-    "revision": 242,
+    "revision": 244,
     "amended": true,
     "native": false,
     "collection": "world-events"
@@ -118349,7 +118775,7 @@
   },
   {
    "collection": "world-events",
-   "records": 65
+   "records": 67
   },
   {
    "collection": "regional-events",
