@@ -123,8 +123,10 @@ def check(browser, width):
     held.pop().fulfill(json={"ok": True})
     page.locator('#iglinked article[data-id="research"]').wait_for(state="attached")
     assert "Attached to the season" in page.locator("#igreview .igr-msg[role=status]").inner_text()
-    # The list got shorter, so the browser may clamp the position; it must not move towards the message.
-    assert page.evaluate("away => window.scrollY === Math.min(away, document.documentElement.scrollHeight - innerHeight)", away)
+    # The list got shorter, so the browser may clamp or anchor the position; what matters is that the page
+    # was not scrolled to bring the late message into view.
+    late = page.locator('#igreview .igr-msg[role=status]')
+    assert late.evaluate("el => el.getBoundingClientRect().bottom <= 0"), "a late reply must not scroll the page"
     assert decisions["research"]["targets"] == [SEASON]
     page.reload(wait_until="domcontentloaded")
     page.wait_for_function("window.GOINFOGRAPHIC && window.GOSEASON")
