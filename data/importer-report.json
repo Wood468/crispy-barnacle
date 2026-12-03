@@ -1,8 +1,8 @@
 {
- "runAt": "2026-12-03T08:33:26.776Z",
+ "runAt": "2026-12-03T17:20:45.562Z",
  "artworkCoverage": {
   "selected": 39,
-  "missing": 95,
+  "missing": 94,
   "legacyUnattributed": 2,
   "bySource": {
    "Pokémon GO (official)": 30,
@@ -675,13 +675,6 @@
     "sources": [
      "https://leekduck.com/events/fall-marathon-buddy-trek-2026/"
     ]
-   },
-   {
-    "id": "space",
-    "name": "World Space Week",
-    "sources": [
-     "https://pokemongo.com/news/world-space-week-2026/"
-    ]
    }
   ]
  },
@@ -695,14 +688,14 @@
    "error": ""
   },
   "hub": {
-   "listed": 9,
+   "listed": 10,
    "error": ""
   }
  },
  "pagesRead": 80,
- "events": 136,
- "worldEvents": 61,
- "worldSnapshotUpdated": "2026-12-03T08:33:26.775Z",
+ "events": 135,
+ "worldEvents": 63,
+ "worldSnapshotUpdated": "2026-12-03T17:20:45.561Z",
  "worldIds": [
   "w-pokemon-fossil-museum-2026",
   "w-pok-mon-fossil-museum-2026",
@@ -746,10 +739,12 @@
   "w-pok-mon-run-30-jakarta",
   "w-unwrap-festive-encounters-during-pok-mon-go-s-wint",
   "w-hatch-day-december",
+  "w-new-years",
   "w-january-communitydayclassic2027",
   "w-pok-mon-run-30-thailand",
   "w-pok-mon-30th-anniversary-mall-exploration-centralw",
   "w-super-mega-raid-day-january",
+  "w-choose-your-path-daydream-destinations",
   "w-pok-mon-30th-anniversary-mall-exploration-sm-marik",
   "w-january-communityday2027",
   "w-pok-mon-run-30-hong-kong",

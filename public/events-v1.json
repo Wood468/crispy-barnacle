@@ -6995,6 +6995,11 @@
     {
      "url": "https://pokemongo.com/news/clone-special-raid-day-2026",
      "name": "Official Pokémon GO announcement"
+    },
+    {
+     "label": "G47IX",
+     "trust": "community",
+     "observed": "2026-12-03"
     }
    ],
    "pokemon": [],
@@ -7056,7 +7061,7 @@
     },
     "imageReviewed": true,
     "contentHash": "bed88f34da357c74f7e190067ca83b64604abe7b4ce9dcf3149d4864a6765a49",
-    "revision": 3,
+    "revision": 5,
     "amended": true,
     "native": false,
     "collection": "events"
@@ -14703,7 +14708,7 @@
     },
     "imageReviewed": true,
     "contentHash": "9c1e84fa3e57a9dc254240da56abb3e0fe3ea75b86697d72cfd7a5408efad52a",
-    "revision": 271,
+    "revision": 273,
     "amended": true,
     "native": false,
     "collection": "events"
@@ -40598,7 +40603,7 @@
     },
     "imageReviewed": true,
     "contentHash": "5ef2469d0bea8fc2039b70990141252fa3192ca3c7909b2b4a02b856cb222a87",
-    "revision": 286,
+    "revision": 288,
     "amended": true,
     "native": false,
     "collection": "source-details"
@@ -73531,71 +73536,7 @@
     "lifecycleDeclared": false,
     "highlights": [],
     "conflicts": [],
-    "fields": {
-     "bonuses": [],
-     "featured": [
-      {
-       "text": "A new costumed Pokémon will appear during this event! You might find one in raids or in Timed Research.",
-       "sources": [
-        "official"
-       ],
-       "status": "official"
-      },
-      {
-       "text": "Astronaut Pikachu*",
-       "sources": [
-        "official"
-       ],
-       "status": "official"
-      }
-     ],
-     "raids": [
-      {
-       "text": "The following Pokémon will appear in raids.",
-       "sources": [
-        "official"
-       ],
-       "status": "official"
-      },
-      {
-       "text": "One-Star Raids Astronaut Pikachu*",
-       "sources": [
-        "official"
-       ],
-       "status": "official"
-      }
-     ],
-     "eggs": [],
-     "research": [
-      {
-       "text": "Free Timed Research will be available to Trainers during the event. Complete the research tasks to earn an encounter with Astronaut Pikachu and more!",
-       "sources": [
-        "official"
-       ],
-       "status": "official"
-      },
-      {
-       "text": "Please note that Timed Research expires. The tasks associated with Timed Research must be completed and their rewards must be claimed before Monday, October 12, 2026, at 11:59 p.m. local time.",
-       "sources": [
-        "official"
-       ],
-       "status": "official"
-      }
-     ],
-     "shiny": [],
-     "moves": [],
-     "costumes": [],
-     "tickets": [],
-     "dates": [
-      {
-       "text": "Sunday, October 4, at 12:00 a.m. to Saturday, October 10, 2026, at 11:59 p.m. local time",
-       "sources": [
-        "official"
-       ],
-       "status": "official"
-      }
-     ]
-    },
+    "fields": {},
     "info": [],
     "detailRefs": [],
     "legacyDates": {
@@ -95253,7 +95194,7 @@
      "end": "2027-04-11"
     },
     "contentHash": "84950064738e11a798ef98f9fd6ab913640b138fb1594e38612f64db09c4dd24",
-    "revision": 254,
+    "revision": 256,
     "amended": true,
     "native": false,
     "collection": "world-events"

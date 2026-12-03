@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T08:33:30.807Z",
+ "updated": "2026-12-03T17:20:45.561Z",
  "events": [
   {
    "id": "w-pokemon-fossil-museum-2026",
@@ -808,6 +808,26 @@
    "seen": "2026-11-10"
   },
   {
+   "id": "w-new-years",
+   "name": "New Years",
+   "place": "",
+   "area": "Worldwide",
+   "scope": "global",
+   "start": "2026-12-29",
+   "end": "2027-01-04",
+   "datesKnown": true,
+   "sources": [
+    {
+     "id": "leekduck",
+     "name": "Leek Duck",
+     "url": "https://leekduck.com/events/new-years-2027/",
+     "auto": true
+    }
+   ],
+   "status": "single",
+   "seen": "2026-12-03"
+  },
+  {
    "id": "w-january-communitydayclassic2027",
    "name": "January Communitydayclassic2027",
    "place": "",
@@ -884,6 +904,26 @@
    ],
    "status": "single",
    "seen": "2026-11-09"
+  },
+  {
+   "id": "w-choose-your-path-daydream-destinations",
+   "name": "Choose Your Path Daydream Destinations 2027 01 12",
+   "place": "",
+   "area": "Worldwide",
+   "scope": "global",
+   "start": "2027-01-12",
+   "end": "2027-01-18",
+   "datesKnown": true,
+   "sources": [
+    {
+     "id": "leekduck",
+     "name": "Leek Duck",
+     "url": "https://leekduck.com/events/choose-your-path-daydream-destinations-2027-01-12/",
+     "auto": true
+    }
+   ],
+   "status": "single",
+   "seen": "2026-12-03"
   },
   {
    "id": "w-pok-mon-30th-anniversary-mall-exploration-sm-marik",
@@ -1174,46 +1214,6 @@
    ],
    "status": "official",
    "seen": "2026-11-17"
-  },
-  {
-   "id": "w-new-years",
-   "name": "New Years",
-   "place": "",
-   "area": "Worldwide",
-   "scope": "global",
-   "start": "2026-12-29",
-   "end": "2027-01-04",
-   "datesKnown": true,
-   "sources": [
-    {
-     "id": "leekduck",
-     "name": "Leek Duck",
-     "url": "https://leekduck.com/events/new-years-2027/",
-     "auto": true
-    }
-   ],
-   "status": "single",
-   "seen": "2026-12-03"
-  },
-  {
-   "id": "w-choose-your-path-daydream-destinations",
-   "name": "Choose Your Path Daydream Destinations 2027 01 12",
-   "place": "",
-   "area": "Worldwide",
-   "scope": "global",
-   "start": "2027-01-12",
-   "end": "2027-01-18",
-   "datesKnown": true,
-   "sources": [
-    {
-     "id": "leekduck",
-     "name": "Leek Duck",
-     "url": "https://leekduck.com/events/choose-your-path-daydream-destinations-2027-01-12/",
-     "auto": true
-    }
-   ],
-   "status": "single",
-   "seen": "2026-12-03"
   }
  ]
 }
