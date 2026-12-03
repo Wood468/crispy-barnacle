@@ -1,9 +1,7 @@
 {
  "alerted": [
-  "source-watch.yml",
   "location-discovery.yml",
   "g47ix-infographics.yml",
-  "store-watch.yml",
   "discord_sync.yml",
   "ai-heartbeat-pipeline"
  ],
@@ -11,9 +9,7 @@
   "location-discovery.yml": "2026-12-02T17:36:30.187Z",
   "g47ix-infographics.yml": "2026-12-02T15:08:22.365Z",
   "discord_sync.yml": "2026-12-02T16:09:42.013Z",
-  "ai-heartbeat-pipeline": "2026-12-02T10:22:15.426Z",
-  "source-watch.yml": "2026-12-03T05:41:46.369Z",
-  "store-watch.yml": "2026-12-03T05:41:46.999Z"
+  "ai-heartbeat-pipeline": "2026-12-02T10:22:15.426Z"
  },
  "unmatched": [
   "discord:1577417121086841064",
