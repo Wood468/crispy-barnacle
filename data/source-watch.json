@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-02T15:07:48.685Z",
+ "updated": "2026-12-03T05:41:55.808Z",
  "status": [
   {
    "id": "hub",
    "state": "ok",
-   "items": 4
+   "items": 5
   },
   {
    "id": "miners-assets",
@@ -27,8 +27,28 @@
    "items": 0
   }
  ],
- "gaps": 0,
+ "gaps": 1,
  "items": [
+  {
+   "source": "hub",
+   "trust": "community",
+   "title": "Pokémon GO Winter Holiday 2026 Event Guide",
+   "link": "https://pokemongohub.net/post/event/pokemon-go-winter-holiday-2026/",
+   "date": "2026-12-02T17:54:50.000Z",
+   "summary": "Shiny Rolycoly makes its Pokémon GO debut in one-star raids during Winter Holiday 2026, which runs from Tuesday, December 22, at 10:00 a.m. to Monday, December 28, at 8:00 p.m. local time. Four Pokémo",
+   "pokemon": [
+    "Tangrowth",
+    "Rolycoly",
+    "Tangela",
+    "Wooper"
+   ],
+   "notInOurData": [
+    "Tangrowth",
+    "Rolycoly",
+    "Tangela",
+    "Wooper"
+   ]
+  },
   {
    "source": "hub",
    "trust": "community",
