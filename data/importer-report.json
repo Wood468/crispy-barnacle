@@ -1,22 +1,14 @@
 {
- "runAt": "2026-12-02T16:11:32.265Z",
+ "runAt": "2026-12-03T05:41:04.408Z",
  "artworkCoverage": {
-  "selected": 35,
-  "missing": 99,
+  "selected": 39,
+  "missing": 96,
   "legacyUnattributed": 2,
   "bySource": {
-   "Leek Duck": 7,
-   "Pokémon GO (official)": 28
+   "Pokémon GO (official)": 30,
+   "Leek Duck": 9
   },
   "missingEvents": [
-   {
-    "id": "minior2",
-    "name": "Minior Showers: Leonids",
-    "sources": [
-     "https://pokemongohub.net/post/event/minior-showers-leonid-november-2026/",
-     "https://leekduck.com/events/minior-showers-leonids-2026/"
-    ]
-   },
    {
     "id": "minior",
     "name": "Orionids Meteor Shower: Minior Debut",
@@ -158,13 +150,6 @@
     ]
    },
    {
-    "id": "leekduck:winter-holiday-2026",
-    "name": "Winter Holiday 2026",
-    "sources": [
-     "https://leekduck.com/events/winter-holiday-2026/"
-    ]
-   },
-   {
     "id": "leekduck:max-mondays-2026-12-28",
     "name": "Dynamax Magikarp during Max Monday",
     "sources": [
@@ -270,10 +255,17 @@
     ]
    },
    {
-    "id": "official:live-events-ticketing-improvements-2026",
-    "name": "A refreshed ticketing experience is here—just in time for Pokémon GO Tour: Alola!",
+    "id": "leekduck:february-communityday2027",
+    "name": "February Community Day",
     "sources": [
-     "https://pokemongo.com/news/live-events-ticketing-improvements-2026/"
+     "https://leekduck.com/events/february-communityday2027/"
+    ]
+   },
+   {
+    "id": "leekduck:raid-day-february-2027",
+    "name": "Raid Day",
+    "sources": [
+     "https://leekduck.com/events/raid-day-february-2027/"
     ]
    },
    {
@@ -281,13 +273,6 @@
     "name": "Get ready for Pokémon GO Wild Area 2026: Global Community meetups in the Asia-Pacific region!",
     "sources": [
      "https://pokemongo.com/news/community-meetups-go-wild-area-2026-details-asia-pacific/"
-    ]
-   },
-   {
-    "id": "leekduck:max-mondays-2026-11-30",
-    "name": "Dynamax Cryogonal during Max Monday",
-    "sources": [
-     "https://leekduck.com/events/max-mondays-2026-11-30/"
     ]
    },
    {
@@ -316,6 +301,21 @@
     "name": "New Year's 2027",
     "sources": [
      "https://leekduck.com/events/new-years-2027/"
+    ]
+   },
+   {
+    "id": "minior2",
+    "name": "Minior Showers: Leonids",
+    "sources": [
+     "https://pokemongohub.net/post/event/minior-showers-leonid-november-2026/",
+     "https://leekduck.com/events/minior-showers-leonids-2026/"
+    ]
+   },
+   {
+    "id": "leekduck:max-mondays-2026-11-30",
+    "name": "Dynamax Cryogonal during Max Monday",
+    "sources": [
+     "https://leekduck.com/events/max-mondays-2026-11-30/"
     ]
    },
    {
@@ -373,27 +373,6 @@
     "name": "Max Battle Day",
     "sources": [
      "https://leekduck.com/events/max-battle-day-december-2026/"
-    ]
-   },
-   {
-    "id": "leekduck:february-communityday2027",
-    "name": "February Community Day",
-    "sources": [
-     "https://leekduck.com/events/february-communityday2027/"
-    ]
-   },
-   {
-    "id": "leekduck:raid-day-february-2027",
-    "name": "Raid Day",
-    "sources": [
-     "https://leekduck.com/events/raid-day-february-2027/"
-    ]
-   },
-   {
-    "id": "leekduck:pokemon-go-tour-alola-kaohsiung-2027",
-    "name": "Pokémon GO Tour: Alola - Kaohsiung 2027",
-    "sources": [
-     "https://leekduck.com/events/pokemon-go-tour-alola-kaohsiung-2027/"
     ]
    },
    {
@@ -719,7 +698,7 @@
    "error": ""
   },
   "leekduck": {
-   "listed": 62,
+   "listed": 60,
    "error": ""
   },
   "hub": {
@@ -728,9 +707,9 @@
   }
  },
  "pagesRead": 80,
- "events": 136,
+ "events": 137,
  "worldEvents": 70,
- "worldSnapshotUpdated": "2026-12-02T16:11:32.259Z",
+ "worldSnapshotUpdated": "2026-12-03T05:41:04.402Z",
  "worldIds": [
   "w-pokemon-fossil-museum-2026",
   "w-pok-mon-fossil-museum-2026",
@@ -781,7 +760,7 @@
   "w-december-communityday2026",
   "w-choose-your-path-daydream-destinations",
   "w-raid-day-december",
-  "w-winter-holiday",
+  "w-unwrap-festive-encounters-during-pok-mon-go-s-wint",
   "w-hatch-day-december",
   "w-january-communitydayclassic2027",
   "w-pok-mon-run-30-thailand",
@@ -840,24 +819,6 @@
      "table": false
     }
    ]
-  },
-  {
-   "id": "dyntrails",
-   "name": "Dynamax Trails",
-   "oldTasks": 6,
-   "retained": true,
-   "reason": "event-ended-kept",
-   "sources": [
-    {
-     "url": "https://pokemongo.com/news/dynamax-trails-eternamax-eternatus-2026/",
-     "status": "incomplete",
-     "truncated": false,
-     "candidateRows": 0,
-     "headings": 1,
-     "table": false,
-     "sample": "ou may encounter a Shiny one! </p></div></div><div class=\"_containerBlock_1p4ol_2\"><div class=\"_headlineWrapper_1p4ol_37\"><h2 class=\"_containerHeadline_1p4ol_53 _size:blog-heading-h2_\">Field Research Task Encounters </h2></div><div class=\"_size:body_13f4f_161 _markdown_13f4f_273\"><p>Event-themed Field Research tasks will be available! Complete them to earn Stardust, Eternatus Candy, and more! </p><p>Complete Field Research tasks to earn encounters with event-themed Pokémon. </p></div></div><div class=\"_containerBlock_1p4ol_2\"><div class=\"_headlineWrapper_1p4ol_37\"><h2 class=\"_containerHeadline"
-    }
-   ]
   }
  ],
  "unmatchedPages": [
@@ -898,6 +859,11 @@
   },
   {
    "source": "official",
+   "title": "Unwrap festive encounters during Pokémon GO’s Winter Holiday event!",
+   "url": "https://pokemongo.com/news/winter-holiday-2026/"
+  },
+  {
+   "source": "official",
    "title": "A refreshed ticketing experience is here—just in time for Pokémon GO Tour: Alola!",
    "url": "https://pokemongo.com/news/live-events-ticketing-improvements-2026/"
   },
@@ -925,16 +891,6 @@
    "source": "official",
    "title": "Get ready for Pokémon GO Wild Area 2026: Global Community meetups in the Asia-Pacific region!",
    "url": "https://pokemongo.com/news/community-meetups-go-wild-area-2026-details-asia-pacific/"
-  },
-  {
-   "source": "leekduck",
-   "title": "Dynamax Cryogonal during Max Monday",
-   "url": "https://leekduck.com/events/max-mondays-2026-11-30/"
-  },
-  {
-   "source": "leekduck",
-   "title": "Twilight Trails",
-   "url": "https://leekduck.com/events/season-24-twilight-trails/"
   },
   {
    "source": "leekduck",
@@ -1159,6 +1115,26 @@
    ]
   },
   {
+   "event": "Pokémon GO Tour: Alola - Kaohsiung 2027",
+   "field": "eggs",
+   "missingFrom": []
+  },
+  {
+   "event": "Pokémon GO Tour: Alola - Kaohsiung 2027",
+   "field": "research",
+   "missingFrom": []
+  },
+  {
+   "event": "Pokémon GO Tour: Alola - Kaohsiung 2027",
+   "field": "shiny",
+   "missingFrom": []
+  },
+  {
+   "event": "Pokémon GO Tour: Alola - Kaohsiung 2027",
+   "field": "costumes",
+   "missingFrom": []
+  },
+  {
    "event": "Grookey, Scorbunny, and Sobble Spotlight Hour",
    "field": "bonuses",
    "missingFrom": [
@@ -1328,20 +1304,20 @@
   }
  ],
  "errors": [
-  "https://leekduck.com/events/twilight-wishes-2026/: GO Pass parser: img alt \"Night Scarf Umbreon\" does not match reward-name at rank 30 (basic)"
+  "https://pokemongohub.net/post/event/minior-showers-leonid-november-2026/: HTTP 403"
  ],
  "sourceFacetStaging": {
   "schemaVersion": 1,
   "publication": "audit-only",
   "sourceId": "leekduck",
-  "eligiblePages": 54,
-  "pagesWithFacets": 12,
+  "eligiblePages": 55,
+  "pagesWithFacets": 14,
   "duplicates": 0,
   "skippedLarge": 0,
   "counts": {
-   "benefits": 50,
+   "benefits": 69,
    "featuredMoves": 0,
-   "researchPrograms": 25,
+   "researchPrograms": 29,
    "unconfirmed": 0
   },
   "examples": [
@@ -1356,12 +1332,6 @@
     "benefitCount": 19,
     "featuredMoveCount": 0,
     "researchProgramCount": 3
-   },
-   {
-    "sourceUrl": "https://leekduck.com/events/twilight-wishes-2026/",
-    "benefitCount": 0,
-    "featuredMoveCount": 0,
-    "researchProgramCount": 1
    },
    {
     "sourceUrl": "https://leekduck.com/events/gigantamax-inteleon-max-battle-day-2026/",
@@ -1394,6 +1364,12 @@
     "researchProgramCount": 2
    },
    {
+    "sourceUrl": "https://leekduck.com/events/winter-holiday-2026/",
+    "benefitCount": 0,
+    "featuredMoveCount": 0,
+    "researchProgramCount": 1
+   },
+   {
     "sourceUrl": "https://leekduck.com/events/duolingo-timed-research-2026/",
     "benefitCount": 0,
     "featuredMoveCount": 0,
@@ -1416,14 +1392,26 @@
     "benefitCount": 0,
     "featuredMoveCount": 0,
     "researchProgramCount": 2
+   },
+   {
+    "sourceUrl": "https://leekduck.com/events/pokemon-go-tour-alola-kaohsiung-2027/",
+    "benefitCount": 17,
+    "featuredMoveCount": 0,
+    "researchProgramCount": 3
+   },
+   {
+    "sourceUrl": "https://leekduck.com/events/ultra-night-pokemon-go-tour-alola-kaohsiung-2027/",
+    "benefitCount": 2,
+    "featuredMoveCount": 0,
+    "researchProgramCount": 1
    }
   ],
   "errors": [],
   "canonicalLinks": {
    "publication": "staging-only",
-   "eligiblePages": 54,
-   "linkedPages": 49,
-   "unlinkedPages": 5,
+   "eligiblePages": 55,
+   "linkedPages": 52,
+   "unlinkedPages": 3,
    "ambiguousPages": 0,
    "duplicatePages": 0,
    "rejectedPages": 0,
@@ -1433,20 +1421,12 @@
      "expectedAlias": "leekduck:clone-special-raid-day-2026"
     },
     {
-     "sourceUrl": "https://leekduck.com/events/max-mondays-2026-11-30",
-     "expectedAlias": "leekduck:max-mondays-2026-11-30"
-    },
-    {
-     "sourceUrl": "https://leekduck.com/events/season-24-twilight-trails",
-     "expectedAlias": "leekduck:season-24-twilight-trails"
-    },
-    {
      "sourceUrl": "https://leekduck.com/events/shadow-tornadus-incarnate-forme-in-shadow-raids-november-16-2026",
      "expectedAlias": "leekduck:shadow-tornadus-incarnate-forme-in-shadow-raids-november-16-2026"
     },
     {
-     "sourceUrl": "https://leekduck.com/events/twilight-wishes-2026",
-     "expectedAlias": "leekduck:twilight-wishes-2026"
+     "sourceUrl": "https://leekduck.com/events/ultra-night-pokemon-go-tour-alola-kaohsiung-2027",
+     "expectedAlias": "leekduck:ultra-night-pokemon-go-tour-alola-kaohsiung-2027"
     }
    ],
    "ambiguousExamples": [],
@@ -1531,6 +1511,15 @@
      "benefits": 0,
      "featuredMoves": 0,
      "researchPrograms": 4
+    },
+    {
+     "eventId": "leekduck:february-communityday2027",
+     "sourceUrls": [
+      "https://leekduck.com/events/february-communityday2027/"
+     ],
+     "benefits": 0,
+     "featuredMoves": 0,
+     "researchPrograms": 0
     },
     {
      "eventId": "leekduck:hatch-day-december-2026",
@@ -1621,22 +1610,13 @@
      "benefits": 0,
      "featuredMoves": 0,
      "researchPrograms": 0
-    },
-    {
-     "eventId": "leekduck:mega-falinks-in-mega-raids-december-2026",
-     "sourceUrls": [
-      "https://leekduck.com/events/mega-falinks-in-mega-raids-december-2026/"
-     ],
-     "benefits": 0,
-     "featuredMoves": 0,
-     "researchPrograms": 0
     }
    ],
    "normalizedCounts": {
-    "events": 49,
-    "benefits": 50,
+    "events": 52,
+    "benefits": 67,
     "featuredMoves": 0,
-    "researchPrograms": 24,
+    "researchPrograms": 28,
     "disputed": 0,
     "unconfirmed": 0,
     "warnings": 0

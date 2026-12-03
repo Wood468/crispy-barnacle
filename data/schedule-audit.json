@@ -1,8 +1,8 @@
 {
- "checked": "2026-12-02T16:11:35.596Z",
- "worldSnapshotUpdated": "2026-12-02T16:11:32.259Z",
- "publishedWorldUpdated": "2026-12-02T16:11:32.259Z",
- "compared": 75,
+ "checked": "2026-12-03T05:41:09.737Z",
+ "worldSnapshotUpdated": "2026-12-03T05:41:04.402Z",
+ "publishedWorldUpdated": "2026-12-03T05:41:04.402Z",
+ "compared": 73,
  "problems": [],
  "missing": [
   {
@@ -24,10 +24,22 @@
    "end": "2027-02-01T20:00:00"
   },
   {
+   "slug": "ultra-night-pokemon-go-tour-alola-kaohsiung-2027",
+   "type": "pokémon-go-tour",
+   "start": "2027-02-19T09:00:00+00:00",
+   "end": "2027-02-21T11:00:00+00:00"
+  },
+  {
    "slug": "choose-your-path-daydream-destinations-2027-02-16",
    "type": "choose-your-path",
    "start": "2027-02-16T10:00:00",
    "end": "2027-02-21T20:00:00"
+  },
+  {
+   "slug": "ultra-night-pokemon-go-tour-alola-los-angeles-2027",
+   "type": "pokémon-go-tour",
+   "start": "2027-02-20T02:00:00+00:00",
+   "end": "2027-02-22T04:00:00+00:00"
   },
   {
    "slug": "minior-showers-eta-aquariids-2027",
