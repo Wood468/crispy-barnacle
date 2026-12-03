@@ -1,8 +1,8 @@
 {
- "runAt": "2026-12-03T07:02:10.314Z",
+ "runAt": "2026-12-03T08:33:26.776Z",
  "artworkCoverage": {
   "selected": 39,
-  "missing": 96,
+  "missing": 95,
   "legacyUnattributed": 2,
   "bySource": {
    "Pokémon GO (official)": 30,
@@ -185,6 +185,13 @@
     ]
    },
    {
+    "id": "leekduck:new-years-2027",
+    "name": "New Year's 2027",
+    "sources": [
+     "https://leekduck.com/events/new-years-2027/"
+    ]
+   },
+   {
     "id": "leekduck:shadow-dialga-in-shadow-raids-december-2026",
     "name": "Shadow Dialga in Shadow Raids",
     "sources": [
@@ -270,37 +277,30 @@
    },
    {
     "id": "leekduck:shadow-tornadus-incarnate-forme-in-shadow-raids-november-16-2026",
-    "name": "Shadow Tornadus (Incarnate Forme) in Shadow Raids",
+    "name": "Shadow Tornadus (Incarnate Forme) in Shadow Raids - Leek Duck | Pokémon GO News and Resources",
     "sources": [
      "https://leekduck.com/events/shadow-tornadus-incarnate-forme-in-shadow-raids-november-16-2026/"
     ]
    },
    {
     "id": "leekduck:deoxys-normal-defense-attack-speed-formes-in-5-star-raid-battles-november-2026",
-    "name": "Deoxys (Normal, Defense, Attack, and Speed Formes) in 5-star Raid Battles",
+    "name": "Deoxys (Normal, Defense, Attack, and Speed Formes) in 5-star Raid Battles - Leek Duck | Pokémon GO News and Resources",
     "sources": [
      "https://leekduck.com/events/deoxys-normal-defense-attack-speed-formes-in-5-star-raid-battles-november-2026/"
     ]
    },
    {
     "id": "leekduck:mega-metagross-in-mega-raids-november-2026",
-    "name": "Mega Metagross in Mega Raids",
+    "name": "Mega Metagross in Mega Raids - Leek Duck | Pokémon GO News and Resources",
     "sources": [
      "https://leekduck.com/events/mega-metagross-in-mega-raids-november-2026/"
     ]
    },
    {
     "id": "leekduck:raidhour20261202",
-    "name": "Regidrago Raid Hour",
+    "name": "Regidrago Raid Hour - Leek Duck | Pokémon GO News and Resources",
     "sources": [
      "https://leekduck.com/events/raidhour20261202/"
-    ]
-   },
-   {
-    "id": "leekduck:new-years-2027",
-    "name": "New Year's 2027",
-    "sources": [
-     "https://leekduck.com/events/new-years-2027/"
     ]
    },
    {
@@ -366,13 +366,6 @@
     "name": "Noibat Spotlight Hour",
     "sources": [
      "https://leekduck.com/events/pokemonspotlighthour2026-11-26/"
-    ]
-   },
-   {
-    "id": "leekduck:max-battle-day-december-2026",
-    "name": "Max Battle Day",
-    "sources": [
-     "https://leekduck.com/events/max-battle-day-december-2026/"
     ]
    },
    {
@@ -707,9 +700,9 @@
   }
  },
  "pagesRead": 80,
- "events": 137,
- "worldEvents": 70,
- "worldSnapshotUpdated": "2026-12-03T07:02:10.307Z",
+ "events": 136,
+ "worldEvents": 61,
+ "worldSnapshotUpdated": "2026-12-03T08:33:26.775Z",
  "worldIds": [
   "w-pokemon-fossil-museum-2026",
   "w-pok-mon-fossil-museum-2026",
@@ -749,17 +742,8 @@
   "w-pok-mon-30th-anniversary-mall-exploration-sm-south",
   "w-pok-mon-run-30-malaysia",
   "w-deoxys-normal-defense-attack-and-speed-formes-in-5",
-  "w-mega-metagross-in-mega-raids",
-  "w-tropical-paradise",
-  "w-a-refreshed-ticketing-experience-is-here-just-in-t",
-  "w-live-events-ticketing-improvements",
-  "w-max-battle-day-december",
-  "w-pokemon-champions-celebration-event",
   "w-pok-mon-30th-anniversary-mall-exploration-sm-north",
   "w-pok-mon-run-30-jakarta",
-  "w-december-communityday2026",
-  "w-choose-your-path-daydream-destinations",
-  "w-raid-day-december",
   "w-unwrap-festive-encounters-during-pok-mon-go-s-wint",
   "w-hatch-day-december",
   "w-january-communitydayclassic2027",
@@ -779,7 +763,7 @@
   "w-pok-mon-30th-anniversary-mall-exploration-sm-davao",
   "w-pokemon-go-tour-2027-global",
   "w-pok-mon-30th-anniversary-mall-exploration-sm-cdo-d",
-  "w-new-year-s-2027",
+  "w-pokemon-regional-championships-2022-europe",
   "w-go-wild-area-stamp-rally-details"
  ],
  "worldUndated": [
@@ -829,7 +813,7 @@
   },
   {
    "source": "official",
-   "title": "Ready, set, GO! Join the Pokémon RUN 30 event near you! — Pokémon GO",
+   "title": "Ready, set, GO! Join the Pokémon RUN 30 event near you!",
    "url": "https://pokemongo.com/news/pokemon-run-30-2026/"
   },
   {
@@ -849,12 +833,12 @@
   },
   {
    "source": "official",
-   "title": "Mexico City – GO Wild Area 2026 — Pokémon GO",
+   "title": "Mexico City – GO Wild Area 2026",
    "url": "https://pokemongo.com/en/gowildarea/mexico-city/"
   },
   {
    "source": "leekduck",
-   "title": "Pokémon GO Wild Area 2026: Mexico City",
+   "title": "Pokémon GO Wild Area 2026: Mexico City - Leek Duck | Pokémon GO News and Resources",
    "url": "https://leekduck.com/events/pokemon-go-wild-area-2026-mexico-city/"
   },
   {
@@ -874,12 +858,12 @@
   },
   {
    "source": "official",
-   "title": "Save the dates for next Season’s Community Days! — Pokémon GO",
+   "title": "Save the dates for next Season’s Community Days!",
    "url": "https://pokemongo.com/news/save-the-date-s25/"
   },
   {
    "source": "official",
-   "title": "This weekend only! Log in November 6–8 for free Timed Research featuring Gigantamax Machamp! — Pokémon GO",
+   "title": "This weekend only! Log in November 6–8 for free Timed Research featuring Gigantamax Machamp!",
    "url": "https://pokemongo.com/news/gowildarea-2026-timed-research/"
   },
   {
@@ -894,28 +878,23 @@
   },
   {
    "source": "leekduck",
-   "title": "Shadow Tornadus (Incarnate Forme) in Shadow Raids",
+   "title": "Shadow Tornadus (Incarnate Forme) in Shadow Raids - Leek Duck | Pokémon GO News and Resources",
    "url": "https://leekduck.com/events/shadow-tornadus-incarnate-forme-in-shadow-raids-november-16-2026/"
   },
   {
    "source": "leekduck",
-   "title": "Deoxys (Normal, Defense, Attack, and Speed Formes) in 5-star Raid Battles",
+   "title": "Deoxys (Normal, Defense, Attack, and Speed Formes) in 5-star Raid Battles - Leek Duck | Pokémon GO News and Resources",
    "url": "https://leekduck.com/events/deoxys-normal-defense-attack-speed-formes-in-5-star-raid-battles-november-2026/"
   },
   {
    "source": "leekduck",
-   "title": "Mega Metagross in Mega Raids",
+   "title": "Mega Metagross in Mega Raids - Leek Duck | Pokémon GO News and Resources",
    "url": "https://leekduck.com/events/mega-metagross-in-mega-raids-november-2026/"
   },
   {
    "source": "leekduck",
-   "title": "Regidrago Raid Hour",
+   "title": "Regidrago Raid Hour - Leek Duck | Pokémon GO News and Resources",
    "url": "https://leekduck.com/events/raidhour20261202/"
-  },
-  {
-   "source": "leekduck",
-   "title": "New Year's 2027",
-   "url": "https://leekduck.com/events/new-years-2027/"
   }
  ],
  "intl": {
@@ -1622,7 +1601,7 @@
     }
    ],
    "normalizedCounts": {
-    "events": 51,
+    "events": 50,
     "benefits": 67,
     "featuredMoves": 0,
     "researchPrograms": 28,

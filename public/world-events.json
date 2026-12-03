@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T07:16:31.744Z",
+ "updated": "2026-12-03T08:33:30.807Z",
  "events": [
   {
    "id": "w-pokemon-fossil-museum-2026",
@@ -708,7 +708,7 @@
   },
   {
    "id": "w-deoxys-normal-defense-attack-and-speed-formes-in-5",
-   "name": "Deoxys (Normal, Defense, Attack, and Speed Formes) in 5-star Raid Battles",
+   "name": "Deoxys (Normal, Defense, Attack, and Speed Formes) in 5-star Raid Battles - Leek Duck | Pokémon GO News and Resources",
    "place": "",
    "area": "Worldwide",
    "scope": "global",
@@ -720,28 +720,14 @@
      "id": "leekduck",
      "name": "Leek Duck",
      "url": "https://leekduck.com/events/deoxys-normal-defense-attack-speed-formes-in-5-star-raid-battles-november-2026/"
-    }
-   ],
-   "status": "single",
-   "seen": "2026-12-03"
-  },
-  {
-   "id": "w-mega-metagross-in-mega-raids",
-   "name": "Mega Metagross in Mega Raids",
-   "place": "",
-   "area": "Worldwide",
-   "scope": "global",
-   "start": "2026-11-25",
-   "end": "2026-12-01",
-   "datesKnown": true,
-   "sources": [
+    },
     {
      "id": "leekduck",
      "name": "Leek Duck",
      "url": "https://leekduck.com/events/mega-metagross-in-mega-raids-november-2026/"
     }
    ],
-   "status": "single",
+   "status": "corroborated",
    "seen": "2026-12-03"
   },
   {
@@ -1152,19 +1138,19 @@
    "seen": "2026-12-03"
   },
   {
-   "id": "w-new-year-s-2027",
-   "name": "New Year's 2027",
-   "place": "",
-   "area": "Worldwide",
-   "scope": "global",
-   "start": "2026-12-29",
-   "end": "2027-01-04",
+   "id": "w-pokemon-regional-championships-2022-europe",
+   "name": "Pokemon Regional Championships 2022 Europe",
+   "place": "Europe",
+   "area": "Europe",
+   "scope": "regional",
+   "start": "2027-05-21",
+   "end": "2027-05-21",
    "datesKnown": true,
    "sources": [
     {
-     "id": "leekduck",
-     "name": "Leek Duck",
-     "url": "https://leekduck.com/events/new-years-2027/"
+     "id": "serebii",
+     "name": "Serebii",
+     "url": "https://www.serebii.net/pokemongo/reallifeevents.shtml"
     }
    ],
    "status": "single",
@@ -1188,6 +1174,46 @@
    ],
    "status": "official",
    "seen": "2026-11-17"
+  },
+  {
+   "id": "w-new-years",
+   "name": "New Years",
+   "place": "",
+   "area": "Worldwide",
+   "scope": "global",
+   "start": "2026-12-29",
+   "end": "2027-01-04",
+   "datesKnown": true,
+   "sources": [
+    {
+     "id": "leekduck",
+     "name": "Leek Duck",
+     "url": "https://leekduck.com/events/new-years-2027/",
+     "auto": true
+    }
+   ],
+   "status": "single",
+   "seen": "2026-12-03"
+  },
+  {
+   "id": "w-choose-your-path-daydream-destinations",
+   "name": "Choose Your Path Daydream Destinations 2027 01 12",
+   "place": "",
+   "area": "Worldwide",
+   "scope": "global",
+   "start": "2027-01-12",
+   "end": "2027-01-18",
+   "datesKnown": true,
+   "sources": [
+    {
+     "id": "leekduck",
+     "name": "Leek Duck",
+     "url": "https://leekduck.com/events/choose-your-path-daydream-destinations-2027-01-12/",
+     "auto": true
+    }
+   ],
+   "status": "single",
+   "seen": "2026-12-03"
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-03T07:02:11.165Z",
- "worldSnapshotUpdated": "2026-12-03T07:02:10.307Z",
+ "updated": "2026-12-03T08:33:28.061Z",
+ "worldSnapshotUpdated": "2026-12-03T08:33:26.775Z",
  "applied": true,
  "joinedThisRun": [
   {
@@ -20,103 +20,7 @@
   }
  ],
  "same": [],
- "crossList": [
-  {
-   "keep": {
-    "id": "tropical",
-    "name": "Tropical Paradise",
-    "place": "",
-    "start": "2026-12-01",
-    "end": "2026-12-07",
-    "list": "curated"
-   },
-   "dupe": {
-    "id": "w-tropical-paradise",
-    "name": "Tropical Paradise",
-    "place": "",
-    "start": "2026-12-01",
-    "end": "2026-12-07",
-    "list": "world"
-   },
-   "why": "same dates, 2 shared words (100%)"
-  },
-  {
-   "keep": {
-    "id": "inteleon",
-    "name": "Gigantamax Inteleon Max Battle Day",
-    "place": "",
-    "start": "2026-12-05",
-    "end": "2026-12-05",
-    "list": "curated"
-   },
-   "dupe": {
-    "id": "w-max-battle-day-december",
-    "name": "Max Battle Day December",
-    "place": "",
-    "start": "2026-12-05",
-    "end": "2026-12-05",
-    "list": "world"
-   },
-   "why": "same dates, 3 shared words (75%)"
-  },
-  {
-   "keep": {
-    "id": "champions",
-    "name": "Pokémon Champions Celebration",
-    "place": "",
-    "start": "2026-12-08",
-    "end": "2026-12-14",
-    "list": "curated"
-   },
-   "dupe": {
-    "id": "w-pokemon-champions-celebration-event",
-    "name": "Pokemon Champions Celebration Event",
-    "place": "",
-    "start": "2026-12-08",
-    "end": "2026-12-14",
-    "list": "world"
-   },
-   "why": "same dates, 2 shared words (100%)"
-  },
-  {
-   "keep": {
-    "id": "cyp1",
-    "name": "Choose Your Path: Daydream Destinations (December)",
-    "place": "",
-    "start": "2026-12-15",
-    "end": "2026-12-21",
-    "list": "curated"
-   },
-   "dupe": {
-    "id": "w-choose-your-path-daydream-destinations",
-    "name": "Choose Your Path Daydream Destinations 2026 12 15",
-    "place": "",
-    "start": "2026-12-15",
-    "end": "2026-12-21",
-    "list": "world"
-   },
-   "why": "same dates, 4 shared words (100%)"
-  },
-  {
-   "keep": {
-    "id": "clone",
-    "name": "Clone Special Raid Day",
-    "place": "",
-    "start": "2026-12-19",
-    "end": "2026-12-19",
-    "list": "curated"
-   },
-   "dupe": {
-    "id": "w-raid-day-december",
-    "name": "Raid Day December",
-    "place": "",
-    "start": "2026-12-19",
-    "end": "2026-12-19",
-    "list": "world"
-   },
-   "why": "same dates, 2 shared words (67%)"
-  }
- ],
+ "crossList": [],
  "maybe": [
   {
    "a": {
@@ -166,87 +70,11 @@
     "list": "curated"
    },
    "b": {
-    "id": "w-max-battle-day-december",
-    "name": "Max Battle Day December",
-    "place": "",
-    "start": "2026-12-05",
-    "end": "2026-12-05",
-    "list": "world"
-   },
-   "why": "dates fit and 1 shared word"
-  },
-  {
-   "a": {
-    "id": "gopassdec",
-    "name": "GO Pass: December",
-    "place": "",
-    "start": "2026-12-01",
-    "end": "2027-01-05",
-    "list": "curated"
-   },
-   "b": {
-    "id": "w-december-communityday2026",
-    "name": "December Communityday2026",
-    "place": "",
-    "start": "2026-12-12",
-    "end": "2026-12-13",
-    "list": "world"
-   },
-   "why": "dates fit and 1 shared word"
-  },
-  {
-   "a": {
-    "id": "gopassdec",
-    "name": "GO Pass: December",
-    "place": "",
-    "start": "2026-12-01",
-    "end": "2027-01-05",
-    "list": "curated"
-   },
-   "b": {
-    "id": "w-raid-day-december",
-    "name": "Raid Day December",
-    "place": "",
-    "start": "2026-12-19",
-    "end": "2026-12-19",
-    "list": "world"
-   },
-   "why": "dates fit and 1 shared word"
-  },
-  {
-   "a": {
-    "id": "gopassdec",
-    "name": "GO Pass: December",
-    "place": "",
-    "start": "2026-12-01",
-    "end": "2027-01-05",
-    "list": "curated"
-   },
-   "b": {
     "id": "w-hatch-day-december",
     "name": "Hatch Day December",
     "place": "",
     "start": "2026-12-26",
     "end": "2026-12-26",
-    "list": "world"
-   },
-   "why": "dates fit and 1 shared word"
-  },
-  {
-   "a": {
-    "id": "deccd",
-    "name": "December Community Day",
-    "place": "",
-    "start": "2026-12-12",
-    "end": "2026-12-13",
-    "list": "curated"
-   },
-   "b": {
-    "id": "w-december-communityday2026",
-    "name": "December Communityday2026",
-    "place": "",
-    "start": "2026-12-12",
-    "end": "2026-12-13",
     "list": "world"
    },
    "why": "dates fit and 1 shared word"

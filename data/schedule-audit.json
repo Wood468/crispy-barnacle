@@ -1,7 +1,7 @@
 {
- "checked": "2026-12-03T07:02:12.952Z",
- "worldSnapshotUpdated": "2026-12-03T07:02:10.307Z",
- "publishedWorldUpdated": "2026-12-03T07:02:10.307Z",
+ "checked": "2026-12-03T08:33:31.632Z",
+ "worldSnapshotUpdated": "2026-12-03T08:33:26.775Z",
+ "publishedWorldUpdated": "2026-12-03T08:33:30.807Z",
  "compared": 73,
  "problems": [],
  "missing": [
@@ -10,12 +10,6 @@
    "type": "timed-research",
    "start": "2026-11-17T01:00:00+00:00",
    "end": "2026-12-31T23:59:00"
-  },
-  {
-   "slug": "choose-your-path-daydream-destinations-2027-01-12",
-   "type": "choose-your-path",
-   "start": "2027-01-12T10:00:00",
-   "end": "2027-01-18T20:00:00"
   },
   {
    "slug": "choose-your-path-daydream-destinations-2027-01-26",
@@ -60,21 +54,48 @@
    "end": "2027-08-15T23:59:00"
   }
  ],
- "worldFixes": [
-  {
-   "id": "w-new-year-s-2027",
-   "name": "New Year's 2027",
-   "slug": "new-years-2027",
-   "from": [
-    "2027-12-29",
-    "2027-12-29"
-   ],
-   "to": [
-    "2026-12-29",
-    "2027-01-04"
-   ]
-  }
- ],
+ "worldFixes": [],
  "worldConflicts": [],
- "added": []
+ "added": [
+  {
+   "id": "w-new-years",
+   "name": "New Years",
+   "place": "",
+   "area": "Worldwide",
+   "scope": "global",
+   "start": "2026-12-29",
+   "end": "2027-01-04",
+   "datesKnown": true,
+   "sources": [
+    {
+     "id": "leekduck",
+     "name": "Leek Duck",
+     "url": "https://leekduck.com/events/new-years-2027/",
+     "auto": true
+    }
+   ],
+   "status": "single",
+   "seen": "2026-12-03"
+  },
+  {
+   "id": "w-choose-your-path-daydream-destinations",
+   "name": "Choose Your Path Daydream Destinations 2027 01 12",
+   "place": "",
+   "area": "Worldwide",
+   "scope": "global",
+   "start": "2027-01-12",
+   "end": "2027-01-18",
+   "datesKnown": true,
+   "sources": [
+    {
+     "id": "leekduck",
+     "name": "Leek Duck",
+     "url": "https://leekduck.com/events/choose-your-path-daydream-destinations-2027-01-12/",
+     "auto": true
+    }
+   ],
+   "status": "single",
+   "seen": "2026-12-03"
+  }
+ ]
 }

@@ -5681,9 +5681,9 @@
      "end": "2026-12-14T20:00"
     },
     "imageReviewed": true,
-    "contentHash": "ed9da8606ae8a57e65454ecb8cbb1473b2ce6655551a02b974fb196c5b393c76",
-    "revision": 2,
-    "amended": true,
+    "contentHash": "b983b80786f7e94cab0586ce0f7c3481c23206e62c8077b70d4821303e4de345",
+    "revision": 3,
+    "amended": false,
     "native": false,
     "collection": "events"
    },
@@ -6021,6 +6021,45 @@
      "collectionName": "Charmander"
     },
     {
+     "key": "638:base:none",
+     "speciesId": "638",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Cobalion",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Cobalion"
+    },
+    {
+     "key": "639:base:none",
+     "speciesId": "639",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Terrakion",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Terrakion"
+    },
+    {
+     "key": "640:base:none",
+     "speciesId": "640",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Virizion",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Virizion"
+    },
+    {
      "key": "725:base:none",
      "speciesId": "725",
      "formId": null,
@@ -6058,6 +6097,32 @@
      "debut": null,
      "boostedShiny": null,
      "collectionName": "Rillaboom"
+    },
+    {
+     "key": "894:base:none",
+     "speciesId": "894",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Regieleki",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Regieleki"
+    },
+    {
+     "key": "895:base:none",
+     "speciesId": "895",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Regidrago",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Regidrago"
     },
     {
      "key": "996:base:none",
@@ -6111,7 +6176,43 @@
      "access": "unknown"
     },
     {
+     "identityKey": "380:base:none",
+     "method": "raid",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "381:base:none",
+     "method": "raid",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
      "identityKey": "445:base:none",
+     "method": "raid",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "485:base:none",
+     "method": "raid",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "638:base:none",
+     "method": "raid",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "639:base:none",
+     "method": "raid",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "640:base:none",
      "method": "raid",
      "activityId": "main",
      "access": "unknown"
@@ -6124,6 +6225,18 @@
     },
     {
      "identityKey": "812:base:none",
+     "method": "raid",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "894:base:none",
+     "method": "raid",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "895:base:none",
      "method": "raid",
      "activityId": "main",
      "access": "unknown"
@@ -6206,7 +6319,43 @@
       "access": "unknown"
      },
      {
+      "identityKey": "380:base:none",
+      "method": "raid",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "381:base:none",
+      "method": "raid",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
       "identityKey": "445:base:none",
+      "method": "raid",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "485:base:none",
+      "method": "raid",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "638:base:none",
+      "method": "raid",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "639:base:none",
+      "method": "raid",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "640:base:none",
       "method": "raid",
       "activityId": "main",
       "access": "unknown"
@@ -6219,6 +6368,18 @@
      },
      {
       "identityKey": "812:base:none",
+      "method": "raid",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "894:base:none",
+      "method": "raid",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "895:base:none",
       "method": "raid",
       "activityId": "main",
       "access": "unknown"
@@ -6662,9 +6823,9 @@
      "end": "2026-12-19T23:59"
     },
     "imageReviewed": true,
-    "contentHash": "a2f2c1c98a985ef51efe77e6d623166e43f42f299bbc3ef00df9dd1532af4ad7",
+    "contentHash": "7fd67565a2b3acdb13d15599b36cdbeaea77c9148ddc417b5e6227993a830aba",
     "revision": 2,
-    "amended": true,
+    "amended": false,
     "native": false,
     "collection": "events"
    },
@@ -6848,7 +7009,7 @@
     "w-choose-your-path-daydream-destinations"
    ],
    "family": "other",
-   "title": "Choose Your Path: Daydream Destinations (December)",
+   "title": "Choose Your Path Daydream Destinations 2027 01 12",
    "dateText": "",
    "completeness": "partial",
    "lifecycle": "announced",
@@ -6876,7 +7037,7 @@
         "leekduck"
        ],
        "urls": [
-        "https://leekduck.com/events/choose-your-path-daydream-destinations-2026-12-15/"
+        "https://leekduck.com/events/choose-your-path-daydream-destinations-2027-01-12/"
        ],
        "status": "single"
       }
@@ -6885,31 +7046,18 @@
      "moves": [],
      "costumes": [],
      "tickets": [],
-     "dates": [
-      {
-       "text": "Tuesday, December 15, at 10:00 a.m. to Monday, December 21, at 8:00 p.m. local time",
-       "sources": [
-        "official"
-       ],
-       "urls": [
-        "https://pokemongo.com/news/choose-your-path-daydream-destinations-2026/"
-       ],
-       "status": "official"
-      }
-     ]
+     "dates": []
     },
     "info": [],
-    "detailRefs": [
-     "leekduck:choose-your-path-daydream-destinations-2026-12-15"
-    ],
+    "detailRefs": [],
     "legacyDates": {
-     "start": "2026-12-15T10:00",
-     "end": "2026-12-21T20:00"
+     "start": "2027-01-12",
+     "end": "2027-01-18"
     },
     "imageReviewed": true,
-    "contentHash": "cba102312b21cf21bcd0f37a66e1407dd7857eb994a6b3adfaf45c9ce5592e5e",
-    "revision": 2,
-    "amended": false,
+    "contentHash": "bed88f34da357c74f7e190067ca83b64604abe7b4ce9dcf3149d4864a6765a49",
+    "revision": 3,
+    "amended": true,
     "native": false,
     "collection": "events"
    },
@@ -6923,7 +7071,7 @@
       "leekduck"
      ],
      "urls": [
-      "https://leekduck.com/events/choose-your-path-daydream-destinations-2026-12-15/"
+      "https://leekduck.com/events/choose-your-path-daydream-destinations-2027-01-12/"
      ],
      "status": "single"
     }
@@ -6946,6 +7094,22 @@
      "name": "Pokémon GO (official)",
      "trust": "official",
      "url": "https://pokemongo.com/news/choose-your-path-daydream-destinations-2026/"
+    },
+    {
+     "id": "leekduck",
+     "name": "Leek Duck",
+     "url": "https://leekduck.com/events/choose-your-path-daydream-destinations-2027-01-12/",
+     "auto": true
+    },
+    {
+     "id": "leekduck",
+     "name": "Leek Duck",
+     "trust": "community",
+     "url": "https://leekduck.com/events/choose-your-path-daydream-destinations-2027-01-12/"
+    },
+    {
+     "url": "https://leekduck.com/events/choose-your-path-daydream-destinations-2027-01-12/",
+     "name": "Event source"
     }
    ],
    "pokemon": [],
@@ -7400,7 +7564,7 @@
      "end": "2026-12-13T17:00"
     },
     "imageReviewed": true,
-    "contentHash": "2018b0fc6311c5823f93865869c7565313a2901446122f5342bd7fd75bf7245c",
+    "contentHash": "c81c24f443cbfbc019d6b53a9b6fce79b7142e401e07fc9de04e658a0e938670",
     "revision": 4,
     "amended": false,
     "native": false,
@@ -14539,7 +14703,7 @@
     },
     "imageReviewed": true,
     "contentHash": "9c1e84fa3e57a9dc254240da56abb3e0fe3ea75b86697d72cfd7a5408efad52a",
-    "revision": 269,
+    "revision": 271,
     "amended": true,
     "native": false,
     "collection": "events"
@@ -16043,7 +16207,7 @@
      "end": "2027-01-05T10:00"
     },
     "imageReviewed": true,
-    "contentHash": "fca56d23fa0d13ce0f733b164e3a3269aa278711d6f406ecac8bd12886a665d2",
+    "contentHash": "e13387d72e9d476887e9eac57857391eedaafb30cd5aa05ee4fb8958f7856579",
     "revision": 1,
     "amended": false,
     "native": false,
@@ -20983,7 +21147,7 @@
      "end": "2026-11-05T20:00"
     },
     "imageReviewed": true,
-    "contentHash": "8f9269b137b21ca024f822bbd86979b9c19c0e9b61ca8e9af3af968cc2c10c48",
+    "contentHash": "9d9ffb6b3af1de0c49c5f18850b9ba73f1f79a024cfbef9dfce17282d186d2d3",
     "revision": 6,
     "amended": false,
     "native": false,
@@ -22017,9 +22181,9 @@
      "end": "2026-12-05T17:00"
     },
     "imageReviewed": true,
-    "contentHash": "0a4b9ebfc85dc9f937fa2d37fdd91005e82cd467ed1a522421c3acaaab4cad9f",
+    "contentHash": "60455b6760544e9c5f0f2c5f93a23dee0303f823f0c83e0b6fa344c53fd7be7a",
     "revision": 2,
-    "amended": true,
+    "amended": false,
     "native": false,
     "collection": "events"
    },
@@ -23022,7 +23186,7 @@
     "imageReviewed": true,
     "contentHash": "f58a007004d7a9d0a607d5fd8604ce11c65f940ab64caaab9f1879b1683577e5",
     "revision": 39,
-    "amended": true,
+    "amended": false,
     "native": false,
     "collection": "events"
    },
@@ -27027,7 +27191,7 @@
    "eventId": "leekduck:deoxys-normal-defense-attack-speed-formes-in-5-star-raid-battles-november-2026",
    "aliases": [],
    "family": "other",
-   "title": "Deoxys (Normal, Defense, Attack, and Speed Formes) in 5-star Raid Battles",
+   "title": "Deoxys (Normal, Defense, Attack, and Speed Formes) in 5-star Raid Battles - Leek Duck | Pokémon GO News and Resources",
    "dateText": "",
    "completeness": "partial",
    "lifecycle": "reference",
@@ -27170,8 +27334,8 @@
      "end": ""
     },
     "imageReviewed": true,
-    "contentHash": "315bd32d521c994c1a01663c93125c692a9ffc7e442778cae2401a1fa5891b17",
-    "revision": 5,
+    "contentHash": "9402203b22fe3deaed3051020ac5d8fc5cad4a6f1a524ac9f317a76181050dde",
+    "revision": 6,
     "amended": false,
     "native": false,
     "collection": "source-details"
@@ -33374,7 +33538,7 @@
    "eventId": "leekduck:mega-metagross-in-mega-raids-november-2026",
    "aliases": [],
    "family": "other",
-   "title": "Mega Metagross in Mega Raids",
+   "title": "Mega Metagross in Mega Raids - Leek Duck | Pokémon GO News and Resources",
    "dateText": "",
    "completeness": "partial",
    "lifecycle": "reference",
@@ -33461,8 +33625,8 @@
      "end": ""
     },
     "imageReviewed": true,
-    "contentHash": "4ef535665c1617aaeb34e294bf1debb15bb9d626c28b4e86c441525089fcdb12",
-    "revision": 4,
+    "contentHash": "f13b1701e1d85178a4e49ae00cf53396f7d20e741729f2c886411172087f66bc",
+    "revision": 5,
     "amended": false,
     "native": false,
     "collection": "source-details"
@@ -34491,10 +34655,12 @@
        "sources": [
         "leekduck"
        ],
+       "urls": [
+        "https://leekduck.com/events/new-years-2027/"
+       ],
        "status": "single"
       }
-     ],
-     "researchTasks": []
+     ]
     },
     "info": [],
     "detailRefs": [
@@ -37419,8 +37585,8 @@
      "end": "2026-11-08"
     },
     "imageReviewed": true,
-    "contentHash": "678280df60e1c0470fedd79defdfc82029cd99ca4a7e3c9715ad69115c7a5f16",
-    "revision": 24,
+    "contentHash": "7867e36ec5f2d2b26ce508363bafcc1f3a3b7c0cbf06a53e4f2a32743f1852f7",
+    "revision": 25,
     "amended": false,
     "native": false,
     "collection": "worldEvents"
@@ -37515,7 +37681,7 @@
      ],
      "occurrence": 1,
      "eventId": "leekduck:pokemon-go-wild-area-2026-mexico-city",
-     "eventName": "Pokémon GO Wild Area 2026: Mexico City",
+     "eventName": "Pokémon GO Wild Area 2026: Mexico City - Leek Duck | Pokémon GO News and Resources",
      "eventWindow": {
       "start": null,
       "end": null
@@ -37550,7 +37716,7 @@
      ],
      "occurrence": 1,
      "eventId": "leekduck:pokemon-go-wild-area-2026-mexico-city",
-     "eventName": "Pokémon GO Wild Area 2026: Mexico City",
+     "eventName": "Pokémon GO Wild Area 2026: Mexico City - Leek Duck | Pokémon GO News and Resources",
      "eventWindow": {
       "start": null,
       "end": null
@@ -37589,7 +37755,7 @@
      ],
      "occurrence": 1,
      "eventId": "leekduck:pokemon-go-wild-area-2026-mexico-city",
-     "eventName": "Pokémon GO Wild Area 2026: Mexico City",
+     "eventName": "Pokémon GO Wild Area 2026: Mexico City - Leek Duck | Pokémon GO News and Resources",
      "eventWindow": {
       "start": null,
       "end": null
@@ -37628,7 +37794,7 @@
      ],
      "occurrence": 1,
      "eventId": "leekduck:pokemon-go-wild-area-2026-mexico-city",
-     "eventName": "Pokémon GO Wild Area 2026: Mexico City",
+     "eventName": "Pokémon GO Wild Area 2026: Mexico City - Leek Duck | Pokémon GO News and Resources",
      "eventWindow": {
       "start": null,
       "end": null
@@ -37659,7 +37825,7 @@
      ],
      "occurrence": 1,
      "eventId": "leekduck:pokemon-go-wild-area-2026-mexico-city",
-     "eventName": "Pokémon GO Wild Area 2026: Mexico City",
+     "eventName": "Pokémon GO Wild Area 2026: Mexico City - Leek Duck | Pokémon GO News and Resources",
      "eventWindow": {
       "start": null,
       "end": null
@@ -37680,7 +37846,7 @@
      ],
      "occurrence": 1,
      "eventId": "leekduck:pokemon-go-wild-area-2026-mexico-city",
-     "eventName": "Pokémon GO Wild Area 2026: Mexico City",
+     "eventName": "Pokémon GO Wild Area 2026: Mexico City - Leek Duck | Pokémon GO News and Resources",
      "eventWindow": {
       "start": null,
       "end": null
@@ -37708,7 +37874,7 @@
      ],
      "occurrence": 1,
      "eventId": "leekduck:pokemon-go-wild-area-2026-mexico-city",
-     "eventName": "Pokémon GO Wild Area 2026: Mexico City",
+     "eventName": "Pokémon GO Wild Area 2026: Mexico City - Leek Duck | Pokémon GO News and Resources",
      "eventWindow": {
       "start": null,
       "end": null
@@ -37743,7 +37909,7 @@
      ],
      "occurrence": 1,
      "eventId": "leekduck:pokemon-go-wild-area-2026-mexico-city",
-     "eventName": "Pokémon GO Wild Area 2026: Mexico City",
+     "eventName": "Pokémon GO Wild Area 2026: Mexico City - Leek Duck | Pokémon GO News and Resources",
      "eventWindow": {
       "start": null,
       "end": null
@@ -37772,7 +37938,7 @@
      ],
      "occurrence": 1,
      "eventId": "leekduck:pokemon-go-wild-area-2026-mexico-city",
-     "eventName": "Pokémon GO Wild Area 2026: Mexico City",
+     "eventName": "Pokémon GO Wild Area 2026: Mexico City - Leek Duck | Pokémon GO News and Resources",
      "eventWindow": {
       "start": null,
       "end": null
@@ -37795,7 +37961,7 @@
      ],
      "occurrence": 1,
      "eventId": "leekduck:pokemon-go-wild-area-2026-mexico-city",
-     "eventName": "Pokémon GO Wild Area 2026: Mexico City",
+     "eventName": "Pokémon GO Wild Area 2026: Mexico City - Leek Duck | Pokémon GO News and Resources",
      "eventWindow": {
       "start": null,
       "end": null
@@ -37817,7 +37983,7 @@
      ],
      "occurrence": 1,
      "eventId": "leekduck:pokemon-go-wild-area-2026-mexico-city",
-     "eventName": "Pokémon GO Wild Area 2026: Mexico City",
+     "eventName": "Pokémon GO Wild Area 2026: Mexico City - Leek Duck | Pokémon GO News and Resources",
      "eventWindow": {
       "start": null,
       "end": null
@@ -37850,7 +38016,7 @@
      ],
      "occurrence": 1,
      "eventId": "leekduck:pokemon-go-wild-area-2026-mexico-city",
-     "eventName": "Pokémon GO Wild Area 2026: Mexico City",
+     "eventName": "Pokémon GO Wild Area 2026: Mexico City - Leek Duck | Pokémon GO News and Resources",
      "eventWindow": {
       "start": null,
       "end": null
@@ -40432,7 +40598,7 @@
     },
     "imageReviewed": true,
     "contentHash": "5ef2469d0bea8fc2039b70990141252fa3192ca3c7909b2b4a02b856cb222a87",
-    "revision": 284,
+    "revision": 286,
     "amended": true,
     "native": false,
     "collection": "source-details"
@@ -43461,7 +43627,7 @@
    "eventId": "leekduck:raidhour20261202",
    "aliases": [],
    "family": "raid-hour",
-   "title": "Regidrago Raid Hour",
+   "title": "Regidrago Raid Hour - Leek Duck | Pokémon GO News and Resources",
    "dateText": "A Raid Hour featuring Regidrago is scheduled from 6:00 p.m. to 7:00 p.m. local time. During this hour there will be an increased number of five-star raids.",
    "completeness": "partial",
    "lifecycle": "announced",
@@ -43499,8 +43665,8 @@
     },
     "conflicts": [],
     "imageReviewed": true,
-    "contentHash": "0480019a67c15e12b3fb9c52eac06a47cddb45dd210cb8ee551bb559f7549816",
-    "revision": 2,
+    "contentHash": "d72feda23bddd2b7c1c73ad7ac9fbc7d82e6dd7c5a2be3f0bbb739e111180696",
+    "revision": 3,
     "amended": false,
     "collection": "source-details"
    },
@@ -45506,7 +45672,7 @@
    "eventId": "leekduck:shadow-tornadus-incarnate-forme-in-shadow-raids-november-16-2026",
    "aliases": [],
    "family": "other",
-   "title": "Shadow Tornadus (Incarnate Forme) in Shadow Raids",
+   "title": "Shadow Tornadus (Incarnate Forme) in Shadow Raids - Leek Duck | Pokémon GO News and Resources",
    "dateText": "Shadow Tornadus (Incarnate Forme) will appear in five-star Shadow Raids every weekend from November 16, 2026 to December 1, 2026.",
    "completeness": "partial",
    "lifecycle": "announced",
@@ -45550,8 +45716,8 @@
     },
     "conflicts": [],
     "imageReviewed": true,
-    "contentHash": "95bb4441de07d43c234bf23d48fb78b3a85bc015d466d860c09a05b2e6f41e4b",
-    "revision": 7,
+    "contentHash": "29036a903c2d056815594c3579d1713f8b1e7bb38a970d1d37e3b395792eda6f",
+    "revision": 8,
     "amended": false,
     "collection": "source-details"
    },
@@ -46980,7 +47146,7 @@
     "imageReviewed": true,
     "contentHash": "84309e81d21af14284a83bcba389ef8d12bf7dad884304a36690e3cb38935bf7",
     "revision": 3,
-    "amended": true,
+    "amended": false,
     "native": false,
     "collection": "source-details"
    },
@@ -48738,7 +48904,7 @@
      "end": "2026-10-24T23:59"
     },
     "imageReviewed": true,
-    "contentHash": "1e8a0af610e0a884c145e192cdd8574414f0b1aa8a2fb9ca03e979a3dc53863c",
+    "contentHash": "5cb4291de0d84158f5c578f0b405d53681c44e036587a0abe7134bae00b2550f",
     "revision": 17,
     "amended": false,
     "native": false,
@@ -49389,7 +49555,7 @@
      "end": "2026-11-19T23:59"
     },
     "imageReviewed": true,
-    "contentHash": "d7c0ca46010d7f63a52076b9ce062b3d9c7301b0c4014dec0b31bbd89adca8fa",
+    "contentHash": "7eb9561caed77567bbdfb8fbc8186c939ef0493a6e86077217aab59387c59906",
     "revision": 14,
     "amended": false,
     "native": false,
@@ -50464,8 +50630,8 @@
      "end": ""
     },
     "imageReviewed": true,
-    "contentHash": "875a6417602afc4c91856ace3a7599f4a9b5f1c0a7fc9da4cfee3182eedf8684",
-    "revision": 1,
+    "contentHash": "839ae804ec9e285b5e00769ca561b508fb8f62e4113d5253ef3a609be4f72852",
+    "revision": 2,
     "amended": false,
     "native": false,
     "collection": "source-details"
@@ -50486,6 +50652,97 @@
    ],
    "pokemon": [
     {
+     "key": "121:base:none",
+     "speciesId": "121",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Starmie",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Starmie"
+    },
+    {
+     "key": "25:base:none",
+     "speciesId": "25",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Pikachu",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Pikachu"
+    },
+    {
+     "key": "337:base:none",
+     "speciesId": "337",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Lunatone",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Lunatone"
+    },
+    {
+     "key": "338:base:none",
+     "speciesId": "338",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Solrock",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Solrock"
+    },
+    {
+     "key": "35:base:none",
+     "speciesId": "35",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Clefairy",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Clefairy"
+    },
+    {
+     "key": "605:base:none",
+     "speciesId": "605",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Elgyem",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Elgyem"
+    },
+    {
+     "key": "81:base:none",
+     "speciesId": "81",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Magnemite",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Magnemite"
+    },
+    {
      "key": "824:base:none",
      "speciesId": "824",
      "formId": null,
@@ -50501,6 +50758,48 @@
    ],
    "encounters": [
     {
+     "identityKey": "121:base:none",
+     "method": "wild",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "25:base:none",
+     "method": "wild",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "337:base:none",
+     "method": "wild",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "338:base:none",
+     "method": "wild",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "35:base:none",
+     "method": "wild",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "605:base:none",
+     "method": "wild",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "81:base:none",
+     "method": "wild",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
      "identityKey": "824:base:none",
      "method": "wild",
      "activityId": "main",
@@ -50509,6 +50808,48 @@
    ],
    "groups": {
     "wild": [
+     {
+      "identityKey": "121:base:none",
+      "method": "wild",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "25:base:none",
+      "method": "wild",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "337:base:none",
+      "method": "wild",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "338:base:none",
+      "method": "wild",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "35:base:none",
+      "method": "wild",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "605:base:none",
+      "method": "wild",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "81:base:none",
+      "method": "wild",
+      "activityId": "main",
+      "access": "unknown"
+     },
      {
       "identityKey": "824:base:none",
       "method": "wild",
@@ -50649,7 +50990,7 @@
     "imageReviewed": true,
     "contentHash": "07ebddaf5cc610d46cd171a0d08de25b9ccdeae64b089c7edb2e1dccba8c825f",
     "revision": 2,
-    "amended": true,
+    "amended": false,
     "native": false,
     "collection": "source-details"
    },
@@ -50772,7 +51113,7 @@
     "imageReviewed": true,
     "contentHash": "11c46334adf775ffc3652b57aecba62b2726c55f6587221c221099c735835477",
     "revision": 2,
-    "amended": true,
+    "amended": false,
     "native": false,
     "collection": "source-details"
    },
@@ -51437,7 +51778,7 @@
     "imageReviewed": true,
     "contentHash": "7a6af0ed6d9879d8c4e3f2ba8d14dcd2ce97f5b76227346f407ddded71c8b697",
     "revision": 2,
-    "amended": true,
+    "amended": false,
     "native": false,
     "collection": "source-details"
    },
@@ -51811,6 +52152,27 @@
         "official"
        ],
        "status": "official"
+      },
+      {
+       "text": "Glalie Mega Energy",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Trainers who upgrade to the GO Pass Deluxe can also earn the following rewards.",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Additional encounters with even more event-themed Pokémon!",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
       }
      ],
      "raids": [
@@ -52000,8 +52362,8 @@
      "end": ""
     },
     "imageReviewed": true,
-    "contentHash": "ee0ab2267385bb6376cd244dbffd216a70da3eaf61a9c40770425300c2fb155a",
-    "revision": 1,
+    "contentHash": "14ddb9ddeac5c4e639869b9dd1f33edb26e874cf050375682a725cda71296020",
+    "revision": 2,
     "amended": false,
     "native": false,
     "collection": "source-details"
@@ -52128,9 +52490,91 @@
      "url": "https://pokemongo.com/news/winter-holiday-2026/"
     }
    ],
-   "pokemon": [],
-   "encounters": [],
-   "groups": {}
+   "pokemon": [
+    {
+     "key": "582:base:none",
+     "speciesId": "582",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Vanillite",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Vanillite"
+    },
+    {
+     "key": "615:base:none",
+     "speciesId": "615",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Cryogonal",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Cryogonal"
+    },
+    {
+     "key": "837:base:none",
+     "speciesId": "837",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Rolycoly",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Rolycoly"
+    }
+   ],
+   "encounters": [
+    {
+     "identityKey": "837:base:none",
+     "method": "raid",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "582:base:none",
+     "method": "wild",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "615:base:none",
+     "method": "wild",
+     "activityId": "main",
+     "access": "unknown"
+    }
+   ],
+   "groups": {
+    "raid": [
+     {
+      "identityKey": "837:base:none",
+      "method": "raid",
+      "activityId": "main",
+      "access": "unknown"
+     }
+    ],
+    "wild": [
+     {
+      "identityKey": "582:base:none",
+      "method": "wild",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "615:base:none",
+      "method": "wild",
+      "activityId": "main",
+      "access": "unknown"
+     }
+    ]
+   }
   },
   {
    "schemaVersion": 1,
@@ -60376,7 +60820,7 @@
     "imageReviewed": true,
     "contentHash": "6691cee32c1bfe3780141bbfa6d71d5901bd50f5996ab2ec9e4ae9910f95feef",
     "revision": 5,
-    "amended": true,
+    "amended": false,
     "native": false,
     "collection": "events"
    },
@@ -61548,7 +61992,7 @@
      "end": "2027-03-01T10:00"
     },
     "imageReviewed": true,
-    "contentHash": "17217a56be1e1a4e668c5fbaeb4892b601860e393b593fd2df8cfdd38c650874",
+    "contentHash": "815eae45fc694d047e4b7867df5bd9b93093807d8f1df7261b37d8eb680c0481",
     "revision": 1,
     "amended": false,
     "native": false,
@@ -64527,7 +64971,7 @@
     "imageReviewed": true,
     "contentHash": "5c48ed2d5df29a42a266c7560ffb5398192c92464b9ae1c55e9f8a5ab7c23d77",
     "revision": 12,
-    "amended": true,
+    "amended": false,
     "native": false,
     "collection": "season"
    },
@@ -71221,7 +71665,7 @@
     "imageReviewed": true,
     "contentHash": "96bf0f7ec07bbaec4f6333189621791ed32cadebca0069b8aa6426628305dd93",
     "revision": 5,
-    "amended": true,
+    "amended": false,
     "native": false,
     "collection": "events"
    },
@@ -71487,6 +71931,16 @@
      ],
      "featured": [
       {
+       "text": "The following Pokémon will make its Pokémon GO debut in Super Mega Raids!",
+       "sources": [
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/clefable-super-mega-raid-day-2026/"
+       ],
+       "status": "official"
+      },
+      {
        "text": "Mega Clefable*",
        "sources": [
         "official"
@@ -71704,7 +72158,7 @@
     "imageReviewed": true,
     "contentHash": "1ecec9d8eae976aa55f37864449fcafff6172d48c2367ec4468d04651d50c5bb",
     "revision": 9,
-    "amended": true,
+    "amended": false,
     "native": false,
     "collection": "events"
    },
@@ -73150,7 +73604,7 @@
     },
     "contentHash": "5d8eb8a044920c47f3b6c96a061022bd0692f315735277787a69ea4d10288610",
     "revision": 5,
-    "amended": true,
+    "amended": false,
     "native": false,
     "collection": "events"
    },
@@ -73483,7 +73937,7 @@
     "imageReviewed": true,
     "contentHash": "e3dd7fa03911c1672dfe9b7e186fee2ed81b1534adaa8815b4bac1cc665edbc3",
     "revision": 5,
-    "amended": true,
+    "amended": false,
     "native": false,
     "collection": "events"
    },
@@ -74673,6 +75127,30 @@
        "status": "official"
       },
       {
+       "text": "Trainers who upgrade to the GO Pass Deluxe can also earn the following rewards.",
+       "sources": [
+        "official",
+        "leekduck"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/tropical-paradise-2026/",
+        "https://leekduck.com/events/tropical-paradise-2026/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Premium Battle Passes",
+       "sources": [
+        "official",
+        "leekduck"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/tropical-paradise-2026/",
+        "https://leekduck.com/events/tropical-paradise-2026/"
+       ],
+       "status": "official"
+      },
+      {
        "text": "Pyukumuku, originally discovered in the Alola region, makes its Pokémon GO debut. It will be available in three-star raids and from the event GO Pass, and it can be Shiny if you’re lucky!",
        "sources": [
         "leekduck"
@@ -74684,6 +75162,16 @@
       },
       {
        "text": "The event GO Pass features the following rewards:",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/tropical-paradise-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Additional rewards",
        "sources": [
         "leekduck"
        ],
@@ -74846,26 +75334,6 @@
        "urls": [
         "https://pokemongo.com/news/tropical-paradise-2026/",
         "https://leekduck.com/events/tropical-paradise-2026/"
-       ],
-       "status": "official"
-      },
-      {
-       "text": "Trainer Battles : 45 power and guaranteed chance to decrease the opponent’s Attack by one stage.",
-       "sources": [
-        "official"
-       ],
-       "urls": [
-        "https://pokemongo.com/news/tropical-paradise-2026/"
-       ],
-       "status": "official"
-      },
-      {
-       "text": "Raid Battles : 160 power",
-       "sources": [
-        "official"
-       ],
-       "urls": [
-        "https://pokemongo.com/news/tropical-paradise-2026/"
        ],
        "status": "official"
       }
@@ -75343,9 +75811,9 @@
      "end": "2026-12-07T20:00"
     },
     "imageReviewed": true,
-    "contentHash": "a31f7b562057a8a8b6eea0cff67fef3905387a25fce7bf2fccd3093cab6e50ef",
+    "contentHash": "8c5151ee6a82f574ff2ef9e6c32b22240b2eb9973eb0717a58ddc9d154ee5e5e",
     "revision": 6,
-    "amended": true,
+    "amended": false,
     "native": false,
     "collection": "events"
    },
@@ -78959,7 +79427,7 @@
     "imageReviewed": true,
     "contentHash": "932b3ad005b8076b22764bdb9d95a65838767a9934fee628b6450dc0178a9d86",
     "revision": 225,
-    "amended": true,
+    "amended": false,
     "native": false,
     "collection": "world-events"
    },
@@ -79428,7 +79896,7 @@
    "eventId": "w-deoxys-normal-defense-attack-and-speed-formes-in-5",
    "aliases": [],
    "family": "other",
-   "title": "Deoxys (Normal, Defense, Attack, and Speed Formes) in 5-star Raid Battles",
+   "title": "Deoxys (Normal, Defense, Attack, and Speed Formes) in 5-star Raid Battles - Leek Duck | Pokémon GO News and Resources",
    "dateText": "",
    "completeness": "partial",
    "lifecycle": "announced",
@@ -79569,8 +80037,8 @@
      "end": "2026-12-01"
     },
     "imageReviewed": true,
-    "contentHash": "4b9d7d9e9d597936cd9223021c5344830d5ba41632ed232e9200fa65fa04e3df",
-    "revision": 1,
+    "contentHash": "8001158b4cb88a8e67c37a3349f4208c543fda78a59ae380326cd24b20d7687b",
+    "revision": 2,
     "amended": false,
     "native": false,
     "collection": "world-events"
@@ -79596,6 +80064,11 @@
     {
      "url": "https://leekduck.com/events/deoxys-normal-defense-attack-speed-formes-in-5-star-raid-battles-november-2026/",
      "name": "Event source"
+    },
+    {
+     "id": "leekduck",
+     "name": "Leek Duck",
+     "url": "https://leekduck.com/events/mega-metagross-in-mega-raids-november-2026/"
     }
    ],
    "pokemon": [
@@ -87280,7 +87753,7 @@
     "imageReviewed": true,
     "contentHash": "5025993a376c65e32e38a4b57bae883754e31118b37a9c1188fa926e12b7129e",
     "revision": 12,
-    "amended": true,
+    "amended": false,
     "native": false,
     "collection": "world-events"
    },
@@ -89734,6 +90207,88 @@
      "id": "leekduck",
      "name": "Leek Duck",
      "url": "https://leekduck.com/events/new-years-2027/"
+    },
+    {
+     "id": "leekduck",
+     "name": "Leek Duck",
+     "trust": "community",
+     "url": "https://leekduck.com/events/new-years-2027/"
+    },
+    {
+     "url": "https://leekduck.com/events/new-years-2027/",
+     "name": "Event source"
+    }
+   ],
+   "pokemon": [],
+   "encounters": [],
+   "groups": {}
+  },
+  {
+   "schemaVersion": 1,
+   "eventId": "w-new-years",
+   "aliases": [],
+   "family": "other",
+   "title": "New Years",
+   "dateText": "",
+   "completeness": "partial",
+   "lifecycle": "announced",
+   "attendance": "",
+   "location": null,
+   "image": null,
+   "notes": [],
+   "internalValidation": {
+    "warnings": [],
+    "lifecycleDeclared": false,
+    "highlights": [],
+    "conflicts": [],
+    "fields": {
+     "bonuses": [],
+     "featured": [],
+     "raids": [],
+     "eggs": [],
+     "research": [],
+     "shiny": [],
+     "moves": [],
+     "costumes": [],
+     "tickets": [],
+     "dates": [
+      {
+       "text": "The New Year’s 2027 event will take place from December 29 to January 4, 2027. Stay tuned for more details.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/new-years-2027/"
+       ],
+       "status": "single"
+      }
+     ]
+    },
+    "info": [],
+    "detailRefs": [],
+    "legacyDates": {
+     "start": "2026-12-29",
+     "end": "2027-01-04"
+    },
+    "imageReviewed": true,
+    "contentHash": "4ee46bdab7483e5f570350d41639a10eddf0a6d914a8a86717b544a9728e70af",
+    "revision": 1,
+    "amended": false,
+    "native": false,
+    "collection": "world-events"
+   },
+   "schedule": null,
+   "activities": [],
+   "bonuses": [],
+   "research": [],
+   "passes": [],
+   "tickets": [],
+   "sources": [
+    {
+     "id": "leekduck",
+     "name": "Leek Duck",
+     "url": "https://leekduck.com/events/new-years-2027/",
+     "auto": true
     },
     {
      "id": "leekduck",
@@ -94698,8 +95253,8 @@
      "end": "2027-04-11"
     },
     "contentHash": "84950064738e11a798ef98f9fd6ab913640b138fb1594e38612f64db09c4dd24",
-    "revision": 252,
-    "amended": false,
+    "revision": 254,
+    "amended": true,
     "native": false,
     "collection": "world-events"
    },
@@ -95445,6 +96000,58 @@
   },
   {
    "schemaVersion": 1,
+   "eventId": "w-pokemon-regional-championships-2022-europe",
+   "aliases": [],
+   "family": "other",
+   "title": "Pokemon Regional Championships 2022 Europe",
+   "dateText": "",
+   "completeness": "partial",
+   "lifecycle": "announced",
+   "attendance": "in-person",
+   "location": "Europe",
+   "image": null,
+   "notes": [],
+   "internalValidation": {
+    "warnings": [],
+    "lifecycleDeclared": false,
+    "highlights": [],
+    "conflicts": [],
+    "fields": {},
+    "info": [],
+    "detailRefs": [],
+    "legacyDates": {
+     "start": "2027-05-21",
+     "end": "2027-05-21"
+    },
+    "contentHash": "bced995a84e8d7048831799580701e6bd8a08ad16e989e04d107ebae19931b5c",
+    "revision": 1,
+    "amended": false,
+    "native": false,
+    "collection": "world-events"
+   },
+   "schedule": null,
+   "activities": [],
+   "bonuses": [],
+   "research": [],
+   "passes": [],
+   "tickets": [],
+   "sources": [
+    {
+     "id": "serebii",
+     "name": "Serebii",
+     "url": "https://www.serebii.net/pokemongo/reallifeevents.shtml"
+    },
+    {
+     "url": "https://www.serebii.net/pokemongo/reallifeevents.shtml",
+     "name": "Event source"
+    }
+   ],
+   "pokemon": [],
+   "encounters": [],
+   "groups": {}
+  },
+  {
+   "schemaVersion": 1,
    "eventId": "w-pokemon-x-adidas",
    "aliases": [],
    "family": "other",
@@ -96139,6 +96746,27 @@
         "official"
        ],
        "status": "official"
+      },
+      {
+       "text": "Glalie Mega Energy",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Trainers who upgrade to the GO Pass Deluxe can also earn the following rewards.",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Additional encounters with even more event-themed Pokémon!",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
       }
      ],
      "raids": [
@@ -96326,8 +96954,8 @@
      "end": "2026-12-28"
     },
     "imageReviewed": true,
-    "contentHash": "86794358c79d49ad047c94d5d51ad618db958d461a039c95a72f239d0416ae6a",
-    "revision": 2,
+    "contentHash": "482203b8239feca8158b69663742b9cdd024880d667dcf23f9baa02d39a87079",
+    "revision": 3,
     "amended": false,
     "native": false,
     "collection": "world-events"
@@ -96469,9 +97097,91 @@
      "name": "Event source"
     }
    ],
-   "pokemon": [],
-   "encounters": [],
-   "groups": {}
+   "pokemon": [
+    {
+     "key": "582:base:none",
+     "speciesId": "582",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Vanillite",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Vanillite"
+    },
+    {
+     "key": "615:base:none",
+     "speciesId": "615",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Cryogonal",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Cryogonal"
+    },
+    {
+     "key": "837:base:none",
+     "speciesId": "837",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Rolycoly",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Rolycoly"
+    }
+   ],
+   "encounters": [
+    {
+     "identityKey": "837:base:none",
+     "method": "raid",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "582:base:none",
+     "method": "wild",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "615:base:none",
+     "method": "wild",
+     "activityId": "main",
+     "access": "unknown"
+    }
+   ],
+   "groups": {
+    "raid": [
+     {
+      "identityKey": "837:base:none",
+      "method": "raid",
+      "activityId": "main",
+      "access": "unknown"
+     }
+    ],
+    "wild": [
+     {
+      "identityKey": "582:base:none",
+      "method": "wild",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "615:base:none",
+      "method": "wild",
+      "activityId": "main",
+      "access": "unknown"
+     }
+    ]
+   }
   },
   {
    "schemaVersion": 1,
@@ -97299,7 +98009,7 @@
      "end": "2026-11-15T18:00"
     },
     "imageReviewed": true,
-    "contentHash": "6663449a17686d44ce3edf854728fdb9292282e86bbc09ec3eda554f954b7d3b",
+    "contentHash": "4da3a08a44ba283cf8bbc941826f8becc2d97393d7627d5ee0c4a1bcc0964f95",
     "revision": 25,
     "amended": false,
     "native": false,
@@ -105480,8 +106190,8 @@
      "end": "2027-04-30"
     },
     "imageReviewed": true,
-    "contentHash": "7f210f969cd5090236d0981014fee7b5068b55ecea32ae00be5952633c7e06a3",
-    "revision": 1,
+    "contentHash": "0943cf9c4d7e192a92ac00fcb70a1b56088e0d46342ccc4689b6646dd4d8af52",
+    "revision": 2,
     "amended": false,
     "native": false,
     "collection": "worldEvents"
@@ -105506,6 +106216,97 @@
    ],
    "pokemon": [
     {
+     "key": "121:base:none",
+     "speciesId": "121",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Starmie",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Starmie"
+    },
+    {
+     "key": "25:base:none",
+     "speciesId": "25",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Pikachu",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Pikachu"
+    },
+    {
+     "key": "337:base:none",
+     "speciesId": "337",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Lunatone",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Lunatone"
+    },
+    {
+     "key": "338:base:none",
+     "speciesId": "338",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Solrock",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Solrock"
+    },
+    {
+     "key": "35:base:none",
+     "speciesId": "35",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Clefairy",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Clefairy"
+    },
+    {
+     "key": "605:base:none",
+     "speciesId": "605",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Elgyem",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Elgyem"
+    },
+    {
+     "key": "81:base:none",
+     "speciesId": "81",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Magnemite",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Magnemite"
+    },
+    {
      "key": "824:base:none",
      "speciesId": "824",
      "formId": null,
@@ -105521,6 +106322,48 @@
    ],
    "encounters": [
     {
+     "identityKey": "121:base:none",
+     "method": "wild",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "25:base:none",
+     "method": "wild",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "337:base:none",
+     "method": "wild",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "338:base:none",
+     "method": "wild",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "35:base:none",
+     "method": "wild",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "605:base:none",
+     "method": "wild",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "81:base:none",
+     "method": "wild",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
      "identityKey": "824:base:none",
      "method": "wild",
      "activityId": "main",
@@ -105529,6 +106372,48 @@
    ],
    "groups": {
     "wild": [
+     {
+      "identityKey": "121:base:none",
+      "method": "wild",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "25:base:none",
+      "method": "wild",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "337:base:none",
+      "method": "wild",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "338:base:none",
+      "method": "wild",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "35:base:none",
+      "method": "wild",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "605:base:none",
+      "method": "wild",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "81:base:none",
+      "method": "wild",
+      "activityId": "main",
+      "access": "unknown"
+     },
      {
       "identityKey": "824:base:none",
       "method": "wild",
@@ -106047,7 +106932,7 @@
   },
   {
    "collection": "world-events",
-   "records": 59
+   "records": 60
   },
   {
    "collection": "regional-events",
