@@ -1274,6 +1274,18 @@
       "source": "Pokémon GO Web Store (explicit A$ snapshot)",
       "url": "https://store.pokemongo.com/purchase/item/web-gmax-inteleon-ticket-box",
       "observed": "2026-12-01"
+    },
+    {
+      "product": "store-auto-web-gotour-27-ticket-box",
+      "label": "Pokémon GO Tour 2027 Ultra Ticket Box",
+      "group": "Tickets",
+      "currency": "AUD",
+      "amount": 22.99,
+      "region": "AU",
+      "verified": true,
+      "source": "Pokémon GO Web Store (explicit A$ snapshot)",
+      "url": "https://store.pokemongo.com/purchase/item/web-gotour-27-ticket-box",
+      "observed": "2026-12-03"
     }
   ],
   "tiers_au": {
