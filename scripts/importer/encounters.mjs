@@ -5,9 +5,20 @@ import {htmlToLines,decode} from './text.mjs';
 import {namesSpecies} from '../artwork-match.mjs';
 import adapter from '../../public/event-adapter.js';
 import contract from '../../public/event-contract.js';
+import {phaseMarker,endsPhase,isRare,PHASE_HINT} from './phases.mjs';
+import {clockRange} from './schedule-text.mjs';
+import {parseDateRange} from './world.mjs';
 const HEADS=[['wild',/^(?:wild encounters|in the wild|wild pok[eé]mon|wild spawns|spawns|rotating habitat hours)$/i],['raid',/^(?:(?:(?:one|two|three|four|five|[1-5])-star |mega |shadow )?raids(?: encounters)?|raid hour(?::.*)?)$/i],['max',/^(?:(?:(?:one|two|three|four|five|[1-5])-star )?(?:max|dynamax|gigantamax) battles(?::.*)?)$/i],['egg',/^(?:(?:2|5|7|10|12)\s*km )?eggs(?: hatches)?$/i],['incense',/^(?:(?:mighty|ticket(?:[- ]?holders?|[- ]?only)|all trainers|free)\s+)*incense(?: encounters?| pok[eé]mon| spawns)?$/i],['lure',/^lure(?: encounters)?$/i],['research',/^research encounters$/i]];
 export function methodForHeading(text){return HEADS.find(([,pattern])=>pattern.test(text))?.[0]||null;}
-export function extractEncounters(input,{dex=[],names=[],costumes=[],costumeCodes=new Map()}={}){
+const METHOD_LABEL={wild:'Wild encounters',raid:'Raids',max:'Max Battles',egg:'Eggs',incense:'Incense',lure:'Lure encounters',research:'Research encounters'};
+// Pokémon tied to one day of a multi-day event (span: the event's own start/end) go into dated activities; anything
+// that fails in that reading falls back to the plain one-list result, so an import never fails because of it.
+export function extractEncounters(input,options={}){
+ const lines=Array.isArray(input)?input:htmlToLines(input);
+ if(options.span){try{return readEncounters(lines,options,true);}catch(error){/* fall back to one list */}}
+ return readEncounters(lines,options,false);
+}
+function readEncounters(lines,{dex=[],names=[],costumes=[],costumeCodes=new Map(),span=null,sourceUrl=''}={},phased){
  adapter.configureSpecies(dex);adapter.configureCostumes(costumes);
  const known=new Map(dex.map(p=>[p[1].toLowerCase(),{name:p[1],speciesId:String(p[0])}]));
  // Supplementary artwork/reward names are candidate labels, not a new Dex.
@@ -17,7 +28,23 @@ export function extractEncounters(input,{dex=[],names=[],costumes=[],costumeCode
  names.forEach(name=>{if(typeof name==='string'&&!known.has(name.toLowerCase()))known.set(name.toLowerCase(),{name});});
  costumes.forEach(p=>{if(p&&p.name&&p.label)[p.name+' ('+p.label+')',p.name+' wearing '+p.label,p.name+' wearing a '+p.label,p.name+' wearing an '+p.label,p.name+' wearing the '+p.label].forEach(k=>known.set(k.toLowerCase(),{name:p.name,label:p.label,costume:true}));});
  const speciesByDex=new Map(dex.map(p=>[Number(p[0]),p[1]]));
- const pokemon=new Map(),encounters=[],lines=Array.isArray(input)?input:htmlToLines(input);let method=null,methodLevel=0,access='unknown';
+ const pokemon=new Map(),encounters=[];let method=null,methodLevel=0,access='unknown';
+ // Phase state: a heading marker lasts until a heading of the same or higher level; a paragraph marker lasts over the
+ // list lines (and "You might even encounter" lead-ins) that follow it; a label line ("Raid Hour: Monday, November 9
+ // Zacian") is its own phase. rare: the list after "You might even encounter ..." (any event, phased or not).
+ let phase=null,rare=false,sectionClock=null;const activities=new Map(),hints=[];
+ const today=phased?String(span.start||'').slice(0,10):'';
+ const marker=text=>phased?phaseMarker(text,{span,today,sectionClock}):null;
+ function activityFor(ph,m){
+  if(!ph||!m)return 'main';
+  const ymd=ph.date.replace(/-/g,'');let id='src-'+m+'-'+ymd;
+  const same=a=>a.schedule.start===ph.schedule.start&&a.schedule.end===ph.schedule.end;
+  // Two different phases of one method on one date (an afternoon and an evening) keep apart by start time.
+  if(activities.has(id)&&!same(activities.get(id)))id+='-'+ph.schedule.start.slice(11).replace(':','');
+  if(!activities.has(id))activities.set(id,{id,kind:'day',presentation:'schedule',encounterMethod:m,title:ph.prefix+' · '+(ph.label||METHOD_LABEL[m]||m),schedule:ph.schedule,...(sourceUrl?{sourceUrl}:{})});
+  return id;
+ }
+ const edge=(identityKey,m,ph)=>({identityKey,method:m,activityId:phased?activityFor(ph,m):'main',access:m==='incense'?access:rare?"If you're lucky":'unknown'});
  // Access is a section-level claim only when the publisher explicitly says
  // free/all Trainers or ticket holders; the event's general ticket status
  // must never turn an ordinary incense encounter into a paid encounter.
@@ -26,31 +53,51 @@ export function extractEncounters(input,{dex=[],names=[],costumes=[],costumeCode
  const incenseAccessText=text=>/\b(?:incense|attract|encounters?)\b/i.test(text) ? headingAccess(text) : 'unknown';
  for(const line of lines){
   if(line.t==='h'){
+    rare=false;
+    if(phased){
+     if(phase&&(phase.origin==='p'||(line.level||2)<=phase.level))phase=null;
+     if(PHASE_HINT.test(line.text)&&hints.length<3)hints.push(line.text.slice(0,120));
+     const ph=marker(line.text);
+     if(ph&&!ph.tail)phase={...ph,origin:'h',level:line.level||2};
+    }
     const next=methodForHeading(line.text);
-    if(next){method=next;methodLevel=line.level||2;access=method==='incense'?headingAccess(line.text):'unknown';}
+    if(next){method=next;methodLevel=line.level||2;access=method==='incense'?headingAccess(line.text):'unknown';sectionClock=null;}
     else if(method==='incense'&&/\bticket\b/i.test(line.text)&&/\b(?:unown|latias|latios|mighty|incense)\b/i.test(line.text)){
       // A nested "Unown Ticket" or "Mighty Latias and Latios Ticket"
       // subheading remains within the sourced Incense pool.
       access='paid';
-    }else if(!line.level||line.level<=methodLevel){method=null;methodLevel=0;access='unknown';}
+    }else if(!line.level||line.level<=methodLevel){method=null;methodLevel=0;access='unknown';sectionClock=null;}
     continue;
   }
+  // Which phase this line belongs to, and whether it starts a rare list.
+  let linePhase=null,lineLabelMethod=null,text=line.text;
+  if(phased&&['li','p'].includes(line.t)){
+   if(method&&PHASE_HINT.test(line.text)&&hints.length<3)hints.push(line.text.slice(0,120));
+   const ph=endsPhase(line.text)?null:marker(line.text);
+   if(endsPhase(line.text)){phase=null;rare=false;}
+   else if(ph&&ph.tail){linePhase=ph;text=ph.tail;lineLabelMethod=methodForHeading(ph.label);if(line.t==='p'){phase=null;rare=false;}}
+   else if(ph&&line.t==='p'){phase={...ph,origin:'p'};rare=false;}
+   else if(line.t==='p'){if(isRare(line.text))rare=true;else{rare=false;if(phase&&phase.origin==='p')phase=null;}}
+   if(!linePhase)linePhase=phase;
+   // A time range with no date of its own ("from 6:00 p.m. to 7:00 p.m.") is the section's clock for label lines.
+   if(line.t==='p'&&!ph){const c=clockRange(line.text);if(c&&!parseDateRange(line.text))sectionClock=c;}
+  }else if(line.t==='p'){rare=isRare(line.text);}
   if(method==='incense'&&line.t==='p'){
     const explicit=incenseAccessText(line.text);
     if(explicit!=='unknown')access=explicit;
   }
   // Official lists may run a tier label and its Pokémon together in one line ("One-Star Raids Alolan Diglett* Female Frillish*"):
   // the label sets the method for that line only.
-  let lineMethod=method,text=line.text;
+  let lineMethod=lineLabelMethod||method;
   const tier=/^((?:(?:one|two|three|four|five|six|[1-6])-star|mega|shadow|super mega)\s+(?:raids|max battles))\s+(?=\S)/i.exec(text);
-  if(tier&&['li','p'].includes(line.t)){lineMethod=methodForHeading(tier[1]);text=text.slice(tier[0].length);}
+  if(tier&&['li','p'].includes(line.t)&&!lineLabelMethod){lineMethod=methodForHeading(tier[1]);text=text.slice(tier[0].length);}
   if(!lineMethod||!['li','p'].includes(line.t))continue;
   // Exact costume identities named by icon file (pm25.fGOFEST_2024_STIARA) + alt text win over any bare species name on the same line.
   // Leek Duck also writes the alt as "Sun Crown Pikachu": then the exact icon code (dex|CODE) names the costume, but only
   // when that code is already a known costume (approved artwork manifest); an unknown code never invents one.
   // pokemon_icons/ refs (raid boss cards, but also sidebars) count only when the item's own text names that species.
   const iconed=(line.icons||[]).filter(ref=>ref.crop!==false||namesSpecies(text,speciesByDex.get(ref.dex))).map(ref=>({ref:ref.label?ref:{...ref,label:costumeCodes.get(ref.dex+'|'+ref.code)||''},species:speciesByDex.get(ref.dex)})).filter(x=>x.species&&x.ref.label);
-  for(const {ref,species} of iconed){const p=adapter.pokemon({name:species,speciesId:String(ref.dex),costume:true,label:ref.label,collectionName:species+' ('+ref.label+')',shiny:'unknown',boostedShiny:null}),prior=pokemon.get(p.key);pokemon.set(p.key,prior?{...prior,...p}:p);encounters.push({identityKey:p.key,method:lineMethod,activityId:'main',access:lineMethod==='incense'?access:'unknown'});}
+  for(const {ref,species} of iconed){const p=adapter.pokemon({name:species,speciesId:String(ref.dex),costume:true,label:ref.label,collectionName:species+' ('+ref.label+')',shiny:'unknown',boostedShiny:null}),prior=pokemon.get(p.key);pokemon.set(p.key,prior?{...prior,...p}:p);encounters.push(edge(p.key,lineMethod,linePhase));}
   // The icons name only their own species: other names on the same line are still read below, but a name for an
   // iconed species ("Sun Crown Pikachu", or a bare "Pikachu" beside the costume icon) is that icon, not a second identity.
   const iconSpecies=iconed.map(x=>x.species.toLowerCase());
@@ -97,7 +144,7 @@ export function extractEncounters(input,{dex=[],names=[],costumes=[],costumeCode
    if(lineMethod==='max'&&!declared.costume&&declared.speciesId&&!/^(?:dynamax|gigantamax)\b|\(/i.test(declared.name))declared={...declared,name:'Dynamax '+declared.name};
    const p=adapter.pokemon({...declared,shiny,boostedShiny}),prior=pokemon.get(p.key);
    pokemon.set(p.key,prior?{...prior,...p,shiny:p.shiny==='unknown'?prior.shiny:p.shiny}:p);
-   encounters.push({identityKey:p.key,method:lineMethod,activityId:'main',access:lineMethod==='incense'?access:'unknown'});
+   encounters.push(edge(p.key,lineMethod,linePhase));
   }
  }
  // "Pyukumuku, originally discovered in the Alola region, makes its Pokémon GO debut. ... and it can be Shiny if you're lucky!"
@@ -112,21 +159,36 @@ export function extractEncounters(input,{dex=[],names=[],costumes=[],costumeCode
   const p=named[0],shiny=/\bit can be shiny\b/i.test(line.text)&&!/\bnot\b[^.!?]*\bshiny\b/i.test(line.text);
   pokemon.set(p.key,{...p,debut:true,...(shiny&&p.shiny==='unknown'?{shiny:'yes'}:{})});
  }
- return {pokemon:[...pokemon.values()],encounters};
+ return {pokemon:[...pokemon.values()],encounters,activities:[...activities.values()].filter(a=>encounters.some(e=>e.activityId===a.id)),phaseHints:hints};
 }
 export function mergeEncounters(results){
- const pokemon=new Map(),encounters=[],conflicts=[],disputed=new Set();
+ const pokemon=new Map(),encounters=[],conflicts=[],disputed=new Set(),activities=new Map();
+ // Dated activities by id, the most trusted source first (its title and times win).
+ const rank=r=>r?.source?.trust==='official'?0:r?.source?.trust==='community'?1:2;
+ for(const result of [...results].sort((a,b)=>rank(a)-rank(b)))for(const a of result.fields?.eventEncounters?.activities||[])if(a&&a.id&&!activities.has(a.id))activities.set(a.id,a);
  for(const result of results){for(const p of result.fields?.eventEncounters?.pokemon||[]){const old=pokemon.get(p.key);if(old&&old.shiny!=='unknown'&&p.shiny!=='unknown'&&old.shiny!==p.shiny){pokemon.set(p.key,{...old,shiny:'unknown',boostedShiny:null});conflicts.push({field:'shiny',identityKey:p.key});disputed.add(p.key);}else pokemon.set(p.key,old?{...old,...p,shiny:p.shiny==='unknown'?old.shiny:p.shiny,debut:typeof p.debut==='boolean'?p.debut:old.debut??null}:p);}encounters.push(...(result.fields?.eventEncounters?.encounters||[]));}
  disputed.forEach(key=>{const p=pokemon.get(key);pokemon.set(key,{...p,shiny:'unknown',boostedShiny:null});});
  // Validation and deduplication share the exact runtime contract.
  // An explicit, source-backed free/ticket access for the same Pokémon,
  // method and activity supersedes an earlier unclassified (unknown) edge.
  // Independent free and ticket encounters are NOT collapsed together.
+ // An edge whose activity no source carried is undated.
+ for(let i=0;i<encounters.length;i++){const e=encounters[i];if(e&&e.activityId&&e.activityId!=='main'&&!activities.has(e.activityId))encounters[i]={...e,activityId:'main'};}
+ // A Pokémon and method that a source dates to a day: its undated edge from another source is that same encounter.
+ // A specific access on the undated edge ("If you're lucky") moves onto the dated edges.
+ const pair=e=>e.identityKey+'|'+e.method,isMain=e=>!e.activityId||e.activityId==='main';
+ const datedBy=new Map();for(const e of encounters)if(!isMain(e)){const list=datedBy.get(pair(e))||[];if(!list.includes(e.activityId))list.push(e.activityId);datedBy.set(pair(e),list);}
+ const moved=[];
+ for(const e of encounters)if(isMain(e)&&datedBy.has(pair(e))&&contract.specificAccess(e.access))for(const activityId of datedBy.get(pair(e)))moved.push({...e,activityId});
+ encounters.splice(0,encounters.length,...encounters.filter(e=>!(isMain(e)&&datedBy.has(pair(e)))),...moved);
  const keyed=e=>[e.identityKey,e.method,e.activityId||'main'].join('|');
  const explicit=new Set(encounters.filter(e=>e.access&&e.access!=='unknown').map(keyed));
  const knownAccess=encounters.filter(e=>(e.access&&e.access!=='unknown')||!explicit.has(keyed(e)));
- const normalized=contract.normalize({schemaVersion:1,eventId:'source-merge',title:'Source merge',pokemon:[...pokemon.values()],encounters:knownAccess});
- return {pokemon:normalized.pokemon,encounters:normalized.encounters,encounterConflicts:conflicts};
+ let normalized;
+ try{normalized=contract.normalize({schemaVersion:1,eventId:'source-merge',title:'Source merge',pokemon:[...pokemon.values()],encounters:knownAccess,activities:[...activities.values()]});}
+ // A dated activity the contract refuses never costs the import: the Pokémon go back to one undated list.
+ catch(error){if(!activities.size)throw error;return mergeEncounters(results.map(r=>{const ee=r?.fields?.eventEncounters;return ee?{...r,fields:{...r.fields,eventEncounters:{...ee,activities:[],encounters:(ee.encounters||[]).map(e=>({...e,activityId:'main'}))}}}:r;}));}
+ return {pokemon:normalized.pokemon,encounters:normalized.encounters,activities:normalized.activities,encounterConflicts:conflicts};
 }
 
 /** Restore only explicitly sourced, dated bosses from the curated activity schedule.
@@ -169,7 +231,7 @@ export function reconcileActivityEncounters(existing, activities, options={}) {
  const used=new Set(retained.map(e=>e.identityKey));
  const pokemon=existingPokemon.filter(p=>used.has(p.key)||!(existing.encounters||[]).some(e=>e.identityKey===p.key));
  const rebuilt=mergeEncounters([
-  {fields:{eventEncounters:{pokemon,encounters:retained}}},
+  {fields:{eventEncounters:{pokemon,encounters:retained,activities:existing.activities||[]}}},
   {fields:{eventEncounters:verified}}
  ]);
  return {...rebuilt,encounterConflicts:[...(existing.encounterConflicts||[]),...(rebuilt.encounterConflicts||[])]};

@@ -81,6 +81,7 @@ export function buildReport({ audit = {}, importer = {}, commits = [], data = {}
   const soon = (audit.missing || []).filter(m => Date.parse(m.start) < now.getTime() + 75 * 864e5);
   lines.push((soon.length ? "🆕 " : "✅ ") + "On Leek Duck, not in the app (next 75 days): " + soon.length + (soon.length ? " - " + soon.slice(0, 5).map(m => m.slug).join(", ") : ""));
   if ((importer.worldUndated || []).length) lines.push("📅 Events with no dates yet: " + importer.worldUndated.length);
+  if ((importer.undividedPhases || []).length) lines.push("🗓️ Multi-day events with one Pokémon list: " + importer.undividedPhases.length + " - " + importer.undividedPhases.slice(0, 5).map(x => x.name || x.id).join(", "));
   const fixes = commits.filter(c => /fix|dates|event|picture|infographic|AI|data/i.test(c));
   lines.push("📝 Data changes this week: " + commits.length + (fixes.length ? "\n" + commits.slice(0, 6).map(c => "• " + c.slice(0, 90)).join("\n") : ""));
   return lines.join("\n");
