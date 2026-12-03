@@ -13,8 +13,8 @@
       "title": "New Season <t:1796158800:R>",
       "publishedAt": "2026-12-01T20:12:28.660000+00:00",
       "imageUrl": "https://cdn.discordapp.com/attachments/886998693897719819/1577410627360530482/starpiece.png?ex=6b1075a0&is=6b0f2420&hm=cc1861bf029ef5f2b48243878819855fbe3356f056602dc9e98dac02629ee257&",
-      "reviewStatus": "unmatched",
-      "decision": "pending",
+      "reviewStatus": "rejected",
+      "decision": "rejected",
       "contentHash": "955f72937bb118071ef5520c5b8baf411946baf134aec66e9dd0c7da52684e0b",
       "stagedHash": "955f72937bb118071ef5520c5b8baf411946baf134aec66e9dd0c7da52684e0b",
       "ocrChecked": true,
@@ -24,7 +24,9 @@
       "eventMatch": null,
       "reviewNote": "No event name found in the caption or image text.",
       "signals": [],
-      "matchScore": 0
+      "matchScore": 0,
+      "publishedEvents": [],
+      "publishedTargets": []
     },
     {
       "id": "discord:1577264311364096163",
@@ -33,8 +35,8 @@
       "title": "Regidrago",
       "publishedAt": "2026-12-01T10:05:15.983000+00:00",
       "imageUrl": "https://cdn.discordapp.com/attachments/1087756541668630638/1577259642793230346/HYYnRZDWQAAgvMi.jpg?ex=6b0fe902&is=6b0e9782&hm=32b2b000c5a9ec2f54723a769aaad467dc62d0c7e58d9a9ca9bebbf5b094c3b2&",
-      "reviewStatus": "needs_review",
-      "decision": "pending",
+      "reviewStatus": "published",
+      "decision": "approved",
       "contentHash": "15589786b1334aa52b39e7999c0c81be662250ea8b0b69151e4dbb365b7af3bb",
       "stagedHash": "15589786b1334aa52b39e7999c0c81be662250ea8b0b69151e4dbb365b7af3bb",
       "ocrChecked": true,
@@ -57,7 +59,17 @@
       },
       "reviewNote": "No event name in the picture, but it shows regidrago. Check these events.",
       "signals": [],
-      "matchScore": 0
+      "matchScore": 0,
+      "publishedEvent": "",
+      "publishedEvents": [],
+      "publishedTargets": [
+        {
+          "type": "raid-boss",
+          "pokemonId": "895",
+          "formId": null,
+          "battleMode": "normal"
+        }
+      ]
     },
     {
       "id": "discord:1577264173065445396",
@@ -66,8 +78,8 @@
       "title": "Dialga",
       "publishedAt": "2026-12-01T10:04:43.010000+00:00",
       "imageUrl": "https://cdn.discordapp.com/attachments/1087756541668630638/1577259609612099615/HYYoa_4WUAAqhIw.jpg?ex=6b0fe8fa&is=6b0e977a&hm=c7308f2654388192eda840329b0da2d376e9a1d28ef01f032bc46effa551e27e&",
-      "reviewStatus": "needs_review",
-      "decision": "pending",
+      "reviewStatus": "published",
+      "decision": "approved",
       "contentHash": "d8bd4a0375ce23906bbd0e3a4096df1f7167afeae2bb24c99fbc89b1a555b83d",
       "stagedHash": "d8bd4a0375ce23906bbd0e3a4096df1f7167afeae2bb24c99fbc89b1a555b83d",
       "ocrChecked": true,
@@ -102,7 +114,17 @@
       },
       "reviewNote": "No event name in the picture, but it shows dialga. Check these events.",
       "signals": [],
-      "matchScore": 0
+      "matchScore": 0,
+      "publishedEvent": "",
+      "publishedEvents": [],
+      "publishedTargets": [
+        {
+          "type": "raid-boss",
+          "pokemonId": "483",
+          "formId": null,
+          "battleMode": "shadow"
+        }
+      ]
     },
     {
       "id": "discord:1577264172096422034",
@@ -111,8 +133,8 @@
       "title": "Slowbro",
       "publishedAt": "2026-12-01T10:04:42.779000+00:00",
       "imageUrl": "https://cdn.discordapp.com/attachments/1087756541668630638/1577259663085404213/HYYnpZbW8AAyosi.jpg?ex=6b0fe907&is=6b0e9787&hm=11aeac7e9a217827578ec993f8817885a7e2eea6c2cb5982186ddb5a55d24c52&",
-      "reviewStatus": "unmatched",
-      "decision": "pending",
+      "reviewStatus": "published",
+      "decision": "approved",
       "contentHash": "7c7001dd36ec0ba8dc24ce60fe26efd86760d05eb8b5204ad694b7585a9b0793",
       "stagedHash": "7c7001dd36ec0ba8dc24ce60fe26efd86760d05eb8b5204ad694b7585a9b0793",
       "ocrChecked": true,
@@ -122,7 +144,17 @@
       "eventMatch": null,
       "reviewNote": "No event name found in the caption or image text.",
       "signals": [],
-      "matchScore": 0
+      "matchScore": 0,
+      "publishedEvent": "",
+      "publishedEvents": [],
+      "publishedTargets": [
+        {
+          "type": "raid-boss",
+          "pokemonId": "080",
+          "formId": "mega",
+          "battleMode": "mega"
+        }
+      ]
     },
     {
       "id": "discord:1577225381310890096",
@@ -238,8 +270,8 @@
       "title": "C RD",
       "publishedAt": "2026-11-30T18:24:20.340000+00:00",
       "imageUrl": "https://cdn.discordapp.com/attachments/886998693897719819/1577022045584363600/C_RD.png?ex=6b0fb47b&is=6b0e62fb&hm=1a51a6ab780f65913d0e90104387aa08eaf286e6c6aafe33bc75a714173d8c30&",
-      "reviewStatus": "unmatched",
-      "decision": "pending",
+      "reviewStatus": "published",
+      "decision": "approved",
       "ocrChecked": true,
       "ocrText": "fF 7 {} A f, ye ¥ (Ba 4 ‘> ALL DAY A We a) ta 4 Remored Mewtwo 2:00 pm - 5:00 pm | aN 4 ~ Kanto Starters ‘ and Pikachu a) 6:00 am - 2:00 pm No 5% 5:00 pm - Gea were 4 CLONE RAID DAY Featured Attack eae ws 4p » 6 Up to 5 additional Remote Raid limit Psystrike daily Raid Passes will be increased to 20 Shiny for Armored Mewtwo y nel ayers) co 4 OPTIONAL >, Cree ticket daily Raid Passes Up to 8 additional 50% more XP 2x Stardust chance to Increased ce USD from Gyms XP from Raids from Raids get Rare 12:00 am - 11:59 pm oe (daily total of 14) i < Candy XL d www.g47ix.pro Follow formore GA7|X £) (co) @ X i L > |",
       "eventMatch": null,
@@ -248,7 +280,12 @@
       "matchScore": 0,
       "stagedPath": "/infographics/g47ix/discord-1577027519234842656.png",
       "stagedHash": "4a93eefc804001e5d7a4a86590bd369ab4a87fcf23e62a113b27f16087545223",
-      "seasonGuess": null
+      "seasonGuess": null,
+      "publishedEvent": "leekduck:raid-day-december-2026",
+      "publishedEvents": [
+        "leekduck:raid-day-december-2026"
+      ],
+      "publishedTargets": []
     },
     {
       "id": "discord:1576862988156149810",
@@ -485,7 +522,7 @@
       "title": "CC DECEMBER",
       "publishedAt": "2026-11-29T07:30:18.894000+00:00",
       "imageUrl": "https://cdn.discordapp.com/attachments/886998693897719819/1574877132201394216/CC_DECEMBER_.png?ex=6b0d2ce0&is=6b0bdb60&hm=438846d6a2af3dd1ef17d5148c73716ffa2fd3f5ca50dbf95b6e59c48d2bbd09&",
-      "reviewStatus": "repost",
+      "reviewStatus": "weekly",
       "decision": "",
       "ocrChecked": true,
       "ocrText": "12.2026 A ff 9 d Research Breakthrough ©) DECEMBER ae with Season-themed Pokémon each week. Complete Field Research and unlock encounters in Pokémon GO! D i mar | Vf . 4 » 4 ©. Showcase Wednesday GO Battle #S Friendship Scenic 4% Monday Tuesday @ Raid Hour Thursday SW Friday ct, Sunday E> CD 44> GFA Gz Gri One Rare Candy XL Featuring up to 20 One Rare Candy XL Complete a total of up to 3 Special Trades More Pokémon in the wild and Boosted for completing in-person different Categories in-person Raid Battles. for completing 50 GBL Battles 2 Candy XL from trade incense on Routes Max Battles. Enter up to 5 Showcases 4x Win Stardust Incr. chance of Lucky Trade Encounter Mateo 3x ++ Mud) ++ ye We ye ae ne iV pA vert NDO REGIDRAGO HO-OH LUGI TORNADUS/THUNDURUS, al 69739 ©9359 (5255 525 ESozE9 , 4 er ++ . 9 A ++ OF. “Ve 24 aS te <> SLOWBRO | SKARMORY GLALIE FALINKS ee mp IBEE > 22 v:c) ems eoz ACY eS ++ ae * es ips ai oa @ es OGO = ~ ALOLAN ® Sy in ae SANDSH MAGIKARP | 30 NOV | 7DEC 14 DEC 21 DEC 28 DEC pas) a Ss These Dynamax Pokémon appear in Max Battles throughout the Daydream Destinations Season. 31 ‘8 ++ 24] ++ DEC ABA Paarl 18g S SPOTLIGHT WIMPOD STARLY BERGMI DELIBI MINU &P HOUR 2x Catch XP mroniorcnty B neon @ @ mewnconty “a “ ¢ 6 PS KE 406 x Tropical Max 2999 Meteo iower ww, ty Paradise Battle Day Geminids kin 2x3 b SibEC > 14 vec BRL bee ) 16 otc er WW Ves G COMM T DAY o” fa @) ] 2026 Recap Raid Day Holiday Hatch Day Gai «> ° Epes ED ee ‘“ HAD 6 Follow for more New Year’s D",
@@ -1709,7 +1746,7 @@
       "title": "GO Weekly T16",
       "publishedAt": "2026-11-16T07:30:34.076000+00:00",
       "imageUrl": "https://cdn.discordapp.com/attachments/886998693897719819/1571675362243649667/GO_Weekly_T16.png?ex=6afc40fe&is=6afaef7e&hm=995dcb62c93df345034b2d255c4fb335fa8bb4d8d61469a163791432e7efed98&",
-      "reviewStatus": "repost",
+      "reviewStatus": "weekly",
       "decision": "",
       "ocrChecked": true,
       "ocrText": "PaREctoy ws GOW-L/, | 16-22 NOVEMBER MONDAY TUESDAY WEDNESDAY THURSDAY FRIDAY SATURDAY SUNDAY 16 NOV 17 NOV 18 NOV 19 NOV 20 NOV 21 NOV 22 NOV is (= eye Scenic =—_ — Ww “un Tuesday Hour Thursday Friday Sunday qa Qu Up to 3 Special Trades More Pokémon in the Enter up to One Rare Candy XL for completing 50 battles/day wild and Boosted 5 Showcases in-person 4x Stardust Candy XL from trade 2 guaranteed incense on Routes Raid Battles. from win rewards Increased chance Encounter Mateo 3x of Lucky Trade RAIDS, 98 = SHAI RAID: aor VN — <a oe Eternatus Returns 11:00 am - 2:00 pm { @ 1:00pm pst | eS § (EY spotight Hour Spotlight Hour Nv DAY COMMUNITY ROTATION @ © 6:00 pm - 7:00 pm I MINIOR py SHOWERS LEONIDS 0 @ 10:00 am ey ll 225 Dynamax Trails a fi aa iF \\ (@) INES) HAN RENIIING / Local and exclusive events POKEMON we LAIC INTER e HOCLEr NA 9 @ 2027 a) NOV 20-22 Pokémon Six museums © .8 APAC Cross-Region Stamp Rally Observatory ADIDAS collab Mall Explo > im @esa across Europe = ° Until 2029 Eh until Dec 6 Mis Until January 202: i} Until Dec 2026 /Jan Until 30 APR 2027 Pokémon Center Pokémon Jet UK NATIONAL until Aug 2027 e until Aug 2027 a [e] TRUST SITES Until Dec 31 KANTO 1 Fad © | G47IX 90 @XxUoa TWILIGHT Follow for more g47ix.pro RAI",

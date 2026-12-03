@@ -1681,6 +1681,26 @@
           "alt": "Gigantamax Inteleon Max Battle Day infographic"
         }
       ]
+    },
+    "leekduck:raid-day-december-2026": {
+      "names": [
+        "Raid Day"
+      ],
+      "source": {
+        "label": "G47IX",
+        "trust": "community",
+        "observed": "2026-12-03"
+      },
+      "tickets": [],
+      "info": [],
+      "infographics": [
+        {
+          "label": "Infographic · G47IX",
+          "url": "/infographics/g47ix/discord-1577027519234842656.png",
+          "source": "G47IX",
+          "alt": "Raid Day infographic"
+        }
+      ]
     }
   },
   "passes": {
@@ -1881,6 +1901,45 @@
           "label": "Raid boss guide · G47IX",
           "source": "G47IX",
           "alt": "Cresselia"
+        }
+      ]
+    },
+    {
+      "pokemonId": "895",
+      "formId": null,
+      "battleMode": "normal",
+      "infographics": [
+        {
+          "url": "/infographics/g47ix/discord-1577264311364096163.jpg",
+          "label": "Raid boss guide · G47IX",
+          "source": "G47IX",
+          "alt": "Regidrago"
+        }
+      ]
+    },
+    {
+      "pokemonId": "483",
+      "formId": null,
+      "battleMode": "shadow",
+      "infographics": [
+        {
+          "url": "/infographics/g47ix/discord-1577264173065445396.jpg",
+          "label": "Raid boss guide · G47IX",
+          "source": "G47IX",
+          "alt": "Dialga"
+        }
+      ]
+    },
+    {
+      "pokemonId": "080",
+      "formId": "mega",
+      "battleMode": "mega",
+      "infographics": [
+        {
+          "url": "/infographics/g47ix/discord-1577264172096422034.jpg",
+          "label": "Raid boss guide · G47IX",
+          "source": "G47IX",
+          "alt": "Slowbro"
         }
       ]
     }
