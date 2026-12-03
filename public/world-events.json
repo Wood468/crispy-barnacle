@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T05:41:04.402Z",
+ "updated": "2026-12-03T07:02:10.307Z",
  "events": [
   {
    "id": "w-pokemon-fossil-museum-2026",
@@ -942,7 +942,7 @@
   },
   {
    "id": "w-unwrap-festive-encounters-during-pok-mon-go-s-wint",
-   "name": "Unwrap festive encounters during Pokémon GO’s Winter Holiday event!",
+   "name": "Unwrap festive encounters during Pokémon GO’s Winter Holiday event",
    "place": "",
    "area": "Worldwide",
    "scope": "global",
@@ -954,12 +954,6 @@
      "id": "official",
      "name": "Pokémon GO (official)",
      "url": "https://pokemongo.com/news/winter-holiday-2026/"
-    },
-    {
-     "id": "leekduck",
-     "name": "Leek Duck",
-     "url": "https://leekduck.com/events/winter-holiday-2026/",
-     "auto": true
     }
    ],
    "status": "official",

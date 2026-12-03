@@ -7439,7 +7439,7 @@
     "imageReviewed": true,
     "contentHash": "2018b0fc6311c5823f93865869c7565313a2901446122f5342bd7fd75bf7245c",
     "revision": 4,
-    "amended": true,
+    "amended": false,
     "native": false,
     "collection": "events"
    },
@@ -14583,7 +14583,7 @@
     },
     "imageReviewed": true,
     "contentHash": "9c1e84fa3e57a9dc254240da56abb3e0fe3ea75b86697d72cfd7a5408efad52a",
-    "revision": 266,
+    "revision": 268,
     "amended": true,
     "native": false,
     "collection": "events"
@@ -48892,7 +48892,7 @@
     },
     "imageReviewed": true,
     "contentHash": "5ef2469d0bea8fc2039b70990141252fa3192ca3c7909b2b4a02b856cb222a87",
-    "revision": 281,
+    "revision": 283,
     "amended": true,
     "native": false,
     "collection": "source-details"
@@ -52499,31 +52499,23 @@
    "aliases": [],
    "family": "raid-hour",
    "title": "Regidrago Raid Hour",
-   "dateText": "",
+   "dateText": "A Raid Hour featuring Regidrago is scheduled from 6:00 p.m. to 7:00 p.m. local time. During this hour there will be an increased number of five-star raids.",
    "completeness": "partial",
-   "lifecycle": "reference",
+   "lifecycle": "announced",
    "attendance": "",
    "location": null,
    "image": null,
    "notes": [],
    "internalValidation": {
     "warnings": [],
-    "lifecycleDeclared": true,
-    "highlights": [],
-    "conflicts": [],
+    "lifecycleDeclared": false,
+    "native": true,
     "fields": {
      "bonuses": [],
      "featured": [],
      "raids": [
       {
-       "text": "A Raid Hour featuring Regidrago is scheduled from 6:00 p.m. to 7:00 p.m. local time. During this hour there will be an increased number of five-star raids.",
-       "sources": [
-        "leekduck"
-       ],
-       "urls": [
-        "https://leekduck.com/events/raidhour20261202/"
-       ],
-       "status": "single"
+       "text": "A Raid Hour featuring Regidrago is scheduled from 6:00 p.m. to 7:00 p.m. local time. During this hour there will be an increased number of five-star raids."
       }
      ],
      "eggs": [],
@@ -52534,30 +52526,19 @@
      "tickets": [],
      "dates": [
       {
-       "text": "A Raid Hour featuring Regidrago is scheduled from 6:00 p.m. to 7:00 p.m. local time. During this hour there will be an increased number of five-star raids.",
-       "sources": [
-        "leekduck"
-       ],
-       "urls": [
-        "https://leekduck.com/events/raidhour20261202/"
-       ],
-       "status": "single"
+       "text": "A Raid Hour featuring Regidrago is scheduled from 6:00 p.m. to 7:00 p.m. local time. During this hour there will be an increased number of five-star raids."
       }
      ]
     },
-    "info": [],
-    "detailRefs": [
-     "leekduck:raidhour20261202"
-    ],
     "legacyDates": {
      "start": "",
      "end": ""
     },
+    "conflicts": [],
     "imageReviewed": true,
-    "contentHash": "e8debdb64a35e724e8ea260204c5b0cf26b12c2244b19ca4e251e9f10d1ff940",
-    "revision": 1,
+    "contentHash": "718dd91416e4fe3d1d3388f0ada26cbb28873262bce9afd8940afab087fa0506",
+    "revision": 2,
     "amended": false,
-    "native": false,
     "collection": "source-details"
    },
    "schedule": null,
@@ -108902,8 +108883,8 @@
      "end": "2027-04-11"
     },
     "contentHash": "84950064738e11a798ef98f9fd6ab913640b138fb1594e38612f64db09c4dd24",
-    "revision": 250,
-    "amended": false,
+    "revision": 252,
+    "amended": true,
     "native": false,
     "collection": "world-events"
    },
@@ -112479,7 +112460,7 @@
    "eventId": "w-unwrap-festive-encounters-during-pok-mon-go-s-wint",
    "aliases": [],
    "family": "other",
-   "title": "Unwrap festive encounters during Pokémon GO’s Winter Holiday event!",
+   "title": "Unwrap festive encounters during Pokémon GO’s Winter Holiday event",
    "dateText": "",
    "completeness": "partial",
    "lifecycle": "announced",
@@ -112807,8 +112788,8 @@
      "end": "2026-12-28"
     },
     "imageReviewed": true,
-    "contentHash": "5d46ce17dd2c929972bf78997e32176aa609535f05ec073e8ec2c322d799d53f",
-    "revision": 1,
+    "contentHash": "86794358c79d49ad047c94d5d51ad618db958d461a039c95a72f239d0416ae6a",
+    "revision": 2,
     "amended": false,
     "native": false,
     "collection": "world-events"
