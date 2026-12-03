@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-03T07:02:48.105Z",
+ "updated": "2026-12-03T08:34:11.813Z",
  "jobs": [
   {
    "id": "event-importer.yml",
    "name": "Event importer",
    "everyH": 1,
-   "lastSuccess": "2026-12-03T07:02:24.000Z",
+   "lastSuccess": "2026-12-03T08:33:40.000Z",
    "state": "fresh"
   },
   {
@@ -19,8 +19,8 @@
    "id": "location-discovery.yml",
    "name": "Community location discovery",
    "everyH": 6,
-   "lastSuccess": "2026-12-02T02:10:49.000Z",
-   "state": "stale"
+   "lastSuccess": "2026-12-03T07:04:22.000Z",
+   "state": "fresh"
   },
   {
    "id": "low-raids.yml",
@@ -75,7 +75,7 @@
    "id": "worker-cron",
    "name": "Worker hourly jobs",
    "everyH": 1,
-   "lastSuccess": "2026-12-03T06:30:49.568Z",
+   "lastSuccess": "2026-12-03T08:30:47.190Z",
    "state": "fresh",
    "detail": "Discord forwarding: nothing new"
   },
