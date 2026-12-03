@@ -1,15 +1,11 @@
 {
  "alerted": [
-  "event-importer.yml",
   "g47ix-infographics.yml",
-  "store-watch.yml",
   "ai-heartbeat-pipeline"
  ],
  "alertAt": {
   "g47ix-infographics.yml": "2026-12-03T17:18:54.085Z",
-  "ai-heartbeat-pipeline": "2026-12-03T17:18:54.451Z",
-  "event-importer.yml": "2026-12-03T17:18:52.991Z",
-  "store-watch.yml": "2026-12-03T17:18:53.638Z"
+  "ai-heartbeat-pipeline": "2026-12-03T17:18:54.451Z"
  },
  "unmatched": [
   "discord:1577847754850566256",
@@ -18,17 +14,7 @@
   "discord:1574795132379857090"
  ],
  "aiAlertAt": {},
- "criticalIncident": {
-  "key": "event-importer",
-  "firstSeen": "2026-12-03T08:34:11.789Z",
-  "lastBadAt": "2026-12-03T17:18:59.185Z",
-  "firstAckAt": null,
-  "lastAckAt": null,
-  "lastAttemptAt": null,
-  "escalated": false,
-  "recovering": false,
-  "reason": "importer-stale"
- },
+ "criticalIncident": null,
  "healthDigest": null,
  "parityProblemSince": null
 }
