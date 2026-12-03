@@ -57,6 +57,14 @@ test('retain() does not bring back superseded no-day encounters from the previou
   assert.deepEqual(wildOf(A.retain(previous,next)),['37:base:none@sat','393:base:none@sat','570:base:none@sun']);
 });
 
+test('retain() also drops them for a curated event with no contract schedule (only its own start and end)',()=>{
+  const plain=main(['37:base:none','570:base:none']);
+  const previous=A.adapt({...base},plain,{});
+  const next=A.adapt({...base,activities:both},plain,{});
+  assert.equal(next.schedule,null);
+  assert.deepEqual(wildOf(A.retain(previous,next)),['37:base:none@sat','570:base:none@sun']);
+});
+
 test('contract: the adapter uses the contract normaliser for methods and keys',()=>{
   assert.equal(C.activityMethod({kind:'community-day',encounterMethod:' wild '}),'wild');
   assert.equal(C.encounterKey(' 37:ALOLA:none ','wild'),'37:alola:none|wild');
