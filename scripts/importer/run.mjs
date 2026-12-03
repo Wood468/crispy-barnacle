@@ -713,7 +713,7 @@ async function main() {
   }
   for (const [id, { event, results }] of byEvent) {
     const activitySchedule = sourceBackedActivitiesFor(id, event, curatedById);
-    const merged = { ...mergeSources(results), ...reconcileActivityEncounters(mergeEncounters(results), activitySchedule, {dex,names:rewardOptions.pokemonNames,costumes:costumeNames,costumeCodes}) };
+    const merged = { ...mergeSources(results), ...reconcileActivityEncounters(mergeEncounters(results, { span: { start: event.start, end: event.end } }), activitySchedule, {dex,names:rewardOptions.pokemonNames,costumes:costumeNames,costumeCodes,span:{ start: event.start, end: event.end }}) };
     const selected = selectArtwork(event, results, { retrievedAt: now });
     // A temporary source outage must not erase previously verified art for the same event.
     const previous = old[id];

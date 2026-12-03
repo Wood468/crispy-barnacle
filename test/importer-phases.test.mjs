@@ -145,7 +145,7 @@ test("merge: one activity per id, the official one wins, and the undated edge fo
   const officialDay = { ...ld.activities[0], title: "Official Saturday", sourceUrl: "https://pokemongo.com/news/community-day-december-2026/" };
   official.fields.eventEncounters.activities = [officialDay];
   official.fields.eventEncounters.encounters.push({ identityKey: "37:base:none", method: "wild", activityId: "src-wild-20261212", access: "unknown" });
-  const merged = mergeEncounters([{ source: { id: "leekduck", trust: "community" }, fields: { eventEncounters: ld } }, official]);
+  const merged = mergeEncounters([{ source: { id: "leekduck", trust: "community" }, fields: { eventEncounters: ld } }, official], { span: ccdSpan });
   assert.deepEqual(merged.activities.map(a => a.id), ["src-wild-20261212", "src-wild-20261213"]);
   assert.equal(merged.activities[0].title, "Official Saturday");
   assert.equal(merged.encounters.filter(e => e.activityId === "main").length, 0);
@@ -192,4 +192,14 @@ test("merge falls back to one undated list when a source day is refused", () => 
   const merged = mergeEncounters([{ source: { id: "leekduck", trust: "community" }, fields: { eventEncounters: bad } }]);
   assert.deepEqual(merged.activities, []);
   assert.ok(merged.encounters.length > 5 && merged.encounters.every(e => e.activityId === "main"));
+});
+
+test("merge keeps an all-week raid boss undated when one Raid Hour also dates it", () => {
+  const span = { start: "2026-11-06T10:00", end: "2026-11-15T20:00" };
+  const page = extractEncounters([L("h", "Raids", 2), L("li", "Five-Star Raids Crowned Sword Zacian"), L("li", "Raid Hour: Monday, November 9 Crowned Sword Zacian*")], { dex, span });
+  const merged = mergeEncounters([{ source: { id: "official", trust: "official" }, fields: { eventEncounters: page } }], { span });
+  assert.deepEqual(merged.encounters.filter(e => e.identityKey.startsWith("888:")).map(e => e.activityId).sort(), ["main", "src-raid-20261109"]);
+  assert.deepEqual(merged.activities.map(a => a.id), ["src-raid-20261109"]);
+  const noSpan = mergeEncounters([{ source: { id: "official", trust: "official" }, fields: { eventEncounters: extractEncounters(deccd, { dex, span: ccdSpan }) } }]);
+  assert.ok(noSpan.encounters.every(e => e.activityId !== "main"), "nothing undated to drop in a fully dated page");
 });

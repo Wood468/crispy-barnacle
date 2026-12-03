@@ -161,7 +161,7 @@ function readEncounters(lines,{dex=[],names=[],costumes=[],costumeCodes=new Map(
  }
  return {pokemon:[...pokemon.values()],encounters,activities:[...activities.values()].filter(a=>encounters.some(e=>e.activityId===a.id)),phaseHints:hints};
 }
-export function mergeEncounters(results){
+export function mergeEncounters(results,{span=null}={}){
  const pokemon=new Map(),encounters=[],conflicts=[],disputed=new Set(),activities=new Map();
  // Dated activities by id, the most trusted source first (its title and times win).
  const rank=r=>r?.source?.trust==='official'?0:r?.source?.trust==='community'?1:2;
@@ -174,20 +174,27 @@ export function mergeEncounters(results){
  // Independent free and ticket encounters are NOT collapsed together.
  // An edge whose activity no source carried is undated.
  for(let i=0;i<encounters.length;i++){const e=encounters[i];if(e&&e.activityId&&e.activityId!=='main'&&!activities.has(e.activityId))encounters[i]={...e,activityId:'main'};}
- // A Pokémon and method that a source dates to a day: its undated edge from another source is that same encounter.
- // A specific access on the undated edge ("If you're lucky") moves onto the dated edges.
+ // The adapter's dropSupersededMain rule: a Pokémon's undated edge is the same encounter as its dated ones only when
+ // the dated activities for that method together cover every date of the event span (Zacian in all-week raids and
+ // in one Raid Hour keeps both). Only then does it go, and a specific access on it ("If you're lucky") moves onto
+ // the dated edges. Without a span nothing is dropped.
  const pair=e=>e.identityKey+'|'+e.method,isMain=e=>!e.activityId||e.activityId==='main';
+ const dayList=(a,b)=>{const out=[],s=String(a||'').slice(0,10),e=String(b||'').slice(0,10);if(!/^\d{4}-\d{2}-\d{2}$/.test(s)||!/^\d{4}-\d{2}-\d{2}$/.test(e))return out;for(let t=Date.parse(s+'T00:00:00Z'),last=Date.parse(e+'T00:00:00Z');t<=last&&out.length<400;t+=864e5)out.push(new Date(t).toISOString().slice(0,10));return out;};
+ const spanDays=span?dayList(span.start,span.end):[];
+ const methodDays=new Map();for(const a of activities.values())if(a.schedule){const m=contract.activityMethod(a),set=methodDays.get(m)||new Set();dayList(a.schedule.start,a.schedule.end).forEach(d=>set.add(d));methodDays.set(m,set);}
+ const covered=m=>spanDays.length>0&&spanDays.every(d=>methodDays.get(m)?.has(d));
  const datedBy=new Map();for(const e of encounters)if(!isMain(e)){const list=datedBy.get(pair(e))||[];if(!list.includes(e.activityId))list.push(e.activityId);datedBy.set(pair(e),list);}
+ const superseded=e=>isMain(e)&&datedBy.has(pair(e))&&covered(e.method);
  const moved=[];
- for(const e of encounters)if(isMain(e)&&datedBy.has(pair(e))&&contract.specificAccess(e.access))for(const activityId of datedBy.get(pair(e)))moved.push({...e,activityId});
- encounters.splice(0,encounters.length,...encounters.filter(e=>!(isMain(e)&&datedBy.has(pair(e)))),...moved);
+ for(const e of encounters)if(superseded(e)&&contract.specificAccess(e.access))for(const activityId of datedBy.get(pair(e)))moved.push({...e,activityId});
+ encounters.splice(0,encounters.length,...encounters.filter(e=>!superseded(e)),...moved);
  const keyed=e=>[e.identityKey,e.method,e.activityId||'main'].join('|');
  const explicit=new Set(encounters.filter(e=>e.access&&e.access!=='unknown').map(keyed));
  const knownAccess=encounters.filter(e=>(e.access&&e.access!=='unknown')||!explicit.has(keyed(e)));
  let normalized;
  try{normalized=contract.normalize({schemaVersion:1,eventId:'source-merge',title:'Source merge',pokemon:[...pokemon.values()],encounters:knownAccess,activities:[...activities.values()]});}
  // A dated activity the contract refuses never costs the import: the Pokémon go back to one undated list.
- catch(error){if(!activities.size)throw error;return mergeEncounters(results.map(r=>{const ee=r?.fields?.eventEncounters;return ee?{...r,fields:{...r.fields,eventEncounters:{...ee,activities:[],encounters:(ee.encounters||[]).map(e=>({...e,activityId:'main'}))}}}:r;}));}
+ catch(error){if(!activities.size)throw error;return mergeEncounters(results.map(r=>{const ee=r?.fields?.eventEncounters;return ee?{...r,fields:{...r.fields,eventEncounters:{...ee,activities:[],encounters:(ee.encounters||[]).map(e=>({...e,activityId:'main'}))}}}:r;}),{span});}
  return {pokemon:normalized.pokemon,encounters:normalized.encounters,activities:normalized.activities,encounterConflicts:conflicts};
 }
 
@@ -214,7 +221,7 @@ export function reconcileActivityEncounters(existing, activities, options={}) {
   for(const name of names) rows.push({text:name,t:'li'});
  }
  if (!rows.length) return existing;
- const verified=extractEncounters(rows,options);
+ const verified=extractEncounters(rows,{...options,span:null});
  if (!verified.encounters.length) return existing;
  const accepted=new Map(verified.pokemon.map(p=>[p.key,p]));
  const typed=new Set(verified.encounters.map(e=>{
@@ -233,7 +240,7 @@ export function reconcileActivityEncounters(existing, activities, options={}) {
  const rebuilt=mergeEncounters([
   {fields:{eventEncounters:{pokemon,encounters:retained,activities:existing.activities||[]}}},
   {fields:{eventEncounters:verified}}
- ]);
+ ],{span:options.span||null});
  return {...rebuilt,encounterConflicts:[...(existing.encounterConflicts||[]),...(rebuilt.encounterConflicts||[])]};
 }
 
