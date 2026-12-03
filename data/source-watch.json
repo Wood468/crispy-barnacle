@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T05:41:55.808Z",
+ "updated": "2026-12-03T17:18:16.533Z",
  "status": [
   {
    "id": "hub",
@@ -52,6 +52,18 @@
   {
    "source": "hub",
    "trust": "community",
+   "title": "Is Chilling Water+ Mega Slowbro Worth it for Pokémon GO PvE?",
+   "link": "https://pokemongohub.net/post/meta/is-chilling-water-mega-slowbro-worth-it-for-pokemon-go-pve/",
+   "date": "2026-12-03T11:34:21.000Z",
+   "summary": "Greetings Trainers! It has been a busy time for the game. The Tropical Paradise event has brought Pyukumuku into Pokémon GO for the first time with its shiny variant available from launch. Alongside t",
+   "pokemon": [
+    "Slowbro"
+   ],
+   "notInOurData": []
+  },
+  {
+   "source": "hub",
+   "trust": "community",
    "title": "Tropical Paradise Brings Pyukumuku and Super Max Mega Slowbro to Pokémon GO",
    "link": "https://pokemongohub.net/post/event/pokemon-go-tropical-paradise-2026/",
    "date": "2026-11-30T20:45:53.000Z",
@@ -84,18 +96,6 @@
    "summary": "Mega Clefable debuts during Clefable Super Mega Raid Day on Saturday, November 28, 2026, from 2:00 p.m. to 5:00 p.m. local time. Mega Clefable appears in Super Mega Raids with an increased chance to b",
    "pokemon": [
     "Clefable"
-   ],
-   "notInOurData": []
-  },
-  {
-   "source": "hub",
-   "trust": "community",
-   "title": "Gigantamax Inteleon Max Battle Day: Shiny Debut &#038; Bonuses",
-   "link": "https://pokemongohub.net/post/event/gigantamax-inteleon-max-battle-day-december-2026/",
-   "date": "2026-11-25T23:54:42.000Z",
-   "summary": "Gigantamax Inteleon returns to Pokémon GO for a Max Battle Day on Saturday, December 5, 2026, from 2:00 p.m. to 5:00 p.m. local time. For the first time, you could encounter a Shiny Gigantamax Inteleo",
-   "pokemon": [
-    "Inteleon"
    ],
    "notInOurData": []
   }
