@@ -297,4 +297,27 @@ with sync_playwright() as p:
     assert page.evaluate("({dex:localStorage.getItem('gofn-dex-v1'),us:localStorage.getItem('gofn-us-v1')})")==before
     for route in stalled:route.abort()
     print('PASS stalled supplementary source retains canonical details, optional sections and collection state')
+    context.close()
+    # Real published data: a two-day Community Day shows each featured Pokémon once, under its own day.
+    context=browser.new_context(viewport={'width':390,'height':900},timezone_id='Australia/Melbourne',service_workers='block')
+    context.route('**/api/**',api)
+    context.route(re.compile(r'^https://fonts\.'),lambda r:r.fulfill(body='',content_type='text/css'))
+    context.route(re.compile(r'googleusercontent|/img/ext/|/infographics/'),lambda r:r.fulfill(status=404,body=''))
+    page=context.new_page();page.clock.install(time='2026-12-10T12:00:00+11:00')
+    page.goto(BASE+'/',wait_until='domcontentloaded')
+    page.wait_for_function('!!window.GODETAIL&&GOEventRegistry.settled()')
+    page.evaluate("GODETAIL.open('cur:deccd')")
+    page.wait_for_function("document.getElementById('evd-t')?.textContent==='December Community Day'")
+    page.evaluate("document.querySelectorAll('#evd [role=tabpanel]').forEach(p=>p.hidden=false)")
+    page.wait_for_function("document.querySelectorAll('#evd [data-method=\"wild\"] .ue-mon').length>0")
+    tiles=page.evaluate("""()=>[...document.querySelectorAll('#evd [data-method="wild"] .ue-mon')].map(m=>{const i=JSON.parse(m.getAttribute('data-info'));return {name:i.name,meta:i.meta.join(' / '),signals:i.signals};})""")
+    sat=[t['name'] for t in tiles if 'Saturday featured Pokémon' in t['meta']]
+    sun=[t['name'] for t in tiles if 'Sunday featured Pokémon' in t['meta']]
+    assert len(tiles)==14,(len(tiles),tiles)
+    assert sorted(sat)==sorted(['Vulpix','Alolan Vulpix','Grookey','Scorbunny','Lechonk','Tinkatink','Piplup']),sat
+    assert sorted(sun)==sorted(['Zorua','Pawniard','Sobble','Nickit','Frigibax','Gible','Deino']),sun
+    lucky=sorted(t['name'] for t in tiles if any("lucky" in s for s in t['signals']))
+    assert lucky==['Deino','Gible','Piplup'],lucky
+    assert page.locator('#evd .ue-activity-window').count()==2
+    print('PASS December Community Day shows 14 featured Pokémon grouped by day, rare ones labelled')
     context.close();browser.close()

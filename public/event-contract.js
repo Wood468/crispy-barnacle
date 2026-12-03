@@ -7,6 +7,10 @@
   'use strict';
   var METHODS = ['wild', 'raid', 'max', 'egg', 'incense', 'research', 'lure', 'photobomb', 'other'];
   function str(x) { return typeof x === 'string' ? x.trim() : ''; }
+  /* One normaliser for encounter edges, shared with the adapter: an activity's method and an edge's identity+method key. */
+  function activityMethod(a) { return str(a && (a.encounterMethod || a.kind)); }
+  function encounterKey(identityKey, method) { return str(identityKey).toLowerCase() + '|' + str(method); }
+  function specificAccess(access) { var v = str(access); return v && v !== 'unknown' && v !== 'all' ? v : ''; }
   function identity(p) {
     if (!p || !str(p.speciesId)) throw new Error('speciesId is required');
     return [str(p.speciesId).toLowerCase(), str(p.formId).toLowerCase() || 'base', str(p.costumeId).toLowerCase() || 'none'].map(encodeURIComponent).join(':');
@@ -49,8 +53,12 @@
       var walk=a,parents=new Set();while(walk&&walk.parentId&&walk.parentId!=='main'){if(parents.has(walk.id))throw Error('Activity cycle');parents.add(walk.id);walk=activityById[walk.parentId];}
     });
     var declared=(raw.encounters||[]).slice();
-    activities.forEach(function(a){(a.pokemonRefs||[]).forEach(function(key){declared.push({identityKey:key,method:a.encounterMethod||a.kind,activityId:a.id,access:a.access});});});
+    activities.forEach(function(a){(a.pokemonRefs||[]).forEach(function(key){declared.push({identityKey:key,method:activityMethod(a),activityId:a.id,access:a.access,fromRefs:true});});});
     (raw.pokemon||[]).forEach(function(p){(p.methods||[]).forEach(function(method){declared.push({identityKey:identity(p),method:method});});});
+    /* An explicit edge with a specific access ("If you're lucky") replaces the edge an activity's pokemonRefs would
+       give the same Pokémon and method with no access. Other edges are left as declared. */
+    var withAccess = new Set(declared.filter(function (e) { return !e.fromRefs && specificAccess(e.access); }).map(function (e) { return encounterKey(e.identityKey, e.method) + '|' + (str(e.activityId) || 'main'); }));
+    declared = declared.filter(function (e) { return !(e.fromRefs && !specificAccess(e.access) && withAccess.has(encounterKey(e.identityKey, e.method) + '|' + (str(e.activityId) || 'main'))); });
     declared.forEach(function (e) {
       var key = str(e.identityKey).toLowerCase(), method = str(e.method), activity = str(e.activityId) || 'main';
       if(!activityIds.has(activity))throw Error('Unknown encounter activity: '+activity);
@@ -84,5 +92,5 @@
     var families=[['community-day',/community day/i],['raid-hour',/raid hour/i],['raid-day',/raid day/i],['spotlight-hour',/spotlight hour/i],['max-battles',/max (monday|battle)|gigantamax|dynamax/i],['go-fest',/go fest/i],['wild-area',/wild area/i],['go-tour',/go tour/i],['city-safari',/city safari/i],['safari-zone',/safari zone/i],['go-pass',/go pass/i],['season',/season/i],['go-battle-league',/battle league/i]];
     var hit=families.find(function(f){return f[1].test(text);});return hit?hit[0]:'other';
   }
-  return { identity: identity, normalize: normalize, classify: classify, methods: METHODS.slice(), conflictImpact:conflictImpact,activityPresentation:activityPresentation };
+  return { identity: identity, normalize: normalize, classify: classify, methods: METHODS.slice(), conflictImpact:conflictImpact,activityPresentation:activityPresentation,activityMethod:activityMethod,encounterKey:encounterKey,specificAccess:specificAccess };
 }));

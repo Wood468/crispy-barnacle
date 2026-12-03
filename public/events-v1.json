@@ -7006,9 +7006,12 @@
    "location": null,
    "image": "https://lh3.googleusercontent.com/U20hOVDIiWk8lDJuVvR9R_xUJyzaeFnc7cgploqPDPd_mmekMRr-Dg0S3wcKbrTg9rUr3ncm7jOBjiTBr-usJM6vXVY9CTIk8JFZC9vjDQ",
    "notes": [
-    "Two days, 2 pm to 5 pm local time each day (featured Pokémon can also appear 9 am to 9 pm). Sat Dec 12: Vulpix, Alolan Vulpix, Grookey, Scorbunny, Lechonk and Tinkatink, maybe Piplup. Sun Dec 13: Zorua, Pawniard, Sobble, Nickit and Frigibax, maybe Gible and Deino.",
-    "Evolve from Sat 9 am to Sun 9 pm for the 2026 Community Day moves (e.g. Kingambit Kowtow Cleave, Baxcalibur Glaive Rush, Zoroark Sucker Punch). Bisharp evolves into Kingambit after beating one Dark- or Steel-type Raid Boss as your buddy.",
-    "2 pm to 5 pm: 2x catch XP, Stardust and Candy, 2x Candy XL chance (level 31+), half Egg hatch distance, 3-hour Incense. Sat 9 am to Sun 9 pm: 1-hour Lures, up to two Special Trades a day, trades cost 50% less Stardust. Special Research US$4.99 (tickets not on sale yet)."
+    "Two days, 2 pm to 5 pm local time each day. Outside those hours, any of the featured Pokémon from either day may appear from 9 am to 9 pm local time on Saturday or Sunday. All featured Pokémon can be Shiny.",
+    "Sat Dec 12: Vulpix, Alolan Vulpix, Grookey, Scorbunny, Lechonk and Tinkatink. You might even encounter Piplup.",
+    "Sun Dec 13: Zorua, Pawniard, Sobble, Nickit and Frigibax. You might even encounter Gible and Deino.",
+    "Featured attacks when evolving from Sat Dec 12, 9 am to Sun Dec 13, 9 pm local time, including: Evolve Alolan Vulpix to get an Alolan Ninetales that knows the Charged Attack Chilling Water. Evolve Drizzile to get an Inteleon that knows the Charged Attack Hydro Cannon. Evolve Bisharp to get a Kingambit that knows the Charged Attack Kowtow Cleave. Evolve Arctibax to get a Baxcalibur that knows the Charged Attack Glaive Rush. Bisharp evolves into Kingambit after defeating one Dark- or Steel-type Raid Boss with Bisharp as your buddy.",
+    "2 pm to 5 pm: 2x catch XP, Stardust and Candy, 2x chance of Candy XL (level 31+), half Egg hatch distance, 3-hour Incense. Sat 9 am to Sun 9 pm: 1-hour Lures, up to two Special Trades a day, trades cost 50% less Stardust.",
+    "Special Research (US$4.99; tickets not on sale yet): encounters with 2026 Community Day Pokémon with Special Backgrounds, one Elite Charged TM, one Elite Fast TM and one Rocket Radar. Free Field Research leads to 2026 Community Day Pokémon. Check in to a Community Ambassador event for Timed Research with more 2026 Community Day encounters (Special Backgrounds) and premium items."
    ],
    "internalValidation": {
     "warnings": [],
@@ -7426,6 +7429,7 @@
     },
     "info": [],
     "detailRefs": [
+     "deccd",
      "leekduck:december-communityday2026"
     ],
     "legacyDates": {
@@ -7433,21 +7437,65 @@
      "end": "2026-12-13T17:00"
     },
     "imageReviewed": true,
-    "contentHash": "76d0ef551aeeee605644073abffd38897d3b10f84ddf327bd965b8e9c80a62da",
-    "revision": 2,
-    "amended": false,
+    "contentHash": "2018b0fc6311c5823f93865869c7565313a2901446122f5342bd7fd75bf7245c",
+    "revision": 4,
+    "amended": true,
     "native": false,
     "collection": "events"
    },
    "schedule": null,
-   "activities": [],
+   "activities": [
+    {
+     "id": "deccd-sat-20261212",
+     "kind": "community-day",
+     "presentation": "schedule",
+     "title": "Saturday featured Pokémon",
+     "schedule": {
+      "start": "2026-12-12T14:00",
+      "end": "2026-12-12T17:00",
+      "timeBasis": "player-local"
+     },
+     "encounterMethod": "wild",
+     "pokemonRefs": [
+      "37:base:none",
+      "37:alola:none",
+      "810:base:none",
+      "813:base:none",
+      "915:base:none",
+      "957:base:none"
+     ],
+     "sourceUrl": "https://pokemongo.com/news/community-day-december-2026"
+    },
+    {
+     "id": "deccd-sun-20261213",
+     "kind": "community-day",
+     "presentation": "schedule",
+     "title": "Sunday featured Pokémon",
+     "schedule": {
+      "start": "2026-12-13T14:00",
+      "end": "2026-12-13T17:00",
+      "timeBasis": "player-local"
+     },
+     "encounterMethod": "wild",
+     "pokemonRefs": [
+      "570:base:none",
+      "624:base:none",
+      "816:base:none",
+      "827:base:none",
+      "996:base:none"
+     ],
+     "sourceUrl": "https://pokemongo.com/news/community-day-december-2026"
+    }
+   ],
    "bonuses": [
     "2x Catch XP",
     "2x Catch Stardust",
     "2x Catch Candy",
+    "2x Candy XL chance (level 31+)",
     "Half egg hatch distance",
     "3-hour Incense",
     "1-hour Lures (Sat 9 am to Sun 9 pm)",
+    "Up to 2 Special Trades a day (Sat 9 am to Sun 9 pm)",
     "Trades cost 50% less Stardust",
     {
      "text": "Limited-time Evolution requirement: Evolve Bisharp into Kingambit after defeating one Dark- or Steel-type Raid Boss with Bisharp as your buddy.* **",
@@ -7848,85 +7896,85 @@
     {
      "identityKey": "37:alola:none",
      "method": "wild",
-     "activityId": "main",
+     "activityId": "deccd-sat-20261212",
      "access": "unknown"
     },
     {
      "identityKey": "37:base:none",
      "method": "wild",
-     "activityId": "main",
+     "activityId": "deccd-sat-20261212",
      "access": "unknown"
     },
     {
      "identityKey": "393:base:none",
      "method": "wild",
-     "activityId": "main",
-     "access": "unknown"
-    },
-    {
-     "identityKey": "443:base:none",
-     "method": "wild",
-     "activityId": "main",
-     "access": "unknown"
-    },
-    {
-     "identityKey": "570:base:none",
-     "method": "wild",
-     "activityId": "main",
-     "access": "unknown"
-    },
-    {
-     "identityKey": "624:base:none",
-     "method": "wild",
-     "activityId": "main",
-     "access": "unknown"
-    },
-    {
-     "identityKey": "633:base:none",
-     "method": "wild",
-     "activityId": "main",
-     "access": "unknown"
+     "activityId": "deccd-sat-20261212",
+     "access": "If you're lucky"
     },
     {
      "identityKey": "810:base:none",
      "method": "wild",
-     "activityId": "main",
+     "activityId": "deccd-sat-20261212",
      "access": "unknown"
     },
     {
      "identityKey": "813:base:none",
      "method": "wild",
-     "activityId": "main",
-     "access": "unknown"
-    },
-    {
-     "identityKey": "816:base:none",
-     "method": "wild",
-     "activityId": "main",
-     "access": "unknown"
-    },
-    {
-     "identityKey": "827:base:none",
-     "method": "wild",
-     "activityId": "main",
+     "activityId": "deccd-sat-20261212",
      "access": "unknown"
     },
     {
      "identityKey": "915:base:none",
      "method": "wild",
-     "activityId": "main",
+     "activityId": "deccd-sat-20261212",
      "access": "unknown"
     },
     {
      "identityKey": "957:base:none",
      "method": "wild",
-     "activityId": "main",
+     "activityId": "deccd-sat-20261212",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "443:base:none",
+     "method": "wild",
+     "activityId": "deccd-sun-20261213",
+     "access": "If you're lucky"
+    },
+    {
+     "identityKey": "570:base:none",
+     "method": "wild",
+     "activityId": "deccd-sun-20261213",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "624:base:none",
+     "method": "wild",
+     "activityId": "deccd-sun-20261213",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "633:base:none",
+     "method": "wild",
+     "activityId": "deccd-sun-20261213",
+     "access": "If you're lucky"
+    },
+    {
+     "identityKey": "816:base:none",
+     "method": "wild",
+     "activityId": "deccd-sun-20261213",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "827:base:none",
+     "method": "wild",
+     "activityId": "deccd-sun-20261213",
      "access": "unknown"
     },
     {
      "identityKey": "996:base:none",
      "method": "wild",
-     "activityId": "main",
+     "activityId": "deccd-sun-20261213",
      "access": "unknown"
     }
    ],
@@ -7935,85 +7983,85 @@
      {
       "identityKey": "37:alola:none",
       "method": "wild",
-      "activityId": "main",
+      "activityId": "deccd-sat-20261212",
       "access": "unknown"
      },
      {
       "identityKey": "37:base:none",
       "method": "wild",
-      "activityId": "main",
+      "activityId": "deccd-sat-20261212",
       "access": "unknown"
      },
      {
       "identityKey": "393:base:none",
       "method": "wild",
-      "activityId": "main",
-      "access": "unknown"
-     },
-     {
-      "identityKey": "443:base:none",
-      "method": "wild",
-      "activityId": "main",
-      "access": "unknown"
-     },
-     {
-      "identityKey": "570:base:none",
-      "method": "wild",
-      "activityId": "main",
-      "access": "unknown"
-     },
-     {
-      "identityKey": "624:base:none",
-      "method": "wild",
-      "activityId": "main",
-      "access": "unknown"
-     },
-     {
-      "identityKey": "633:base:none",
-      "method": "wild",
-      "activityId": "main",
-      "access": "unknown"
+      "activityId": "deccd-sat-20261212",
+      "access": "If you're lucky"
      },
      {
       "identityKey": "810:base:none",
       "method": "wild",
-      "activityId": "main",
+      "activityId": "deccd-sat-20261212",
       "access": "unknown"
      },
      {
       "identityKey": "813:base:none",
       "method": "wild",
-      "activityId": "main",
-      "access": "unknown"
-     },
-     {
-      "identityKey": "816:base:none",
-      "method": "wild",
-      "activityId": "main",
-      "access": "unknown"
-     },
-     {
-      "identityKey": "827:base:none",
-      "method": "wild",
-      "activityId": "main",
+      "activityId": "deccd-sat-20261212",
       "access": "unknown"
      },
      {
       "identityKey": "915:base:none",
       "method": "wild",
-      "activityId": "main",
+      "activityId": "deccd-sat-20261212",
       "access": "unknown"
      },
      {
       "identityKey": "957:base:none",
       "method": "wild",
-      "activityId": "main",
+      "activityId": "deccd-sat-20261212",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "443:base:none",
+      "method": "wild",
+      "activityId": "deccd-sun-20261213",
+      "access": "If you're lucky"
+     },
+     {
+      "identityKey": "570:base:none",
+      "method": "wild",
+      "activityId": "deccd-sun-20261213",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "624:base:none",
+      "method": "wild",
+      "activityId": "deccd-sun-20261213",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "633:base:none",
+      "method": "wild",
+      "activityId": "deccd-sun-20261213",
+      "access": "If you're lucky"
+     },
+     {
+      "identityKey": "816:base:none",
+      "method": "wild",
+      "activityId": "deccd-sun-20261213",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "827:base:none",
+      "method": "wild",
+      "activityId": "deccd-sun-20261213",
       "access": "unknown"
      },
      {
       "identityKey": "996:base:none",
       "method": "wild",
-      "activityId": "main",
+      "activityId": "deccd-sun-20261213",
       "access": "unknown"
      }
     ]
@@ -14535,7 +14583,7 @@
     },
     "imageReviewed": true,
     "contentHash": "9c1e84fa3e57a9dc254240da56abb3e0fe3ea75b86697d72cfd7a5408efad52a",
-    "revision": 264,
+    "revision": 266,
     "amended": true,
     "native": false,
     "collection": "events"
@@ -48844,7 +48892,7 @@
     },
     "imageReviewed": true,
     "contentHash": "5ef2469d0bea8fc2039b70990141252fa3192ca3c7909b2b4a02b856cb222a87",
-    "revision": 279,
+    "revision": 281,
     "amended": true,
     "native": false,
     "collection": "source-details"
@@ -108855,7 +108903,7 @@
     },
     "contentHash": "84950064738e11a798ef98f9fd6ab913640b138fb1594e38612f64db09c4dd24",
     "revision": 250,
-    "amended": true,
+    "amended": false,
     "native": false,
     "collection": "world-events"
    },
