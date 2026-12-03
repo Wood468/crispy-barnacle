@@ -7437,9 +7437,9 @@
      "end": "2026-12-13T17:00"
     },
     "imageReviewed": true,
-    "contentHash": "2018b0fc6311c5823f93865869c7565313a2901446122f5342bd7fd75bf7245c",
-    "revision": 4,
-    "amended": false,
+    "contentHash": "9f37e97a5024deec299ebeae89b71e4f58918ebf561383ef2895d15cc804ff6b",
+    "revision": 3,
+    "amended": true,
     "native": false,
     "collection": "events"
    },
@@ -7976,6 +7976,90 @@
      "method": "wild",
      "activityId": "deccd-sun-20261213",
      "access": "unknown"
+    },
+    {
+     "identityKey": "37:alola:none",
+     "method": "wild",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "37:base:none",
+     "method": "wild",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "393:base:none",
+     "method": "wild",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "443:base:none",
+     "method": "wild",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "570:base:none",
+     "method": "wild",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "624:base:none",
+     "method": "wild",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "633:base:none",
+     "method": "wild",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "810:base:none",
+     "method": "wild",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "813:base:none",
+     "method": "wild",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "816:base:none",
+     "method": "wild",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "827:base:none",
+     "method": "wild",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "915:base:none",
+     "method": "wild",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "957:base:none",
+     "method": "wild",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "996:base:none",
+     "method": "wild",
+     "activityId": "main",
+     "access": "unknown"
     }
    ],
    "groups": {
@@ -8062,6 +8146,90 @@
       "identityKey": "996:base:none",
       "method": "wild",
       "activityId": "deccd-sun-20261213",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "37:alola:none",
+      "method": "wild",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "37:base:none",
+      "method": "wild",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "393:base:none",
+      "method": "wild",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "443:base:none",
+      "method": "wild",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "570:base:none",
+      "method": "wild",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "624:base:none",
+      "method": "wild",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "633:base:none",
+      "method": "wild",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "810:base:none",
+      "method": "wild",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "813:base:none",
+      "method": "wild",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "816:base:none",
+      "method": "wild",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "827:base:none",
+      "method": "wild",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "915:base:none",
+      "method": "wild",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "957:base:none",
+      "method": "wild",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "996:base:none",
+      "method": "wild",
+      "activityId": "main",
       "access": "unknown"
      }
     ]
@@ -14583,7 +14751,7 @@
     },
     "imageReviewed": true,
     "contentHash": "9c1e84fa3e57a9dc254240da56abb3e0fe3ea75b86697d72cfd7a5408efad52a",
-    "revision": 267,
+    "revision": 265,
     "amended": true,
     "native": false,
     "collection": "events"
@@ -29913,6 +30081,9 @@
        "sources": [
         "leekduck"
        ],
+       "urls": [
+        "https://leekduck.com/events/february-communityday2027/"
+       ],
        "status": "single"
       }
      ]
@@ -42489,7 +42660,7 @@
    "lifecycle": "reference",
    "attendance": "",
    "location": null,
-   "image": null,
+   "image": "https://cdn.leekduck.com/assets/img/events/article-images/2027/2027-02-19-pokemon-go-tour-alola-kaohsiung-2027/pokemon-go-tour-alola-kaohsiung-2027.jpg",
    "notes": [],
    "internalValidation": {
     "warnings": [],
@@ -42498,19 +42669,431 @@
     "conflicts": [],
     "fields": {
      "bonuses": [],
-     "featured": [],
-     "raids": [],
-     "eggs": [],
-     "research": [],
-     "shiny": [],
-     "moves": [],
-     "costumes": [],
-     "tickets": [],
-     "dates": [
+     "featured": [
       {
-       "text": "Dates: February 19–21, 2027 Location: Kaohsiung, Taiwan Event hours: To be announced",
+       "text": "Choose your starting habitat when purchasing your ticket, then explore all four habitats around the venue.",
        "sources": [
         "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-go-tour-alola-kaohsiung-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Drampa and Dhelmise will be rarer encounters in all four habitats.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-go-tour-alola-kaohsiung-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Incense, including Daily Adventure Incense, will attract the four costumed Pikachu and these Unown:",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-go-tour-alola-kaohsiung-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Pikachu wearing Elio's cap",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-go-tour-alola-kaohsiung-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Pikachu wearing Selene's beanie",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-go-tour-alola-kaohsiung-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Alolan Rattata",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/ultra-night-pokemon-go-tour-alola-kaohsiung-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Some Trainers might even encounter the following Pokémon.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/ultra-night-pokemon-go-tour-alola-kaohsiung-2027/"
+       ],
+       "status": "single"
+      }
+     ],
+     "raids": [
+      {
+       "text": "Type: Null, Solgaleo, and Lunala will appear in five-star raids.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-go-tour-alola-kaohsiung-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Up to 18 free Raid Passes from spinning Photo Discs at Gyms.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-go-tour-alola-kaohsiung-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "5,000 additional XP for completing raids.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-go-tour-alola-kaohsiung-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "6 additional Candy for catching Pokémon from five-star and Ultra Beast raids.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-go-tour-alola-kaohsiung-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "The following Ultra Beasts will appear in five-star raids, rotating in this order during event hours.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/ultra-night-pokemon-go-tour-alola-kaohsiung-2027/"
+       ],
+       "status": "single"
+      }
+     ],
+     "eggs": [
+      {
+       "text": "The following Pokémon will hatch from Eggs obtained during the event.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-go-tour-alola-kaohsiung-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Alolan Sandshrew",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-go-tour-alola-kaohsiung-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Alolan Diglett",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-go-tour-alola-kaohsiung-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Alolan Geodude",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-go-tour-alola-kaohsiung-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "All four Oricorio styles and Comfey will be available. Shiny Comfey makes its Pokémon GO debut at the in-person events.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-go-tour-alola-kaohsiung-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Oricorio (Baile Style)",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-go-tour-alola-kaohsiung-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Oricorio (Pom-Pom Style)",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-go-tour-alola-kaohsiung-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Oricorio (Pa'u Style)",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-go-tour-alola-kaohsiung-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Oricorio (Sensu Style)",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-go-tour-alola-kaohsiung-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "1/4 Hatch Distance for Eggs placed in Incubators while the bonus is active.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-go-tour-alola-kaohsiung-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "3× Hatch XP.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-go-tour-alola-kaohsiung-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "3× Hatch Candy.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-go-tour-alola-kaohsiung-2027/"
+       ],
+       "status": "single"
+      }
+     ],
+     "research": [
+      {
+       "text": "The in-person event includes a Special Research story with an encounter with Type: Null. This story is different from the global event’s research.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-go-tour-alola-kaohsiung-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Complete shorter Timed Research in each of the venue’s four habitats to progress a larger Timed Research. Rewards include encounters with Tapu Koko, Tapu Lele, Tapu Bulu, and Tapu Fini.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-go-tour-alola-kaohsiung-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Event-themed Field Research offers encounters with the new costumed Pikachu.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-go-tour-alola-kaohsiung-2027/"
+       ],
+       "status": "single"
+      }
+     ],
+     "shiny": [
+      {
+       "text": "Type: Null will be available in five-star raids and event Special Research. To evolve Type: Null into Silvally, earn 20 hearts with it as your buddy and use 50 Candy.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-go-tour-alola-kaohsiung-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "All four Oricorio styles and Comfey will be available. Shiny Comfey makes its Pokémon GO debut at the in-person events.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-go-tour-alola-kaohsiung-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Ticket holders receive Masterwork Research leading to Shiny Poipole. It does not expire.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-go-tour-alola-kaohsiung-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Type: Null debuts with its Shiny form in five-star raids, and Shiny Comfey makes its Pokémon GO debut from 10 km Eggs.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-go-tour-alola-kaohsiung-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Your event ticket includes Masterwork Research that leads to an encounter with Shiny Poipole.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-go-tour-alola-kaohsiung-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "The four costumed Pikachu can also be Shiny. Their Shiny sprites will be added once they are available.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-go-tour-alola-kaohsiung-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Wild encounters with event Pokémon and an increased chance of encountering Shiny Pokémon.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-go-tour-alola-kaohsiung-2027/"
+       ],
+       "status": "single"
+      }
+     ],
+     "moves": [],
+     "costumes": [
+      {
+       "text": "Pikachu wearing costumes inspired by Elio and Selene will appear: Elio’s cap, Selene’s beanie, Elio’s hat, and Selene’s hat.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-go-tour-alola-kaohsiung-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Encounter these Pikachu through Incense, including Daily Adventure Incense, event Field Research, and up to 12 GO Snapshot surprises per day .",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-go-tour-alola-kaohsiung-2027/"
+       ],
+       "status": "single"
+      }
+     ],
+     "tickets": [
+      {
+       "text": "Dates: February 19–21, 2027 Location: Love River Bay and Pier-2 Art Center, Kaohsiung, Taiwan Event hours: 9:00 a.m. – 5:00 p.m. GMT+8 each day Ticket price: NT$818",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-go-tour-alola-kaohsiung-2027/",
+        "https://leekduck.com/events/ultra-night-pokemon-go-tour-alola-kaohsiung-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Ticket holders will receive the following bonuses during the in-person event:",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-go-tour-alola-kaohsiung-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Prices are in US dollars. Local pricing may vary.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-go-tour-alola-kaohsiung-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Ultra Night attendees receive the following bonuses during event hours.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/ultra-night-pokemon-go-tour-alola-kaohsiung-2027/"
+       ],
+       "status": "single"
+      }
+     ],
+     "dates": [
+      {
+       "text": "Dates: February 19–21, 2027 Location: Love River Bay and Pier-2 Art Center, Kaohsiung, Taiwan Event hours: 9:00 a.m. – 5:00 p.m. GMT+8 each day Ticket price: NT$818",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-go-tour-alola-kaohsiung-2027/",
+        "https://leekduck.com/events/ultra-night-pokemon-go-tour-alola-kaohsiung-2027/"
        ],
        "status": "single"
       }
@@ -42525,8 +43108,8 @@
      "end": ""
     },
     "imageReviewed": true,
-    "contentHash": "d9cef92a6b280012d6d6aa3eb4529a34d8b23bf7ead136793f225626b378ca53",
-    "revision": 4,
+    "contentHash": "02012088fbad2941f54fde66111806f1c0d80cf20853f402e2f068e3de622ef4",
+    "revision": 5,
     "amended": false,
     "native": false,
     "collection": "source-details"
@@ -42534,20 +43117,758 @@
    "schedule": null,
    "activities": [],
    "bonuses": [],
-   "research": [],
+   "research": [
+    {
+     "text": "The in-person event includes a Special Research story with an encounter with Type: Null. This story is different from the global event’s research.",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/pokemon-go-tour-alola-kaohsiung-2027/"
+     ],
+     "status": "single"
+    },
+    {
+     "text": "Complete shorter Timed Research in each of the venue’s four habitats to progress a larger Timed Research. Rewards include encounters with Tapu Koko, Tapu Lele, Tapu Bulu, and Tapu Fini.",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/pokemon-go-tour-alola-kaohsiung-2027/"
+     ],
+     "status": "single"
+    },
+    {
+     "text": "Event-themed Field Research offers encounters with the new costumed Pikachu.",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/pokemon-go-tour-alola-kaohsiung-2027/"
+     ],
+     "status": "single"
+    }
+   ],
    "passes": [],
-   "tickets": [],
+   "tickets": [
+    {
+     "text": "Dates: February 19–21, 2027 Location: Love River Bay and Pier-2 Art Center, Kaohsiung, Taiwan Event hours: 9:00 a.m. – 5:00 p.m. GMT+8 each day Ticket price: NT$818",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/pokemon-go-tour-alola-kaohsiung-2027/",
+      "https://leekduck.com/events/ultra-night-pokemon-go-tour-alola-kaohsiung-2027/"
+     ],
+     "status": "single"
+    },
+    {
+     "text": "Ticket holders will receive the following bonuses during the in-person event:",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/pokemon-go-tour-alola-kaohsiung-2027/"
+     ],
+     "status": "single"
+    },
+    {
+     "text": "Prices are in US dollars. Local pricing may vary.",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/pokemon-go-tour-alola-kaohsiung-2027/"
+     ],
+     "status": "single"
+    },
+    {
+     "text": "Ultra Night attendees receive the following bonuses during event hours.",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/ultra-night-pokemon-go-tour-alola-kaohsiung-2027/"
+     ],
+     "status": "single"
+    }
+   ],
    "sources": [
     {
      "id": "leekduck",
      "name": "Leek Duck",
      "trust": "community",
      "url": "https://leekduck.com/events/pokemon-go-tour-alola-kaohsiung-2027/"
+    },
+    {
+     "id": "leekduck",
+     "name": "Leek Duck",
+     "trust": "community",
+     "url": "https://leekduck.com/events/ultra-night-pokemon-go-tour-alola-kaohsiung-2027/"
     }
    ],
-   "pokemon": [],
-   "encounters": [],
-   "groups": {}
+   "pokemon": [
+    {
+     "key": "102:base:none",
+     "speciesId": "102",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Exeggcute",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Exeggcute"
+    },
+    {
+     "key": "104:base:none",
+     "speciesId": "104",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Cubone",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Cubone"
+    },
+    {
+     "key": "172:base:none",
+     "speciesId": "172",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Pichu",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Pichu"
+    },
+    {
+     "key": "201:a:none",
+     "speciesId": "201",
+     "formId": "a",
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Unown A",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Unown A"
+    },
+    {
+     "key": "201:l:none",
+     "speciesId": "201",
+     "formId": "l",
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Unown L",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Unown L"
+    },
+    {
+     "key": "201:m:none",
+     "speciesId": "201",
+     "formId": "m",
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Unown M",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Unown M"
+    },
+    {
+     "key": "201:n:none",
+     "speciesId": "201",
+     "formId": "n",
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Unown N",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Unown N"
+    },
+    {
+     "key": "201:o:none",
+     "speciesId": "201",
+     "formId": "o",
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Unown O",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Unown O"
+    },
+    {
+     "key": "201:s:none",
+     "speciesId": "201",
+     "formId": "s",
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Unown S",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Unown S"
+    },
+    {
+     "key": "201:u:none",
+     "speciesId": "201",
+     "formId": "u",
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Unown U",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Unown U"
+    },
+    {
+     "key": "27:alola:none",
+     "speciesId": "27",
+     "formId": "alola",
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Alolan Sandshrew",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Alolan Sandshrew"
+    },
+    {
+     "key": "37:alola:none",
+     "speciesId": "37",
+     "formId": "alola",
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Alolan Vulpix",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Alolan Vulpix"
+    },
+    {
+     "key": "50:alola:none",
+     "speciesId": "50",
+     "formId": "alola",
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Alolan Diglett",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Alolan Diglett"
+    },
+    {
+     "key": "52:alola:none",
+     "speciesId": "52",
+     "formId": "alola",
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Alolan Meowth",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Alolan Meowth"
+    },
+    {
+     "key": "744:base:none",
+     "speciesId": "744",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Rockruff",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Rockruff"
+    },
+    {
+     "key": "74:alola:none",
+     "speciesId": "74",
+     "formId": "alola",
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Alolan Geodude",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Alolan Geodude"
+    },
+    {
+     "key": "757:base:none",
+     "speciesId": "757",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Salandit",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Salandit"
+    },
+    {
+     "key": "764:base:none",
+     "speciesId": "764",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Comfey",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Comfey"
+    },
+    {
+     "key": "771:base:none",
+     "speciesId": "771",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Pyukumuku",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Pyukumuku"
+    },
+    {
+     "key": "772:base:none",
+     "speciesId": "772",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Type: Null",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Type: Null"
+    },
+    {
+     "key": "776:base:none",
+     "speciesId": "776",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Turtonator",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Turtonator"
+    },
+    {
+     "key": "780:base:none",
+     "speciesId": "780",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Drampa",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Drampa"
+    },
+    {
+     "key": "781:base:none",
+     "speciesId": "781",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Dhelmise",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Dhelmise"
+    },
+    {
+     "key": "791:base:none",
+     "speciesId": "791",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Solgaleo",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Solgaleo"
+    },
+    {
+     "key": "792:base:none",
+     "speciesId": "792",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Lunala",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Lunala"
+    },
+    {
+     "key": "88:alola:none",
+     "speciesId": "88",
+     "formId": "alola",
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Alolan Grimer",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Alolan Grimer"
+    }
+   ],
+   "encounters": [
+    {
+     "identityKey": "102:base:none",
+     "method": "egg",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "104:base:none",
+     "method": "egg",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "172:base:none",
+     "method": "egg",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "27:alola:none",
+     "method": "egg",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "37:alola:none",
+     "method": "egg",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "50:alola:none",
+     "method": "egg",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "52:alola:none",
+     "method": "egg",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "74:alola:none",
+     "method": "egg",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "744:base:none",
+     "method": "egg",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "757:base:none",
+     "method": "egg",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "764:base:none",
+     "method": "egg",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "776:base:none",
+     "method": "egg",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "780:base:none",
+     "method": "egg",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "781:base:none",
+     "method": "egg",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "88:alola:none",
+     "method": "egg",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "201:a:none",
+     "method": "incense",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "201:l:none",
+     "method": "incense",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "201:m:none",
+     "method": "incense",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "201:n:none",
+     "method": "incense",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "201:o:none",
+     "method": "incense",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "201:s:none",
+     "method": "incense",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "201:u:none",
+     "method": "incense",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "771:base:none",
+     "method": "raid",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "772:base:none",
+     "method": "raid",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "791:base:none",
+     "method": "raid",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "792:base:none",
+     "method": "raid",
+     "activityId": "main",
+     "access": "unknown"
+    }
+   ],
+   "groups": {
+    "egg": [
+     {
+      "identityKey": "102:base:none",
+      "method": "egg",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "104:base:none",
+      "method": "egg",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "172:base:none",
+      "method": "egg",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "27:alola:none",
+      "method": "egg",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "37:alola:none",
+      "method": "egg",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "50:alola:none",
+      "method": "egg",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "52:alola:none",
+      "method": "egg",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "74:alola:none",
+      "method": "egg",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "744:base:none",
+      "method": "egg",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "757:base:none",
+      "method": "egg",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "764:base:none",
+      "method": "egg",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "776:base:none",
+      "method": "egg",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "780:base:none",
+      "method": "egg",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "781:base:none",
+      "method": "egg",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "88:alola:none",
+      "method": "egg",
+      "activityId": "main",
+      "access": "unknown"
+     }
+    ],
+    "incense": [
+     {
+      "identityKey": "201:a:none",
+      "method": "incense",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "201:l:none",
+      "method": "incense",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "201:m:none",
+      "method": "incense",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "201:n:none",
+      "method": "incense",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "201:o:none",
+      "method": "incense",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "201:s:none",
+      "method": "incense",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "201:u:none",
+      "method": "incense",
+      "activityId": "main",
+      "access": "unknown"
+     }
+    ],
+    "raid": [
+     {
+      "identityKey": "771:base:none",
+      "method": "raid",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "772:base:none",
+      "method": "raid",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "791:base:none",
+      "method": "raid",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "792:base:none",
+      "method": "raid",
+      "activityId": "main",
+      "access": "unknown"
+     }
+    ]
+   }
   },
   {
    "schemaVersion": 1,
@@ -44726,8 +46047,8 @@
      "end": "2026-11-08"
     },
     "imageReviewed": true,
-    "contentHash": "0c9e31cd23cd0957303895380bfce71b8b40ac53f13b00b0bad157a0eadbfaef",
-    "revision": 23,
+    "contentHash": "678280df60e1c0470fedd79defdfc82029cd99ca4a7e3c9715ad69115c7a5f16",
+    "revision": 24,
     "amended": false,
     "native": false,
     "collection": "worldEvents"
@@ -44827,7 +46148,7 @@
       "start": null,
       "end": null
      },
-     "checkedAt": "2026-12-02"
+     "checkedAt": "2026-12-03"
     },
     {
      "task": "Power up Dragon‑type Pokémon 5 times",
@@ -44862,7 +46183,7 @@
       "start": null,
       "end": null
      },
-     "checkedAt": "2026-12-02"
+     "checkedAt": "2026-12-03"
     },
     {
      "task": "Win 2 raids",
@@ -44901,7 +46222,7 @@
       "start": null,
       "end": null
      },
-     "checkedAt": "2026-12-02"
+     "checkedAt": "2026-12-03"
     },
     {
      "task": "Win a Max Battle",
@@ -44940,7 +46261,7 @@
       "start": null,
       "end": null
      },
-     "checkedAt": "2026-12-02"
+     "checkedAt": "2026-12-03"
     },
     {
      "task": "Catch 10 Steel‑type Pokémon",
@@ -44971,7 +46292,7 @@
       "start": null,
       "end": null
      },
-     "checkedAt": "2026-12-02"
+     "checkedAt": "2026-12-03"
     },
     {
      "task": "Catch a Hisuian Sliggoo",
@@ -44992,7 +46313,7 @@
       "start": null,
       "end": null
      },
-     "checkedAt": "2026-12-02"
+     "checkedAt": "2026-12-03"
     },
     {
      "task": "Hatch an Egg",
@@ -45020,7 +46341,7 @@
       "start": null,
       "end": null
      },
-     "checkedAt": "2026-12-02"
+     "checkedAt": "2026-12-03"
     },
     {
      "task": "Power up Steel‑type Pokémon 5 times",
@@ -45055,7 +46376,7 @@
       "start": null,
       "end": null
      },
-     "checkedAt": "2026-12-02"
+     "checkedAt": "2026-12-03"
     },
     {
      "task": "Use a Steel‑type Charged Attack in a battle",
@@ -45084,7 +46405,7 @@
       "start": null,
       "end": null
      },
-     "checkedAt": "2026-12-02"
+     "checkedAt": "2026-12-03"
     },
     {
      "task": "Explore 2 km",
@@ -45107,7 +46428,7 @@
       "start": null,
       "end": null
      },
-     "checkedAt": "2026-12-02"
+     "checkedAt": "2026-12-03"
     },
     {
      "task": "Use a Dragon‑type Charged Attack in a battle",
@@ -45129,7 +46450,7 @@
       "start": null,
       "end": null
      },
-     "checkedAt": "2026-12-02"
+     "checkedAt": "2026-12-03"
     },
     {
      "task": "Make an Excellent Throw",
@@ -45162,7 +46483,7 @@
       "start": null,
       "end": null
      },
-     "checkedAt": "2026-12-02"
+     "checkedAt": "2026-12-03"
     },
     {
      "text": "Two Timed Research experiences guide you through specially decorated PokéStops across the city. Spin the corresponding stops to progress; these can also help you navigate between Stamp Rally locations.",
@@ -47739,7 +49060,7 @@
     },
     "imageReviewed": true,
     "contentHash": "5ef2469d0bea8fc2039b70990141252fa3192ca3c7909b2b4a02b856cb222a87",
-    "revision": 282,
+    "revision": 280,
     "amended": true,
     "native": false,
     "collection": "source-details"
@@ -50825,6 +52146,9 @@
        "sources": [
         "leekduck"
        ],
+       "urls": [
+        "https://leekduck.com/events/raid-day-february-2027/"
+       ],
        "status": "single"
       }
      ],
@@ -50839,6 +52163,9 @@
        "text": "The Raid Day event will take place on February 13, 2027 from 2 pm to 5 pm. Stay tuned for more details.",
        "sources": [
         "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/raid-day-february-2027/"
        ],
        "status": "single"
       }
@@ -56784,7 +58111,7 @@
    "lifecycle": "reference",
    "attendance": "",
    "location": null,
-   "image": null,
+   "image": "https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-12-22-winter-holiday-2026/winter-holiday-2026.jpg",
    "notes": [],
    "internalValidation": {
     "warnings": [],
@@ -56792,18 +58119,335 @@
     "highlights": [],
     "conflicts": [],
     "fields": {
-     "bonuses": [],
-     "featured": [],
-     "raids": [],
+     "bonuses": [
+      {
+       "text": "Reach Major Milestones on GO Pass: Winter Holiday to unlock these bonuses.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      }
+     ],
+     "featured": [
+      {
+       "text": "These Pokémon debut wearing holiday attire:",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Winter Attire Tangela",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Winter Attire Tangrowth",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Winter Attire Paldean Wooper",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Winter Attire Clodsire",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Look for these Pokémon and other event-themed encounters in the wild.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Holiday Delibird",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "The free GO Pass includes:",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "A Premium Battle Pass",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Golden Razz Berries",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Glalie Mega Energy",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Additional rewards",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      }
+     ],
+     "raids": [
+      {
+       "text": "The following Pokémon will appear in raids.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Holiday Attire Dedenne",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Holiday Wooloo",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Winter Attire Sudowoodo",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Winter Attire Tangrowth",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Winter Attire Charjabug",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Winter Attire Clodsire",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      }
+     ],
      "eggs": [],
-     "research": [],
-     "shiny": [],
+     "research": [
+      {
+       "text": "Event-themed Field Research offers encounters with Swinub, Delibird wearing a holiday ribbon, Cetoddle, and other event-themed Pokémon. Some tasks also award Glalie Mega Energy . Task details have not been announced yet.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "??? POSSIBLE REWARDS Swinub Max CP 317 Min CP 288 Holiday Delibird Max CP 469 Min CP 433 Cetoddle Max CP 557 Min CP 516",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      }
+     ],
+     "shiny": [
+      {
+       "text": "Shiny Rolycoly becomes available in Pokémon GO for the first time! Evolve it to get Shiny Carkol and Shiny Coalossal.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "The new holiday-attired Tangela, Tangrowth, Paldean Wooper, and Clodsire can also be Shiny. All announced raid Pokémon, the featured wild encounters, and the named Field Research encounters have a chance to be Shiny.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      }
+     ],
      "moves": [],
-     "costumes": [],
-     "tickets": [],
+     "costumes": [
+      {
+       "text": "These Pokémon debut wearing holiday attire:",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "You might also encounter Tangela wearing holiday attire and Paldean Wooper wearing holiday attire !",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Event-themed Field Research offers encounters with Swinub, Delibird wearing a holiday ribbon, Cetoddle, and other event-themed Pokémon. Some tasks also award Glalie Mega Energy . Task details have not been announced yet.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      }
+     ],
+     "tickets": [
+      {
+       "text": "There is no daily GO Point limit from December 26, 2026 at 12 am through December 28 at 8 pm local time .",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "US$4.99: Upgrade to GO Pass Deluxe for additional rewards and faster progression.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "US$6.99: GO Pass Deluxe + 6 Ranks also provides enough GO Points to reach Rank 7.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Claim unlocked rewards before December 30, 2026 at 8 pm local time , when they expire.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      }
+     ],
      "dates": [
       {
-       "text": "The Winter Holiday 2026 event will take place from December 22 to December 28, 2026. Stay tuned for more details.",
+       "text": "The event runs from December 22, 2026 at 10 am to December 28, 2026 at 8 pm local time .",
        "sources": [
         "leekduck"
        ],
@@ -56823,18 +58467,91 @@
      "end": ""
     },
     "imageReviewed": true,
-    "contentHash": "607e797764eed6c20191618a1eb58ec6fb532c300c8b6e03f586b68654186d20",
-    "revision": 1,
+    "contentHash": "b1dd1ef715d06fb69e0cd1b069862e5451f4b9f79e2134cce947d34d6410a7a0",
+    "revision": 2,
     "amended": false,
     "native": false,
     "collection": "source-details"
    },
    "schedule": null,
    "activities": [],
-   "bonuses": [],
-   "research": [],
+   "bonuses": [
+    {
+     "text": "Reach Major Milestones on GO Pass: Winter Holiday to unlock these bonuses.",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/winter-holiday-2026/"
+     ],
+     "status": "single"
+    }
+   ],
+   "research": [
+    {
+     "text": "Event-themed Field Research offers encounters with Swinub, Delibird wearing a holiday ribbon, Cetoddle, and other event-themed Pokémon. Some tasks also award Glalie Mega Energy . Task details have not been announced yet.",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/winter-holiday-2026/"
+     ],
+     "status": "single"
+    },
+    {
+     "text": "??? POSSIBLE REWARDS Swinub Max CP 317 Min CP 288 Holiday Delibird Max CP 469 Min CP 433 Cetoddle Max CP 557 Min CP 516",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/winter-holiday-2026/"
+     ],
+     "status": "single"
+    }
+   ],
    "passes": [],
-   "tickets": [],
+   "tickets": [
+    {
+     "text": "There is no daily GO Point limit from December 26, 2026 at 12 am through December 28 at 8 pm local time .",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/winter-holiday-2026/"
+     ],
+     "status": "single"
+    },
+    {
+     "text": "US$4.99: Upgrade to GO Pass Deluxe for additional rewards and faster progression.",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/winter-holiday-2026/"
+     ],
+     "status": "single"
+    },
+    {
+     "text": "US$6.99: GO Pass Deluxe + 6 Ranks also provides enough GO Points to reach Rank 7.",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/winter-holiday-2026/"
+     ],
+     "status": "single"
+    },
+    {
+     "text": "Claim unlocked rewards before December 30, 2026 at 8 pm local time , when they expire.",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/winter-holiday-2026/"
+     ],
+     "status": "single"
+    }
+   ],
    "sources": [
     {
      "id": "leekduck",
@@ -56843,9 +58560,91 @@
      "url": "https://leekduck.com/events/winter-holiday-2026/"
     }
    ],
-   "pokemon": [],
-   "encounters": [],
-   "groups": {}
+   "pokemon": [
+    {
+     "key": "582:base:none",
+     "speciesId": "582",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Vanillite",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Vanillite"
+    },
+    {
+     "key": "615:base:none",
+     "speciesId": "615",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Cryogonal",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Cryogonal"
+    },
+    {
+     "key": "837:base:none",
+     "speciesId": "837",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Rolycoly",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Rolycoly"
+    }
+   ],
+   "encounters": [
+    {
+     "identityKey": "837:base:none",
+     "method": "raid",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "582:base:none",
+     "method": "wild",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "615:base:none",
+     "method": "wild",
+     "activityId": "main",
+     "access": "unknown"
+    }
+   ],
+   "groups": {
+    "raid": [
+     {
+      "identityKey": "837:base:none",
+      "method": "raid",
+      "activityId": "main",
+      "access": "unknown"
+     }
+    ],
+    "wild": [
+     {
+      "identityKey": "582:base:none",
+      "method": "wild",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "615:base:none",
+      "method": "wild",
+      "activityId": "main",
+      "access": "unknown"
+     }
+    ]
+   }
   },
   {
    "schemaVersion": 1,
@@ -58436,8 +60235,8 @@
      "end": "2026-10-24T23:59"
     },
     "imageReviewed": true,
-    "contentHash": "a336a173227f55696a4e2420cb3da0e71c815117d22ac4f13f589f42dfdf1556",
-    "revision": 16,
+    "contentHash": "1e8a0af610e0a884c145e192cdd8574414f0b1aa8a2fb9ca03e979a3dc53863c",
+    "revision": 17,
     "amended": false,
     "native": false,
     "collection": "events"
@@ -58558,7 +60357,7 @@
       "start": "2026-10-19T17:00",
       "end": "2026-10-24T23:59"
      },
-     "checkedAt": "2026-12-02"
+     "checkedAt": "2026-12-03"
     },
     {
      "task": "Use a Star Piece",
@@ -58589,7 +60388,7 @@
       "start": "2026-10-19T17:00",
       "end": "2026-10-24T23:59"
      },
-     "checkedAt": "2026-12-02"
+     "checkedAt": "2026-12-03"
     },
     {
      "task": "Claim Reward!",
@@ -58620,7 +60419,7 @@
       "start": "2026-10-19T17:00",
       "end": "2026-10-24T23:59"
      },
-     "checkedAt": "2026-12-02"
+     "checkedAt": "2026-12-03"
     },
     {
      "task": "Use a Star Piece",
@@ -58651,7 +60450,7 @@
       "start": "2026-10-19T17:00",
       "end": "2026-10-24T23:59"
      },
-     "checkedAt": "2026-12-02"
+     "checkedAt": "2026-12-03"
     },
     {
      "task": "Use a Star Piece",
@@ -58682,7 +60481,7 @@
       "start": "2026-10-19T17:00",
       "end": "2026-10-24T23:59"
      },
-     "checkedAt": "2026-12-02"
+     "checkedAt": "2026-12-03"
     },
     {
      "task": "Use a Star Piece",
@@ -58713,7 +60512,7 @@
       "start": "2026-10-19T17:00",
       "end": "2026-10-24T23:59"
      },
-     "checkedAt": "2026-12-02"
+     "checkedAt": "2026-12-03"
     },
     {
      "task": "Use a Star Piece",
@@ -58744,7 +60543,7 @@
       "start": "2026-10-19T17:00",
       "end": "2026-10-24T23:59"
      },
-     "checkedAt": "2026-12-02"
+     "checkedAt": "2026-12-03"
     },
     {
      "task": "Use a Star Piece",
@@ -58775,7 +60574,7 @@
       "start": "2026-10-19T17:00",
       "end": "2026-10-24T23:59"
      },
-     "checkedAt": "2026-12-02"
+     "checkedAt": "2026-12-03"
     },
     {
      "text": "Free Timed Research is available during Minior Showers, rewarding a Star Piece and a total of 116,100 Stardust .",
@@ -60941,7 +62740,7 @@
    "lifecycle": "reference",
    "attendance": "",
    "location": null,
-   "image": null,
+   "image": "https://lh3.googleusercontent.com/ZD_ZnJIVRb8a2RWD8L9wF4UR3f0fBAT2ZKk9lLB58yOlXhKOrghIstmijArGABhFlVacGQU56R514Pl0NsA9tTqEpGxbIo4D4oipystojQ",
    "notes": [],
    "internalValidation": {
     "warnings": [],
@@ -61091,8 +62890,8 @@
      "end": ""
     },
     "imageReviewed": true,
-    "contentHash": "d3a3b4718371ed6902f4d743f3c07b89e08d561bafe05fb7b27ce9eff7e37949",
-    "revision": 1,
+    "contentHash": "67ba43b4641adcfd1d5933335565659569a2d3eb17490504d78b80f675048b44",
+    "revision": 2,
     "amended": false,
     "native": false,
     "collection": "source-details"
@@ -61635,6 +63434,473 @@
      "name": "Pokémon GO (official)",
      "trust": "official",
      "url": "https://pokemongo.com/news/save-the-date-s25/"
+    }
+   ],
+   "pokemon": [],
+   "encounters": [],
+   "groups": {}
+  },
+  {
+   "schemaVersion": 1,
+   "eventId": "official:winter-holiday-2026",
+   "aliases": [],
+   "family": "other",
+   "title": "Unwrap festive encounters during Pokémon GO’s Winter Holiday event!",
+   "dateText": "",
+   "completeness": "partial",
+   "lifecycle": "reference",
+   "attendance": "",
+   "location": null,
+   "image": "https://lh3.googleusercontent.com/DeMWFKDLWkSmVTJCesyqs8nOdymfEpd9mB2nsdCZHHun8SIu8K7zjt7rFVv6KEsiLG5ntO924dy1t8ty96N31ERL4oIxzehGYmkhBrBTWQ",
+   "notes": [],
+   "internalValidation": {
+    "warnings": [],
+    "lifecycleDeclared": true,
+    "highlights": [],
+    "conflicts": [],
+    "fields": {
+     "bonuses": [
+      {
+       "text": "Reach Major Milestones on your event GO Pass to unlock the following bonuses.",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Rank 1: 1/2 Egg Hatch Distance when Eggs are placed in an Incubator during the event.",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Rank 1: GO Pass Deluxe: 2× Stardust from opening Gifts.",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Rank 20: 1.5× XP from Raid Battles.",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Rank 20: GO Pass Deluxe: One additional free Raid Pass per day from spinning Gym Photo Discs.",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Additional GO Pass tasks will be available starting Friday, December 25, 2026, at 10:00 a.m. local time.",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      }
+     ],
+     "featured": [
+      {
+       "text": "New costumed Pokémon will appear during this event!",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Tangela wearing holiday attire* Tangrowth wearing holiday attire* Paldean Wooper wearing holiday attire* Clodsire wearing holiday attire*",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Super Max Debut",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Starting with the Winter Holiday event, you’ll be able to increase Mega Glalie’s Mega Level all the way up to Super Max Level for the first time in Pokémon GO! Learn more here .",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Glalie will now be able to use an additional Charged Attack, Ice Beam+, when it’s Mega Evolved.",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Trainer Battles : 80 power",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Raid Battles : 170 power",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "The power of this attack will increase with the Pokémon’s Mega Level!",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Remember: You must increase a Pokémon’s Mega Level to the third level, Max, before you can increase it to Super Max.",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "To help your Pokémon reach Super Max Level, Mega Evolving alone won’t be enough—you’ll need to use that Pokémon’s Mega Energy to power it up!",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Complete Pass Tasks to rank up your GO Pass to earn the following rewards.",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Encounters with event-themed Pokémon",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Premium Battle Pass",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Golden Razz Berries",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      }
+     ],
+     "raids": [
+      {
+       "text": "The following Pokémon will appear in raids.",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "One-Star Raids Dedenne wearing holiday attire* Wooloo wearing holiday attire* Rolycoly*",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Three-Star Raids Sudowoodo wearing holiday attire* Tangrowth wearing holiday attire* Charjabug wearing holiday attire* Clodsire wearing holiday attire*",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      }
+     ],
+     "eggs": [],
+     "research": [
+      {
+       "text": "Event-themed Field Research tasks will be available.",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Complete Field Research tasks to earn encounters with event-themed Pokémon, including Swinub*, Delibird wearing a holiday ribbon*, Cetoddle*, and more! Some Field Research tasks will also award Glalie Mega Energy.",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      }
+     ],
+     "shiny": [
+      {
+       "text": "For the first time in Pokémon GO, you’ll be able to encounter Shiny Rolycoly—if you’re lucky!",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      }
+     ],
+     "moves": [],
+     "costumes": [
+      {
+       "text": "Tangela wearing holiday attire* Tangrowth wearing holiday attire* Paldean Wooper wearing holiday attire* Clodsire wearing holiday attire*",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "One-Star Raids Dedenne wearing holiday attire* Wooloo wearing holiday attire* Rolycoly*",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Three-Star Raids Sudowoodo wearing holiday attire* Tangrowth wearing holiday attire* Charjabug wearing holiday attire* Clodsire wearing holiday attire*",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Complete Field Research tasks to earn encounters with event-themed Pokémon, including Swinub*, Delibird wearing a holiday ribbon*, Cetoddle*, and more! Some Field Research tasks will also award Glalie Mega Energy.",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      }
+     ],
+     "tickets": [
+      {
+       "text": "From Tuesday, December 22, at 10:00 a.m. to Monday, December 28, 2026, at 8:00 p.m. local time, the GO Pass and GO Pass Deluxe for Winter Holiday will be available in Pokémon GO!",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "A GO Pass is a free, limited-time progression track available during a specified period. By collecting GO Points, you can increase your rank to earn rewards.",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Additionally, from Saturday, December 26, at 12:00 a.m. to Monday, December 28, 2026, at 8:00 p.m. local time, there’s no daily limit for how many GO Points you can earn!",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "For US$4.99*, Trainers can upgrade to the GO Pass Deluxe, a paid version of the GO Pass that offers upgraded rewards and faster progression.",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "For US$6.99*, Trainers can upgrade to the GO Pass Deluxe + 6 Ranks to also automatically earn enough GO Points to reach Rank 7.",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Rewards unlocked in the GO Pass will expire on Wednesday, December 30, 2026, at 8:00 p.m. local time, so be sure to claim your rewards before they’re gone!",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Availability of event tickets and the GO Pass Deluxe may vary by region.",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      }
+     ],
+     "dates": [
+      {
+       "text": "Tuesday, December 22, at 10:00 a.m. to Monday, December 28, 2026, at 8:00 p.m. local time",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "From Tuesday, December 22, at 10:00 a.m. to Monday, December 28, 2026, at 8:00 p.m. local time, the GO Pass and GO Pass Deluxe for Winter Holiday will be available in Pokémon GO!",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Additionally, from Saturday, December 26, at 12:00 a.m. to Monday, December 28, 2026, at 8:00 p.m. local time, there’s no daily limit for how many GO Points you can earn!",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Rewards unlocked in the GO Pass will expire on Wednesday, December 30, 2026, at 8:00 p.m. local time, so be sure to claim your rewards before they’re gone!",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      }
+     ],
+     "researchTasks": []
+    },
+    "info": [],
+    "detailRefs": [
+     "official:winter-holiday-2026"
+    ],
+    "legacyDates": {
+     "start": "",
+     "end": ""
+    },
+    "imageReviewed": true,
+    "contentHash": "ee0ab2267385bb6376cd244dbffd216a70da3eaf61a9c40770425300c2fb155a",
+    "revision": 1,
+    "amended": false,
+    "native": false,
+    "collection": "source-details"
+   },
+   "schedule": null,
+   "activities": [],
+   "bonuses": [
+    {
+     "text": "Reach Major Milestones on your event GO Pass to unlock the following bonuses.",
+     "sources": [
+      "official"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Rank 1: 1/2 Egg Hatch Distance when Eggs are placed in an Incubator during the event.",
+     "sources": [
+      "official"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Rank 1: GO Pass Deluxe: 2× Stardust from opening Gifts.",
+     "sources": [
+      "official"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Rank 20: 1.5× XP from Raid Battles.",
+     "sources": [
+      "official"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Rank 20: GO Pass Deluxe: One additional free Raid Pass per day from spinning Gym Photo Discs.",
+     "sources": [
+      "official"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Additional GO Pass tasks will be available starting Friday, December 25, 2026, at 10:00 a.m. local time.",
+     "sources": [
+      "official"
+     ],
+     "status": "official"
+    }
+   ],
+   "research": [
+    {
+     "text": "Event-themed Field Research tasks will be available.",
+     "sources": [
+      "official"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Complete Field Research tasks to earn encounters with event-themed Pokémon, including Swinub*, Delibird wearing a holiday ribbon*, Cetoddle*, and more! Some Field Research tasks will also award Glalie Mega Energy.",
+     "sources": [
+      "official"
+     ],
+     "status": "official"
+    }
+   ],
+   "passes": [],
+   "tickets": [
+    {
+     "text": "From Tuesday, December 22, at 10:00 a.m. to Monday, December 28, 2026, at 8:00 p.m. local time, the GO Pass and GO Pass Deluxe for Winter Holiday will be available in Pokémon GO!",
+     "sources": [
+      "official"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "A GO Pass is a free, limited-time progression track available during a specified period. By collecting GO Points, you can increase your rank to earn rewards.",
+     "sources": [
+      "official"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Additionally, from Saturday, December 26, at 12:00 a.m. to Monday, December 28, 2026, at 8:00 p.m. local time, there’s no daily limit for how many GO Points you can earn!",
+     "sources": [
+      "official"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "For US$4.99*, Trainers can upgrade to the GO Pass Deluxe, a paid version of the GO Pass that offers upgraded rewards and faster progression.",
+     "sources": [
+      "official"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "For US$6.99*, Trainers can upgrade to the GO Pass Deluxe + 6 Ranks to also automatically earn enough GO Points to reach Rank 7.",
+     "sources": [
+      "official"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Rewards unlocked in the GO Pass will expire on Wednesday, December 30, 2026, at 8:00 p.m. local time, so be sure to claim your rewards before they’re gone!",
+     "sources": [
+      "official"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Availability of event tickets and the GO Pass Deluxe may vary by region.",
+     "sources": [
+      "official"
+     ],
+     "status": "official"
+    }
+   ],
+   "sources": [
+    {
+     "id": "official",
+     "name": "Pokémon GO (official)",
+     "trust": "official",
+     "url": "https://pokemongo.com/news/winter-holiday-2026/"
     }
    ],
    "pokemon": [],
@@ -77614,8 +79880,8 @@
      "end": "2026-11-08"
     },
     "imageReviewed": true,
-    "contentHash": "e16de47bb95330ccd213b2e00c226506fd3aefa6a53f1efe13c4cab29820ff2a",
-    "revision": 26,
+    "contentHash": "c6fbe21243043b1db0c5436133a6be5da0a13c09e8ccfbf21f8ee82b42c33f62",
+    "revision": 27,
     "amended": false,
     "native": false,
     "collection": "events"
@@ -77741,7 +80007,7 @@
       "start": "2026-11-06T10:00",
       "end": "2026-11-08T18:00"
      },
-     "checkedAt": "2026-12-02"
+     "checkedAt": "2026-12-03"
     },
     {
      "task": "Catch 10 Steel‑type Pokémon",
@@ -77784,7 +80050,7 @@
       "start": "2026-11-06T10:00",
       "end": "2026-11-08T18:00"
      },
-     "checkedAt": "2026-12-02"
+     "checkedAt": "2026-12-03"
     },
     {
      "task": "Catch a Hisuian Sliggoo",
@@ -77817,7 +80083,7 @@
       "start": "2026-11-06T10:00",
       "end": "2026-11-08T18:00"
      },
-     "checkedAt": "2026-12-02"
+     "checkedAt": "2026-12-03"
     },
     {
      "task": "Explore 2 km",
@@ -77852,7 +80118,7 @@
       "start": "2026-11-06T10:00",
       "end": "2026-11-08T18:00"
      },
-     "checkedAt": "2026-12-02"
+     "checkedAt": "2026-12-03"
     },
     {
      "task": "Hatch an Egg",
@@ -77892,7 +80158,7 @@
       "start": "2026-11-06T10:00",
       "end": "2026-11-08T18:00"
      },
-     "checkedAt": "2026-12-02"
+     "checkedAt": "2026-12-03"
     },
     {
      "task": "Make an Excellent Throw",
@@ -77928,7 +80194,7 @@
       "start": "2026-11-06T10:00",
       "end": "2026-11-08T18:00"
      },
-     "checkedAt": "2026-12-02"
+     "checkedAt": "2026-12-03"
     },
     {
      "task": "Power up Dragon‑type Pokémon 5 times",
@@ -77961,7 +80227,7 @@
       "start": "2026-11-06T10:00",
       "end": "2026-11-08T18:00"
      },
-     "checkedAt": "2026-12-02"
+     "checkedAt": "2026-12-03"
     },
     {
      "task": "Power up Steel‑type Pokémon 5 times",
@@ -78008,7 +80274,7 @@
       "start": "2026-11-06T10:00",
       "end": "2026-11-08T18:00"
      },
-     "checkedAt": "2026-12-02"
+     "checkedAt": "2026-12-03"
     },
     {
      "task": "Use a Dragon‑type Charged Attack in a battle",
@@ -78042,7 +80308,7 @@
       "start": "2026-11-06T10:00",
       "end": "2026-11-08T18:00"
      },
-     "checkedAt": "2026-12-02"
+     "checkedAt": "2026-12-03"
     },
     {
      "task": "Use a Steel‑type Charged Attack in a battle",
@@ -78083,7 +80349,7 @@
       "start": "2026-11-06T10:00",
       "end": "2026-11-08T18:00"
      },
-     "checkedAt": "2026-12-02"
+     "checkedAt": "2026-12-03"
     },
     {
      "task": "Win 2 raids",
@@ -78126,7 +80392,7 @@
       "start": "2026-11-06T10:00",
       "end": "2026-11-08T18:00"
      },
-     "checkedAt": "2026-12-02"
+     "checkedAt": "2026-12-03"
     },
     {
      "task": "Win a Max Battle",
@@ -78168,7 +80434,7 @@
       "start": "2026-11-06T10:00",
       "end": "2026-11-08T18:00"
      },
-     "checkedAt": "2026-12-02"
+     "checkedAt": "2026-12-03"
     },
     {
      "text": "Two Timed Research experiences guide you through specially decorated PokéStops across the city. Spin the corresponding stops to progress; these can also help you navigate between Stamp Rally locations.",
@@ -85030,8 +87296,8 @@
      "end": "2026-12-07T20:00"
     },
     "imageReviewed": true,
-    "contentHash": "1b0d79d3bad28dfd0026ad7c6d7ea3b51ea5204c8555fe25f2aabaad04d8ce7e",
-    "revision": 4,
+    "contentHash": "6f1fae4f2ed72a3400cb4f6ec8ec9e7e26166449344692e0bd43e2cde325178d",
+    "revision": 5,
     "amended": false,
     "native": false,
     "collection": "events"
@@ -85124,7 +87390,7 @@
       "start": "2026-12-01T10:00",
       "end": "2026-12-07T20:00"
      },
-     "checkedAt": "2026-12-02"
+     "checkedAt": "2026-12-03"
     },
     {
      "task": "Catch 20 Grass‑ or Water‑type Pokémon",
@@ -85171,7 +87437,7 @@
       "start": "2026-12-01T10:00",
       "end": "2026-12-07T20:00"
      },
-     "checkedAt": "2026-12-02"
+     "checkedAt": "2026-12-03"
     },
     {
      "task": "Power up Water‑type Pokémon 10 times",
@@ -85202,7 +87468,7 @@
       "start": "2026-12-01T10:00",
       "end": "2026-12-07T20:00"
      },
-     "checkedAt": "2026-12-02"
+     "checkedAt": "2026-12-03"
     },
     {
      "task": "Win a raid",
@@ -85256,7 +87522,7 @@
       "start": "2026-12-01T10:00",
       "end": "2026-12-07T20:00"
      },
-     "checkedAt": "2026-12-02"
+     "checkedAt": "2026-12-03"
     },
     {
      "text": "Event-themed Field Research tasks will be available.",
@@ -88215,7 +90481,7 @@
    "lifecycle": "announced",
    "attendance": "in-person",
    "location": "Kaohsiung, Taiwan",
-   "image": null,
+   "image": "https://lh3.googleusercontent.com/ZD_ZnJIVRb8a2RWD8L9wF4UR3f0fBAT2ZKk9lLB58yOlXhKOrghIstmijArGABhFlVacGQU56R514Pl0NsA9tTqEpGxbIo4D4oipystojQ",
    "notes": [],
    "internalValidation": {
     "warnings": [],
@@ -88363,8 +90629,8 @@
      "end": "2026-12-02"
     },
     "imageReviewed": true,
-    "contentHash": "1ea9e0e5bcf34f5ebe5dbe2e8137a2d1430f9c9f8670f89fb753bef07935b90a",
-    "revision": 1,
+    "contentHash": "94904fa6a1021a7c978f3645e369660d009a11164944501d27062db8b3721aab",
+    "revision": 2,
     "amended": false,
     "native": false,
     "collection": "world-events"
@@ -97123,6 +99389,9 @@
        "text": "The February Community Day event will take place on February 6, 2027 from 2 pm to 5 pm. Stay tuned for more details.",
        "sources": [
         "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/february-communityday2027/"
        ],
        "status": "single"
       }
@@ -106801,7 +109070,7 @@
      "end": "2027-04-11"
     },
     "contentHash": "84950064738e11a798ef98f9fd6ab913640b138fb1594e38612f64db09c4dd24",
-    "revision": 248,
+    "revision": 250,
     "amended": false,
     "native": false,
     "collection": "world-events"
@@ -107690,6 +109959,9 @@
        "sources": [
         "leekduck"
        ],
+       "urls": [
+        "https://leekduck.com/events/raid-day-february-2027/"
+       ],
        "status": "single"
       }
      ],
@@ -107704,6 +109976,9 @@
        "text": "The Raid Day event will take place on February 13, 2027 from 2 pm to 5 pm. Stay tuned for more details.",
        "sources": [
         "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/raid-day-february-2027/"
        ],
        "status": "single"
       }
@@ -108989,8 +111264,8 @@
      "end": "2026-12-07"
     },
     "imageReviewed": true,
-    "contentHash": "ed2e7475aa74b57813590ceb42fbe7f2d84126d6e9f5648d7856bad99e7baf36",
-    "revision": 5,
+    "contentHash": "ab98a5f68c319225b6173fbe73b4a4f42054a6ede1c68fb60c57d95e14daf306",
+    "revision": 6,
     "amended": false,
     "native": false,
     "collection": "world-events"
@@ -109081,7 +111356,7 @@
       "start": "2026-12-01T10:00",
       "end": "2026-12-07T20:00"
      },
-     "checkedAt": "2026-12-02"
+     "checkedAt": "2026-12-03"
     },
     {
      "task": "Catch 20 Grass‑ or Water‑type Pokémon",
@@ -109128,7 +111403,7 @@
       "start": "2026-12-01T10:00",
       "end": "2026-12-07T20:00"
      },
-     "checkedAt": "2026-12-02"
+     "checkedAt": "2026-12-03"
     },
     {
      "task": "Power up Water‑type Pokémon 10 times",
@@ -109159,7 +111434,7 @@
       "start": "2026-12-01T10:00",
       "end": "2026-12-07T20:00"
      },
-     "checkedAt": "2026-12-02"
+     "checkedAt": "2026-12-03"
     },
     {
      "task": "Win a raid",
@@ -109213,7 +111488,7 @@
       "start": "2026-12-01T10:00",
       "end": "2026-12-07T20:00"
      },
-     "checkedAt": "2026-12-02"
+     "checkedAt": "2026-12-03"
     },
     {
      "text": "Event-themed Field Research tasks will be available.",
@@ -110369,6 +112644,486 @@
   },
   {
    "schemaVersion": 1,
+   "eventId": "w-unwrap-festive-encounters-during-pok-mon-go-s-wint",
+   "aliases": [],
+   "family": "other",
+   "title": "Unwrap festive encounters during Pokémon GO’s Winter Holiday event!",
+   "dateText": "",
+   "completeness": "partial",
+   "lifecycle": "announced",
+   "attendance": "",
+   "location": null,
+   "image": "https://lh3.googleusercontent.com/DeMWFKDLWkSmVTJCesyqs8nOdymfEpd9mB2nsdCZHHun8SIu8K7zjt7rFVv6KEsiLG5ntO924dy1t8ty96N31ERL4oIxzehGYmkhBrBTWQ",
+   "notes": [],
+   "internalValidation": {
+    "warnings": [],
+    "lifecycleDeclared": false,
+    "highlights": [],
+    "conflicts": [],
+    "fields": {
+     "bonuses": [
+      {
+       "text": "Reach Major Milestones on your event GO Pass to unlock the following bonuses.",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Rank 1: 1/2 Egg Hatch Distance when Eggs are placed in an Incubator during the event.",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Rank 1: GO Pass Deluxe: 2× Stardust from opening Gifts.",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Rank 20: 1.5× XP from Raid Battles.",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Rank 20: GO Pass Deluxe: One additional free Raid Pass per day from spinning Gym Photo Discs.",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Additional GO Pass tasks will be available starting Friday, December 25, 2026, at 10:00 a.m. local time.",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      }
+     ],
+     "featured": [
+      {
+       "text": "New costumed Pokémon will appear during this event!",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Tangela wearing holiday attire* Tangrowth wearing holiday attire* Paldean Wooper wearing holiday attire* Clodsire wearing holiday attire*",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Super Max Debut",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Starting with the Winter Holiday event, you’ll be able to increase Mega Glalie’s Mega Level all the way up to Super Max Level for the first time in Pokémon GO! Learn more here .",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Glalie will now be able to use an additional Charged Attack, Ice Beam+, when it’s Mega Evolved.",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Trainer Battles : 80 power",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Raid Battles : 170 power",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "The power of this attack will increase with the Pokémon’s Mega Level!",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Remember: You must increase a Pokémon’s Mega Level to the third level, Max, before you can increase it to Super Max.",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "To help your Pokémon reach Super Max Level, Mega Evolving alone won’t be enough—you’ll need to use that Pokémon’s Mega Energy to power it up!",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Complete Pass Tasks to rank up your GO Pass to earn the following rewards.",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Encounters with event-themed Pokémon",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Premium Battle Pass",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Golden Razz Berries",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      }
+     ],
+     "raids": [
+      {
+       "text": "The following Pokémon will appear in raids.",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "One-Star Raids Dedenne wearing holiday attire* Wooloo wearing holiday attire* Rolycoly*",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Three-Star Raids Sudowoodo wearing holiday attire* Tangrowth wearing holiday attire* Charjabug wearing holiday attire* Clodsire wearing holiday attire*",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      }
+     ],
+     "eggs": [],
+     "research": [
+      {
+       "text": "Event-themed Field Research tasks will be available.",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Complete Field Research tasks to earn encounters with event-themed Pokémon, including Swinub*, Delibird wearing a holiday ribbon*, Cetoddle*, and more! Some Field Research tasks will also award Glalie Mega Energy.",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      }
+     ],
+     "shiny": [
+      {
+       "text": "For the first time in Pokémon GO, you’ll be able to encounter Shiny Rolycoly—if you’re lucky!",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      }
+     ],
+     "moves": [],
+     "costumes": [
+      {
+       "text": "Tangela wearing holiday attire* Tangrowth wearing holiday attire* Paldean Wooper wearing holiday attire* Clodsire wearing holiday attire*",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "One-Star Raids Dedenne wearing holiday attire* Wooloo wearing holiday attire* Rolycoly*",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Three-Star Raids Sudowoodo wearing holiday attire* Tangrowth wearing holiday attire* Charjabug wearing holiday attire* Clodsire wearing holiday attire*",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Complete Field Research tasks to earn encounters with event-themed Pokémon, including Swinub*, Delibird wearing a holiday ribbon*, Cetoddle*, and more! Some Field Research tasks will also award Glalie Mega Energy.",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      }
+     ],
+     "tickets": [
+      {
+       "text": "From Tuesday, December 22, at 10:00 a.m. to Monday, December 28, 2026, at 8:00 p.m. local time, the GO Pass and GO Pass Deluxe for Winter Holiday will be available in Pokémon GO!",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "A GO Pass is a free, limited-time progression track available during a specified period. By collecting GO Points, you can increase your rank to earn rewards.",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Additionally, from Saturday, December 26, at 12:00 a.m. to Monday, December 28, 2026, at 8:00 p.m. local time, there’s no daily limit for how many GO Points you can earn!",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "For US$4.99*, Trainers can upgrade to the GO Pass Deluxe, a paid version of the GO Pass that offers upgraded rewards and faster progression.",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "For US$6.99*, Trainers can upgrade to the GO Pass Deluxe + 6 Ranks to also automatically earn enough GO Points to reach Rank 7.",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Rewards unlocked in the GO Pass will expire on Wednesday, December 30, 2026, at 8:00 p.m. local time, so be sure to claim your rewards before they’re gone!",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Availability of event tickets and the GO Pass Deluxe may vary by region.",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      }
+     ],
+     "dates": [
+      {
+       "text": "Tuesday, December 22, at 10:00 a.m. to Monday, December 28, 2026, at 8:00 p.m. local time",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "From Tuesday, December 22, at 10:00 a.m. to Monday, December 28, 2026, at 8:00 p.m. local time, the GO Pass and GO Pass Deluxe for Winter Holiday will be available in Pokémon GO!",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Additionally, from Saturday, December 26, at 12:00 a.m. to Monday, December 28, 2026, at 8:00 p.m. local time, there’s no daily limit for how many GO Points you can earn!",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Rewards unlocked in the GO Pass will expire on Wednesday, December 30, 2026, at 8:00 p.m. local time, so be sure to claim your rewards before they’re gone!",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      }
+     ],
+     "researchTasks": []
+    },
+    "info": [],
+    "detailRefs": [],
+    "legacyDates": {
+     "start": "2026-12-22",
+     "end": "2026-12-28"
+    },
+    "imageReviewed": true,
+    "contentHash": "5d46ce17dd2c929972bf78997e32176aa609535f05ec073e8ec2c322d799d53f",
+    "revision": 1,
+    "amended": false,
+    "native": false,
+    "collection": "world-events"
+   },
+   "schedule": null,
+   "activities": [],
+   "bonuses": [
+    {
+     "text": "Reach Major Milestones on your event GO Pass to unlock the following bonuses.",
+     "sources": [
+      "official"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Rank 1: 1/2 Egg Hatch Distance when Eggs are placed in an Incubator during the event.",
+     "sources": [
+      "official"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Rank 1: GO Pass Deluxe: 2× Stardust from opening Gifts.",
+     "sources": [
+      "official"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Rank 20: 1.5× XP from Raid Battles.",
+     "sources": [
+      "official"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Rank 20: GO Pass Deluxe: One additional free Raid Pass per day from spinning Gym Photo Discs.",
+     "sources": [
+      "official"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Additional GO Pass tasks will be available starting Friday, December 25, 2026, at 10:00 a.m. local time.",
+     "sources": [
+      "official"
+     ],
+     "status": "official"
+    }
+   ],
+   "research": [
+    {
+     "text": "Event-themed Field Research tasks will be available.",
+     "sources": [
+      "official"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Complete Field Research tasks to earn encounters with event-themed Pokémon, including Swinub*, Delibird wearing a holiday ribbon*, Cetoddle*, and more! Some Field Research tasks will also award Glalie Mega Energy.",
+     "sources": [
+      "official"
+     ],
+     "status": "official"
+    }
+   ],
+   "passes": [],
+   "tickets": [
+    {
+     "text": "From Tuesday, December 22, at 10:00 a.m. to Monday, December 28, 2026, at 8:00 p.m. local time, the GO Pass and GO Pass Deluxe for Winter Holiday will be available in Pokémon GO!",
+     "sources": [
+      "official"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "A GO Pass is a free, limited-time progression track available during a specified period. By collecting GO Points, you can increase your rank to earn rewards.",
+     "sources": [
+      "official"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Additionally, from Saturday, December 26, at 12:00 a.m. to Monday, December 28, 2026, at 8:00 p.m. local time, there’s no daily limit for how many GO Points you can earn!",
+     "sources": [
+      "official"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "For US$4.99*, Trainers can upgrade to the GO Pass Deluxe, a paid version of the GO Pass that offers upgraded rewards and faster progression.",
+     "sources": [
+      "official"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "For US$6.99*, Trainers can upgrade to the GO Pass Deluxe + 6 Ranks to also automatically earn enough GO Points to reach Rank 7.",
+     "sources": [
+      "official"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Rewards unlocked in the GO Pass will expire on Wednesday, December 30, 2026, at 8:00 p.m. local time, so be sure to claim your rewards before they’re gone!",
+     "sources": [
+      "official"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Availability of event tickets and the GO Pass Deluxe may vary by region.",
+     "sources": [
+      "official"
+     ],
+     "status": "official"
+    }
+   ],
+   "sources": [
+    {
+     "id": "official",
+     "name": "Pokémon GO (official)",
+     "url": "https://pokemongo.com/news/winter-holiday-2026/"
+    },
+    {
+     "id": "leekduck",
+     "name": "Leek Duck",
+     "url": "https://leekduck.com/events/winter-holiday-2026/",
+     "auto": true
+    },
+    {
+     "id": "official",
+     "name": "Pokémon GO (official)",
+     "trust": "official",
+     "url": "https://pokemongo.com/news/winter-holiday-2026/"
+    },
+    {
+     "url": "https://pokemongo.com/news/winter-holiday-2026/",
+     "name": "Event source"
+    }
+   ],
+   "pokemon": [],
+   "encounters": [],
+   "groups": {}
+  },
+  {
+   "schemaVersion": 1,
    "eventId": "w-winter-holiday",
    "aliases": [],
    "family": "other",
@@ -110378,7 +113133,7 @@
    "lifecycle": "announced",
    "attendance": "",
    "location": null,
-   "image": null,
+   "image": "https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-12-22-winter-holiday-2026/winter-holiday-2026.jpg",
    "notes": [],
    "internalValidation": {
     "warnings": [],
@@ -114621,7 +117376,7 @@
    "lifecycle": "announced",
    "attendance": "in-person",
    "location": "Kaohsiung, Taiwan",
-   "image": null,
+   "image": "https://cdn.leekduck.com/assets/img/events/article-images/2027/2027-02-19-pokemon-go-tour-alola-kaohsiung-2027/pokemon-go-tour-alola-kaohsiung-2027.jpg",
    "notes": [],
    "internalValidation": {
     "warnings": [],
@@ -114630,19 +117385,431 @@
     "conflicts": [],
     "fields": {
      "bonuses": [],
-     "featured": [],
-     "raids": [],
-     "eggs": [],
-     "research": [],
-     "shiny": [],
-     "moves": [],
-     "costumes": [],
-     "tickets": [],
-     "dates": [
+     "featured": [
       {
-       "text": "Dates: February 19–21, 2027 Location: Kaohsiung, Taiwan Event hours: To be announced",
+       "text": "Choose your starting habitat when purchasing your ticket, then explore all four habitats around the venue.",
        "sources": [
         "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-go-tour-alola-kaohsiung-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Drampa and Dhelmise will be rarer encounters in all four habitats.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-go-tour-alola-kaohsiung-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Incense, including Daily Adventure Incense, will attract the four costumed Pikachu and these Unown:",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-go-tour-alola-kaohsiung-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Pikachu wearing Elio's cap",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-go-tour-alola-kaohsiung-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Pikachu wearing Selene's beanie",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-go-tour-alola-kaohsiung-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Alolan Rattata",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/ultra-night-pokemon-go-tour-alola-kaohsiung-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Some Trainers might even encounter the following Pokémon.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/ultra-night-pokemon-go-tour-alola-kaohsiung-2027/"
+       ],
+       "status": "single"
+      }
+     ],
+     "raids": [
+      {
+       "text": "Type: Null, Solgaleo, and Lunala will appear in five-star raids.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-go-tour-alola-kaohsiung-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Up to 18 free Raid Passes from spinning Photo Discs at Gyms.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-go-tour-alola-kaohsiung-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "5,000 additional XP for completing raids.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-go-tour-alola-kaohsiung-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "6 additional Candy for catching Pokémon from five-star and Ultra Beast raids.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-go-tour-alola-kaohsiung-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "The following Ultra Beasts will appear in five-star raids, rotating in this order during event hours.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/ultra-night-pokemon-go-tour-alola-kaohsiung-2027/"
+       ],
+       "status": "single"
+      }
+     ],
+     "eggs": [
+      {
+       "text": "The following Pokémon will hatch from Eggs obtained during the event.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-go-tour-alola-kaohsiung-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Alolan Sandshrew",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-go-tour-alola-kaohsiung-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Alolan Diglett",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-go-tour-alola-kaohsiung-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Alolan Geodude",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-go-tour-alola-kaohsiung-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "All four Oricorio styles and Comfey will be available. Shiny Comfey makes its Pokémon GO debut at the in-person events.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-go-tour-alola-kaohsiung-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Oricorio (Baile Style)",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-go-tour-alola-kaohsiung-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Oricorio (Pom-Pom Style)",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-go-tour-alola-kaohsiung-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Oricorio (Pa'u Style)",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-go-tour-alola-kaohsiung-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Oricorio (Sensu Style)",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-go-tour-alola-kaohsiung-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "1/4 Hatch Distance for Eggs placed in Incubators while the bonus is active.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-go-tour-alola-kaohsiung-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "3× Hatch XP.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-go-tour-alola-kaohsiung-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "3× Hatch Candy.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-go-tour-alola-kaohsiung-2027/"
+       ],
+       "status": "single"
+      }
+     ],
+     "research": [
+      {
+       "text": "The in-person event includes a Special Research story with an encounter with Type: Null. This story is different from the global event’s research.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-go-tour-alola-kaohsiung-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Complete shorter Timed Research in each of the venue’s four habitats to progress a larger Timed Research. Rewards include encounters with Tapu Koko, Tapu Lele, Tapu Bulu, and Tapu Fini.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-go-tour-alola-kaohsiung-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Event-themed Field Research offers encounters with the new costumed Pikachu.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-go-tour-alola-kaohsiung-2027/"
+       ],
+       "status": "single"
+      }
+     ],
+     "shiny": [
+      {
+       "text": "Type: Null will be available in five-star raids and event Special Research. To evolve Type: Null into Silvally, earn 20 hearts with it as your buddy and use 50 Candy.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-go-tour-alola-kaohsiung-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "All four Oricorio styles and Comfey will be available. Shiny Comfey makes its Pokémon GO debut at the in-person events.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-go-tour-alola-kaohsiung-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Ticket holders receive Masterwork Research leading to Shiny Poipole. It does not expire.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-go-tour-alola-kaohsiung-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Type: Null debuts with its Shiny form in five-star raids, and Shiny Comfey makes its Pokémon GO debut from 10 km Eggs.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-go-tour-alola-kaohsiung-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Your event ticket includes Masterwork Research that leads to an encounter with Shiny Poipole.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-go-tour-alola-kaohsiung-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "The four costumed Pikachu can also be Shiny. Their Shiny sprites will be added once they are available.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-go-tour-alola-kaohsiung-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Wild encounters with event Pokémon and an increased chance of encountering Shiny Pokémon.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-go-tour-alola-kaohsiung-2027/"
+       ],
+       "status": "single"
+      }
+     ],
+     "moves": [],
+     "costumes": [
+      {
+       "text": "Pikachu wearing costumes inspired by Elio and Selene will appear: Elio’s cap, Selene’s beanie, Elio’s hat, and Selene’s hat.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-go-tour-alola-kaohsiung-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Encounter these Pikachu through Incense, including Daily Adventure Incense, event Field Research, and up to 12 GO Snapshot surprises per day .",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-go-tour-alola-kaohsiung-2027/"
+       ],
+       "status": "single"
+      }
+     ],
+     "tickets": [
+      {
+       "text": "Dates: February 19–21, 2027 Location: Love River Bay and Pier-2 Art Center, Kaohsiung, Taiwan Event hours: 9:00 a.m. – 5:00 p.m. GMT+8 each day Ticket price: NT$818",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-go-tour-alola-kaohsiung-2027/",
+        "https://leekduck.com/events/ultra-night-pokemon-go-tour-alola-kaohsiung-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Ticket holders will receive the following bonuses during the in-person event:",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-go-tour-alola-kaohsiung-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Prices are in US dollars. Local pricing may vary.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-go-tour-alola-kaohsiung-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Ultra Night attendees receive the following bonuses during event hours.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/ultra-night-pokemon-go-tour-alola-kaohsiung-2027/"
+       ],
+       "status": "single"
+      }
+     ],
+     "dates": [
+      {
+       "text": "Dates: February 19–21, 2027 Location: Love River Bay and Pier-2 Art Center, Kaohsiung, Taiwan Event hours: 9:00 a.m. – 5:00 p.m. GMT+8 each day Ticket price: NT$818",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-go-tour-alola-kaohsiung-2027/",
+        "https://leekduck.com/events/ultra-night-pokemon-go-tour-alola-kaohsiung-2027/"
        ],
        "status": "single"
       }
@@ -114655,8 +117822,8 @@
      "end": "2027-02-21"
     },
     "imageReviewed": true,
-    "contentHash": "61cda57a1bfe5747641426372fd9873cfff0515f515b9d191498ad8f793eafa1",
-    "revision": 4,
+    "contentHash": "535b7a8c075e5500869431329beb08b76118c66590458730bb26a0e5d8a1252b",
+    "revision": 5,
     "amended": false,
     "native": false,
     "collection": "worldEvents"
@@ -114664,9 +117831,82 @@
    "schedule": null,
    "activities": [],
    "bonuses": [],
-   "research": [],
+   "research": [
+    {
+     "text": "The in-person event includes a Special Research story with an encounter with Type: Null. This story is different from the global event’s research.",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/pokemon-go-tour-alola-kaohsiung-2027/"
+     ],
+     "status": "single"
+    },
+    {
+     "text": "Complete shorter Timed Research in each of the venue’s four habitats to progress a larger Timed Research. Rewards include encounters with Tapu Koko, Tapu Lele, Tapu Bulu, and Tapu Fini.",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/pokemon-go-tour-alola-kaohsiung-2027/"
+     ],
+     "status": "single"
+    },
+    {
+     "text": "Event-themed Field Research offers encounters with the new costumed Pikachu.",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/pokemon-go-tour-alola-kaohsiung-2027/"
+     ],
+     "status": "single"
+    }
+   ],
    "passes": [],
-   "tickets": [],
+   "tickets": [
+    {
+     "text": "Dates: February 19–21, 2027 Location: Love River Bay and Pier-2 Art Center, Kaohsiung, Taiwan Event hours: 9:00 a.m. – 5:00 p.m. GMT+8 each day Ticket price: NT$818",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/pokemon-go-tour-alola-kaohsiung-2027/",
+      "https://leekduck.com/events/ultra-night-pokemon-go-tour-alola-kaohsiung-2027/"
+     ],
+     "status": "single"
+    },
+    {
+     "text": "Ticket holders will receive the following bonuses during the in-person event:",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/pokemon-go-tour-alola-kaohsiung-2027/"
+     ],
+     "status": "single"
+    },
+    {
+     "text": "Prices are in US dollars. Local pricing may vary.",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/pokemon-go-tour-alola-kaohsiung-2027/"
+     ],
+     "status": "single"
+    },
+    {
+     "text": "Ultra Night attendees receive the following bonuses during event hours.",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/ultra-night-pokemon-go-tour-alola-kaohsiung-2027/"
+     ],
+     "status": "single"
+    }
+   ],
    "sources": [
     {
      "id": "leekduck",
@@ -114677,11 +117917,676 @@
     {
      "url": "https://leekduck.com/events/pokemon-go-tour-alola-kaohsiung-2027/",
      "name": "Event source"
+    },
+    {
+     "id": "leekduck",
+     "name": "Leek Duck",
+     "trust": "community",
+     "url": "https://leekduck.com/events/ultra-night-pokemon-go-tour-alola-kaohsiung-2027/"
     }
    ],
-   "pokemon": [],
-   "encounters": [],
-   "groups": {}
+   "pokemon": [
+    {
+     "key": "102:base:none",
+     "speciesId": "102",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Exeggcute",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Exeggcute"
+    },
+    {
+     "key": "104:base:none",
+     "speciesId": "104",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Cubone",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Cubone"
+    },
+    {
+     "key": "172:base:none",
+     "speciesId": "172",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Pichu",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Pichu"
+    },
+    {
+     "key": "201:a:none",
+     "speciesId": "201",
+     "formId": "a",
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Unown A",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Unown A"
+    },
+    {
+     "key": "201:l:none",
+     "speciesId": "201",
+     "formId": "l",
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Unown L",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Unown L"
+    },
+    {
+     "key": "201:m:none",
+     "speciesId": "201",
+     "formId": "m",
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Unown M",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Unown M"
+    },
+    {
+     "key": "201:n:none",
+     "speciesId": "201",
+     "formId": "n",
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Unown N",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Unown N"
+    },
+    {
+     "key": "201:o:none",
+     "speciesId": "201",
+     "formId": "o",
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Unown O",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Unown O"
+    },
+    {
+     "key": "201:s:none",
+     "speciesId": "201",
+     "formId": "s",
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Unown S",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Unown S"
+    },
+    {
+     "key": "201:u:none",
+     "speciesId": "201",
+     "formId": "u",
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Unown U",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Unown U"
+    },
+    {
+     "key": "27:alola:none",
+     "speciesId": "27",
+     "formId": "alola",
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Alolan Sandshrew",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Alolan Sandshrew"
+    },
+    {
+     "key": "37:alola:none",
+     "speciesId": "37",
+     "formId": "alola",
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Alolan Vulpix",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Alolan Vulpix"
+    },
+    {
+     "key": "50:alola:none",
+     "speciesId": "50",
+     "formId": "alola",
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Alolan Diglett",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Alolan Diglett"
+    },
+    {
+     "key": "52:alola:none",
+     "speciesId": "52",
+     "formId": "alola",
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Alolan Meowth",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Alolan Meowth"
+    },
+    {
+     "key": "744:base:none",
+     "speciesId": "744",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Rockruff",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Rockruff"
+    },
+    {
+     "key": "74:alola:none",
+     "speciesId": "74",
+     "formId": "alola",
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Alolan Geodude",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Alolan Geodude"
+    },
+    {
+     "key": "757:base:none",
+     "speciesId": "757",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Salandit",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Salandit"
+    },
+    {
+     "key": "764:base:none",
+     "speciesId": "764",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Comfey",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Comfey"
+    },
+    {
+     "key": "771:base:none",
+     "speciesId": "771",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Pyukumuku",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Pyukumuku"
+    },
+    {
+     "key": "772:base:none",
+     "speciesId": "772",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Type: Null",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Type: Null"
+    },
+    {
+     "key": "776:base:none",
+     "speciesId": "776",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Turtonator",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Turtonator"
+    },
+    {
+     "key": "780:base:none",
+     "speciesId": "780",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Drampa",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Drampa"
+    },
+    {
+     "key": "781:base:none",
+     "speciesId": "781",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Dhelmise",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Dhelmise"
+    },
+    {
+     "key": "791:base:none",
+     "speciesId": "791",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Solgaleo",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Solgaleo"
+    },
+    {
+     "key": "792:base:none",
+     "speciesId": "792",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Lunala",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Lunala"
+    },
+    {
+     "key": "88:alola:none",
+     "speciesId": "88",
+     "formId": "alola",
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Alolan Grimer",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Alolan Grimer"
+    }
+   ],
+   "encounters": [
+    {
+     "identityKey": "102:base:none",
+     "method": "egg",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "104:base:none",
+     "method": "egg",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "172:base:none",
+     "method": "egg",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "27:alola:none",
+     "method": "egg",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "37:alola:none",
+     "method": "egg",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "50:alola:none",
+     "method": "egg",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "52:alola:none",
+     "method": "egg",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "74:alola:none",
+     "method": "egg",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "744:base:none",
+     "method": "egg",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "757:base:none",
+     "method": "egg",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "764:base:none",
+     "method": "egg",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "776:base:none",
+     "method": "egg",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "780:base:none",
+     "method": "egg",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "781:base:none",
+     "method": "egg",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "88:alola:none",
+     "method": "egg",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "201:a:none",
+     "method": "incense",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "201:l:none",
+     "method": "incense",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "201:m:none",
+     "method": "incense",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "201:n:none",
+     "method": "incense",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "201:o:none",
+     "method": "incense",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "201:s:none",
+     "method": "incense",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "201:u:none",
+     "method": "incense",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "771:base:none",
+     "method": "raid",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "772:base:none",
+     "method": "raid",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "791:base:none",
+     "method": "raid",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "792:base:none",
+     "method": "raid",
+     "activityId": "main",
+     "access": "unknown"
+    }
+   ],
+   "groups": {
+    "egg": [
+     {
+      "identityKey": "102:base:none",
+      "method": "egg",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "104:base:none",
+      "method": "egg",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "172:base:none",
+      "method": "egg",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "27:alola:none",
+      "method": "egg",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "37:alola:none",
+      "method": "egg",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "50:alola:none",
+      "method": "egg",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "52:alola:none",
+      "method": "egg",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "74:alola:none",
+      "method": "egg",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "744:base:none",
+      "method": "egg",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "757:base:none",
+      "method": "egg",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "764:base:none",
+      "method": "egg",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "776:base:none",
+      "method": "egg",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "780:base:none",
+      "method": "egg",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "781:base:none",
+      "method": "egg",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "88:alola:none",
+      "method": "egg",
+      "activityId": "main",
+      "access": "unknown"
+     }
+    ],
+    "incense": [
+     {
+      "identityKey": "201:a:none",
+      "method": "incense",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "201:l:none",
+      "method": "incense",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "201:m:none",
+      "method": "incense",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "201:n:none",
+      "method": "incense",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "201:o:none",
+      "method": "incense",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "201:s:none",
+      "method": "incense",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "201:u:none",
+      "method": "incense",
+      "activityId": "main",
+      "access": "unknown"
+     }
+    ],
+    "raid": [
+     {
+      "identityKey": "771:base:none",
+      "method": "raid",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "772:base:none",
+      "method": "raid",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "791:base:none",
+      "method": "raid",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "792:base:none",
+      "method": "raid",
+      "activityId": "main",
+      "access": "unknown"
+     }
+    ]
+   }
   },
   {
    "schemaVersion": 1,
