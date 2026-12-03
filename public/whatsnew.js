@@ -128,6 +128,9 @@
   function ready() {
     if (ran) return;
     var X = window.GODASH, state = X && X.eventsState ? X.eventsState() : 'pending', list = X && X.events ? X.events() : [];
+    /* Wait for the catalogue to join the list too: dated catalogue-only events are added a moment after the feed, and a
+       list saved before them would call them new on the next visit. */
+    if (X && X.catalogueSynced && !X.catalogueSynced()) return;
     if ((state === 'live' || state === 'curated') && list && list.length >= 10) { ran = true; try { run(list); } catch (e) { st.evDone = true; render(); } }
   }
   if (document.addEventListener) document.addEventListener('gofn-events-state', ready);
