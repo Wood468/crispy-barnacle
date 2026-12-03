@@ -4,7 +4,7 @@
   'use strict';
   var $ = function (id) { return document.getElementById(id); };
   var esc = window.GOLIB.esc;
-  var items = [], decided = {}, decs = {}, msg = '', shown = 10, loadToken = 0, loadedForOwner = false, undos = [], decsOk = false, chains = {}, capped = false, pendingDiscard = {}, recheck = {}, queueFailed = false;
+  var items = [], decided = {}, decs = {}, msg = '', msgFor = null, msgScroll = false, shown = 10, loadToken = 0, loadedForOwner = false, undos = [], decsOk = false, chains = {}, capped = false, pendingDiscard = {}, recheck = {}, queueFailed = false;
   /* GET /api/ig-decisions returns only the newest rows: src/worker.js igDecisions() runs "ORDER BY at DESC LIMIT 500" and has no per-picture query.
      A list this long may be cut off, so a picture missing from it is UNKNOWN (it may hold an older decision), never "nothing stored". */
   var DECISIONS_CAP = 500;
@@ -22,7 +22,7 @@
   function pin() { try { return localStorage.getItem('gofn-pin') || ''; } catch (e) { return ''; } }
   function isOwner() { return document.documentElement.getAttribute('data-role') === 'owner'; }
   function hideOwnerUi() {
-    loadToken++; loadedForOwner = false; items = []; decided = {}; decs = {}; msg = ''; decsOk = false; capped = false; queueFailed = false; pendingDiscard = {}; recheck = {}; clearUndo();
+    loadToken++; loadedForOwner = false; items = []; decided = {}; decs = {}; msg = ''; msgFor = null; msgScroll = false; decsOk = false; capped = false; queueFailed = false; pendingDiscard = {}; recheck = {}; clearUndo();
     var a = $('hireview'); if (a) a.hidden = true;
     var c = $('igcount'); if (c) c.hidden = true;
     var b = $('igbanner'); if (b) b.remove();
@@ -277,6 +277,30 @@
       + '<p class="note" style="margin:0 0 8px">Discord and Telegram pictures appear here until you link them. Check the image text and date before approving; Event, Pokémon and Season attachments require your approval.</p>'
       + capNote + (msg ? '<p class="igr-msg" role="status">' + esc(msg) + '</p>' : '') + open.slice(0, shown).map(function (it) { return card(it, eligibleBosses, eligibleEvents); }).join('') + (open.length > shown ? '<button type="button" class="pill all" data-ig-more="1">Show 10 more (' + (open.length - shown) + ' left)</button>' : '') + queueRetry + '</div></details>'
       + (linked.length ? '<details class="dd"' + (keepLinked ? ' open' : '') + ' id="iglinked"><summary>Linked infographics <span class="cnt">' + linked.length + '</span></summary><div class="body"><p class="note" style="margin:0 0 8px">Tap ✕ to unlink from one event, add more events, or discard. Changes reach the event within a few hours.</p>' + linked.map(function (it) { return linkedCard(it, eligibleBosses, eligibleEvents); }).join('') + '</div></details>' : '');
+    showMsgByCard(host);
+  }
+  /* The list-top message is off-screen on a phone, so a card button that only set it looked like it did nothing.
+     The first message after a card tap is bound to that card and shown on it, or, when the card has moved (for
+     example into the closed Linked list), in the place it left. Any other message stays at the top of the list.
+     Only the render made during the tap itself may scroll, and only when the message is off-screen: a late reply
+     from the site never moves the page. */
+  function showMsgByCard(host) {
+    var top = host.querySelector('.igr-msg[role="status"]:not(.igr-cap)'), scroll = msgScroll;
+    msgScroll = false;
+    if (!top || !msgFor) return;
+    if (!msgFor.text) msgFor.text = msg;
+    else if (msgFor.text !== msg) { msgFor = null; return; }
+    var visibleCard = function (id) {
+      return id && Array.prototype.filter.call(host.querySelectorAll('.igr'), function (c) { return c.getAttribute('data-id') === id && !c.closest('details:not([open])'); })[0];
+    };
+    var card = visibleCard(msgFor.id), next = visibleCard(msgFor.next), prev = visibleCard(msgFor.prev);
+    if (card) card.querySelector('.igr-b').insertBefore(top, card.querySelector('.igr-b').children[1] || null);
+    else if (next) next.parentNode.insertBefore(top, next);
+    else if (prev) prev.parentNode.insertBefore(top, prev.nextSibling);
+    else return;
+    top.setAttribute('data-ig-msg-for', msgFor.id);
+    var r = top.getBoundingClientRect();
+    if (scroll && (r.top < 0 || r.bottom > window.innerHeight)) top.scrollIntoView({ block: 'nearest' });
   }
   function send(it, status, eventId, title, note, specifiedTargets) {
     if (!isOwner()) { hideOwnerUi(); return; }
@@ -329,6 +353,15 @@
   document.addEventListener('click', function (e) { if (e.target.closest && (e.target.closest('#igbanner') || e.target.closest('#hireview'))) gotoReview(); });
   window.addEventListener('hashchange', function () { if (location.hash === '#review') gotoReview(); });
   document.addEventListener('click', function (e) {
+    var tapped = e.target.closest && e.target.closest('.igr button');
+    if (tapped) {
+      /* A new card action replaces the previous message; remember the card and its neighbours so the reply can be shown in place. */
+      var c = tapped.closest('.igr'), sib = function (el, dir) { do el = el[dir]; while (el && !(el.classList && el.classList.contains('igr'))); return el && el.getAttribute('data-id'); };
+      msg = ''; msgFor = { id: c.getAttribute('data-id'), next: sib(c, 'nextElementSibling'), prev: sib(c, 'previousElementSibling') }; msgScroll = true;
+    } else if (!(e.target.closest && e.target.closest('.igr'))) { msgFor = null; msgScroll = false; }
+    try { reviewClick(e); } finally { msgScroll = false; }
+  });
+  function reviewClick(e) {
     if (e.target.closest && e.target.closest('[data-ig-undo]')) return undoDiscard();
     if (e.target.closest && e.target.closest('[data-ig-retry]')) return retryLoad();
     if (e.target.closest && e.target.closest('[data-ig-more]')) { shown += 10; return render(); }
@@ -374,7 +407,6 @@
           msg = 'Choose a current or upcoming season.';
           return render();
         }
-        if (!it.creator) { msg = 'Creator attribution is required before approving this season infographic.'; return render(); }
         if (!targets.some(function (t) { return t.type === 'season' && t.seasonId === seasonId; })) {
           targets.push({ type: 'season', seasonId: seasonId });
         }
@@ -382,7 +414,7 @@
         targets = targets.filter(function (t) { return t.seasonId !== seasonRemove.getAttribute('data-ig-season-unlink'); });
       }
       return targets.length || saved.eventId
-        ? send(it, 'approved', saved.eventId || '', saved.eventTitle || '', undefined, targets)
+        ? send(it, 'approved', saved.eventId || '', saved.eventTitle || '', seasonSave ? 'Attached to the season. It shows on the season after the next scheduled update.' : undefined, targets)
         : send(it, 'unlinked');
     }
     var un = e.target.closest('[data-ig-unlink]');
@@ -402,7 +434,7 @@
       if (!o || !o.value) { msg = 'Choose an event first.'; return render(); }
       var pk = picks(o); send(it, 'approved', pk.map(function (x) { return x.id; }).join(','), pk.map(function (x) { return x.title; }).join(' | '));
     }
-  });
+  }
   /* "Check Discord now": the Worker looks at the Discord channel straight away instead of waiting for the hourly run, and says what it did. */
   /* The review box lives at the top of the Menu tab; it is created here the first time it is needed (the button must not wait for the picture list to load). */
   function ensureHost() {
@@ -436,7 +468,7 @@
   function load() {
     if (!isOwner()) { hideOwnerUi(); return; }
     if (loadedForOwner) return;
-    loadedForOwner = true;
+    loadedForOwner = true; msgFor = null; msgScroll = false;
     var token = ++loadToken;
     mountDiscord();
     Promise.all([

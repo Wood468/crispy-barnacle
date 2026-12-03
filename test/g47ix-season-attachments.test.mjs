@@ -96,6 +96,18 @@ test("season titles coexist under one stable ID and persist with existing Pokém
   assert.deepEqual(decision.targets, [target]);
 });
 
+test("season art without a named creator is published with a neutral credit, never a guessed one", () => {
+  const target = { type: "season", seasonId: season.id };
+  const reg = { candidates: [
+    { id: "tg:1", title: "Season eggs", creator: "", source: "telegram", stagedPath: "/infographics/g47ix/tg-1.webp", decision: "pending" },
+    { id: "discord:2", title: "Season bonuses", creator: "Named artist", stagedPath: "/infographics/g47ix/d-2.webp", decision: "pending" }
+  ] }, info = {};
+  const out = applyDecisions(reg, info, ["tg:1", "discord:2"].map(id => ({ id, status: "approved", targets: [target] })),
+    "2026-12-02", () => null, id => id === season.id ? season : null);
+  assert.equal(out.published.length, 2);
+  assert.deepEqual(info.seasons[season.id].infographics.map(image => image.source), ["Community infographic", "Named artist"]);
+});
+
 test("a shared announcement does not merge different dates or simultaneous city stops", () => {
   const sourceUrl = "https://pokemongo.com/news/alola-tour/";
   const west = { id: "west", t: "GO Tour Alola: Los Angeles", place: "Los Angeles", s: "2027-02-19", e: "2027-02-21", sourceUrl };
