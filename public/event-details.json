@@ -23188,7 +23188,11 @@
      },
      "conflicts": []
     },
-    "schedule": null,
+    "schedule": {
+     "start": "2026-12-02T18:00",
+     "end": "2026-12-02T19:00",
+     "timeBasis": "player-local"
+    },
     "activities": [],
     "bonuses": [],
     "research": [],
