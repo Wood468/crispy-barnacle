@@ -28,6 +28,39 @@ function passFields(tickets){
  (tickets||[]).forEach(function(row){var value=typeof row==='string'?row:row&&row.text||'',m=/^Rank (\d+)(?:\s+(Deluxe))?\s*:\s*(.+)$/i.exec(value);if(!m){other.push(row);return;}var rank=+m[1],stage=stages.get(rank)||{rank:rank};var pair=/^Free:\s*(.*?)\s*\|\s*Deluxe:\s*(.*)$/i.exec(m[3]);if(pair){stage.free=splitRewards(pair[1]);stage.deluxe=splitRewards(pair[2]);}else if(m[2])stage.deluxe=splitRewards(m[3]);else stage.rewards=splitRewards(m[3]);stages.set(rank,stage);});
  return {tickets:other,passes:stages.size?[{title:'GO Pass rewards',stages:Array.from(stages.values()).sort(function(a,b){return a.rank-b.rank;})}]:[]};
 }
+/* A Pokémon tied to a dated activity (for example one day of a two-day event) is shown in that activity. Its no-day
+   encounter for the same method is a duplicate only when the dated activities carrying that method together cover every
+   date of the event; otherwise the Pokémon may also appear on other days, so the no-day encounter stays. A specific
+   access on a dropped encounter ("If you're lucky") moves onto the dated encounters. pokemonRefs are read here as well,
+   because the contract only expands them later; both use the contract's normaliser. */
+function eventDates(start,end){
+ var s=text(start).slice(0,10),e=text(end).slice(0,10),out=[];
+ if(!/^\d{4}-\d{2}-\d{2}$/.test(s)||!/^\d{4}-\d{2}-\d{2}$/.test(e))return out;
+ for(var t=Date.parse(s+'T00:00:00Z'),last=Date.parse(e+'T00:00:00Z');t<=last&&out.length<400;t+=86400000)out.push(new Date(t).toISOString().slice(0,10));
+ return out;
+}
+function dropSupersededMain(edges,activities,span){
+ var days=span?eventDates(span.start,span.end):[];if(!days.length)return edges;
+ var dated=new Map();(activities||[]).forEach(function(a){if(a&&a.id&&a.id!=='main'&&a.schedule&&a.schedule.start&&a.schedule.end)dated.set(a.id,a);});
+ if(!dated.size)return edges;
+ var byMethod=new Map();
+ function note(identityKey,method,activity){
+  var m=byMethod.get(method);if(!m){m={dates:new Set(),members:new Map()};byMethod.set(method,m);}
+  eventDates(activity.schedule.start,activity.schedule.end).forEach(function(d){m.dates.add(d);});
+  var key=C.encounterKey(identityKey,method),list=m.members.get(key)||[];if(list.indexOf(activity.id)<0)list.push(activity.id);m.members.set(key,list);
+ }
+ dated.forEach(function(a){var method=C.activityMethod(a);(a.pokemonRefs||[]).forEach(function(key){note(key,method,a);});});
+ edges.forEach(function(e){if(e&&e.activityId&&dated.has(e.activityId))note(e.identityKey,text(e.method),dated.get(e.activityId));});
+ var out=[],moved=[];
+ edges.forEach(function(e){
+  var main=e&&(!e.activityId||e.activityId==='main'),method=e&&text(e.method),m=main&&byMethod.get(method),key=main&&C.encounterKey(e.identityKey,method);
+  var covered=m&&days.every(function(d){return m.dates.has(d);}),targets=covered&&m.members.get(key);
+  if(!targets){out.push(e);return;}
+  var access=C.specificAccess(e.access);
+  if(access)targets.forEach(function(activityId){moved.push({identityKey:e.identityKey,method:method,activityId:activityId,access:access});});
+ });
+ return out.concat(moved);
+}
 function adapt(ev,details,info){
  if(ev.schemaVersion===1){var raw=Object.assign({},ev,{pokemon:(ev.pokemon||[]).map(function(p){return p.name?p:Object.assign({},p,{name:names[String(p.speciesId)]||String(p.speciesId)});})});return C.normalize(raw);}
  details=details||{};info=info||{};var id=text(ev.id||ev.eventId),title=text(ev.name||ev.t||ev.title);if(!id||!title)throw Error('Event requires a stable source ID and title');
@@ -35,7 +68,7 @@ function adapt(ev,details,info){
  // Explicit structured Pokémon and methods are authoritative. Legacy featured art stays in "Featured Pokémon".
  (details.pokemon||[]).concat(ev.pokemon||ev.featured||ev.art||[]).flatMap(function(item){if(typeof item==='string')return item.split(/,\s*|\s+and\s+/i);if(item&&typeof item.name==='string'&&/,|\s+and\s+/i.test(item.name))return item.name.split(/,\s*|\s+and\s+/i).map(function(name){return Object.assign({},item,{name:name});});return [item];}).filter(function(item){var name=typeof item==='string'?item:item&&item.name||item&&item.n||'';return !/\ball (?:four|[2-9]|forms|formes)\b/i.test(name);}).forEach(function(item){var p=pokemon(item);if(!p.speciesId)return;roster.push(p);var methods=typeof item==='object'&&Array.isArray(item.methods)?item.methods:[];if(typeof item==='object'&&item.role==='raid_boss')methods=['raid'];if(typeof item==='object'&&item.role==='max_boss')methods=['max'];if(!methods.length)methods=['other'];methods.forEach(function(method){edges.push({identityKey:p.key,method:method,activityId:typeof item==='object'?item.activityId:undefined,access:typeof item==='object'?item.access:undefined});});});
  (details.encounters||[]).concat(ev.encounters||[]).forEach(function(edge){edges.push(edge);});
- var rosterIndex=new Map();roster.forEach(function(p){var prior=rosterIndex.get(p.key);rosterIndex.set(p.key,prior?Object.assign({},p,prior,{assetKey:prior.assetKey||p.assetKey}):p);});roster=Array.from(rosterIndex.values());var explicit=new Set(edges.filter(function(e){return e.method!=='other';}).map(function(e){return e.identityKey;}));edges=edges.filter(function(e){return e.method!=='other'||!explicit.has(e.identityKey);});
+ var rosterIndex=new Map();roster.forEach(function(p){var prior=rosterIndex.get(p.key);rosterIndex.set(p.key,prior?Object.assign({},p,prior,{assetKey:prior.assetKey||p.assetKey}):p);});roster=Array.from(rosterIndex.values());var explicit=new Set(edges.filter(function(e){return e.method!=='other';}).map(function(e){return e.identityKey;}));edges=edges.filter(function(e){return e.method!=='other'||!explicit.has(e.identityKey);});edges=dropSupersededMain(edges,activities,schedule(ev)||{start:wall(ev.s||ev.start),end:wall(ev.e||ev.end)});
  var notes=(ev.notes||ev.p||[]).filter(function(n){return typeof n==='string'&&!(lib.isPlaceholder&&lib.isPlaceholder(n));});
  var rows={};Object.keys(fields).forEach(function(k){rows[k]=(fields[k]||[]).filter(function(r){return r&&text(r.text);});});
  var result={schemaVersion:1,eventId:id,aliases:unique([].concat(ev.aliases||[],ev.aliasIds||[],details.aliases||[]).filter(Boolean)),family:C.classify(title,ev.kind),title:title,lifecycle:ev.lifecycle||'announced',attendance:lib.attendanceOf(ev)==='in-person'?'in-person':'',location:ev.location||ev.place||ev.where||ev.region||null,image:text(ev.img||ev.image||details.image)||null,notes:notes,schedule:null,pokemon:unique(roster),encounters:edges,activities:activities,bonuses:unique([].concat(ev.bonuses||[],rows.bonuses||[])),research:unique([].concat(details.researchTasks||[],rows.research||[])),passes:ev.passes||[],tickets:unique([].concat(ev.tickets||[],rows.tickets||[])),sources:unique([].concat(ev.sources||[],details.sources||[],info.source?[info.source]:[],ev.link||ev.sourceUrl?[{url:ev.link||ev.sourceUrl,name:ev.source||'Event source'}]:[])),internalValidation:{highlights:Array.isArray(details.highlights)?details.highlights:[],warnings:[],lifecycleDeclared:typeof ev.lifecycle==='string',conflicts:[].concat(details.conflicts||[],details.encounterConflicts||[]),fields:rows,info:info.info||[],detailRefs:[].concat(ev.detailIds||[],ev.season&&ev.season.detailId||[]),legacyDates:{start:wall(ev.s||ev.start),end:wall(ev.e||ev.end)}}};
@@ -44,7 +77,7 @@ function adapt(ev,details,info){
 }
 function retain(previous,next){if(!previous)return next;if(previous.eventId!==next.eventId)throw Error('Cannot retain data across identities');var out=Object.assign({},next);if(previous.internalValidation&&previous.internalValidation.imageReviewed&&!(next.internalValidation&&next.internalValidation.imageReviewed)){out.image=previous.image||null;out.internalValidation=Object.assign({},next.internalValidation,{imageReviewed:true});}if(previous.lifecycle==='cancelled'&&!(next.internalValidation&&next.internalValidation.lifecycleDeclared))out.lifecycle='cancelled';if(next.lifecycle!=='cancelled'&&next.completeness!=='complete'){
  ['bonuses','research','passes','tickets','notes'].forEach(function(k){if(!out[k]||!out[k].length)out[k]=(previous[k]||[]).slice();});
- if(next.completeness!=='complete'){var seen=new Map();(previous.pokemon||[]).concat(next.pokemon||[]).forEach(function(p){var old=seen.get(p.key);var merged=Object.assign({},old||{},p);if(old){['debut','boostedShiny','assetKey'].forEach(function(k){if(p[k]===null||p[k]===undefined)merged[k]=old[k];});if(p.shiny==='unknown'&&!(next.internalValidation&&next.internalValidation.conflicts||[]).some(function(c){return c.identityKey===p.key;}))merged.shiny=old.shiny;}seen.set(p.key,merged);});out.pokemon=Array.from(seen.values());out.encounters=unique((previous.encounters||[]).concat(next.encounters||[]));var acts=new Map();(previous.activities||[]).concat(next.activities||[]).forEach(function(a){acts.set(a.id,a);});out.activities=Array.from(acts.values());}
+ if(next.completeness!=='complete'){var seen=new Map();(previous.pokemon||[]).concat(next.pokemon||[]).forEach(function(p){var old=seen.get(p.key);var merged=Object.assign({},old||{},p);if(old){['debut','boostedShiny','assetKey'].forEach(function(k){if(p[k]===null||p[k]===undefined)merged[k]=old[k];});if(p.shiny==='unknown'&&!(next.internalValidation&&next.internalValidation.conflicts||[]).some(function(c){return c.identityKey===p.key;}))merged.shiny=old.shiny;}seen.set(p.key,merged);});out.pokemon=Array.from(seen.values());out.encounters=unique((previous.encounters||[]).concat(next.encounters||[]));var acts=new Map();(previous.activities||[]).concat(next.activities||[]).forEach(function(a){acts.set(a.id,a);});out.activities=Array.from(acts.values());out.encounters=dropSupersededMain(out.encounters,out.activities,out.schedule||previous.schedule||(next.internalValidation&&next.internalValidation.legacyDates));}
  if(!out.schedule)out.schedule=previous.schedule||null;if(!out.image&&!(next.internalValidation&&next.internalValidation.imageReviewed))out.image=previous.image||null;
  }out.aliases=unique((previous.aliases||[]).concat(next.aliases||[]));out.sources=unique((previous.sources||[]).concat(next.sources||[]));return C.normalize(out);}
 

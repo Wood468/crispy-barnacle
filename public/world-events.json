@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T06:41:28.880Z",
+ "updated": "2026-12-03T07:02:10.307Z",
  "events": [
   {
    "id": "w-pokemon-fossil-museum-2026",
@@ -745,6 +745,104 @@
    "seen": "2026-12-03"
   },
   {
+   "id": "w-tropical-paradise",
+   "name": "Tropical Paradise",
+   "place": "",
+   "area": "Worldwide",
+   "scope": "global",
+   "start": "2026-12-01",
+   "end": "2026-12-07",
+   "datesKnown": true,
+   "sources": [
+    {
+     "id": "leekduck",
+     "name": "Leek Duck",
+     "url": "https://leekduck.com/events/tropical-paradise-2026/",
+     "auto": true
+    }
+   ],
+   "status": "single",
+   "seen": "2026-12-01"
+  },
+  {
+   "id": "w-a-refreshed-ticketing-experience-is-here-just-in-t",
+   "name": "A refreshed ticketing experience is here—just in time for Pokémon GO Tour: Alola",
+   "place": "Kaohsiung, Taiwan",
+   "area": "Asia",
+   "scope": "regional",
+   "start": "2026-12-02",
+   "end": "2026-12-02",
+   "datesKnown": true,
+   "sources": [
+    {
+     "id": "official",
+     "name": "Pokémon GO (official)",
+     "url": "https://pokemongo.com/news/live-events-ticketing-improvements-2026/"
+    }
+   ],
+   "status": "official",
+   "seen": "2026-12-03"
+  },
+  {
+   "id": "w-live-events-ticketing-improvements",
+   "name": "Live Events Ticketing Improvements",
+   "place": "South Korea",
+   "area": "Asia",
+   "scope": "regional",
+   "start": "2026-12-03",
+   "end": "2026-12-03",
+   "datesKnown": true,
+   "sources": [
+    {
+     "id": "official",
+     "name": "Pokémon GO (official)",
+     "url": "https://pokemongo.com/ko/news/live-events-ticketing-improvements-2026/"
+    }
+   ],
+   "status": "official",
+   "seen": "2026-12-02"
+  },
+  {
+   "id": "w-max-battle-day-december",
+   "name": "Max Battle Day December",
+   "place": "",
+   "area": "Worldwide",
+   "scope": "global",
+   "start": "2026-12-05",
+   "end": "2026-12-05",
+   "datesKnown": true,
+   "sources": [
+    {
+     "id": "leekduck",
+     "name": "Leek Duck",
+     "url": "https://leekduck.com/events/max-battle-day-december-2026/",
+     "auto": true
+    }
+   ],
+   "status": "single",
+   "seen": "2026-11-10"
+  },
+  {
+   "id": "w-pokemon-champions-celebration-event",
+   "name": "Pokemon Champions Celebration Event",
+   "place": "",
+   "area": "Worldwide",
+   "scope": "global",
+   "start": "2026-12-08",
+   "end": "2026-12-14",
+   "datesKnown": true,
+   "sources": [
+    {
+     "id": "leekduck",
+     "name": "Leek Duck",
+     "url": "https://leekduck.com/events/pokemon-champions-celebration-event-2026/",
+     "auto": true
+    }
+   ],
+   "status": "single",
+   "seen": "2026-12-01"
+  },
+  {
    "id": "w-pok-mon-30th-anniversary-mall-exploration-sm-north",
    "name": "Pokémon 30th Anniversary Mall Exploration: SM North EDSA",
    "place": "Philippines (SM North EDSA)",
@@ -783,8 +881,68 @@
    "seen": "2026-12-03"
   },
   {
+   "id": "w-december-communityday2026",
+   "name": "December Communityday2026",
+   "place": "",
+   "area": "Worldwide",
+   "scope": "global",
+   "start": "2026-12-12",
+   "end": "2026-12-13",
+   "datesKnown": true,
+   "sources": [
+    {
+     "id": "leekduck",
+     "name": "Leek Duck",
+     "url": "https://leekduck.com/events/december-communityday2026/",
+     "auto": true
+    }
+   ],
+   "status": "single",
+   "seen": "2026-11-09"
+  },
+  {
+   "id": "w-choose-your-path-daydream-destinations",
+   "name": "Choose Your Path Daydream Destinations 2026 12 15",
+   "place": "",
+   "area": "Worldwide",
+   "scope": "global",
+   "start": "2026-12-15",
+   "end": "2026-12-21",
+   "datesKnown": true,
+   "sources": [
+    {
+     "id": "leekduck",
+     "name": "Leek Duck",
+     "url": "https://leekduck.com/events/choose-your-path-daydream-destinations-2026-12-15/",
+     "auto": true
+    }
+   ],
+   "status": "single",
+   "seen": "2026-12-01"
+  },
+  {
+   "id": "w-raid-day-december",
+   "name": "Raid Day December",
+   "place": "",
+   "area": "Worldwide",
+   "scope": "global",
+   "start": "2026-12-19",
+   "end": "2026-12-19",
+   "datesKnown": true,
+   "sources": [
+    {
+     "id": "leekduck",
+     "name": "Leek Duck",
+     "url": "https://leekduck.com/events/raid-day-december-2026/",
+     "auto": true
+    }
+   ],
+   "status": "single",
+   "seen": "2026-11-09"
+  },
+  {
    "id": "w-unwrap-festive-encounters-during-pok-mon-go-s-wint",
-   "name": "Unwrap festive encounters during Pokémon GO’s Winter Holiday event!",
+   "name": "Unwrap festive encounters during Pokémon GO’s Winter Holiday event",
    "place": "",
    "area": "Worldwide",
    "scope": "global",
@@ -796,12 +954,6 @@
      "id": "official",
      "name": "Pokémon GO (official)",
      "url": "https://pokemongo.com/news/winter-holiday-2026/"
-    },
-    {
-     "id": "leekduck",
-     "name": "Leek Duck",
-     "url": "https://leekduck.com/events/winter-holiday-2026/",
-     "auto": true
     }
    ],
    "status": "official",

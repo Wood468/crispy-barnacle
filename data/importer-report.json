@@ -1,5 +1,5 @@
 {
- "runAt": "2026-12-03T05:41:04.408Z",
+ "runAt": "2026-12-03T07:02:10.314Z",
  "artworkCoverage": {
   "selected": 39,
   "missing": 96,
@@ -14,13 +14,6 @@
     "name": "Orionids Meteor Shower: Minior Debut",
     "sources": [
      "https://pokemongohub.net/post/event/minior-showers-orionids-october-2026/"
-    ]
-   },
-   {
-    "id": "leekduck:raidhour20261202",
-    "name": "Regidrago Raid Hour",
-    "sources": [
-     "https://leekduck.com/events/raidhour20261202/"
     ]
    },
    {
@@ -294,6 +287,13 @@
     "name": "Mega Metagross in Mega Raids",
     "sources": [
      "https://leekduck.com/events/mega-metagross-in-mega-raids-november-2026/"
+    ]
+   },
+   {
+    "id": "leekduck:raidhour20261202",
+    "name": "Regidrago Raid Hour",
+    "sources": [
+     "https://leekduck.com/events/raidhour20261202/"
     ]
    },
    {
@@ -709,7 +709,7 @@
  "pagesRead": 80,
  "events": 137,
  "worldEvents": 70,
- "worldSnapshotUpdated": "2026-12-03T05:41:04.402Z",
+ "worldSnapshotUpdated": "2026-12-03T07:02:10.307Z",
  "worldIds": [
   "w-pokemon-fossil-museum-2026",
   "w-pok-mon-fossil-museum-2026",
@@ -906,6 +906,11 @@
    "source": "leekduck",
    "title": "Mega Metagross in Mega Raids",
    "url": "https://leekduck.com/events/mega-metagross-in-mega-raids-november-2026/"
+  },
+  {
+   "source": "leekduck",
+   "title": "Regidrago Raid Hour",
+   "url": "https://leekduck.com/events/raidhour20261202/"
   },
   {
    "source": "leekduck",
@@ -1410,8 +1415,8 @@
   "canonicalLinks": {
    "publication": "staging-only",
    "eligiblePages": 55,
-   "linkedPages": 52,
-   "unlinkedPages": 3,
+   "linkedPages": 51,
+   "unlinkedPages": 4,
    "ambiguousPages": 0,
    "duplicatePages": 0,
    "rejectedPages": 0,
@@ -1419,6 +1424,10 @@
     {
      "sourceUrl": "https://leekduck.com/events/clone-special-raid-day-2026",
      "expectedAlias": "leekduck:clone-special-raid-day-2026"
+    },
+    {
+     "sourceUrl": "https://leekduck.com/events/raidhour20261202",
+     "expectedAlias": "leekduck:raidhour20261202"
     },
     {
      "sourceUrl": "https://leekduck.com/events/shadow-tornadus-incarnate-forme-in-shadow-raids-november-16-2026",
@@ -1613,7 +1622,7 @@
     }
    ],
    "normalizedCounts": {
-    "events": 52,
+    "events": 51,
     "benefits": 67,
     "featuredMoves": 0,
     "researchPrograms": 28,

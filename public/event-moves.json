@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T11:44:30.871Z",
+  "updated": "2026-12-02T12:08:08.162Z",
   "note": "Limited-time moves from events. Never part of a Pokémon's normal moveset; the app shows them only while the window is open. Written by scripts/event-moves.mjs.",
   "moves": [
     {
@@ -45,6 +45,66 @@
           "url": "https://pokemongo.com/news/communityday-november-2026-pawniard/"
         }
       ]
+    },
+    {
+      "id": "deccd:alolan-vulpix:alolan-ninetales:chilling-water",
+      "eventId": "deccd",
+      "eventName": "December Community Day",
+      "pokemon": "Alolan Vulpix",
+      "evolutionTarget": "Alolan Ninetales",
+      "move": "Chilling Water",
+      "moveKind": "charged",
+      "acquisition": "EVOLVE",
+      "windowStart": "2026-12-12T14:00",
+      "windowEnd": "2026-12-13T17:00",
+      "evolveProject": true,
+      "text": "Featured attacks when evolving from Sat Dec 12, 9 am to Sun Dec 13, 9 pm local time, including: Evolve Alolan Vulpix to get an Alolan Ninetales that knows the Charged Attack Chilling Water.",
+      "sources": []
+    },
+    {
+      "id": "deccd:drizzile:inteleon:hydro-cannon",
+      "eventId": "deccd",
+      "eventName": "December Community Day",
+      "pokemon": "Drizzile",
+      "evolutionTarget": "Inteleon",
+      "move": "Hydro Cannon",
+      "moveKind": "charged",
+      "acquisition": "EVOLVE",
+      "windowStart": "2026-12-12T14:00",
+      "windowEnd": "2026-12-13T17:00",
+      "evolveProject": true,
+      "text": "Evolve Drizzile to get an Inteleon that knows the Charged Attack Hydro Cannon.",
+      "sources": []
+    },
+    {
+      "id": "deccd:bisharp:kingambit:kowtow-cleave",
+      "eventId": "deccd",
+      "eventName": "December Community Day",
+      "pokemon": "Bisharp",
+      "evolutionTarget": "Kingambit",
+      "move": "Kowtow Cleave",
+      "moveKind": "charged",
+      "acquisition": "EVOLVE",
+      "windowStart": "2026-12-12T14:00",
+      "windowEnd": "2026-12-13T17:00",
+      "evolveProject": true,
+      "text": "Evolve Bisharp to get a Kingambit that knows the Charged Attack Kowtow Cleave.",
+      "sources": []
+    },
+    {
+      "id": "deccd:arctibax:baxcalibur:glaive-rush",
+      "eventId": "deccd",
+      "eventName": "December Community Day",
+      "pokemon": "Arctibax",
+      "evolutionTarget": "Baxcalibur",
+      "move": "Glaive Rush",
+      "moveKind": "charged",
+      "acquisition": "EVOLVE",
+      "windowStart": "2026-12-12T14:00",
+      "windowEnd": "2026-12-13T17:00",
+      "evolveProject": true,
+      "text": "Evolve Arctibax to get a Baxcalibur that knows the Charged Attack Glaive Rush.",
+      "sources": []
     },
     {
       "id": "deccd:vulpix:ninetales:energy-ball",
