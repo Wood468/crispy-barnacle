@@ -531,3 +531,335 @@ test("a research snapshot survives unless a fully healthy source parse proves it
   assert.deepEqual(preserveUnfetchedResearchTasks(fresh,before,missing).minior2.researchTasks,[{task:"Changed official task"}]);
   assert.deepEqual(preserveUnfetchedResearchTasks({minior2:{name:"Unrelated Event",researchTasks:[]}},before,missing).minior2.researchTasks,[]);
 });
+
+// RES-1 (Dec 2026 audit): the official "Choose Your Path ... during Daydream Destinations!" post (15-21 Dec) title-matched the
+// season and became the season record's only source, with the CYP dates and banner.
+test("a page dated inside a short part of a season never attaches to the season record", () => {
+  const season = { id: "leekduck:season-25-daydream-destinations", t: "Daydream Destinations", link: "https://leekduck.com/events/season-25-daydream-destinations/", start: "2026-12-01T10:00", end: "2027-03-01T10:00", detailIds: [] };
+  const cyp = { id: "cyp1", t: "Choose Your Path: Daydream Destinations (December)", link: "https://pokemongo.com/news/choose-your-path-daydream-destinations-2026/", start: "2026-12-15T10:00", end: "2026-12-21T20:00", detailIds: ["leekduck:choose-your-path-daydream-destinations-2026-12-15"], curated: true };
+  const page = { source: "official", url: "https://pokemongo.com/news/choose-your-path-daydream-destinations-2027/", title: "Choose your path during Daydream Destinations!",
+    fields: { dates: ["Tuesday, December 15, at 10:00 a.m. to Monday, December 21, at 8:00 p.m. local time"] } };
+  assert.equal(pickEvent(page, [season]), null, "no CYP record: the page stays unmatched (its own announcement), never the season");
+  assert.equal(pickEvent({ ...page, url: cyp.link }, [season, cyp]).event.id, "cyp1", "the CYP record that links the page gets it");
+  const ownPage = { ...page, url: "https://pokemongo.com/news/daydream-destinations-season/", title: "Daydream Destinations", fields: { dates: ["December 1, 2026, at 10:00 a.m. to March 1, 2027, at 10:00 a.m. local time"] } };
+  assert.equal(pickEvent(ownPage, [season, cyp]).event.id, season.id, "the season's own post (its full window) still matches the season");
+  const shortEvent = { id: "z", t: "Zorua Community Day", start: "2026-11-20T14:00", end: "2026-11-22T17:00" };
+  assert.equal(pickEvent({ url: "https://z.test/p/", title: "Zorua Community Day", fields: { dates: ["November 21, 2026"] } }, [shortEvent]).event.id, "z", "short events keep the plain overlap rule");
+});
+
+// RES-7 (Dec 2026 audit): duplicates of December Community Day and a stale "Max Battle Day" whose Leek Duck page redirects.
+import { absorbedRecord } from "../scripts/importer/run.mjs";
+import { stripSiteSuffix } from "../scripts/importer/text.mjs";
+import { createRequire } from "node:module";
+const { buildCatalogue } = createRequire(import.meta.url)("../scripts/event-experience/build-catalogue.cjs");
+test("official page titles lose the ' — Pokémon GO' suffix, and og:title wins in either attribute order", () => {
+  const raw = "Celebrate the year with every Pokémon from Community Days in 2026! — Pokémon GO";
+  assert.equal(stripSiteSuffix(raw), "Celebrate the year with every Pokémon from Community Days in 2026!");
+  assert.equal(pageTitle(`<html><head><title>${raw}</title></head></html>`), "Celebrate the year with every Pokémon from Community Days in 2026!");
+  assert.equal(pageTitle(`<html><head><meta content="December Community Day" property="og:title"><title>${raw}</title></head></html>`), "December Community Day");
+  assert.equal(pageTitle("<title>Zorua Community Day | Leek Duck</title>"), "Zorua Community Day");
+});
+test("an unlisted entry whose page redirects to a page read into another event is a duplicate, not kept", () => {
+  const stale = { name: "Max Battle Day", sources: [{ id: "leekduck", url: "https://leekduck.com/events/max-battle-day-december-2026/" }] };
+  const claimedUrls = new Set(["https://leekduck.com/events/gigantamax-inteleon-max-battle-day-2026/"]);
+  const redirects = new Map([["https://leekduck.com/events/max-battle-day-december-2026/", "https://leekduck.com/events/gigantamax-inteleon-max-battle-day-2026/"]]);
+  assert.equal(absorbedRecord(stale, "leekduck:max-battle-day-december-2026", { claimedUrls, redirects }), true);
+  assert.equal(absorbedRecord(stale, "leekduck:max-battle-day-december-2026", { claimedUrls }), false, "no redirect seen: kept");
+  assert.equal(absorbedRecord(stale, "x", { claimedUrls: new Set(), redirects }), false, "a redirect to a page no event read proves nothing");
+  assert.equal(absorbedRecord({ ...stale, sources: [] }, "x", { claimedUrls, redirects }), false);
+});
+test("the catalogue drops a retained source-details twin once its detail is gone and its page belongs to a current event", () => {
+  const cdUrl = "https://pokemongo.com/news/community-day-december-2026/", ldCd = "https://leekduck.com/events/december-communityday2026/";
+  const curated = { id: "deccd", t: "December Community Day", s: "2026-12-12T14:00", e: "2026-12-13T17:00", sourceUrl: cdUrl, detailIds: ["leekduck:december-communityday2026"] };
+  const src = url => ({ id: url.includes("leekduck") ? "leekduck" : "official", name: "src", url });
+  const machampUrl = "https://leekduck.com/events/go-wild-area-gigantamax-machamp-power-up-timed-research/";
+  const dated = (id, title, sources, start, end) => ({ id, name: title, lifecycle: "announced", detailIds: [id], sources, schedule: { start, end, timeBasis: "player-local" } });
+  const into = { id: "into", t: "Into the Wild", s: "2026-11-09T10:00", e: "2026-11-13T20:00", sourceUrl: "https://pokemongo.com/news/into-the-wild-2026/" };
+  const before = buildCatalogue({ data: { events: [curated, into] }, details: { events: {
+    into: { name: "Into the Wild", sources: [src(into.sourceUrl), src(machampUrl)] },
+    deccd: { name: "December Community Day", sources: [src(cdUrl), src(ldCd)] },
+    "official:community-day-december-2026": { name: "Celebrate the year", normalizedEvent: dated("official:community-day-december-2026", "Celebrate the year", [src(cdUrl)], "2026-12-12T14:00", "2026-12-13T17:00") },
+    "leekduck:max-battle-day-december-2026": { name: "Max Battle Day", normalizedEvent: dated("leekduck:max-battle-day-december-2026", "Max Battle Day", [src("https://leekduck.com/events/max-battle-day-december-2026/")], "2026-12-05T14:00", "2026-12-05T17:00") },
+    "leekduck:go-wild-area-gigantamax-machamp-power-up-timed-research": { name: "GO Wild Area: Gigantamax Machamp Power Up! Timed Research", normalizedEvent: dated("leekduck:go-wild-area-gigantamax-machamp-power-up-timed-research", "GO Wild Area: Gigantamax Machamp Power Up! Timed Research", [src(machampUrl)], "2026-11-06T10:00", "2026-11-15T23:59") },
+    "leekduck:undated-twin": { name: "Undated", sources: [src(cdUrl)] },
+    "leekduck:raidhour20261014": { name: "Dialga Raid Hour", sources: [src("https://leekduck.com/events/raidhour20261014/")] } } } });
+  const ids = result => result.events.map(e => e.eventId);
+  assert.ok(ids(before).includes("official:community-day-december-2026"));
+  const inteleon = { id: "inteleon", t: "Gigantamax Inteleon Max Battle Day", s: "2026-12-05T14:00", e: "2026-12-05T17:00", sourceUrl: "https://leekduck.com/events/gigantamax-inteleon-max-battle-day-2026/" };
+  const after = buildCatalogue({ previous: before, data: { events: [curated, inteleon, into] }, details: { events: {
+    deccd: { name: "December Community Day", sources: [src(cdUrl), src(ldCd)] },
+    into: { name: "Into the Wild", sources: [src(into.sourceUrl), src(machampUrl)] },
+    inteleon: { name: "Gigantamax Inteleon Max Battle Day", sources: [src(inteleon.sourceUrl)] } } },
+    redirects: { "https://leekduck.com/events/max-battle-day-december-2026/": inteleon.sourceUrl } });
+  const byId = id => after.events.find(e => e.eventId === id);
+  assert.ok(!ids(after).includes("official:community-day-december-2026"), "its page is now Community Day's: one event, not two");
+  assert.ok(byId("deccd").aliases.includes("official:community-day-december-2026"), "the old ID still resolves, to Community Day");
+  assert.ok(!ids(after).includes("leekduck:max-battle-day-december-2026"), "its page redirects to the Inteleon event's page");
+  assert.ok(byId("inteleon").aliases.includes("leekduck:max-battle-day-december-2026"));
+  assert.ok(ids(after).includes("leekduck:raidhour20261014"), "a past record whose page no current event holds stays as history");
+  assert.ok(ids(after).includes("leekduck:go-wild-area-gigantamax-machamp-power-up-timed-research"), "a Timed Research with its own page and window is kept, though Into the Wild cites the page (review ENG-6)");
+  assert.ok(ids(after).includes("leekduck:undated-twin"), "a record with no dates never folds on a shared page alone");
+  assert.ok(ids(after).includes("deccd") && ids(after).includes("inteleon"));
+});
+
+// RES-3 / RES-5 (Dec 2026 audit): Tropical Paradise lost Frillish, and Pyukumuku's debut and Shiny claims were dropped.
+import { extractEncounters, mergeEncounters } from "../scripts/importer/encounters.mjs";
+test("gendered names and a tier label run into one raid line resolve to the species", () => {
+  const dex = [[50, "Diglett", 1], [592, "Frillish", 5], [769, "Sandygast", 7], [771, "Pyukumuku", 7]];
+  const official = extractEncounters([{ t: "h", level: 2, text: "Raids" }, { t: "p", text: "One-Star Raids Alolan Diglett* Female Frillish* Male Frillish* Sandygast*" }], { dex });
+  const keys = official.pokemon.map(p => p.key);
+  assert.ok(keys.includes("592:base:none"), "Female/Male Frillish is Frillish");
+  assert.ok(keys.includes("769:base:none"));
+  assert.equal(official.encounters.filter(e => e.identityKey === "592:base:none").length >= 1, true);
+  assert.ok(official.encounters.every(e => e.method === "raid"));
+  const noHeading = extractEncounters([{ t: "p", text: "One-Star Raids Female Frillish* Sandygast*" }], { dex });
+  assert.deepEqual(noHeading.pokemon.map(p => p.key).sort(), ["592:base:none", "769:base:none"], "the line's own tier label is the raid evidence");
+  const leek = extractEncounters([{ t: "h", level: 2, text: "Raids" }, { t: "li", text: "Frillish (Female) 100% IV CP Level 20 718 Level 25 898 Weather boosted in" }], { dex });
+  assert.deepEqual(leek.pokemon.map(p => p.key), ["592:base:none"]);
+  assert.deepEqual(extractEncounters([{ t: "h", level: 2, text: "Raids" }, { t: "li", text: "Female Pikachu" }], { dex }).pokemon, [], "unknown species stay prose");
+});
+test("a singular 'makes its Pokémon GO debut' sentence sets debut, and 'it can be Shiny' sets Shiny, for that Pokémon only", () => {
+  const dex = [[592, "Frillish", 5], [771, "Pyukumuku", 7]];
+  const lines = [
+    { t: "p", text: "Pyukumuku, originally discovered in the Alola region, makes its Pokémon GO debut. It will be available in three-star raids and from the event GO Pass, and it can be Shiny if you’re lucky!" },
+    { t: "h", level: 2, text: "Raids" }, { t: "li", text: "Pyukumuku" }, { t: "li", text: "Frillish" },
+    { t: "p", text: "The following Pokémon first discovered in the Alola region will make its Pokémon GO debut in raids and via the GO Pass." }
+  ];
+  const got = extractEncounters(lines, { dex }), by = key => got.pokemon.find(p => p.key === key);
+  assert.equal(by("771:base:none").debut, true);
+  assert.equal(by("771:base:none").shiny, "yes");
+  assert.equal(by("592:base:none").debut, null, "unnamed claims stay prose");
+  assert.equal(by("592:base:none").shiny, "unknown");
+  const merged = mergeEncounters([{ fields: { eventEncounters: got } }, { fields: { eventEncounters: extractEncounters([{ t: "h", level: 2, text: "Raids" }, { t: "li", text: "Pyukumuku" }], { dex }) } }]);
+  assert.equal(merged.pokemon.find(p => p.key === "771:base:none").debut, true, "a second source without the claim does not erase it");
+  const notShiny = extractEncounters([{ t: "p", text: "Pyukumuku makes its Pokémon GO debut, but it will not be Shiny. Trainers ask if it can be Shiny." }, ...lines.slice(1, 3)], { dex });
+  assert.equal(notShiny.pokemon[0].shiny, "unknown");
+});
+
+// RES-4 (Dec 2026 audit): real rows from public/event-details.json that are page furniture, not event facts.
+import { isJunkRow, isMoveStatRow } from "../scripts/importer/extract.mjs";
+test("junk rows are dropped from fields and move stats go to moves; real content stays", () => {
+  const lines = [
+    { t: "h", text: "Super Max Debut" },
+    { t: "p", text: "Starting with the Tropical Paradise event, you’ll be able to increase Mega Slowbro’s Mega Level all the way up to Super Max Level for the first time!" },
+    { t: "li", text: "Trainer Battles : 45 power and guaranteed chance to decrease the opponent’s Attack by one stage." },
+    { t: "li", text: "Raid Battles : 160 power" },
+    { t: "h", text: "Raids" },
+    { t: "li", text: "Frillish (Female) 100% IV CP Level 20 718 Level 25 898 Weather boosted in" },
+    { t: "li", text: "Modern Jacket Machamp 100% IV CP Level 20 1746 Level 25 2183 Weather boosted in Counters" },
+    { t: "p", text: "Pyukumuku will appear in three-star raids during the event." },
+    { t: "h", text: "Timed Research" },
+    { t: "li", text: "??? REWARD ×? Rare Candy ×?" },
+    { t: "p", text: "Learn more here ." },
+    { t: "p", text: "—The Pokémon GO team" },
+    { t: "h", text: "Hisuian Sliggoo and Hisuian Goodra Debut" }
+  ];
+  const f = extractFields(lines);
+  const all = Object.entries(f).filter(([, v]) => Array.isArray(v)).flatMap(([k, v]) => v.map(x => [k, typeof x === "string" ? x : x.task]));
+  for (const junk of ["Super Max Debut", "Frillish (Female) 100% IV CP Level 20 718 Level 25 898 Weather boosted in", "??? REWARD ×? Rare Candy ×?", "Learn more here .", "—The Pokémon GO team"])
+    assert.ok(!all.some(([, text]) => text === junk), junk);
+  assert.ok(f.moves.includes("Raid Battles : 160 power") && !f.featured.includes("Raid Battles : 160 power"), "move stats belong to moves");
+  assert.ok(f.featured.some(x => x.startsWith("Starting with the Tropical Paradise event")), "real prose under the debut heading stays");
+  assert.ok(f.raids.includes("Pyukumuku will appear in three-star raids during the event."));
+  assert.ok(f.featured.includes("Hisuian Sliggoo and Hisuian Goodra Debut"), "a debut heading that names Pokémon stays");
+  for (const real of ["Mega Slowbro’s Mega Level can now reach Super Max Level.", "Shiny Greavard makes its debut. You can evolve it into Shiny Houndstone.", "Mega-Evolved Pokémon Debut in Super Mega Raids on Saturday", "Increased chance to encounter Shiny Electrike."])
+    assert.equal(isJunkRow(real), false, real);
+  assert.equal(isMoveStatRow("Gyms and raids: 95 power"), true);
+  assert.equal(isMoveStatRow("Raid Battles will be harder"), false);
+});
+
+// Dec 2026: ticketing news showed on Today as in-person world events in Kaohsiung and South Korea.
+import { isNewsNotEvent } from "../scripts/importer/world.mjs";
+import { entryFromIntlPage } from "../scripts/importer/intl.mjs";
+import { announcementFromPage } from "../scripts/importer/announcements.mjs";
+import { isWorldNews, redirectedInto } from "../scripts/importer/run.mjs";
+test("ticketing, app and feature news never becomes a world event or an announcement", () => {
+  const en = { source: "official", url: "https://pokemongo.com/news/live-events-ticketing-improvements-2026/",
+    title: "A refreshed ticketing experience is here—just in time for Pokémon GO Tour: Alola",
+    lines: [{ t: "p", text: "Tickets for Pokémon GO Tour: Alola – Kaohsiung go on sale December 2, 2026. The in-person event takes place in Kaohsiung, Taiwan." }], fields: { dates: [] } };
+  assert.deepEqual(entriesFromPage(en, "2026-12-01"), []);
+  assert.equal(announcementFromPage({ ...en, html: "<html><body><h2>Event bonuses</h2></body></html>" }), null);
+  const ko = { url: "https://pokemongo.com/ko/news/live-events-ticketing-improvements-2026/", title: "라이브 이벤트 티켓 개선", lines: [{ t: "p", text: "2026년 12월 3일 오프라인 이벤트" }] };
+  assert.equal(entryFromIntlPage(ko, "2026-12-01"), null, "a non-English title is caught by its address");
+  assert.equal(isNewsNotEvent("Live Events Ticketing Improvements"), true);
+  assert.equal(isWorldNews({ name: "Live Events Ticketing Improvements", sources: [{ url: ko.url }] }), true);
+  assert.equal(isNewsNotEvent("Pokémon GO app update: new features and improvements"), true, "an app update naming no event or place");
+  // Notices about a real in-person event stay events (review ENG-1).
+  assert.equal(isWorldNews({ name: "Gowildarea Global Osaka Gameplay Update", sources: [{ url: "https://pokemongo.com/news/gowildarea-global-2026-osaka-gameplay-update/" }] }), false);
+  for (const [real, url] of [["Notice Regarding Gameplay in Osaka During Pokémon GO Wild Area: Global", "https://pokemongo.com/news/gowildarea-global-2026-osaka-gameplay-update/"],
+    ["Friday experience update for Pokémon GO Wild Area: Mexico City", "https://pokemongo.com/news/gowildarea-mexicocity-friday-update/"],
+    ["Improvements to GO Fest 2027: Osaka", "https://pokemongo.com/news/go-fest-2027-osaka/"],
+    ["A refreshed GO Tour experience in Los Angeles", "https://pokemongo.com/news/go-tour-la-2027/"],
+    ["New features at City Safari: Boston", "https://pokemongo.com/news/city-safari-boston-features/"]])
+    assert.equal(isNewsNotEvent(real, url), false, real);
+  for (const real of ["Pokémon GO Tour 2027: Kaohsiung", "Pokémon RUN 30: Singapore", "GO Wild Area Global Meetup: Karlsruhe", "Pokémon 30th Anniversary Mall Exploration: Jewel", "Ko Gowa Global On Site Event", "Pokémon Night Out events in Pokémon GO!: London", "Pokémon GO x ESA: London", "Festival of Lights", "GO Wild Area Stamp Rally"])
+    assert.equal(isNewsNotEvent(real, "https://pokemongo.com/news/x-2026/"), false, real);
+  const tour = { source: "official", url: "https://pokemongo.com/news/save-the-date-go-tour-2027/", title: "Pokémon GO Tour 2027: Kaohsiung",
+    lines: [{ t: "p", text: "Pokémon GO Tour takes place in Kaohsiung, Taiwan, February 19–21, 2027." }], fields: { dates: ["February 19–21, 2027"] } };
+  assert.equal(entriesFromPage(tour, "2026-12-01").length, 1, "a real in-person event still becomes an entry");
+});
+test("a world entry whose only page redirects to a page read into another event is dropped", () => {
+  const w = { id: "w-max-battle-day-december", sources: [{ url: "https://leekduck.com/events/max-battle-day-december-2026/" }] };
+  const target = "https://leekduck.com/events/gigantamax-inteleon-max-battle-day-2026/";
+  const redirects = new Map([[w.sources[0].url, target]]);
+  assert.equal(redirectedInto(w, { claimedUrls: new Set([target]), redirects }), true);
+  assert.equal(redirectedInto(w, { claimedUrls: new Set([w.sources[0].url]), redirects: new Map() }), false, "a page read directly is not a redirect");
+  assert.equal(redirectedInto(w, { claimedUrls: new Set(), redirects }), false);
+});
+test("og:title keeps apostrophes and entities in either attribute order; only a trailing site name is stripped", () => {
+  assert.equal(pageTitle(`<meta property="og:title" content="Save the dates for next Season's Community Days! — Pokémon GO">`), "Save the dates for next Season's Community Days!");
+  assert.equal(pageTitle(`<meta content="Trainer&#39;s Choice &amp; More | Leek Duck" property="og:title">`), "Trainer's Choice & More");
+  assert.equal(pageTitle(`<meta property='og:title' content='Say "GO" Day'>`), 'Say "GO" Day');
+  assert.equal(stripSiteSuffix("Pokémon GO Tour - Pokémon GO Fest news"), "Pokémon GO Tour - Pokémon GO Fest news");
+  assert.equal(stripSiteSuffix("Max Monday — Pokémon GO"), "Max Monday");
+});
+test("a season page that only mentions one incidental date in its text is still the season's page (review ENG-2)", () => {
+  const season = { id: "leekduck:season-25-daydream-destinations", t: "Daydream Destinations", start: "2026-12-01T10:00", end: "2027-03-01T10:00", detailIds: [] };
+  const page = { source: "official", url: "https://pokemongo.com/news/daydream-destinations-season/", title: "Daydream Destinations",
+    fields: { dates: [] }, lines: [{ t: "p", text: "Choose Your Path Timed Research begins December 15." }] };
+  assert.equal(pickEvent(page, [season]).event.id, season.id);
+});
+import { redirectedToListing } from "../scripts/importer/run.mjs";
+test("a redirect to a listing or home page is a gone page, not a moved one (review ENG-5)", () => {
+  const off = { source: "official", url: "https://pokemongo.com/news/some-event-2026/" };
+  assert.equal(redirectedToListing(off, "https://pokemongo.com/news/"), true);
+  assert.equal(redirectedToListing(off, "https://pokemongo.com/"), true);
+  assert.equal(redirectedToListing(off, "https://pokemongo.com/en/news/some-event-2026/"), false, "a locale move is a move");
+  const ld = { source: "leekduck", url: "https://leekduck.com/events/max-battle-day-december-2026/" };
+  assert.equal(redirectedToListing(ld, "https://leekduck.com/events/"), true);
+  assert.equal(redirectedToListing(ld, "https://leekduck.com/events/gigantamax-inteleon-max-battle-day-2026/"), false);
+});
+import { probeRedirects } from "../scripts/importer/run.mjs";
+test("redirect checks stay inside their time budget even when a page never answers (review ENG-4)", async () => {
+  const unread = new Map([["https://leekduck.com/events/a/", "https://leekduck.com/events/a/"], ["https://leekduck.com/events/b/", "https://leekduck.com/events/b/"], ["https://leekduck.com/events/c/", "https://leekduck.com/events/c/"]]);
+  const redirects = new Map(), started = Date.now();
+  const never = () => new Promise(() => {});
+  const each = await probeRedirects(unread, redirects, { getPage: never, budgetMs: 5000, perCheckMs: 30, delayMs: 0 });
+  assert.equal(each.checked, 3, "each silent page gives up after its own short timeout");
+  assert.ok(Date.now() - started < 3000);
+  assert.equal(redirects.size, 0, "a page that never answers is unknown, never a redirect");
+  const capped = await probeRedirects(unread, redirects, { getPage: never, budgetMs: 60, perCheckMs: 50, delayMs: 0 });
+  assert.ok(capped.checked >= 1 && capped.skipped >= 1 && capped.checked + capped.skipped === 3, "the total budget stops the run early");
+  const moved = await probeRedirects(new Map([["https://leekduck.com/events/a/", "https://leekduck.com/events/a/"]]), redirects,
+    { getPage: async () => ({ url: "https://leekduck.com/events/b/" }), delayMs: 0 });
+  assert.equal(moved.checked, 1);
+  assert.equal(redirects.get("https://leekduck.com/events/a/"), "https://leekduck.com/events/b/");
+});
+
+// Owner report (Dec 2026): Schedule's "Dates to be announced" listed cancelled, past, news and raw-titled records,
+// and a world copy of Clone Special Raid Day showed as a second "Raid Day".
+import { refineDetail, scheduleFromText } from "../scripts/importer/announcements.mjs";
+import { ownedByCurated } from "../scripts/importer/run.mjs";
+const detailOf = (id, title, url, dates = []) => ({ name: title, fields: { dates: dates.map(text => ({ text })) },
+  normalizedEvent: { eventId: id, title, lifecycle: "announced", schedule: null, dateText: "", sources: [{ url }], internalValidation: {} } });
+test("published details: cancelled titles cancel, round-up news is reference, written dates become a schedule, suffix goes", () => {
+  const cancelled = refineDetail(detailOf("leekduck:max-mondays-2026-11-16", "[Canceled] Max Monday", "https://leekduck.com/events/max-mondays-2026-11-16/", ["There is no Max Monday on November 16, 2026."]));
+  assert.equal(cancelled.normalizedEvent.lifecycle, "cancelled");
+  const news = refineDetail(detailOf("official:save-the-date-s25", "Save the dates for next Season’s Community Days! — Pokémon GO", "https://pokemongo.com/news/save-the-date-s25/", ["Saturday and Sunday, December 12–13, 2026"]));
+  assert.equal(news.normalizedEvent.lifecycle, "reference");
+  assert.equal(news.normalizedEvent.title, "Save the dates for next Season’s Community Days!");
+  assert.equal(news.name, "Save the dates for next Season’s Community Days!");
+  const hour = refineDetail(detailOf("leekduck:raidhour20261118", "Cresselia and Darkrai Raid Hour", "https://leekduck.com/events/raidhour20261118/", ["A Raid Hour featuring Cresselia and Darkrai is scheduled from 6:00 p.m. to 7:00 p.m. local time."]), { today: "2026-12-02" });
+  assert.deepEqual(hour.normalizedEvent.schedule, { start: "2026-11-18T18:00", end: "2026-11-18T19:00", timeBasis: "player-local" }, "the address's date and the text's hours");
+  const shadow = refineDetail(detailOf("leekduck:shadow-tornadus-incarnate-forme-in-shadow-raids-november-16-2026", "Shadow Tornadus (Incarnate Forme) in Shadow Raids", "https://leekduck.com/events/shadow-tornadus-incarnate-forme-in-shadow-raids-november-16-2026/", ["Shadow Tornadus (Incarnate Forme) will appear in five-star Shadow Raids every weekend from November 16, 2026 to December 1, 2026."]), { today: "2026-12-02" });
+  assert.deepEqual(shadow.normalizedEvent.schedule, { start: "2026-11-16T00:00", end: "2026-12-01T23:59", timeBasis: "player-local" });
+  const cd = scheduleFromText(["Saturday, December 12, and Sunday, December 13, 2026, from 2:00 p.m. to 5:00 p.m. local time."], "", "2026-12-02");
+  assert.deepEqual(cd, { start: "2026-12-12T14:00", end: "2026-12-13T17:00", timeBasis: "player-local" });
+  assert.equal(scheduleFromText(["Stay tuned for more details."], "https://pokemongo.com/news/x/", "2026-12-02"), null, "no date, no schedule");
+  const kept = detailOf("x", "Something", "https://pokemongo.com/news/x/"); kept.normalizedEvent.schedule = { start: "2026-12-01T10:00", end: "2026-12-02T10:00", timeBasis: "player-local" };
+  assert.deepEqual(refineDetail(kept).normalizedEvent.schedule, kept.normalizedEvent.schedule, "a structured schedule is never replaced");
+});
+test("a world entry whose only page is a curated event's own detail page is that event", () => {
+  const events = [{ id: "clone", detailIds: ["leekduck:raid-day-december-2026"] }];
+  assert.equal(ownedByCurated({ id: "w-raid-day-december", sources: [{ url: "https://leekduck.com/events/raid-day-december-2026/" }] }, events), true);
+  assert.equal(ownedByCurated({ id: "w-x", sources: [{ url: "https://leekduck.com/events/raid-day-december-2026/" }, { url: "https://pokemongo.com/news/x/" }] }, events), false, "a second, unowned page keeps it");
+  assert.equal(ownedByCurated({ id: "w-y", sources: [{ url: "https://leekduck.com/events/other/" }] }, events), false);
+});
+
+// Second review (Dec 2026).
+test("a world-list copy kept in the previous catalogue folds into the curated event whose detail page it is (review 2 ENG-4)", () => {
+  const ldRaid = "https://leekduck.com/events/raid-day-december-2026/";
+  const clone = { id: "clone", t: "Clone Special Raid Day", s: "2026-12-19T00:00", e: "2026-12-19T23:59", sourceUrl: "https://pokemongo.com/news/clone-special-raid-day-2026/", detailIds: ["leekduck:raid-day-december-2026"] };
+  const world = { events: [{ id: "w-raid-day-december", name: "Raid Day December", start: "2026-12-19", end: "2026-12-19", scope: "global", sources: [{ id: "leekduck", url: ldRaid }] },
+    { id: "w-other", name: "Other Thing", start: "2026-12-20", end: "2026-12-20", scope: "global", sources: [{ id: "leekduck", url: "https://leekduck.com/events/other-thing/" }] }] };
+  const before = buildCatalogue({ data: { events: [clone] }, details: { events: {} }, world });
+  assert.ok(before.events.some(e => e.eventId === "w-raid-day-december"));
+  const after = buildCatalogue({ previous: before, data: { events: [clone] }, details: { events: {} }, world: { events: [] } });
+  assert.ok(!after.events.some(e => e.eventId === "w-raid-day-december"), "no second Raid Day on 19 Dec");
+  assert.ok(after.events.find(e => e.eventId === "clone").aliases.includes("w-raid-day-december"), "its ID still resolves, to clone");
+  assert.ok(after.events.some(e => e.eventId === "w-other"), "a world entry no curated event owns stays");
+});
+test("redirect checks start at a different place each hour, so a long list's tail is reached (review 2 ENG-5)", async () => {
+  const unread = new Map(Array.from({ length: 10 }, (_, i) => ["https://leekduck.com/events/p" + i + "/", "https://leekduck.com/events/p" + i + "/"]));
+  const seen = hour => { const asked = []; return probeRedirects(unread, new Map(), { getPage: async url => { asked.push(url); return { url }; }, delayMs: 0, max: 4, offset: hour }).then(r => ({ asked, r })); };
+  const h0 = await seen(0), h1 = await seen(1), h2 = await seen(2);
+  assert.deepEqual(h0.asked.map(u => u.match(/p(\d)/)[1]), ["0", "1", "2", "3"]);
+  assert.deepEqual(h1.asked.map(u => u.match(/p(\d)/)[1]), ["4", "5", "6", "7"]);
+  assert.deepEqual(h2.asked.map(u => u.match(/p(\d)/)[1]), ["8", "9", "0", "1"], "wraps round");
+  assert.deepEqual(h0.r, { checked: 4, skipped: 6 });
+});
+test("only a real listing path is a gone page; locale copies and other articles are moves (review 2 ENG-6)", () => {
+  const off = { source: "official", url: "https://pokemongo.com/en/news/some-event-2026/" };
+  assert.equal(redirectedToListing(off, "https://pokemongo.com/news/some-event-2026/"), false, "dropping the locale is a move, not a shorter listing");
+  assert.equal(redirectedToListing(off, "https://pokemongo.com/en/news/"), true);
+  assert.equal(redirectedToListing(off, "https://pokemongo.com/es_MX/"), true);
+  assert.equal(redirectedToListing({ source: "leekduck", url: "https://leekduck.com/events/a/" }, "https://leekduck.com/a-renamed-article/"), false);
+  assert.equal(redirectedToListing({ source: "hub", url: "https://pokemongohub.net/post/event/a/" }, "https://pokemongohub.net/post/event/"), true);
+});
+import { isRoundupNews } from "../scripts/importer/world.mjs";
+test("dates without a year roll over New Year, and a long-past yearless date is next year's (review 2 ENG-1)", () => {
+  assert.deepEqual(parseDateRange("December 28 – January 3", 2026), { start: "2026-12-28", end: "2027-01-03" });
+  assert.deepEqual(parseDateRange("Monday, December 28, at 10:00 a.m. to Sunday, January 3, at 8:00 p.m.", 2026, "2026-12-03"), { start: "2026-12-28", end: "2027-01-03" });
+  assert.deepEqual(parseDateRange("January 16 from 2 p.m. to 5 p.m.", 2026, "2026-12-03"), { start: "2027-01-16", end: "2027-01-16" }, "read in December, a January date is next year's");
+  assert.deepEqual(parseDateRange("November 21", 2026, "2026-12-03"), { start: "2026-11-21", end: "2026-11-21" }, "a recent past date keeps its year");
+  assert.deepEqual(parseDateRange("January 16, 2026", 2026, "2026-12-03"), { start: "2026-01-16", end: "2026-01-16" }, "a written year is never changed");
+  assert.deepEqual(parseDateRange("December 28, 2026 – January 3", 2026), { start: "2026-12-28", end: "2027-01-03" }, "an end with no year of its own crosses New Year (review 3 R3-2)");
+  assert.deepEqual(parseDateRange("December 28 – January 3, 2027", 2027), { start: "2026-12-28", end: "2027-01-03" }, "a start with no year takes the end's, minus one across New Year (review 3 R3-1)");
+  assert.deepEqual(parseDateRange("November 6 to November 15, 2026", 2027), { start: "2026-11-06", end: "2026-11-15" }, "a start with no year takes the end's year");
+  assert.deepEqual(parseDateRange("December 28, 2026 – January 3, 2026", 2026), { start: "2026-12-28", end: "2026-12-28" }, "two written years that contradict the range are not guessed at");
+});
+test("the schedule comes from the event's own dates, not ticketing, sale or expiry lines; overnight hours end next day (review 2 ENG-2, ENG-9)", () => {
+  assert.deepEqual(scheduleFromText(["Ticketing opens Friday, November 20, 2026, at 10:00 a.m. local time.", "Saturday, December 12, 2026, from 2:00 p.m. to 5:00 p.m. local time"], "", "2026-12-03"),
+    { start: "2026-12-12T14:00", end: "2026-12-12T17:00", timeBasis: "player-local" });
+  assert.deepEqual(scheduleFromText(["Timed Research rewards expire on Sunday, January 31, 2027, at 11:59 p.m. local time.", "The event runs on December 20, 2026."], "", "2026-12-03"),
+    { start: "2026-12-20T00:00", end: "2026-12-20T23:59", timeBasis: "player-local" });
+  assert.deepEqual(scheduleFromText(["Event bonuses are active on December 5, 2026.", "Saturday, December 5, 2026, from 2:00 p.m. to 5:00 p.m."], "", "2026-12-03"),
+    { start: "2026-12-05T14:00", end: "2026-12-05T17:00", timeBasis: "player-local" }, "a line with a time range is preferred");
+  assert.deepEqual(scheduleFromText(["Pokémon Night Out: December 20, 2026, from 9:00 p.m. to 1:00 a.m. local time"], "", "2026-12-03"),
+    { start: "2026-12-20T21:00", end: "2026-12-21T01:00", timeBasis: "player-local" });
+});
+test("only round-ups of several events' dates are reference; a dated event post is not (review 2 ENG-3)", () => {
+  assert.equal(isRoundupNews("Save the dates for next Season’s Community Days!"), true);
+  assert.equal(isRoundupNews("Save the Dates: GO Fest 2027 Osaka"), false);
+  assert.equal(isRoundupNews("Save the date: Pokémon GO Tour 2027"), false);
+  assert.equal(isRoundupNews("Celebrate the year with every Pokémon from Community Days in 2026!"), false);
+  const fest = refineDetail(detailOf("official:save-the-dates-go-fest-2027-osaka", "Save the Dates: GO Fest 2027 Osaka", "https://pokemongo.com/news/save-the-dates-go-fest-2027-osaka/", ["Friday, May 28, to Sunday, May 30, 2027"]), { today: "2026-12-03" });
+  assert.equal(fest.normalizedEvent.lifecycle, "announced");
+  assert.equal(fest.normalizedEvent.schedule.start, "2027-05-28T00:00");
+});
+
+// Third review (Dec 2026).
+test("a sale line that gives the event's own hours is still read (review 3 R3-5)", () => {
+  assert.deepEqual(scheduleFromText(["Tickets on sale now: Saturday, December 5, 2026, 2 to 5 pm"], "", "2026-12-03"),
+    { start: "2026-12-05T14:00", end: "2026-12-05T17:00", timeBasis: "player-local" });
+  assert.deepEqual(scheduleFromText(["Saturday, December 5, 2026, 11 to 2 pm"], "", "2026-12-03"),
+    { start: "2026-12-05T11:00", end: "2026-12-05T14:00", timeBasis: "player-local" }, "11 to 2 pm starts in the morning");
+  assert.deepEqual(scheduleFromText(["Ticketing opens Friday, November 20, 2026.", "Saturday, December 12, 2026"], "", "2026-12-03"),
+    { start: "2026-12-12T00:00", end: "2026-12-12T23:59", timeBasis: "player-local" }, "a sale line without hours is still skipped");
+});
+test("the redirect-check window reaches every page of a long list in ceil(n / 40) hours (review 3 R3-3)", async () => {
+  const unread = new Map(Array.from({ length: 2000 }, (_, i) => ["https://leekduck.com/events/p" + i + "/", "https://leekduck.com/events/p" + i + "/"]));
+  const asked = new Set(), base = 492000;
+  for (let hour = base; hour < base + 50; hour++)
+    await probeRedirects(unread, new Map(), { getPage: async url => { asked.add(url); return { url }; }, delayMs: 0, offset: hour });
+  assert.equal(asked.size, 2000, "50 hourly windows of 40 cover all 2000 pages");
+  const defaults = [];
+  await probeRedirects(new Map([["https://leekduck.com/events/x/", "https://leekduck.com/events/x/"]]), new Map(), { getPage: async url => { defaults.push(url); return { url }; }, delayMs: 0 });
+  assert.equal(defaults.length, 1);
+});
+test("a reference record gets no derived schedule, so it can never move a card that shares its ID (CI browser d)", () => {
+  const ref = detailOf("leekduck:zacian-crowned-sword-zamazenta-crowned-shield-in-5-star-raid-battles-november-2026", "Zacian (Crowned Sword) and Zamazenta (Crowned Shield) in 5-star Raid Battles",
+    "https://leekduck.com/events/zacian-crowned-sword-zamazenta-crowned-shield-in-5-star-raid-battles-november-2026/", ["Monday, November 9, 2026, to Friday, November 13, 2026"]);
+  ref.normalizedEvent.lifecycle = "reference";
+  assert.equal(refineDetail(ref, { today: "2026-11-09" }).normalizedEvent.schedule, null);
+});

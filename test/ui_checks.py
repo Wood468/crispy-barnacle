@@ -3023,6 +3023,10 @@ with sync_playwright() as p:
         pill_rows=[]
         def grab_pills(where):
             for r in cpg.evaluate(PILL_JS): r['where']=where; pill_rows.append(r)
+        # "New since your last visit" (with its Got it) renders once the feed and the catalogue have joined the event
+        # list, which on a loaded machine can be after the first render: wait for it before reading Today's pills.
+        cpg.wait_for_function("!!(window.GODASH && (!GODASH.catalogueSynced || GODASH.catalogueSynced()))",timeout=15000)
+        cpg.wait_for_selector('.wn-ok',state='attached',timeout=15000)
         grab_pills('Today')
         for tab_id,tab_label in MAIN_TABS[1:]:
             open_tab(cpg,tab_id); grab_pills(tab_label)
@@ -3034,7 +3038,8 @@ with sync_playwright() as p:
         grab_pills('Infographic review')
         names={r['text'] for r in pill_rows}
         check('contrast: pills were found on all four tabs, the sync panel and the review screen (Approve, Discard, This week, Month, Sync & account settings, Got it)',
-              len({r['where'] for r in pill_rows})>=5 and all(any(n in t for t in names) for n in ('Approve','Discard','This week','Month overview','Sync & account settings','Got it')),sorted(names)[:30])
+              len({r['where'] for r in pill_rows})>=5 and all(any(n in t for t in names) for n in ('Approve','Discard','This week','Month overview','Sync & account settings','Got it')),
+              {'missing':[n for n in ('Approve','Discard','This week','Month overview','Sync & account settings','Got it') if not any(n in t for t in names)],'where':sorted({r['where'] for r in pill_rows})})
         low=[(r['where'],r['text'],r['ratio']) for r in pill_rows if r['ratio']<4.5]
         check('contrast: every visible enabled button.pill (and Got it) is at least 4.5:1 against its effective background, opacity included',not low,low[:8])
         check('no pill carries a blanket opacity while enabled',all(r['opacity']>=0.999 for r in pill_rows),[(r['text'],r['opacity']) for r in pill_rows if r['opacity']<0.999][:5])
@@ -3100,6 +3105,8 @@ with sync_playwright() as p:
             dp.context.close()
         # 4. what's-new: a stalled session must not wipe the seen list (the next visit would call every event new)
         wn = page(clock=RB_CLOCK, us=None)
+        # The seen list is recorded once the full event list is known (feed and catalogue joined), which can be just after the first render.
+        wn.wait_for_function("!!localStorage.getItem('gofn-seen-events')", timeout=15000)
         seen_before = wn.evaluate("JSON.parse(localStorage.getItem('gofn-seen-events')).ids")
         check('what\'s-new: a normal first visit records the event list', len(seen_before) >= 10, len(seen_before))
         wn.route('**/api/events', hang); wn.reload(wait_until='domcontentloaded')
@@ -3112,7 +3119,9 @@ with sync_playwright() as p:
         seen_after = wn.evaluate("JSON.parse(localStorage.getItem('gofn-seen-events')).ids")
         check('what\'s-new: the seen list survives a session whose feed stalled', seen_after == seen_before, [len(seen_before), len(seen_after)])
         wn.unroute('**/api/events', hang); wn.reload(wait_until='load')
-        wn.wait_for_function("document.getElementById('home-now').hasAttribute('data-render-key')"); wn.wait_for_timeout(500)
+        wn.wait_for_function("document.getElementById('home-now').hasAttribute('data-render-key')")
+        # What's New has compared against the stored list once the catalogue has joined the event list.
+        wn.wait_for_function("!!(window.GODASH && (!GODASH.catalogueSynced || GODASH.catalogueSynced()))", timeout=15000); wn.wait_for_timeout(500)
         headings = wn.evaluate("[...document.querySelectorAll('.whatsnew .wn-h')].map(e => e.textContent)")
         check('what\'s-new: after the next normal load no event is falsely listed as new', 'New events' not in headings, headings)
         wn.context.close()

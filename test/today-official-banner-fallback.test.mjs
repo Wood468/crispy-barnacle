@@ -15,7 +15,8 @@ const ctx = ev => ({ now, live: [ev], soon: [], week: [], regLive: [], regSoon: 
 const base = { id: 'leekduck:dynamax-trails-2026', name: 'Dynamax Trails', kind: 'event', region: '', featured: [], tags: ['Max Battles'], start: new Date(Date.UTC(2026, 10, 16, 10)), end: new Date(Date.UTC(2026, 10, 23, 20)) };
 const card = ev => { const h = TODAY.render(ctx(ev)); const i = h.indexOf('t1-minor'); return h.slice(i, h.indexOf('</article>', i)); };
 const OFFICIAL = rec('dyntrails').image, OFFICIAL_PAGE = rec('dyntrails').sources[0].url;
-const LD = rec('leekduck:dynamax-trails-2026').image;
+// The Leek Duck article image, from the page-artwork index (its old source-details record is now folded into dyntrails).
+const LD = JSON.parse(fs.readFileSync(new URL('../public/event-artwork.json', import.meta.url), 'utf8')).pages['https://leekduck.com/events/dynamax-trails-2026/'].image;
 
 test('verifiedBanner accepts the catalogue official image with its official page, and the Leek Duck article image', () => {
   assert.equal(TODAY.verifiedBanner(base, OFFICIAL, OFFICIAL_PAGE).src, OFFICIAL);

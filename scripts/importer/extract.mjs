@@ -49,7 +49,18 @@ function isDenial(text) {
 const RANKLABEL = /^(?:tier\s*\d+\W*)?\(?rank\s*(\d+)\)?\W*(?:bonus(?:es)?|milestone)?\W*$|^tier\s*\d+\s*bonus\s*starting at rank\s*(\d+)\W*$/i;
 const trim = s => s.replace(/^[•·\-–\s]+/, "").replace(/\s+/g, " ").trim();
 const NOISE = /^(share|read more|related|advertisement|sign up|follow us|comments?|learn more|and even more|keep an eye out|tier \d|rank \d+\s*$)|and even more goodies|learn more about|^\*/i;
-const keep = s => (s.length >= 14 || /[×]|\d\s?x\b/i.test(s) && s.length >= 6) && (s.length <= 220 || /^rank \d+/i.test(s) && s.length <= 600) && !NOISE.test(s);
+// Rows that are page furniture, not event facts (Dec 2026 audit): sign-offs, "Learn more here." link stubs, "???" placeholders,
+// Leek Duck raid-card CP text ("Bagon 100% IV CP Level 20 660 ..."; the boss itself is read by encounters), and generic
+// debut headings ("Super Max Debut") that name nothing. A heading that names a Pokémon ("Hisuian Sliggoo ... Debut") stays.
+const GENERIC_DEBUT = /^(?:(?:super|max|mega(?:-evolved)?|dynamax|gigantamax|shadow|new|pok[eé]mon|go|the|and|level|forms?|moves?)\s+)*debuts?$/i;
+export function isJunkRow(text) {
+  const t = String(text || "").trim();
+  return /^[—–-]\s*the pok[eé]mon go team\.?$/i.test(t) || /^learn more here\s*\.?$/i.test(t) || /\?\?\?/.test(t) ||
+    /\b\d{1,3}%\s*IV\s+CP\s+Level\b/i.test(t) || GENERIC_DEBUT.test(t);
+}
+// "Trainer Battles : 45 power ...", "Raid Battles : 160 power", "Gyms and raids: 95 power": a move's stats, wherever they appear.
+export const isMoveStatRow = text => /^(?:trainer battles|raid battles|gyms and raids)\s*:\s*\d+\s*power\b/i.test(String(text || "").trim());
+const keep = s => !isJunkRow(s) && (s.length >= 14 || /[×]|\d\s?x\b/i.test(s) && s.length >= 6) && (s.length <= 220 || /^rank \d+/i.test(s) && s.length <= 600) && !NOISE.test(s);
 
 export function researchOptions({dex=[],names=[],costumes=[],forms={f:[]}}={}){
  const byId=new Map(dex.map(p=>[p[0],p[1]])),prefix={alola:'Alolan',galar:'Galarian',hisui:'Hisuian',paldea:'Paldean',mega:'Mega',primal:'Primal',gmax:'Gigantamax'};
@@ -148,7 +159,7 @@ const looksLikeTaskRow = text => { const t = trim(String(text || "")); return TA
 function extractFromLines(html, options, lines, { skipPass = false } = {}) {
   const declaredNames=researchRewardNames(options);
   const out = Object.fromEntries(FIELDS.map(f => [f, []])); out.researchTasks = [];
-  const add = (f, s) => { s = trim(s); if (keep(s) && !out[f].includes(s) && out[f].filter(x => /^rank \d+/i.test(x) === /^rank \d+/i.test(s)).length < (/^rank \d+/i.test(s) ? 110 : 14)) out[f].push(s); };
+  const add = (f, s) => { s = trim(s); if (isMoveStatRow(s)) f = "moves"; if (keep(s) && !out[f].includes(s) && out[f].filter(x => /^rank \d+/i.test(x) === /^rank \d+/i.test(s)).length < (/^rank \d+/i.test(s) ? 110 : 14)) out[f].push(s); };
   let cur = null, rank = 0, headSeen = "", deluxe = false, taken = 0, researchKind = "research", researchTable = false, denial = false, deniedSections = 0;
   // Extraction health for research: a fetched page that shows a research
   // section but yields no tasks is a parse failure, not an event with no research.

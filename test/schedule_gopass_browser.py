@@ -77,9 +77,14 @@ with sync_playwright() as p:
         page.locator('[data-clearday]').click()
 
         # Empty future week is honest and recoverable; the week arrows move the list too.
-        for _ in range(9):
-            page.locator('#weekstrip [data-wk="1"]').click()
+        # Step forward to the first future week with nothing announced (which week that is depends on the
+        # published data); every week up to a year out is tried, and one must be empty and say so.
         empty = page.locator('#evtimeline .wk-empty')
+        for _ in range(52):
+            page.locator('#weekstrip [data-wk="1"]').click()
+            if empty.count():
+                break
+        assert empty.count() == 1, 'no empty week within a year'
         assert 'Nothing announced for this week yet' in empty.inner_text()
         shot(page, f'schedule-empty-week-{width}')
         empty.locator('[data-wkreset]').click()

@@ -34,7 +34,7 @@
  async function previousSnapshot(){try{return await storedSnapshot(null,false);}catch(error){return null;}}
  async function saveSnapshot(snapshot){try{await storedSnapshot(snapshot,true);}catch(error){diagnostics.cacheUnavailable=true;}}
  var ready=(async function(){
-  var previous=await previousSnapshot(),candidate=await root.GOLIB.jsonOrNull('/events-v1.json',{maxAge:600000,init:{cache:'no-cache'}});
+  var previous=await previousSnapshot(),candidate=await root.GOLIB.jsonOrNull('/events-v1.json',{maxAge:600000,timeout:8000,init:{cache:'no-cache'}});/* a hung request must not keep the catalogue (and What's New) waiting: after 8 s prepare() falls back to the stored snapshot and settles */
   var decision=root.GOEventCatalogue.prepare(candidate,previous);
   diagnostics=decision.diagnostics;
   var data=decision.snapshot||{schemaVersion:1,events:[],species:[],costumes:[]};

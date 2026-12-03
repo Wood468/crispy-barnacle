@@ -97,7 +97,8 @@ with sync_playwright() as p:
         assert page.locator('#research-list [data-research-category="field"] h3').first.inner_text().lower().startswith('field research')
         assert 'Each task gives one of its listed rewards' in page.locator('#research-list').inner_text()
         assert 'One of' in page.locator('#research-list .rs-alt').first.inner_text() or 'possible reward' in page.locator('#research-list .rs-alt').first.inner_text()
-        assert page.locator('#research-list .research-reward .ue-reward-art').count() >= 3
+        # Reward art fills in after the list renders: wait for it rather than counting on the first frame.
+        page.wait_for_function("document.querySelectorAll('#research-list .research-reward .ue-reward-art').length >= 3", timeout=10000)
         body = page.locator('#research-list').inner_text()
         assert 'Shiny' not in body, 'Shiny is shown only when a source says so; the shipped research snapshot never does'
         assert 'Updated' in page.locator('#research-fresh').inner_text(), page.locator('#research-fresh').inner_text()

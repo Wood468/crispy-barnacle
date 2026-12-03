@@ -44,7 +44,15 @@ export function htmlToLines(html) {
   return out;
 }
 export function pageTitle(html) {
-  const og = String(html).match(/<meta[^>]+property=["']og:title["'][^>]+content=["']([^"']+)["']/i);
-  const t = og ? og[1] : (String(html).match(/<title[^>]*>([\s\S]*?)<\/title>/i) || [])[1] || "";
-  return clean(t).replace(/\s*[|–-]\s*(Leek Duck|Pokémon GO Hub|Pokemon GO Hub|Pokémon GO).*$/i, "");
+  // og:title in either attribute order and either quote style; an apostrophe inside "..." is part of the title.
+  const tag = (String(html).match(/<meta\b[^>]*\bproperty\s*=\s*(?:"og:title"|'og:title')[^>]*>/i) || [])[0];
+  const content = tag && /\bcontent\s*=\s*(?:"([^"]*)"|'([^']*)')/i.exec(tag);
+  const og = content ? (content[1] ?? content[2]) : "";
+  const t = og || (String(html).match(/<title[^>]*>([\s\S]*?)<\/title>/i) || [])[1] || "";
+  // Site-name suffixes, including the official " — Pokémon GO" (em dash).
+  return stripSiteSuffix(clean(t));
+}
+// Only a site name at the very end of the title: "Pokémon GO Tour - Pokémon GO Fest news" keeps its words.
+export function stripSiteSuffix(title) {
+  return String(title || "").replace(/\s*[|–—-]\s*(?:Leek Duck|Pokémon GO Hub|Pokemon GO Hub|Pokémon GO)\s*$/i, "");
 }

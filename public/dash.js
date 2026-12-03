@@ -237,8 +237,13 @@
   var EV = [], usingApi = false, usingReadOnly = false;
   /* Set once the event list is final. Today's blocks wait for it, so an early empty render cannot flash and then jump. */
   var EV_READY = false;
+  /* True once the settled universal catalogue has been folded into EV (dated catalogue-only events included), so
+     "New since your last visit" never records a list that the catalogue grows a moment later. */
+  var catalogueSynced = !window.GOEventRegistry;
   function syncUniversalCatalogue() {
     if(!EV_READY||!window.GOEventRegistry)return;
+    var settledNow=!GOEventRegistry.settled||GOEventRegistry.settled();
+    try{
     var ids=new Set(EV.flatMap(function(e){return [e.id].concat(e.aliasIds||[]);})),unknown=[];
     GOEventRegistry.events().forEach(function(model){
       var matching=EV.find(function(e){return e.id===model.eventId||e.id==='cur:'+model.eventId||(model.aliases||[]).indexOf(e.id)>=0||(e.aliasIds||[]).indexOf(model.eventId)>=0;});
@@ -264,6 +269,10 @@
       var display=GOEventRegistry.display(model);
       if(display.instantKnown){EV.push(display);ids.add(model.eventId);}else if(!isHidden(model.eventId))unknown.push(display);
     });
+    }finally{
+      /* Opened even if a catalogue record throws, so "New since your last visit" is never held shut. */
+      if(settledNow&&!catalogueSynced){catalogueSynced=true;document.dispatchEvent(new Event('gofn-events-state'));}
+    }
     [['tab-now',unknown.filter(function(e){return e.kind==='person'&&(!window.GOTodayVisibility||GOTodayVisibility.todayPlacement(e.universalModel,now(),CLOCK.viewerZone()).visible);}),'Announced in person'],['sub-timeline',unknown,'Dates to be announced']].forEach(function(row){
       var host=$(row[0]);if(!host)return;var id='universal-announced-'+row[0],section=$(id);
       if(!section){section=document.createElement('section');section.id=id;section.className='agenda-section ue-announced';host.appendChild(section);}
@@ -2664,6 +2673,6 @@ function renderHomeBrief(t) {
     var q = $('travel-q'); if (!q) return;
     q.addEventListener('input', function () { travelQuery = q.value.trim(); renderTravel(); });
   })();
-  window.GODASH = { regionalEvents: function () { return REG.filter(function (x) { return x.scope !== 'global' && x.end > now(); }).map(function (x) { return Object.assign({ world: true, kind: 'event' }, x); }); }, worldEvents: function () { return REG.filter(function (x) { return x.scope === 'global' && x.end > now(); }).map(function (x) { return Object.assign({ world: true, kind: 'event' }, x); }); }, mkEvent: mkEvent, raidSlots: raidSlots, usGet: usGet, usSet: usSet, usStatus: function () { return usStatus; }, renderAll: renderAll, DEXBY: DEXBY, DEXNAME: DEXNAME, art: art, baseOf: baseOf, countdown: countdown, priority: function () { return priority(now()); }, events: function () { return EV; }, eventsState: function () { return feedState; }, mergeLiveAndCurated: mergeLiveAndCurated, ownState: ownState, markBtns: markBtns, isFollowed: isFollowed, whenText: whenText, timeMeta: timeMeta, signalTags: signalTags, statusChip: statusChip, kindOf: kindOf, kindHidden: kindHidden, isSaved: isSaved, featArts: featArts, monArt: monArt, signalChips: signalChips, cpRows: cpRows, hundoPair: hundoPair, specialArt: specialArt, hasTag: hasTag, IMG_PARTICLE: IMG_PARTICLE, IMG_POWERSPOT: IMG_POWERSPOT, cpSpecies: cpSpecies, hundoLabels: hundoLabels, genConfirmed: genConfirmed, setGenConfirmed: setGenConfirmed, DEXGEN: DEXGEN, savedCount: savedCount };
+  window.GODASH = { catalogueSynced: function () { return catalogueSynced; }, regionalEvents: function () { return REG.filter(function (x) { return x.scope !== 'global' && x.end > now(); }).map(function (x) { return Object.assign({ world: true, kind: 'event' }, x); }); }, worldEvents: function () { return REG.filter(function (x) { return x.scope === 'global' && x.end > now(); }).map(function (x) { return Object.assign({ world: true, kind: 'event' }, x); }); }, mkEvent: mkEvent, raidSlots: raidSlots, usGet: usGet, usSet: usSet, usStatus: function () { return usStatus; }, renderAll: renderAll, DEXBY: DEXBY, DEXNAME: DEXNAME, art: art, baseOf: baseOf, countdown: countdown, priority: function () { return priority(now()); }, events: function () { return EV; }, eventsState: function () { return feedState; }, mergeLiveAndCurated: mergeLiveAndCurated, ownState: ownState, markBtns: markBtns, isFollowed: isFollowed, whenText: whenText, timeMeta: timeMeta, signalTags: signalTags, statusChip: statusChip, kindOf: kindOf, kindHidden: kindHidden, isSaved: isSaved, featArts: featArts, monArt: monArt, signalChips: signalChips, cpRows: cpRows, hundoPair: hundoPair, specialArt: specialArt, hasTag: hasTag, IMG_PARTICLE: IMG_PARTICLE, IMG_POWERSPOT: IMG_POWERSPOT, cpSpecies: cpSpecies, hundoLabels: hundoLabels, genConfirmed: genConfirmed, setGenConfirmed: setGenConfirmed, DEXGEN: DEXGEN, savedCount: savedCount };
   document.dispatchEvent(new Event('gofn-saved-count'));
 })();

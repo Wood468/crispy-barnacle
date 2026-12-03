@@ -134,7 +134,37 @@ function buildCatalogue(input){
  const referenced=new Set([...out.values()].flatMap(e=>e.internalValidation?.detailRefs||[]));
  Object.entries(details).forEach(([id,d])=>{if(!out.has(id)&&!referenced.has(id)&&d.name)add(d.normalizedEvent||{id,name:d.name,lifecycle:d.lifecycle||'reference',detailIds:[id],sources:d.sources},'source-details');});
  const consumed=new Set([...out.values()].flatMap(e=>e.aliases||[]));
- previous.forEach(e=>{if(!out.has(e.eventId)&&!consumed.has(e.eventId))out.set(e.eventId,e);});
+ /* A source-details record whose detail the importer dropped as a duplicate (its page now read into another record,
+    or its page redirecting to one) is not history to keep: it would list the event twice (Dec 2026: Community Day,
+    Season 25 holding the Choose Your Path post). Only source-namespaced records whose detail is gone and that share a
+    page with a current record are dropped; other retained records are untouched. */
+ const redirects=new Map(Object.entries(input.redirects||{}).map(([from,to])=>[key(from),key(to)]));
+ /* The owner is the current event that names the old ID as its detail; failing that, one that cites its page
+    (a curated or season record before a source-details copy). A world-list entry is never the owner: it is itself a copy. */
+ const rank=e=>({'source-details':1}[e.internalValidation?.collection]||0);
+ const current=[...out.values()].filter(e=>e.internalValidation?.collection!=='world-events').sort((a,b)=>rank(a)-rank(b));
+ const cited=new Map();for(const e of current)for(const s of e.sources||[]){const u=s&&s.url&&key(s.url);if(!u)continue;if(!cited.has(u))cited.set(u,[]);cited.get(u).push(e);}
+ /* A shared page alone is not identity (the Into the Wild record also cites the Gigantamax Machamp Timed Research page,
+    6-15 Nov, and the GO Pass 9-15 Nov): both must run over the same days. Undated records never fold this way. */
+ const span=e=>{const s=e.schedule||{},l=e.internalValidation?.legacyDates||{},a=String(s.start||l.start||'').slice(0,10),b=String(s.end||l.end||s.start||l.start||'').slice(0,10);return /^\d{4}-\d{2}-\d{2}$/.test(a)&&/^\d{4}-\d{2}-\d{2}$/.test(b)?[a,b]:null;};
+ const overlaps=(a,b)=>{const x=span(a),y=span(b);return !!x&&!!y&&x[0]===y[0]&&x[1]===y[1];};
+ const supersededBy=e=>{const iv=e.internalValidation||{};if(iv.collection!=='source-details'||!/^(?:leekduck|official|hub):/.test(e.eventId))return null;
+  const refs=iv.detailRefs&&iv.detailRefs.length?iv.detailRefs:[e.eventId];if(refs.some(id=>details[id]))return null;
+  const named=current.find(x=>(x.internalValidation?.detailRefs||[]).includes(e.eventId));if(named)return named.eventId;
+  for(const s of e.sources||[]){const u=s&&s.url&&key(s.url);const owner=u&&[...(cited.get(u)||[]),...(cited.get(redirects.get(u))||[])].find(x=>overlaps(x,e));if(owner)return owner.eventId;}return null;};
+ /* A world-list copy kept from an earlier snapshot whose every page is a current event's own detail page ("Raid Day
+    December" = the Leek Duck page Clone Special Raid Day names as its detail) is that event: fold it too. */
+ const pageDetail=u=>{const m=/^https?:\/\/(?:www\.)?leekduck\.com\/events\/([^/?#]+)\/?$/i.exec(String(u||''))||null;if(m)return 'leekduck:'+m[1];const h=/^https?:\/\/(?:www\.)?pokemongohub\.net\/post\/event\/([^/?#]+)\/?$/i.exec(String(u||''));return h?'hub:'+h[1]:'';};
+ const worldOwner=e=>{if(e.internalValidation?.collection!=='world-events')return null;const urls=(e.sources||[]).map(s=>s&&s.url).filter(Boolean);const ids=urls.map(pageDetail).filter(Boolean);if(!ids.length)return null;
+  /* Only a listed event (curated, season, feed) owns a world copy; a source-details record is itself a page copy. */
+  const owners=new Set(ids.map(id=>(current.find(x=>x.internalValidation?.collection!=='source-details'&&(x.internalValidation?.detailRefs||[]).includes(id))||{}).eventId));if(owners.size!==1||owners.has(undefined))return null;
+  /* Any other page it cites (the official post) must be the owner's too. */
+  const owner=out.get([...owners][0]),own=new Set((owner.sources||[]).map(s=>s&&s.url&&key(s.url)).filter(Boolean));
+  return urls.every(u=>pageDetail(u)||own.has(key(u)))?owner.eventId:null;};
+ previous.forEach(e=>{if(out.has(e.eventId)||consumed.has(e.eventId))return;const owner=supersededBy(e)||worldOwner(e);
+  /* Folded into the event that holds its page: the old ID stays as an alias, so saved links still resolve. */
+  if(owner){const keep=out.get(owner);out.set(owner,C.normalize({...keep,aliases:[...new Set([...(keep.aliases||[]),e.eventId,...(e.aliases||[])])]}));return;}
+  out.set(e.eventId,e);});
  inheritArtwork(out,input.artwork,input.artworkPolicy);
  const events=[...out.values()].sort((a,b)=>a.eventId.localeCompare(b.eventId));
  const checked=Catalogue.prepare({schemaVersion:1,events},input.previous),conflicts=checked.diagnostics.conflicts;
@@ -150,8 +180,8 @@ async function loadInputs(root=path.resolve(__dirname,'../..')){async function r
  let artworkPolicy={};try{artworkPolicy=JSON.parse(await fs.readFile(path.join(root,'data/artwork-policy.json'),'utf8'));}catch(error){if(error.code!=='ENOENT')throw error;}
  return {data,details,info,world,regional,season,previous,dex,costumes,aliases,corrections,artwork,artworkPolicy};
 }
-async function publish(root=path.resolve(__dirname,'../..')){
- const result=buildCatalogue(await loadInputs(root));
+async function publish(root=path.resolve(__dirname,'../..'),extra={}){
+ const result=buildCatalogue({...await loadInputs(root),...extra});
  const target=path.join(root,'public/events-v1.json'),temp=target+'.tmp';await fs.writeFile(temp,JSON.stringify(result,null,1)+'\n');await fs.rename(temp,target);return result;
 }
 module.exports={buildCatalogue,inheritArtwork,publish,digest,loadInputs};

@@ -3,19 +3,19 @@
 // Existing hand-checked data (data.json, event-info.json) is never changed; this adds a labelled "From the sources" layer.
 import { readFile, writeFile, mkdir } from "node:fs/promises";
 import { SOURCES, sourceFor } from "./sources.mjs";
-import { discover, get } from "./discover.mjs";
+import { discover, get, getPage } from "./discover.mjs";
 import { extractFields, hasContent, researchOptions } from "./extract.mjs";
 import { collectCanonicalSourceFacetAudit, worldSourceFacetCandidates } from "./source-facets-canonical-audit.mjs";
 import { mergeSources } from "./compare.mjs";
 import { pageTitle, htmlToLines } from "./text.mjs";
-import { entriesFromPage, mergeWorld, collapseWorld, parseDateRange, placeOf, cleanTitle, tidyName, keepOldWorld, currentWorld, normUrl, sameWriteupRulings, preserveWorldSources, prioritizeWatchedPages, regionalSeedEntries, sharedArticleKey } from "./world.mjs";
+import { entriesFromPage, mergeWorld, collapseWorld, parseDateRange, placeOf, cleanTitle, tidyName, keepOldWorld, currentWorld, normUrl, sameWriteupRulings, preserveWorldSources, isNewsNotEvent, prioritizeWatchedPages, regionalSeedEntries, sharedArticleKey } from "./world.mjs";
 import { matchEvent } from "../g47ix-review.mjs";
 import { discoverIntl, entryFromIntlPage, INTL_PATTERN } from "./intl.mjs";
 import { failRun } from "../fail-run.mjs";
 import { extractEncounters, mergeEncounters, reconcileActivityEncounters, posterFromHtml } from "./encounters.mjs";
 import catalogue from "../event-experience/build-catalogue.cjs";
 import eventAdapter from "../../public/event-adapter.js";
-import { announcementFromPage } from "./announcements.mjs";
+import { announcementFromPage, refineDetail } from "./announcements.mjs";
 import { selectArtwork } from "./artwork.mjs";
 import { applyLineCorrections } from "./corrections.mjs";
 import { pageArtworkIndex } from "./artwork.mjs";
@@ -57,7 +57,7 @@ export function serebiiEvents(html, today = new Date().toISOString().slice(0, 10
   for (const l of htmlToLines(html)) {
     if (!l.text.includes(" | ")) continue;
     const cells = l.text.split(" | ").map(c => c.trim()).filter(Boolean);
-    const range = parseDateRange(cells.slice(1).join(" . "), +today.slice(0, 4));
+    const range = parseDateRange(cells.slice(1).join(" . "), +today.slice(0, 4), today);
     if (!range || cells[0].length < 4) continue;
     if (!placeOf(cells.join(" "), "")) continue; // no place we can pin to an area: leave it out rather than guess
     const where = placeOf(cells.join(" "), ""), plain = cells.slice(1).find(c => !/\d{4}|\b(?:jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\b/i.test(c)) || "";
@@ -72,7 +72,7 @@ export function serebiiSkipped(html, today = new Date().toISOString().slice(0, 1
   for (const l of htmlToLines(html)) {
     if (!l.text.includes(" | ")) continue;
     const cells = l.text.split(" | ").map(c => c.trim()).filter(Boolean);
-    if (cells[0].length >= 4 && parseDateRange(cells.slice(1).join(" . "), +today.slice(0, 4)) && !placeOf(cells.join(" "), "")) out.push(l.text.slice(0, 160));
+    if (cells[0].length >= 4 && parseDateRange(cells.slice(1).join(" . "), +today.slice(0, 4), today) && !placeOf(cells.join(" "), "")) out.push(l.text.slice(0, 160));
   }
   return out;
 }
@@ -103,11 +103,30 @@ export async function appEvents() {
   return evs;
 }
 
+function eventWindow(event) {
+  const start = String(event.start || "").slice(0, 10), end = String(event.end || event.start || "").slice(0, 10);
+  return /^\d{4}-\d{2}-\d{2}$/.test(start) && /^\d{4}-\d{2}-\d{2}$/.test(end) && end >= start ? { start, end } : null;
+}
 function pageDatesOverlapEvent(page, event) {
-  const eventStart = String(event.start || "").slice(0, 10);
-  const eventEnd = String(event.end || event.start || "").slice(0, 10);
-  if (!/^\d{4}-\d{2}-\d{2}$/.test(eventStart) || !/^\d{4}-\d{2}-\d{2}$/.test(eventEnd) || eventEnd < eventStart) return true;
-
+  const window = eventWindow(event);
+  if (!window) return true;
+  const ranges = pageDateRanges(page, window.start);
+  if (!ranges.length) return true; // Missing source dates are unknown, not evidence of a mismatch.
+  return ranges.some(range => range.start <= window.end && range.end >= window.start);
+}
+// A season-length event (a month or more) is never the home of a page that only covers a short part of it:
+// "Choose Your Path ... during Daydream Destinations!" (15-21 Dec) names the season but is its own event.
+const LONG_EVENT_DAYS = 28;
+const spanDays = (start, end) => (Date.parse(end + "T00:00:00Z") - Date.parse(start + "T00:00:00Z")) / 864e5 + 1;
+export function pageIsSubWindowOf(page, event) {
+  const window = eventWindow(event);
+  if (!window || spanDays(window.start, window.end) < LONG_EVENT_DAYS) return false;
+  // Only the page's own dates (its Dates section), never a date that happens to appear in its opening lines.
+  const ranges = pageDateRanges({ fields: page.fields, lines: [] }, window.start);
+  return ranges.length > 0 && ranges.every(range => range.start >= window.start && range.end <= window.end &&
+    spanDays(range.start, range.end) * 2 < spanDays(window.start, window.end));
+}
+function pageDateRanges(page, eventStart) {
   // Prefer dates extracted under a Dates heading. If none were classified, inspect only
   // early article lines that actually contain a month/day, not arbitrary prose or metadata.
   const monthDay = /\b(?:jan(?:uary)?|feb(?:ruary)?|mar(?:ch)?|apr(?:il)?|may|june?|july?|aug(?:ust)?|sept?(?:ember)?|oct(?:ober)?|nov(?:ember)?|dec(?:ember)?)\.?\s+\d{1,2}\b|\b\d{1,2}(?:st|nd|rd|th)?\s+(?:jan(?:uary)?|feb(?:ruary)?|mar(?:ch)?|apr(?:il)?|may|june?|july?|aug(?:ust)?|sept?(?:ember)?|oct(?:ober)?|nov(?:ember)?|dec(?:ember)?)\b/i;
@@ -120,9 +139,7 @@ function pageDatesOverlapEvent(page, event) {
   const own = dateTexts.filter(value => /^dates?\s*:/i.test(value));
   if (own.length) dateTexts = own;
   const yearHint = Number(eventStart.slice(0, 4)) || new Date().getUTCFullYear();
-  const ranges = dateTexts.map(value => parseDateRange(value, yearHint)).filter(Boolean);
-  if (!ranges.length) return true; // Missing source dates are unknown, not evidence of a mismatch.
-  return ranges.some(range => range.start <= eventEnd && range.end >= eventStart);
+  return dateTexts.map(value => parseDateRange(value, yearHint)).filter(Boolean);
 }
 
 // Where a page says the event is (from its title only). "Pokémon GO Wild Area 2026: Mexico City" is the Mexico City event, never the global Into the Wild week.
@@ -199,12 +216,17 @@ export function pickEvent(page, events) {
   };
   const direct = events.find(e => e.link && normalUrl(e.link) === normalUrl(page.url) && compatible(e));
   if (direct) { const pick = preferCurated(direct, events); return pageDatesOverlapEvent(page, pick) ? { event: pick, how: "linked" } : null; }
-  const candidates = events.filter(e => compatible(e) && !titlePlaceConflict(page, e));
-  const m = matchEvent({ title: page.title || "" }, candidates);
-  if (m && m.confidence === "high") {
+  let candidates = events.filter(e => compatible(e) && !titlePlaceConflict(page, e));
+  // A title naming a season ("... during Daydream Destinations!") may match it; a page dated inside a short part of
+  // that season is a separate event, so the season is set aside and the title is matched again (the CYP record).
+  for (let tries = 0; tries < 3; tries++) {
+    const m = matchEvent({ title: page.title || "" }, candidates);
+    if (!m || m.confidence !== "high") return null;
     const event = candidates.find(e => e.id === m.eventId);
     const pick = preferCurated(event, events);
+    if (pick && (pageIsSubWindowOf(page, event) || pageIsSubWindowOf(page, pick))) { candidates = candidates.filter(e => e !== event && e !== pick); continue; }
     if (pick && pageDatesOverlapEvent(page, pick)) return { event: pick, how: "title" };
+    return null;
   }
   return null;
 }
@@ -466,6 +488,62 @@ export function costumeCodesFromManifest(manifest) {
   return out;
 }
 
+// An entry no source re-listed is a duplicate when every page it cites was read into another event this run, either
+// directly or through a redirect to that event's page, or when an owner ruling names it the same as a read event.
+export function absorbedRecord(record, id, { claimedUrls = new Set(), redirects = new Map(), twinOfCurated = () => false } = {}) {
+  if (twinOfCurated(id)) return true;
+  const urls = (record.sources || []).map(source => normUrl(source.url || ""));
+  return urls.length > 0 && urls.every(url => claimedUrls.has(url) || claimedUrls.has(redirects.get(url)));
+}
+
+// Every page the entry cites now redirects to a page read into an event this run (world list entries, which are
+// otherwise kept for a while after a source stops listing them).
+export function redirectedInto(record, { claimedUrls = new Set(), redirects = new Map() } = {}) {
+  const urls = (record.sources || []).map(source => normUrl(source.url || ""));
+  return urls.length > 0 && urls.every(url => redirects.has(url) && claimedUrls.has(redirects.get(url)));
+}
+
+// A page that now lands on a list or home page is gone, not moved: "/", "/news/", "/events/" or "/post/event/",
+// after any leading locale ("/en/", "/es_MX/"). Moving to another article or a locale copy is a move.
+const LISTING = new Set(["", "news", "events", "post", "post/event"]);
+export function redirectedToListing(page, served) {
+  try {
+    const parts = new URL(served).pathname.split("/").filter(Boolean);
+    if (parts.length && /^[a-z]{2}(?:[-_][a-z]{2})?$/i.test(parts[0])) parts.shift();
+    return LISTING.has(parts.join("/").toLowerCase());
+  } catch { return false; }
+}
+
+// Redirect checks run before anything is written, so they are bounded: about 5 s per page and 60 s in all. A page not
+// checked in time is simply kept this run (unknown), never dropped.
+// At most `max` pages a run; the window starts at a different place each hour (`offset`, hours since 1970 by default),
+// so every page of a long list is reached within ceil(n / max) hours, however long the list.
+export async function probeRedirects(unread, redirects, { getPage: fetchPage, budgetMs = 60000, perCheckMs = 5000, delayMs = 400, max = 40, offset = Math.floor(Date.now() / 36e5) } = {}) {
+  const all = [...unread], first = all.length > max ? (offset * max) % all.length : 0;
+  const started = Date.now(), entries = all.slice(first).concat(all.slice(0, first)).slice(0, max);
+  let checked = 0;
+  const within = (promise, ms) => new Promise((resolve, reject) => {
+    const timer = setTimeout(() => reject(new Error("timeout")), Math.max(0, ms));
+    Promise.resolve(promise).then(value => { clearTimeout(timer); resolve(value); }, error => { clearTimeout(timer); reject(error); });
+  });
+  for (const [key, url] of entries) {
+    const left = budgetMs - (Date.now() - started);
+    if (left <= 0) break;
+    try { const { url: served } = await within(fetchPage(url, perCheckMs), Math.min(perCheckMs, left)); if (normUrl(served) !== key) redirects.set(key, normUrl(served)); } catch { /* gone, unreachable or slow: unknown, keep */ }
+    checked++;
+    if (delayMs && checked < entries.length) await new Promise(r => setTimeout(r, Math.min(delayMs, Math.max(0, budgetMs - (Date.now() - started)))));
+  }
+  return { checked, skipped: all.length - checked };
+}
+
+export function ownedByCurated(record, events) {
+  const owned = new Set((events || []).flatMap(e => Array.isArray(e.detailIds) ? e.detailIds : []));
+  const ids = (record.sources || []).map(source => pageDetailId({ source: sourceFor(source.url || "")?.id, url: source.url || "" }));
+  return ids.length > 0 && ids.every(id => id && owned.has(id));
+}
+
+export const isWorldNews = w => isNewsNotEvent(w.name) || ((w.sources || []).length > 0 && (w.sources || []).every(source => isNewsNotEvent("", source.url)));
+
 export function sourceBackedActivitiesFor(id, event, curatedById) {
   const record=curatedById.get(id);
   const curated=record&&Array.isArray(record.activities)?record.activities:[];
@@ -493,11 +571,20 @@ async function main() {
     }
   } catch { /* no watch list */ }
   found.splice(0, found.length, ...prioritizeWatchedPages(found, watchPages.map(w => w.url)));
-  const pages = [], errors = [];
+  const pages = [], errors = [], redirects = new Map(); // normUrl(asked) -> normUrl(served)
   for (const f of found.slice(0, MAX_PAGES * 2)) {
     if (pages.length >= MAX_PAGES) break;
     try {
-      const html = await get(f.url);
+      const { html, url: servedUrl } = await getPage(f.url);
+      // A page that redirects is read as the page it lands on (its real address and detail ID), once.
+      const served = servedUrl.replace(/[?#].*$/, "").replace(/\/?$/, "/");
+      if (normUrl(served) !== normUrl(f.url)) {
+        // An event page that now lands on a list or home page is gone, not moved: never read the list as the event.
+        if (redirectedToListing(f, served)) continue;
+        redirects.set(normUrl(f.url), normUrl(served));
+        if (pages.some(p => normUrl(p.url) === normUrl(served))) continue;
+        f.url = served;
+      }
       const title = pageTitle(html) || f.title, fields = extractFields(html); if (fields.goPassParseError) errors.push(f.url + ": GO Pass parser: " + fields.goPassParseError);
       const lines = htmlToLines(html);
       if (hasContent(fields) || lines.length) pages.push({ ...f, title, fields, lines, html });
@@ -556,6 +643,9 @@ async function main() {
   for (const o of oldWorld) if (!world.some(w => w.id === o.id) && keepOldWorld(o, { cutoff, today, watchUrls, splitUrls })) world.push(o); // keep what a source stopped listing, for a while (until its end date when its official page is on the watch list)
   let rules = null; try { rules = JSON.parse(await readFile("data/event-aliases.json", "utf8")); } catch { /* no rulings yet */ }
   rules = { ...(rules || {}), different: [...((rules || {}).different || []), ...stopRulings] };
+  // News kept from earlier runs (ticketing, app or gameplay notices) is not an event either, and a world entry whose
+  // only pages are a curated event's own detail pages ("Raid Day December" = Clone Special Raid Day) is that event.
+  world = world.filter(w => !isWorldNews(w) && !ownedByCurated(w, events));
   const collapsed = collapseWorld(world, rules); world = collapsed.events.map(normaliseLegacyStatuses); // one event, one entry, however many sources or old ids; migrate retained legacy labels
   if (collapsed.merged.length) console.log("Joined duplicate events: " + collapsed.merged.map(m => m.dropped + " into " + m.kept).join("; "));
   // Short, readable names: headline-style titles from official news are tidied; data/name-overrides.json ({ id: name }) always wins.
@@ -568,9 +658,29 @@ async function main() {
   const sourceFacetStaging = collectCanonicalSourceFacetAudit(
     pages,events.concat(worldSourceFacetCandidates(world,events))
   ).report;
+  // Pages read into an event this run. Before keeping an entry whose pages were not read, ask whether its page now
+  // redirects (Leek Duck's "Max Battle Day" placeholder became the Gigantamax Inteleon page): then it is that event.
+  const claimedUrls = new Set([...byEvent.values()].flatMap(group => group.results.map(result => normUrl(result.source.url))));
+  let old = {}; try { old = JSON.parse(await readFile(OUT, "utf8")).events || {}; } catch { /* first run */ }
+  const recentDetail = v => Date.now() - Date.parse(v.updated || 0) < 45 * 864e5;
+  const unread = new Map();
+  const consider = sources => { for (const source of sources || []) {
+    const url = String(source.url || ""), key = normUrl(url);
+    // Only per-event pages (Leek Duck /events/<slug>/, Hub /post/event/<slug>/) fold into another event's page.
+    if (/^https:\/\//.test(url) && pageDetailId({ source: sourceFor(url)?.id, url }) && !claimedUrls.has(key) && !redirects.has(key)) unread.set(key, url);
+  } };
+  // Ordered: world entries that have not ended, then detail entries most recently refreshed first (an entry last
+  // read weeks ago is usually a finished event whose page is gone). probeRedirects checks a rotating window of them.
+  for (const w of world) if (String(w.end || w.start || "9999") >= today) consider(w.sources);
+  for (const [id, v] of Object.entries(old).sort(([, a], [, b]) => String(b.updated || "").localeCompare(String(a.updated || ""))))
+    if (!byEvent.has(id) && recentDetail(v) && !absorbedRecord(v, id, { claimedUrls, redirects })) consider(v.sources);
+  const probe = await probeRedirects(unread, redirects, { getPage });
+  if (probe.skipped) console.log(`Redirect checks: ${probe.checked} done, ${probe.skipped} left for later runs (hourly window and time budget).`);
+  const redirectedWorld = world.filter(w => redirectedInto(w, { claimedUrls, redirects }));
+  if (redirectedWorld.length) console.log("Dropped world entries whose page now redirects to a read event: " + redirectedWorld.map(w => w.id).join(", "));
+  world = world.filter(w => !redirectedWorld.includes(w));
   const worldSnapshotUpdated = new Date().toISOString();
   await writeFile(WORLD_OUT, JSON.stringify({ updated: worldSnapshotUpdated, events: world }, null, 1) + "\n");
-  let old = {}; try { old = JSON.parse(await readFile(OUT, "utf8")).events || {}; } catch { /* first run */ }
   const now = new Date().toISOString(), out = {}, researchRetention = [];
   // Page-level promotional artwork index: every official / Leek Duck page's own og:image, with its page URL and retrieval date.
   // The catalogue joins it to any event that lists the page as its own source (never to hub round-ups).
@@ -651,15 +761,14 @@ async function main() {
   preserveUnfetchedResearchTasks(out, old, byEvent, { now, report: researchRetention });
   preserveEndedSourceData(out, old, byEvent, { now });
   // A feed-derived twin record (leekduck:<slug>) whose every source page is now read into the curated record is a duplicate: keeping it would show every task and Pokémon twice.
-  const claimedUrls = new Set([...byEvent.values()].flatMap(group => group.results.map(result => normUrl(result.source.url))));
   let sameRulings = []; try { sameRulings = JSON.parse(await readFile("data/event-aliases.json", "utf8")).same || []; } catch { /* no rulings */ }
   const twinOfCurated = id => sameRulings.some(pair => Array.isArray(pair) && pair.includes(id) && pair.some(other => other !== id && out[other] && byEvent.has(other)));
-  const absorbed = (v, id) => twinOfCurated(id) || ((v.sources || []).length > 0 && (v.sources || []).every(source => claimedUrls.has(normUrl(source.url || ""))));
-  for (const [id, v] of Object.entries(old)) if (!out[id] && !absorbed(v, id) && Date.now() - Date.parse(v.updated || 0) < 45 * 864e5) out[id] = normaliseLegacyStatuses(v); // keep recent entries a source stopped listing, with current terminology
+  for (const [id, v] of Object.entries(old)) if (!out[id] && !absorbedRecord(v, id, { claimedUrls, redirects, twinOfCurated }) && recentDetail(v)) out[id] = normaliseLegacyStatuses(v); // keep recent entries a source stopped listing, with current terminology
   try { applyLineCorrections(out, JSON.parse(await readFile("data/line-corrections.json", "utf8")).lines); } catch { /* optional */ }
+  for (const detail of Object.values(out)) refineDetail(detail, { today: now.slice(0, 10) }); // names, cancelled, news, written dates
   await mkdir("data", { recursive: true });
   await writeFile(OUT, JSON.stringify({ updated: now, events: out }, null, 1) + "\n");
-  if (OUT === "public/event-details.json" && WORLD_OUT === "public/world-events.json") await catalogue.publish();
+  if (OUT === "public/event-details.json" && WORLD_OUT === "public/world-events.json") await catalogue.publish(undefined, { redirects: Object.fromEntries(redirects) });
   const gaps = Object.entries(out).flatMap(([id, v]) => (v.gaps || []).map(g => ({ event: v.name, ...g })));
   try { await writeFile("data/importer-lines.json", JSON.stringify(pages.filter(p => /go-pass|pass/i.test(p.url)).map(p => ({ url: p.url, lines: p.lines.slice(0, 260) })), null, 1) + "\n"); } catch { /* debug only */ }
   const artworkCoverage = { selected: Object.values(out).filter(v => !!v.image && !!v.imageProvenance).length, missing: Object.values(out).filter(v => !v.image).length, legacyUnattributed: Object.values(out).filter(v => !!v.image && !v.imageProvenance).length, bySource: {} };
