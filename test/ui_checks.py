@@ -3100,6 +3100,8 @@ with sync_playwright() as p:
             dp.context.close()
         # 4. what's-new: a stalled session must not wipe the seen list (the next visit would call every event new)
         wn = page(clock=RB_CLOCK, us=None)
+        # The seen list is recorded once the full event list is known (feed and catalogue joined), which can be just after the first render.
+        wn.wait_for_function("!!localStorage.getItem('gofn-seen-events')", timeout=15000)
         seen_before = wn.evaluate("JSON.parse(localStorage.getItem('gofn-seen-events')).ids")
         check('what\'s-new: a normal first visit records the event list', len(seen_before) >= 10, len(seen_before))
         wn.route('**/api/events', hang); wn.reload(wait_until='domcontentloaded')
@@ -3112,7 +3114,9 @@ with sync_playwright() as p:
         seen_after = wn.evaluate("JSON.parse(localStorage.getItem('gofn-seen-events')).ids")
         check('what\'s-new: the seen list survives a session whose feed stalled', seen_after == seen_before, [len(seen_before), len(seen_after)])
         wn.unroute('**/api/events', hang); wn.reload(wait_until='load')
-        wn.wait_for_function("document.getElementById('home-now').hasAttribute('data-render-key')"); wn.wait_for_timeout(500)
+        wn.wait_for_function("document.getElementById('home-now').hasAttribute('data-render-key')")
+        # What's New has compared against the stored list once the catalogue has joined the event list.
+        wn.wait_for_function("!!(window.GODASH && (!GODASH.catalogueSynced || GODASH.catalogueSynced()))", timeout=15000); wn.wait_for_timeout(500)
         headings = wn.evaluate("[...document.querySelectorAll('.whatsnew .wn-h')].map(e => e.textContent)")
         check('what\'s-new: after the next normal load no event is falsely listed as new', 'New events' not in headings, headings)
         wn.context.close()

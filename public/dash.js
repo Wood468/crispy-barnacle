@@ -243,6 +243,7 @@
   function syncUniversalCatalogue() {
     if(!EV_READY||!window.GOEventRegistry)return;
     var settledNow=!GOEventRegistry.settled||GOEventRegistry.settled();
+    try{
     var ids=new Set(EV.flatMap(function(e){return [e.id].concat(e.aliasIds||[]);})),unknown=[];
     GOEventRegistry.events().forEach(function(model){
       var matching=EV.find(function(e){return e.id===model.eventId||e.id==='cur:'+model.eventId||(model.aliases||[]).indexOf(e.id)>=0||(e.aliasIds||[]).indexOf(model.eventId)>=0;});
@@ -268,7 +269,10 @@
       var display=GOEventRegistry.display(model);
       if(display.instantKnown){EV.push(display);ids.add(model.eventId);}else if(!isHidden(model.eventId))unknown.push(display);
     });
-    if(settledNow&&!catalogueSynced){catalogueSynced=true;document.dispatchEvent(new Event('gofn-events-state'));}
+    }finally{
+      /* Opened even if a catalogue record throws, so "New since your last visit" is never held shut. */
+      if(settledNow&&!catalogueSynced){catalogueSynced=true;document.dispatchEvent(new Event('gofn-events-state'));}
+    }
     [['tab-now',unknown.filter(function(e){return e.kind==='person'&&(!window.GOTodayVisibility||GOTodayVisibility.todayPlacement(e.universalModel,now(),CLOCK.viewerZone()).visible);}),'Announced in person'],['sub-timeline',unknown,'Dates to be announced']].forEach(function(row){
       var host=$(row[0]);if(!host)return;var id='universal-announced-'+row[0],section=$(id);
       if(!section){section=document.createElement('section');section.id=id;section.className='agenda-section ue-announced';host.appendChild(section);}
