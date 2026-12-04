@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T20:53:39.900Z",
+ "updated": "2026-12-04T22:46:59.774Z",
  "events": [
   {
    "id": "w-pokemon-fossil-museum-2026",
@@ -765,7 +765,7 @@
   },
   {
    "id": "w-a-ringing-good-time-awaits-on-chingling-hatch-day",
-   "name": "A ringing good time awaits on Chingling Hatch Day!",
+   "name": "A ringing good time awaits on Chingling Hatch Day",
    "place": "",
    "area": "Worldwide",
    "scope": "global",
@@ -777,12 +777,6 @@
      "id": "official",
      "name": "Pokémon GO (official)",
      "url": "https://pokemongo.com/news/chingling-hatch-day-2026/"
-    },
-    {
-     "id": "leekduck",
-     "name": "Leek Duck",
-     "url": "https://leekduck.com/events/hatch-day-december-2026/",
-     "auto": true
     }
    ],
    "status": "official",
