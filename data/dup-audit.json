@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-04T15:25:43.259Z",
- "worldSnapshotUpdated": "2026-12-04T15:25:42.512Z",
+ "updated": "2026-12-04T20:53:41.186Z",
+ "worldSnapshotUpdated": "2026-12-04T20:53:39.900Z",
  "applied": true,
  "joinedThisRun": [
   {
@@ -57,25 +57,6 @@
     "start": "2026-12-15",
     "end": "2026-12-21",
     "list": "curated"
-   },
-   "why": "dates fit and 1 shared word"
-  },
-  {
-   "a": {
-    "id": "gopassdec",
-    "name": "GO Pass: December",
-    "place": "",
-    "start": "2026-12-01",
-    "end": "2027-01-05",
-    "list": "curated"
-   },
-   "b": {
-    "id": "w-hatch-day-december",
-    "name": "Hatch Day December",
-    "place": "",
-    "start": "2026-12-26",
-    "end": "2026-12-26",
-    "list": "world"
    },
    "why": "dates fit and 1 shared word"
   },

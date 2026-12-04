@@ -1,12 +1,12 @@
 {
- "runAt": "2026-12-04T15:25:42.513Z",
+ "runAt": "2026-12-04T20:53:39.902Z",
  "artworkCoverage": {
-  "selected": 42,
+  "selected": 44,
   "missing": 91,
   "legacyUnattributed": 2,
   "bySource": {
-   "Pokémon GO (official)": 30,
-   "Leek Duck": 12
+   "Pokémon GO (official)": 31,
+   "Leek Duck": 13
   },
   "missingEvents": [
    {
@@ -667,14 +667,14 @@
    "error": ""
   },
   "hub": {
-   "listed": 11,
+   "listed": 12,
    "error": ""
   }
  },
  "pagesRead": 80,
- "events": 135,
+ "events": 137,
  "worldEvents": 62,
- "worldSnapshotUpdated": "2026-12-04T15:25:42.512Z",
+ "worldSnapshotUpdated": "2026-12-04T20:53:39.900Z",
  "worldIds": [
   "w-pokemon-fossil-museum-2026",
   "w-pok-mon-fossil-museum-2026",
@@ -716,7 +716,7 @@
   "w-pok-mon-30th-anniversary-mall-exploration-sm-north",
   "w-pok-mon-run-30-jakarta",
   "w-unwrap-festive-encounters-during-pok-mon-go-s-wint",
-  "w-hatch-day-december",
+  "w-a-ringing-good-time-awaits-on-chingling-hatch-day",
   "w-new-years",
   "w-january-communitydayclassic2027",
   "w-pok-mon-run-30-thailand",
@@ -813,6 +813,11 @@
    "source": "leekduck",
    "title": "Pokémon GO Wild Area 2026: Mexico City - Leek Duck | Pokémon GO News and Resources",
    "url": "https://leekduck.com/events/pokemon-go-wild-area-2026-mexico-city/"
+  },
+  {
+   "source": "official",
+   "title": "A ringing good time awaits on Chingling Hatch Day!",
+   "url": "https://pokemongo.com/news/chingling-hatch-day-2026/"
   },
   {
    "source": "official",
@@ -999,20 +1004,6 @@
    ]
   },
   {
-   "event": "Hatch Day",
-   "field": "bonuses",
-   "missingFrom": [
-    "leekduck"
-   ]
-  },
-  {
-   "event": "Hatch Day",
-   "field": "research",
-   "missingFrom": [
-    "leekduck"
-   ]
-  },
-  {
    "event": "Clone Special Raid Day",
    "field": "bonuses",
    "missingFrom": [
@@ -1073,6 +1064,20 @@
    "field": "shiny",
    "missingFrom": [
     "official"
+   ]
+  },
+  {
+   "event": "Hatch Day",
+   "field": "bonuses",
+   "missingFrom": [
+    "leekduck"
+   ]
+  },
+  {
+   "event": "Hatch Day",
+   "field": "research",
+   "missingFrom": [
+    "leekduck"
    ]
   },
   {
@@ -1369,16 +1374,12 @@
   "canonicalLinks": {
    "publication": "staging-only",
    "eligiblePages": 54,
-   "linkedPages": 50,
-   "unlinkedPages": 4,
+   "linkedPages": 51,
+   "unlinkedPages": 3,
    "ambiguousPages": 0,
    "duplicatePages": 0,
    "rejectedPages": 0,
    "unlinkedExamples": [
-    {
-     "sourceUrl": "https://leekduck.com/events/chingling-hatch-day-2026",
-     "expectedAlias": "leekduck:chingling-hatch-day-2026"
-    },
     {
      "sourceUrl": "https://leekduck.com/events/clone-special-raid-day-2026",
      "expectedAlias": "leekduck:clone-special-raid-day-2026"
@@ -1447,6 +1448,15 @@
      "benefits": 0,
      "featuredMoves": 0,
      "researchPrograms": 1
+    },
+    {
+     "eventId": "leekduck:chingling-hatch-day-2026",
+     "sourceUrls": [
+      "https://leekduck.com/events/chingling-hatch-day-2026/"
+     ],
+     "benefits": 1,
+     "featuredMoves": 0,
+     "researchPrograms": 3
     },
     {
      "eventId": "leekduck:choose-your-path-daydream-destinations-2027-01-12",
@@ -1564,22 +1574,13 @@
      "benefits": 0,
      "featuredMoves": 0,
      "researchPrograms": 0
-    },
-    {
-     "eventId": "leekduck:max-mondays-2026-12-28",
-     "sourceUrls": [
-      "https://leekduck.com/events/max-mondays-2026-12-28/"
-     ],
-     "benefits": 0,
-     "featuredMoves": 0,
-     "researchPrograms": 0
     }
    ],
    "normalizedCounts": {
-    "events": 50,
-    "benefits": 86,
+    "events": 51,
+    "benefits": 87,
     "featuredMoves": 0,
-    "researchPrograms": 34,
+    "researchPrograms": 37,
     "disputed": 0,
     "unconfirmed": 0,
     "warnings": 0

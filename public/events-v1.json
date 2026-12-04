@@ -7061,7 +7061,7 @@
     },
     "imageReviewed": true,
     "contentHash": "bed88f34da357c74f7e190067ca83b64604abe7b4ce9dcf3149d4864a6765a49",
-    "revision": 9,
+    "revision": 11,
     "amended": true,
     "native": false,
     "collection": "events"
@@ -14708,7 +14708,7 @@
     },
     "imageReviewed": true,
     "contentHash": "9c1e84fa3e57a9dc254240da56abb3e0fe3ea75b86697d72cfd7a5408efad52a",
-    "revision": 277,
+    "revision": 279,
     "amended": true,
     "native": false,
     "collection": "events"
@@ -26852,6 +26852,250 @@
      "name": "Pokémon GO Hub",
      "trust": "community",
      "url": "https://pokemongohub.net/post/guide/super-mega-chandelure-raid-guide/"
+    }
+   ],
+   "pokemon": [],
+   "encounters": [],
+   "groups": {}
+  },
+  {
+   "schemaVersion": 1,
+   "eventId": "leekduck:chingling-hatch-day-2026",
+   "aliases": [],
+   "family": "other",
+   "title": "Chingling Hatch Day",
+   "dateText": "",
+   "completeness": "partial",
+   "lifecycle": "reference",
+   "attendance": "",
+   "location": null,
+   "image": "https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-12-26-chingling-hatch-day-2026/chingling-hatch-day-2026.jpg",
+   "notes": [],
+   "internalValidation": {
+    "warnings": [],
+    "lifecycleDeclared": true,
+    "highlights": [
+     {
+      "type": "boosted-shiny",
+      "label": "BOOSTED SHINY · Chingling"
+     }
+    ],
+    "conflicts": [],
+    "fields": {
+     "bonuses": [],
+     "featured": [
+      {
+       "text": "Chingling will hatch much more frequently from 2 km Eggs during the event.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/chingling-hatch-day-2026/"
+       ],
+       "status": "single"
+      }
+     ],
+     "raids": [],
+     "eggs": [
+      {
+       "text": "Chingling Hatch Day features more Chingling hatching from 2 km Eggs and an increased chance of hatching Shiny Chingling!",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/chingling-hatch-day-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "The Chingling Hatch Day event will take place on December 26, 2026 from 11 am to 5 pm local time.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/chingling-hatch-day-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Event-exclusive Timed Research",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/chingling-hatch-day-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Please note that Timed Research expires. The tasks associated with Timed Research must be completed and their rewards must be claimed before Saturday, December 26, 2026, at 5:00 p.m. local time.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/chingling-hatch-day-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Premium Timed Research",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/chingling-hatch-day-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "1/4 Egg Hatch Distance*",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/chingling-hatch-day-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "This paid Timed Research will challenge you to earn Stardust and explore 1 km to earn the following items.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/chingling-hatch-day-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "One Star Piece",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/chingling-hatch-day-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Two Super Incubators",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/chingling-hatch-day-2026/"
+       ],
+       "status": "single"
+      }
+     ],
+     "research": [],
+     "shiny": [
+      {
+       "text": "Chingling Hatch Day features more Chingling hatching from 2 km Eggs and an increased chance of hatching Shiny Chingling!",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/chingling-hatch-day-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Shiny Chingling has an increased hatch chance during the event. Its evolution is shown below as well.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/chingling-hatch-day-2026/"
+       ],
+       "status": "single"
+      }
+     ],
+     "moves": [],
+     "costumes": [],
+     "tickets": [
+      {
+       "text": "The optional paid Timed Research ticket grants the following bonus during the event.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/chingling-hatch-day-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "The Chingling Hatch Day Ultra Ticket Box will be available for US$1.99 (or the equivalent pricing tier in your local currency). It includes an event ticket plus one Lucky Egg at no additional cost!",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/chingling-hatch-day-2026/"
+       ],
+       "status": "single"
+      }
+     ],
+     "dates": [
+      {
+       "text": "The Chingling Hatch Day event will take place on December 26, 2026 from 11 am to 5 pm local time.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/chingling-hatch-day-2026/"
+       ],
+       "status": "single"
+      }
+     ]
+    },
+    "info": [],
+    "detailRefs": [
+     "leekduck:chingling-hatch-day-2026"
+    ],
+    "legacyDates": {
+     "start": "",
+     "end": ""
+    },
+    "imageReviewed": true,
+    "contentHash": "74fcbbfb023a3ab8cbc88052934ece18763fdb3b81a4f1859937671d17a8e5f0",
+    "revision": 1,
+    "amended": false,
+    "native": false,
+    "collection": "source-details"
+   },
+   "schedule": null,
+   "activities": [],
+   "bonuses": [],
+   "research": [],
+   "passes": [],
+   "tickets": [
+    {
+     "text": "The optional paid Timed Research ticket grants the following bonus during the event.",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/chingling-hatch-day-2026/"
+     ],
+     "status": "single"
+    },
+    {
+     "text": "The Chingling Hatch Day Ultra Ticket Box will be available for US$1.99 (or the equivalent pricing tier in your local currency). It includes an event ticket plus one Lucky Egg at no additional cost!",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/chingling-hatch-day-2026/"
+     ],
+     "status": "single"
+    }
+   ],
+   "sources": [
+    {
+     "id": "leekduck",
+     "name": "Leek Duck",
+     "trust": "community",
+     "url": "https://leekduck.com/events/chingling-hatch-day-2026/"
     }
    ],
    "pokemon": [],
@@ -42191,7 +42435,7 @@
     },
     "imageReviewed": true,
     "contentHash": "5ef2469d0bea8fc2039b70990141252fa3192ca3c7909b2b4a02b856cb222a87",
-    "revision": 292,
+    "revision": 294,
     "amended": true,
     "native": false,
     "collection": "source-details"
@@ -52085,6 +52329,330 @@
      }
     ]
    }
+  },
+  {
+   "schemaVersion": 1,
+   "eventId": "official:chingling-hatch-day-2026",
+   "aliases": [],
+   "family": "other",
+   "title": "A ringing good time awaits on Chingling Hatch Day!",
+   "dateText": "",
+   "completeness": "partial",
+   "lifecycle": "reference",
+   "attendance": "",
+   "location": null,
+   "image": "https://lh3.googleusercontent.com/sZJXGjNoOv3jl5JryL0kTYFfESB9_OMRJ7EKIclRgWr1p5lBtA7vGXsj2Zh1L6wexO7wV43p9rzaQp0ynMCanCDfshlgN6G4GNr9i_WiQ4rZ",
+   "notes": [],
+   "internalValidation": {
+    "warnings": [],
+    "lifecycleDeclared": true,
+    "highlights": [
+     {
+      "type": "boosted-shiny",
+      "label": "BOOSTED SHINY · Chingling"
+     }
+    ],
+    "conflicts": [],
+    "fields": {
+     "bonuses": [
+      {
+       "text": "2× Candy from hatching Eggs*",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "1/2 Egg Hatch Distance*",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Increased chance of hatching Shiny Chingling",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Increased chance of receiving 2 km Eggs from spinning PokéStops",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      }
+     ],
+     "featured": [
+      {
+       "text": "Chingling will hatch much more frequently from 2 km Eggs. You’ll also have an increased chance of hatching Shiny Chingling!",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      }
+     ],
+     "raids": [],
+     "eggs": [
+      {
+       "text": "Saturday, December 26, 2026, from 11:00 a.m. to 5:00 p.m. local time",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      }
+     ],
+     "research": [
+      {
+       "text": "Event-exclusive Timed Research awarding an Incubator and XP will be available at no cost!",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Please note that Timed Research expires. The tasks associated with Timed Research must be completed and their rewards must be claimed before Saturday, December 26, 2026, at 5:00 p.m. local time.",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "For US$1.99 (or the equivalent pricing tier in your local currency), you’ll be able to access event-exclusive Timed Research. Purchasing this ticket will also grant the following bonus during Chingling Hatch Day.",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "1/4 Egg Hatch Distance*",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "This paid Timed Research will challenge you to earn Stardust and explore 1 km to earn the following items.",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "One Star Piece",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Two Super Incubators",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Availability of event tickets may vary by region.",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      }
+     ],
+     "shiny": [
+      {
+       "text": "Chingling will hatch much more frequently from 2 km Eggs. You’ll also have an increased chance of hatching Shiny Chingling!",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Increased chance of hatching Shiny Chingling",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      }
+     ],
+     "moves": [],
+     "costumes": [],
+     "tickets": [
+      {
+       "text": "For US$1.99 (or the equivalent pricing tier in your local currency), you’ll be able to access event-exclusive Timed Research. Purchasing this ticket will also grant the following bonus during Chingling Hatch Day.",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "The Chingling Hatch Day Ultra Ticket Box will be available for US$1.99 (or the equivalent pricing tier in your local currency). It includes an event ticket plus one Lucky Egg at no additional cost!",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Check it out in the Pokémon GO Web Store soon!",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      }
+     ],
+     "dates": [
+      {
+       "text": "Saturday, December 26, 2026, from 11:00 a.m. to 5:00 p.m. local time",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      }
+     ],
+     "researchTasks": []
+    },
+    "info": [],
+    "detailRefs": [
+     "official:chingling-hatch-day-2026"
+    ],
+    "legacyDates": {
+     "start": "",
+     "end": ""
+    },
+    "imageReviewed": true,
+    "contentHash": "24c2f760501b94e4b78aa569187dcddc1916f88349927ec9ec29c0aebc9272d3",
+    "revision": 1,
+    "amended": false,
+    "native": false,
+    "collection": "source-details"
+   },
+   "schedule": null,
+   "activities": [],
+   "bonuses": [
+    {
+     "text": "2× Candy from hatching Eggs*",
+     "sources": [
+      "official"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "1/2 Egg Hatch Distance*",
+     "sources": [
+      "official"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Increased chance of hatching Shiny Chingling",
+     "sources": [
+      "official"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Increased chance of receiving 2 km Eggs from spinning PokéStops",
+     "sources": [
+      "official"
+     ],
+     "status": "official"
+    }
+   ],
+   "research": [
+    {
+     "text": "Event-exclusive Timed Research awarding an Incubator and XP will be available at no cost!",
+     "sources": [
+      "official"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Please note that Timed Research expires. The tasks associated with Timed Research must be completed and their rewards must be claimed before Saturday, December 26, 2026, at 5:00 p.m. local time.",
+     "sources": [
+      "official"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "For US$1.99 (or the equivalent pricing tier in your local currency), you’ll be able to access event-exclusive Timed Research. Purchasing this ticket will also grant the following bonus during Chingling Hatch Day.",
+     "sources": [
+      "official"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "1/4 Egg Hatch Distance*",
+     "sources": [
+      "official"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "This paid Timed Research will challenge you to earn Stardust and explore 1 km to earn the following items.",
+     "sources": [
+      "official"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "One Star Piece",
+     "sources": [
+      "official"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Two Super Incubators",
+     "sources": [
+      "official"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Availability of event tickets may vary by region.",
+     "sources": [
+      "official"
+     ],
+     "status": "official"
+    }
+   ],
+   "passes": [],
+   "tickets": [
+    {
+     "text": "For US$1.99 (or the equivalent pricing tier in your local currency), you’ll be able to access event-exclusive Timed Research. Purchasing this ticket will also grant the following bonus during Chingling Hatch Day.",
+     "sources": [
+      "official"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "The Chingling Hatch Day Ultra Ticket Box will be available for US$1.99 (or the equivalent pricing tier in your local currency). It includes an event ticket plus one Lucky Egg at no additional cost!",
+     "sources": [
+      "official"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Check it out in the Pokémon GO Web Store soon!",
+     "sources": [
+      "official"
+     ],
+     "status": "official"
+    }
+   ],
+   "sources": [
+    {
+     "id": "official",
+     "name": "Pokémon GO (official)",
+     "trust": "official",
+     "url": "https://pokemongo.com/news/chingling-hatch-day-2026/"
+    }
+   ],
+   "pokemon": [],
+   "encounters": [],
+   "groups": {}
   },
   {
    "schemaVersion": 1,
@@ -81005,6 +81573,64 @@
   },
   {
    "schemaVersion": 1,
+   "eventId": "w-a-ringing-good-time-awaits-on-chingling-hatch-day",
+   "aliases": [],
+   "family": "other",
+   "title": "A ringing good time awaits on Chingling Hatch Day!",
+   "dateText": "",
+   "completeness": "partial",
+   "lifecycle": "announced",
+   "attendance": "",
+   "location": null,
+   "image": "https://lh3.googleusercontent.com/sZJXGjNoOv3jl5JryL0kTYFfESB9_OMRJ7EKIclRgWr1p5lBtA7vGXsj2Zh1L6wexO7wV43p9rzaQp0ynMCanCDfshlgN6G4GNr9i_WiQ4rZ",
+   "notes": [],
+   "internalValidation": {
+    "warnings": [],
+    "lifecycleDeclared": false,
+    "highlights": [],
+    "conflicts": [],
+    "fields": {},
+    "info": [],
+    "detailRefs": [],
+    "legacyDates": {
+     "start": "2026-12-26",
+     "end": "2026-12-26"
+    },
+    "contentHash": "3e4a60df1bfe3a67c3a0e0b8ba3de8dff5b5ad2d0b020e65370a4c7972f010aa",
+    "revision": 1,
+    "amended": false,
+    "native": false,
+    "collection": "world-events"
+   },
+   "schedule": null,
+   "activities": [],
+   "bonuses": [],
+   "research": [],
+   "passes": [],
+   "tickets": [],
+   "sources": [
+    {
+     "id": "official",
+     "name": "Pokémon GO (official)",
+     "url": "https://pokemongo.com/news/chingling-hatch-day-2026/"
+    },
+    {
+     "id": "leekduck",
+     "name": "Leek Duck",
+     "url": "https://leekduck.com/events/hatch-day-december-2026/",
+     "auto": true
+    },
+    {
+     "url": "https://pokemongo.com/news/chingling-hatch-day-2026/",
+     "name": "Event source"
+    }
+   ],
+   "pokemon": [],
+   "encounters": [],
+   "groups": {}
+  },
+  {
+   "schemaVersion": 1,
    "eventId": "w-aeon-mall-halloween",
    "aliases": [],
    "family": "other",
@@ -96976,7 +97602,7 @@
      "end": "2027-04-11"
     },
     "contentHash": "84950064738e11a798ef98f9fd6ab913640b138fb1594e38612f64db09c4dd24",
-    "revision": 260,
+    "revision": 262,
     "amended": true,
     "native": false,
     "collection": "world-events"
