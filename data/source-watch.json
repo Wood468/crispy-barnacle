@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-03T17:18:16.533Z",
+ "updated": "2026-12-04T06:25:33.915Z",
  "status": [
   {
    "id": "hub",
    "state": "ok",
-   "items": 5
+   "items": 6
   },
   {
    "id": "miners-assets",
@@ -27,7 +27,7 @@
    "items": 0
   }
  ],
- "gaps": 1,
+ "gaps": 2,
  "items": [
   {
    "source": "hub",
@@ -47,6 +47,20 @@
     "Rolycoly",
     "Tangela",
     "Wooper"
+   ]
+  },
+  {
+   "source": "hub",
+   "trust": "community",
+   "title": "Pokémon GO Chingling Hatch Day (December 2026)",
+   "link": "https://pokemongohub.net/post/event/pokemon-go-chingling-hatch-day-december-2026/",
+   "date": "2026-12-03T17:54:52.000Z",
+   "summary": "Chingling Hatch Day takes place in Pokémon GO on Saturday, December 26, 2026, from 11:00 a.m. to 5:00 p.m. local time. Chingling will hatch more frequently from 2 km Eggs collected during the event, w",
+   "pokemon": [
+    "Chingling"
+   ],
+   "notInOurData": [
+    "Chingling"
    ]
   },
   {
