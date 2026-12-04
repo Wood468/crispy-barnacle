@@ -1,12 +1,12 @@
 {
- "runAt": "2026-12-03T17:20:45.562Z",
+ "runAt": "2026-12-04T06:24:48.591Z",
  "artworkCoverage": {
-  "selected": 39,
-  "missing": 94,
+  "selected": 42,
+  "missing": 92,
   "legacyUnattributed": 2,
   "bySource": {
    "Pokémon GO (official)": 30,
-   "Leek Duck": 9
+   "Leek Duck": 12
   },
   "missingEvents": [
    {
@@ -136,13 +136,6 @@
     ]
    },
    {
-    "id": "leekduck:hatch-day-december-2026",
-    "name": "Hatch Day",
-    "sources": [
-     "https://leekduck.com/events/hatch-day-december-2026/"
-    ]
-   },
-   {
     "id": "leekduck:max-mondays-2026-12-28",
     "name": "Dynamax Magikarp during Max Monday",
     "sources": [
@@ -269,10 +262,24 @@
     ]
    },
    {
+    "id": "leekduck:choose-your-path-daydream-destinations-2027-02-16",
+    "name": "Choose Your Path: Daydream Destinations (February 16, 2027)",
+    "sources": [
+     "https://leekduck.com/events/choose-your-path-daydream-destinations-2027-02-16/"
+    ]
+   },
+   {
     "id": "official:community-meetups-go-wild-area-2026-details-asia-pacific",
     "name": "Get ready for Pokémon GO Wild Area 2026: Global Community meetups in the Asia-Pacific region!",
     "sources": [
      "https://pokemongo.com/news/community-meetups-go-wild-area-2026-details-asia-pacific/"
+    ]
+   },
+   {
+    "id": "leekduck:raidhour20261202",
+    "name": "Regidrago Raid Hour - Leek Duck | Pokémon GO News and Resources",
+    "sources": [
+     "https://leekduck.com/events/raidhour20261202/"
     ]
    },
    {
@@ -294,13 +301,6 @@
     "name": "Mega Metagross in Mega Raids - Leek Duck | Pokémon GO News and Resources",
     "sources": [
      "https://leekduck.com/events/mega-metagross-in-mega-raids-november-2026/"
-    ]
-   },
-   {
-    "id": "leekduck:raidhour20261202",
-    "name": "Regidrago Raid Hour - Leek Duck | Pokémon GO News and Resources",
-    "sources": [
-     "https://leekduck.com/events/raidhour20261202/"
     ]
    },
    {
@@ -366,13 +366,6 @@
     "name": "Noibat Spotlight Hour",
     "sources": [
      "https://leekduck.com/events/pokemonspotlighthour2026-11-26/"
-    ]
-   },
-   {
-    "id": "leekduck:pokemon-go-tour-alola-los-angeles-2027",
-    "name": "Pokémon GO Tour: Alola - Los Angeles 2027",
-    "sources": [
-     "https://leekduck.com/events/pokemon-go-tour-alola-los-angeles-2027/"
     ]
    },
    {
@@ -668,23 +661,16 @@
     "sources": [
      "https://leekduck.com/events/max-mondays-2026-10-19/"
     ]
-   },
-   {
-    "id": "leekduck:fall-marathon-buddy-trek-2026",
-    "name": "Fall Marathon: Buddy Trek",
-    "sources": [
-     "https://leekduck.com/events/fall-marathon-buddy-trek-2026/"
-    ]
    }
   ]
  },
  "sources": {
   "official": {
-   "listed": 16,
+   "listed": 17,
    "error": ""
   },
   "leekduck": {
-   "listed": 60,
+   "listed": 57,
    "error": ""
   },
   "hub": {
@@ -693,9 +679,9 @@
   }
  },
  "pagesRead": 80,
- "events": 135,
- "worldEvents": 63,
- "worldSnapshotUpdated": "2026-12-03T17:20:45.561Z",
+ "events": 136,
+ "worldEvents": 62,
+ "worldSnapshotUpdated": "2026-12-04T06:24:48.590Z",
  "worldIds": [
   "w-pokemon-fossil-museum-2026",
   "w-pok-mon-fossil-museum-2026",
@@ -734,7 +720,6 @@
   "w-go-wild-area-global-meetup-stockholm",
   "w-pok-mon-30th-anniversary-mall-exploration-sm-south",
   "w-pok-mon-run-30-malaysia",
-  "w-deoxys-normal-defense-attack-and-speed-formes-in-5",
   "w-pok-mon-30th-anniversary-mall-exploration-sm-north",
   "w-pok-mon-run-30-jakarta",
   "w-unwrap-festive-encounters-during-pok-mon-go-s-wint",
@@ -870,21 +855,6 @@
    "source": "official",
    "title": "Get ready for Pokémon GO Wild Area 2026: Global Community meetups in the Asia-Pacific region!",
    "url": "https://pokemongo.com/news/community-meetups-go-wild-area-2026-details-asia-pacific/"
-  },
-  {
-   "source": "leekduck",
-   "title": "Shadow Tornadus (Incarnate Forme) in Shadow Raids - Leek Duck | Pokémon GO News and Resources",
-   "url": "https://leekduck.com/events/shadow-tornadus-incarnate-forme-in-shadow-raids-november-16-2026/"
-  },
-  {
-   "source": "leekduck",
-   "title": "Deoxys (Normal, Defense, Attack, and Speed Formes) in 5-star Raid Battles - Leek Duck | Pokémon GO News and Resources",
-   "url": "https://leekduck.com/events/deoxys-normal-defense-attack-speed-formes-in-5-star-raid-battles-november-2026/"
-  },
-  {
-   "source": "leekduck",
-   "title": "Mega Metagross in Mega Raids - Leek Duck | Pokémon GO News and Resources",
-   "url": "https://leekduck.com/events/mega-metagross-in-mega-raids-november-2026/"
   },
   {
    "source": "leekduck",
@@ -1031,6 +1001,20 @@
    ]
   },
   {
+   "event": "Hatch Day",
+   "field": "bonuses",
+   "missingFrom": [
+    "leekduck"
+   ]
+  },
+  {
+   "event": "Hatch Day",
+   "field": "research",
+   "missingFrom": [
+    "leekduck"
+   ]
+  },
+  {
    "event": "Clone Special Raid Day",
    "field": "bonuses",
    "missingFrom": [
@@ -1092,26 +1076,6 @@
    "missingFrom": [
     "official"
    ]
-  },
-  {
-   "event": "Pokémon GO Tour: Alola - Kaohsiung 2027",
-   "field": "eggs",
-   "missingFrom": []
-  },
-  {
-   "event": "Pokémon GO Tour: Alola - Kaohsiung 2027",
-   "field": "research",
-   "missingFrom": []
-  },
-  {
-   "event": "Pokémon GO Tour: Alola - Kaohsiung 2027",
-   "field": "shiny",
-   "missingFrom": []
-  },
-  {
-   "event": "Pokémon GO Tour: Alola - Kaohsiung 2027",
-   "field": "costumes",
-   "missingFrom": []
   },
   {
    "event": "Grookey, Scorbunny, and Sobble Spotlight Hour",
@@ -1289,14 +1253,14 @@
   "schemaVersion": 1,
   "publication": "audit-only",
   "sourceId": "leekduck",
-  "eligiblePages": 55,
-  "pagesWithFacets": 14,
+  "eligiblePages": 54,
+  "pagesWithFacets": 17,
   "duplicates": 0,
   "skippedLarge": 0,
   "counts": {
-   "benefits": 69,
+   "benefits": 87,
    "featuredMoves": 0,
-   "researchPrograms": 29,
+   "researchPrograms": 37,
    "unconfirmed": 0
   },
   "examples": [
@@ -1343,6 +1307,12 @@
     "researchProgramCount": 2
    },
    {
+    "sourceUrl": "https://leekduck.com/events/chingling-hatch-day-2026/",
+    "benefitCount": 1,
+    "featuredMoveCount": 0,
+    "researchProgramCount": 3
+   },
+   {
     "sourceUrl": "https://leekduck.com/events/winter-holiday-2026/",
     "benefitCount": 0,
     "featuredMoveCount": 0,
@@ -1383,18 +1353,34 @@
     "benefitCount": 2,
     "featuredMoveCount": 0,
     "researchProgramCount": 1
+   },
+   {
+    "sourceUrl": "https://leekduck.com/events/pokemon-go-tour-alola-los-angeles-2027/",
+    "benefitCount": 17,
+    "featuredMoveCount": 0,
+    "researchProgramCount": 3
+   },
+   {
+    "sourceUrl": "https://leekduck.com/events/choose-your-path-daydream-destinations-2027-02-16/",
+    "benefitCount": 0,
+    "featuredMoveCount": 0,
+    "researchProgramCount": 2
    }
   ],
   "errors": [],
   "canonicalLinks": {
    "publication": "staging-only",
-   "eligiblePages": 55,
+   "eligiblePages": 54,
    "linkedPages": 51,
-   "unlinkedPages": 4,
+   "unlinkedPages": 3,
    "ambiguousPages": 0,
    "duplicatePages": 0,
    "rejectedPages": 0,
    "unlinkedExamples": [
+    {
+     "sourceUrl": "https://leekduck.com/events/chingling-hatch-day-2026",
+     "expectedAlias": "leekduck:chingling-hatch-day-2026"
+    },
     {
      "sourceUrl": "https://leekduck.com/events/clone-special-raid-day-2026",
      "expectedAlias": "leekduck:clone-special-raid-day-2026"
@@ -1402,14 +1388,6 @@
     {
      "sourceUrl": "https://leekduck.com/events/raidhour20261202",
      "expectedAlias": "leekduck:raidhour20261202"
-    },
-    {
-     "sourceUrl": "https://leekduck.com/events/shadow-tornadus-incarnate-forme-in-shadow-raids-november-16-2026",
-     "expectedAlias": "leekduck:shadow-tornadus-incarnate-forme-in-shadow-raids-november-16-2026"
-    },
-    {
-     "sourceUrl": "https://leekduck.com/events/ultra-night-pokemon-go-tour-alola-kaohsiung-2027",
-     "expectedAlias": "leekduck:ultra-night-pokemon-go-tour-alola-kaohsiung-2027"
     }
    ],
    "ambiguousExamples": [],
@@ -1487,6 +1465,15 @@
      "researchPrograms": 2
     },
     {
+     "eventId": "leekduck:choose-your-path-daydream-destinations-2027-02-16",
+     "sourceUrls": [
+      "https://leekduck.com/events/choose-your-path-daydream-destinations-2027-02-16/"
+     ],
+     "benefits": 0,
+     "featuredMoves": 0,
+     "researchPrograms": 2
+    },
+    {
      "eventId": "leekduck:duolingo-timed-research-2026",
      "sourceUrls": [
       "https://leekduck.com/events/duolingo-timed-research-2026/"
@@ -1499,15 +1486,6 @@
      "eventId": "leekduck:february-communityday2027",
      "sourceUrls": [
       "https://leekduck.com/events/february-communityday2027/"
-     ],
-     "benefits": 0,
-     "featuredMoves": 0,
-     "researchPrograms": 0
-    },
-    {
-     "eventId": "leekduck:hatch-day-december-2026",
-     "sourceUrls": [
-      "https://leekduck.com/events/hatch-day-december-2026/"
      ],
      "benefits": 0,
      "featuredMoves": 0,
@@ -1596,10 +1574,10 @@
     }
    ],
    "normalizedCounts": {
-    "events": 50,
-    "benefits": 67,
+    "events": 51,
+    "benefits": 86,
     "featuredMoves": 0,
-    "researchPrograms": 28,
+    "researchPrograms": 34,
     "disputed": 0,
     "unconfirmed": 0,
     "warnings": 0

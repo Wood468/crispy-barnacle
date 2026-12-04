@@ -156,7 +156,12 @@
       ],
       "sourceUrl": "https://pokemongo.com/news/sandile-hatch-day-2026",
       "source": "Official Pokémon GO announcement",
-      "highlights": [{ "type": "boosted-shiny", "label": "BOOSTED SHINY · Sandile" }]
+      "highlights": [
+        {
+          "type": "boosted-shiny",
+          "label": "BOOSTED SHINY · Sandile"
+        }
+      ]
     },
     {
       "id": "tcg30",
@@ -652,7 +657,16 @@
       "tags": [
         "Event"
       ],
-      "highlights": [{ "type": "boosted-shiny", "label": "BOOSTED SHINY · Staryu" }, { "type": "boosted-shiny", "label": "BOOSTED SHINY · Elgyem" }],
+      "highlights": [
+        {
+          "type": "boosted-shiny",
+          "label": "BOOSTED SHINY · Staryu"
+        },
+        {
+          "type": "boosted-shiny",
+          "label": "BOOSTED SHINY · Elgyem"
+        }
+      ],
       "p": [
         "Official event: November 24, 10 am to November 30, 8 pm local time. Increased chance to encounter Shiny Staryu and Shiny Elgyem; no numerical shiny odds were announced.",
         "Wild encounters include shiny-eligible Clefairy, Staryu and Elgyem, with Rockruff appearing if lucky.",
@@ -1347,7 +1361,29 @@
       "five": "Cresselia and Darkrai",
       "mega": "Mega Banette",
       "shadow": "Shadow Tornadus (Incarnate)",
-      "low": { "one": ["Pikachu"], "three": ["Espeon", "Umbreon"], "shadowOne": ["Shadow Larvitar", "Shadow Mudkip", "Shadow Makuhita", "Shadow Cranidos"], "shadowThree": ["Shadow Prinplup", "Shadow Piloswine", "Shadow Poliwhirl"], "observed": "2026-11-24", "source": "Pokémon GO Hub current raids", "sourceUrl": "https://pokemongohub.net/post/guide/current-go-raids/" },
+      "low": {
+        "one": [
+          "Pikachu"
+        ],
+        "three": [
+          "Espeon",
+          "Umbreon"
+        ],
+        "shadowOne": [
+          "Shadow Larvitar",
+          "Shadow Mudkip",
+          "Shadow Makuhita",
+          "Shadow Cranidos"
+        ],
+        "shadowThree": [
+          "Shadow Prinplup",
+          "Shadow Piloswine",
+          "Shadow Poliwhirl"
+        ],
+        "observed": "2026-11-24",
+        "source": "Pokémon GO Hub current raids",
+        "sourceUrl": "https://pokemongohub.net/post/guide/current-go-raids/"
+      },
       "rh": "Cresselia and Darkrai, Wed Nov 18",
       "sourceUrl": "https://leekduck.com/events/cresselia-darkrai-in-5-star-raid-battles-november-2026/"
     },
@@ -1357,7 +1393,31 @@
       "five": "Deoxys (all four Formes)",
       "mega": "Mega Metagross",
       "shadow": "Shadow Tornadus (Incarnate), to Dec 1",
-      "low": { "one": ["Diglett", "Frillish", "Sandygast"], "three": ["Pyukumuku"], "shadowOne": ["Shadow Larvitar", "Shadow Mudkip", "Shadow Makuhita", "Shadow Cranidos", "Shadow Dates"], "shadowThree": ["Shadow Prinplup", "Shadow Piloswine", "Shadow Poliwhirl"], "observed": "2026-12-01", "source": "Pokémon GO Hub current raids", "sourceUrl": "https://pokemongohub.net/post/guide/current-go-raids/" },
+      "low": {
+        "one": [
+          "Diglett",
+          "Frillish",
+          "Sandygast"
+        ],
+        "three": [
+          "Pyukumuku"
+        ],
+        "shadowOne": [
+          "Shadow Larvitar",
+          "Shadow Mudkip",
+          "Shadow Makuhita",
+          "Shadow Cranidos",
+          "Shadow Dates"
+        ],
+        "shadowThree": [
+          "Shadow Prinplup",
+          "Shadow Piloswine",
+          "Shadow Poliwhirl"
+        ],
+        "observed": "2026-12-01",
+        "source": "Pokémon GO Hub current raids",
+        "sourceUrl": "https://pokemongohub.net/post/guide/current-go-raids/"
+      },
       "rh": "Deoxys (all four Formes), Wed Nov 25",
       "sourceUrl": "https://leekduck.com/events/deoxys-normal-defense-attack-speed-formes-in-5-star-raid-battles-november-2026/"
     },
