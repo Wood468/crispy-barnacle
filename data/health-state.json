@@ -1,9 +1,15 @@
 {
  "alerted": [
+  "g47ix-infographics.yml",
+  "store-watch.yml",
+  "discord_sync.yml",
   "ai-heartbeat-pipeline"
  ],
  "alertAt": {
-  "ai-heartbeat-pipeline": "2026-12-03T17:18:54.451Z"
+  "ai-heartbeat-pipeline": "2026-12-03T17:18:54.451Z",
+  "g47ix-infographics.yml": "2026-12-04T15:26:21.227Z",
+  "store-watch.yml": "2026-12-04T15:26:21.863Z",
+  "discord_sync.yml": "2026-12-04T15:26:22.211Z"
  },
  "unmatched": [
   "discord:1578115272022163466",
@@ -15,5 +21,5 @@
  "aiAlertAt": {},
  "criticalIncident": null,
  "healthDigest": null,
- "parityProblemSince": null
+ "parityProblemSince": "2026-12-04T15:26:22.531Z"
 }
