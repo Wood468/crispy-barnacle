@@ -7061,7 +7061,7 @@
     },
     "imageReviewed": true,
     "contentHash": "bed88f34da357c74f7e190067ca83b64604abe7b4ce9dcf3149d4864a6765a49",
-    "revision": 7,
+    "revision": 9,
     "amended": true,
     "native": false,
     "collection": "events"
@@ -14708,7 +14708,7 @@
     },
     "imageReviewed": true,
     "contentHash": "9c1e84fa3e57a9dc254240da56abb3e0fe3ea75b86697d72cfd7a5408efad52a",
-    "revision": 275,
+    "revision": 277,
     "amended": true,
     "native": false,
     "collection": "events"
@@ -42191,7 +42191,7 @@
     },
     "imageReviewed": true,
     "contentHash": "5ef2469d0bea8fc2039b70990141252fa3192ca3c7909b2b4a02b856cb222a87",
-    "revision": 290,
+    "revision": 292,
     "amended": true,
     "native": false,
     "collection": "source-details"
@@ -44125,31 +44125,23 @@
    "eventId": "leekduck:pokemonspotlighthour2026-12-03",
    "aliases": [],
    "family": "spotlight-hour",
-   "title": "Wimpod Spotlight Hour",
+   "title": "Wimpod Spotlight Hour - Leek Duck | Pokémon GO News and Resources",
    "dateText": "",
    "completeness": "partial",
-   "lifecycle": "reference",
+   "lifecycle": "announced",
    "attendance": "",
    "location": null,
    "image": null,
    "notes": [],
    "internalValidation": {
     "warnings": [],
-    "lifecycleDeclared": true,
-    "highlights": [],
-    "conflicts": [],
+    "lifecycleDeclared": false,
+    "native": true,
     "fields": {
      "bonuses": [],
      "featured": [
       {
-       "text": "The following Pokémon will appear more frequently in the wild.",
-       "sources": [
-        "leekduck"
-       ],
-       "urls": [
-        "https://leekduck.com/events/pokemonspotlighthour2026-12-03/"
-       ],
-       "status": "single"
+       "text": "The following Pokémon will appear more frequently in the wild."
       }
      ],
      "raids": [],
@@ -44161,22 +44153,22 @@
      "tickets": [],
      "dates": []
     },
-    "info": [],
-    "detailRefs": [
-     "leekduck:pokemonspotlighthour2026-12-03"
-    ],
     "legacyDates": {
      "start": "",
      "end": ""
     },
+    "conflicts": [],
     "imageReviewed": true,
-    "contentHash": "57ad0c546859e468f8298d27cabd11b2452c23aa9d0214daf2b1e74079520a6c",
-    "revision": 1,
+    "contentHash": "82d2dcf876377336215d08451119df64a2921b4a5846b13652f927eda1f018db",
+    "revision": 2,
     "amended": false,
-    "native": false,
     "collection": "source-details"
    },
-   "schedule": null,
+   "schedule": {
+    "start": "2026-12-03T00:00",
+    "end": "2026-12-03T23:59",
+    "timeBasis": "player-local"
+   },
    "activities": [],
    "bonuses": [],
    "research": [],
@@ -96984,7 +96976,7 @@
      "end": "2027-04-11"
     },
     "contentHash": "84950064738e11a798ef98f9fd6ab913640b138fb1594e38612f64db09c4dd24",
-    "revision": 258,
+    "revision": 260,
     "amended": true,
     "native": false,
     "collection": "world-events"

@@ -1,8 +1,8 @@
 {
- "runAt": "2026-12-04T06:24:48.591Z",
+ "runAt": "2026-12-04T15:25:42.513Z",
  "artworkCoverage": {
   "selected": 42,
-  "missing": 92,
+  "missing": 91,
   "legacyUnattributed": 2,
   "bySource": {
    "Pokémon GO (official)": 30,
@@ -14,13 +14,6 @@
     "name": "Orionids Meteor Shower: Minior Debut",
     "sources": [
      "https://pokemongohub.net/post/event/minior-showers-orionids-october-2026/"
-    ]
-   },
-   {
-    "id": "leekduck:pokemonspotlighthour2026-12-03",
-    "name": "Wimpod Spotlight Hour",
-    "sources": [
-     "https://leekduck.com/events/pokemonspotlighthour2026-12-03/"
     ]
    },
    {
@@ -280,6 +273,13 @@
     "name": "Regidrago Raid Hour - Leek Duck | Pokémon GO News and Resources",
     "sources": [
      "https://leekduck.com/events/raidhour20261202/"
+    ]
+   },
+   {
+    "id": "leekduck:pokemonspotlighthour2026-12-03",
+    "name": "Wimpod Spotlight Hour - Leek Duck | Pokémon GO News and Resources",
+    "sources": [
+     "https://leekduck.com/events/pokemonspotlighthour2026-12-03/"
     ]
    },
    {
@@ -654,13 +654,6 @@
     "sources": [
      "https://leekduck.com/events/mega-dragonite-in-mega-raids-october-2026/"
     ]
-   },
-   {
-    "id": "leekduck:max-mondays-2026-10-19",
-    "name": "Dynamax Sneasel during Max Monday",
-    "sources": [
-     "https://leekduck.com/events/max-mondays-2026-10-19/"
-    ]
    }
   ]
  },
@@ -674,14 +667,14 @@
    "error": ""
   },
   "hub": {
-   "listed": 10,
+   "listed": 11,
    "error": ""
   }
  },
  "pagesRead": 80,
- "events": 136,
+ "events": 135,
  "worldEvents": 62,
- "worldSnapshotUpdated": "2026-12-04T06:24:48.590Z",
+ "worldSnapshotUpdated": "2026-12-04T15:25:42.512Z",
  "worldIds": [
   "w-pokemon-fossil-museum-2026",
   "w-pok-mon-fossil-museum-2026",
@@ -860,6 +853,11 @@
    "source": "leekduck",
    "title": "Regidrago Raid Hour - Leek Duck | Pokémon GO News and Resources",
    "url": "https://leekduck.com/events/raidhour20261202/"
+  },
+  {
+   "source": "leekduck",
+   "title": "Wimpod Spotlight Hour - Leek Duck | Pokémon GO News and Resources",
+   "url": "https://leekduck.com/events/pokemonspotlighthour2026-12-03/"
   }
  ],
  "intl": {
@@ -1371,8 +1369,8 @@
   "canonicalLinks": {
    "publication": "staging-only",
    "eligiblePages": 54,
-   "linkedPages": 51,
-   "unlinkedPages": 3,
+   "linkedPages": 50,
+   "unlinkedPages": 4,
    "ambiguousPages": 0,
    "duplicatePages": 0,
    "rejectedPages": 0,
@@ -1384,6 +1382,10 @@
     {
      "sourceUrl": "https://leekduck.com/events/clone-special-raid-day-2026",
      "expectedAlias": "leekduck:clone-special-raid-day-2026"
+    },
+    {
+     "sourceUrl": "https://leekduck.com/events/pokemonspotlighthour2026-12-03",
+     "expectedAlias": "leekduck:pokemonspotlighthour2026-12-03"
     },
     {
      "sourceUrl": "https://leekduck.com/events/raidhour20261202",
@@ -1574,7 +1576,7 @@
     }
    ],
    "normalizedCounts": {
-    "events": 51,
+    "events": 50,
     "benefits": 86,
     "featuredMoves": 0,
     "researchPrograms": 34,
