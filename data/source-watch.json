@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-04T09:41:14.641Z",
+ "updated": "2026-12-04T19:04:56.790Z",
  "status": [
   {
    "id": "hub",
    "state": "ok",
-   "items": 6
+   "items": 7
   },
   {
    "id": "miners-assets",
@@ -62,6 +62,18 @@
    "notInOurData": [
     "Chingling"
    ]
+  },
+  {
+   "source": "hub",
+   "trust": "community",
+   "title": "Gigantamax Inteleon Max Battle Day: Shiny Debut &#038; Bonuses",
+   "link": "https://pokemongohub.net/post/event/gigantamax-inteleon-max-battle-day-december-2026/",
+   "date": "2026-12-04T10:54:42.000Z",
+   "summary": "Gigantamax Inteleon returns to Pokémon GO for a Max Battle Day on Saturday, December 5, 2026, from 2:00 p.m. to 5:00 p.m. local time. For the first time, you could encounter a Shiny Gigantamax Inteleo",
+   "pokemon": [
+    "Inteleon"
+   ],
+   "notInOurData": []
   },
   {
    "source": "hub",
