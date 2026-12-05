@@ -5681,8 +5681,8 @@
      "end": "2026-12-14T20:00"
     },
     "imageReviewed": true,
-    "contentHash": "b983b80786f7e94cab0586ce0f7c3481c23206e62c8077b70d4821303e4de345",
-    "revision": 3,
+    "contentHash": "20f8754791bb22a67501455fc4994bc8d87413ce85d6fcfed45e91f3d1d2d0be",
+    "revision": 4,
     "amended": false,
     "native": false,
     "collection": "events"
@@ -6251,6 +6251,12 @@
      "identityKey": "359:base:none",
      "method": "wild",
      "activityId": "main",
+     "access": "If you're lucky"
+    },
+    {
+     "identityKey": "359:base:none",
+     "method": "wild",
+     "activityId": "main",
      "access": "unknown"
     },
     {
@@ -6264,6 +6270,12 @@
      "method": "wild",
      "activityId": "main",
      "access": "unknown"
+    },
+    {
+     "identityKey": "443:base:none",
+     "method": "wild",
+     "activityId": "main",
+     "access": "If you're lucky"
     },
     {
      "identityKey": "443:base:none",
@@ -6396,6 +6408,12 @@
       "identityKey": "359:base:none",
       "method": "wild",
       "activityId": "main",
+      "access": "If you're lucky"
+     },
+     {
+      "identityKey": "359:base:none",
+      "method": "wild",
+      "activityId": "main",
       "access": "unknown"
      },
      {
@@ -6409,6 +6427,12 @@
       "method": "wild",
       "activityId": "main",
       "access": "unknown"
+     },
+     {
+      "identityKey": "443:base:none",
+      "method": "wild",
+      "activityId": "main",
+      "access": "If you're lucky"
      },
      {
       "identityKey": "443:base:none",
@@ -14704,7 +14728,7 @@
     },
     "imageReviewed": true,
     "contentHash": "9c1e84fa3e57a9dc254240da56abb3e0fe3ea75b86697d72cfd7a5408efad52a",
-    "revision": 285,
+    "revision": 287,
     "amended": true,
     "native": false,
     "collection": "events"
@@ -42441,7 +42465,7 @@
     },
     "imageReviewed": true,
     "contentHash": "5ef2469d0bea8fc2039b70990141252fa3192ca3c7909b2b4a02b856cb222a87",
-    "revision": 300,
+    "revision": 302,
     "amended": true,
     "native": false,
     "collection": "source-details"
@@ -54674,8 +54698,8 @@
      "end": ""
     },
     "imageReviewed": true,
-    "contentHash": "14ddb9ddeac5c4e639869b9dd1f33edb26e874cf050375682a725cda71296020",
-    "revision": 2,
+    "contentHash": "a9a6fc8fce09838fa77599ba352bd6a3f58139731b5f52af134b0417fd3b6099",
+    "revision": 3,
     "amended": false,
     "native": false,
     "collection": "source-details"
@@ -54854,7 +54878,19 @@
      "identityKey": "582:base:none",
      "method": "wild",
      "activityId": "main",
+     "access": "If you're lucky"
+    },
+    {
+     "identityKey": "582:base:none",
+     "method": "wild",
+     "activityId": "main",
      "access": "unknown"
+    },
+    {
+     "identityKey": "615:base:none",
+     "method": "wild",
+     "activityId": "main",
+     "access": "If you're lucky"
     },
     {
      "identityKey": "615:base:none",
@@ -54877,7 +54913,19 @@
       "identityKey": "582:base:none",
       "method": "wild",
       "activityId": "main",
+      "access": "If you're lucky"
+     },
+     {
+      "identityKey": "582:base:none",
+      "method": "wild",
+      "activityId": "main",
       "access": "unknown"
+     },
+     {
+      "identityKey": "615:base:none",
+      "method": "wild",
+      "activityId": "main",
+      "access": "If you're lucky"
      },
      {
       "identityKey": "615:base:none",
@@ -78079,8 +78127,8 @@
      "end": "2026-12-07T20:00"
     },
     "imageReviewed": true,
-    "contentHash": "abf6e979e2e504b3c7fc6b20ad5cb132329e374e6969acbfbb1fb952e390fab1",
-    "revision": 8,
+    "contentHash": "91ad3197330a11e7842a14164f1ad25e9a1706acd41795cb14b986308ac52f50",
+    "revision": 9,
     "amended": false,
     "native": false,
     "collection": "events"
@@ -79360,7 +79408,19 @@
      "identityKey": "103:alola:none",
      "method": "wild",
      "activityId": "main",
+     "access": "If you're lucky"
+    },
+    {
+     "identityKey": "103:alola:none",
+     "method": "wild",
+     "activityId": "main",
      "access": "unknown"
+    },
+    {
+     "identityKey": "143:base:none",
+     "method": "wild",
+     "activityId": "main",
+     "access": "If you're lucky"
     },
     {
      "identityKey": "143:base:none",
@@ -79384,6 +79444,12 @@
      "identityKey": "278:base:none",
      "method": "wild",
      "activityId": "main",
+     "access": "If you're lucky"
+    },
+    {
+     "identityKey": "278:base:none",
+     "method": "wild",
+     "activityId": "main",
      "access": "unknown"
     },
     {
@@ -79391,6 +79457,12 @@
      "method": "wild",
      "activityId": "main",
      "access": "unknown"
+    },
+    {
+     "identityKey": "287:base:none",
+     "method": "wild",
+     "activityId": "main",
+     "access": "If you're lucky"
     },
     {
      "identityKey": "287:base:none",
@@ -79427,6 +79499,12 @@
      "method": "wild",
      "activityId": "main",
      "access": "unknown"
+    },
+    {
+     "identityKey": "90:base:none",
+     "method": "wild",
+     "activityId": "main",
+     "access": "If you're lucky"
     },
     {
      "identityKey": "90:base:none",
@@ -79473,7 +79551,19 @@
       "identityKey": "103:alola:none",
       "method": "wild",
       "activityId": "main",
+      "access": "If you're lucky"
+     },
+     {
+      "identityKey": "103:alola:none",
+      "method": "wild",
+      "activityId": "main",
       "access": "unknown"
+     },
+     {
+      "identityKey": "143:base:none",
+      "method": "wild",
+      "activityId": "main",
+      "access": "If you're lucky"
      },
      {
       "identityKey": "143:base:none",
@@ -79497,6 +79587,12 @@
       "identityKey": "278:base:none",
       "method": "wild",
       "activityId": "main",
+      "access": "If you're lucky"
+     },
+     {
+      "identityKey": "278:base:none",
+      "method": "wild",
+      "activityId": "main",
       "access": "unknown"
      },
      {
@@ -79504,6 +79600,12 @@
       "method": "wild",
       "activityId": "main",
       "access": "unknown"
+     },
+     {
+      "identityKey": "287:base:none",
+      "method": "wild",
+      "activityId": "main",
+      "access": "If you're lucky"
      },
      {
       "identityKey": "287:base:none",
@@ -79540,6 +79642,12 @@
       "method": "wild",
       "activityId": "main",
       "access": "unknown"
+     },
+     {
+      "identityKey": "90:base:none",
+      "method": "wild",
+      "activityId": "main",
+      "access": "If you're lucky"
      },
      {
       "identityKey": "90:base:none",
@@ -97706,7 +97814,7 @@
      "end": "2027-04-11"
     },
     "contentHash": "84950064738e11a798ef98f9fd6ab913640b138fb1594e38612f64db09c4dd24",
-    "revision": 268,
+    "revision": 270,
     "amended": true,
     "native": false,
     "collection": "world-events"
@@ -99407,8 +99515,8 @@
      "end": "2026-12-28"
     },
     "imageReviewed": true,
-    "contentHash": "482203b8239feca8158b69663742b9cdd024880d667dcf23f9baa02d39a87079",
-    "revision": 3,
+    "contentHash": "5873b27699e5f708f2c3b9569a44d57213ede0baa84aefa055cc9ead2638f39d",
+    "revision": 4,
     "amended": false,
     "native": false,
     "collection": "world-events"
@@ -99602,7 +99710,19 @@
      "identityKey": "582:base:none",
      "method": "wild",
      "activityId": "main",
+     "access": "If you're lucky"
+    },
+    {
+     "identityKey": "582:base:none",
+     "method": "wild",
+     "activityId": "main",
      "access": "unknown"
+    },
+    {
+     "identityKey": "615:base:none",
+     "method": "wild",
+     "activityId": "main",
+     "access": "If you're lucky"
     },
     {
      "identityKey": "615:base:none",
@@ -99625,7 +99745,19 @@
       "identityKey": "582:base:none",
       "method": "wild",
       "activityId": "main",
+      "access": "If you're lucky"
+     },
+     {
+      "identityKey": "582:base:none",
+      "method": "wild",
+      "activityId": "main",
       "access": "unknown"
+     },
+     {
+      "identityKey": "615:base:none",
+      "method": "wild",
+      "activityId": "main",
+      "access": "If you're lucky"
      },
      {
       "identityKey": "615:base:none",

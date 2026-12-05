@@ -1,8 +1,8 @@
 {
- "runAt": "2026-12-05T03:53:18.529Z",
+ "runAt": "2026-12-05T09:34:15.860Z",
  "artworkCoverage": {
   "selected": 44,
-  "missing": 91,
+  "missing": 89,
   "legacyUnattributed": 2,
   "bySource": {
    "Pokémon GO (official)": 31,
@@ -640,20 +640,6 @@
     "sources": [
      "https://leekduck.com/events/raidhour20261021/"
     ]
-   },
-   {
-    "id": "leekduck:dialga-in-5-star-raid-battles-october-2026",
-    "name": "Dialga in 5-star Raid Battles",
-    "sources": [
-     "https://leekduck.com/events/dialga-in-5-star-raid-battles-october-2026/"
-    ]
-   },
-   {
-    "id": "leekduck:mega-dragonite-in-mega-raids-october-2026",
-    "name": "Mega Dragonite in Mega Raids",
-    "sources": [
-     "https://leekduck.com/events/mega-dragonite-in-mega-raids-october-2026/"
-    ]
    }
   ]
  },
@@ -672,9 +658,9 @@
   }
  },
  "pagesRead": 80,
- "events": 137,
+ "events": 135,
  "worldEvents": 62,
- "worldSnapshotUpdated": "2026-12-05T03:53:18.526Z",
+ "worldSnapshotUpdated": "2026-12-05T09:34:15.858Z",
  "worldIds": [
   "w-pokemon-fossil-museum-2026",
   "w-pok-mon-fossil-museum-2026",
@@ -1251,6 +1237,15 @@
  ],
  "errors": [
   "https://pokemongohub.net/post/event/minior-showers-leonid-november-2026/: HTTP 403"
+ ],
+ "undividedPhases": [
+  {
+   "id": "champions",
+   "name": "Pokémon Champions Celebration",
+   "hints": [
+    "** Pokémon featured in five-star raids are part of the Seasonal rotation and will have scheduled appearances, beginning "
+   ]
+  }
  ],
  "sourceFacetStaging": {
   "schemaVersion": 1,
