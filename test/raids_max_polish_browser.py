@@ -93,7 +93,7 @@ with sync_playwright() as p:
   c,page,errors=make(browser,width,fixture(LOW_OFF),'2026-11-16T12:00:00+11:00')
   page.locator('#tabs [data-tab="raids"]').click();root=page.locator('#rotnow')
   empty=root.locator('.rw-low-empty')
-  assert empty.count()>=1 and all(x in empty.first.inner_text() for x in ('1★','3★','Shadow 1–3★','not published')),(width,empty.first.inner_text())
+  assert empty.count()>=1 and all(x in empty.first.inner_text() for x in ('1★','3★','Shadow 1–3★','No verified','rotation window')),(width,empty.first.inner_text())
   assert page.evaluate('document.documentElement.scrollWidth<=innerWidth')
   assert not errors,errors;c.close()
   # 5. A rotation that has them lists every tier in order (1★, 3★, Shadow 1★, Shadow 3★) behind a 44px summary, inside the viewport.
@@ -109,4 +109,26 @@ with sync_playwright() as p:
   assert page.evaluate("[...document.querySelectorAll('#rotnow .rw-low .rc')].every(e=>e.getBoundingClientRect().right<=innerWidth+1)")
   assert page.evaluate('document.documentElement.scrollWidth<=innerWidth')
   assert not errors,errors;c.close()
+  scoped=[{
+    's':'2026-12-02T06:00','e':'2026-12-08T22:00','five':'Regidrago',
+    'low':{
+      'one':['Alolan Diglett'],'shadowOne':['Shadow Dratini'],
+      'sourceUrl':'https://leekduck.com/raid-bosses/',
+      'windows':{
+        'regular':{'start':'2026-12-02T06:00','end':'2026-12-07T20:00'},
+        'shadow':{'start':'2026-12-02T06:00','end':'2026-12-08T22:00'}
+      }
+    }
+  }]
+  for hour, expected in ((19, ['Alolan Diglett','Shadow Dratini']), (20, ['Shadow Dratini'])):
+    c,page,errors=make(browser,width,fixture(scoped),f'2026-12-07T{hour}:00:00+11:00')
+    page.locator('#tabs [data-tab="raids"]').click()
+    low=page.locator('#rotnow details.rw-low').first
+    low.locator('summary').click()
+    assert low.locator('.rc[data-boss]').evaluate_all('e=>e.map(x=>x.dataset.boss)')==expected
+    assert low.get_by_role('link',name='Lower-tier raid bosses · Leek Duck source').get_attribute('href')=='https://leekduck.com/raid-bosses/'
+    assert low.get_by_text('Tue 8 Dec, 10 pm · local time',exact=False).count()==1
+    assert page.evaluate('document.documentElement.scrollWidth<=innerWidth')
+    assert not errors,errors
+    c.close()
   print(f'PASS raids and max polish at {width}px')

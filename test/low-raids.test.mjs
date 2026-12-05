@@ -46,11 +46,13 @@ test("live GO Hub raid markup keeps boss names and rejects costume captions and 
   assert.equal(SOURCE_URL, "https://pokemongohub.net/post/guide/current-go-raids/");
 });
 
-test("Battle low-tier cards expose only the allowlisted Pokémon GO Hub source URL", () => {
+test("Battle low-tier cards expose the two allowlisted source URLs", () => {
   const dash = readFileSync(new URL("../public/dash.js", import.meta.url), "utf8");
   assert.match(dash, /function lowSourceLink\(l\)/);
   assert.match(dash, /pokemongohub\\\.net\\\/post\\\/guide\\\/current-go-raids/);
   assert.match(dash, /Pokémon GO Hub source/);
+  assert.match(dash, /leekduck\\\.com\\\/raid-bosses/);
+  assert.match(dash, /Leek Duck source/);
 });
 test("a page that does not parse is not trusted", () => {
   assert.equal(sane(parseTiers("<html><body>Please enable JavaScript</body></html>")), false);

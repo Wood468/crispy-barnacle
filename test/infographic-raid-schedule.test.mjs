@@ -105,3 +105,19 @@ test('UI uses exact scheduled choices and revalidates the saved identity',()=>{
  assert.match(s,/data-ig-boss-choice/);
  assert.doesNotMatch(s,/data-ig-boss-name|data-ig-boss-form|data-ig-boss-mode/);
 });
+
+test('the review picker preserves exact forms and separate low-tier scopes',()=>{
+ const data={rotation:[{s:'2026-12-02T06:00',e:'2026-12-08T22:00',five:'Regidrago',low:{
+  one:['Frillish (Female)'],shadowOne:['Shadow Bulbasaur'],
+  windows:{regular:{start:'2026-12-02T06:00',end:'2026-12-07T20:00'},
+   shadow:{start:'2026-12-02T06:00',end:'2026-12-08T22:00'}}
+ }}]};
+ const clock=require('../public/event-clock.js');
+ const parse=value=>clock.parseDate(value,'Australia/Melbourne');
+ const picks=when=>picker.options(data,[...dex,[592,'Frillish']],+parse(when),lib.raidBossNames,parse);
+ assert.deepEqual(row(picks('2026-12-07T19:59'),'Frillish').variants,[{
+   name:'Frillish (Female)',battleMode:'normal',phase:'live'
+ }]);
+ assert.equal(row(picks('2026-12-07T20:00'),'Frillish'),undefined);
+ assert.deepEqual(row(picks('2026-12-07T20:00'),'Bulbasaur').modes,['shadow']);
+});

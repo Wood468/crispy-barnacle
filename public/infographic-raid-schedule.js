@@ -26,9 +26,9 @@
   function speciesName(value) {
     return String(value || '').trim()
       .replace(/^(?:Shadow|Dynamax|Gigantamax|Mega|Primal)\s+/i, '')
-      .replace(/^(?:Crowned Sword|Crowned Shield|White|Black|Alolan|Galarian|Hisuian|Paldean)\s+/i, '')
+      .replace(/^(?:Crowned Sword|Crowned Shield|White|Black|Alolan|Galarian|Hisuian|Paldean|Female|Male)\s+/i, '')
       .replace(/\s+\((?:Origin|Altered|Normal|Attack|Defense|Speed)(?: Forme)?\)$/i, '')
-      .replace(/\s+\((?:Incarnate|Therian)(?: Forme)?\)$/i, '')
+      .replace(/\s+\((?:Incarnate|Therian|Female|Male)(?: Forme)?\)$/i, '')
       .replace(/\s+[XY]$/i, '').trim();
   }
   function modeOf(value, fallback) {
@@ -83,8 +83,10 @@
       var low = r.low;
       if (!low || typeof low !== 'object') return;
       ['one', 'three', 'shadowOne', 'shadowThree'].forEach(function (tier) {
+        var shadow = tier.indexOf('shadow') === 0;
+        var scope = low.windows && low.windows[shadow ? 'shadow' : 'regular'];
         (Array.isArray(low[tier]) ? low[tier] : []).forEach(function (name) {
-          add(name, tier.indexOf('shadow') === 0 ? 'shadow' : 'normal', r.s, r.e);
+          add(name, shadow ? 'shadow' : 'normal', scope ? scope.start : r.s, scope ? scope.end : r.e);
         });
       });
     });
