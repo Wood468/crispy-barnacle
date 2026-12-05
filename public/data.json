@@ -1427,7 +1427,41 @@
       "five": "Regidrago",
       "mega": "Mega Slowbro",
       "shadow": "Shadow Dialga",
-      "low": { "one": ["Alolan Diglett", "Frillish", "Frillish (Female)", "Sandygast"], "three": ["Pyukumuku"], "shadowOne": ["Shadow Dratini", "Shadow Cacnea", "Shadow Inkay"], "shadowThree": ["Shadow Onix", "Shadow Lapras", "Shadow Stantler"], "windows": {"regular":{"start":"2026-12-02T06:00","end":"2026-12-07T20:00"},"shadow":{"start":"2026-12-02T06:00","end":"2026-12-08T22:00"}}, "observed": "2026-12-05", "source": "leekduck", "sourceUrl": "https://leekduck.com/raid-bosses/", "fetchedAt": "2026-12-05T23:09:45.487Z" },
+      "low": {
+        "one": [
+          "Alolan Diglett",
+          "Frillish",
+          "Frillish (Female)",
+          "Sandygast"
+        ],
+        "three": [
+          "Pyukumuku"
+        ],
+        "shadowOne": [
+          "Shadow Dratini",
+          "Shadow Cacnea",
+          "Shadow Inkay"
+        ],
+        "shadowThree": [
+          "Shadow Onix",
+          "Shadow Lapras",
+          "Shadow Stantler"
+        ],
+        "windows": {
+          "regular": {
+            "start": "2026-12-02T06:00",
+            "end": "2026-12-07T20:00"
+          },
+          "shadow": {
+            "start": "2026-12-02T06:00",
+            "end": "2026-12-08T22:00"
+          }
+        },
+        "observed": "2026-12-05",
+        "source": "leekduck",
+        "sourceUrl": "https://leekduck.com/raid-bosses/",
+        "fetchedAt": "2026-12-05T23:09:45.487Z"
+      },
       "rh": "Regidrago, Wed Dec 2",
       "sourceUrl": "https://leekduck.com/events/regidrago-in-5-star-raid-battles-december-2026/",
       "megaSourceUrl": "https://leekduck.com/events/mega-slowbro-in-mega-raids-december-2026/",
