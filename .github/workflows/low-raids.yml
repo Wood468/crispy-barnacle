@@ -22,7 +22,7 @@ jobs:
           const lines=pageLines(html);
           const boundaries=lines.flatMap((line,index)=>/star raids|selected event|^ongoing|^starts:|^ends:|^shadow raids|^mega raids/i.test(line)?[[index,line]]:[]);
           const records=lines.flatMap((line,index)=>/^CP\s*\d/i.test(line)&&!/^CP\s*\d/i.test(lines[index-1]||"")?[[index,...lines.slice(index-4,index+1)]]:[]);
-          for(const [label,values] of [["Section boundaries",boundaries.slice(0,25)],["First boss records",records.slice(0,22)],["Parsed result",[parseLeekDuck(html)]]]){
+          for(const [label,values] of [["Section boundaries",boundaries.slice(0,25)],["First boss records",lines.slice(19,111)],["Parsed result",[parseLeekDuck(html)]]]){
             console.log("::notice title="+label+"::"+JSON.stringify(values).slice(0,7000).replaceAll("%","%25"));
           }
           NODE
