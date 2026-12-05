@@ -26,6 +26,14 @@ export const JOBS = [
 ];
 const readJson = async (p, d) => { try { return JSON.parse(await readFile(p, "utf8")); } catch { return d; } };
 
+// Build only for observable status changes. Workflow timestamps still land
+// in GitHub on successful runs and ride the next production publication.
+export function publicHealthStatusChanged(previous, next) {
+  const status = report => (report.jobs || []).map(({ id, state, lastRunFailed }) =>
+    [id, state, lastRunFailed === true]).sort(([a], [b]) => a.localeCompare(b));
+  return JSON.stringify(status(previous)) !== JSON.stringify(status(next));
+}
+
 // runs: { lastSuccess: ISO|null, lastConclusion: string|null }. A job is "stale" after its explicit staleAfterH
 // override or 2.5 times its usual gap (at least 3 hours of slack), and "failing" when its latest run failed.
 export function judge(job, runs, now = Date.now()) {
@@ -211,7 +219,7 @@ async function main() {
   console.log("Live event data parity: " + parity);
   await writeFile("data/health-state.json", JSON.stringify(reserved.state, null, 1) + "\n");
   const old = await readJson("public/health.json", {});
-  const same = JSON.stringify((old.jobs || []).map(j => [j.id, j.state])) === JSON.stringify(rows.map(j => [j.id, j.state]));
+  const same = JSON.stringify(old.jobs || []) === JSON.stringify(rows);
   const ageH = old.updated ? (Date.now() - Date.parse(old.updated)) / HOUR : 99;
   if (!same || ageH > 20) await writeFile("public/health.json", JSON.stringify({ updated: new Date().toISOString(), jobs: rows }, null, 1) + "\n");
   console.log(rows.map(r => r.name + ": " + r.state).join("\n"));

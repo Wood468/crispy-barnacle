@@ -22,12 +22,6 @@
       "weak": true
     },
     {
-      "id": "reddit-silph",
-      "name": "r/TheSilphRoad shiny/costume",
-      "url": "https://www.reddit.com/r/TheSilphRoad/search.rss?q=shiny+OR+costume&restrict_sr=1&sort=new&t=month",
-      "trust": "tip"
-    },
-    {
       "id": "youtube-pogo",
       "name": "Pokémon GO (YouTube, @pokemongo)",
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCA698bls2pjQyiqP9N-iaeg",
