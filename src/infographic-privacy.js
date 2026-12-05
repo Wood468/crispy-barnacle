@@ -4,4 +4,3 @@ export function publicInfographicCaption(value) {
     .replace(/https?:\/\/[^\s<>]*discord(?:app)?\.(?:com|net)\/[^\s<>]*/gi, '')
     .trim();
 }
-

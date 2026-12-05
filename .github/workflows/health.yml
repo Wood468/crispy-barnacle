@@ -54,7 +54,20 @@ jobs:
             if git diff --cached --quiet; then return; fi
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git commit -m "Job health: update [skip ci]"
+            local message='Job health: update [skip ci]'
+            if ! git diff --cached --quiet -- public/health.json; then
+              git show HEAD:public/health.json > "$RUNNER_TEMP/gofn-health-before.json"
+              status_changed=$(node --input-type=module -e '
+                import {readFileSync} from "node:fs";
+                import {publicHealthStatusChanged} from "./scripts/health.mjs";
+                const read = file => JSON.parse(readFileSync(file,"utf8"));
+                console.log(publicHealthStatusChanged(read(process.argv[1]),read("public/health.json")));
+              ' "$RUNNER_TEMP/gofn-health-before.json")
+              if [ "$status_changed" = 'true' ]; then
+                message='Job health: publish status change'
+              fi
+            fi
+            git commit -m "$message"
             for try in 1 2 3; do
               git pull -q --rebase origin main
               node scripts/validate-public-data.mjs

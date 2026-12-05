@@ -3,6 +3,7 @@ import { publicInfographicCaption as publicCaption } from '../src/infographic-pr
 
 const hash = value => createHash('sha256').update(value).digest('hex');
 const discordId = /^discord:\d+$/;
+const isRestricted = candidate => ['private', 'private-only', 'denied'].includes(candidate?.publicationRights);
 export const publicReviewId = id => discordId.test(id) ? 'ig:' + hash(id) : id;
 export const mediaDigest = path => hash(path);
 
@@ -44,7 +45,7 @@ export function holdUnverifiedMedia(info, registry, seasons, today, catalogue = 
       const candidate = byPath.get(image.url);
       if (!candidate) return true;
       const captured = candidate.publishedAt || candidate.discoveredAt || '';
-      if (expired || (!end && captured && captured.slice(0,10) < monthStart)) {
+      if (!isRestricted(candidate) && (expired || (!end && captured && captured.slice(0,10) < monthStart))) {
         historical.add(image.url);
         return true;
       }
@@ -59,7 +60,7 @@ export function holdUnverifiedMedia(info, registry, seasons, today, catalogue = 
   for (const candidate of byPath.values()) {
     if (!canPublishInfographic(candidate) && !historical.has(candidate.stagedPath)) held.add(candidate.stagedPath);
   }
-  return { paths: [...held].filter(path => !historical.has(path)).map(mediaDigest).sort() };
+  return { paths: [...held].filter(path => !historical.has(path) || isRestricted(byPath.get(path))).map(mediaDigest).sort() };
 }
 
 export function projectReviewQueue(queue, registry) {

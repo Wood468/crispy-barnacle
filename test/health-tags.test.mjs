@@ -56,3 +56,13 @@ test("AI check stale limits are 9 days (event check) and 5 days (shiny)", () => 
   assert.equal(AI_TASKS.find(x => x.id === "ai-heartbeat-event-check").staleAfterH, 216);
   assert.equal(AI_TASKS.find(x => x.id === "ai-heartbeat-shiny").staleAfterH, 120);
 });
+
+import { publicHealthStatusChanged } from "../scripts/health.mjs";
+test("freshness transitions deploy without deploying timestamp-only observations",()=>{
+  const row={id:"event-importer.yml",state:"stale",lastSuccess:"2026-12-04T22:47:13Z"};
+  const old={updated:"2026-12-05T02:55:03Z",jobs:[row]};
+  const newer={updated:"2026-12-05T03:53:50Z",jobs:[{...row,lastSuccess:"2026-12-05T03:53:32Z"}]};
+  assert.equal(publicHealthStatusChanged(old,newer),false);
+  assert.equal(publicHealthStatusChanged(old,{jobs:[{...newer.jobs[0],state:"fresh"}]}),true);
+  assert.equal(publicHealthStatusChanged(old,{jobs:[{...row,lastRunFailed:true}]}),true);
+});
