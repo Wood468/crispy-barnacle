@@ -15,14 +15,23 @@ jobs:
         shell: bash
         run: |
           curl -fsSL --max-time 40 --user-agent 'GO-Field-Notes/1.0 (+https://pogo.michaelpuff.com)' https://leekduck.com/raid-bosses/ -o "$RUNNER_TEMP/gofn-raid-source.html"
+          curl -fsSL --max-time 40 --user-agent 'GO-Field-Notes/1.0 (+https://pogo.michaelpuff.com)' https://leekduck.com/events/pokemon-go-tour-alola-global-2027/ -o "$RUNNER_TEMP/gofn-alola-source.html"
           node --input-type=module <<'NODE'
           import {readFileSync} from "node:fs";
-          import {pageLines,parseLeekDuck} from "./scripts/low-raids-leekduck.mjs";
-          const html=readFileSync(process.env.RUNNER_TEMP+"/gofn-raid-source.html","utf8");
-          const lines=pageLines(html);
-          const boundaries=lines.flatMap((line,index)=>/star raids|selected event|^ongoing|^starts:|^ends:|^shadow raids|^mega raids/i.test(line)?[[index,line]]:[]);
-          const records=lines.flatMap((line,index)=>/^CP\s*\d/i.test(line)&&!/^CP\s*\d/i.test(lines[index-1]||"")?[[index,...lines.slice(index-4,index+1)]]:[]);
-          for(const [label,values] of [["Section boundaries",boundaries.slice(0,25)],["First boss records",lines.slice(19,111)],["Parsed result",[parseLeekDuck(html)]]]){
-            console.log("::notice title="+label+"::"+JSON.stringify(values).slice(0,7000).replaceAll("%","%25"));
-          }
+          import {planLeekDuck} from "./scripts/low-raids-leekduck.mjs";
+          import {extractEncounters} from "./scripts/importer/encounters.mjs";
+          const read=name=>readFileSync(name,"utf8");
+          const candidate=planLeekDuck(read(process.env.RUNNER_TEMP+"/gofn-raid-source.html"),JSON.parse(read("public/data.json")).rotation);
+          console.log("::notice title=Matched lower raid data::"+JSON.stringify(candidate));
+          if(candidate.action!=="write") process.exitCode=1;
+          const alola=extractEncounters(read(process.env.RUNNER_TEMP+"/gofn-alola-source.html"),{
+            dex:JSON.parse(read("public/dex.json")),
+            span:{start:"2027-02-27T10:00",end:"2027-02-28T18:00",timeBasis:"player-local"},
+            sourceUrl:"https://leekduck.com/events/pokemon-go-tour-alola-global-2027/"
+          });
+          const raids=alola.encounters.filter(e=>e.method==="raid"&&e.activityId!=="main").map(e=>[
+            alola.pokemon.find(p=>p.key===e.identityKey).name,alola.activities.find(a=>a.id===e.activityId).phaseDate
+          ]);
+          console.log("::notice title=Alola dated raids::"+JSON.stringify(raids));
+          if(!raids.some(([name,date])=>name==="Lunala"&&date==="2027-02-27")||!raids.some(([name,date])=>name==="Solgaleo"&&date==="2027-02-28")) process.exitCode=1;
           NODE

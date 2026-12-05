@@ -31,7 +31,7 @@ function readEncounters(lines,{dex=[],names=[],costumes=[],costumeCodes=new Map(
  // list lines (and "You might even encounter" lead-ins) that follow it; a label line ("Raid Hour: Monday, November 9
  // Zacian") is its own phase. rare: the list after "You might even encounter ..." (any event, phased or not).
  const multiDay=phased&&String(span.start||'').slice(0,10)<String(span.end||'').slice(0,10);
- let phase=null,rare=false,sectionClock=null,shared=false;
+ let phase=null,rare=false,sectionClock=null,shared=false,sharedHeading=false;
  const activities=new Map(),hints=[],unresolved=[];
  const marker=text=>multiDay?phaseMarker(text,{span,sectionClock}):null;
  const unresolvedMarker=text=>multiDay&&!endsPhase(text)&&(/^(?:day\s+\d|(?:morning|afternoon|evening)\s+phase|(?:sunday|monday|tuesday|wednesday|thursday|friday|saturday)\b)|\b(?:featured|appear|available|encounter)\b.*\bon\s+(?:sunday|monday|tuesday|wednesday|thursday|friday|saturday)\b/i.test(text));
@@ -57,20 +57,33 @@ function readEncounters(lines,{dex=[],names=[],costumes=[],costumeCodes=new Map(
  for(const line of lines){
   if(line.t==='h'){
     rare=false;shared=false;
+    let retainPeerMethod=false;
     if(multiDay){
      if(phase&&(phase.origin==='p'||(line.level||2)<=phase.level))phase=null;
      if(unresolvedMarker(line.text)&&hints.length<3)hints.push(line.text.slice(0,120));
      const ph=marker(line.text);
-     if(ph&&!ph.tail)phase={...ph,origin:'h',level:line.level||2};
-     else if(unresolvedMarker(line.text))phase={unresolved:line.text.slice(0,120),origin:'h',level:line.level||2};
+     if(ph&&!ph.tail){
+      // A shared method heading explicitly covers the event. The peer dates
+      // immediately following it are subdivisions of that same section.
+      retainPeerMethod=sharedHeading&&(line.level||2)===methodLevel;
+      phase={...ph,origin:'h',level:line.level||2,...(sharedHeading?{additional:true}:{})};
+     }else if(unresolvedMarker(line.text)){
+      retainPeerMethod=sharedHeading&&(line.level||2)===methodLevel;
+      phase={unresolved:line.text.slice(0,120),origin:'h',level:line.level||2};
+     }
     }
-    const next=methodForHeading(line.text)||(/^(?:event )?bonuses$/i.test(line.text)?'bonus':null)||(/^featured pok[eé]mon$/i.test(line.text)?featuredMethod:null);
-    if(next){method=next;methodLevel=line.level||2;access=method==='incense'?headingAccess(line.text):'unknown';sectionClock=null;}
+    const scope=multiDay&&/\s+(?:[–—-]\s+)?(?:both days|all days|every day|throughout the event)$/i.exec(line.text);
+    const next=methodForHeading(scope?line.text.slice(0,scope.index):line.text)||(/^(?:event )?bonuses$/i.test(line.text)?'bonus':null)||(/^featured pok[eé]mon$/i.test(line.text)?featuredMethod:null);
+    if(next){
+      method=next;methodLevel=line.level||2;access=method==='incense'?headingAccess(line.text):'unknown';sectionClock=null;
+      sharedHeading=!!scope;
+      if(sharedHeading){phase=null;shared=true;}
+    }
     else if(method==='incense'&&/\bticket\b/i.test(line.text)&&/\b(?:unown|latias|latios|mighty|incense)\b/i.test(line.text)){
       // A nested "Unown Ticket" or "Mighty Latias and Latios Ticket"
       // subheading remains within the sourced Incense pool.
       access='paid';
-    }else if(!line.level||line.level<=methodLevel){method=null;methodLevel=0;access='unknown';sectionClock=null;}
+    }else if(!retainPeerMethod&&(!line.level||line.level<=methodLevel)){method=null;methodLevel=0;access='unknown';sectionClock=null;sharedHeading=false;}
     continue;
   }
   // Which phase this line belongs to, and whether it starts a rare list.
