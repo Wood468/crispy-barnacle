@@ -34,3 +34,30 @@ jobs:
           bash scripts/r2-sync.sh private-restore registry
           printf '%s\n' "$expected" | sha256sum --check --status
           echo "Private review registry round trip verified"
+      - name: Verify current discovery and approval projection without sending or publishing
+        env:
+          G47IX_X_BEARER_TOKEN: ${{ secrets.G47IX_X_BEARER_TOKEN }}
+          G47IX_INSTAGRAM_USER_ID: ${{ vars.G47IX_INSTAGRAM_USER_ID }}
+          G47IX_INSTAGRAM_ACCESS_TOKEN: ${{ secrets.G47IX_INSTAGRAM_ACCESS_TOKEN }}
+          G47IX_FACEBOOK_PAGE_ID: ${{ vars.G47IX_FACEBOOK_PAGE_ID }}
+          G47IX_FACEBOOK_PAGE_ACCESS_TOKEN: ${{ secrets.G47IX_FACEBOOK_PAGE_ACCESS_TOKEN }}
+          DISCORD_CREATOR: ${{ vars.DISCORD_CREATOR }}
+          R2_ONLY: infographics
+        shell: bash
+        run: |
+          set -euo pipefail
+          umask 077
+          export STATE_FILE="$RUNNER_TEMP/gofn-review/registry.json"
+          export REGISTRY_FILE="$STATE_FILE"
+          export DISCORD_FILE="$RUNNER_TEMP/gofn-review/discord.json"
+          export DISCORD_HISTORY_FILE="$RUNNER_TEMP/gofn-review/history.json"
+          export OUTPUT_FILE="$RUNNER_TEMP/gofn-review/candidates.json"
+          bash scripts/r2-sync.sh private-restore discord
+          bash scripts/r2-sync.sh restore
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq imagemagick tesseract-ocr >/dev/null
+          node scripts/g47ix-infographics.mjs > "$RUNNER_TEMP/gofn-discovery.log" 2>&1 || { echo "::error::Discovery failed"; exit 1; }
+          node scripts/g47ix-apply.mjs > "$RUNNER_TEMP/gofn-projection.log" 2>&1 || { echo "::error::Approval projection failed"; exit 1; }
+          node scripts/g47ix-publish.mjs > "$RUNNER_TEMP/gofn-matching.log" 2>&1 || { echo "::error::Image matching failed"; exit 1; }
+          node scripts/validate-public-data.mjs
+          echo "::notice::Live private inputs, discovery, approval projection, matching and public data validation passed without publication"
