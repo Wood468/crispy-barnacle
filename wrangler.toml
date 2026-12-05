@@ -5,11 +5,11 @@ compatibility_date = "2026-09-01"
 # Friendly address (michaelpuff.com is on Cloudflare). The workers.dev address keeps working too.
 routes = [{ pattern = "pogo.michaelpuff.com", custom_domain = true }]
 
-# The site (public/) is served as static files; only /api/* runs the Worker.
+# The Worker checks approved publication for managed infographic media.
 [assets]
 directory = "./public"
 binding = "ASSETS"
-run_worker_first = ["/api/*"]
+run_worker_first = ["/api/*", "/infographics/g47ix/*", "/infographic-thumbs/infographics/g47ix/*"]
 
 # Keeps your Own / Hundo marks. No database_id: Cloudflare creates the database the first time this deploys.
 [[d1_databases]]
