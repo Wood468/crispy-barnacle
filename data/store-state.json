@@ -850,12 +850,18 @@
   }
  },
  "watchStart": "2026-10-13T06:44:45.476Z",
- "updated": "2026-12-05T10:42:50.060Z",
+ "updated": "2026-12-05T19:15:10.390Z",
  "currency": "A$",
  "lastPublishedAt": "2026-12-05T10:42:50.060Z",
  "lastCompleteAt": "2026-12-05T10:42:50.060Z",
  "lastObservation": {
-  "at": "2026-12-05T10:42:50.060Z",
-  "status": "complete"
+  "at": "2026-12-05T19:15:10.390Z",
+  "status": "held",
+  "reason": "awaiting-corroboration"
+ },
+ "pendingGone": {
+  "/purchase/item/web-gmax-inteleon-ticket-box": {
+   "firstAbsentAt": "2026-12-05T19:15:10.390Z"
+  }
  }
 }
