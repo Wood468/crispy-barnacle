@@ -7010,11 +7010,10 @@
    "schemaVersion": 1,
    "eventId": "cyp1",
    "aliases": [
-    "leekduck:choose-your-path-daydream-destinations-2026-12-15",
-    "w-choose-your-path-daydream-destinations"
+    "leekduck:choose-your-path-daydream-destinations-2026-12-15"
    ],
    "family": "other",
-   "title": "Choose Your Path Daydream Destinations 2027 01 12",
+   "title": "Choose Your Path: Daydream Destinations (December)",
    "dateText": "",
    "completeness": "partial",
    "lifecycle": "announced",
@@ -7042,7 +7041,7 @@
         "leekduck"
        ],
        "urls": [
-        "https://leekduck.com/events/choose-your-path-daydream-destinations-2027-01-12/"
+        "https://leekduck.com/events/choose-your-path-daydream-destinations-2026-12-15/"
        ],
        "status": "single"
       }
@@ -7051,18 +7050,31 @@
      "moves": [],
      "costumes": [],
      "tickets": [],
-     "dates": []
+     "dates": [
+      {
+       "text": "Tuesday, December 15, at 10:00 a.m. to Monday, December 21, at 8:00 p.m. local time",
+       "sources": [
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/choose-your-path-daydream-destinations-2026/"
+       ],
+       "status": "official"
+      }
+     ]
     },
     "info": [],
-    "detailRefs": [],
+    "detailRefs": [
+     "leekduck:choose-your-path-daydream-destinations-2026-12-15"
+    ],
     "legacyDates": {
-     "start": "2027-01-12",
-     "end": "2027-01-18"
+     "start": "2026-12-15T10:00",
+     "end": "2026-12-21T20:00"
     },
     "imageReviewed": true,
-    "contentHash": "bed88f34da357c74f7e190067ca83b64604abe7b4ce9dcf3149d4864a6765a49",
-    "revision": 17,
-    "amended": true,
+    "contentHash": "6eefefc67f98ed0f50fd426a4db32beda531002d4003402c0794973389974e46",
+    "revision": 1,
+    "amended": false,
     "native": false,
     "collection": "events"
    },
@@ -7076,7 +7088,7 @@
       "leekduck"
      ],
      "urls": [
-      "https://leekduck.com/events/choose-your-path-daydream-destinations-2027-01-12/"
+      "https://leekduck.com/events/choose-your-path-daydream-destinations-2026-12-15/"
      ],
      "status": "single"
     }
@@ -7084,16 +7096,6 @@
    "passes": [],
    "tickets": [],
    "sources": [
-    {
-     "id": "leekduck",
-     "name": "Leek Duck",
-     "trust": "community",
-     "url": "https://leekduck.com/events/choose-your-path-daydream-destinations-2026-12-15/"
-    },
-    {
-     "url": "https://pokemongo.com/news/choose-your-path-daydream-destinations-2026",
-     "name": "Official Pokémon GO announcement"
-    },
     {
      "id": "official",
      "name": "Pokémon GO (official)",
@@ -7103,18 +7105,12 @@
     {
      "id": "leekduck",
      "name": "Leek Duck",
-     "url": "https://leekduck.com/events/choose-your-path-daydream-destinations-2027-01-12/",
-     "auto": true
-    },
-    {
-     "id": "leekduck",
-     "name": "Leek Duck",
      "trust": "community",
-     "url": "https://leekduck.com/events/choose-your-path-daydream-destinations-2027-01-12/"
+     "url": "https://leekduck.com/events/choose-your-path-daydream-destinations-2026-12-15/"
     },
     {
-     "url": "https://leekduck.com/events/choose-your-path-daydream-destinations-2027-01-12/",
-     "name": "Event source"
+     "url": "https://pokemongo.com/news/choose-your-path-daydream-destinations-2026",
+     "name": "Official Pokémon GO announcement"
     }
    ],
    "pokemon": [],
@@ -82230,6 +82226,99 @@
      "id": "leekduck",
      "name": "Leek Duck",
      "url": "https://leekduck.com/events/pokemon-night-out-london-2026/"
+    }
+   ],
+   "pokemon": [],
+   "encounters": [],
+   "groups": {}
+  },
+  {
+   "schemaVersion": 1,
+   "eventId": "w-choose-your-path-daydream-destinations",
+   "aliases": [],
+   "family": "other",
+   "title": "Choose Your Path Daydream Destinations 2027 01 12",
+   "dateText": "",
+   "completeness": "partial",
+   "lifecycle": "announced",
+   "attendance": "",
+   "location": null,
+   "image": null,
+   "notes": [],
+   "internalValidation": {
+    "warnings": [],
+    "lifecycleDeclared": false,
+    "highlights": [],
+    "conflicts": [],
+    "fields": {
+     "bonuses": [],
+     "featured": [],
+     "raids": [],
+     "eggs": [],
+     "research": [
+      {
+       "text": "Timed Research tasks and rewards will be added here when available.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/choose-your-path-daydream-destinations-2027-01-12/"
+       ],
+       "status": "single"
+      }
+     ],
+     "shiny": [],
+     "moves": [],
+     "costumes": [],
+     "tickets": [],
+     "dates": []
+    },
+    "info": [],
+    "detailRefs": [],
+    "legacyDates": {
+     "start": "2027-01-12",
+     "end": "2027-01-18"
+    },
+    "imageReviewed": true,
+    "contentHash": "0ba96de07889e65ad5a13533961f90a06724ebe4be93d5fc6ed5bb9a920a932f",
+    "revision": 1,
+    "amended": false,
+    "native": false,
+    "collection": "world-events"
+   },
+   "schedule": null,
+   "activities": [],
+   "bonuses": [],
+   "research": [
+    {
+     "text": "Timed Research tasks and rewards will be added here when available.",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/choose-your-path-daydream-destinations-2027-01-12/"
+     ],
+     "status": "single"
+    }
+   ],
+   "passes": [],
+   "tickets": [],
+   "sources": [
+    {
+     "id": "leekduck",
+     "name": "Leek Duck",
+     "url": "https://leekduck.com/events/choose-your-path-daydream-destinations-2027-01-12/",
+     "auto": true
+    },
+    {
+     "id": "leekduck",
+     "name": "Leek Duck",
+     "trust": "community",
+     "url": "https://leekduck.com/events/choose-your-path-daydream-destinations-2027-01-12/"
+    },
+    {
+     "url": "https://leekduck.com/events/choose-your-path-daydream-destinations-2027-01-12/",
+     "name": "Event source"
     }
    ],
    "pokemon": [],

@@ -9,6 +9,25 @@
   var index=identity.reconcile(events);conflicts=index.conflicts;
   return {valid:!rejections.length&&!conflicts.length,events:events,index:index,diagnostics:{rejectedCount:rejections.length,rejections:rejections,conflicts:conflicts}};
  }
+ // A previously misclassified dated world alias may resolve to its own
+ // canonical occurrence when fresh source evidence separates the two windows.
+ function verifiedOccurrenceSplit(event,replacement,target,id){
+  if(!replacement||!target||id===event.eventId||id!==target.eventId||
+     replacement.eventId!==event.eventId||!/^w-/.test(id)||
+     target.internalValidation.collection!=='world-events'||replacement.internalValidation.collection!=='events')return false;
+  function days(model){
+   var dates=model.schedule||model.internalValidation.legacyDates||{};
+   var start=String(dates.start||'').slice(0,10),end=String(dates.end||'').slice(0,10);
+   return /^\d{4}-\d{2}-\d{2}$/.test(start)&&/^\d{4}-\d{2}-\d{2}$/.test(end)?[start,end]:null;
+  }
+  var before=days(event),corrected=days(replacement),separate=days(target);
+  if(!before||!corrected||!separate||before[0]!==separate[0]||before[1]!==separate[1]||
+     !(corrected[1]<separate[0]||separate[1]<corrected[0]))return false;
+  return target.sources.some(function(source){return source.id==='leekduck'&&
+   /^https:\/\/(?:www\.)?leekduck\.com\/events\/[a-z0-9-]+\/?$/i.test(source.url)&&
+   event.sources.some(function(old){return old.url===source.url;})&&
+   !replacement.sources.some(function(current){return current.url===source.url;});});
+ }
  function prepare(candidate,previous){
   var next=validate(candidate),old=validate(previous);
   // Published history is retained, including expired/cancelled events. Canonical replacements
@@ -18,7 +37,7 @@
     var replacement=next.index.resolve(event.eventId);
     [event.eventId].concat(event.aliases||[]).forEach(function(id){
      var target=next.index.resolve(id);
-     if(!target||replacement!==target)next.diagnostics.rejections.push({eventId:event.eventId,error:'Published event identity disappeared or changed target: '+id});
+     if((!target||replacement!==target)&&!verifiedOccurrenceSplit(event,replacement,target,id))next.diagnostics.rejections.push({eventId:event.eventId,error:'Published event identity disappeared or changed target: '+id});
     });
    });
    next.diagnostics.rejectedCount=next.diagnostics.rejections.length;

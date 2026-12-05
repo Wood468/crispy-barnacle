@@ -86,7 +86,21 @@ test('each currently published overseas LeekDuck candidate has exact evidence an
   assert.equal(links.report.rejectedPages,0);
   assert.equal(links.report.publication,'staging-only');
   for(const candidate of candidates){
-    assert.equal(links.byEvent.get(candidate.id)?.[0]?.sourceUrl,candidate.sourceUrl,
-      candidate.id+': no fuzzy or alternative event source owner');
+    const owners=[...links.byEvent].filter(([,records])=>records.some(record=>record.sourceUrl===candidate.sourceUrl)).map(([id])=>id);
+    assert.deepEqual(owners,[candidate.id],candidate.sourceUrl+': exact source must have one verified owner');
   }
+});
+
+test('simultaneous battle pages with the same publisher title suffix retain separate owners',async()=>{
+  const { mergeWorld, collapseWorld }=await import('../scripts/importer/world.mjs');
+  const entries=[
+    {name:'Deoxys (Normal, Defense, Attack, and Speed Formes) in 5-star Raid Battles - Leek Duck | Pokémon GO News and Resources',
+      url:source('deoxys-normal-defense-attack-speed-formes-in-5-star-raid-battles-november-2026')},
+    {name:'Mega Metagross in Mega Raids - Leek Duck | Pokémon GO News and Resources',
+      url:source('mega-metagross-in-mega-raids-november-2026')}
+  ].map(e=>({...e,source:'leekduck',start:'2026-11-24',end:'2026-12-01',scope:'global'}));
+  const world=mergeWorld(entries,{leekduck:'Leek Duck'});
+  assert.equal(world.length,2);
+  assert.equal(collapseWorld(world).events.length,2);
+  assert.deepEqual(world.map(e=>e.sources.map(s=>s.url)),entries.map(e=>[e.url]));
 });
