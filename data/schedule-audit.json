@@ -1,8 +1,8 @@
 {
- "checked": "2026-12-03T08:33:31.632Z",
- "worldSnapshotUpdated": "2026-12-03T08:33:26.775Z",
- "publishedWorldUpdated": "2026-12-03T08:33:30.807Z",
- "compared": 73,
+ "checked": "2026-12-05T03:53:21.759Z",
+ "worldSnapshotUpdated": "2026-12-05T03:53:18.526Z",
+ "publishedWorldUpdated": "2026-12-05T03:53:18.526Z",
+ "compared": 70,
  "problems": [],
  "missing": [
   {
@@ -56,46 +56,5 @@
  ],
  "worldFixes": [],
  "worldConflicts": [],
- "added": [
-  {
-   "id": "w-new-years",
-   "name": "New Years",
-   "place": "",
-   "area": "Worldwide",
-   "scope": "global",
-   "start": "2026-12-29",
-   "end": "2027-01-04",
-   "datesKnown": true,
-   "sources": [
-    {
-     "id": "leekduck",
-     "name": "Leek Duck",
-     "url": "https://leekduck.com/events/new-years-2027/",
-     "auto": true
-    }
-   ],
-   "status": "single",
-   "seen": "2026-12-03"
-  },
-  {
-   "id": "w-choose-your-path-daydream-destinations",
-   "name": "Choose Your Path Daydream Destinations 2027 01 12",
-   "place": "",
-   "area": "Worldwide",
-   "scope": "global",
-   "start": "2027-01-12",
-   "end": "2027-01-18",
-   "datesKnown": true,
-   "sources": [
-    {
-     "id": "leekduck",
-     "name": "Leek Duck",
-     "url": "https://leekduck.com/events/choose-your-path-daydream-destinations-2027-01-12/",
-     "auto": true
-    }
-   ],
-   "status": "single",
-   "seen": "2026-12-03"
-  }
- ]
+ "added": []
 }

@@ -127,7 +127,12 @@
   "discord:1577264311364096163",
   "discord:1577264173065445396",
   "discord:1577264172096422034",
-  "discord:1577417121086841064"
+  "discord:1577417121086841064",
+  "discord:1577847754850566256",
+  "discord:1577752503305379894",
+  "discord:1577691829741162639",
+  "discord:1578115272022163466",
+  "discord:1578458607949975676"
  ],
  "conflicts": [],
  "events": [
@@ -191,6 +196,7 @@
   "spot:2026-11-26",
   "e:smr2",
   "spot:2026-12-03",
-  "w-live-events-ticketing-improvements"
+  "w-live-events-ticketing-improvements",
+  "e:inteleon"
  ]
 }
