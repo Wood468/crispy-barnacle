@@ -1,5 +1,5 @@
 {
- "runAt": "2026-12-05T20:58:17.029Z",
+ "runAt": "2026-12-05T23:13:05.886Z",
  "artworkCoverage": {
   "selected": 46,
   "missing": 88,
@@ -653,7 +653,7 @@
  "pagesRead": 80,
  "events": 136,
  "worldEvents": 62,
- "worldSnapshotUpdated": "2026-12-05T20:58:17.028Z",
+ "worldSnapshotUpdated": "2026-12-05T23:13:05.884Z",
  "worldIds": [
   "w-pokemon-fossil-museum-2026",
   "w-pok-mon-fossil-museum-2026",
@@ -1227,15 +1227,6 @@
    "name": "Pokémon Champions Celebration",
    "hints": [
     "** Pokémon featured in five-star raids are part of the Seasonal rotation and will have scheduled appearances, beginning "
-   ]
-  },
-  {
-   "id": "leekduck:pokemon-go-tour-alola-global-2027",
-   "name": "Pokémon GO Tour: Alola - Global 2027",
-   "hints": [
-    "All four costumed Pikachu will appear on both Saturday and Sunday.",
-    "Saturday, February 27",
-    "Sunday, February 28"
    ]
   }
  ],

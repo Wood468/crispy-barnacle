@@ -38,6 +38,24 @@ jobs:
       - name: Record the starting main commit
         id: baseline
         run: echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+      - name: Use workflow-local review files
+        shell: bash
+        run: |
+          review="$RUNNER_TEMP/gofn-review"
+          {
+            printf 'STATE_FILE=%s/registry.json\n' "$review"
+            printf 'REGISTRY_FILE=%s/registry.json\n' "$review"
+            printf 'DISCORD_FILE=%s/discord.json\n' "$review"
+            printf 'INFOGRAPHICS_FILE=%s/discord.json\n' "$review"
+            printf 'DISCORD_HISTORY_FILE=%s/history.json\n' "$review"
+            printf 'INFOGRAPHICS_HISTORY_FILE=%s/history.json\n' "$review"
+            printf 'OUTPUT_FILE=%s/candidates.json\n' "$review"
+            printf 'TG_INBOX_ACQUIRED_FILE=%s/inbox-acquired.json\n' "$review"
+          } >> "$GITHUB_ENV"
+      - name: Restore existing review state from private R2
+        run: |
+          bash scripts/r2-sync.sh private-restore registry
+          bash scripts/r2-sync.sh private-restore discord
       - name: Restore pictures from R2
         run: bash scripts/r2-sync.sh restore
       - name: Install ImageMagick and OCR tools
@@ -65,19 +83,8 @@ jobs:
           G47IX_FACEBOOK_PAGE_ID: ${{ vars.G47IX_FACEBOOK_PAGE_ID }}
           G47IX_FACEBOOK_PAGE_ACCESS_TOKEN: ${{ secrets.G47IX_FACEBOOK_PAGE_ACCESS_TOKEN }}
         run: node scripts/g47ix-infographics.mjs
-      - name: Commit review registry only when changed
-        shell: bash
-        run: |
-          set -euo pipefail
-          if [[ -n "$(git status --porcelain -- data/g47ix-infographics-review.json)" ]]; then
-            git config user.name "github-actions[bot]"
-            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add -- data/g47ix-infographics-review.json
-            git commit -m "chore: update G47IX infographic review queue [skip ci]"
-            git push origin HEAD:main
-          else
-            echo "No new candidates; persistent review registry unchanged."
-          fi
+      - name: Persist discovered review candidates privately
+        run: bash scripts/r2-sync.sh private-save registry
       - name: Publish pictures approved in the app
         id: approved_publish
         shell: bash
@@ -86,12 +93,13 @@ jobs:
           mkdir -p public/infographics/g47ix data/tg-inbox
           node scripts/g47ix-apply.mjs
           bash scripts/r2-sync.sh save   # pictures first, then the data that points at them
+          bash scripts/r2-sync.sh private-save registry
           node scripts/infographic-thumbnails.mjs
           thumbnail_changed=false
           if [[ -n "$(git status --porcelain -- public data)" ]]; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add -- public/event-info.json public/infographic-queue.json public/infographic-thumbs data/g47ix-infographics-review.json
+            git add -- public/event-info.json public/infographic-queue.json public/infographic-withheld.json public/infographic-thumbs
             node scripts/validate-public-data.mjs
             if ! git diff --cached --quiet; then
               if git diff --cached --name-only | grep -q '^public/infographic-thumbs/'; then
@@ -129,10 +137,11 @@ jobs:
           mkdir -p public/infographics/g47ix data/tg-inbox
           node scripts/g47ix-publish.mjs
           bash scripts/r2-sync.sh save
+          bash scripts/r2-sync.sh private-save registry
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           # The review list and the pictures behind it go straight to main: nothing is shown on an event until it is approved.
-          git add -- public/infographic-queue.json public/weekly.json data/g47ix-infographics-review.json
+          git add -- public/infographic-queue.json public/weekly.json
           node scripts/validate-public-data.mjs
           if ! git diff --cached --quiet; then
             git commit -m "Update infographic review list"
@@ -157,14 +166,10 @@ jobs:
           git commit -m "Propose G47IX infographics matched to events"
           git push origin HEAD
           gh pr create --base main --head "$(git branch --show-current)" --title "Review: new G47IX infographics matched to events" --body "Several signals agreed (caption, the picture's text, a date inside the event, a featured Pokémon). Check each image shows the right event, then merge. Close the PR to reject. Unsure pictures wait in the app's Infographic review list instead."
-      - name: Upload review queue
-        if: always()
-        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
-        with:
-          name: g47ix-infographic-review
-          path: artifacts/g47ix-candidates.json
-          if-no-files-found: warn
-          retention-days: 30
+      - name: Acknowledge privately stored Telegram inbox items
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+        run: node scripts/tg-inbox.mjs --acknowledge
       - name: Summarize public changes for deployment
         id: summarize_public
         env:

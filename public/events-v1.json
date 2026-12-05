@@ -14728,7 +14728,7 @@
     },
     "imageReviewed": true,
     "contentHash": "9c1e84fa3e57a9dc254240da56abb3e0fe3ea75b86697d72cfd7a5408efad52a",
-    "revision": 293,
+    "revision": 297,
     "amended": true,
     "native": false,
     "collection": "events"
@@ -22206,8 +22206,8 @@
      "end": "2026-12-05T17:00"
     },
     "imageReviewed": true,
-    "contentHash": "60455b6760544e9c5f0f2c5f93a23dee0303f823f0c83e0b6fa344c53fd7be7a",
-    "revision": 2,
+    "contentHash": "cbe1fea36635837921c8ab3ce377dfd02428c81f8ac332cb9de40341377f11db",
+    "revision": 3,
     "amended": false,
     "native": false,
     "collection": "events"
@@ -22492,12 +22492,26 @@
    "encounters": [
     {
      "identityKey": "818:gmax:none",
+     "method": "max",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "818:gmax:none",
      "method": "other",
      "activityId": "main",
      "access": "unknown"
     }
    ],
    "groups": {
+    "max": [
+     {
+      "identityKey": "818:gmax:none",
+      "method": "max",
+      "activityId": "main",
+      "access": "unknown"
+     }
+    ],
     "other": [
      {
       "identityKey": "818:gmax:none",
@@ -37473,14 +37487,35 @@
      "end": ""
     },
     "imageReviewed": true,
-    "contentHash": "b425a3e09ee55dd8191e78b128e6260b9484b4e0eaef7a7d85defd1172713e5d",
-    "revision": 5,
+    "contentHash": "b374b43f4f8f21989e26f58af99670ebfc7ae9a6396495bf847ef7b51fddf794",
+    "revision": 6,
     "amended": false,
     "native": false,
     "collection": "source-details"
    },
    "schedule": null,
-   "activities": [],
+   "activities": [
+    {
+     "id": "src-raid-20270227",
+     "kind": "day",
+     "presentation": "schedule",
+     "encounterMethod": "raid",
+     "title": "Saturday, 27 Feb · Raids",
+     "phaseDate": "2027-02-27",
+     "additional": true,
+     "sourceUrl": "https://leekduck.com/events/pokemon-go-tour-alola-global-2027/"
+    },
+    {
+     "id": "src-raid-20270228",
+     "kind": "day",
+     "presentation": "schedule",
+     "encounterMethod": "raid",
+     "title": "Sunday, 28 Feb · Raids",
+     "phaseDate": "2027-02-28",
+     "additional": true,
+     "sourceUrl": "https://leekduck.com/events/pokemon-go-tour-alola-global-2027/"
+    }
+   ],
    "bonuses": [
     {
      "text": "All Trainers will receive the following bonuses from 12:00 a.m. to 11:59 p.m. local time on each event day.",
@@ -37857,6 +37892,19 @@
      "collectionName": "Comfey"
     },
     {
+     "key": "772:base:none",
+     "speciesId": "772",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Type: Null",
+     "label": null,
+     "debut": true,
+     "boostedShiny": null,
+     "collectionName": "Type: Null"
+    },
+    {
      "key": "776:base:none",
      "speciesId": "776",
      "formId": null,
@@ -37946,6 +37994,32 @@
      "debut": null,
      "boostedShiny": null,
      "collectionName": "Tapu Fini"
+    },
+    {
+     "key": "791:base:none",
+     "speciesId": "791",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Solgaleo",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Solgaleo"
+    },
+    {
+     "key": "792:base:none",
+     "speciesId": "792",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Lunala",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Lunala"
     },
     {
      "key": "88:alola:none",
@@ -38117,6 +38191,48 @@
      "method": "incense",
      "activityId": "main",
      "access": "free"
+    },
+    {
+     "identityKey": "772:base:none",
+     "method": "raid",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "785:base:none",
+     "method": "raid",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "786:base:none",
+     "method": "raid",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "787:base:none",
+     "method": "raid",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "788:base:none",
+     "method": "raid",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "792:base:none",
+     "method": "raid",
+     "activityId": "src-raid-20270227",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "791:base:none",
+     "method": "raid",
+     "activityId": "src-raid-20270228",
+     "access": "unknown"
     }
    ],
    "groups": {
@@ -38278,6 +38394,50 @@
       "method": "incense",
       "activityId": "main",
       "access": "free"
+     }
+    ],
+    "raid": [
+     {
+      "identityKey": "772:base:none",
+      "method": "raid",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "785:base:none",
+      "method": "raid",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "786:base:none",
+      "method": "raid",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "787:base:none",
+      "method": "raid",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "788:base:none",
+      "method": "raid",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "792:base:none",
+      "method": "raid",
+      "activityId": "src-raid-20270227",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "791:base:none",
+      "method": "raid",
+      "activityId": "src-raid-20270228",
+      "access": "unknown"
      }
     ]
    }
@@ -43656,7 +43816,7 @@
     },
     "imageReviewed": true,
     "contentHash": "5ef2469d0bea8fc2039b70990141252fa3192ca3c7909b2b4a02b856cb222a87",
-    "revision": 308,
+    "revision": 312,
     "amended": true,
     "native": false,
     "collection": "source-details"
@@ -79466,14 +79626,30 @@
      "end": "2026-12-07T20:00"
     },
     "imageReviewed": true,
-    "contentHash": "91ad3197330a11e7842a14164f1ad25e9a1706acd41795cb14b986308ac52f50",
-    "revision": 9,
+    "contentHash": "de08a3b3f84efa728405a02e9086ea4447f816ff28ad9be95b96d35b108549df",
+    "revision": 11,
     "amended": false,
     "native": false,
     "collection": "events"
    },
    "schedule": null,
-   "activities": [],
+   "activities": [
+    {
+     "id": "src-wild-20261204-1000-202612072000",
+     "kind": "day",
+     "presentation": "schedule",
+     "encounterMethod": "wild",
+     "title": "Friday, 4 Dec – Monday, 7 Dec · Wild encounters",
+     "phaseDate": "2026-12-04",
+     "phaseEndDate": "2026-12-07",
+     "schedule": {
+      "start": "2026-12-04T10:00",
+      "end": "2026-12-07T20:00",
+      "timeBasis": "player-local"
+     },
+     "sourceUrl": "https://leekduck.com/events/tropical-paradise-2026/"
+    }
+   ],
    "bonuses": [
     "GO Pass Rank 10: 2x Raid XP",
     "GO Pass Rank 20: 5x Mega Energy with a Slowpoke-family buddy",
@@ -80582,6 +80758,19 @@
      "collectionName": "Slakoth"
     },
     {
+     "key": "420:base:none",
+     "speciesId": "420",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Cherubi",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Cherubi"
+    },
+    {
      "key": "50:alola:none",
      "speciesId": "50",
      "formId": "alola",
@@ -80606,6 +80795,32 @@
      "debut": null,
      "boostedShiny": null,
      "collectionName": "Frillish"
+    },
+    {
+     "key": "592:female:none",
+     "speciesId": "592",
+     "formId": "female",
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Female Frillish",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Female Frillish"
+    },
+    {
+     "key": "592:male:none",
+     "speciesId": "592",
+     "formId": "male",
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Male Frillish",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Male Frillish"
     },
     {
      "key": "722:base:none",
@@ -80721,6 +80936,18 @@
     },
     {
      "identityKey": "592:base:none",
+     "method": "raid",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "592:female:none",
+     "method": "raid",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "592:male:none",
      "method": "raid",
      "activityId": "main",
      "access": "unknown"
@@ -80850,6 +81077,36 @@
      "method": "wild",
      "activityId": "main",
      "access": "unknown"
+    },
+    {
+     "identityKey": "103:alola:none",
+     "method": "wild",
+     "activityId": "src-wild-20261204-1000-202612072000",
+     "access": "If you're lucky"
+    },
+    {
+     "identityKey": "187:base:none",
+     "method": "wild",
+     "activityId": "src-wild-20261204-1000-202612072000",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "270:base:none",
+     "method": "wild",
+     "activityId": "src-wild-20261204-1000-202612072000",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "285:base:none",
+     "method": "wild",
+     "activityId": "src-wild-20261204-1000-202612072000",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "420:base:none",
+     "method": "wild",
+     "activityId": "src-wild-20261204-1000-202612072000",
+     "access": "unknown"
     }
    ],
    "groups": {
@@ -80862,6 +81119,18 @@
      },
      {
       "identityKey": "592:base:none",
+      "method": "raid",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "592:female:none",
+      "method": "raid",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "592:male:none",
       "method": "raid",
       "activityId": "main",
       "access": "unknown"
@@ -80992,6 +81261,36 @@
       "identityKey": "90:base:none",
       "method": "wild",
       "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "103:alola:none",
+      "method": "wild",
+      "activityId": "src-wild-20261204-1000-202612072000",
+      "access": "If you're lucky"
+     },
+     {
+      "identityKey": "187:base:none",
+      "method": "wild",
+      "activityId": "src-wild-20261204-1000-202612072000",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "270:base:none",
+      "method": "wild",
+      "activityId": "src-wild-20261204-1000-202612072000",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "285:base:none",
+      "method": "wild",
+      "activityId": "src-wild-20261204-1000-202612072000",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "420:base:none",
+      "method": "wild",
+      "activityId": "src-wild-20261204-1000-202612072000",
       "access": "unknown"
      }
     ]
@@ -99153,7 +99452,7 @@
      "end": "2027-04-11"
     },
     "contentHash": "84950064738e11a798ef98f9fd6ab913640b138fb1594e38612f64db09c4dd24",
-    "revision": 276,
+    "revision": 280,
     "amended": true,
     "native": false,
     "collection": "world-events"
@@ -105718,14 +106017,35 @@
      "end": "2027-02-28"
     },
     "imageReviewed": true,
-    "contentHash": "5b3a1988b166a53c4fc5c9e887364778870b7343f1c71bbece9d253baa1918ab",
-    "revision": 6,
+    "contentHash": "f14dda79dd176d165d3678270d0f3891d44ca431f707c29d8baffa95736c254e",
+    "revision": 7,
     "amended": false,
     "native": false,
     "collection": "worldEvents"
    },
    "schedule": null,
-   "activities": [],
+   "activities": [
+    {
+     "id": "src-raid-20270227",
+     "kind": "day",
+     "presentation": "schedule",
+     "encounterMethod": "raid",
+     "title": "Saturday, 27 Feb · Raids",
+     "phaseDate": "2027-02-27",
+     "additional": true,
+     "sourceUrl": "https://leekduck.com/events/pokemon-go-tour-alola-global-2027/"
+    },
+    {
+     "id": "src-raid-20270228",
+     "kind": "day",
+     "presentation": "schedule",
+     "encounterMethod": "raid",
+     "title": "Sunday, 28 Feb · Raids",
+     "phaseDate": "2027-02-28",
+     "additional": true,
+     "sourceUrl": "https://leekduck.com/events/pokemon-go-tour-alola-global-2027/"
+    }
+   ],
    "bonuses": [
     {
      "text": "All Trainers will receive the following bonuses from 12:00 a.m. to 11:59 p.m. local time on each event day.",
@@ -106101,6 +106421,19 @@
      "collectionName": "Comfey"
     },
     {
+     "key": "772:base:none",
+     "speciesId": "772",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Type: Null",
+     "label": null,
+     "debut": true,
+     "boostedShiny": null,
+     "collectionName": "Type: Null"
+    },
+    {
      "key": "776:base:none",
      "speciesId": "776",
      "formId": null,
@@ -106190,6 +106523,32 @@
      "debut": null,
      "boostedShiny": null,
      "collectionName": "Tapu Fini"
+    },
+    {
+     "key": "791:base:none",
+     "speciesId": "791",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Solgaleo",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Solgaleo"
+    },
+    {
+     "key": "792:base:none",
+     "speciesId": "792",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Lunala",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Lunala"
     },
     {
      "key": "88:alola:none",
@@ -106361,6 +106720,48 @@
      "method": "incense",
      "activityId": "main",
      "access": "free"
+    },
+    {
+     "identityKey": "772:base:none",
+     "method": "raid",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "785:base:none",
+     "method": "raid",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "786:base:none",
+     "method": "raid",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "787:base:none",
+     "method": "raid",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "788:base:none",
+     "method": "raid",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "792:base:none",
+     "method": "raid",
+     "activityId": "src-raid-20270227",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "791:base:none",
+     "method": "raid",
+     "activityId": "src-raid-20270228",
+     "access": "unknown"
     }
    ],
    "groups": {
@@ -106522,6 +106923,50 @@
       "method": "incense",
       "activityId": "main",
       "access": "free"
+     }
+    ],
+    "raid": [
+     {
+      "identityKey": "772:base:none",
+      "method": "raid",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "785:base:none",
+      "method": "raid",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "786:base:none",
+      "method": "raid",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "787:base:none",
+      "method": "raid",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "788:base:none",
+      "method": "raid",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "792:base:none",
+      "method": "raid",
+      "activityId": "src-raid-20270227",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "791:base:none",
+      "method": "raid",
+      "activityId": "src-raid-20270228",
+      "access": "unknown"
      }
     ]
    }

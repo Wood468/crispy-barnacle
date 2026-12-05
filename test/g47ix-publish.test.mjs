@@ -349,7 +349,7 @@ test("Discord channel deep links stay out of publicly shipped infographic metada
 
 test("committed public infographic feeds and tracked review registry contain no Discord channel links", () => {
   for (const path of ["../public/event-info.json", "../public/infographic-queue.json",
-                       "../public/weekly.json", "../data/g47ix-infographics-review.json"]) {
+                       "../public/weekly.json"]) {
     const raw = readFileSync(new URL(path, import.meta.url), "utf8");
     assert.doesNotMatch(raw, /https:\/\/(?:www\.)?discord(?:app)?\.com\/channels\//i, path);
   }
@@ -364,4 +364,32 @@ test("a newer unpinned weekly replaces an older owner-pinned weekly; month and w
   assert.deepEqual(ids({ candidates: [f("t2", { title: "GO Weekly T 2", publishedAt: "2026-11-09T00:00:00Z" }), f("t16", { title: "GO Weekly T16", publishedAt: "2026-11-16T00:00:00Z", decision: "rejected" })] }), ["t2"], "rejected stays out");
   assert.deepEqual(ids({ candidates: [f("m", { title: "NOV_CONTENT", overview: "month", publishedAt: "2026-11-01T00:00:00Z" }), f("w", { title: "GO Weekly T16", publishedAt: "2026-11-16T00:00:00Z" })] }), ["w", "m"], "a newer weekly does not replace the month overview");
   assert.deepEqual(ids({ candidates: [f("w", { title: "GO Weekly T 2", overview: "week", publishedAt: "2026-11-09T00:00:00Z" }), f("m", { title: "NOV_CONTENT", overview: "month", publishedAt: "2026-11-16T00:00:00Z" })] }), ["w", "m"], "a newer month picture does not replace the weekly");
+});
+
+test('public review requires rights and strips Discord identifiers from free text',async()=>{
+  const { projectReviewQueue, publicReviewId }=await import('../scripts/infographic-publication.mjs');
+  const id='discord:1234567890';
+  const raw={items:[{id, image:'/infographics/g47ix/opaque.webp',
+    title:'Raids <@&1234567890>',text:'See https://discord.com/channels/234/567/890',note:'<@2345678901>'},
+    {id:'discord:2345678901',image:'/infographics/g47ix/unknown.webp'}]};
+  const registry={candidates:[{id,creator:'Verified publisher',publicationRights:'public',
+    publicationEvidence:'https://example.test/permission'},{id:'discord:2345678901',creator:'Private creator'}]};
+  const result=projectReviewQueue(raw,registry);
+  assert.equal(result.items.length,1);
+  assert.equal(result.items[0].id,publicReviewId(id));
+  assert.equal(result.items[0].title,'Raids');
+  assert.equal(result.items[0].text,'See');
+  assert.equal(result.items[0].note,'');
+});
+
+test('holds unverified current artwork while preserving saved approvals and expired attachments',async()=>{
+  const { holdUnverifiedMedia, mediaDigest }=await import('../scripts/infographic-publication.mjs');
+  const recent='/infographics/g47ix/opaque-current.webp',past='/infographics/g47ix/opaque-archive.webp';
+  const registry={candidates:[{id:'x',stagedPath:recent,decision:'approved'},{id:'y',stagedPath:past,decision:'approved'}]};
+  const info={seasons:{active:{infographics:[{url:recent}]}},events:{past:{end:'2026-11-17',infographics:[{url:past}]}}};
+  const paths=holdUnverifiedMedia(info,registry,[{id:'active',e:'2027-03-01'}],'2026-12-05').paths;
+  assert.deepEqual(paths,[mediaDigest(recent)]);
+  assert.deepEqual(info.seasons.active.infographics,[]);
+  assert.deepEqual(info.events.past.infographics,[{url:past}]);
+  assert.deepEqual(registry.candidates.map(c=>c.decision),['approved','approved']);
 });

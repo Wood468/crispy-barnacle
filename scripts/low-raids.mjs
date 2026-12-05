@@ -162,14 +162,19 @@ async function hubStage() {
 // Hub first; then Leek Duck as a second source that only fills what is still empty (see low-raids-leekduck.mjs).
 async function main() {
   let hubError = null;
-  try { await hubStage(); } catch (e) { hubError = e; console.error("::error::" + e.message); await tell("⚠️ The weekly 1–3★ raid job failed: " + String(e.message).slice(0, 200) + "\n\nhttps://github.com/Wood468/crispy-barnacle/actions/workflows/low-raids.yml"); }
+  try { await hubStage(); } catch (e) { hubError = e; console.warn("::warning::" + e.message); }
   const hubFailed = !!hubError || process.exitCode === 1;
   let ld = { wrote: false };
   try { ld = await (await import("./low-raids-leekduck.mjs")).leekDuckStage({ dry: process.env.DRY_RUN === "true", dataFile: DATA }); }
   catch (e) { console.log("::warning::Leek Duck raid step failed: " + e.message + ". Nothing changed by it."); }
   if (hubFailed) {
-    if (ld.wrote) { process.exitCode = 0; console.log("::warning::Pokémon GO Hub could not be used, but Leek Duck filled the rotation."); }
-    else process.exitCode = 1;
+    if (ld.wrote || ld.verified || ld.status === "dry") {
+      process.exitCode = 0;
+      console.log("::warning::Pokémon GO Hub could not be used. Verified Leek Duck coverage is available.");
+    } else {
+      process.exitCode = 1;
+      if (hubError) await tell("⚠️ The weekly 1–3★ raid job failed: " + String(hubError.message).slice(0, 200) + "\n\nhttps://github.com/Wood468/crispy-barnacle/actions/workflows/low-raids.yml");
+    }
   }
 }
 if (import.meta.url === "file://" + process.argv[1]) main();

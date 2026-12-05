@@ -1,3 +1,4 @@
+import { publicInfographicCaption } from "./infographic-privacy.js";
 // GO Field Notes: static site (public/) plus two small APIs.
 //   GET /api/art?n=<Pokémon name>   Pokémon artwork, looked up on PokeAPI and cached at the edge.
 //   GET|PUT /api/dex                Your Own / Hundo marks, kept in D1 behind the SYNC_PIN secret.
@@ -105,6 +106,25 @@ function edgeMissLimited(endpoint, retryAfter) {
 
 // Pictures taken from other sites (/img/ext/) and community infographics (/infographics/) can live in an R2 bucket instead of the
 // repository. Active only when the MEDIA binding exists; a picture not found there is served from the site files as before.
+async function infographicDigest(value) {
+  const bytes = new Uint8Array(await crypto.subtle.digest("SHA-256", new TextEncoder().encode(value)));
+  return Array.from(bytes, byte => byte.toString(16).padStart(2, "0")).join("");
+}
+
+export async function publicInfographicDecisionId(id) {
+  return /^discord:\d+$/.test(id) ? "ig:" + await infographicDigest(id) : id;
+}
+
+export async function withheldInfographic(path, env) {
+  let original;
+  try { original = decodeURIComponent(path); } catch { return true; }
+  if (!/^\/(?:infographic-thumbs\/)?infographics\/g47ix\//.test(original)) return false;
+  if (original.startsWith("/infographic-thumbs/")) original = original.slice("/infographic-thumbs".length).replace(/\.webp$/i, "");
+  const manifest = await assetData(env, "infographic-withheld.json");
+  if (!Array.isArray(manifest.paths)) return true;
+  return manifest.paths.includes(await infographicDigest(original));
+}
+
 export async function mediaFromR2(request, env, url) {
   if (!env.MEDIA || (request.method !== "GET" && request.method !== "HEAD")) return null;
   if (!/^\/(infographics|img\/ext)\//.test(url.pathname)) return null;
@@ -165,6 +185,7 @@ const handler = {
       console.error(err);
       return json({ error: "Something went wrong." }, 500);
     }
+    if (await withheldInfographic(url.pathname, env)) return noStore(new Response("Not found.", {status:404}), 0);
     const media = await mediaFromR2(request, env, url);
     if (media) return media;
     return env.ASSETS.fetch(request);
@@ -1125,10 +1146,16 @@ async function igDecisions(request, env) {
     const rows = (await env.DB.prepare("SELECT id, status, event_id, event_title, at FROM ig_decisions ORDER BY at DESC LIMIT 500").all()).results || [];
     // Reject corrupt target envelopes rather than silently changing someone's
     // previously approved attachments on the next owner action.
-    return json({ decisions: rows.map(r => {
+    const decisions = await Promise.all(rows.map(async r => {
       const parsed = decodeInfographicTargets(r.event_id);
-      return { id: r.id, status: r.status, eventId: parsed.eventId, targets: parsed.targets,
-        eventTitle: r.event_title, at: r.at };
+      return { id: await publicInfographicDecisionId(r.id), status: r.status, eventId: parsed.eventId, targets: parsed.targets,
+        eventTitle: publicInfographicCaption(r.event_title), at: r.at };
+    }));
+    const seen = new Set();
+    return json({ decisions: decisions.filter(row => {
+      if (seen.has(row.id)) return false;
+      seen.add(row.id);
+      return true;
     }) });
   }
   if (request.method !== "POST") return json({ error: "Method not allowed." }, 405);
@@ -1142,8 +1169,16 @@ async function igDecisions(request, env) {
     if (seasons.some(target => !known.has(target.seasonId))) return json({ error: "Unknown season." }, 400);
   }
 
-  if (d.status === "reset") await env.DB.prepare("DELETE FROM ig_decisions WHERE id = ?").bind(d.id).run();
-  else await env.DB.prepare("INSERT INTO ig_decisions (id, status, event_id, event_title, at) VALUES (?, ?, ?, ?, ?) ON CONFLICT(id) DO UPDATE SET status = excluded.status, event_id = excluded.event_id, event_title = excluded.event_title, at = excluded.at").bind(d.id, d.status, d.eventId, d.eventTitle, Date.now()).run();
+  let legacy = [];
+  if (/^ig:[a-f0-9]{64}$/.test(d.id)) {
+    const rows = (await env.DB.prepare("SELECT id FROM ig_decisions WHERE id GLOB 'discord:*'").all()).results || [];
+    const matches = await Promise.all(rows.map(async row => ({id:row.id,publicId:await publicInfographicDecisionId(row.id)})));
+    legacy = matches.filter(row => row.publicId === d.id).map(row => row.id);
+  }
+  if (d.status === "reset") {
+    await env.DB.prepare("DELETE FROM ig_decisions WHERE id = ?").bind(d.id).run();
+    for (const id of legacy) await env.DB.prepare("DELETE FROM ig_decisions WHERE id = ?").bind(id).run();
+  } else await env.DB.prepare("INSERT INTO ig_decisions (id, status, event_id, event_title, at) VALUES (?, ?, ?, ?, ?) ON CONFLICT(id) DO UPDATE SET status = excluded.status, event_id = excluded.event_id, event_title = excluded.event_title, at = excluded.at").bind(legacy[0] || d.id, d.status, d.eventId, d.eventTitle, Date.now()).run();
   return json({ ok: true });
 }
 // Taps on the Approve / Reject buttons under infographics in Telegram (see telegram.js). Stored like a tap in the app.
