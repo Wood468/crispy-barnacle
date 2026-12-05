@@ -2,11 +2,13 @@
 import {isAllowedOgImage} from '../../src/image-policy.js';
 import {sourceFor} from './sources.mjs';
 import {decode,stripSiteSuffix} from './text.mjs';
-import {isNewsNotEvent,isRoundupNews,parseDateRange} from './world.mjs';
+import {isNewsNotEvent,isRoundupNews} from './world.mjs';
 import {extractEncounters,posterFromHtml,methodForHeading} from './encounters.mjs';
 import adapter from '../../public/event-adapter.js';
 import contract from '../../public/event-contract.js';
 import clock from '../../public/event-clock.js';
+import {scheduleFromText} from './schedule-text.mjs';
+export {scheduleFromText,TIMES,clockOf,clockRange,NOT_EVENT_DATE} from './schedule-text.mjs';
 function eventObjects(html){const events=[];for(const tag of String(html).matchAll(/<script\b[^>]*type\s*=\s*["']application\/ld\+json["'][^>]*>([\s\S]*?)<\/script>/gi)){try{const visit=value=>{if(Array.isArray(value)){value.forEach(visit);return;}if(!value||typeof value!=='object')return;const types=[].concat(value['@type']||[]);if(types.some(t=>typeof t==='string'&&/Event$/.test(t)))events.push(value);else if(value['@graph'])visit(value['@graph']);};visit(JSON.parse(tag[1]));}catch{/* prose fallback only; malformed machine data is never guessed */}}return events;}
 export function announcementFromPage(page,options={}){
  const source=sourceFor(page.url);if(!source||source.id!==page.source||!source.pattern.test(page.url))return null;
@@ -18,11 +20,16 @@ export function announcementFromPage(page,options={}){
  // Ticketing, app and feature news is not an event, even when it names one ("... just in time for Pokémon GO Tour: Alola").
  if(!event&&isNewsNotEvent(title,page.url))return null;
  const slug=url.pathname.split('/').filter(Boolean).pop(),id=source.id+':'+slug;
- const fields=page.fields||{},extracted=extractEncounters(page.html,options);
+ const fields=page.fields||{};
+ const zone=event?.eventSchedule?.scheduleTimezone;
+ const span=typeof event?.startDate==='string'&&typeof event?.endDate==='string'
+  ?{start:event.startDate,end:event.endDate,timeZone:zone}
+  :scheduleFromText(fields.dates,page.url);
+ const extracted=extractEncounters(page.html,{...options,span,sourceUrl:page.url});
  const location=event&&event.location,place=typeof location==='string'?location:location&&typeof location.name==='string'?location.name:null;
  const dateText=(fields.dates||[]).find(text=>typeof text==='string'&&text.length<=180)||'';
  const statusDeclared=!!(event&&typeof event.eventStatus==='string');
- const raw={schemaVersion:1,eventId:id,title:event&&typeof event.name==='string'?event.name:title,dateText:dateText,family:contract.classify(title),lifecycle:event&&/EventCancelled$/.test(event.eventStatus||'')?'cancelled':event&&/EventPostponed$/.test(event.eventStatus||'')?'postponed':'announced',attendance:event&&/OfflineEventAttendanceMode$/.test(event.eventAttendanceMode||'')?'in-person':'',location:place,image:posterFromHtml(page.html,page.url),pokemon:extracted.pokemon,encounters:extracted.encounters,activities:[],bonuses:fields.bonuses||[],research:fields.researchTasks||[],tickets:fields.tickets||[],sources:[{id:source.id,name:source.name,trust:source.trust,url:page.url}],internalValidation:{native:true,lifecycleDeclared:statusDeclared,warnings:[],fields:Object.fromEntries(Object.entries(fields).filter(([k,v])=>Array.isArray(v)&&k!=='researchTasks').map(([k,v])=>[k,v.map(text=>({text}))])),legacyDates:{start:event&&typeof event.startDate==='string'?event.startDate:'',end:event&&typeof event.endDate==='string'?event.endDate:''}}};
+ const raw={schemaVersion:1,eventId:id,title:event&&typeof event.name==='string'?event.name:title,dateText:dateText,family:contract.classify(title),lifecycle:event&&/EventCancelled$/.test(event.eventStatus||'')?'cancelled':event&&/EventPostponed$/.test(event.eventStatus||'')?'postponed':'announced',attendance:event&&/OfflineEventAttendanceMode$/.test(event.eventAttendanceMode||'')?'in-person':'',location:place,image:posterFromHtml(page.html,page.url),pokemon:extracted.pokemon,encounters:extracted.encounters,activities:(extracted.activities||[]).slice(),bonuses:fields.bonuses||[],research:fields.researchTasks||[],tickets:fields.tickets||[],sources:[{id:source.id,name:source.name,trust:source.trust,url:page.url}],internalValidation:{native:true,lifecycleDeclared:statusDeclared,warnings:extracted.unresolvedPhases.map(row=>'Unresolved '+row.method+' phase: '+row.heading),fields:Object.fromEntries(Object.entries(fields).filter(([k,v])=>Array.isArray(v)&&k!=='researchTasks').map(([k,v])=>[k,v.map(text=>({text}))])),legacyDates:{start:event&&typeof event.startDate==='string'?event.startDate:'',end:event&&typeof event.endDate==='string'?event.endDate:''}}};
  if(event&&event.startDate&&event.endDate){const start=String(event.startDate),end=String(event.endDate),zone=event.eventSchedule&&event.eventSchedule.scheduleTimezone;if(/(?:Z|[+-]\d{2}:\d{2})$/.test(start)&&/(?:Z|[+-]\d{2}:\d{2})$/.test(end))raw.schedule={start,end,timeBasis:'instant'};else if(zone)raw.schedule={start,end,timeBasis:'local',timeZone:zone};}
  if(event&&event.subEvent){
   const roster=new Map(raw.pokemon.map(p=>[p.key,p])),specific=[];
@@ -41,7 +48,7 @@ export function announcementFromPage(page,options={}){
     raw.activities.push(activity);children(node.subEvent,activity.id);
    });
   }
-  children(event.subEvent);const scoped=new Set(specific.map(e=>e.identityKey+'|'+e.method));raw.pokemon=[...roster.values()];raw.encounters=raw.encounters.filter(e=>!scoped.has(e.identityKey+'|'+e.method)).concat(specific);
+  children(event.subEvent);raw.pokemon=[...roster.values()];raw.encounters=raw.encounters.concat(specific);
  }
  if(event&&event.description)raw.notes=[decode(String(event.description).replace(/<[^>]*>/g,' ')).replace(/\s+/g,' ').trim()];
  if(event&&event.image){const image=[].concat(event.image).map(v=>typeof v==='string'?v:v&&v.url).find(v=>typeof v==='string'&&isAllowedOgImage(v));if(image)raw.image=image;}
@@ -52,39 +59,6 @@ export function announcementFromPage(page,options={}){
  try{return contract.normalize(raw);}catch(error){if(!/schedule|IANA|boundary|offset|local/i.test(error.message))throw error;raw.schedule=null;raw.internalValidation.warnings.push(error.message);return contract.normalize(raw);}
 }
 
-// Dates a source wrote in words but no structured schedule carried ("The Max Battle Day event will take place on
-// December 5, 2026 from 2 pm to 5 pm", or a Leek Duck address such as raidhour20261118 with "6:00 p.m. to 7:00 p.m.").
-// Player-local; without a time of day the whole days are used. Null when no date is found.
-// "2:00 p.m. to 5:00 p.m.", and "2 to 5 pm" (the first time takes the second's half of the day, or a.m. when that
-// would put it after the end: "11 to 2 pm").
-const TIMES=/\b(\d{1,2})(?::(\d\d))?\s*(?:([ap])\.?\s*m\.?)?(?:\s+local time)?\s*(?:to|until|–|-)\s*(?:approximately\s+)?(\d{1,2})(?::(\d\d))?\s*([ap])\.?\s*m\b/i;
-const clockOf=(h,m,ap)=>String((+h%12)+(ap.toLowerCase()==='p'?12:0)).padStart(2,'0')+':'+(m||'00');
-// Lines about buying, ticket sales or expiry give other dates than the event's own ("Ticketing opens November 20",
-// "Expires January 31, 2027"), so they are never the schedule.
-const NOT_EVENT_DATE=/\bticketing\b|\bon sale\b|\bsales?\b|\bpurchas|\bbuy\b|\bexpir(?:e|es|ed|y|ation)\b|\bredeem|\bclaim (?:it |them )?by\b/i;
-export function scheduleFromText(texts,url='',today=new Date().toISOString().slice(0,10)){
- // A sale line that itself gives the event's hours ("Tickets on sale now: Saturday, December 5, 2026, 2 to 5 pm") is kept.
- const lines=(texts||[]).map(t=>String(t||'')).filter(t=>t&&(!NOT_EVENT_DATE.test(t)||TIMES.test(t)));
- // The caller's order is kept (Dates rows first); within it a line with both a date and a time range wins.
- let dates=null,timeText='';
- for(const pass of [t=>TIMES.test(t),()=>true]){
-  for(const text of lines){if(!pass(text))continue;const r=parseDateRange(text,+today.slice(0,4),today);if(r){dates=r;timeText=text;break;}}
-  if(dates)break;
- }
- if(!dates){let slug='';try{slug=new URL(url).pathname.split('/').filter(Boolean).pop()||'';}catch{}
-  const m=/(20\d\d)-?(0[1-9]|1[0-2])-?(0[1-9]|[12]\d|3[01])(?!\d)/.exec(slug);if(!m)return null;
-  dates={start:m[1]+'-'+m[2]+'-'+m[3],end:m[1]+'-'+m[2]+'-'+m[3]};timeText=lines.find(t=>TIMES.test(t))||'';}
- const t=TIMES.exec(timeText);
- let endDate=dates.end;
- const endClock=t?clockOf(t[4],t[5],t[6]):'23:59';
- let startClock=t?clockOf(t[1],t[2],t[3]||t[6]):'00:00';
- if(t&&!t[3]&&startClock>endClock)startClock=clockOf(t[1],t[2],'a');
- // "9:00 p.m. to 1:00 a.m." on one day runs overnight into the next.
- if(t&&dates.start===dates.end&&endClock<=startClock)endDate=new Date(Date.parse(dates.end+'T00:00:00Z')+864e5).toISOString().slice(0,10);
- const schedule={start:dates.start+'T'+startClock,end:endDate+'T'+endClock,timeBasis:'player-local'};
- try{clock.validateSchedule(schedule);}catch{return null;}
- return schedule.end>schedule.start?schedule:null;
-}
 // Applied to every published detail with an announcement model, each run: the official " — Pokémon GO" suffix goes,
 // a "[Canceled]" title is cancelled, a round-up of several events' dates ("Save the dates for next Season's Community
 // Days!", never one naming a venue, Fest, Tour or Wild Area) or ticketing/app news is reference material rather than an event, and dates written in the source are used.

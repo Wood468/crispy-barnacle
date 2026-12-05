@@ -95,9 +95,10 @@ export async function appEvents() {
         existing.link = link || existing.link;
         existing.start = e.s || existing.start;
         existing.end = e.e || existing.end;
+        existing.timeZone = e.schedule?.timeZone || e.timeZone || e.timezone;
         existing.detailIds = detailIds;
         existing.activities = Array.isArray(e.activities) ? e.activities : [];
-      } else evs.push({ id: e.id, t: e.t, link, start: e.s, end: e.e, detailIds, activities: Array.isArray(e.activities) ? e.activities : [], curated: true });
+      } else evs.push({ id: e.id, t: e.t, link, start: e.s, end: e.e, timeZone: e.schedule?.timeZone || e.timeZone || e.timezone, detailIds, activities: Array.isArray(e.activities) ? e.activities : [], curated: true });
     }
   } catch { /* no snapshot */ }
   return evs;
@@ -432,7 +433,8 @@ function keepEndedCostumes(now, before) {
   const keys = new Set(missing.map(p => p.key)), seen = new Set((now.encounters || []).map(encounterKey));
   now.pokemon = [...(now.pokemon || []), ...missing];
   now.encounters = [...(now.encounters || [])];
-  for (const e of before.encounters || []) if (e && keys.has(e.identityKey) && !seen.has(encounterKey(e))) { seen.add(encounterKey(e)); now.encounters.push(e); }
+  // Copied as undated: the day activity they may have had is not carried with them.
+  for (const e of before.encounters || []) { if (!e || !keys.has(e.identityKey)) continue; const copy = e.activityId && e.activityId !== "main" ? { ...e, activityId: "main" } : e; if (seen.has(encounterKey(copy))) continue; seen.add(encounterKey(copy)); now.encounters.push(copy); }
 }
 // "Ended" for retention: the event's end date (a local wall-clock date) is at least one full day before the run's UTC
 // date, so it has ended in every time zone (UTC-12 to UTC+14) whatever its end time.
@@ -472,6 +474,7 @@ export function preserveEndedSourceData(out, old, byEvent, { now: runAt = new Da
     if (!(now.encounters || []).length && (before.encounters || []).length) {
       now.encounters = before.encounters;
       now.pokemon = before.pokemon || now.pokemon;
+      now.activities = before.activities || [];
       if (before.encounterConflicts) now.encounterConflicts = before.encounterConflicts;
     }
   }
@@ -550,6 +553,68 @@ export function sourceBackedActivitiesFor(id, event, curatedById) {
   return curated.length?curated:(Array.isArray(event?.activities)?event.activities:[]);
 }
 
+// Warning only: a multi-day event still ahead whose Pokémon all sit in one undated list although its pages talk about
+// days, habitats or rotations. Owner-split events (curated activities) and hourly rotations are already handled.
+export function undividedPhaseEvents({ byEvent, out, curatedById = new Map(), rotationEventIds = new Set(), today = new Date().toISOString().slice(0, 10) }) {
+  const list = [];
+  for (const [id, { event, results }] of byEvent) {
+    const start = String(event?.start || "").slice(0, 10), end = String(event?.end || "").slice(0, 10);
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(start) || !/^\d{4}-\d{2}-\d{2}$/.test(end) || start >= end || end < today) continue;
+    const unresolved = (results || []).flatMap(r => r.fields?.eventEncounters?.unresolvedPhases || []);
+    if (unresolved.length) {
+      list.push({ id, name: event.t || out[id]?.name || id, hints: unresolved.slice(0, 3).map(r => r.heading), unresolved: unresolved.slice(0, 3) });
+      if (list.length >= 20) break;
+      continue;
+    }
+    const encounters = out[id]?.encounters || [];
+    if (!encounters.length || encounters.some(e => e.activityId && e.activityId !== "main")) continue;
+    const hints = (results || []).flatMap(r => r.fields?.eventEncounters?.phaseHints || []);
+    if (!hints.length) continue;
+    const curated = curatedById.get(id);
+    if (curated && Array.isArray(curated.activities) && curated.activities.length) continue;
+    if (rotationEventIds.has(id) || rotationEventIds.has("cur:" + id)) continue;
+    list.push({ id, name: event.t || out[id]?.name || id, hints: hints.slice(0, 3) });
+    if (list.length >= 20) break;
+  }
+  return list;
+}
+
+// Retain dated encounter data from the same occurrence when the source
+// cannot be read or parsing leaves its scope unresolved.
+export function retainSourcePhases(previous, next, event, results) {
+  const span = eventWindow(event);
+  if (!span) return next;
+  const attempted = new Map(results.map(r => [r.source?.url, r.fields?.eventEncounters]));
+  const fresh = new Map((next.activities || []).map(a => [a.id, a]));
+  const superseded = new Set(previous?.supersededPhaseIds || []);
+  const carried = (previous?.activities || []).filter(a => {
+    const date = a.phaseDate || a.schedule?.start?.slice(0, 10);
+    if (!a.id?.startsWith("src-") || !a.sourceUrl || !date || date < span.start || date > span.end) return false;
+    if (fresh.has(a.id)) { superseded.delete(a.id); return false; }
+    const parsed = attempted.get(a.sourceUrl);
+    const matching = parsed?.activities?.filter(b => fresh.has(b.id) && b.schedule &&
+      a.phaseDate === b.phaseDate && a.encounterMethod === b.encounterMethod && a.title === b.title);
+    const comparable = (previous.activities || []).filter(b => b.sourceUrl === a.sourceUrl &&
+      b.phaseDate === a.phaseDate && b.encounterMethod === a.encounterMethod && b.title === a.title);
+    if (matching?.length === 1 && comparable.length === 1 &&
+        !(parsed.unresolvedPhases || []).some(row => row.method === a.encounterMethod)) {
+      superseded.add(a.id);
+      return false;
+    }
+    return true;
+  });
+  const phaseChanges = superseded.size ? { ...next, supersededPhaseIds: [...superseded] } : next;
+  if (!carried.length) return phaseChanges;
+  const ids = new Set(carried.map(a => a.id));
+  const restored = (previous.encounters || []).filter(e => ids.has(e.activityId));
+  const keys = new Set(restored.map(e => e.identityKey));
+  const pokemon = new Map((previous.pokemon || []).filter(p => keys.has(p.key)).map(p => [p.key, p]));
+  (next.pokemon || []).forEach(p => pokemon.set(p.key, p));
+  const methods = new Set(carried.map(a => a.encounterMethod));
+  const encounters = (next.encounters || []).filter(e => e.activityId !== "main" || !methods.has(e.method));
+  return { ...phaseChanges, activities: [...fresh.values(), ...carried], pokemon: [...pokemon.values()], encounters: [...encounters, ...restored] };
+}
+
 async function main() {
   const events = await appEvents();
   let curatedById = new Map();
@@ -609,7 +674,7 @@ async function main() {
     if (!hit) { unmatched.push({ source: p.source, title: p.title, url: p.url }); continue; }
     const arr = byEvent.get(hit.event.id) || { event: hit.event, results: [] };
     const s = SOURCES.find(x => x.id === p.source);
-    p.fields.eventEncounters=extractEncounters(p.html,{dex,names:rewardOptions.pokemonNames,costumes:costumeNames,costumeCodes});
+    p.fields.eventEncounters=extractEncounters(p.html,{dex,names:rewardOptions.pokemonNames,costumes:costumeNames,costumeCodes,span:{start:hit.event.start,end:hit.event.end,timeZone:hit.event.timeZone},sourceUrl:p.url,featuredMethod:/\bcommunity day\b/i.test(hit.event.t)?'wild':null});
     arr.results.push({ image:posterFromHtml(p.html,p.url), source: { id: s.id, name: s.name, trust: s.trust, url: p.url }, fields: p.fields });
     byEvent.set(hit.event.id, arr);
   }
@@ -691,7 +756,10 @@ async function main() {
   }
   for (const [id, { event, results }] of byEvent) {
     const activitySchedule = sourceBackedActivitiesFor(id, event, curatedById);
-    const merged = { ...mergeSources(results), ...reconcileActivityEncounters(mergeEncounters(results), activitySchedule, {dex,names:rewardOptions.pokemonNames,costumes:costumeNames,costumeCodes}) };
+    const parsed = reconcileActivityEncounters(mergeEncounters(results), activitySchedule,
+      {dex,names:rewardOptions.pokemonNames,costumes:costumeNames,costumeCodes});
+    const { unresolvedPhases, ...retainedPhases } = retainSourcePhases(old[id], parsed, event, results);
+    const merged = { ...mergeSources(results), ...retainedPhases };
     const selected = selectArtwork(event, results, { retrievedAt: now });
     // A temporary source outage must not erase previously verified art for the same event.
     const previous = old[id];
@@ -717,7 +785,7 @@ async function main() {
     announcement.image=selectedArt.image;
     out[announcement.eventId]={name:announcement.title,researchTasks:(page.fields.researchTasks||[]).map(task=>({...task,eventId:announcement.eventId,eventName:announcement.title,eventWindow:{start:announcement.schedule?.start||null,end:announcement.schedule?.end||null},checkedAt:now.slice(0,10)})),updated:now,sources:announcement.sources,image:selectedArt.image,imageProvenance:selectedArt.imageProvenance,fields:Object.fromEntries(Object.entries(page.fields||{}).filter(([,v])=>Array.isArray(v)).map(([k,v])=>[k,v.map(text=>typeof text==='string'?{text,sources:[page.source],status:page.source==='official'?'official':'single'}:text)])),
       ...(represented?{}:{normalizedEvent:announcement}),
-      ...(split.length<=1?{pokemon:announcement.pokemon,encounters:announcement.encounters}:{}),
+      ...(split.length<=1?{pokemon:announcement.pokemon,encounters:announcement.encounters,activities:announcement.activities||[]}:{}),
       internalValidation:metadata};
   }
   // Reconcile explicitly sourced, curated activity schedules into the imported
@@ -769,12 +837,17 @@ async function main() {
   await mkdir("data", { recursive: true });
   await writeFile(OUT, JSON.stringify({ updated: now, events: out }, null, 1) + "\n");
   if (OUT === "public/event-details.json" && WORLD_OUT === "public/world-events.json") await catalogue.publish(undefined, { redirects: Object.fromEntries(redirects) });
+  let undividedPhases = [];
+  try {
+    let rotationEventIds = new Set(); try { rotationEventIds = new Set((JSON.parse(await readFile("public/event-encounter-rotations.json", "utf8")).entries || []).flatMap(e => e.eventIds || [])); } catch { /* none */ }
+    undividedPhases = undividedPhaseEvents({ byEvent, out, curatedById, rotationEventIds, today: now.slice(0, 10) });
+  } catch (error) { console.warn("Multi-day phase check skipped:", error.message); }
   const gaps = Object.entries(out).flatMap(([id, v]) => (v.gaps || []).map(g => ({ event: v.name, ...g })));
   try { await writeFile("data/importer-lines.json", JSON.stringify(pages.filter(p => /go-pass|pass/i.test(p.url)).map(p => ({ url: p.url, lines: p.lines.slice(0, 260) })), null, 1) + "\n"); } catch { /* debug only */ }
   const artworkCoverage = { selected: Object.values(out).filter(v => !!v.image && !!v.imageProvenance).length, missing: Object.values(out).filter(v => !v.image).length, legacyUnattributed: Object.values(out).filter(v => !!v.image && !v.imageProvenance).length, bySource: {} };
   for (const v of Object.values(out)) if (v.image && v.imageProvenance) { const source = v.imageProvenance.source || "Unknown"; artworkCoverage.bySource[source] = (artworkCoverage.bySource[source] || 0) + 1; }
   artworkCoverage.missingEvents = Object.entries(out).filter(([, v]) => !v.image).map(([id, v]) => ({ id, name: v.name, sources: (v.sources || []).map(s => s.url).filter(Boolean).slice(0, 2) })).slice(0, 100);
-  await writeFile(REPORT, JSON.stringify({ runAt: now, artworkCoverage, sources: status, pagesRead: pages.length, events: Object.keys(out).length, worldEvents: world.length, worldSnapshotUpdated, worldIds: world.map(w => w.id), worldUndated: world.filter(w => !w.start).map(w => w.name), researchRetention, unmatchedPages: unmatched.slice(0, 40), intl: intlStatus, serebiiSkipped: serebiiLeft.slice(0, 30), gaps: gaps.slice(0, 80), errors: errors.slice(0, 20), sourceFacetStaging }, null, 1) + "\n");
+  await writeFile(REPORT, JSON.stringify({ runAt: now, artworkCoverage, sources: status, pagesRead: pages.length, events: Object.keys(out).length, worldEvents: world.length, worldSnapshotUpdated, worldIds: world.map(w => w.id), worldUndated: world.filter(w => !w.start).map(w => w.name), researchRetention, unmatchedPages: unmatched.slice(0, 40), intl: intlStatus, serebiiSkipped: serebiiLeft.slice(0, 30), gaps: gaps.slice(0, 80), errors: errors.slice(0, 20), undividedPhases, sourceFacetStaging }, null, 1) + "\n");
   console.log(`Read ${pages.length} pages for ${byEvent.size} events; ${unmatched.length} pages matched no event; ${errors.length} errors.`);
 }
 if (import.meta.url === "file://" + process.argv[1]) main().catch(failRun);
