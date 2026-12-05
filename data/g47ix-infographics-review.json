@@ -13,8 +13,8 @@
       "title": "Hatch event",
       "publishedAt": "2026-12-03T18:26:40.814000+00:00",
       "imageUrl": "https://cdn.discordapp.com/attachments/886998693897719819/1578110617754013766/Hatch_event.png?ex=6b13aa4b&is=6b1258cb&hm=4c52582be0d9b5a504f22e8b7c6682968f14a0bfcdb0a0141694298a4c9ca1e6&",
-      "reviewStatus": "unmatched",
-      "decision": "pending",
+      "reviewStatus": "published",
+      "decision": "approved",
       "contentHash": "bdd8d0073f44a29d154b4d660df961dd356ab2df4d636f3bac24f4a56dbe16c2",
       "stagedHash": "bdd8d0073f44a29d154b4d660df961dd356ab2df4d636f3bac24f4a56dbe16c2",
       "ocrChecked": true,
@@ -24,7 +24,12 @@
       "eventMatch": null,
       "reviewNote": "No event name found in the caption or image text.",
       "signals": [],
-      "matchScore": 0
+      "matchScore": 0,
+      "publishedEvent": "leekduck:chingling-hatch-day-2026",
+      "publishedEvents": [
+        "leekduck:chingling-hatch-day-2026"
+      ],
+      "publishedTargets": []
     },
     {
       "id": "discord:1578011348749779058",
@@ -59,8 +64,8 @@
       "title": "Alola",
       "publishedAt": "2026-12-03T00:43:39.750000+00:00",
       "imageUrl": "https://cdn.discordapp.com/attachments/886998693897719819/1577841579153162380/Alola.png?ex=6b1206fb&is=6b10b57b&hm=897496f7d5f2a133c0f3c1af06046bac399727e580a43050df3302057a0691d8&",
-      "reviewStatus": "unmatched",
-      "decision": "pending",
+      "reviewStatus": "published",
+      "decision": "approved",
       "contentHash": "96bf583b5c158ea24673b8951426b8e5d23d8779f2078426a975ee30238a2d69",
       "stagedHash": "c54e9e73a203ce3e8a1aa642321fc76cc18c4708746d27714aeb5389cd174e73",
       "ocrChecked": true,
@@ -70,7 +75,12 @@
       "eventMatch": null,
       "reviewNote": "No event name found in the caption or image text.",
       "signals": [],
-      "matchScore": 0
+      "matchScore": 0,
+      "publishedEvent": "leekduck:pokemon-go-tour-alola-global-2027",
+      "publishedEvents": [
+        "leekduck:pokemon-go-tour-alola-global-2027"
+      ],
+      "publishedTargets": []
     },
     {
       "id": "discord:1577752503305379894",
@@ -79,8 +89,8 @@
       "title": "winter 26",
       "publishedAt": "2026-12-02T18:25:10.012000+00:00",
       "imageUrl": "https://cdn.discordapp.com/attachments/886998693897719819/1577747319603069069/winter_26.png?ex=6b1257f2&is=6b110672&hm=f47e1fa7366737b25b2424538195029d773d7d4623d71214fc5c5a9a8568a9f7&",
-      "reviewStatus": "unmatched",
-      "decision": "pending",
+      "reviewStatus": "published",
+      "decision": "approved",
       "contentHash": "90cf5f2298736f9736f381a92fe2bd1f1c9eb676a8faa8f902acb1cbaf242dac",
       "stagedHash": "e3d8e12f38b9acc27af14e4d24c1e0322a39496992cb3aef9dce346c172d7bc8",
       "ocrChecked": true,
@@ -90,7 +100,12 @@
       "eventMatch": null,
       "reviewNote": "No event name found in the caption or image text.",
       "signals": [],
-      "matchScore": 0
+      "matchScore": 0,
+      "publishedEvent": "leekduck:winter-holiday-2026",
+      "publishedEvents": [
+        "leekduck:winter-holiday-2026"
+      ],
+      "publishedTargets": []
     },
     {
       "id": "discord:1577691829741162639",
@@ -99,8 +114,8 @@
       "title": "sSH Transfer 2025",
       "publishedAt": "2026-12-02T14:24:04.307000+00:00",
       "imageUrl": "https://cdn.discordapp.com/attachments/886998693897719819/1577686869615968297/sSH_Transfer_2025.png?ex=6b121fa5&is=6b10ce25&hm=2d9561459f81adf0900b24888a263bc7b9dd196bbae38e9e4a6847416d6a468a&",
-      "reviewStatus": "unmatched",
-      "decision": "pending",
+      "reviewStatus": "rejected",
+      "decision": "rejected",
       "contentHash": "895b9c62e0d470363193b344838e63f2c3fd02ad48202d7af0c3121a227b8bbd",
       "stagedHash": "895b9c62e0d470363193b344838e63f2c3fd02ad48202d7af0c3121a227b8bbd",
       "ocrChecked": true,
@@ -110,7 +125,9 @@
       "eventMatch": null,
       "reviewNote": "No event name found in the caption or image text.",
       "signals": [],
-      "matchScore": 0
+      "matchScore": 0,
+      "publishedEvents": [],
+      "publishedTargets": []
     },
     {
       "id": "discord:1577417121086841064",
@@ -628,7 +645,7 @@
       "title": "CC DECEMBER",
       "publishedAt": "2026-11-29T07:30:18.894000+00:00",
       "imageUrl": "https://cdn.discordapp.com/attachments/886998693897719819/1574877132201394216/CC_DECEMBER_.png?ex=6b0d2ce0&is=6b0bdb60&hm=438846d6a2af3dd1ef17d5148c73716ffa2fd3f5ca50dbf95b6e59c48d2bbd09&",
-      "reviewStatus": "repost",
+      "reviewStatus": "weekly",
       "decision": "",
       "ocrChecked": true,
       "ocrText": "12.2026 A ff 9 d Research Breakthrough ©) DECEMBER ae with Season-themed Pokémon each week. Complete Field Research and unlock encounters in Pokémon GO! D i mar | Vf . 4 » 4 ©. Showcase Wednesday GO Battle #S Friendship Scenic 4% Monday Tuesday @ Raid Hour Thursday SW Friday ct, Sunday E> CD 44> GFA Gz Gri One Rare Candy XL Featuring up to 20 One Rare Candy XL Complete a total of up to 3 Special Trades More Pokémon in the wild and Boosted for completing in-person different Categories in-person Raid Battles. for completing 50 GBL Battles 2 Candy XL from trade incense on Routes Max Battles. Enter up to 5 Showcases 4x Win Stardust Incr. chance of Lucky Trade Encounter Mateo 3x ++ Mud) ++ ye We ye ae ne iV pA vert NDO REGIDRAGO HO-OH LUGI TORNADUS/THUNDURUS, al 69739 ©9359 (5255 525 ESozE9 , 4 er ++ . 9 A ++ OF. “Ve 24 aS te <> SLOWBRO | SKARMORY GLALIE FALINKS ee mp IBEE > 22 v:c) ems eoz ACY eS ++ ae * es ips ai oa @ es OGO = ~ ALOLAN ® Sy in ae SANDSH MAGIKARP | 30 NOV | 7DEC 14 DEC 21 DEC 28 DEC pas) a Ss These Dynamax Pokémon appear in Max Battles throughout the Daydream Destinations Season. 31 ‘8 ++ 24] ++ DEC ABA Paarl 18g S SPOTLIGHT WIMPOD STARLY BERGMI DELIBI MINU &P HOUR 2x Catch XP mroniorcnty B neon @ @ mewnconty “a “ ¢ 6 PS KE 406 x Tropical Max 2999 Meteo iower ww, ty Paradise Battle Day Geminids kin 2x3 b SibEC > 14 vec BRL bee ) 16 otc er WW Ves G COMM T DAY o” fa @) ] 2026 Recap Raid Day Holiday Hatch Day Gai «> ° Epes ED ee ‘“ HAD 6 Follow for more New Year’s D",
@@ -1140,8 +1157,8 @@
       "title": "SEASON DD",
       "publishedAt": "2026-11-24T14:33:37.838000+00:00",
       "imageUrl": "https://cdn.discordapp.com/attachments/886998693897719819/1574789289944948909/SEASON_DD.png?ex=6b06ec50&is=6b059ad0&hm=b9c621ccfa34dfc10c7bf70fc139bf0fe5e3673cd608657bedc91b2e26c7680c&",
-      "reviewStatus": "unmatched",
-      "decision": "pending",
+      "reviewStatus": "published",
+      "decision": "approved",
       "ocrChecked": true,
       "ocrText": "2026 2027 WELCOME iKe) VPokSMoy ee 10:00 AM 10:00 AM Woke Noy, LA/KAOHSIUNG GLOBAL New Research Breakthrough Complete Field Research and unlock encounters AX ett with season-themed Pokémon each week. A He way ss —_ | Pokémon 4. New Mega od ¥ Pokémon Debuts ° 4) Debut tke Pyukumuku Wishiwashi Frosslass Drampa ‘ As ‘Cee: +. + ++ ++ + . oe + mS aN — New Max Battle Dynamax Day ne > Max Scenic | YT. oe | Wednesday ) GO Battle y re RR ¢ 7 2 ON Monday Tuesday 3 Raid Hour Thursday Sw Friday cs Sunday One Rare Candy XL Featuring up to 20 One Rare Candy XL Complete a total of up to 3 Special Trades More Pokémon in the for completing different Categories for completing 50 GBL Battles 2 Candy XL from trade wild and Boosted Max Battles. in-person Enter up to 5 Showcases in-person Raid Battles. 4* Win Stardust incense on Routes Incr. chance of Lucky Trade Encounter Mateo 3x V7 Pe fo ME ee Rank 1 Rank 25 Rank 50 Rank 75 GO PASS Increased XP from Friendship level-ups Increased Gift 2 Daily Adventure Increased XP and i BONUSES 2x Friendship bonus damage in raids limits Incense duration Stardust from aay hatching Eggs ++ ++ ++ t+ 0 is + 3 - a + me +. ++ ++ ++ + Ae, a + B 6 * Adventure é Hn. Adventure | $= — *\\ % p Syne Sync Follow for more Route Mateo > Ps 7km Rewards GA7IXOO axl eggs 5 Mat x www.g47ix.pro",
       "eventMatch": null,
@@ -1150,7 +1167,15 @@
       "matchScore": 0,
       "stagedPath": "/infographics/g47ix/discord-1574795132379857090.webp",
       "stagedHash": "a8a798b6de364e41879fbf7555b802953ad1a568dcdff36b0b69d4a086fdf2dc",
-      "seasonGuess": null
+      "seasonGuess": null,
+      "publishedEvent": "",
+      "publishedEvents": [],
+      "publishedTargets": [
+        {
+          "type": "season",
+          "seasonId": "season:25"
+        }
+      ]
     },
     {
       "id": "discord:1574795131868020780",
@@ -1852,7 +1877,7 @@
       "title": "GO Weekly T16",
       "publishedAt": "2026-11-16T07:30:34.076000+00:00",
       "imageUrl": "https://cdn.discordapp.com/attachments/886998693897719819/1571675362243649667/GO_Weekly_T16.png?ex=6afc40fe&is=6afaef7e&hm=995dcb62c93df345034b2d255c4fb335fa8bb4d8d61469a163791432e7efed98&",
-      "reviewStatus": "repost",
+      "reviewStatus": "weekly",
       "decision": "",
       "ocrChecked": true,
       "ocrText": "PaREctoy ws GOW-L/, | 16-22 NOVEMBER MONDAY TUESDAY WEDNESDAY THURSDAY FRIDAY SATURDAY SUNDAY 16 NOV 17 NOV 18 NOV 19 NOV 20 NOV 21 NOV 22 NOV is (= eye Scenic =—_ — Ww “un Tuesday Hour Thursday Friday Sunday qa Qu Up to 3 Special Trades More Pokémon in the Enter up to One Rare Candy XL for completing 50 battles/day wild and Boosted 5 Showcases in-person 4x Stardust Candy XL from trade 2 guaranteed incense on Routes Raid Battles. from win rewards Increased chance Encounter Mateo 3x of Lucky Trade RAIDS, 98 = SHAI RAID: aor VN — <a oe Eternatus Returns 11:00 am - 2:00 pm { @ 1:00pm pst | eS § (EY spotight Hour Spotlight Hour Nv DAY COMMUNITY ROTATION @ © 6:00 pm - 7:00 pm I MINIOR py SHOWERS LEONIDS 0 @ 10:00 am ey ll 225 Dynamax Trails a fi aa iF \\ (@) INES) HAN RENIIING / Local and exclusive events POKEMON we LAIC INTER e HOCLEr NA 9 @ 2027 a) NOV 20-22 Pokémon Six museums © .8 APAC Cross-Region Stamp Rally Observatory ADIDAS collab Mall Explo > im @esa across Europe = ° Until 2029 Eh until Dec 6 Mis Until January 202: i} Until Dec 2026 /Jan Until 30 APR 2027 Pokémon Center Pokémon Jet UK NATIONAL until Aug 2027 e until Aug 2027 a [e] TRUST SITES Until Dec 31 KANTO 1 Fad © | G47IX 90 @XxUoa TWILIGHT Follow for more g47ix.pro RAI",

@@ -1701,6 +1701,66 @@
           "alt": "Raid Day infographic"
         }
       ]
+    },
+    "leekduck:winter-holiday-2026": {
+      "names": [
+        "Winter Holiday 2026"
+      ],
+      "source": {
+        "label": "G47IX",
+        "trust": "community",
+        "observed": "2026-12-05"
+      },
+      "tickets": [],
+      "info": [],
+      "infographics": [
+        {
+          "label": "Infographic · G47IX",
+          "url": "/infographics/g47ix/discord-1577752503305379894.webp",
+          "source": "G47IX",
+          "alt": "Winter Holiday 2026 infographic"
+        }
+      ]
+    },
+    "leekduck:pokemon-go-tour-alola-global-2027": {
+      "names": [
+        "Pokémon GO Tour: Alola - Global 2027"
+      ],
+      "source": {
+        "label": "G47IX",
+        "trust": "community",
+        "observed": "2026-12-05"
+      },
+      "tickets": [],
+      "info": [],
+      "infographics": [
+        {
+          "label": "Infographic · G47IX",
+          "url": "/infographics/g47ix/discord-1577847754850566256.webp",
+          "source": "G47IX",
+          "alt": "Pokémon GO Tour: Alola - Global 2027 infographic"
+        }
+      ]
+    },
+    "leekduck:chingling-hatch-day-2026": {
+      "names": [
+        "Chingling Hatch Day"
+      ],
+      "source": {
+        "label": "G47IX",
+        "trust": "community",
+        "observed": "2026-12-05"
+      },
+      "tickets": [],
+      "info": [],
+      "infographics": [
+        {
+          "label": "Infographic · G47IX",
+          "url": "/infographics/g47ix/discord-1578115272022163466.png",
+          "source": "G47IX",
+          "alt": "Chingling Hatch Day infographic"
+        }
+      ]
     }
   },
   "passes": {
@@ -1943,5 +2003,17 @@
         }
       ]
     }
-  ]
+  ],
+  "seasons": {
+    "season:25": {
+      "infographics": [
+        {
+          "url": "/infographics/g47ix/discord-1574795132379857090.webp",
+          "label": "SEASON DD",
+          "source": "Community infographic",
+          "alt": "SEASON DD"
+        }
+      ]
+    }
+  }
 }
