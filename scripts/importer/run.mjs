@@ -674,7 +674,7 @@ async function main() {
     if (!hit) { unmatched.push({ source: p.source, title: p.title, url: p.url }); continue; }
     const arr = byEvent.get(hit.event.id) || { event: hit.event, results: [] };
     const s = SOURCES.find(x => x.id === p.source);
-    p.fields.eventEncounters=extractEncounters(p.html,{dex,names:rewardOptions.pokemonNames,costumes:costumeNames,costumeCodes,span:{start:hit.event.start,end:hit.event.end,timeZone:hit.event.timeZone},sourceUrl:p.url,featuredMethod:/\bcommunity day\b/i.test(hit.event.t)?'wild':null});
+    p.fields.eventEncounters=extractEncounters(p.html,{dex,names:rewardOptions.pokemonNames,costumes:costumeNames,costumeCodes,span:{start:hit.event.start,end:hit.event.end,timeZone:hit.event.timeZone},sourceUrl:p.url,featuredMethod:/\bcommunity day\b/i.test(hit.event.t)?'wild':/\bmax battle day\b/i.test(hit.event.t)?'max':null});
     arr.results.push({ image:posterFromHtml(p.html,p.url), source: { id: s.id, name: s.name, trust: s.trust, url: p.url }, fields: p.fields });
     byEvent.set(hit.event.id, arr);
   }
