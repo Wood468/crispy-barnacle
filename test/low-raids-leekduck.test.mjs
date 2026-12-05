@@ -40,6 +40,7 @@ test("parse: HTML page with the same record shape", () => {
 test("match: only when the 5-star set is exactly the rotation's, and the rotation has not ended", () => {
   assert.equal(matchRotation(ROT, ["Darkrai", "Cresselia"], NOW).s, "2026-11-16T06:00");
   assert.equal(matchRotation(ROT, ["Deoxys (Speed Forme)", "Deoxys (Attack Forme)"], NOW), null, "future source window not active");
+  assert.equal(matchRotation([{...ROT[1],five:"Giratina (Altered Forme)"}],["Giratina (Origin Forme)"],NOW),null);
   assert.equal(matchRotation(ROT, ["Cresselia"], NOW), null, "a subset is not a match");
   assert.equal(matchRotation(ROT, ["Cresselia", "Darkrai", "Mewtwo"], NOW), null, "a superset is not a match");
   assert.equal(matchRotation(ROT, ["Crowned Sword Zacian", "Crowned Shield Zamazenta"], NOW), null, "ended rotation");
@@ -149,4 +150,32 @@ test("current Leek Duck page never writes low-tier raids to a future same-boss r
   assert.equal(result.wrote, false);
   assert.equal(result.status, "skip");
   assert.equal(readFileSync(f, "utf8"), before, "current source must not contaminate future roster");
+});
+
+test("split CP cards retain independent selected regular and Shadow raid windows", () => {
+  const selection = (start, end) => '<p>Selected Event</p><p>Ongoing</p><p>Starts:<span>' + start +
+    '</span></p><p>Ends:<span>' + end + '</span></p>';
+  const regular = selection("Dec 2, 2026, 6:00 AM", "Dec 7, 2026, 8:00 PM");
+  const shadow = selection("Dec 2, 2026, 6:00 AM", "Jan 5, 2027, 8:00 PM");
+  const source = regular + week({
+    five:["Regidrago"], one:["Alolan Diglett","Frillish","Frillish (Female)","Sandygast"],
+    three:["Pyukumuku"], sOne:["Shadow Dratini"], sThree:["Shadow Lapras"]
+  }).replace("<h2>Shadow Raids</h2>", "<h2>Shadow Raids</h2>" + shadow)
+    .replace(/<p>CP ([^<]+)<\/p>/g, "<p><span>CP</span><span>$1</span></p>");
+  const rotation = { s:"2026-12-02T06:00", e:"2026-12-08T22:00", five:"Regidrago" };
+  const now = Date.parse("2026-12-05T10:00:00Z");
+  const result = planLeekDuck(source, [rotation], now);
+  assert.equal(result.action,"write");
+  assert.deepEqual(result.low, {
+    one:["Alolan Diglett","Frillish","Frillish (Female)","Sandygast"],
+    three:["Pyukumuku"], shadowOne:["Shadow Dratini"], shadowThree:["Shadow Lapras"],
+    windows:{
+      regular:{start:"2026-12-02T06:00",end:"2026-12-07T20:00"},
+      shadow:{start:"2026-12-02T06:00",end:"2026-12-08T22:00"}
+    }
+  });
+  const existing = {...rotation,low:{...result.low,source:"leekduck"}};
+  assert.equal(planLeekDuck(source,[existing],now).verified,true);
+  assert.equal(planLeekDuck(source.replace("Dec 7, 2026, 8:00 PM","Dec 7, 2026"),[rotation],now).action,"untrusted");
+  assert.equal(planLeekDuck(source.replace("Dec 7, 2026, 8:00 PM","Dec 4, 2026, 8:00 PM"),[rotation],now).action,"untrusted");
 });

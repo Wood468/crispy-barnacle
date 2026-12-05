@@ -1393,15 +1393,34 @@
       }).join('');
     }
     function lowSourceLink(l) {
-      var url = String(l && l.sourceUrl || '');
-      if (!/^https:\/\/pokemongohub\.net\/post\/guide\/current-go-raids\/?$/i.test(url)) return '';
-      return '<a class="rw-source" href="' + esc(url) + '" target="_blank" rel="noopener noreferrer" aria-label="Source for lower-tier raid bosses on Pokémon GO Hub">Pokémon GO Hub source ↗</a>';
+      var url = String(l && l.sourceUrl || ''), source = '';
+      if (/^https:\/\/pokemongohub\.net\/post\/guide\/current-go-raids\/?$/i.test(url)) source = 'Pokémon GO Hub source';
+      if (/^https:\/\/leekduck\.com\/raid-bosses\/?$/i.test(url)) source = 'Leek Duck source';
+      return source ? '<a class="rw-source" href="' + esc(url) + '" target="_blank" rel="noopener noreferrer" aria-label="Lower-tier raid bosses · ' + source + '">' + source + ' ↗</a>' : '';
     }
-    function lowTier(r) {
-      /* 1-3 star bosses, where a source has published them for that rotation. */
-      var l = r && r.low; if (!l) return '<p class="muted rw-low rw-low-empty">1★, 3★ and Shadow 1–3★ raid bosses are not published for this rotation yet. They are added here automatically once Pokémon GO Hub lists them.</p>';
-      return '<details class="rw-low"><summary>1–3★ raid bosses</summary><span class="rw-label">1–3★ raids' + (l.shadowOne || l.shadowThree ? ' and Shadow raids' : '') + (l.observed ? ' · as of ' + esc(fmtD(pd(l.observed + 'T12:00'))) : '') + '</span>' + lowSourceLink(l) + '<div class="rcs rcs-low">' +
-        [['1★', l.one], ['3★', l.three], ['Shadow 1★', l.shadowOne], ['Shadow 3★', l.shadowThree]].map(function (g) { return (g[1] || []).map(function (n) { return cell(g[0], n, r); }).join(''); }).join('') + '</div></details>';
+    function lowTier(r, weekStart, weekEnd) {
+      var l = r && r.low;
+      var empty = '<p class="muted rw-low rw-low-empty">No verified 1★, 3★ or Shadow 1–3★ roster is available for this rotation window.</p>';
+      if (!l) return empty;
+      function group(scope, tiers) {
+        var scopeWindow = l.windows && l.windows[scope];
+        var start = scopeWindow ? pd(scopeWindow.start) : pd(r.s), end = scopeWindow ? pd(scopeWindow.end) : pd(r.e);
+        if (!(start < end && start < weekEnd && end > weekStart && end > t)) return '';
+        var cards = tiers.map(function (tier) {
+          return (l[tier[1]] || []).map(function (n) { return cell(tier[0], n, r); }).join('');
+        }).join('');
+        if (!cards) return '';
+        var heading = scope === 'shadow' ? 'Shadow 1–3★ raids' : '1–3★ raids';
+        return '<span class="rw-label">' + heading + '</span>' +
+          (scopeWindow ? '<p class="rw-window">' + esc(fmtD(start) + ', ' + fmtT(start) + ' – ' + fmtD(end) + ', ' + fmtT(end)) + ' · local time</p>' : '') +
+          '<div class="rcs rcs-low">' + cards + '</div>';
+      }
+      var groups = group('regular', [['1★', 'one'], ['3★', 'three']]) +
+        group('shadow', [['Shadow 1★', 'shadowOne'], ['Shadow 3★', 'shadowThree']]);
+      if (!groups) return empty;
+      return '<details class="rw-low"><summary>1–3★ raid bosses</summary>' +
+        (l.observed ? '<p class="rw-window">Observed ' + esc(fmtD(pd(l.observed + 'T12:00'))) + '</p>' : '') +
+        lowSourceLink(l) + groups + '</details>';
     }
     function raidSourceLink(r) {
       var url = String(r && r.sourceUrl || '');
@@ -1423,7 +1442,7 @@
       rotationRows.forEach(function (row) {
         var r = row.r;
         body += '<div class="rw-raid ' + row.cls + '"><span class="rw-label">' + esc(row.label) + '</span><p class="rw-window">' + esc(fmtD(pd(r.s)) + ', ' + fmtT(pd(r.s)) + ' – ' + fmtD(pd(r.e)) + ', ' + fmtT(pd(r.e))) + ' · local time</p>' + '<div class="rw-rel">' + windowChip(+pd(r.s), +pd(r.e)) + eventLink(r.event) + '</div>' + raidSourceLink(r) + '<div class="rcs">' +
-          cell('5★', r.five, r) + cell('Mega', r.mega, r) + cell('Shadow', String(r.shadow || '').replace(/, to .*/, ''), r) + '</div>' + lowTier(r) + '<p class="evc-when">Raid Hour: ' + esc(r.rh || 'Not listed') + '</p></div>';
+          cell('5★', r.five, r) + cell('Mega', r.mega, r) + cell('Shadow', String(r.shadow || '').replace(/, to .*/, ''), r) + '</div>' + lowTier(r,a,end) + '<p class="evc-when">Raid Hour: ' + esc(r.rh || 'Not listed') + '</p></div>';
       });
       // Event-specific raid days are not ordinary continuous rotations. Keep each
       // published day's five-star raids and Max Battles visible in Battle.
