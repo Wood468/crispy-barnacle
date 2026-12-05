@@ -44,12 +44,12 @@
     var counts={
       overview:1,
       encounters:countRecords(ev.encounters)||Object.keys(activityPokemon).length,
-      rotations:activities.filter(function(a){return a&&populated(a.schedule)&&a.presentation==='rotation';}).length,
-      schedule:activities.filter(function(a){return a&&populated(a.schedule)&&a.presentation==='schedule';}).length,
+      rotations:activities.filter(function(a){return a&&(populated(a.schedule)||typeof a.phaseDate==='string')&&a.presentation==='rotation';}).length,
+      schedule:activities.filter(function(a){return a&&(populated(a.schedule)||typeof a.phaseDate==='string')&&a.presentation==='schedule';}).length,
       bonuses:countRecords(ev.bonuses),
-      research:countRecords(ev.research)+activities.filter(function(a){return a&&populated(a.schedule)&&a.presentation==='research';}).length,
+      research:countRecords(ev.research)+activities.filter(function(a){return a&&(populated(a.schedule)||typeof a.phaseDate==='string')&&a.presentation==='research';}).length,
       passes:countRecords(ev.passes),
-      tickets:countRecords(ev.tickets)+activities.filter(function(a){return a&&populated(a.schedule)&&a.presentation==='ticket';}).length
+      tickets:countRecords(ev.tickets)+activities.filter(function(a){return a&&(populated(a.schedule)||typeof a.phaseDate==='string')&&a.presentation==='ticket';}).length
     };
     var preferred=FAMILY[family], all=FAMILY.other;
     // A family guides order but never suppresses sections actually present.

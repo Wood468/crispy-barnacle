@@ -40,3 +40,10 @@ test("raidNow, Mega raid and weekly Max Battle dates agree with their rotation t
   assert.ok(issues.some(x => /Upcoming Mega Sableye/.test(x)));
   assert.ok(issues.some(x => /Max Battle Sableye/.test(x)));
 });
+
+test("data report names multi-day events whose Pokémon are still one list", () => {
+  const names = Array.from({ length: 7 }, (_, i) => ({ id: "e" + i, name: "Event " + i }));
+  const t = buildReport({ now: new Date("2026-12-03T00:00:00Z"), importer: { undividedPhases: names } });
+  assert.match(t, /🗓️ Multi-day events with one Pokémon list: 7 - Event 0, Event 1, Event 2, Event 3, Event 4$/m);
+  assert.doesNotMatch(buildReport({ now: new Date("2026-12-03T00:00:00Z"), importer: {} }), /Multi-day events/);
+});
