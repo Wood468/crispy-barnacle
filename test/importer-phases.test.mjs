@@ -237,3 +237,18 @@ test("a unique phase with a corrected clock supersedes its prior generated activ
   assert.equal(next.activities[0].schedule.start,"2026-12-12T15:00");
   assert.ok(next.encounters.every(e=>e.activityId!==old.activities[0].id));
 });
+
+test("an explicitly timed sub-window keeps the shared pool and the additional dated encounters distinct",()=>{
+  const span={start:"2026-12-01T10:00",end:"2026-12-07T20:00"};
+  const lines=[L("h","Wild encounters",2),L("li","Slowpoke"),
+    L("p","December 4 at 10:00 a.m. to December 7, 2026, at 8:00 p.m. local time"),
+    L("p","You may encounter additional Pokémon in the wild, including Hoppip, Lotad, and more!")];
+  const r=extractEncounters(lines,{dex,span});
+  assert.deepEqual(r.activities.map(a=>a.schedule),[
+    {start:"2026-12-04T10:00",end:"2026-12-07T20:00",timeBasis:"player-local"}
+  ]);
+  const merged=mergeEncounters([{source:{trust:"official"},fields:{eventEncounters:r}}]);
+  assert.equal(by(merged)["79|wild"].activityId,"main");
+  assert.equal(by(merged)["187|wild"].activityId,r.activities[0].id);
+  assert.equal(by(merged)["270|wild"].activityId,r.activities[0].id);
+});

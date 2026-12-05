@@ -34,3 +34,31 @@ test("preview configuration keeps staging D1 and omits the production R2 binding
   assert.equal(previewConfig.includes("[[previews.r2_buckets]]"), false, "preview must not declare an R2 bucket");
   assert.equal(previewConfig.includes('binding = "MEDIA"'), false, "preview must not bind MEDIA");
 });
+
+test('withholds exact original and thumbnail paths without a fallback through static assets',async()=>{
+  const { default: worker } = await import('../src/worker.js');
+  const { mediaDigest } = await import('../scripts/infographic-publication.mjs');
+  const source = '/infographics/g47ix/discord-1234567890.webp';
+  const thumbnail = '/infographic-thumbs' + source + '.webp';
+  const calls=[];
+  const env={ASSETS:{fetch:async request=>{
+    const path=new URL(request.url).pathname;
+    calls.push(path);
+    return path==='/infographic-withheld.json'
+      ? Response.json({paths:[mediaDigest(source)]})
+      : new Response('asset');
+  }}, MEDIA:{get:async path=>{calls.push(path);return null;}}};
+  for(const path of [source,thumbnail,source.replace('discord','%64iscord')]){
+    const response=await worker.fetch(new Request('https://a.test'+path),env);
+    assert.equal(response.status,404);
+  }
+  assert.ok(calls.every(path=>path==='/infographic-withheld.json'));
+});
+
+test('public Discord approval identifiers match the publisher projection',async()=>{
+  const { publicInfographicDecisionId } = await import('../src/worker.js');
+  const { publicReviewId } = await import('../scripts/infographic-publication.mjs');
+  const raw='discord:1234567890';
+  assert.deepEqual(await publicInfographicDecisionId(raw),publicReviewId(raw));
+  assert.match(publicReviewId(raw),/^ig:[a-f0-9]{64}$/);
+});
