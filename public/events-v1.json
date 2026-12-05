@@ -7061,7 +7061,7 @@
     },
     "imageReviewed": true,
     "contentHash": "bed88f34da357c74f7e190067ca83b64604abe7b4ce9dcf3149d4864a6765a49",
-    "revision": 13,
+    "revision": 15,
     "amended": true,
     "native": false,
     "collection": "events"
@@ -14708,7 +14708,7 @@
     },
     "imageReviewed": true,
     "contentHash": "9c1e84fa3e57a9dc254240da56abb3e0fe3ea75b86697d72cfd7a5408efad52a",
-    "revision": 281,
+    "revision": 283,
     "amended": true,
     "native": false,
     "collection": "events"
@@ -27096,6 +27096,11 @@
      "name": "Leek Duck",
      "trust": "community",
      "url": "https://leekduck.com/events/chingling-hatch-day-2026/"
+    },
+    {
+     "label": "G47IX",
+     "trust": "community",
+     "observed": "2026-12-05"
     }
    ],
    "pokemon": [],
@@ -37055,6 +37060,11 @@
      "name": "Leek Duck",
      "trust": "community",
      "url": "https://leekduck.com/events/pokemon-go-tour-alola-global-2027/"
+    },
+    {
+     "label": "G47IX",
+     "trust": "community",
+     "observed": "2026-12-05"
     }
    ],
    "pokemon": [],
@@ -39422,8 +39432,8 @@
      "end": "2026-11-08"
     },
     "imageReviewed": true,
-    "contentHash": "4c110322779e3f3a52e610b1963646fb4d44c53221ee00ba1a5e3061444f2301",
-    "revision": 26,
+    "contentHash": "bacd6633b4f234ba99a671b348c3ad396f0f29731378aa93804a780f9236fa0d",
+    "revision": 27,
     "amended": false,
     "native": false,
     "collection": "worldEvents"
@@ -39523,7 +39533,7 @@
       "start": null,
       "end": null
      },
-     "checkedAt": "2026-12-04"
+     "checkedAt": "2026-12-05"
     },
     {
      "task": "Power up Dragon‑type Pokémon 5 times",
@@ -39558,7 +39568,7 @@
       "start": null,
       "end": null
      },
-     "checkedAt": "2026-12-04"
+     "checkedAt": "2026-12-05"
     },
     {
      "task": "Win 2 raids",
@@ -39597,7 +39607,7 @@
       "start": null,
       "end": null
      },
-     "checkedAt": "2026-12-04"
+     "checkedAt": "2026-12-05"
     },
     {
      "task": "Win a Max Battle",
@@ -39636,7 +39646,7 @@
       "start": null,
       "end": null
      },
-     "checkedAt": "2026-12-04"
+     "checkedAt": "2026-12-05"
     },
     {
      "task": "Catch 10 Steel‑type Pokémon",
@@ -39667,7 +39677,7 @@
       "start": null,
       "end": null
      },
-     "checkedAt": "2026-12-04"
+     "checkedAt": "2026-12-05"
     },
     {
      "task": "Catch a Hisuian Sliggoo",
@@ -39688,7 +39698,7 @@
       "start": null,
       "end": null
      },
-     "checkedAt": "2026-12-04"
+     "checkedAt": "2026-12-05"
     },
     {
      "task": "Hatch an Egg",
@@ -39716,7 +39726,7 @@
       "start": null,
       "end": null
      },
-     "checkedAt": "2026-12-04"
+     "checkedAt": "2026-12-05"
     },
     {
      "task": "Power up Steel‑type Pokémon 5 times",
@@ -39751,7 +39761,7 @@
       "start": null,
       "end": null
      },
-     "checkedAt": "2026-12-04"
+     "checkedAt": "2026-12-05"
     },
     {
      "task": "Use a Steel‑type Charged Attack in a battle",
@@ -39780,7 +39790,7 @@
       "start": null,
       "end": null
      },
-     "checkedAt": "2026-12-04"
+     "checkedAt": "2026-12-05"
     },
     {
      "task": "Explore 2 km",
@@ -39803,7 +39813,7 @@
       "start": null,
       "end": null
      },
-     "checkedAt": "2026-12-04"
+     "checkedAt": "2026-12-05"
     },
     {
      "task": "Use a Dragon‑type Charged Attack in a battle",
@@ -39825,7 +39835,7 @@
       "start": null,
       "end": null
      },
-     "checkedAt": "2026-12-04"
+     "checkedAt": "2026-12-05"
     },
     {
      "task": "Make an Excellent Throw",
@@ -39858,7 +39868,7 @@
       "start": null,
       "end": null
      },
-     "checkedAt": "2026-12-04"
+     "checkedAt": "2026-12-05"
     },
     {
      "text": "Two Timed Research experiences guide you through specially decorated PokéStops across the city. Spin the corresponding stops to progress; these can also help you navigate between Stamp Rally locations.",
@@ -42435,7 +42445,7 @@
     },
     "imageReviewed": true,
     "contentHash": "5ef2469d0bea8fc2039b70990141252fa3192ca3c7909b2b4a02b856cb222a87",
-    "revision": 296,
+    "revision": 298,
     "amended": true,
     "native": false,
     "collection": "source-details"
@@ -49202,6 +49212,11 @@
      "name": "Leek Duck",
      "trust": "community",
      "url": "https://leekduck.com/events/winter-holiday-2026/"
+    },
+    {
+     "label": "G47IX",
+     "trust": "community",
+     "observed": "2026-12-05"
     }
    ],
    "pokemon": [
@@ -50881,8 +50896,8 @@
      "end": "2026-10-24T23:59"
     },
     "imageReviewed": true,
-    "contentHash": "5bdcc3c126430fe6bd845e55c5c3509458e22fd4394c01ec2f118f0a8d278a9e",
-    "revision": 18,
+    "contentHash": "0103b01b9abaf2c4a8d3342bf111d85d00fe7767745d81c28f5be357ca6bb4ed",
+    "revision": 19,
     "amended": false,
     "native": false,
     "collection": "events"
@@ -51003,7 +51018,7 @@
       "start": "2026-10-19T17:00",
       "end": "2026-10-24T23:59"
      },
-     "checkedAt": "2026-12-04"
+     "checkedAt": "2026-12-05"
     },
     {
      "task": "Use a Star Piece",
@@ -51034,7 +51049,7 @@
       "start": "2026-10-19T17:00",
       "end": "2026-10-24T23:59"
      },
-     "checkedAt": "2026-12-04"
+     "checkedAt": "2026-12-05"
     },
     {
      "task": "Claim Reward!",
@@ -51065,7 +51080,7 @@
       "start": "2026-10-19T17:00",
       "end": "2026-10-24T23:59"
      },
-     "checkedAt": "2026-12-04"
+     "checkedAt": "2026-12-05"
     },
     {
      "task": "Use a Star Piece",
@@ -51096,7 +51111,7 @@
       "start": "2026-10-19T17:00",
       "end": "2026-10-24T23:59"
      },
-     "checkedAt": "2026-12-04"
+     "checkedAt": "2026-12-05"
     },
     {
      "task": "Use a Star Piece",
@@ -51127,7 +51142,7 @@
       "start": "2026-10-19T17:00",
       "end": "2026-10-24T23:59"
      },
-     "checkedAt": "2026-12-04"
+     "checkedAt": "2026-12-05"
     },
     {
      "task": "Use a Star Piece",
@@ -51158,7 +51173,7 @@
       "start": "2026-10-19T17:00",
       "end": "2026-10-24T23:59"
      },
-     "checkedAt": "2026-12-04"
+     "checkedAt": "2026-12-05"
     },
     {
      "task": "Use a Star Piece",
@@ -51189,7 +51204,7 @@
       "start": "2026-10-19T17:00",
       "end": "2026-10-24T23:59"
      },
-     "checkedAt": "2026-12-04"
+     "checkedAt": "2026-12-05"
     },
     {
      "task": "Use a Star Piece",
@@ -51220,7 +51235,7 @@
       "start": "2026-10-19T17:00",
       "end": "2026-10-24T23:59"
      },
-     "checkedAt": "2026-12-04"
+     "checkedAt": "2026-12-05"
     },
     {
      "text": "Free Timed Research is available during Minior Showers, rewarding a Star Piece and a total of 116,100 Stardust .",
@@ -70792,8 +70807,8 @@
      "end": "2026-11-08"
     },
     "imageReviewed": true,
-    "contentHash": "204ec28340ca415c343f40f0a8e6512350cd721d06ce469bf7863a8c742963d6",
-    "revision": 28,
+    "contentHash": "b5af4c88a71f936eac621dbabbe3c74a2a140ac0fb3184bd7649a4b8c54239a3",
+    "revision": 29,
     "amended": false,
     "native": false,
     "collection": "events"
@@ -70919,7 +70934,7 @@
       "start": "2026-11-06T10:00",
       "end": "2026-11-08T18:00"
      },
-     "checkedAt": "2026-12-04"
+     "checkedAt": "2026-12-05"
     },
     {
      "task": "Catch 10 Steel‑type Pokémon",
@@ -70962,7 +70977,7 @@
       "start": "2026-11-06T10:00",
       "end": "2026-11-08T18:00"
      },
-     "checkedAt": "2026-12-04"
+     "checkedAt": "2026-12-05"
     },
     {
      "task": "Catch a Hisuian Sliggoo",
@@ -70995,7 +71010,7 @@
       "start": "2026-11-06T10:00",
       "end": "2026-11-08T18:00"
      },
-     "checkedAt": "2026-12-04"
+     "checkedAt": "2026-12-05"
     },
     {
      "task": "Explore 2 km",
@@ -71030,7 +71045,7 @@
       "start": "2026-11-06T10:00",
       "end": "2026-11-08T18:00"
      },
-     "checkedAt": "2026-12-04"
+     "checkedAt": "2026-12-05"
     },
     {
      "task": "Hatch an Egg",
@@ -71070,7 +71085,7 @@
       "start": "2026-11-06T10:00",
       "end": "2026-11-08T18:00"
      },
-     "checkedAt": "2026-12-04"
+     "checkedAt": "2026-12-05"
     },
     {
      "task": "Make an Excellent Throw",
@@ -71106,7 +71121,7 @@
       "start": "2026-11-06T10:00",
       "end": "2026-11-08T18:00"
      },
-     "checkedAt": "2026-12-04"
+     "checkedAt": "2026-12-05"
     },
     {
      "task": "Power up Dragon‑type Pokémon 5 times",
@@ -71139,7 +71154,7 @@
       "start": "2026-11-06T10:00",
       "end": "2026-11-08T18:00"
      },
-     "checkedAt": "2026-12-04"
+     "checkedAt": "2026-12-05"
     },
     {
      "task": "Power up Steel‑type Pokémon 5 times",
@@ -71186,7 +71201,7 @@
       "start": "2026-11-06T10:00",
       "end": "2026-11-08T18:00"
      },
-     "checkedAt": "2026-12-04"
+     "checkedAt": "2026-12-05"
     },
     {
      "task": "Use a Dragon‑type Charged Attack in a battle",
@@ -71220,7 +71235,7 @@
       "start": "2026-11-06T10:00",
       "end": "2026-11-08T18:00"
      },
-     "checkedAt": "2026-12-04"
+     "checkedAt": "2026-12-05"
     },
     {
      "task": "Use a Steel‑type Charged Attack in a battle",
@@ -71261,7 +71276,7 @@
       "start": "2026-11-06T10:00",
       "end": "2026-11-08T18:00"
      },
-     "checkedAt": "2026-12-04"
+     "checkedAt": "2026-12-05"
     },
     {
      "task": "Win 2 raids",
@@ -71304,7 +71319,7 @@
       "start": "2026-11-06T10:00",
       "end": "2026-11-08T18:00"
      },
-     "checkedAt": "2026-12-04"
+     "checkedAt": "2026-12-05"
     },
     {
      "task": "Win a Max Battle",
@@ -71346,7 +71361,7 @@
       "start": "2026-11-06T10:00",
       "end": "2026-11-08T18:00"
      },
-     "checkedAt": "2026-12-04"
+     "checkedAt": "2026-12-05"
     },
     {
      "text": "Two Timed Research experiences guide you through specially decorated PokéStops across the city. Spin the corresponding stops to progress; these can also help you navigate between Stamp Rally locations.",
@@ -78068,8 +78083,8 @@
      "end": "2026-12-07T20:00"
     },
     "imageReviewed": true,
-    "contentHash": "a6a3b8cab02b65c72e75ca31988b3f70422ebbf41a802b4a52f11d3b87140eb8",
-    "revision": 7,
+    "contentHash": "abf6e979e2e504b3c7fc6b20ad5cb132329e374e6969acbfbb1fb952e390fab1",
+    "revision": 8,
     "amended": false,
     "native": false,
     "collection": "events"
@@ -78162,7 +78177,7 @@
       "start": "2026-12-01T10:00",
       "end": "2026-12-07T20:00"
      },
-     "checkedAt": "2026-12-04"
+     "checkedAt": "2026-12-05"
     },
     {
      "task": "Catch 10 Water‑type Pokémon",
@@ -78209,7 +78224,7 @@
       "start": "2026-12-01T10:00",
       "end": "2026-12-07T20:00"
      },
-     "checkedAt": "2026-12-04"
+     "checkedAt": "2026-12-05"
     },
     {
      "task": "Catch 20 Grass‑ or Water‑type Pokémon",
@@ -78256,7 +78271,7 @@
       "start": "2026-12-01T10:00",
       "end": "2026-12-07T20:00"
      },
-     "checkedAt": "2026-12-04"
+     "checkedAt": "2026-12-05"
     },
     {
      "task": "Power up Water‑type Pokémon 10 times",
@@ -78287,7 +78302,7 @@
       "start": "2026-12-01T10:00",
       "end": "2026-12-07T20:00"
      },
-     "checkedAt": "2026-12-04"
+     "checkedAt": "2026-12-05"
     },
     {
      "task": "Win a raid",
@@ -78341,7 +78356,7 @@
       "start": "2026-12-01T10:00",
       "end": "2026-12-07T20:00"
      },
-     "checkedAt": "2026-12-04"
+     "checkedAt": "2026-12-05"
     },
     {
      "text": "Event-themed Field Research tasks will be available.",
@@ -97602,7 +97617,7 @@
      "end": "2027-04-11"
     },
     "contentHash": "84950064738e11a798ef98f9fd6ab913640b138fb1594e38612f64db09c4dd24",
-    "revision": 264,
+    "revision": 266,
     "amended": true,
     "native": false,
     "collection": "world-events"
