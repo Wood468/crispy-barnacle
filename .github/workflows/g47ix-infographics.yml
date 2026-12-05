@@ -1,279 +1,36 @@
 name: G47IX infographic discovery
 
-on:
-  schedule:
-    # Two-hour cadence (saves Actions minutes). GitHub schedules use UTC and can be delayed during load.
-    - cron: "0 */2 * * *"
-  workflow_dispatch:
-    inputs:
-      lookback_days:
-        description: "Also read posts from this many days back (0 = newest only; 90 = three months of history)"
-        default: "0"
+on: workflow_dispatch
 
 permissions:
-  contents: write
-  pull-requests: write
+  contents: read
 
 concurrency:
   group: g47ix-infographic-discovery
   cancel-in-progress: false
 
-env:   # the secret names are spelled CLOUDFARE_* in GitHub (typo kept on purpose); scripts/r2-sync.sh reads these
+env:
   CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFARE_API_TOKEN }}
   CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFARE_ACCOUNT_ID }}
 
 jobs:
-  discover:
-    outputs:
-      deploy_changed: ${{ steps.summarize_public.outputs.deploy_changed }}
-      thumbnail_changed: ${{ steps.approved_publish.outputs.thumbnail_changed }}
+  verify-approved-migration:
     runs-on: ubuntu-latest
-    timeout-minutes: 8
+    timeout-minutes: 5
     steps:
-      - name: Check out repository
-        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
           ref: main
-          fetch-depth: 1
-      - name: Record the starting main commit
-        id: baseline
-        run: echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
-      - name: Use workflow-local review files
+      - name: Restore and round-trip the existing private review registry
         shell: bash
         run: |
-          review="$RUNNER_TEMP/gofn-review"
-          {
-            printf 'STATE_FILE=%s/registry.json\n' "$review"
-            printf 'REGISTRY_FILE=%s/registry.json\n' "$review"
-            printf 'DISCORD_FILE=%s/discord.json\n' "$review"
-            printf 'INFOGRAPHICS_FILE=%s/discord.json\n' "$review"
-            printf 'DISCORD_HISTORY_FILE=%s/history.json\n' "$review"
-            printf 'INFOGRAPHICS_HISTORY_FILE=%s/history.json\n' "$review"
-            printf 'OUTPUT_FILE=%s/candidates.json\n' "$review"
-            printf 'TG_INBOX_ACQUIRED_FILE=%s/inbox-acquired.json\n' "$review"
-          } >> "$GITHUB_ENV"
-      - name: Restore existing review state from private R2
-        run: |
+          set -euo pipefail
+          umask 077
           bash scripts/r2-sync.sh private-restore registry
-          bash scripts/r2-sync.sh private-restore discord
-      - name: Restore pictures from R2
-        run: bash scripts/r2-sync.sh restore
-      - name: Install ImageMagick and OCR tools
-        run: |
-          sudo apt-get update -qq
-          sudo apt-get install -y -qq imagemagick tesseract-ocr >/dev/null
-          convert -list format | grep -q 'WEBP'
-      - name: Set up Node.js
-        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
-        with:
-          node-version: 22
-      - name: Validate discovery and matching code
-        run: |
-          node --check scripts/g47ix-infographics.mjs
-          node --check scripts/g47ix-review.mjs
-          node --check scripts/g47ix-publish.mjs
-          node --check scripts/g47ix-apply.mjs
-          node --test test/g47ix-infographics.test.mjs test/g47ix-publish.test.mjs
-      - name: Discover G47IX image posts and match app events
-        env:
-          G47IX_LOOKBACK_DAYS: ${{ github.event.inputs.lookback_days || '0' }}
-          G47IX_X_BEARER_TOKEN: ${{ secrets.G47IX_X_BEARER_TOKEN }}
-          G47IX_INSTAGRAM_USER_ID: ${{ vars.G47IX_INSTAGRAM_USER_ID }}
-          G47IX_INSTAGRAM_ACCESS_TOKEN: ${{ secrets.G47IX_INSTAGRAM_ACCESS_TOKEN }}
-          G47IX_FACEBOOK_PAGE_ID: ${{ vars.G47IX_FACEBOOK_PAGE_ID }}
-          G47IX_FACEBOOK_PAGE_ACCESS_TOKEN: ${{ secrets.G47IX_FACEBOOK_PAGE_ACCESS_TOKEN }}
-        run: node scripts/g47ix-infographics.mjs
-      - name: Persist discovered review candidates privately
-        run: bash scripts/r2-sync.sh private-save registry
-      - name: Publish pictures approved in the app
-        id: approved_publish
-        shell: bash
-        run: |
-          set -euo pipefail
-          mkdir -p public/infographics/g47ix data/tg-inbox
-          node scripts/g47ix-apply.mjs
-          bash scripts/r2-sync.sh save   # pictures first, then the data that points at them
+          registry="$RUNNER_TEMP/gofn-review/registry.json"
+          expected=$(sha256sum "$registry")
           bash scripts/r2-sync.sh private-save registry
-          node scripts/infographic-thumbnails.mjs
-          thumbnail_changed=false
-          if [[ -n "$(git status --porcelain -- public data)" ]]; then
-            git config user.name "github-actions[bot]"
-            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add -- public/event-info.json public/infographic-queue.json public/infographic-withheld.json public/infographic-thumbs
-            node scripts/validate-public-data.mjs
-            if ! git diff --cached --quiet; then
-              if git diff --cached --name-only | grep -q '^public/infographic-thumbs/'; then
-                thumbnail_changed=true
-              fi
-              git commit -m "Publish approved infographic data and card thumbnails"
-              git pull -q --rebase --autostash origin main
-              node scripts/validate-public-data.mjs
-              git push origin HEAD:main
-            fi
-          else
-            echo "No decisions to apply."
-          fi
-          echo "thumbnail_changed=$thumbnail_changed" >> "$GITHUB_OUTPUT"
-      - name: Read the last months of the Discord channel
-        env:
-          DISCORD_TOKEN: ${{ secrets.DISCORD_TOKEN }}
-          CHANNEL_ID: ${{ secrets.CHANNEL_ID }}
-          DISCORD_HISTORY_DAYS: ${{ github.event.inputs.lookback_days != '' && github.event.inputs.lookback_days != '0' && github.event.inputs.lookback_days || '90' }}
-        run: python3 discord_scraper.py
-      # Telegram Bot API cannot receive messages authored by another bot. Discord-forwarded bot posts
-      # are therefore collected from the source Discord channel above; this inbox is for owner submissions.
-      - name: Collect pictures sent directly to the Telegram bot by the owner
-        continue-on-error: true
-        env:
-          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
-        run: node scripts/tg-inbox.mjs
-      - name: Read new graphics, queue unsure ones, propose confident matches
-        id: publish
-        shell: bash
-        env:
-          DISCORD_CREATOR: ${{ vars.DISCORD_CREATOR }}
-        run: |
-          set -euo pipefail
-          mkdir -p public/infographics/g47ix data/tg-inbox
-          node scripts/g47ix-publish.mjs
-          bash scripts/r2-sync.sh save
-          bash scripts/r2-sync.sh private-save registry
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          # The review list and the pictures behind it go straight to main: nothing is shown on an event until it is approved.
-          git add -- public/infographic-queue.json public/weekly.json
-          node scripts/validate-public-data.mjs
-          if ! git diff --cached --quiet; then
-            git commit -m "Update infographic review list"
-            git pull -q --rebase --autostash origin main
-            node scripts/validate-public-data.mjs
-            git push origin HEAD:main
-          fi
-          # Confident matches (several signals agree) are proposed as a pull request.
-          if [[ -n "$(git status --porcelain -- public/event-info.json)" ]]; then
-            git checkout -q -b "g47ix/proposed-$(date +%Y%m%d-%H%M)"
-            echo "changed=true" >> "$GITHUB_OUTPUT"
-          fi
-      - name: Open a pull request for the owner to review
-        if: steps.publish.outputs.changed == 'true'
-        env:
-          GH_TOKEN: ${{ github.token }}
-        shell: bash
-        run: |
-          set -euo pipefail
-          git add -- public/event-info.json
-          node scripts/validate-public-data.mjs
-          git commit -m "Propose G47IX infographics matched to events"
-          git push origin HEAD
-          gh pr create --base main --head "$(git branch --show-current)" --title "Review: new G47IX infographics matched to events" --body "Several signals agreed (caption, the picture's text, a date inside the event, a featured Pokémon). Check each image shows the right event, then merge. Close the PR to reject. Unsure pictures wait in the app's Infographic review list instead."
-      - name: Acknowledge privately stored Telegram inbox items
-        env:
-          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
-        run: node scripts/tg-inbox.mjs --acknowledge
-      - name: Summarize public changes for deployment
-        id: summarize_public
-        env:
-          BASE_SHA: ${{ steps.baseline.outputs.sha }}
-        shell: bash
-        run: |
-          set -euo pipefail
-          git fetch -q origin main
-          changed_files="$(git diff --name-only "$BASE_SHA" origin/main || true)"
-          if grep -q '^public/' <<<"$changed_files"; then
-            echo "deploy_changed=true" >> "$GITHUB_OUTPUT"
-          else
-            echo "deploy_changed=false" >> "$GITHUB_OUTPUT"
-          fi
-
-  notify:
-    needs: discover
-    if: ${{ always() }}
-    outputs:
-      final_commit_sha: ${{ steps.commit_state.outputs.final_commit_sha }}
-    runs-on: ubuntu-latest
-    timeout-minutes: 6
-    concurrency:
-      group: nudge
-    steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-        with:
-          ref: main
-      # The pictures live in R2, not git. Without this the picture file is missing and Telegram only gets the caption as text.
-      - name: Restore pictures from R2
-        env:
-          R2_ONLY: infographics
-        run: bash scripts/r2-sync.sh restore
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
-        with:
-          node-version: 22
-      - name: Tell me on Telegram about new infographics
-        continue-on-error: true
-        env:
-          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
-          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-          TELEGRAM_GROUP_ID: ${{ secrets.TELEGRAM_GROUP_ID }}
-          TELEGRAM_TOPIC_EVENTS: ${{ secrets.TELEGRAM_TOPIC_EVENTS || secrets.TELEGRAM_TOPICS_EVENTS }}
-          TELEGRAM_TOPIC_PICTURES: ${{ secrets.TELEGRAM_TOPIC_PICTURES || secrets.TELEGRAM_TOPICS_PICTURES }}
-          TELEGRAM_TOPIC_CHANGES: ${{ secrets.TELEGRAM_TOPIC_CHANGES || secrets.TELEGRAM_TOPICS_CHANGES }}
-          TELEGRAM_TOPIC_SYSTEM: ${{ secrets.TELEGRAM_TOPIC_SYSTEM || secrets.TELEGRAM_TOPICS_SYSTEM }}
-          NUDGE_ONLY: queue
-        shell: bash
-        run: |
-          set -euo pipefail
-          node scripts/nudge.mjs
-      - name: Send the weekly picture to Telegram
-        continue-on-error: true
-        env:
-          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
-          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-          TELEGRAM_GROUP_ID: ${{ secrets.TELEGRAM_GROUP_ID }}
-          TELEGRAM_TOPIC_EVENTS: ${{ secrets.TELEGRAM_TOPIC_EVENTS || secrets.TELEGRAM_TOPICS_EVENTS }}
-          TELEGRAM_TOPIC_PICTURES: ${{ secrets.TELEGRAM_TOPIC_PICTURES || secrets.TELEGRAM_TOPICS_PICTURES }}
-          TELEGRAM_TOPIC_CHANGES: ${{ secrets.TELEGRAM_TOPIC_CHANGES || secrets.TELEGRAM_TOPICS_CHANGES }}
-          TELEGRAM_TOPIC_SYSTEM: ${{ secrets.TELEGRAM_TOPIC_SYSTEM || secrets.TELEGRAM_TOPICS_SYSTEM }}
-        shell: bash
-        run: |
-          set -euo pipefail
-          node scripts/weekly-pic.mjs
-      - name: Commit notification state after all public updates
-        id: commit_state
-        shell: bash
-        env:
-          DEPLOY_CHANGED: ${{ needs.discover.outputs.deploy_changed }}
-        run: |
-          set -euo pipefail
-          git pull -q --rebase --autostash origin main
-          git add -- data/nudge-state.json 2>/dev/null || true
-          git add -- data/weekly-pic-state.json 2>/dev/null || true
-          if ! git diff --cached --quiet; then
-            git config user.name "github-actions[bot]"
-            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            if [[ "$DEPLOY_CHANGED" == "true" ]]; then
-              git commit -m "Record notification state after public update"
-            else
-              git commit -m "Record G47IX notification state [skip ci]"
-            fi
-            git push origin HEAD:main
-          fi
-          final_sha="$(git ls-remote origin refs/heads/main | awk '{print $1}')"
-          echo "final_commit_sha=$final_sha" >> "$GITHUB_OUTPUT"
-
-  audit:
-    needs: [discover, notify]
-    if: ${{ needs.discover.outputs.thumbnail_changed == 'true' && needs.notify.outputs.final_commit_sha != '' }}
-    runs-on: ubuntu-latest
-    steps:
-      - name: Dispatch read-only QA-10 production image audit for final main commit
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          COMMIT_SHA: ${{ needs.notify.outputs.final_commit_sha }}
-        run: |
-          set -euo pipefail
-          payload="$(node -e 'process.stdout.write(JSON.stringify({ event_type: "qa10-thumbnail-audit", client_payload: { commit_sha: process.env.COMMIT_SHA } }))')"
-          curl --fail-with-body --silent --show-error \
-            -X POST \
-            -H "Accept: application/vnd.github+json" \
-            -H "Authorization: Bearer $GITHUB_TOKEN" \
-            -H "X-GitHub-Api-Version: 2022-11-28" \
-            -d "$payload" \
-            "https://api.github.com/repos/$GITHUB_REPOSITORY/dispatches"
+          rm "$registry"
+          bash scripts/r2-sync.sh private-restore registry
+          printf '%s\n' "$expected" | sha256sum --check --status
+          echo "Private review registry round trip verified"
