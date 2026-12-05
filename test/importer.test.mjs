@@ -604,18 +604,19 @@ test("the catalogue drops a retained source-details twin once its detail is gone
 
 // RES-3 / RES-5 (Dec 2026 audit): Tropical Paradise lost Frillish, and Pyukumuku's debut and Shiny claims were dropped.
 import { extractEncounters, mergeEncounters } from "../scripts/importer/encounters.mjs";
-test("gendered names and a tier label run into one raid line resolve to the species", () => {
+test("gendered names and a tier label preserve the exact raid identities", () => {
   const dex = [[50, "Diglett", 1], [592, "Frillish", 5], [769, "Sandygast", 7], [771, "Pyukumuku", 7]];
   const official = extractEncounters([{ t: "h", level: 2, text: "Raids" }, { t: "p", text: "One-Star Raids Alolan Diglett* Female Frillish* Male Frillish* Sandygast*" }], { dex });
   const keys = official.pokemon.map(p => p.key);
-  assert.ok(keys.includes("592:base:none"), "Female/Male Frillish is Frillish");
+  assert.ok(keys.includes("592:female:none") && keys.includes("592:male:none"));
+  assert.ok(!keys.includes("592:base:none"));
   assert.ok(keys.includes("769:base:none"));
-  assert.equal(official.encounters.filter(e => e.identityKey === "592:base:none").length >= 1, true);
+  assert.equal(official.encounters.filter(e => /^592:(female|male):none$/.test(e.identityKey)).length, 2);
   assert.ok(official.encounters.every(e => e.method === "raid"));
   const noHeading = extractEncounters([{ t: "p", text: "One-Star Raids Female Frillish* Sandygast*" }], { dex });
-  assert.deepEqual(noHeading.pokemon.map(p => p.key).sort(), ["592:base:none", "769:base:none"], "the line's own tier label is the raid evidence");
+  assert.deepEqual(noHeading.pokemon.map(p => p.key).sort(), ["592:female:none", "769:base:none"], "the line's own tier label is the raid evidence");
   const leek = extractEncounters([{ t: "h", level: 2, text: "Raids" }, { t: "li", text: "Frillish (Female) 100% IV CP Level 20 718 Level 25 898 Weather boosted in" }], { dex });
-  assert.deepEqual(leek.pokemon.map(p => p.key), ["592:base:none"]);
+  assert.deepEqual(leek.pokemon.map(p => p.key), ["592:female:none"]);
   assert.deepEqual(extractEncounters([{ t: "h", level: 2, text: "Raids" }, { t: "li", text: "Female Pikachu" }], { dex }).pokemon, [], "unknown species stay prose");
 });
 test("a singular 'makes its Pokémon GO debut' sentence sets debut, and 'it can be Shiny' sets Shiny, for that Pokémon only", () => {
