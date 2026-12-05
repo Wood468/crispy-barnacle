@@ -14728,7 +14728,7 @@
     },
     "imageReviewed": true,
     "contentHash": "9c1e84fa3e57a9dc254240da56abb3e0fe3ea75b86697d72cfd7a5408efad52a",
-    "revision": 293,
+    "revision": 295,
     "amended": true,
     "native": false,
     "collection": "events"
@@ -22206,8 +22206,8 @@
      "end": "2026-12-05T17:00"
     },
     "imageReviewed": true,
-    "contentHash": "60455b6760544e9c5f0f2c5f93a23dee0303f823f0c83e0b6fa344c53fd7be7a",
-    "revision": 2,
+    "contentHash": "cbe1fea36635837921c8ab3ce377dfd02428c81f8ac332cb9de40341377f11db",
+    "revision": 3,
     "amended": false,
     "native": false,
     "collection": "events"
@@ -22492,12 +22492,26 @@
    "encounters": [
     {
      "identityKey": "818:gmax:none",
+     "method": "max",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "818:gmax:none",
      "method": "other",
      "activityId": "main",
      "access": "unknown"
     }
    ],
    "groups": {
+    "max": [
+     {
+      "identityKey": "818:gmax:none",
+      "method": "max",
+      "activityId": "main",
+      "access": "unknown"
+     }
+    ],
     "other": [
      {
       "identityKey": "818:gmax:none",
@@ -43656,7 +43670,7 @@
     },
     "imageReviewed": true,
     "contentHash": "5ef2469d0bea8fc2039b70990141252fa3192ca3c7909b2b4a02b856cb222a87",
-    "revision": 308,
+    "revision": 310,
     "amended": true,
     "native": false,
     "collection": "source-details"
@@ -79466,14 +79480,30 @@
      "end": "2026-12-07T20:00"
     },
     "imageReviewed": true,
-    "contentHash": "91ad3197330a11e7842a14164f1ad25e9a1706acd41795cb14b986308ac52f50",
-    "revision": 9,
+    "contentHash": "096dcc10e6bf25831cc778de08f9285da0ca5b291bc8e18e57fcaec369a56d38",
+    "revision": 10,
     "amended": false,
     "native": false,
     "collection": "events"
    },
    "schedule": null,
-   "activities": [],
+   "activities": [
+    {
+     "id": "src-wild-20261204-1000-202612072000",
+     "kind": "day",
+     "presentation": "schedule",
+     "encounterMethod": "wild",
+     "title": "Friday, 4 Dec – Monday, 7 Dec · Wild encounters",
+     "phaseDate": "2026-12-04",
+     "phaseEndDate": "2026-12-07",
+     "schedule": {
+      "start": "2026-12-04T10:00",
+      "end": "2026-12-07T20:00",
+      "timeBasis": "player-local"
+     },
+     "sourceUrl": "https://leekduck.com/events/tropical-paradise-2026/"
+    }
+   ],
    "bonuses": [
     "GO Pass Rank 10: 2x Raid XP",
     "GO Pass Rank 20: 5x Mega Energy with a Slowpoke-family buddy",
@@ -80608,6 +80638,32 @@
      "collectionName": "Frillish"
     },
     {
+     "key": "592:female:none",
+     "speciesId": "592",
+     "formId": "female",
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Female Frillish",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Female Frillish"
+    },
+    {
+     "key": "592:male:none",
+     "speciesId": "592",
+     "formId": "male",
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Male Frillish",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Male Frillish"
+    },
+    {
      "key": "722:base:none",
      "speciesId": "722",
      "formId": null,
@@ -80721,6 +80777,18 @@
     },
     {
      "identityKey": "592:base:none",
+     "method": "raid",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "592:female:none",
+     "method": "raid",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "592:male:none",
      "method": "raid",
      "activityId": "main",
      "access": "unknown"
@@ -80850,6 +80918,30 @@
      "method": "wild",
      "activityId": "main",
      "access": "unknown"
+    },
+    {
+     "identityKey": "103:alola:none",
+     "method": "wild",
+     "activityId": "src-wild-20261204-1000-202612072000",
+     "access": "If you're lucky"
+    },
+    {
+     "identityKey": "187:base:none",
+     "method": "wild",
+     "activityId": "src-wild-20261204-1000-202612072000",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "270:base:none",
+     "method": "wild",
+     "activityId": "src-wild-20261204-1000-202612072000",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "285:base:none",
+     "method": "wild",
+     "activityId": "src-wild-20261204-1000-202612072000",
+     "access": "unknown"
     }
    ],
    "groups": {
@@ -80862,6 +80954,18 @@
      },
      {
       "identityKey": "592:base:none",
+      "method": "raid",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "592:female:none",
+      "method": "raid",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "592:male:none",
       "method": "raid",
       "activityId": "main",
       "access": "unknown"
@@ -80992,6 +81096,30 @@
       "identityKey": "90:base:none",
       "method": "wild",
       "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "103:alola:none",
+      "method": "wild",
+      "activityId": "src-wild-20261204-1000-202612072000",
+      "access": "If you're lucky"
+     },
+     {
+      "identityKey": "187:base:none",
+      "method": "wild",
+      "activityId": "src-wild-20261204-1000-202612072000",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "270:base:none",
+      "method": "wild",
+      "activityId": "src-wild-20261204-1000-202612072000",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "285:base:none",
+      "method": "wild",
+      "activityId": "src-wild-20261204-1000-202612072000",
       "access": "unknown"
      }
     ]
@@ -99153,7 +99281,7 @@
      "end": "2027-04-11"
     },
     "contentHash": "84950064738e11a798ef98f9fd6ab913640b138fb1594e38612f64db09c4dd24",
-    "revision": 276,
+    "revision": 278,
     "amended": true,
     "native": false,
     "collection": "world-events"
