@@ -285,3 +285,17 @@ test("a peer day heading alone does not establish its encounter method", () => {
     ["785:base:none","main"],["52:base:none","src-wild-20270228"]
   ]);
 });
+
+test("a higher level date resets earlier shared method evidence", () => {
+  const span={start:"2027-02-27T10:00",end:"2027-02-28T18:00"};
+  const source=[
+    L("h","Five-Star Raids — Both Days",3), L("li","Tapu Koko"),
+    L("h","Saturday, February 27",2), L("li","Lunala"),
+    L("h","Wild encounters",3), L("li","Meowth")
+  ];
+  const extracted=extractEncounters(source,{dex,span});
+  assert.deepEqual(extracted.encounters.map(e=>[e.identityKey,e.activityId]),[
+    ["785:base:none","main"],["52:base:none","src-wild-20270227"]
+  ]);
+  assert.equal(extracted.activities[0].additional,undefined);
+});

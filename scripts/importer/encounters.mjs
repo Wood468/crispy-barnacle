@@ -41,7 +41,7 @@ function readEncounters(lines,{dex=[],names=[],costumes=[],costumeCodes=new Map(
   const id='src-'+m+'-'+ph.date.replace(/-/g,'')+
    (label&&methodForHeading(ph.label)!==m?'-'+label:'')+
    (ph.schedule?'-'+ph.schedule.start.slice(11,16).replace(':','')+'-'+ph.schedule.end.slice(0,10).replace(/-/g,'')+ph.schedule.end.slice(11,16).replace(':',''):'');
-  if(!activities.has(id))activities.set(id,{id,kind:'day',presentation:'schedule',encounterMethod:m,title:ph.prefix+' · '+(ph.label||METHOD_LABEL[m]||m),phaseDate:ph.date,...(ph.endDate?{phaseEndDate:ph.endDate}:{}),...(ph.additional?{additional:true}:{}),...(ph.schedule?{schedule:ph.schedule}:{}),...(sourceUrl?{sourceUrl}:{})});
+  if(!activities.has(id))activities.set(id,{id,kind:'day',presentation:'schedule',encounterMethod:m,title:ph.prefix+' · '+(ph.label||METHOD_LABEL[m]||m),phaseDate:ph.date,...(ph.endDate?{phaseEndDate:ph.endDate}:{}),...(ph.additional||ph.sharedMethod===m?{additional:true}:{}),...(ph.schedule?{schedule:ph.schedule}:{}),...(sourceUrl?{sourceUrl}:{})});
   return id;
  }
  const addEdge=(identityKey,m,ph)=>{
@@ -66,7 +66,8 @@ function readEncounters(lines,{dex=[],names=[],costumes=[],costumeCodes=new Map(
       // A shared method heading explicitly covers the event. The peer dates
       // immediately following it are subdivisions of that same section.
       retainPeerMethod=sharedHeading&&(line.level||2)===methodLevel;
-      phase={...ph,origin:'h',level:line.level||2,...(sharedHeading?{additional:true}:{})};
+      const sharedMethod=sharedHeading&&(line.level||2)>=methodLevel?method:null;
+      phase={...ph,origin:'h',level:line.level||2,...(sharedMethod?{sharedMethod}:{})};
      }else if(unresolvedMarker(line.text)){
       retainPeerMethod=sharedHeading&&(line.level||2)===methodLevel;
       phase={unresolved:line.text.slice(0,120),origin:'h',level:line.level||2};
