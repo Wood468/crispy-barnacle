@@ -88,6 +88,15 @@ function buildCatalogue(input){
   for(const alias of patch.aliases||[]){if(rules.has(alias)&&rules.get(alias)!==id)throw Error('Conflicting correction alias: '+alias);rules.set(alias,id);}
  }
  function urls(model){return new Set((model.sources||[]).filter(s=>s.url&&!L.isPrivateLink(s.url)).map(s=>key(s.url)).filter(Boolean));}
+ function knownWindow(model){
+  const dates=model.schedule||model.internalValidation?.legacyDates||{};
+  const start=String(dates.start||'').slice(0,10),end=String(dates.end||'').slice(0,10);
+  return /^\d{4}-\d{2}-\d{2}$/.test(start)&&/^\d{4}-\d{2}-\d{2}$/.test(end)?{start,end}:null;
+ }
+ function separateOccurrences(a,b){
+  const x=knownWindow(a),y=knownWindow(b);
+  return x&&y&&(x.end<y.start||y.end<x.start);
+ }
  function samePublishedEvent(a,b){
   const x=a.internalValidation?.legacyDates||a.schedule||{},y=b.internalValidation?.legacyDates||b.schedule||{};
   if(!x.start||!x.end||x.start!==y.start||x.end!==y.end||a.family!==b.family||a.attendance!==b.attendance||JSON.stringify(a.location)!==JSON.stringify(b.location))return false;
@@ -108,15 +117,31 @@ function buildCatalogue(input){
   const correctedId=rules.get(String(raw.id))||String(raw.id),patch=corrections[correctedId];
   if(patch)raw={...raw,...patch,schedule:raw.schedule||patch.schedule,pokemon:raw.pokemon||patch.pokemon,id:correctedId,aliases:[...(raw.aliases||[]),...(patch.aliases||[]),...(correctionAliases[correctedId]||[]),...(String(raw.id)!==correctedId?[String(raw.id)]:[])]};
   let model=A.adapt(raw,d,i);if(d&&Object.prototype.hasOwnProperty.call(d,'imageProvenance'))model=C.normalize({...model,image:d.image||null,internalValidation:{...model.internalValidation,imageReviewed:true}});if(d&&d.image&&!Object.prototype.hasOwnProperty.call(d,'imageProvenance'))model=C.normalize({...model,internalValidation:{...model.internalValidation,imageUnattributed:true}});const originalId=model.eventId;
-  let canonical=rules.get(originalId)||(oldIndex.resolve(originalId)||{}).eventId;if(canonical===originalId)canonical=null;
+  const priorOwner=oldIndex.resolve(originalId);
+  const currentOwner=priorOwner&&out.get(priorOwner.eventId);
+  let canonical=rules.get(originalId);
+  if(!canonical&&priorOwner&&!separateOccurrences(currentOwner||priorOwner,model))canonical=priorOwner.eventId;
+  if(canonical===originalId)canonical=null;
   if(!canonical){const matches=[...out.values()].filter(e=>samePublishedEvent(e,model));if(matches.length===1)canonical=matches[0].eventId;}
   if(canonical&&canonical!==model.eventId)model=C.normalize({...model,eventId:canonical,aliases:[...(model.aliases||[]),originalId]});
-  const prior=old.get(model.eventId),existing=out.get(model.eventId);
+  const previousModel=old.get(model.eventId),existing=out.get(model.eventId);
+  const prior=previousModel&&!separateOccurrences(previousModel,model)?previousModel:null;
+  if(previousModel&&!prior&&collection==='events'){
+   const own=urls(model);
+   const aliases=(previousModel.aliases||[]).filter(alias=>{
+    const world=(input.world?.events||[]).find(event=>event.id===alias);
+    if(!world)return false;
+    const candidate=A.adapt({...world,s:world.start,e:world.end});
+    return !separateOccurrences(candidate,model)||[...urls(candidate)].some(url=>own.has(url));
+   });
+   const exactDetailAliases=(raw.detailIds||[]).filter(alias=>(previousModel.aliases||[]).includes(alias));
+   model=C.normalize({...model,aliases:[...new Set([...model.aliases,...exactDetailAliases,...aliases])]});
+  }
   let merged=existing?A.retain(existing,model):A.retain(prior,model);
   /* A details-only record is typed 'reference'; joining it to a dated announcement must not demote the event's status. */
   for(const earlier of [existing,prior])if(merged.lifecycle==='reference'&&earlier&&earlier.lifecycle&&earlier.lifecycle!=='reference'){merged.lifecycle=earlier.lifecycle;break;}
-  const hash=digest(merged),priorHash=prior&&digest(prior);
-  merged.internalValidation={...merged.internalValidation,contentHash:hash,revision:prior?(prior.internalValidation?.revision||1)+(priorHash!==hash?1:0):1,amended:!!prior&&priorHash!==hash,native:!!(raw.schemaVersion===1||existing?.internalValidation?.native),collection:existing?.internalValidation?.collection||collection};
+  const hash=digest(merged),priorHash=previousModel&&digest(previousModel);
+  merged.internalValidation={...merged.internalValidation,contentHash:hash,revision:previousModel?(previousModel.internalValidation?.revision||1)+(priorHash!==hash?1:0):1,amended:!!previousModel&&priorHash!==hash,native:!!(raw.schemaVersion===1||existing?.internalValidation?.native),collection:existing?.internalValidation?.collection||collection};
   out.set(merged.eventId,merged);
  }
  function add(raw,collection){try{addRecord(raw,collection);}catch(error){rejections.push({eventId:raw&&(raw.eventId||raw.id)||null,collection,error:error.message});}}

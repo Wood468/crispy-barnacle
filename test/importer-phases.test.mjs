@@ -1,5 +1,5 @@
 // Multi-day and multi-phase events: the importer splits per-day Pokémon lists into dated activities.
-// Kept out of the importer gate in event-importer.yml on purpose: these checks can never block the hourly import.
+// Deterministic fixtures also run before the hourly importer reads live sources.
 import test from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
@@ -7,7 +7,7 @@ import { phaseMarker, endsPhase, isRare } from "../scripts/importer/phases.mjs";
 import { clockRange, scheduleFromText } from "../scripts/importer/schedule-text.mjs";
 import { scheduleFromText as reexported } from "../scripts/importer/announcements.mjs";
 import { extractEncounters, mergeEncounters } from "../scripts/importer/encounters.mjs";
-import { undividedPhaseEvents } from "../scripts/importer/run.mjs";
+import { retainSourcePhases, undividedPhaseEvents } from "../scripts/importer/run.mjs";
 
 const dex = JSON.parse(readFileSync(new URL("../public/dex.json", import.meta.url), "utf8"));
 const L = (t, text, level) => ({ t, text, ...(level ? { level } : {}) });
@@ -38,18 +38,18 @@ test("scheduleFromText still comes from announcements.mjs and clockRange reads o
 test("December Community Day: each day's list becomes its own dated activity, rare Pokémon marked", () => {
   const r = extractEncounters(deccd, { dex, span: ccdSpan, sourceUrl: LD });
   assert.deepEqual(r.activities.map(a => [a.id, a.schedule.start, a.schedule.end, a.title, a.kind, a.presentation, a.encounterMethod, a.sourceUrl]), [
-    ["src-wild-20261212", "2026-12-12T14:00", "2026-12-12T17:00", "Saturday, 12 Dec · Wild encounters", "day", "schedule", "wild", LD],
-    ["src-wild-20261213", "2026-12-13T14:00", "2026-12-13T17:00", "Sunday, 13 Dec · Wild encounters", "day", "schedule", "wild", LD]
+    ["src-wild-20261212-1400-202612121700", "2026-12-12T14:00", "2026-12-12T17:00", "Saturday, 12 Dec · Wild encounters", "day", "schedule", "wild", LD],
+    ["src-wild-20261213-1400-202612131700", "2026-12-13T14:00", "2026-12-13T17:00", "Sunday, 13 Dec · Wild encounters", "day", "schedule", "wild", LD]
   ]);
   const e = by(r);
-  assert.equal(e["37|wild"].activityId, "src-wild-20261212");
+  assert.equal(e["37|wild"].activityId, "src-wild-20261212-1400-202612121700");
   assert.equal(e["37|wild"].access, "unknown");
-  assert.equal(e["393|wild"].activityId, "src-wild-20261212");
+  assert.equal(e["393|wild"].activityId, "src-wild-20261212-1400-202612121700");
   assert.equal(e["393|wild"].access, "If you're lucky");
-  assert.equal(e["570|wild"].activityId, "src-wild-20261213");
+  assert.equal(e["570|wild"].activityId, "src-wild-20261213-1400-202612131700");
   assert.equal(e["443|wild"].access, "If you're lucky");
   assert.equal(e["633|wild"].access, "If you're lucky");
-  assert.equal(e["633|wild"].activityId, "src-wild-20261213");
+  assert.equal(e["633|wild"].activityId, "src-wild-20261213-1400-202612131700");
   assert.equal(r.encounters.filter(x => x.activityId === "main").length, 0, "no undated wild edges");
 });
 
@@ -60,7 +60,7 @@ test("lines about every day are not markers and close a phase", () => {
   const lines = [L("h", "Wild encounters", 2), L("p", deccd[4].text), L("li", "Vulpix"),
     L("p", "Outside of these times, any of the featured Pokémon may appear on either Saturday or Sunday!"), L("li", "Zorua")];
   const e = by(extractEncounters(lines, { dex, span: ccdSpan }));
-  assert.equal(e["37|wild"].activityId, "src-wild-20261212");
+  assert.equal(e["37|wild"].activityId, "src-wild-20261212-1400-202612121700");
   assert.equal(e["570|wild"].activityId, "main");
 });
 
@@ -71,12 +71,12 @@ test("Into the Wild: label lines set the method, and the section's time range is
     L("h", "Raids", 2), L("li", "Raid Hour: Monday, November 9 Crowned Sword Zacian*"), L("li", "Five-Star Raids Zamazenta")];
   const r = extractEncounters(lines, { dex, span });
   const acts = Object.fromEntries(r.activities.map(a => [a.id, a]));
-  assert.deepEqual(acts["src-max-20261111"].schedule, { start: "2026-11-11T18:00", end: "2026-11-11T19:00", timeBasis: "player-local" });
-  assert.equal(acts["src-max-20261111"].title, "Wednesday, 11 Nov · Five-Star Max Battles");
+  assert.deepEqual(acts["src-max-20261111-1800-202611111900"].schedule, { start: "2026-11-11T18:00", end: "2026-11-11T19:00", timeBasis: "player-local" });
+  assert.equal(acts["src-max-20261111-1800-202611111900"].title, "Wednesday, 11 Nov · Five-Star Max Battles");
   assert.equal(acts["src-raid-20261109"].title, "Monday, 9 Nov · Raid Hour");
-  assert.equal(acts["src-raid-20261109"].schedule.start, "2026-11-09T10:00", "no time given: the event's daily hours");
+  assert.equal(acts["src-raid-20261109"].schedule, undefined, "an overall event window does not specify Raid Hour times");
   const e = by(r);
-  assert.equal(e["379|max"].activityId, "src-max-20261111");
+  assert.equal(e["379|max"].activityId, "src-max-20261111-1800-202611111900");
   assert.equal(e["888|raid"].activityId, "src-raid-20261109");
   assert.equal(e["889|raid"].activityId, "main", "a label line is a phase of its own line only");
 });
@@ -87,7 +87,8 @@ test("Day N headings date from the span start; a day past the span is ignored", 
     L("h", "Day 3", 2), L("h", "Wild encounters", 3), L("li", "Gible")];
   const r = extractEncounters(lines, { dex, span: ccdSpan });
   assert.deepEqual(r.activities.map(a => [a.id, a.title]), [["src-wild-20261212", "Day 1 · Wild encounters"], ["src-wild-20261213", "Day 2 · Wild encounters"]]);
-  assert.equal(by(r)["443|wild"].activityId, "main");
+  assert.equal(by(r)["443|wild"], undefined);
+  assert.deepEqual(r.unresolvedPhases.map(x=>[x.method,x.heading]), [["wild","Day 3"]]);
 });
 
 test("weekday-only headings need exactly one matching date; a wrong weekday is ignored", () => {
@@ -109,11 +110,11 @@ test("ticket, claim and expiry lines are never phases", () => {
   assert.equal(phaseMarker("Ticketing: Saturday, December 12 Event ticket available", { span: ccdSpan }), null);
 });
 
-test("a dated line with only bonuses creates no activity", () => {
+test("a dated bonus creates an activity without creating a Pokémon encounter", () => {
   const lines = [L("h", "Event bonuses", 2), L("p", "These bonuses will be available on Saturday, December 12, 2026."), L("li", "3× Stardust for catching Pokémon"),
     L("h", "Wild encounters", 2), L("li", "Vulpix")];
   const r = extractEncounters(lines, { dex, span: ccdSpan });
-  assert.deepEqual(r.activities, []);
+  assert.deepEqual(r.activities.map(a=>[a.phaseDate,a.notes]), [["2026-12-12",["3× Stardust for catching Pokémon"]]]);
   assert.equal(by(r)["37|wild"].activityId, "main");
 });
 
@@ -127,12 +128,9 @@ test("the Shiny footnote is not a rare lead-in; rare applies on one-day events t
   assert.deepEqual(r.activities, []);
 });
 
-test("a failure while reading phases falls back to the one-list result", () => {
-  const span = { get start() { throw new Error("boom"); }, end: "2026-12-13" };
-  const r = extractEncounters(deccd, { dex, span });
-  assert.ok(r.encounters.length > 5);
-  assert.ok(r.encounters.every(e => e.activityId === "main"));
-  assert.deepEqual(r.activities, []);
+test("an invalid phase schedule fails closed instead of flattening", () => {
+  const span = { get start() { throw new Error("invalid schedule"); }, end: "2026-12-13" };
+  assert.throws(() => extractEncounters(deccd, { dex, span }), /invalid schedule/);
 });
 
 test("merge: one activity per id, the official one wins, and the undated edge for a dated Pokémon goes", () => {
@@ -142,14 +140,14 @@ test("merge: one activity per id, the official one wins, and the undated edge fo
     encounters: [{ identityKey: "37:base:none", method: "wild", activityId: "main", access: "unknown" }, { identityKey: "393:base:none", method: "wild", activityId: "main", access: lucky }],
     activities: [] } } };
   const ld = extractEncounters(deccd, { dex, span: ccdSpan, sourceUrl: LD });
-  const officialDay = { ...ld.activities[0], title: "Official Saturday", sourceUrl: "https://pokemongo.com/news/community-day-december-2026/" };
+  const officialDay = { ...ld.activities[0], title: "Saturday, 12 Dec · Wild encounters", sourceUrl: "https://pokemongo.com/news/community-day-december-2026/" };
   official.fields.eventEncounters.activities = [officialDay];
-  official.fields.eventEncounters.encounters.push({ identityKey: "37:base:none", method: "wild", activityId: "src-wild-20261212", access: "unknown" });
+  official.fields.eventEncounters.encounters.push({ identityKey: "37:base:none", method: "wild", activityId: "src-wild-20261212-1400-202612121700", access: "unknown" });
   const merged = mergeEncounters([{ source: { id: "leekduck", trust: "community" }, fields: { eventEncounters: ld } }, official], { span: ccdSpan });
-  assert.deepEqual(merged.activities.map(a => a.id), ["src-wild-20261212", "src-wild-20261213"]);
-  assert.equal(merged.activities[0].title, "Official Saturday");
+  assert.deepEqual(merged.activities.map(a => a.id), ["src-wild-20261212-1400-202612121700", "src-wild-20261213-1400-202612131700"]);
+  assert.equal(merged.activities[0].sourceUrl, officialDay.sourceUrl);
   assert.equal(merged.encounters.filter(e => e.activityId === "main").length, 0);
-  assert.deepEqual(merged.encounters.filter(e => e.identityKey === "393:base:none").map(e => e.activityId + "|" + e.access), ["src-wild-20261212|" + lucky]);
+  assert.deepEqual(merged.encounters.filter(e => e.identityKey === "393:base:none").map(e => e.activityId + "|" + e.access), ["src-wild-20261212-1400-202612121700|" + lucky]);
 });
 
 test("warning lists a split-looking multi-day event with one list, and nothing else", () => {
@@ -158,7 +156,7 @@ test("warning lists a split-looking multi-day event with one list, and nothing e
   const byEvent = new Map([["a", ev("a", "2026-12-12T10:00", "2026-12-13T17:00")], ["b", ev("b", "2026-12-12T10:00", "2026-12-12T17:00")],
     ["c", ev("c", "2026-11-01", "2026-11-02")], ["d", ev("d", "2026-12-12", "2026-12-14")], ["e", ev("e", "2026-12-12", "2026-12-14")],
     ["f", ev("f", "2026-12-12", "2026-12-14")], ["g", { ...ev("g", "2026-12-12", "2026-12-14"), results: [{ fields: { eventEncounters: { phaseHints: [] } } }] }]]);
-  const out = { a: flat, b: flat, c: flat, d: flat, e: flat, f: { encounters: [{ ...flat.encounters[0], activityId: "src-wild-20261212" }] }, g: flat };
+  const out = { a: flat, b: flat, c: flat, d: flat, e: flat, f: { encounters: [{ ...flat.encounters[0], activityId: "src-wild-20261212-1400-202612121700" }] }, g: flat };
   const list = undividedPhaseEvents({ byEvent, out, curatedById: new Map([["d", { activities: [{ id: "x" }] }]]), rotationEventIds: new Set(["e"]), today: "2026-12-03" });
   assert.deepEqual(list, [{ id: "a", name: "a name", hints: ["Day 1"] }]);
 });
@@ -182,16 +180,15 @@ test("an unmatched announcement splits its days using the page's JSON-LD dates",
   const ld = { "@context": "https://schema.org", "@type": "Event", name: "Test Days", startDate: "2027-06-12T14:00:00", endDate: "2027-06-13T17:00:00", eventSchedule: { scheduleTimezone: "America/New_York" } };
   const html = `<html><head><script type="application/ld+json">${JSON.stringify(ld)}</script></head><body><main><h2>Spawns</h2><p>The following Pokémon will be featured on Saturday, June 12, 2027, from 2:00 p.m. to 5:00 p.m. local time.</p><ul><li>Vulpix</li></ul><p>The following Pokémon will be featured on Sunday, June 13, 2027, from 2:00 p.m. to 5:00 p.m. local time.</p><ul><li>Zorua</li></ul></main></body></html>`;
   const a = announcementFromPage({ url: "https://leekduck.com/events/test-days-2027/", source: "leekduck", title: "Test Days", html, fields: {} }, { dex });
-  assert.deepEqual(a.activities.map(x => x.id), ["src-wild-20270612", "src-wild-20270613"]);
-  assert.deepEqual(a.encounters.map(e => e.activityId), ["src-wild-20270612", "src-wild-20270613"]);
+  assert.deepEqual(a.activities.map(x => x.id), ["src-wild-20270612-1400-202706121700", "src-wild-20270613-1400-202706131700"]);
+  assert.equal(a.activities[0].schedule.timeZone,"America/New_York");
+  assert.deepEqual(a.encounters.map(e => e.activityId), ["src-wild-20270612-1400-202706121700", "src-wild-20270613-1400-202706131700"]);
 });
 
-test("merge falls back to one undated list when a source day is refused", () => {
+test("merge rejects an invalid activity instead of publishing a combined roster", () => {
   const ld = extractEncounters(deccd, { dex, span: ccdSpan });
   const bad = { ...ld, activities: [{ ...ld.activities[0], parentId: "nowhere" }, ld.activities[1]] };
-  const merged = mergeEncounters([{ source: { id: "leekduck", trust: "community" }, fields: { eventEncounters: bad } }]);
-  assert.deepEqual(merged.activities, []);
-  assert.ok(merged.encounters.length > 5 && merged.encounters.every(e => e.activityId === "main"));
+  assert.throws(() => mergeEncounters([{ source: { id: "leekduck", trust: "community" }, fields: { eventEncounters: bad } }]), /Unknown activity parent/);
 });
 
 test("merge keeps an all-week raid boss undated when one Raid Hour also dates it", () => {
@@ -202,4 +199,31 @@ test("merge keeps an all-week raid boss undated when one Raid Hour also dates it
   assert.deepEqual(merged.activities.map(a => a.id), ["src-raid-20261109"]);
   const noSpan = mergeEncounters([{ source: { id: "official", trust: "official" }, fields: { eventEncounters: extractEncounters(deccd, { dex, span: ccdSpan }) } }]);
   assert.ok(noSpan.encounters.every(e => e.activityId !== "main"), "nothing undated to drop in a fully dated page");
+});
+
+test("explicit dates and named phases preserve identities and missing hours", () => {
+  const span = { start: "2026-12-31", end: "2027-01-02", timeZone: "America/New_York" };
+  const r = extractEncounters([
+    L("h", "Morning phase: December 31, 2026 from 9:00 a.m. to 11:00 a.m.", 2),
+    L("h", "Incense", 3), L("li", "Vulpix"),
+    L("h", "Evening phase: December 31, 2026 from 6:00 p.m. to 8:00 p.m.", 2),
+    L("h", "Incense", 3), L("li", "Zorua"),
+    L("h", "January 1, 2027", 2), L("h", "7 km Eggs", 3), L("li", "Gible")
+  ], { dex, span, sourceUrl: LD });
+  assert.deepEqual(r.activities.map(a=>[a.encounterMethod,a.phaseDate,a.schedule?.start,a.schedule?.timeZone]), [
+    ["incense","2026-12-31","2026-12-31T09:00","America/New_York"],
+    ["incense","2026-12-31","2026-12-31T18:00","America/New_York"],
+    ["egg","2027-01-01",undefined,undefined]
+  ]);
+  assert.equal(new Set(r.encounters.map(e=>e.activityId)).size,3);
+});
+
+test("unresolved extraction retains the verified day in the same occurrence", () => {
+  const old = extractEncounters(deccd, { dex, span: ccdSpan, sourceUrl: LD });
+  const flat = extractEncounters([L("h","Wild encounters",2), L("li","Meowth")], { dex, span: ccdSpan, sourceUrl: LD });
+  const result = retainSourcePhases(old,flat,ccdSpan,[{source:{url:LD},fields:{eventEncounters:flat}}]);
+  assert.deepEqual(result.activities,old.activities);
+  assert.ok(result.encounters.every(e=>e.activityId!=="main"));
+  const reused = retainSourcePhases(old,flat,{start:"2027-12-12",end:"2027-12-13"},[]);
+  assert.equal(reused,flat);
 });

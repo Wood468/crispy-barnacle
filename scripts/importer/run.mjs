@@ -95,9 +95,10 @@ export async function appEvents() {
         existing.link = link || existing.link;
         existing.start = e.s || existing.start;
         existing.end = e.e || existing.end;
+        existing.timeZone = e.schedule?.timeZone || e.timeZone || e.timezone;
         existing.detailIds = detailIds;
         existing.activities = Array.isArray(e.activities) ? e.activities : [];
-      } else evs.push({ id: e.id, t: e.t, link, start: e.s, end: e.e, detailIds, activities: Array.isArray(e.activities) ? e.activities : [], curated: true });
+      } else evs.push({ id: e.id, t: e.t, link, start: e.s, end: e.e, timeZone: e.schedule?.timeZone || e.timeZone || e.timezone, detailIds, activities: Array.isArray(e.activities) ? e.activities : [], curated: true });
     }
   } catch { /* no snapshot */ }
   return evs;
@@ -559,6 +560,12 @@ export function undividedPhaseEvents({ byEvent, out, curatedById = new Map(), ro
   for (const [id, { event, results }] of byEvent) {
     const start = String(event?.start || "").slice(0, 10), end = String(event?.end || "").slice(0, 10);
     if (!/^\d{4}-\d{2}-\d{2}$/.test(start) || !/^\d{4}-\d{2}-\d{2}$/.test(end) || start >= end || end < today) continue;
+    const unresolved = (results || []).flatMap(r => r.fields?.eventEncounters?.unresolvedPhases || []);
+    if (unresolved.length) {
+      list.push({ id, name: event.t || out[id]?.name || id, hints: unresolved.slice(0, 3).map(r => r.heading), unresolved: unresolved.slice(0, 3) });
+      if (list.length >= 20) break;
+      continue;
+    }
     const encounters = out[id]?.encounters || [];
     if (!encounters.length || encounters.some(e => e.activityId && e.activityId !== "main")) continue;
     const hints = (results || []).flatMap(r => r.fields?.eventEncounters?.phaseHints || []);
@@ -570,6 +577,34 @@ export function undividedPhaseEvents({ byEvent, out, curatedById = new Map(), ro
     if (list.length >= 20) break;
   }
   return list;
+}
+
+// Retain dated encounter data from the same occurrence when the source
+// cannot be read or parsing leaves its scope unresolved.
+export function retainSourcePhases(previous, next, event, results) {
+  const span = eventWindow(event);
+  if (!span) return next;
+  const attempted = new Map(results.map(r => [r.source?.url, r.fields?.eventEncounters]));
+  const fresh = new Map((next.activities || []).map(a => [a.id, a]));
+  const carried = (previous?.activities || []).filter(a => {
+    const date = a.phaseDate || a.schedule?.start?.slice(0, 10);
+    if (!a.id?.startsWith("src-") || !a.sourceUrl || !date || date < span.start || date > span.end) return false;
+    if (fresh.has(a.id)) return false;
+    const parsed = attempted.get(a.sourceUrl);
+    const replacement = parsed?.activities?.some(b =>
+      a.phaseDate === b.phaseDate && a.encounterMethod === b.encounterMethod && a.title === b.title &&
+      !(parsed.unresolvedPhases || []).some(row => row.method === a.encounterMethod));
+    return !replacement;
+  });
+  if (!carried.length) return next;
+  const ids = new Set(carried.map(a => a.id));
+  const restored = (previous.encounters || []).filter(e => ids.has(e.activityId));
+  const keys = new Set(restored.map(e => e.identityKey));
+  const pokemon = new Map((previous.pokemon || []).filter(p => keys.has(p.key)).map(p => [p.key, p]));
+  (next.pokemon || []).forEach(p => pokemon.set(p.key, p));
+  const methods = new Set(carried.map(a => a.encounterMethod));
+  const encounters = (next.encounters || []).filter(e => e.activityId !== "main" || !methods.has(e.method));
+  return { ...next, activities: [...fresh.values(), ...carried], pokemon: [...pokemon.values()], encounters: [...encounters, ...restored] };
 }
 
 async function main() {
@@ -631,7 +666,7 @@ async function main() {
     if (!hit) { unmatched.push({ source: p.source, title: p.title, url: p.url }); continue; }
     const arr = byEvent.get(hit.event.id) || { event: hit.event, results: [] };
     const s = SOURCES.find(x => x.id === p.source);
-    p.fields.eventEncounters=extractEncounters(p.html,{dex,names:rewardOptions.pokemonNames,costumes:costumeNames,costumeCodes,span:{start:hit.event.start,end:hit.event.end},sourceUrl:p.url});
+    p.fields.eventEncounters=extractEncounters(p.html,{dex,names:rewardOptions.pokemonNames,costumes:costumeNames,costumeCodes,span:{start:hit.event.start,end:hit.event.end,timeZone:hit.event.timeZone},sourceUrl:p.url,featuredMethod:/\bcommunity day\b/i.test(hit.event.t)?'wild':null});
     arr.results.push({ image:posterFromHtml(p.html,p.url), source: { id: s.id, name: s.name, trust: s.trust, url: p.url }, fields: p.fields });
     byEvent.set(hit.event.id, arr);
   }
@@ -713,7 +748,10 @@ async function main() {
   }
   for (const [id, { event, results }] of byEvent) {
     const activitySchedule = sourceBackedActivitiesFor(id, event, curatedById);
-    const merged = { ...mergeSources(results), ...reconcileActivityEncounters(mergeEncounters(results, { span: { start: event.start, end: event.end } }), activitySchedule, {dex,names:rewardOptions.pokemonNames,costumes:costumeNames,costumeCodes,span:{ start: event.start, end: event.end }}) };
+    const parsed = reconcileActivityEncounters(mergeEncounters(results), activitySchedule,
+      {dex,names:rewardOptions.pokemonNames,costumes:costumeNames,costumeCodes});
+    const { unresolvedPhases, ...retainedPhases } = retainSourcePhases(old[id], parsed, event, results);
+    const merged = { ...mergeSources(results), ...retainedPhases };
     const selected = selectArtwork(event, results, { retrievedAt: now });
     // A temporary source outage must not erase previously verified art for the same event.
     const previous = old[id];

@@ -20,12 +20,16 @@ export function announcementFromPage(page,options={}){
  // Ticketing, app and feature news is not an event, even when it names one ("... just in time for Pokémon GO Tour: Alola").
  if(!event&&isNewsNotEvent(title,page.url))return null;
  const slug=url.pathname.split('/').filter(Boolean).pop(),id=source.id+':'+slug;
- const fields=page.fields||{},span=event&&typeof event.startDate==='string'&&typeof event.endDate==='string'?{start:event.startDate,end:event.endDate}:null;
- const extracted=extractEncounters(page.html,{...options,...(span?{span,sourceUrl:page.url}:{})});
+ const fields=page.fields||{};
+ const zone=event?.eventSchedule?.scheduleTimezone;
+ const span=typeof event?.startDate==='string'&&typeof event?.endDate==='string'
+  ?{start:event.startDate,end:event.endDate,timeZone:zone}
+  :scheduleFromText(fields.dates,page.url);
+ const extracted=extractEncounters(page.html,{...options,span,sourceUrl:page.url});
  const location=event&&event.location,place=typeof location==='string'?location:location&&typeof location.name==='string'?location.name:null;
  const dateText=(fields.dates||[]).find(text=>typeof text==='string'&&text.length<=180)||'';
  const statusDeclared=!!(event&&typeof event.eventStatus==='string');
- const raw={schemaVersion:1,eventId:id,title:event&&typeof event.name==='string'?event.name:title,dateText:dateText,family:contract.classify(title),lifecycle:event&&/EventCancelled$/.test(event.eventStatus||'')?'cancelled':event&&/EventPostponed$/.test(event.eventStatus||'')?'postponed':'announced',attendance:event&&/OfflineEventAttendanceMode$/.test(event.eventAttendanceMode||'')?'in-person':'',location:place,image:posterFromHtml(page.html,page.url),pokemon:extracted.pokemon,encounters:extracted.encounters,activities:(extracted.activities||[]).slice(),bonuses:fields.bonuses||[],research:fields.researchTasks||[],tickets:fields.tickets||[],sources:[{id:source.id,name:source.name,trust:source.trust,url:page.url}],internalValidation:{native:true,lifecycleDeclared:statusDeclared,warnings:[],fields:Object.fromEntries(Object.entries(fields).filter(([k,v])=>Array.isArray(v)&&k!=='researchTasks').map(([k,v])=>[k,v.map(text=>({text}))])),legacyDates:{start:event&&typeof event.startDate==='string'?event.startDate:'',end:event&&typeof event.endDate==='string'?event.endDate:''}}};
+ const raw={schemaVersion:1,eventId:id,title:event&&typeof event.name==='string'?event.name:title,dateText:dateText,family:contract.classify(title),lifecycle:event&&/EventCancelled$/.test(event.eventStatus||'')?'cancelled':event&&/EventPostponed$/.test(event.eventStatus||'')?'postponed':'announced',attendance:event&&/OfflineEventAttendanceMode$/.test(event.eventAttendanceMode||'')?'in-person':'',location:place,image:posterFromHtml(page.html,page.url),pokemon:extracted.pokemon,encounters:extracted.encounters,activities:(extracted.activities||[]).slice(),bonuses:fields.bonuses||[],research:fields.researchTasks||[],tickets:fields.tickets||[],sources:[{id:source.id,name:source.name,trust:source.trust,url:page.url}],internalValidation:{native:true,lifecycleDeclared:statusDeclared,warnings:extracted.unresolvedPhases.map(row=>'Unresolved '+row.method+' phase: '+row.heading),fields:Object.fromEntries(Object.entries(fields).filter(([k,v])=>Array.isArray(v)&&k!=='researchTasks').map(([k,v])=>[k,v.map(text=>({text}))])),legacyDates:{start:event&&typeof event.startDate==='string'?event.startDate:'',end:event&&typeof event.endDate==='string'?event.endDate:''}}};
  if(event&&event.startDate&&event.endDate){const start=String(event.startDate),end=String(event.endDate),zone=event.eventSchedule&&event.eventSchedule.scheduleTimezone;if(/(?:Z|[+-]\d{2}:\d{2})$/.test(start)&&/(?:Z|[+-]\d{2}:\d{2})$/.test(end))raw.schedule={start,end,timeBasis:'instant'};else if(zone)raw.schedule={start,end,timeBasis:'local',timeZone:zone};}
  if(event&&event.subEvent){
   const roster=new Map(raw.pokemon.map(p=>[p.key,p])),specific=[];
@@ -44,7 +48,7 @@ export function announcementFromPage(page,options={}){
     raw.activities.push(activity);children(node.subEvent,activity.id);
    });
   }
-  children(event.subEvent);const scoped=new Set(specific.map(e=>e.identityKey+'|'+e.method));raw.pokemon=[...roster.values()];raw.encounters=raw.encounters.filter(e=>!scoped.has(e.identityKey+'|'+e.method)).concat(specific);
+  children(event.subEvent);raw.pokemon=[...roster.values()];raw.encounters=raw.encounters.concat(specific);
  }
  if(event&&event.description)raw.notes=[decode(String(event.description).replace(/<[^>]*>/g,' ')).replace(/\s+/g,' ').trim()];
  if(event&&event.image){const image=[].concat(event.image).map(v=>typeof v==='string'?v:v&&v.url).find(v=>typeof v==='string'&&isAllowedOgImage(v));if(image)raw.image=image;}

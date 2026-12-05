@@ -302,12 +302,21 @@ function placeDetailScore(place) {
   return words.length + (value.includes(",") ? 2 : 0) + (/\([^)]*\)/.test(value) ? 3 : 0);
 }
 
+// Different boss articles from one publisher can overlap completely.
+// Their shared publisher title suffix and battle terminology are no evidence of identity.
+function separateBattlePages(a,b) {
+  if(a?.id!==b?.id||!a?.url||!b?.url||normUrl(a.url)===normUrl(b.url))return false;
+  const battlePage=url=>/\/(?:events|event)\/[^/?#]*(?:raids?|(?:max|raid)-battles?)[^/?#]*/i.test(url);
+  return battlePage(a.url)&&battlePage(b.url);
+}
+
 export function mergeWorld(entries, sources) {
   const out = [];
   for (const e of entries) {
     const src = worldSourceRecord(e, sources);
     const stableId = typeof e.worldId === "string" && /^w-[a-z0-9-]+$/.test(e.worldId) ? e.worldId : "";
     const hit = out.find(o => {
+      if (o.sources.some(prior => separateBattlePages(prior, src))) return false;
       if (!similar(o.name, e.name)) return false;
       if (!!o.ongoing !== !!e.ongoing) return false; // a ticketed day is not the ongoing activity
       if (o.name !== e.name && o.sources.some(x => x.url === src.url)) return false;
@@ -470,7 +479,8 @@ export function collapseWorld(world, rules = null) {
   // Do not collapse an ongoing venue activity with its finite ticketed counterpart.
   const lifecyclePairs = [];
   for (let i = 0; i < dated.length; i++) for (let j = i + 1; j < dated.length; j++) {
-    if (!!dated[i].ongoing !== !!dated[j].ongoing) lifecyclePairs.push([dated[i].id, dated[j].id]);
+    const a=dated[i],b=dated[j];
+    if (!!a.ongoing !== !!b.ongoing || (a.sources||[]).some(x=>(b.sources||[]).some(y=>separateBattlePages(x,y)))) lifecyclePairs.push([a.id,b.id]);
   }
   const safeRules = lifecyclePairs.length
     ? { ...(rules || {}), different: [...((rules || {}).different || []), ...lifecyclePairs] }
