@@ -586,17 +586,25 @@ export function retainSourcePhases(previous, next, event, results) {
   if (!span) return next;
   const attempted = new Map(results.map(r => [r.source?.url, r.fields?.eventEncounters]));
   const fresh = new Map((next.activities || []).map(a => [a.id, a]));
+  const superseded = new Set(previous?.supersededPhaseIds || []);
   const carried = (previous?.activities || []).filter(a => {
     const date = a.phaseDate || a.schedule?.start?.slice(0, 10);
     if (!a.id?.startsWith("src-") || !a.sourceUrl || !date || date < span.start || date > span.end) return false;
-    if (fresh.has(a.id)) return false;
+    if (fresh.has(a.id)) { superseded.delete(a.id); return false; }
     const parsed = attempted.get(a.sourceUrl);
-    const replacement = parsed?.activities?.some(b =>
-      a.phaseDate === b.phaseDate && a.encounterMethod === b.encounterMethod && a.title === b.title &&
-      !(parsed.unresolvedPhases || []).some(row => row.method === a.encounterMethod));
-    return !replacement;
+    const matching = parsed?.activities?.filter(b => fresh.has(b.id) && b.schedule &&
+      a.phaseDate === b.phaseDate && a.encounterMethod === b.encounterMethod && a.title === b.title);
+    const comparable = (previous.activities || []).filter(b => b.sourceUrl === a.sourceUrl &&
+      b.phaseDate === a.phaseDate && b.encounterMethod === a.encounterMethod && b.title === a.title);
+    if (matching?.length === 1 && comparable.length === 1 &&
+        !(parsed.unresolvedPhases || []).some(row => row.method === a.encounterMethod)) {
+      superseded.add(a.id);
+      return false;
+    }
+    return true;
   });
-  if (!carried.length) return next;
+  const phaseChanges = { ...next, ...(superseded.size ? {supersededPhaseIds:[...superseded]} : {}) };
+  if (!carried.length) return phaseChanges;
   const ids = new Set(carried.map(a => a.id));
   const restored = (previous.encounters || []).filter(e => ids.has(e.activityId));
   const keys = new Set(restored.map(e => e.identityKey));
@@ -604,7 +612,7 @@ export function retainSourcePhases(previous, next, event, results) {
   (next.pokemon || []).forEach(p => pokemon.set(p.key, p));
   const methods = new Set(carried.map(a => a.encounterMethod));
   const encounters = (next.encounters || []).filter(e => e.activityId !== "main" || !methods.has(e.method));
-  return { ...next, activities: [...fresh.values(), ...carried], pokemon: [...pokemon.values()], encounters: [...encounters, ...restored] };
+  return { ...phaseChanges, activities: [...fresh.values(), ...carried], pokemon: [...pokemon.values()], encounters: [...encounters, ...restored] };
 }
 
 async function main() {

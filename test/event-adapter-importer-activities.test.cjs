@@ -39,3 +39,14 @@ test('partial snapshots preserve verified source days across extraction gaps',()
   const none=A.retain(prev,A.adapt(base,{pokemon:[{name:'Vulpix'}],encounters:[]},{}));
   assert.deepEqual(none.activities.map(a=>a.id),['src-wild-20270612','src-wild-20270613']);
 });
+
+test('a source-confirmed correction removes only its superseded generated day',()=>{
+  const prev=A.adapt(base,details,{});
+  const oldId='src-wild-20270612',replacement=srcDay('src-wild-20270612-1500','2027-06-12');
+  const next=A.adapt(base,{...details,activities:[replacement,details.activities[1]],
+    encounters:details.encounters.map(e=>e.activityId===oldId?{...e,activityId:replacement.id}:e),
+    supersededPhaseIds:[oldId]},{});
+  const retained=A.retain(prev,next);
+  assert.deepEqual(retained.activities.map(a=>a.id).sort(),[replacement.id,details.activities[1].id].sort());
+  assert.ok(retained.encounters.every(e=>e.activityId!==oldId));
+});

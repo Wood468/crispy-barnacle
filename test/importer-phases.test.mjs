@@ -227,3 +227,13 @@ test("unresolved extraction retains the verified day in the same occurrence", ()
   const reused = retainSourcePhases(old,flat,{start:"2027-12-12",end:"2027-12-13"},[]);
   assert.equal(reused,flat);
 });
+
+test("a unique phase with a corrected clock supersedes its prior generated activity", () => {
+  const old = extractEncounters(deccd, { dex, span: ccdSpan, sourceUrl: LD });
+  const changed = extractEncounters(deccd.map((row,index)=>index===4
+    ?{...row,text:row.text.replace("2:00 p.m.","3:00 p.m.")}:row), { dex, span: ccdSpan, sourceUrl: LD });
+  const next = retainSourcePhases(old,changed,ccdSpan,[{source:{url:LD},fields:{eventEncounters:changed}}]);
+  assert.deepEqual(next.supersededPhaseIds,[old.activities[0].id]);
+  assert.equal(next.activities[0].schedule.start,"2026-12-12T15:00");
+  assert.ok(next.encounters.every(e=>e.activityId!==old.activities[0].id));
+});
