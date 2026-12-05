@@ -1,12 +1,12 @@
 {
- "runAt": "2026-12-05T09:34:15.860Z",
+ "runAt": "2026-12-05T20:58:17.029Z",
  "artworkCoverage": {
-  "selected": 44,
-  "missing": 89,
+  "selected": 46,
+  "missing": 88,
   "legacyUnattributed": 2,
   "bySource": {
    "Pokémon GO (official)": 31,
-   "Leek Duck": 13
+   "Leek Duck": 15
   },
   "missingEvents": [
    {
@@ -369,13 +369,6 @@
     ]
    },
    {
-    "id": "leekduck:pokemon-go-tour-alola-global-2027",
-    "name": "Pokémon GO Tour: Alola - Global 2027",
-    "sources": [
-     "https://leekduck.com/events/pokemon-go-tour-alola-global-2027/"
-    ]
-   },
-   {
     "id": "leekduck:minior-showers-eta-aquariids-2027",
     "name": "Minior Showers: Eta Aquariids 2027",
     "sources": [
@@ -649,7 +642,7 @@
    "error": ""
   },
   "leekduck": {
-   "listed": 57,
+   "listed": 55,
    "error": ""
   },
   "hub": {
@@ -658,9 +651,9 @@
   }
  },
  "pagesRead": 80,
- "events": 135,
+ "events": 136,
  "worldEvents": 62,
- "worldSnapshotUpdated": "2026-12-05T09:34:15.858Z",
+ "worldSnapshotUpdated": "2026-12-05T20:58:17.028Z",
  "worldIds": [
   "w-pokemon-fossil-museum-2026",
   "w-pok-mon-fossil-museum-2026",
@@ -839,16 +832,6 @@
    "source": "official",
    "title": "Get ready for Pokémon GO Wild Area 2026: Global Community meetups in the Asia-Pacific region!",
    "url": "https://pokemongo.com/news/community-meetups-go-wild-area-2026-details-asia-pacific/"
-  },
-  {
-   "source": "leekduck",
-   "title": "Regidrago Raid Hour - Leek Duck | Pokémon GO News and Resources",
-   "url": "https://leekduck.com/events/raidhour20261202/"
-  },
-  {
-   "source": "leekduck",
-   "title": "Wimpod Spotlight Hour - Leek Duck | Pokémon GO News and Resources",
-   "url": "https://leekduck.com/events/pokemonspotlighthour2026-12-03/"
   }
  ],
  "intl": {
@@ -1245,6 +1228,15 @@
    "hints": [
     "** Pokémon featured in five-star raids are part of the Seasonal rotation and will have scheduled appearances, beginning "
    ]
+  },
+  {
+   "id": "leekduck:pokemon-go-tour-alola-global-2027",
+   "name": "Pokémon GO Tour: Alola - Global 2027",
+   "hints": [
+    "All four costumed Pikachu will appear on both Saturday and Sunday.",
+    "Saturday, February 27",
+    "Sunday, February 28"
+   ]
   }
  ],
  "sourceFacetStaging": {
@@ -1252,13 +1244,13 @@
   "publication": "audit-only",
   "sourceId": "leekduck",
   "eligiblePages": 54,
-  "pagesWithFacets": 17,
+  "pagesWithFacets": 19,
   "duplicates": 0,
   "skippedLarge": 0,
   "counts": {
-   "benefits": 87,
+   "benefits": 96,
    "featuredMoves": 0,
-   "researchPrograms": 37,
+   "researchPrograms": 40,
    "unconfirmed": 0
   },
   "examples": [
@@ -1363,14 +1355,26 @@
     "benefitCount": 0,
     "featuredMoveCount": 0,
     "researchProgramCount": 2
+   },
+   {
+    "sourceUrl": "https://leekduck.com/events/ultra-night-pokemon-go-tour-alola-los-angeles-2027/",
+    "benefitCount": 2,
+    "featuredMoveCount": 0,
+    "researchProgramCount": 1
+   },
+   {
+    "sourceUrl": "https://leekduck.com/events/pokemon-go-tour-alola-global-2027/",
+    "benefitCount": 7,
+    "featuredMoveCount": 0,
+    "researchProgramCount": 2
    }
   ],
   "errors": [],
   "canonicalLinks": {
    "publication": "staging-only",
    "eligiblePages": 54,
-   "linkedPages": 51,
-   "unlinkedPages": 3,
+   "linkedPages": 53,
+   "unlinkedPages": 1,
    "ambiguousPages": 0,
    "duplicatePages": 0,
    "rejectedPages": 0,
@@ -1378,14 +1382,6 @@
     {
      "sourceUrl": "https://leekduck.com/events/clone-special-raid-day-2026",
      "expectedAlias": "leekduck:clone-special-raid-day-2026"
-    },
-    {
-     "sourceUrl": "https://leekduck.com/events/pokemonspotlighthour2026-12-03",
-     "expectedAlias": "leekduck:pokemonspotlighthour2026-12-03"
-    },
-    {
-     "sourceUrl": "https://leekduck.com/events/raidhour20261202",
-     "expectedAlias": "leekduck:raidhour20261202"
     }
    ],
    "ambiguousExamples": [],
@@ -1572,10 +1568,10 @@
     }
    ],
    "normalizedCounts": {
-    "events": 51,
-    "benefits": 87,
+    "events": 53,
+    "benefits": 96,
     "featuredMoves": 0,
-    "researchPrograms": 37,
+    "researchPrograms": 40,
     "disputed": 0,
     "unconfirmed": 0,
     "warnings": 0

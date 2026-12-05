@@ -55,7 +55,7 @@ assert isinstance(value.get("candidates"), list) if sys.argv[2]=="registry" else
       elif grep -q '(404)' "$failure"; then
         # One-time input from the last reviewed main snapshot. Unavailable
         # credentials/network never qualify as a missing private object.
-        seed=03afc5f11687c65c9c7d6ddd3d076766e1f69e54
+        seed=7a869b60a0198b8ec119598744214b216779b3ae
         git cat-file -e "$seed:$old_file" 2>/dev/null || git fetch --quiet --depth=1 origin "$seed"
         git show "$seed:$old_file" > "$private_file"
       else

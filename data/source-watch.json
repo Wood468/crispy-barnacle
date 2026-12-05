@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-05T02:54:39.626Z",
+ "updated": "2026-12-05T20:30:13.244Z",
  "status": [
   {
    "id": "hub",
    "state": "ok",
-   "items": 8
+   "items": 7
   },
   {
    "id": "miners-assets",
@@ -15,11 +15,6 @@
    "id": "miners-gm",
    "state": "ok",
    "items": 0
-  },
-  {
-   "id": "reddit-silph",
-   "state": "error",
-   "note": "HTTP 404"
   },
   {
    "id": "youtube-pogo",
@@ -66,10 +61,10 @@
   {
    "source": "hub",
    "trust": "community",
-   "title": "Gigantamax Inteleon Max Battle Day: Shiny Debut &#038; Bonuses",
-   "link": "https://pokemongohub.net/post/event/gigantamax-inteleon-max-battle-day-december-2026/",
-   "date": "2026-12-04T20:54:42.000Z",
-   "summary": "Gigantamax Inteleon returns to Pokémon GO for a Max Battle Day on Saturday, December 5, 2026, from 2:00 p.m. to 5:00 p.m. local time. For the first time, you could encounter a Shiny Gigantamax Inteleo",
+   "title": "How to Beat Gigantamax Inteleon: Best Counters &#038; Guide",
+   "link": "https://pokemongohub.net/post/guide/how-to-beat-gigantamax-inteleon-best-counters-guide/",
+   "date": "2026-12-05T13:20:12.000Z",
+   "summary": "Gigantamax Inteleon is a Tier 6 Max Battle in Pokémon GO. It will cost 800 Max Particles to participate in this Max Battle, which will only be consumed if you defeat Inteleon successfully. Gigantamax ",
    "pokemon": [
     "Inteleon"
    ],
@@ -78,10 +73,10 @@
   {
    "source": "hub",
    "trust": "community",
-   "title": "How to Beat Gigantamax Inteleon: Best Counters &#038; Guide",
-   "link": "https://pokemongohub.net/post/guide/how-to-beat-gigantamax-inteleon-best-counters-guide/",
-   "date": "2026-12-04T19:20:12.000Z",
-   "summary": "Gigantamax Inteleon is a Tier 6 Max Battle in Pokémon GO. It will cost 800 Max Particles to participate in this Max Battle, which will only be consumed if you defeat Inteleon successfully. Gigantamax ",
+   "title": "Gigantamax Inteleon Max Battle Day",
+   "link": "https://pokemongohub.net/post/event/gigantamax-inteleon-max-battle-day-december-2026/",
+   "date": "2026-12-04T20:54:42.000Z",
+   "summary": "Gigantamax Inteleon returns to Pokémon GO for a Max Battle Day on Saturday, December 5, 2026, from 2:00 p.m. to 5:00 p.m. local time. For the first time, you could encounter a Shiny Gigantamax Inteleo",
    "pokemon": [
     "Inteleon"
    ],
@@ -102,7 +97,7 @@
   {
    "source": "hub",
    "trust": "community",
-   "title": "Tropical Paradise Brings Pyukumuku and Super Max Mega Slowbro to Pokémon GO",
+   "title": "Pokémon GO Tropical Paradise (2026)",
    "link": "https://pokemongohub.net/post/event/pokemon-go-tropical-paradise-2026/",
    "date": "2026-11-30T20:45:53.000Z",
    "summary": "Pokémon GO’s Tropical Paradise event runs from Tuesday, December 1, at 10:00 a.m. to Monday, December 7, 2026, at 8:00 p.m. local time. Pyukumuku makes its Pokémon GO debut in three-star raids and thr",
@@ -122,18 +117,6 @@
    "pokemon": [
     "Pyukumuku",
     "Inteleon"
-   ],
-   "notInOurData": []
-  },
-  {
-   "source": "hub",
-   "trust": "community",
-   "title": "Super Mega Clefable Raid Day",
-   "link": "https://pokemongohub.net/post/event/super-mega-clefable-raid-day/",
-   "date": "2026-11-28T05:00:11.000Z",
-   "summary": "Mega Clefable debuts during Clefable Super Mega Raid Day on Saturday, November 28, 2026, from 2:00 p.m. to 5:00 p.m. local time. Mega Clefable appears in Super Mega Raids with an increased chance to b",
-   "pokemon": [
-    "Clefable"
    ],
    "notInOurData": []
   }
