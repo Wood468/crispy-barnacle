@@ -252,3 +252,36 @@ test("an explicitly timed sub-window keeps the shared pool and the additional da
   assert.equal(by(merged)["187|wild"].activityId,r.activities[0].id);
   assert.equal(by(merged)["270|wild"].activityId,r.activities[0].id);
 });
+
+test("peer date headings keep their source raid method and do not change the shared pool", () => {
+  const span={start:"2027-02-27T10:00",end:"2027-02-28T18:00"};
+  const source=[
+    L("h","Five-Star Raids — Both Days",2), L("p","Tapu Koko"),
+    L("h","Saturday, February 27",2), L("p","Lunala"),
+    L("h","Sunday, February 28",2), L("p","Solgaleo"),
+    L("h","Features",2), L("li","Meowth")
+  ];
+  const extracted=extractEncounters(source,{dex,span});
+  const result=mergeEncounters([{source:{trust:"community"},fields:{eventEncounters:extracted}}]);
+  assert.deepEqual(result.activities.map(a=>[a.id,a.phaseDate,a.schedule,a.additional]),[
+    ["src-raid-20270227","2027-02-27",undefined,true],
+    ["src-raid-20270228","2027-02-28",undefined,true]
+  ]);
+  assert.deepEqual(result.encounters.map(e=>[e.identityKey,e.activityId]),[
+    ["785:base:none","main"],["792:base:none","src-raid-20270227"],
+    ["791:base:none","src-raid-20270228"]
+  ]);
+});
+
+test("a peer day heading alone does not establish its encounter method", () => {
+  const span={start:"2027-02-27T10:00",end:"2027-02-28T18:00"};
+  const source=[
+    L("h","Five-Star Raids",2), L("li","Tapu Koko"),
+    L("h","Saturday, February 27",2), L("li","Lunala"),
+    L("h","Sunday, February 28",2), L("h","Wild encounters",3), L("li","Meowth")
+  ];
+  const extracted=extractEncounters(source,{dex,span});
+  assert.deepEqual(extracted.encounters.map(e=>[e.identityKey,e.activityId]),[
+    ["785:base:none","main"],["52:base:none","src-wild-20270228"]
+  ]);
+});
