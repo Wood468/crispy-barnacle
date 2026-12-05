@@ -1,7 +1,7 @@
 // Dated phase markers are resolved only against the source event's occurrence.
 import {parseDateRange} from './world.mjs';
 import clock from '../../public/event-clock.js';
-import {clockRange,NOT_EVENT_DATE} from './schedule-text.mjs';
+import {clockRange,clockOf,NOT_EVENT_DATE} from './schedule-text.mjs';
 
 const WEEKDAYS=['sunday','monday','tuesday','wednesday','thursday','friday','saturday'];
 const WD='(sunday|monday|tuesday|wednesday|thursday|friday|saturday)';
@@ -37,18 +37,37 @@ function dated(dateText,weekday,span){
  if(weekday&&weekdayOf(r.start)!==weekday.toLowerCase())return null;
  return r.start;
 }
-function scheduleFor(date,text,{span,sectionClock}){
+function scheduleFor(date,text,{span,sectionClock,endDate}){
  const c=clockRange(text)||sectionClock;
  if(!c)return null;
  const zone=span.timeZone;
  const offset=/(Z|[+-]\d{2}:\d{2})$/.exec(span.start)?.[1];
  const endOffset=/(Z|[+-]\d{2}:\d{2})$/.exec(span.end)?.[1];
  if(!zone&&offset!==endOffset)return null;
- const schedule={start:date+'T'+c.startClock,end:(c.overnight?addDays(date,1):date)+'T'+c.endClock,timeBasis:zone?'local':offset?'instant':'player-local'};
+ const schedule={start:date+'T'+c.startClock,end:(endDate||(c.overnight?addDays(date,1):date))+'T'+c.endClock,timeBasis:zone?'local':offset?'instant':'player-local'};
  if(zone)schedule.timeZone=zone;
  else if(offset){schedule.start+=offset;schedule.end+=offset;}
  try{clock.validateSchedule(schedule);}catch{return null;}
  return schedule;
+}
+
+// An explicitly timed sub-window states both dates and both clocks. The
+// bare event-wide lead is deliberately excluded from nested activities.
+const AT_CLOCK=/\bat\s+(\d{1,2})(?::(\d{2}))?\s*([ap])\.?\s*m\.?/gi;
+const TO_DATE=new RegExp('\\b(?:to|through|until)\\s+(?:'+WD+'[,]?\\s+)?'+MON+'\\s+\\d{1,2}', 'i');
+function windowMarker(line, span) {
+ const first=day(span.start), last=day(span.end);
+ if(!TO_DATE.test(line))return null;
+ const clocks=[...line.matchAll(AT_CLOCK)];
+ if(clocks.length!==2)return null;
+ const dates=parseDateRange(line,+first.slice(0,4),first);
+ if(!dates||dates.start<first||dates.end>last||dates.start>=dates.end||
+    (dates.start===first&&dates.end===last))return null;
+ const values=clocks.map(([,h,m,ap])=>clockOf(h,m,ap));
+ const schedule=scheduleFor(dates.start,'',{span,endDate:dates.end,sectionClock:{startClock:values[0],endClock:values[1]}});
+ if(!schedule)return null;
+ return {date:dates.start,endDate:dates.end,schedule,label:'',tail:'',
+  prefix:prefixFor(dates.start)+' – '+prefixFor(dates.end)};
 }
 
 // {date, schedule, label, tail, prefix} for a line that opens a dated phase of the event, else null.
@@ -58,6 +77,8 @@ export function phaseMarker(text,{span,sectionClock}={}){
  if(!line||!span||!isDay(day(span.start))||!isDay(day(span.end))||day(span.start)>=day(span.end))return null;
  if(NOT_EVENT_DATE.test(line))return null;
  const first=day(span.start),last=day(span.end),inSpan=d=>d&&d>=first&&d<=last;
+ const window=windowMarker(line,span);
+ if(window)return window;
  const opts={span,sectionClock};
  let date=null,label='',tail='',prefix='';
  const lab=LABEL.exec(line),dayN=DAY_N.exec(line),lead=LEAD_WORD.test(line)&&ON_DATE.exec(line);
