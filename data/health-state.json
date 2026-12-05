@@ -1,11 +1,9 @@
 {
  "alerted": [
-  "discord_sync.yml",
   "ai-heartbeat-pipeline",
   "ai-heartbeat-shiny"
  ],
  "alertAt": {
-  "discord_sync.yml": "2026-12-05T09:34:50.842Z",
   "ai-heartbeat-pipeline": "2026-12-05T19:15:38.586Z"
  },
  "unmatched": [],
