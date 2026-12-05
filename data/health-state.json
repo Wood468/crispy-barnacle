@@ -1,14 +1,12 @@
 {
  "alerted": [
-  "source-watch.yml",
   "discord_sync.yml",
   "ai-heartbeat-pipeline",
   "ai-heartbeat-shiny"
  ],
  "alertAt": {
   "discord_sync.yml": "2026-12-05T09:34:50.842Z",
-  "ai-heartbeat-pipeline": "2026-12-04T19:04:48.799Z",
-  "source-watch.yml": "2026-12-05T10:43:13.416Z"
+  "ai-heartbeat-pipeline": "2026-12-04T19:04:48.799Z"
  },
  "unmatched": [],
  "aiAlertAt": {
