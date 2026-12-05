@@ -1,6 +1,6 @@
 # How data gets into GO Field Notes
 
-> Written 16 November 2026 from the code and workflows on `main` at `67d3082`. Every claim cites the file it came from. It describes what the repository is configured to do; it does **not** claim anything was observed running in production or on a phone. Check [GitHub Actions](https://github.com/Wood468/crispy-barnacle/actions) for what actually ran.
+> Written 16 November 2026 from the code and workflows on `main` at `67d3082`. Every claim cites the file it came from. The 5 December 2026 updates cover multi-day encounters, bounded watcher recovery and private infographic state. It describes what the repository is configured to do; it does **not** claim anything was observed running in production or on a phone. Check [GitHub Actions](https://github.com/Wood468/crispy-barnacle/actions) for what actually ran.
 >
 > Audience: the owner (non-technical). Section (e) is a list of **suggestions, not decisions**.
 
@@ -118,6 +118,8 @@ flowchart TD
 3. **Explicit denial removes immediately**: a fully read, non-truncated page that is the event's own page and says "No Timed Research ..." (`researchParse.explicitNone`), provided every other source is healthy or also denying (#826, #830, #831).
 4. **Ended events keep their published research** when sources merely vanish (`event-ended-kept`), so a past event's page stays complete (#835). Positive removal evidence still drops it.
 5. Every decision is written to `researchRetention` in `data/importer-report.json` with a reason (`unfetched`, `incomplete`, `none-unconfirmed`, `source-denies`, `removal-confirmed`, `source-ok-removed`, `event-ended-kept`, `window-mismatch`, `name-mismatch`).
+
+**Multi-day encounters.** `scripts/importer/encounters.mjs` records sourced dates, named phases, and encounter methods. `public/event-contract.js` normalizes those activities and distinguishes date-only evidence from local-time schedules. `data/importer-report.json` records unresolved phases. Retain last-good dated encounters when a source becomes incomplete, and preserve explicitly shared pools. See [#953](https://github.com/Wood468/crispy-barnacle/pull/953) and [#956](https://github.com/Wood468/crispy-barnacle/pull/956).
 
 ### 2. Research tasks
 
@@ -354,18 +356,20 @@ flowchart TD
 | --- | --- | --- |
 | `source-watch.yml` + `scripts/source-watch.mjs` | Reads feeds in `data/source-feeds.json` for shiny/costume/form news. **Never changes public data.** | `data/source-watch.json` |
 | `datamine-news.yml` + `datamine-news.mjs` | Reads PokeMiners update channels from Discord; community datamining only. | `public/datamine-news.json` |
-| `discord_sync.yml` | Mirrors the latest community infographic from Discord. | `infographics.json`, R2 pictures |
-| `g47ix-infographics.yml` | Discovers infographic posts, matches them to events, publishes pictures you approved in the app, and queues unsure ones for your review. | `data/g47ix-infographics-review.json`, `public/infographic-queue.json`, `public/event-info.json`, R2 pictures |
+| `discord_sync.yml` | Mirrors the latest community infographic from Discord. | Private Discord review state in the existing R2 bucket. |
+| `g47ix-infographics.yml` | Discovers and matches posts. Verified publication rights and creator evidence permit public listing. The owner approves attachment to individual occurrences or Seasons. | Private registry in R2, approved media and public projections in `public/infographic-queue.json`, `public/event-info.json`, `public/weekly.json` and `public/infographic-withheld.json`. |
 | `location-discovery.yml` | Finds community-reported play locations; writes only when event, coordinates and source permalink are all present. | `public/places.json` |
 | `best-by-type.yml` | Weekly top attackers per type from PvPoke + PokeMiners game masters. | `public/best-by-type.json` |
 | `weekly-checks.yml` | Weekly link check and announcement archive. | R2 `archive/` |
+
+The infographic workflows restore private JSON to runner-local files with restricted permissions, then validate and save that state to the existing private R2 prefix. Only a missing object can use the pinned migration snapshot. An access or transport failure stops the affected write. Keep raw state in R2 during recovery. Public media holds also cover original image and thumbnail responses. Retain existing decisions and require positive evidence for a new public release. See [#955](https://github.com/Wood468/crispy-barnacle/pull/955) and [#957](https://github.com/Wood468/crispy-barnacle/pull/957).
 
 ### 12. Service worker, offline caching and the asset-version rule
 
 | Item | Detail |
 | --- | --- |
 | What it caches | `public/sw.js` pre-caches an app shell list (`SHELL_URLS`: pages, versioned JS/CSS, and the main JSON data files such as `/data.json`, `/event-details.json`, `/prices.json`, `/store-log.json`). It never caches `/api/*`. Navigations and data go **network first** and fall back to the cached copy offline; images already cached are served immediately and refreshed after a day (`IMAGE_REFRESH_MS`). Leek Duck event banners get their own capped cache (40). |
-| Shell cache name | `const SHELL_CACHE = 'gofn-shell-vNNN'` (currently `v365`). Changing it makes devices drop the old cache. |
+| Shell cache name | `const SHELL_CACHE = 'gofn-shell-vNNN'` in the deployed `sw.js`. Changing it makes devices drop the old cache. |
 | The bump rule (CI-enforced) | `scripts/check-asset-versions.mjs` (run in `tests.yml`): if a `public/*.js` or `public/*.css` file that `index.html` references with `?v=` changed, `index.html` must carry a **new** `?v=`, and `public/sw.js` must list exactly that versioned URL. Otherwise phones keep serving the old file. `docs/PHASE2_EXECUTION.md` adds: `index.html` and `sw.js` are shared integration files, so concurrent branches should not each bump them. |
 | Data-only changes | JSON data changes do **not** need a version bump; they arrive on next network fetch. Importer commits never touch `index.html` or `sw.js`. |
 | Docs-only PRs | `tests.yml` ignores `**/*.md` changes (`paths-ignore`), so a docs-only PR does not run the full Tests workflow. |
@@ -381,7 +385,7 @@ All GitHub cron times are UTC and "may be delayed" (workflow comments). Melbourn
 | --- | --- | --- | --- |
 | `event-importer.yml` | hourly `:52` | manual; push to `main` touching importer / event-contract code, `data/watch-pages.json` | event data commit (section 1) |
 | `store-watch.yml` | hourly `:15` | manual (default dry run) | store log, snapshot, prices, private state |
-| `health.yml` | hourly `:23` | manual | job health (`public/health.json`); dispatches the importer if it has gone stale |
+| `health.yml` | hourly `:23` | manual | job health (`public/health.json`) with bounded importer, source and Store recovery |
 | `shiny-gap.yml` | daily `20:41` | manual (default dry run) | Telegram (system topic) for upcoming/live events that mention boosted Shiny odds but have no boosted-shiny chip; `data/shiny-gap-state.json` |
 | `uptime.yml` (Site check) | every 15 min | manual; push to `main` touching `public/`, `src/`, `migrations/`, `wrangler.toml` | live-site check, Telegram on state change |
 | `source-watch.yml` | every 3 h `:17` | manual | `data/source-watch.json` |
