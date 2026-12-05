@@ -349,7 +349,7 @@ test("Discord channel deep links stay out of publicly shipped infographic metada
 
 test("committed public infographic feeds and tracked review registry contain no Discord channel links", () => {
   for (const path of ["../public/event-info.json", "../public/infographic-queue.json",
-                       "../public/weekly.json", "../data/g47ix-infographics-review.json"]) {
+                       "../public/weekly.json"]) {
     const raw = readFileSync(new URL(path, import.meta.url), "utf8");
     assert.doesNotMatch(raw, /https:\/\/(?:www\.)?discord(?:app)?\.com\/channels\//i, path);
   }

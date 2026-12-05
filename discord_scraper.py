@@ -188,7 +188,7 @@ def sync(token: str, channel_id: str, output_file: Path = OUTPUT_FILE) -> bool:
     candidate = image_record(messages, channel_id)
     if candidate is None:
         print("No image attachment or embed found in the latest 10 messages; existing file left unchanged.")
-        print("Safe message diagnostics (no message text, image URLs, or credentials):")
+        print("Safe message diagnostics (counts and flags only):")
         for index, message in enumerate(messages, start=1):
             author = message.get("author") or {}
             attachments = message.get("attachments") or []
@@ -197,21 +197,11 @@ def sync(token: str, channel_id: str, output_file: Path = OUTPUT_FILE) -> bool:
                 1 for embed in embeds
                 if isinstance(embed, dict) and (embed.get("image") or embed.get("thumbnail"))
             )
-            attachment_types = [
-                str(item.get("content_type") or "missing")
-                for item in attachments if isinstance(item, dict)
-            ]
-            attachment_names = [
-                str(item.get("filename") or "missing")
-                for item in attachments if isinstance(item, dict)
-            ]
             print(
-                f"message[{index}]: id={message.get('id', 'missing')}, "
+                f"message[{index}]: "
                 f"type={message.get('type', 'missing')}, flags={message.get('flags', 0)}, "
-                f"author={author.get('username') or author.get('global_name') or 'unknown'}, "
                 f"bot={bool(author.get('bot'))}, content_length={len(str(message.get('content') or ''))}, "
-                f"attachments={len(attachments)}, attachment_types={attachment_types}, "
-                f"attachment_filenames={attachment_names}, embeds={len(embeds)}, "
+                f"attachments={len(attachments)}, embeds={len(embeds)}, "
                 f"embed_images_or_thumbnails={embed_images}"
             )
         return False
