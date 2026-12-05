@@ -50,3 +50,12 @@ test('a source-confirmed correction removes only its superseded generated day',(
   assert.deepEqual(retained.activities.map(a=>a.id).sort(),[replacement.id,details.activities[1].id].sort());
   assert.ok(retained.encounters.every(e=>e.activityId!==oldId));
 });
+
+test('retaining a curated catalogue and a sparse browser event keeps only one tile per dated encounter',()=>{
+  const curated={...base,activities:[{...details.activities[0],id:'sat'},{...details.activities[1],id:'sun'}]};
+  const canonical=A.adapt(curated,details,{});
+  const sparse=A.adapt(base,details,{});
+  const model=A.retain(canonical,sparse);
+  assert.deepEqual(wildOf(model),wildOf(canonical));
+  assert.deepEqual(model.activities.map(a=>a.id),['sat','sun']);
+});
