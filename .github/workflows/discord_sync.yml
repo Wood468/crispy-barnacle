@@ -7,11 +7,15 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: write
+  contents: read
 
 concurrency:
   group: discord-infographic-sync
   cancel-in-progress: false
+
+env:
+  CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFARE_API_TOKEN }}
+  CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFARE_ACCOUNT_ID }}
 
 jobs:
   sync:
@@ -28,22 +32,13 @@ jobs:
           python-version: "3.12"
       - name: Test scraper
         run: python -m unittest discover -s test -p 'test_discord_scraper_sync.py'
+      - name: Restore private Discord state
+        run: bash scripts/r2-sync.sh private-restore discord
       - name: Fetch latest mirrored infographic
         env:
           DISCORD_TOKEN: ${{ secrets.DISCORD_TOKEN }}
           CHANNEL_ID: ${{ secrets.CHANNEL_ID }}
+          INFOGRAPHICS_FILE: ${{ runner.temp }}/gofn-review/discord.json
         run: python discord_scraper.py
-      - name: Commit changes only if infographics.json changed
-        shell: bash
-        run: |
-          set -euo pipefail
-          if [[ -z "$(git status --porcelain -- infographics.json)" ]]; then
-            echo "infographics.json is unchanged; nothing to commit."
-            exit 0
-          fi
-
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -- infographics.json
-          git commit -m "chore: sync latest Discord infographic [skip ci]"
-          git push origin HEAD:main
+      - name: Save private Discord state
+        run: bash scripts/r2-sync.sh private-save discord

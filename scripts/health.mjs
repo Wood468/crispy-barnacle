@@ -3,6 +3,8 @@
 // "Sources and freshness" panel, and tells you on Telegram when a job has gone quiet or is failing (once when it starts, then at most once a day until it recovers).
 // Needs GITHUB_TOKEN and GITHUB_REPOSITORY (set by the workflow). Telegram is optional: TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID.
 import { readFile, writeFile } from "node:fs/promises";
+import { mediaDigest } from "./infographic-publication.mjs";
+import { publicInfographicCaption } from "../src/infographic-privacy.js";
 import { sendSystem } from "./telegram-health-delivery.mjs";
 import { trackParity, observeImporter, incidentStep, incidentMessage, dailyHealthDigest, routineHealthReminders } from "./health-incidents.mjs";
 import { publishedEventParity } from "./health-event-parity.mjs";
@@ -191,8 +193,12 @@ async function main() {
   const reminders = routineHealthReminders(a.remind, prev.healthDigest, process.env.GOFN_HEALTH_DIGEST_ENABLED === "true");
   for (const r of reminders) if (await tg(remindText(r) + "\n\nhttps://pogo.michaelpuff.com")) alertAt[r.id] = new Date().toISOString();
   for (const r of a.recovered) if (!(await tg("✅ " + r.name + " is running again."))) unrecovered.add(r.id);
-  const reg = await readJson("data/g47ix-infographics-review.json", {}), un = newUnmatched(reg.candidates, prev.unmatched);
-  if (un.fresh.length) await tg("📌 " + un.fresh.length + " infographic" + (un.fresh.length > 1 ? "s match" : " matches") + " no event in the app: " + un.fresh.slice(0, 5).map(c => (c.title || c.id).slice(0, 60)).join("; ") + ".\nThe event may be missing from the app data.\n\nhttps://pogo.michaelpuff.com");
+  const reg = process.env.REGISTRY_FILE ? await readJson(process.env.REGISTRY_FILE, null) : null;
+  const safeId = id => /^ig:[a-f0-9]{64}$/.test(id) ? id : "ig:" + mediaDigest(id);
+  const seen = (prev.unmatched || []).map(safeId);
+  const registry = reg?.candidates?.map(c => ({...c,id:safeId(c.id)}));
+  const un = registry ? newUnmatched(registry, seen) : {all:seen,fresh:[]};
+  if (un.fresh.length) await tg("📌 " + un.fresh.length + " infographic" + (un.fresh.length > 1 ? "s match" : " matches") + " no event in the app: " + un.fresh.slice(0, 5).map(c => (publicInfographicCaption(c.title) || "Untitled image").slice(0, 60)).join("; ") + ".\nThe event may be missing from the app data.\n\nhttps://pogo.michaelpuff.com");
   const ai = aiSilent(rows, prev.aiAlertAt);
   if (ai.text) { if (process.env.DRY_RUN === "true") console.log("DRY_RUN would send:\n" + ai.text); else await tg(ai.text); }
   // Shadow tracking is always on. Enable delivery after the manual test and owner receipt.

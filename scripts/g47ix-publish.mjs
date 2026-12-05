@@ -550,8 +550,8 @@ async function main() {
     fetchPicture: download, convertTo: async (pic, want) => want === "webp" ? toWebp(pic) : pic,
     save: (p, buf) => writeFile(join(IMG_DIR, p.split("/").pop()), buf)
   });
-  if (healed.restored.length) console.log("Fetched again " + healed.restored.length + " staged picture(s) missing from R2: " + healed.restored.join(", "));
-  for (const f of healed.failed) console.log("::warning title=G47IX::could not fetch a missing staged picture again: " + f);
+  if (healed.restored.length) console.log("Fetched again " + healed.restored.length + " staged picture(s) missing from R2.");
+  if (healed.failed.length) console.log("::warning title=G47IX::Could not restore " + healed.failed.length + " staged picture(s).");
   const restored = new Set(healed.restored);
   const recent = Date.now() - 30 * 864e5;
   for (const c of reg.candidates || []) {
