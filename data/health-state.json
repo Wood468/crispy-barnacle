@@ -1,30 +1,18 @@
 {
  "alerted": [
-  "event-importer.yml",
   "discord_sync.yml",
   "ai-heartbeat-pipeline",
   "ai-heartbeat-shiny"
  ],
  "alertAt": {
   "discord_sync.yml": "2026-12-05T09:34:50.842Z",
-  "ai-heartbeat-pipeline": "2026-12-05T19:15:38.586Z",
-  "event-importer.yml": "2026-12-05T19:15:37.890Z"
+  "ai-heartbeat-pipeline": "2026-12-05T19:15:38.586Z"
  },
  "unmatched": [],
  "aiAlertAt": {
   "ai-heartbeat-shiny": "2026-12-04T22:47:43.975Z"
  },
- "criticalIncident": {
-  "key": "event-importer",
-  "firstSeen": "2026-12-05T19:15:39.118Z",
-  "firstAckAt": null,
-  "lastAckAt": null,
-  "lastAttemptAt": null,
-  "escalated": false,
-  "lastBadAt": "2026-12-05T19:15:39.118Z",
-  "recovering": false,
-  "reason": "importer-stale"
- },
+ "criticalIncident": null,
  "healthDigest": null,
  "parityProblemSince": null
 }
