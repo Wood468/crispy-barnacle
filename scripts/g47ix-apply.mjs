@@ -5,6 +5,7 @@
 // The owner's tap in the app is the approval, so the workflow commits this straight to main.
 import { readFile, writeFile, rm } from "node:fs/promises";
 import {addToEventInfo, datedEvents, publicSourceUrl, sanitizePublicInfographicSources, sanitizeRegistrySources } from "./g47ix-publish.mjs";
+import { canPublishInfographic, holdUnverifiedMedia, projectReviewQueue, publicReviewId } from "./infographic-publication.mjs";
 import { targetsFromInfographicDecision } from "./infographic-target-contract.mjs";
 
 const APP = process.env.APP_URL || "https://pogo.michaelpuff.com";
@@ -67,10 +68,10 @@ function addToSeason(info, target, candidate) {
 // A decision is the wanted state: which events carry the picture. Later changes (add another event, unlink one, discard)
 // are applied to pictures that were already published too.
 // eventOf(id) may return the event (with s, e, src) so the entry is dated; without it entries are written undated, as before.
-export function applyDecisions(reg, info, decisions, today = new Date().toISOString().slice(0, 10), eventOf = () => null, seasonOf = () => null) {
+export function applyDecisions(reg, info, decisions, today = new Date().toISOString().slice(0, 10), eventOf = () => null, seasonOf = () => null, publicationAllowed = () => true) {
   const out = { published: [], rejected: [], skipped: [], changed: [] };
   for (const d of decisions || []) {
-    const c = (reg.candidates || []).find(x => x.id === d.id);
+    const c = (reg.candidates || []).find(x => x.id === d.id || publicReviewId(x.id) === d.id);
     if (!c) { out.skipped.push(d.id); continue; }
     const was = c.publishedEvents || (c.publishedEvent ? [c.publishedEvent] : []);
     const wasLive = c.reviewStatus === "published";
@@ -91,7 +92,7 @@ export function applyDecisions(reg, info, decisions, today = new Date().toISOStr
       if (c.stagedPath) { removeFromEventInfo(info, c.stagedPath, was); removeFromPokemonGuides(info, c.stagedPath); removeFromSeasons(info, c.stagedPath); }
       c.reviewStatus = "needs_review"; c.decision = ""; c.publishedEvents = []; c.publishedTargets = []; delete c.publishedEvent; out.changed.push(c); continue;
     }
-    if (d.status !== "approved" || !c.stagedPath) { out.skipped.push(d.id); continue; }
+    if (d.status !== "approved" || !c.stagedPath || !publicationAllowed(c)) { out.skipped.push(d.id); continue; }
     let targets;
     try { targets = targetsFromInfographicDecision(d); }
     catch { out.skipped.push(d.id); continue; }
@@ -102,7 +103,9 @@ export function applyDecisions(reg, info, decisions, today = new Date().toISOStr
     if (seasonTargets.some(target => !seasonOf(target.seasonId))) { out.skipped.push(d.id); continue; }
     if (c.decision === "rejected" && c.reviewStatus === "rejected") { out.skipped.push(d.id); continue; }
     const want = targets.filter(t => t.type === "event").map(t => t.eventId), titles = titlesOf(d);
-    if (wasLive && want.length === was.length && want.every(x => was.includes(x)) &&
+    const served=[...Object.values(info.events || {}),...Object.values(info.seasons || {}),...(info.pokemonGuides || [])]
+      .some(entry=>(entry.infographics || []).some(image=>image.url===c.stagedPath));
+    if (wasLive && served && want.length === was.length && want.every(x => was.includes(x)) &&
         JSON.stringify(exactTargets) === JSON.stringify(previousTargets)) { out.skipped.push(d.id); continue; }
     if (wasLive) { removeFromEventInfo(info, c.stagedPath, was.filter(x => !want.includes(x))); removeFromPokemonGuides(info, c.stagedPath); removeFromSeasons(info, c.stagedPath); }
     want.forEach((id, i) => {
@@ -130,13 +133,15 @@ async function main() {
   const eventOf = id => { const hit = events.find(e => e.id === id) || events.find(e => bare(e.id) === bare(id)); return hit ? { s: hit.s, e: hit.e, src: hit.src } : null; };
   const seasons = (await read("public/season.json")).items || [];
   const seasonOf = id => seasons.find(item => item.label === "Season" && item.id === id);
-  const res = applyDecisions(reg, info, decisions, undefined, eventOf, seasonOf);
+  const res = applyDecisions(reg, info, decisions, undefined, eventOf, seasonOf, canPublishInfographic);
   for (const c of res.rejected) if (c.stagedPath) await rm("public" + c.stagedPath, { force: true });
   await writeFile(REG, JSON.stringify(sanitizeRegistrySources(reg), null, 2) + "\n");
+  const held = holdUnverifiedMedia(info, reg, seasons, new Date().toISOString().slice(0,10), (await read("public/events-v1.json")).events);
+  await writeFile("public/infographic-withheld.json", JSON.stringify(held, null, 1) + "\n");
   await writeFile(INFO, JSON.stringify(sanitizePublicInfographicSources(info), null, 2) + "\n");
   try {
-    const q = JSON.parse(await readFile(QUEUE, "utf8")), gone = new Set(res.rejected.map(c => c.id)), live = new Set([...res.published, ...res.changed].filter(c => c.reviewStatus === "published").map(c => c.id));
-    q.items = (q.items || []).filter(i => !gone.has(i.id)).map(i => ({ ...i, ...(live.has(i.id) ? { linked: true } : {}), post: publicSourceUrl(i.post) })); await writeFile(QUEUE, JSON.stringify(q, null, 1) + "\n");
+    const q = JSON.parse(await readFile(QUEUE, "utf8")), gone = new Set(res.rejected.map(c => publicReviewId(c.id))), live = new Set([...res.published, ...res.changed].filter(c => c.reviewStatus === "published").map(c => publicReviewId(c.id)));
+    q.items = (q.items || []).filter(i => !gone.has(i.id)).map(i => ({ ...i, ...(live.has(i.id) ? { linked: true } : {}), post: publicSourceUrl(i.post) })); await writeFile(QUEUE, JSON.stringify(projectReviewQueue(q,reg), null, 1) + "\n");
   } catch { /* no queue yet */ }
   console.log("Published " + res.published.length + ", rejected " + res.rejected.length + ", changed " + res.changed.length + ", skipped " + res.skipped.length + ".");
 }
