@@ -13,9 +13,9 @@ const call = (env, path, init = {}) => worker.fetch(new Request("https://x" + pa
 let remote = {};
 globalThis.fetch = async (u) => { u = String(u); for (const [k, v] of Object.entries(remote)) if (u.includes(k)) return typeof v === "function" ? v() : new Response(v); return new Response("nope", { status: 404 }); };
 
-test("wrangler.toml: cron, route, assets and D1 binding are unchanged", () => {
+test("wrangler.toml: approved Worker routes preserve cron, the site route and the D1 binding", () => {
   const t = fs.readFileSync(new URL("../wrangler.toml", import.meta.url), "utf8");
-  assert.match(t, /crons = \["30 \* \* \* \*"\]/); assert.equal((t.match(/crons = \[([^\]]*)\]/)[1].match(/"/g) || []).length, 2, "exactly one cron: the free plan allows very few"); assert.match(t, /pogo\.michaelpuff\.com/); assert.match(t, /run_worker_first = \["\/api\/\*"\]/); assert.match(t, /binding = "DB"/);
+  assert.match(t, /crons = \["30 \* \* \* \*"\]/); assert.equal((t.match(/crons = \[([^\]]*)\]/)[1].match(/"/g) || []).length, 2, "exactly one cron: the free plan allows very few"); assert.match(t, /pogo\.michaelpuff\.com/); assert.deepEqual(JSON.parse(t.match(/^run_worker_first = (.+)$/m)[1]), ["/api/*", "/infographics/g47ix/*", "/infographic-thumbs/infographics/g47ix/*"]); assert.match(t, /binding = "DB"/);
   assert.ok(!/PIPELINE/.test(t), "pipeline stays off: no variable enabling it is set");
 });
 

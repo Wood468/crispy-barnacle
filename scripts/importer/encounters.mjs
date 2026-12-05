@@ -41,7 +41,7 @@ function readEncounters(lines,{dex=[],names=[],costumes=[],costumeCodes=new Map(
   const id='src-'+m+'-'+ph.date.replace(/-/g,'')+
    (label&&methodForHeading(ph.label)!==m?'-'+label:'')+
    (ph.schedule?'-'+ph.schedule.start.slice(11,16).replace(':','')+'-'+ph.schedule.end.slice(0,10).replace(/-/g,'')+ph.schedule.end.slice(11,16).replace(':',''):'');
-  if(!activities.has(id))activities.set(id,{id,kind:'day',presentation:'schedule',encounterMethod:m,title:ph.prefix+' · '+(ph.label||METHOD_LABEL[m]||m),phaseDate:ph.date,...(ph.schedule?{schedule:ph.schedule}:{}),...(sourceUrl?{sourceUrl}:{})});
+  if(!activities.has(id))activities.set(id,{id,kind:'day',presentation:'schedule',encounterMethod:m,title:ph.prefix+' · '+(ph.label||METHOD_LABEL[m]||m),phaseDate:ph.date,...(ph.endDate?{phaseEndDate:ph.endDate}:{}),...(ph.additional?{additional:true}:{}),...(ph.schedule?{schedule:ph.schedule}:{}),...(sourceUrl?{sourceUrl}:{})});
   return id;
  }
  const addEdge=(identityKey,m,ph)=>{
@@ -84,6 +84,13 @@ function readEncounters(lines,{dex=[],names=[],costumes=[],costumeCodes=new Map(
    else if(line.t==='p'&&unresolvedMarker(line.text)){shared=false;phase={unresolved:line.text.slice(0,120),origin:'p'};rare=false;}
    else if(line.t==='p'){if(isRare(line.text))rare=true;else{rare=false;if(phase&&phase.origin==='p')phase=null;}}
    if(!linePhase)linePhase=phase;
+   // A named sub-window can introduce its encounter list in a paragraph.
+   // Limit prose extraction to names explicitly following 'including'.
+   const namedList=linePhase?.endDate&&/\bencounter\b.*?\bincluding\s+(.+?)(?:,?\s+and more!?|[.!]?$)/i.exec(text);
+   if(namedList){
+    if(/\badditional\b/i.test(text))linePhase={...linePhase,additional:true};
+    text=namedList[1];
+   }
    if(line.t==='p'&&ph&&!ph.tail)continue;
    // A time range with no date of its own ("from 6:00 p.m. to 7:00 p.m.") is the section's clock for label lines.
    if(line.t==='p'&&!ph){const c=clockRange(line.text);if(c&&!parseDateRange(line.text))sectionClock=c;}
@@ -148,9 +155,15 @@ function readEncounters(lines,{dex=[],names=[],costumes=[],costumeCodes=new Map(
      if(base&&base.speciesId&&!base.costume)declared={name:label,speciesId:base.speciesId,formId:unown[1].toLowerCase(),collectionName:label};
    }
    if(!declared){
-     // "Female Frillish", "Frillish (Male)", "Frillish ♀": the catalogue has no gender forms, so the species is the identity.
-     const g=/^(?:(?:female|male)\s+(.+)|(.+?)\s*\((?:female|male)\)|(.+?)\s*[♀♂])$/i.exec(label),base=g&&known.get((g[1]||g[2]||g[3]).toLowerCase());
-     if(base&&base.speciesId&&!base.costume)declared={name:base.name,speciesId:base.speciesId};
+     // Preserve gender explicitly named by the publisher. It is an
+     // encounter identity even when no approved variant artwork is available.
+     const g=/^(?:(female|male)\s+(.+)|(.+?)\s*\((female|male)\)|(.+?)\s*([♀♂]))$/i.exec(label);
+     const base=g&&known.get((g[2]||g[3]||g[5]).toLowerCase());
+     if(base&&base.speciesId&&!base.costume){
+      const gender=(g[1]||g[4]||(g[6]==='♀'?'female':'male')).toLowerCase();
+      const name=gender[0].toUpperCase()+gender.slice(1)+' '+base.name;
+      declared={name,speciesId:base.speciesId,formId:gender,collectionName:name};
+     }
    }
    if(!declared)declared=candidate||null;
    if(!declared)continue;
@@ -208,7 +221,7 @@ export function mergeEncounters(results){
   // dated ones (for example a week-long raid pool alongside Raid Hours).
   return !affectedMethods.has(e.method)&&results.some(r=>{
    const extracted=r.fields?.eventEncounters;
-   return extracted?.activities?.some(a=>contract.activityMethod(a)===e.method&&/\b(?:raid|max battle) hour\b/i.test(a.title))&&extracted.encounters.includes(e);
+   return extracted?.activities?.some(a=>contract.activityMethod(a)===e.method&&(a.additional||/\b(?:raid|max battle) hour\b/i.test(a.title)))&&extracted.encounters.includes(e);
   });
  });
  const keyed=e=>[e.identityKey,e.method,e.activityId||'main'].join('|');

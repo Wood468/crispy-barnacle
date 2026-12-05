@@ -8,3 +8,8 @@ data/archive/
 .claude/worktrees/
 __pycache__/
 *.pyc
+# Raw review state belongs to the existing private R2 storage.
+infographics.json
+infographics-history.json
+data/g47ix-infographics-review.json
+artifacts/g47ix-candidates.json

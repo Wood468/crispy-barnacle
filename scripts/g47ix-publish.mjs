@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 // Read incoming image text, refresh evidence-backed suggestions and stage each unique candidate for owner review.
 import { createHash } from "node:crypto";
+import { canPublishInfographic, holdUnverifiedMedia, projectReviewQueue, publicReviewId } from "./infographic-publication.mjs";
 import { mkdir, readFile, writeFile } from "node:fs/promises";
 import { writeFileSync, readFileSync, lstatSync } from "node:fs";
 import { execFileSync } from "node:child_process";
@@ -549,8 +550,8 @@ async function main() {
     fetchPicture: download, convertTo: async (pic, want) => want === "webp" ? toWebp(pic) : pic,
     save: (p, buf) => writeFile(join(IMG_DIR, p.split("/").pop()), buf)
   });
-  if (healed.restored.length) console.log("Fetched again " + healed.restored.length + " staged picture(s) missing from R2: " + healed.restored.join(", "));
-  for (const f of healed.failed) console.log("::warning title=G47IX::could not fetch a missing staged picture again: " + f);
+  if (healed.restored.length) console.log("Fetched again " + healed.restored.length + " staged picture(s) missing from R2.");
+  if (healed.failed.length) console.log("::warning title=G47IX::Could not restore " + healed.failed.length + " staged picture(s).");
   const restored = new Set(healed.restored);
   const recent = Date.now() - 30 * 864e5;
   for (const c of reg.candidates || []) {
@@ -575,7 +576,7 @@ async function main() {
   const proposed = [];
   let checked = 0;
   for (const c of reg.candidates || []) {
-    if (!c.imageUrl || c.decision === "rejected" || ["proposed", "approved", "published", "repost"].includes(c.reviewStatus) || c.ocrChecked) continue;
+    if (!c.imageUrl || c.decision === "rejected" || ["proposed", "approved", "published", "repost"].includes(c.reviewStatus) || (c.ocrChecked && (c.stagedPath || !canPublishInfographic(c)))) continue;
     try {
       if (++checked > MAX_PER_RUN) break; // the rest wait for the next run
       const { buf, ext, contentHash } = await download(c.imageUrl);
@@ -588,7 +589,12 @@ async function main() {
       await writeFile(tmp, buf);
       const text = ocr(tmp).replace(/\s+/g, " ").trim();
       c.ocrChecked = true; c.ocrText = text.slice(0, 1500);
-      const name = safeId(c.id) + "." + small.ext;
+      const name = safeId(publicReviewId(c.id)) + "." + small.ext;
+      if (!canPublishInfographic(c)) {
+        refreshSuggestion(c, events, seasons);
+        c.reviewNote = "Publication held pending verified creator credit and public-use permission.";
+        continue;
+      }
       await writeFile(join(IMG_DIR, name), small.buf);
       c.stagedPath = "/" + IMG_DIR.replace(/^public\//, "") + "/" + name;
       if (isOverview(c)) { c.reviewStatus = "weekly"; continue; }
@@ -605,8 +611,10 @@ async function main() {
     } catch (err) { c.reviewNote = "Could not check image: " + err.message; }
   }
   await writeFile(REG, JSON.stringify(sanitizeRegistrySources(reg), null, 2) + "\n");
-  await writeFile(QUEUE, JSON.stringify(buildQueue(reg, events), null, 1) + "\n");
-  await writeFile(WEEKLY, JSON.stringify(buildWeekly(reg), null, 1) + "\n");
+  await writeFile(QUEUE, JSON.stringify(projectReviewQueue(buildQueue(reg, events), reg), null, 1) + "\n");
+  const weekly = buildWeekly({candidates:(reg.candidates || []).filter(canPublishInfographic)});
+  await writeFile(WEEKLY, JSON.stringify(projectReviewQueue(weekly,reg), null, 1) + "\n");
+  holdUnverifiedMedia(info,reg,seasons,new Date().toISOString().slice(0,10),(await readOptional("public/events-v1.json")).events);
   await writeFile(INFO, JSON.stringify(sanitizePublicInfographicSources(info), null, 2) + "\n");
   console.log(proposed.length ? "Proposed for review: " + proposed.join(", ") : "Updated infographic review suggestions.");
 }

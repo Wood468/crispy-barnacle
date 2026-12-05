@@ -61,6 +61,11 @@ function dropSupersededMain(edges,activities,span){
  });
  return out.concat(moved);
 }
+function sourceActivityAlias(activity,curated){
+ var peers=curated.filter(function(candidate){return C.activityMethod(activity)===C.activityMethod(candidate)&&activity.schedule&&candidate.schedule&&
+  ['start','end','timeBasis','timeZone'].every(function(key){return activity.schedule[key]===candidate.schedule[key];});});
+ return peers.length===1?peers[0].id:null;
+}
 function adapt(ev,details,info){
  if(ev.schemaVersion===1){var raw=Object.assign({},ev,{pokemon:(ev.pokemon||[]).map(function(p){return p.name?p:Object.assign({},p,{name:names[String(p.speciesId)]||String(p.speciesId)});})});return C.normalize(raw);}
  details=details||{};info=info||{};var id=text(ev.id||ev.eventId),title=text(ev.name||ev.t||ev.title);if(!id||!title)throw Error('Event requires a stable source ID and title');
@@ -79,9 +84,8 @@ function adapt(ev,details,info){
   activities=activities.slice();
   var curated=activities.slice();
   sourceActivities.forEach(function(a){
-   var peers=curated.filter(function(b){return C.activityMethod(a)===C.activityMethod(b)&&a.schedule&&b.schedule&&
-    ['start','end','timeBasis','timeZone'].every(function(key){return a.schedule[key]===b.schedule[key];});});
-   if(peers.length===1)aliases.set(a.id,peers[0].id);
+   var alias=sourceActivityAlias(a,curated);
+   if(alias)aliases.set(a.id,alias);
    else if(!activities.some(function(b){return b.id===a.id;}))activities.push(a);
   });
  }
@@ -100,8 +104,16 @@ function retain(previous,next){if(!previous)return next;if(previous.eventId!==ne
  if(next.completeness!=='complete'){var seen=new Map();(previous.pokemon||[]).concat(next.pokemon||[]).forEach(function(p){var old=seen.get(p.key);var merged=Object.assign({},old||{},p);if(old){['debut','boostedShiny','assetKey'].forEach(function(k){if(p[k]===null||p[k]===undefined)merged[k]=old[k];});if(p.shiny==='unknown'&&!(next.internalValidation&&next.internalValidation.conflicts||[]).some(function(c){return c.identityKey===p.key;}))merged.shiny=old.shiny;}seen.set(p.key,merged);});out.pokemon=Array.from(seen.values());
  var superseded=new Set((next.internalValidation&&next.internalValidation.supersededPhaseIds||[]).filter(function(id){return /^src-/.test(id);}));
  var acts=new Map();(previous.activities||[]).filter(function(a){return !superseded.has(a.id);}).concat(next.activities||[]).forEach(function(a){acts.set(a.id,a);});
+ var curated=Array.from(acts.values()).filter(function(a){return !/^src-/.test(a.id);});
+ var aliases=new Map();
+ acts.forEach(function(a){
+  if(!/^src-/.test(a.id))return;
+  var alias=sourceActivityAlias(a,curated);
+  if(alias){aliases.set(a.id,alias);acts.delete(a.id);}
+ });
  out.activities=Array.from(acts.values());
- out.encounters=unique((previous.encounters||[]).filter(function(e){return !superseded.has(e.activityId);}).concat(next.encounters||[]));
+ out.encounters=unique((previous.encounters||[]).filter(function(e){return !superseded.has(e.activityId);})
+  .concat(next.encounters||[]).map(function(e){return aliases.has(e.activityId)?Object.assign({},e,{activityId:aliases.get(e.activityId)}):e;}));
  // The importer has already separated shared and dated encounters. The
  // legacy per-method duplicate heuristic applies only to curated rows.
  if(!out.activities.some(function(a){return /^src-/.test(a.id);}))out.encounters=dropSupersededMain(out.encounters,out.activities,out.schedule||previous.schedule||(next.internalValidation&&next.internalValidation.legacyDates));}

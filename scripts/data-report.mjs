@@ -87,7 +87,7 @@ export function buildReport({ audit = {}, importer = {}, commits = [], data = {}
   return lines.join("\n");
 }
 async function main() {
-  const commits = execFileSync("git", ["log", "--since=7 days ago", "--no-merges", "--pretty=%s", "--", "public/data.json", "public/world-events.json", "public/event-details.json", "data/g47ix-infographics-review.json"], { encoding: "utf8" }).split("\n").filter(Boolean);
+  const commits = execFileSync("git", ["log", "--since=7 days ago", "--no-merges", "--pretty=%s", "--", "public/data.json", "public/world-events.json", "public/event-details.json", "public/infographic-queue.json"], { encoding: "utf8" }).split("\n").filter(Boolean);
   const data = await read("public/data.json", {});
   const text = buildReport({ audit: await read("data/schedule-audit.json", {}), importer: await read("data/importer-report.json", {}), data, commits });
   globalThis.fetch = routed(process.env, "system", globalThis.fetch);

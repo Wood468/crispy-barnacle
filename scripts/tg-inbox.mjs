@@ -24,6 +24,15 @@ async function main() {
   const token = process.env.TELEGRAM_BOT_TOKEN;
   if (!token) { console.log("TELEGRAM_BOT_TOKEN is not set: nothing to collect."); return; }
   const headers = { "x-hook-secret": await hookSecret(token) };
+  const ackFile = process.env.TG_INBOX_ACQUIRED_FILE;
+  if (process.argv[2] === "--acknowledge") {
+    if (!ackFile) throw new Error("An inbox acknowledgement file is required");
+    let taken;
+    try { taken = JSON.parse(await readFile(ackFile, "utf8")); }
+    catch (error) { if (error.code === "ENOENT") return; throw error; }
+    if (taken.length) await acknowledge(headers, taken);
+    return;
+  }
   const r = await fetch(APP + "/api/tg-inbox", { headers, signal: AbortSignal.timeout(20000) });
   if (!r.ok) { console.log("Inbox not available (HTTP " + r.status + ")."); return; }
   const { items } = await r.json();
@@ -46,10 +55,15 @@ async function main() {
         await writeFile(c.imageUrl.slice(6), buf);
         reg.candidates.push(c);
       }
-      taken.push(it.id); console.log("Collected " + c.id);
-    } catch (e) { console.log("Skipped " + it.id + ": " + e.message); }
+      taken.push(it.id); console.log("Collected one inbox image.");
+    } catch { console.log("Skipped one inbox image."); }
   }
   await writeFile(REG, JSON.stringify(reg, null, 2) + "\n");
-  if (taken.length) await fetch(APP + "/api/tg-inbox", { method: "POST", headers: { ...headers, "content-type": "application/json" }, body: JSON.stringify({ ids: taken }), signal: AbortSignal.timeout(20000) });
+  if (ackFile) await writeFile(ackFile, JSON.stringify(taken), { mode: 0o600 });
+  else if (taken.length) await acknowledge(headers, taken);
+}
+async function acknowledge(headers, ids) {
+  const response = await fetch(APP + "/api/tg-inbox", { method: "POST", headers: { ...headers, "content-type": "application/json" }, body: JSON.stringify({ ids }), signal: AbortSignal.timeout(20000) });
+  if (!response.ok) throw new Error("Inbox acknowledgement returned HTTP " + response.status);
 }
 if (import.meta.url === "file://" + process.argv[1]) main().catch(e => { console.error(e.message); process.exit(1); });
