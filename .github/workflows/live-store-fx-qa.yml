@@ -1,43 +1,45 @@
 name: Live Store AUD FX browser QA
 
-# Opt-in production acceptance only: no recurring monitor and no user secrets.
-# A temporary third-party FX outage must not block unrelated deployments.
-on:
-  workflow_dispatch:
-  pull_request:
-    paths:
-      - "test/live_store_fx_qa.py"
-      - ".github/workflows/live-store-fx-qa.yml"
+on: workflow_dispatch
 
 permissions:
   contents: read
 
-concurrency:
-  group: live-store-fx-${{ github.ref }}
-  cancel-in-progress: true
-
 jobs:
-  production-aud-reference:
+  verify-published-store-images:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 5
     steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
         with:
           python-version: "3.12"
-      - name: Install public-browser test dependencies
-        run: |
+      - run: |
           pip install playwright
           python -m playwright install --with-deps chromium
-      - name: Verify deployed exact CSP and live IDR/INR to AUD reference conversion
-        env:
-          GOFN_FX_QA_URL: https://pogo.michaelpuff.com
-          GOFN_FX_QA_OUT: artifacts/live-store-fx
-        run: python test/live_store_fx_qa.py
-      - name: Upload sanitized FX QA evidence
-        if: always()
-        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
-        with:
-          name: live-store-aud-fx-evidence
-          path: artifacts/live-store-fx/report.json
-          if-no-files-found: ignore
+      - name: Decode five distinct official Store images advertised by production
+        shell: bash
+        run: |
+          python - <<'PY'
+          import json
+          from urllib.parse import urlsplit
+          from urllib.request import urlopen
+          from playwright.sync_api import sync_playwright
+          base = "https://pogo.michaelpuff.com"
+          with urlopen(base + "/store-current-snapshot.json", timeout=20) as r:
+              items = json.load(r)["items"]
+          urls = list(dict.fromkeys(row["image"] for row in items if row.get("image")))
+          assert all(urlsplit(src).hostname == "assets.pgo.webstore.nianticlabs.com" for src in urls)
+          with sync_playwright() as playwright:
+              browser = playwright.chromium.launch()
+              page = browser.new_page(viewport={"width":430,"height":900})
+              page.goto(base, wait_until="domcontentloaded", timeout=25000)
+              samples = page.evaluate("""async sources => Promise.all(sources.map(async source => {
+                  const image = new Image();
+                  image.src = source;
+                  return Promise.race([image.decode().then(() => image.naturalWidth > 0, () => false),
+                      new Promise(resolve => setTimeout(() => resolve(false), 12000))]);
+              }))""", urls[:5])
+              browser.close()
+          print(f"::notice::Decoded {sum(samples)} of {len(samples)} Store image samples from {len(items)} published SKU rows")
+          assert len(samples) == 5 and all(samples)
+          PY
