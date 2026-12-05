@@ -14728,7 +14728,7 @@
     },
     "imageReviewed": true,
     "contentHash": "9c1e84fa3e57a9dc254240da56abb3e0fe3ea75b86697d72cfd7a5408efad52a",
-    "revision": 287,
+    "revision": 289,
     "amended": true,
     "native": false,
     "collection": "events"
@@ -37026,7 +37026,7 @@
    "lifecycle": "reference",
    "attendance": "",
    "location": null,
-   "image": null,
+   "image": "https://cdn.leekduck.com/assets/img/events/article-images/2027/2027-02-27-pokemon-go-tour-alola-global-2027/pokemon-go-tour-alola-global-2027.jpg",
    "notes": [],
    "internalValidation": {
     "warnings": [],
@@ -37034,20 +37034,431 @@
     "highlights": [],
     "conflicts": [],
     "fields": {
-     "bonuses": [],
-     "featured": [],
-     "raids": [],
-     "eggs": [],
-     "research": [],
-     "shiny": [],
-     "moves": [],
-     "costumes": [],
-     "tickets": [],
-     "dates": [
+     "bonuses": [
       {
-       "text": "Dates: February 27–28, 2027 Location: Worldwide Event hours: To be announced",
+       "text": "All Trainers will receive the following bonuses from 12:00 a.m. to 11:59 p.m. local time on each event day.",
        "sources": [
         "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-go-tour-alola-global-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Using a Poffin doubles the Buddy-heart allowance for each of those four activities from 3 to 6.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-go-tour-alola-global-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Increased Shiny chances and double Incense duration apply from 10:00 a.m. to 6:00 p.m. local time. Up to nine daily Raid Passes are available from 12:00 a.m. to 11:59 p.m. local time.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-go-tour-alola-global-2027/"
+       ],
+       "status": "single"
+      }
+     ],
+     "featured": [
+      {
+       "text": "Habitats rotate hourly from 10:00 a.m. to 6:00 p.m. local time on both event days.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-go-tour-alola-global-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "All Trainers can encounter the four guardian deities from Incense, including Daily Adventure Incense, during the event.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-go-tour-alola-global-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Ticket holders can additionally encounter Unown A, L, M, N, O, S, and U from Incense, including Daily Adventure Incense.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-go-tour-alola-global-2027/"
+       ],
+       "status": "single"
+      }
+     ],
+     "raids": [
+      {
+       "text": "All four costumed Pikachu will appear on both Saturday and Sunday.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-go-tour-alola-global-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Pikachu wearing Elio's cap",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-go-tour-alola-global-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Pikachu wearing Selene's beanie",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-go-tour-alola-global-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Type: Null appears alongside all four guardian deities on both days.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-go-tour-alola-global-2027/"
+       ],
+       "status": "single"
+      }
+     ],
+     "eggs": [
+      {
+       "text": "The following Pokémon will hatch from Eggs obtained during the event. These Egg pools are available to all Trainers.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-go-tour-alola-global-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Alolan Sandshrew",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-go-tour-alola-global-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Alolan Diglett",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-go-tour-alola-global-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Alolan Geodude",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-go-tour-alola-global-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Oricorio (Baile Style)",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-go-tour-alola-global-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Oricorio (Pom-Pom Style)",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-go-tour-alola-global-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Oricorio (Pa'u Style)",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-go-tour-alola-global-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Oricorio (Sensu Style)",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-go-tour-alola-global-2027/"
+       ],
+       "status": "single"
+      }
+     ],
+     "research": [
+      {
+       "text": "Free Special Research becomes available on Monday, February 22, 2027, at 10:00 a.m. local time and leads to an encounter with Type: Null.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-go-tour-alola-global-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Event-themed Field Research rewards encounters with Pyukumuku and more.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-go-tour-alola-global-2027/"
+       ],
+       "status": "single"
+      }
+     ],
+     "shiny": [
+      {
+       "text": "Increased Shiny chances and double Incense duration apply from 10:00 a.m. to 6:00 p.m. local time. Up to nine daily Raid Passes are available from 12:00 a.m. to 11:59 p.m. local time.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-go-tour-alola-global-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Shiny Comfey makes its global Pokémon GO debut. Comfey hatches from 10 km Eggs during the event.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-go-tour-alola-global-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "The paid global ticket includes Masterwork Research leading to an encounter with Shiny Poipole . Evolve Shiny Poipole to obtain Shiny Naganadel.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-go-tour-alola-global-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Type: Null and Silvally debut with their Shiny forms, and Shiny Comfey hatches from 10 km Eggs worldwide for the first time.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-go-tour-alola-global-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Ticket holders can encounter Shiny Poipole through Masterwork Research, then evolve it into Shiny Naganadel.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-go-tour-alola-global-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Pyukumuku from Field Research and Solgaleo and Lunala from five-star raids can also be Shiny.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-go-tour-alola-global-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "The four costumed Pikachu can also be Shiny. Their Shiny sprites will be added once they are available.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-go-tour-alola-global-2027/"
+       ],
+       "status": "single"
+      }
+     ],
+     "moves": [],
+     "costumes": [
+      {
+       "text": "Pikachu wearing costumes inspired by Elio and Selene will appear: Elio’s cap, Selene’s beanie, Elio’s hat, and Selene’s hat. All four appear in one-star raids on both event days.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-go-tour-alola-global-2027/"
+       ],
+       "status": "single"
+      }
+     ],
+     "tickets": [
+      {
+       "text": "Increased Shiny chances and double Incense duration apply from 10:00 a.m. to 6:00 p.m. local time. Up to nine daily Raid Passes are available from 12:00 a.m. to 11:59 p.m. local time.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-go-tour-alola-global-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Ticket holders can also evolve Pikachu into Alolan Raichu, Exeggcute into Alolan Exeggutor, and Cubone into Alolan Marowak from 12:00 a.m. to 11:59 p.m. local time on event days.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-go-tour-alola-global-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Ticket holders choose a Solgaleo or Lunala medal. Complete event research to encounter the chosen Pokémon with a Special Background and enjoy the corresponding bonuses.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-go-tour-alola-global-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Solgaleo medal",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-go-tour-alola-global-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Dusk Mane Necrozma’s Sunsteel Strike Adventure Effect lasts twice as long.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-go-tour-alola-global-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "5 additional Candy for completing Solgaleo raids.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-go-tour-alola-global-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Dawn Wings Necrozma’s Moongeist Beam Adventure Effect lasts twice as long.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-go-tour-alola-global-2027/"
+       ],
+       "status": "single"
+      }
+     ],
+     "dates": [
+      {
+       "text": "Dates: February 27–28, 2027 Location: Worldwide Event hours: 10:00 a.m. to 6:00 p.m. local time each day",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-go-tour-alola-global-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "All Trainers will receive the following bonuses from 12:00 a.m. to 11:59 p.m. local time on each event day.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-go-tour-alola-global-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Increased Shiny chances and double Incense duration apply from 10:00 a.m. to 6:00 p.m. local time. Up to nine daily Raid Passes are available from 12:00 a.m. to 11:59 p.m. local time.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-go-tour-alola-global-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Ticket holders can also evolve Pikachu into Alolan Raichu, Exeggcute into Alolan Exeggutor, and Cubone into Alolan Marowak from 12:00 a.m. to 11:59 p.m. local time on event days.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-go-tour-alola-global-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Habitats rotate hourly from 10:00 a.m. to 6:00 p.m. local time on both event days.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-go-tour-alola-global-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Free Special Research becomes available on Monday, February 22, 2027, at 10:00 a.m. local time and leads to an encounter with Type: Null.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-go-tour-alola-global-2027/"
        ],
        "status": "single"
       }
@@ -37062,18 +37473,141 @@
      "end": ""
     },
     "imageReviewed": true,
-    "contentHash": "2a5efcedf53b8cd1a695db2f8945725cb0791a62b94a60fada035d85392d0f1e",
-    "revision": 4,
+    "contentHash": "b425a3e09ee55dd8191e78b128e6260b9484b4e0eaef7a7d85defd1172713e5d",
+    "revision": 5,
     "amended": false,
     "native": false,
     "collection": "source-details"
    },
    "schedule": null,
    "activities": [],
-   "bonuses": [],
-   "research": [],
+   "bonuses": [
+    {
+     "text": "All Trainers will receive the following bonuses from 12:00 a.m. to 11:59 p.m. local time on each event day.",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/pokemon-go-tour-alola-global-2027/"
+     ],
+     "status": "single"
+    },
+    {
+     "text": "Using a Poffin doubles the Buddy-heart allowance for each of those four activities from 3 to 6.",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/pokemon-go-tour-alola-global-2027/"
+     ],
+     "status": "single"
+    },
+    {
+     "text": "Increased Shiny chances and double Incense duration apply from 10:00 a.m. to 6:00 p.m. local time. Up to nine daily Raid Passes are available from 12:00 a.m. to 11:59 p.m. local time.",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/pokemon-go-tour-alola-global-2027/"
+     ],
+     "status": "single"
+    }
+   ],
+   "research": [
+    {
+     "text": "Free Special Research becomes available on Monday, February 22, 2027, at 10:00 a.m. local time and leads to an encounter with Type: Null.",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/pokemon-go-tour-alola-global-2027/"
+     ],
+     "status": "single"
+    },
+    {
+     "text": "Event-themed Field Research rewards encounters with Pyukumuku and more.",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/pokemon-go-tour-alola-global-2027/"
+     ],
+     "status": "single"
+    }
+   ],
    "passes": [],
-   "tickets": [],
+   "tickets": [
+    {
+     "text": "Increased Shiny chances and double Incense duration apply from 10:00 a.m. to 6:00 p.m. local time. Up to nine daily Raid Passes are available from 12:00 a.m. to 11:59 p.m. local time.",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/pokemon-go-tour-alola-global-2027/"
+     ],
+     "status": "single"
+    },
+    {
+     "text": "Ticket holders can also evolve Pikachu into Alolan Raichu, Exeggcute into Alolan Exeggutor, and Cubone into Alolan Marowak from 12:00 a.m. to 11:59 p.m. local time on event days.",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/pokemon-go-tour-alola-global-2027/"
+     ],
+     "status": "single"
+    },
+    {
+     "text": "Ticket holders choose a Solgaleo or Lunala medal. Complete event research to encounter the chosen Pokémon with a Special Background and enjoy the corresponding bonuses.",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/pokemon-go-tour-alola-global-2027/"
+     ],
+     "status": "single"
+    },
+    {
+     "text": "Solgaleo medal",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/pokemon-go-tour-alola-global-2027/"
+     ],
+     "status": "single"
+    },
+    {
+     "text": "Dusk Mane Necrozma’s Sunsteel Strike Adventure Effect lasts twice as long.",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/pokemon-go-tour-alola-global-2027/"
+     ],
+     "status": "single"
+    },
+    {
+     "text": "5 additional Candy for completing Solgaleo raids.",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/pokemon-go-tour-alola-global-2027/"
+     ],
+     "status": "single"
+    },
+    {
+     "text": "Dawn Wings Necrozma’s Moongeist Beam Adventure Effect lasts twice as long.",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/pokemon-go-tour-alola-global-2027/"
+     ],
+     "status": "single"
+    }
+   ],
    "sources": [
     {
      "id": "leekduck",
@@ -37087,9 +37621,666 @@
      "observed": "2026-12-05"
     }
    ],
-   "pokemon": [],
-   "encounters": [],
-   "groups": {}
+   "pokemon": [
+    {
+     "key": "102:base:none",
+     "speciesId": "102",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Exeggcute",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Exeggcute"
+    },
+    {
+     "key": "104:base:none",
+     "speciesId": "104",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Cubone",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Cubone"
+    },
+    {
+     "key": "172:base:none",
+     "speciesId": "172",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Pichu",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Pichu"
+    },
+    {
+     "key": "201:a:none",
+     "speciesId": "201",
+     "formId": "a",
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Unown A",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Unown A"
+    },
+    {
+     "key": "201:l:none",
+     "speciesId": "201",
+     "formId": "l",
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Unown L",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Unown L"
+    },
+    {
+     "key": "201:m:none",
+     "speciesId": "201",
+     "formId": "m",
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Unown M",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Unown M"
+    },
+    {
+     "key": "201:n:none",
+     "speciesId": "201",
+     "formId": "n",
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Unown N",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Unown N"
+    },
+    {
+     "key": "201:o:none",
+     "speciesId": "201",
+     "formId": "o",
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Unown O",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Unown O"
+    },
+    {
+     "key": "201:s:none",
+     "speciesId": "201",
+     "formId": "s",
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Unown S",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Unown S"
+    },
+    {
+     "key": "201:u:none",
+     "speciesId": "201",
+     "formId": "u",
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Unown U",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Unown U"
+    },
+    {
+     "key": "27:alola:none",
+     "speciesId": "27",
+     "formId": "alola",
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Alolan Sandshrew",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Alolan Sandshrew"
+    },
+    {
+     "key": "37:alola:none",
+     "speciesId": "37",
+     "formId": "alola",
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Alolan Vulpix",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Alolan Vulpix"
+    },
+    {
+     "key": "50:alola:none",
+     "speciesId": "50",
+     "formId": "alola",
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Alolan Diglett",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Alolan Diglett"
+    },
+    {
+     "key": "52:alola:none",
+     "speciesId": "52",
+     "formId": "alola",
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Alolan Meowth",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Alolan Meowth"
+    },
+    {
+     "key": "744:base:none",
+     "speciesId": "744",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Rockruff",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Rockruff"
+    },
+    {
+     "key": "74:alola:none",
+     "speciesId": "74",
+     "formId": "alola",
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Alolan Geodude",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Alolan Geodude"
+    },
+    {
+     "key": "757:base:none",
+     "speciesId": "757",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Salandit",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Salandit"
+    },
+    {
+     "key": "764:base:none",
+     "speciesId": "764",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Comfey",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Comfey"
+    },
+    {
+     "key": "776:base:none",
+     "speciesId": "776",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Turtonator",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Turtonator"
+    },
+    {
+     "key": "780:base:none",
+     "speciesId": "780",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Drampa",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Drampa"
+    },
+    {
+     "key": "781:base:none",
+     "speciesId": "781",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Dhelmise",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Dhelmise"
+    },
+    {
+     "key": "785:base:none",
+     "speciesId": "785",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Tapu Koko",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Tapu Koko"
+    },
+    {
+     "key": "786:base:none",
+     "speciesId": "786",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Tapu Lele",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Tapu Lele"
+    },
+    {
+     "key": "787:base:none",
+     "speciesId": "787",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Tapu Bulu",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Tapu Bulu"
+    },
+    {
+     "key": "788:base:none",
+     "speciesId": "788",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Tapu Fini",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Tapu Fini"
+    },
+    {
+     "key": "88:alola:none",
+     "speciesId": "88",
+     "formId": "alola",
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Alolan Grimer",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Alolan Grimer"
+    }
+   ],
+   "encounters": [
+    {
+     "identityKey": "102:base:none",
+     "method": "egg",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "104:base:none",
+     "method": "egg",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "172:base:none",
+     "method": "egg",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "27:alola:none",
+     "method": "egg",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "37:alola:none",
+     "method": "egg",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "50:alola:none",
+     "method": "egg",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "52:alola:none",
+     "method": "egg",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "74:alola:none",
+     "method": "egg",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "744:base:none",
+     "method": "egg",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "757:base:none",
+     "method": "egg",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "764:base:none",
+     "method": "egg",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "776:base:none",
+     "method": "egg",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "780:base:none",
+     "method": "egg",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "781:base:none",
+     "method": "egg",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "88:alola:none",
+     "method": "egg",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "201:a:none",
+     "method": "incense",
+     "activityId": "main",
+     "access": "paid"
+    },
+    {
+     "identityKey": "201:l:none",
+     "method": "incense",
+     "activityId": "main",
+     "access": "paid"
+    },
+    {
+     "identityKey": "201:m:none",
+     "method": "incense",
+     "activityId": "main",
+     "access": "paid"
+    },
+    {
+     "identityKey": "201:n:none",
+     "method": "incense",
+     "activityId": "main",
+     "access": "paid"
+    },
+    {
+     "identityKey": "201:o:none",
+     "method": "incense",
+     "activityId": "main",
+     "access": "paid"
+    },
+    {
+     "identityKey": "201:s:none",
+     "method": "incense",
+     "activityId": "main",
+     "access": "paid"
+    },
+    {
+     "identityKey": "201:u:none",
+     "method": "incense",
+     "activityId": "main",
+     "access": "paid"
+    },
+    {
+     "identityKey": "785:base:none",
+     "method": "incense",
+     "activityId": "main",
+     "access": "free"
+    },
+    {
+     "identityKey": "786:base:none",
+     "method": "incense",
+     "activityId": "main",
+     "access": "free"
+    },
+    {
+     "identityKey": "787:base:none",
+     "method": "incense",
+     "activityId": "main",
+     "access": "free"
+    },
+    {
+     "identityKey": "788:base:none",
+     "method": "incense",
+     "activityId": "main",
+     "access": "free"
+    }
+   ],
+   "groups": {
+    "egg": [
+     {
+      "identityKey": "102:base:none",
+      "method": "egg",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "104:base:none",
+      "method": "egg",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "172:base:none",
+      "method": "egg",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "27:alola:none",
+      "method": "egg",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "37:alola:none",
+      "method": "egg",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "50:alola:none",
+      "method": "egg",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "52:alola:none",
+      "method": "egg",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "74:alola:none",
+      "method": "egg",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "744:base:none",
+      "method": "egg",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "757:base:none",
+      "method": "egg",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "764:base:none",
+      "method": "egg",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "776:base:none",
+      "method": "egg",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "780:base:none",
+      "method": "egg",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "781:base:none",
+      "method": "egg",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "88:alola:none",
+      "method": "egg",
+      "activityId": "main",
+      "access": "unknown"
+     }
+    ],
+    "incense": [
+     {
+      "identityKey": "201:a:none",
+      "method": "incense",
+      "activityId": "main",
+      "access": "paid"
+     },
+     {
+      "identityKey": "201:l:none",
+      "method": "incense",
+      "activityId": "main",
+      "access": "paid"
+     },
+     {
+      "identityKey": "201:m:none",
+      "method": "incense",
+      "activityId": "main",
+      "access": "paid"
+     },
+     {
+      "identityKey": "201:n:none",
+      "method": "incense",
+      "activityId": "main",
+      "access": "paid"
+     },
+     {
+      "identityKey": "201:o:none",
+      "method": "incense",
+      "activityId": "main",
+      "access": "paid"
+     },
+     {
+      "identityKey": "201:s:none",
+      "method": "incense",
+      "activityId": "main",
+      "access": "paid"
+     },
+     {
+      "identityKey": "201:u:none",
+      "method": "incense",
+      "activityId": "main",
+      "access": "paid"
+     },
+     {
+      "identityKey": "785:base:none",
+      "method": "incense",
+      "activityId": "main",
+      "access": "free"
+     },
+     {
+      "identityKey": "786:base:none",
+      "method": "incense",
+      "activityId": "main",
+      "access": "free"
+     },
+     {
+      "identityKey": "787:base:none",
+      "method": "incense",
+      "activityId": "main",
+      "access": "free"
+     },
+     {
+      "identityKey": "788:base:none",
+      "method": "incense",
+      "activityId": "main",
+      "access": "free"
+     }
+    ]
+   }
   },
   {
    "schemaVersion": 1,
@@ -42465,7 +43656,7 @@
     },
     "imageReviewed": true,
     "contentHash": "5ef2469d0bea8fc2039b70990141252fa3192ca3c7909b2b4a02b856cb222a87",
-    "revision": 302,
+    "revision": 304,
     "amended": true,
     "native": false,
     "collection": "source-details"
@@ -48788,6 +49979,154 @@
      "name": "Leek Duck",
      "trust": "community",
      "url": "https://leekduck.com/events/ultra-night-pokemon-go-tour-alola-kaohsiung-2027/"
+    }
+   ],
+   "pokemon": [],
+   "encounters": [],
+   "groups": {}
+  },
+  {
+   "schemaVersion": 1,
+   "eventId": "leekduck:ultra-night-pokemon-go-tour-alola-los-angeles-2027",
+   "aliases": [],
+   "family": "go-tour",
+   "title": "Ultra Night at Pokémon GO Tour: Alola - Los Angeles 2027",
+   "dateText": "",
+   "completeness": "partial",
+   "lifecycle": "reference",
+   "attendance": "",
+   "location": null,
+   "image": "https://cdn.leekduck.com/assets/img/events/article-images/2027/2027-02-19-ultra-night-pokemon-go-tour-alola-los-angeles-2027/ultra-night-pokemon-go-tour-alola-los-angeles-2027.jpg?v=1",
+   "notes": [],
+   "internalValidation": {
+    "warnings": [],
+    "lifecycleDeclared": true,
+    "highlights": [],
+    "conflicts": [],
+    "fields": {
+     "bonuses": [],
+     "featured": [
+      {
+       "text": "Alolan Rattata",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/ultra-night-pokemon-go-tour-alola-los-angeles-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Some Trainers might even encounter the following Pokémon.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/ultra-night-pokemon-go-tour-alola-los-angeles-2027/"
+       ],
+       "status": "single"
+      }
+     ],
+     "raids": [
+      {
+       "text": "The following Ultra Beasts will appear in five-star raids, rotating in this order during event hours.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/ultra-night-pokemon-go-tour-alola-los-angeles-2027/"
+       ],
+       "status": "single"
+      }
+     ],
+     "eggs": [],
+     "research": [],
+     "shiny": [],
+     "moves": [],
+     "costumes": [],
+     "tickets": [
+      {
+       "text": "Dates: February 19–21, 2027 Location: Rose Bowl Stadium and Brookside Golf Course, Los Angeles, California Time: 6:00 p.m. – 8:00 p.m. PST Add-on ticket price: US$20",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/ultra-night-pokemon-go-tour-alola-los-angeles-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Ultra Night attendees receive the following bonuses during event hours.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/ultra-night-pokemon-go-tour-alola-los-angeles-2027/"
+       ],
+       "status": "single"
+      }
+     ],
+     "dates": [
+      {
+       "text": "Dates: February 19–21, 2027 Location: Rose Bowl Stadium and Brookside Golf Course, Los Angeles, California Time: 6:00 p.m. – 8:00 p.m. PST Add-on ticket price: US$20",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/ultra-night-pokemon-go-tour-alola-los-angeles-2027/"
+       ],
+       "status": "single"
+      }
+     ]
+    },
+    "info": [],
+    "detailRefs": [
+     "leekduck:ultra-night-pokemon-go-tour-alola-los-angeles-2027"
+    ],
+    "legacyDates": {
+     "start": "",
+     "end": ""
+    },
+    "imageReviewed": true,
+    "contentHash": "76bcc58ac5552a0e93594eb1575ef3b70fe343046245c4245d59aa7a1e2d0230",
+    "revision": 1,
+    "amended": false,
+    "native": false,
+    "collection": "source-details"
+   },
+   "schedule": null,
+   "activities": [],
+   "bonuses": [],
+   "research": [],
+   "passes": [],
+   "tickets": [
+    {
+     "text": "Dates: February 19–21, 2027 Location: Rose Bowl Stadium and Brookside Golf Course, Los Angeles, California Time: 6:00 p.m. – 8:00 p.m. PST Add-on ticket price: US$20",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/ultra-night-pokemon-go-tour-alola-los-angeles-2027/"
+     ],
+     "status": "single"
+    },
+    {
+     "text": "Ultra Night attendees receive the following bonuses during event hours.",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/ultra-night-pokemon-go-tour-alola-los-angeles-2027/"
+     ],
+     "status": "single"
+    }
+   ],
+   "sources": [
+    {
+     "id": "leekduck",
+     "name": "Leek Duck",
+     "trust": "community",
+     "url": "https://leekduck.com/events/ultra-night-pokemon-go-tour-alola-los-angeles-2027/"
     }
    ],
    "pokemon": [],
@@ -97814,7 +99153,7 @@
      "end": "2027-04-11"
     },
     "contentHash": "84950064738e11a798ef98f9fd6ab913640b138fb1594e38612f64db09c4dd24",
-    "revision": 270,
+    "revision": 272,
     "amended": true,
     "native": false,
     "collection": "world-events"
@@ -103934,7 +105273,7 @@
    "lifecycle": "announced",
    "attendance": "",
    "location": "Play from anywhere",
-   "image": null,
+   "image": "https://cdn.leekduck.com/assets/img/events/article-images/2027/2027-02-27-pokemon-go-tour-alola-global-2027/pokemon-go-tour-alola-global-2027.jpg",
    "notes": [],
    "internalValidation": {
     "warnings": [],
@@ -103942,20 +105281,431 @@
     "highlights": [],
     "conflicts": [],
     "fields": {
-     "bonuses": [],
-     "featured": [],
-     "raids": [],
-     "eggs": [],
-     "research": [],
-     "shiny": [],
-     "moves": [],
-     "costumes": [],
-     "tickets": [],
-     "dates": [
+     "bonuses": [
       {
-       "text": "Dates: February 27–28, 2027 Location: Worldwide Event hours: To be announced",
+       "text": "All Trainers will receive the following bonuses from 12:00 a.m. to 11:59 p.m. local time on each event day.",
        "sources": [
         "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-go-tour-alola-global-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Using a Poffin doubles the Buddy-heart allowance for each of those four activities from 3 to 6.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-go-tour-alola-global-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Increased Shiny chances and double Incense duration apply from 10:00 a.m. to 6:00 p.m. local time. Up to nine daily Raid Passes are available from 12:00 a.m. to 11:59 p.m. local time.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-go-tour-alola-global-2027/"
+       ],
+       "status": "single"
+      }
+     ],
+     "featured": [
+      {
+       "text": "Habitats rotate hourly from 10:00 a.m. to 6:00 p.m. local time on both event days.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-go-tour-alola-global-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "All Trainers can encounter the four guardian deities from Incense, including Daily Adventure Incense, during the event.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-go-tour-alola-global-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Ticket holders can additionally encounter Unown A, L, M, N, O, S, and U from Incense, including Daily Adventure Incense.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-go-tour-alola-global-2027/"
+       ],
+       "status": "single"
+      }
+     ],
+     "raids": [
+      {
+       "text": "All four costumed Pikachu will appear on both Saturday and Sunday.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-go-tour-alola-global-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Pikachu wearing Elio's cap",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-go-tour-alola-global-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Pikachu wearing Selene's beanie",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-go-tour-alola-global-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Type: Null appears alongside all four guardian deities on both days.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-go-tour-alola-global-2027/"
+       ],
+       "status": "single"
+      }
+     ],
+     "eggs": [
+      {
+       "text": "The following Pokémon will hatch from Eggs obtained during the event. These Egg pools are available to all Trainers.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-go-tour-alola-global-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Alolan Sandshrew",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-go-tour-alola-global-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Alolan Diglett",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-go-tour-alola-global-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Alolan Geodude",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-go-tour-alola-global-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Oricorio (Baile Style)",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-go-tour-alola-global-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Oricorio (Pom-Pom Style)",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-go-tour-alola-global-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Oricorio (Pa'u Style)",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-go-tour-alola-global-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Oricorio (Sensu Style)",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-go-tour-alola-global-2027/"
+       ],
+       "status": "single"
+      }
+     ],
+     "research": [
+      {
+       "text": "Free Special Research becomes available on Monday, February 22, 2027, at 10:00 a.m. local time and leads to an encounter with Type: Null.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-go-tour-alola-global-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Event-themed Field Research rewards encounters with Pyukumuku and more.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-go-tour-alola-global-2027/"
+       ],
+       "status": "single"
+      }
+     ],
+     "shiny": [
+      {
+       "text": "Increased Shiny chances and double Incense duration apply from 10:00 a.m. to 6:00 p.m. local time. Up to nine daily Raid Passes are available from 12:00 a.m. to 11:59 p.m. local time.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-go-tour-alola-global-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Shiny Comfey makes its global Pokémon GO debut. Comfey hatches from 10 km Eggs during the event.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-go-tour-alola-global-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "The paid global ticket includes Masterwork Research leading to an encounter with Shiny Poipole . Evolve Shiny Poipole to obtain Shiny Naganadel.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-go-tour-alola-global-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Type: Null and Silvally debut with their Shiny forms, and Shiny Comfey hatches from 10 km Eggs worldwide for the first time.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-go-tour-alola-global-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Ticket holders can encounter Shiny Poipole through Masterwork Research, then evolve it into Shiny Naganadel.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-go-tour-alola-global-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Pyukumuku from Field Research and Solgaleo and Lunala from five-star raids can also be Shiny.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-go-tour-alola-global-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "The four costumed Pikachu can also be Shiny. Their Shiny sprites will be added once they are available.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-go-tour-alola-global-2027/"
+       ],
+       "status": "single"
+      }
+     ],
+     "moves": [],
+     "costumes": [
+      {
+       "text": "Pikachu wearing costumes inspired by Elio and Selene will appear: Elio’s cap, Selene’s beanie, Elio’s hat, and Selene’s hat. All four appear in one-star raids on both event days.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-go-tour-alola-global-2027/"
+       ],
+       "status": "single"
+      }
+     ],
+     "tickets": [
+      {
+       "text": "Increased Shiny chances and double Incense duration apply from 10:00 a.m. to 6:00 p.m. local time. Up to nine daily Raid Passes are available from 12:00 a.m. to 11:59 p.m. local time.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-go-tour-alola-global-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Ticket holders can also evolve Pikachu into Alolan Raichu, Exeggcute into Alolan Exeggutor, and Cubone into Alolan Marowak from 12:00 a.m. to 11:59 p.m. local time on event days.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-go-tour-alola-global-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Ticket holders choose a Solgaleo or Lunala medal. Complete event research to encounter the chosen Pokémon with a Special Background and enjoy the corresponding bonuses.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-go-tour-alola-global-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Solgaleo medal",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-go-tour-alola-global-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Dusk Mane Necrozma’s Sunsteel Strike Adventure Effect lasts twice as long.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-go-tour-alola-global-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "5 additional Candy for completing Solgaleo raids.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-go-tour-alola-global-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Dawn Wings Necrozma’s Moongeist Beam Adventure Effect lasts twice as long.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-go-tour-alola-global-2027/"
+       ],
+       "status": "single"
+      }
+     ],
+     "dates": [
+      {
+       "text": "Dates: February 27–28, 2027 Location: Worldwide Event hours: 10:00 a.m. to 6:00 p.m. local time each day",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-go-tour-alola-global-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "All Trainers will receive the following bonuses from 12:00 a.m. to 11:59 p.m. local time on each event day.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-go-tour-alola-global-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Increased Shiny chances and double Incense duration apply from 10:00 a.m. to 6:00 p.m. local time. Up to nine daily Raid Passes are available from 12:00 a.m. to 11:59 p.m. local time.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-go-tour-alola-global-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Ticket holders can also evolve Pikachu into Alolan Raichu, Exeggcute into Alolan Exeggutor, and Cubone into Alolan Marowak from 12:00 a.m. to 11:59 p.m. local time on event days.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-go-tour-alola-global-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Habitats rotate hourly from 10:00 a.m. to 6:00 p.m. local time on both event days.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-go-tour-alola-global-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Free Special Research becomes available on Monday, February 22, 2027, at 10:00 a.m. local time and leads to an encounter with Type: Null.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-go-tour-alola-global-2027/"
        ],
        "status": "single"
       }
@@ -103968,18 +105718,141 @@
      "end": "2027-02-28"
     },
     "imageReviewed": true,
-    "contentHash": "d4984a1b75d8845becdda8c883be2bb273c01652cde31f2558f9b34a4f791864",
-    "revision": 5,
+    "contentHash": "5b3a1988b166a53c4fc5c9e887364778870b7343f1c71bbece9d253baa1918ab",
+    "revision": 6,
     "amended": false,
     "native": false,
     "collection": "worldEvents"
    },
    "schedule": null,
    "activities": [],
-   "bonuses": [],
-   "research": [],
+   "bonuses": [
+    {
+     "text": "All Trainers will receive the following bonuses from 12:00 a.m. to 11:59 p.m. local time on each event day.",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/pokemon-go-tour-alola-global-2027/"
+     ],
+     "status": "single"
+    },
+    {
+     "text": "Using a Poffin doubles the Buddy-heart allowance for each of those four activities from 3 to 6.",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/pokemon-go-tour-alola-global-2027/"
+     ],
+     "status": "single"
+    },
+    {
+     "text": "Increased Shiny chances and double Incense duration apply from 10:00 a.m. to 6:00 p.m. local time. Up to nine daily Raid Passes are available from 12:00 a.m. to 11:59 p.m. local time.",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/pokemon-go-tour-alola-global-2027/"
+     ],
+     "status": "single"
+    }
+   ],
+   "research": [
+    {
+     "text": "Free Special Research becomes available on Monday, February 22, 2027, at 10:00 a.m. local time and leads to an encounter with Type: Null.",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/pokemon-go-tour-alola-global-2027/"
+     ],
+     "status": "single"
+    },
+    {
+     "text": "Event-themed Field Research rewards encounters with Pyukumuku and more.",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/pokemon-go-tour-alola-global-2027/"
+     ],
+     "status": "single"
+    }
+   ],
    "passes": [],
-   "tickets": [],
+   "tickets": [
+    {
+     "text": "Increased Shiny chances and double Incense duration apply from 10:00 a.m. to 6:00 p.m. local time. Up to nine daily Raid Passes are available from 12:00 a.m. to 11:59 p.m. local time.",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/pokemon-go-tour-alola-global-2027/"
+     ],
+     "status": "single"
+    },
+    {
+     "text": "Ticket holders can also evolve Pikachu into Alolan Raichu, Exeggcute into Alolan Exeggutor, and Cubone into Alolan Marowak from 12:00 a.m. to 11:59 p.m. local time on event days.",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/pokemon-go-tour-alola-global-2027/"
+     ],
+     "status": "single"
+    },
+    {
+     "text": "Ticket holders choose a Solgaleo or Lunala medal. Complete event research to encounter the chosen Pokémon with a Special Background and enjoy the corresponding bonuses.",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/pokemon-go-tour-alola-global-2027/"
+     ],
+     "status": "single"
+    },
+    {
+     "text": "Solgaleo medal",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/pokemon-go-tour-alola-global-2027/"
+     ],
+     "status": "single"
+    },
+    {
+     "text": "Dusk Mane Necrozma’s Sunsteel Strike Adventure Effect lasts twice as long.",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/pokemon-go-tour-alola-global-2027/"
+     ],
+     "status": "single"
+    },
+    {
+     "text": "5 additional Candy for completing Solgaleo raids.",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/pokemon-go-tour-alola-global-2027/"
+     ],
+     "status": "single"
+    },
+    {
+     "text": "Dawn Wings Necrozma’s Moongeist Beam Adventure Effect lasts twice as long.",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/pokemon-go-tour-alola-global-2027/"
+     ],
+     "status": "single"
+    }
+   ],
    "sources": [
     {
      "id": "leekduck",
@@ -103992,9 +105865,666 @@
      "name": "Event source"
     }
    ],
-   "pokemon": [],
-   "encounters": [],
-   "groups": {}
+   "pokemon": [
+    {
+     "key": "102:base:none",
+     "speciesId": "102",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Exeggcute",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Exeggcute"
+    },
+    {
+     "key": "104:base:none",
+     "speciesId": "104",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Cubone",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Cubone"
+    },
+    {
+     "key": "172:base:none",
+     "speciesId": "172",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Pichu",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Pichu"
+    },
+    {
+     "key": "201:a:none",
+     "speciesId": "201",
+     "formId": "a",
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Unown A",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Unown A"
+    },
+    {
+     "key": "201:l:none",
+     "speciesId": "201",
+     "formId": "l",
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Unown L",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Unown L"
+    },
+    {
+     "key": "201:m:none",
+     "speciesId": "201",
+     "formId": "m",
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Unown M",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Unown M"
+    },
+    {
+     "key": "201:n:none",
+     "speciesId": "201",
+     "formId": "n",
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Unown N",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Unown N"
+    },
+    {
+     "key": "201:o:none",
+     "speciesId": "201",
+     "formId": "o",
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Unown O",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Unown O"
+    },
+    {
+     "key": "201:s:none",
+     "speciesId": "201",
+     "formId": "s",
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Unown S",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Unown S"
+    },
+    {
+     "key": "201:u:none",
+     "speciesId": "201",
+     "formId": "u",
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Unown U",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Unown U"
+    },
+    {
+     "key": "27:alola:none",
+     "speciesId": "27",
+     "formId": "alola",
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Alolan Sandshrew",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Alolan Sandshrew"
+    },
+    {
+     "key": "37:alola:none",
+     "speciesId": "37",
+     "formId": "alola",
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Alolan Vulpix",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Alolan Vulpix"
+    },
+    {
+     "key": "50:alola:none",
+     "speciesId": "50",
+     "formId": "alola",
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Alolan Diglett",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Alolan Diglett"
+    },
+    {
+     "key": "52:alola:none",
+     "speciesId": "52",
+     "formId": "alola",
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Alolan Meowth",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Alolan Meowth"
+    },
+    {
+     "key": "744:base:none",
+     "speciesId": "744",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Rockruff",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Rockruff"
+    },
+    {
+     "key": "74:alola:none",
+     "speciesId": "74",
+     "formId": "alola",
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Alolan Geodude",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Alolan Geodude"
+    },
+    {
+     "key": "757:base:none",
+     "speciesId": "757",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Salandit",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Salandit"
+    },
+    {
+     "key": "764:base:none",
+     "speciesId": "764",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Comfey",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Comfey"
+    },
+    {
+     "key": "776:base:none",
+     "speciesId": "776",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Turtonator",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Turtonator"
+    },
+    {
+     "key": "780:base:none",
+     "speciesId": "780",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Drampa",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Drampa"
+    },
+    {
+     "key": "781:base:none",
+     "speciesId": "781",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Dhelmise",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Dhelmise"
+    },
+    {
+     "key": "785:base:none",
+     "speciesId": "785",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Tapu Koko",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Tapu Koko"
+    },
+    {
+     "key": "786:base:none",
+     "speciesId": "786",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Tapu Lele",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Tapu Lele"
+    },
+    {
+     "key": "787:base:none",
+     "speciesId": "787",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Tapu Bulu",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Tapu Bulu"
+    },
+    {
+     "key": "788:base:none",
+     "speciesId": "788",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Tapu Fini",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Tapu Fini"
+    },
+    {
+     "key": "88:alola:none",
+     "speciesId": "88",
+     "formId": "alola",
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Alolan Grimer",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Alolan Grimer"
+    }
+   ],
+   "encounters": [
+    {
+     "identityKey": "102:base:none",
+     "method": "egg",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "104:base:none",
+     "method": "egg",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "172:base:none",
+     "method": "egg",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "27:alola:none",
+     "method": "egg",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "37:alola:none",
+     "method": "egg",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "50:alola:none",
+     "method": "egg",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "52:alola:none",
+     "method": "egg",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "74:alola:none",
+     "method": "egg",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "744:base:none",
+     "method": "egg",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "757:base:none",
+     "method": "egg",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "764:base:none",
+     "method": "egg",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "776:base:none",
+     "method": "egg",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "780:base:none",
+     "method": "egg",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "781:base:none",
+     "method": "egg",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "88:alola:none",
+     "method": "egg",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "201:a:none",
+     "method": "incense",
+     "activityId": "main",
+     "access": "paid"
+    },
+    {
+     "identityKey": "201:l:none",
+     "method": "incense",
+     "activityId": "main",
+     "access": "paid"
+    },
+    {
+     "identityKey": "201:m:none",
+     "method": "incense",
+     "activityId": "main",
+     "access": "paid"
+    },
+    {
+     "identityKey": "201:n:none",
+     "method": "incense",
+     "activityId": "main",
+     "access": "paid"
+    },
+    {
+     "identityKey": "201:o:none",
+     "method": "incense",
+     "activityId": "main",
+     "access": "paid"
+    },
+    {
+     "identityKey": "201:s:none",
+     "method": "incense",
+     "activityId": "main",
+     "access": "paid"
+    },
+    {
+     "identityKey": "201:u:none",
+     "method": "incense",
+     "activityId": "main",
+     "access": "paid"
+    },
+    {
+     "identityKey": "785:base:none",
+     "method": "incense",
+     "activityId": "main",
+     "access": "free"
+    },
+    {
+     "identityKey": "786:base:none",
+     "method": "incense",
+     "activityId": "main",
+     "access": "free"
+    },
+    {
+     "identityKey": "787:base:none",
+     "method": "incense",
+     "activityId": "main",
+     "access": "free"
+    },
+    {
+     "identityKey": "788:base:none",
+     "method": "incense",
+     "activityId": "main",
+     "access": "free"
+    }
+   ],
+   "groups": {
+    "egg": [
+     {
+      "identityKey": "102:base:none",
+      "method": "egg",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "104:base:none",
+      "method": "egg",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "172:base:none",
+      "method": "egg",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "27:alola:none",
+      "method": "egg",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "37:alola:none",
+      "method": "egg",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "50:alola:none",
+      "method": "egg",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "52:alola:none",
+      "method": "egg",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "74:alola:none",
+      "method": "egg",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "744:base:none",
+      "method": "egg",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "757:base:none",
+      "method": "egg",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "764:base:none",
+      "method": "egg",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "776:base:none",
+      "method": "egg",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "780:base:none",
+      "method": "egg",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "781:base:none",
+      "method": "egg",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "88:alola:none",
+      "method": "egg",
+      "activityId": "main",
+      "access": "unknown"
+     }
+    ],
+    "incense": [
+     {
+      "identityKey": "201:a:none",
+      "method": "incense",
+      "activityId": "main",
+      "access": "paid"
+     },
+     {
+      "identityKey": "201:l:none",
+      "method": "incense",
+      "activityId": "main",
+      "access": "paid"
+     },
+     {
+      "identityKey": "201:m:none",
+      "method": "incense",
+      "activityId": "main",
+      "access": "paid"
+     },
+     {
+      "identityKey": "201:n:none",
+      "method": "incense",
+      "activityId": "main",
+      "access": "paid"
+     },
+     {
+      "identityKey": "201:o:none",
+      "method": "incense",
+      "activityId": "main",
+      "access": "paid"
+     },
+     {
+      "identityKey": "201:s:none",
+      "method": "incense",
+      "activityId": "main",
+      "access": "paid"
+     },
+     {
+      "identityKey": "201:u:none",
+      "method": "incense",
+      "activityId": "main",
+      "access": "paid"
+     },
+     {
+      "identityKey": "785:base:none",
+      "method": "incense",
+      "activityId": "main",
+      "access": "free"
+     },
+     {
+      "identityKey": "786:base:none",
+      "method": "incense",
+      "activityId": "main",
+      "access": "free"
+     },
+     {
+      "identityKey": "787:base:none",
+      "method": "incense",
+      "activityId": "main",
+      "access": "free"
+     },
+     {
+      "identityKey": "788:base:none",
+      "method": "incense",
+      "activityId": "main",
+      "access": "free"
+     }
+    ]
+   }
   },
   {
    "schemaVersion": 1,
