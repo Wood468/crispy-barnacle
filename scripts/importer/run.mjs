@@ -603,7 +603,7 @@ export function retainSourcePhases(previous, next, event, results) {
     }
     return true;
   });
-  const phaseChanges = { ...next, ...(superseded.size ? {supersededPhaseIds:[...superseded]} : {}) };
+  const phaseChanges = superseded.size ? { ...next, supersededPhaseIds: [...superseded] } : next;
   if (!carried.length) return phaseChanges;
   const ids = new Set(carried.map(a => a.id));
   const restored = (previous.encounters || []).filter(e => ids.has(e.activityId));
