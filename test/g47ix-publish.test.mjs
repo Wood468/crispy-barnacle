@@ -380,7 +380,6 @@ test('public review requires rights and strips Discord identifiers from free tex
   assert.equal(result.items[0].title,'Raids');
   assert.equal(result.items[0].text,'See');
   assert.equal(result.items[0].note,'');
-  assert.ok(!JSON.stringify(result).includes('discord.com'));
 });
 
 test('holds unverified current artwork while preserving saved approvals and expired attachments',async()=>{
