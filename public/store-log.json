@@ -1,6 +1,6 @@
 {
  "watchStart": "2026-10-13T06:44:45.476Z",
- "updated": "2026-12-05T10:42:50.060Z",
+ "updated": "2026-12-06T08:52:35.630Z",
  "items": [
   {
    "name": "GO Pass Deluxe: December + 10 Ranks",
@@ -12,7 +12,7 @@
    "href": "/purchase/item/web-event-pass-plusrank-december-26",
    "endsAt": null,
    "firstSeen": "2026-12-01T02:05:34.761Z",
-   "lastSeen": "2026-12-05T10:42:50.060Z",
+   "lastSeen": "2026-12-06T08:52:35.630Z",
    "goneAt": null
   },
   {
@@ -25,7 +25,7 @@
    "href": "/purchase/item/web-event-pass-plusrank-tropical-paradise-26",
    "endsAt": "2026-12-08T19:06:11.218Z",
    "firstSeen": "2026-12-01T02:05:34.761Z",
-   "lastSeen": "2026-12-05T10:42:50.060Z",
+   "lastSeen": "2026-12-06T08:52:35.630Z",
    "goneAt": null
   },
   {
@@ -38,7 +38,7 @@
    "href": "/purchase/item/web-event-pass-plusrank-december-26-ultra",
    "endsAt": null,
    "firstSeen": "2026-12-01T02:05:34.761Z",
-   "lastSeen": "2026-12-05T10:42:50.060Z",
+   "lastSeen": "2026-12-06T08:52:35.630Z",
    "goneAt": null
   },
   {
@@ -51,7 +51,7 @@
    "href": "/purchase/item/web-event-pass-base-december-26",
    "endsAt": null,
    "firstSeen": "2026-12-01T02:05:34.761Z",
-   "lastSeen": "2026-12-05T10:42:50.060Z",
+   "lastSeen": "2026-12-06T08:52:35.630Z",
    "goneAt": null
   },
   {
@@ -64,7 +64,33 @@
    "href": "/purchase/item/web-event-pass-plusrank-tropical-paradise-26-ultra",
    "endsAt": null,
    "firstSeen": "2026-12-01T02:05:34.761Z",
-   "lastSeen": "2026-12-05T10:42:50.060Z",
+   "lastSeen": "2026-12-06T08:52:35.630Z",
+   "goneAt": null
+  },
+  {
+   "name": "GO Pass Deluxe: Tropical Paradise",
+   "image": "https://assets.pgo.webstore.nianticlabs.com/pgo/image_variants/v1/sku_assets/bundle.general1.small.1-7b84574d59ea/w256.webp",
+   "imageStatus": "unverified-remote",
+   "price": "A$7.99",
+   "section": "LIMITED_TIME",
+   "slug": "web-event-pass-base-tropical-paradise-26",
+   "href": "/purchase/item/web-event-pass-base-tropical-paradise-26",
+   "endsAt": "2026-12-08T19:06:11.218Z",
+   "firstSeen": "2026-12-01T02:05:34.761Z",
+   "lastSeen": "2026-12-06T08:52:35.630Z",
+   "goneAt": null
+  },
+  {
+   "name": "Pokémon GO Tour 2027 Ultra Ticket Box",
+   "image": "https://assets.pgo.webstore.nianticlabs.com/pgo/image_variants/v1/sku_assets/bundle1.sprite.b-a1f81b732c06/w256.webp",
+   "imageStatus": "unverified-remote",
+   "price": "A$22.99",
+   "section": "LIMITED_TIME",
+   "slug": "web-gotour-27-ticket-box",
+   "href": "/purchase/item/web-gotour-27-ticket-box",
+   "endsAt": null,
+   "firstSeen": "2026-12-03T05:42:05.394Z",
+   "lastSeen": "2026-12-06T08:52:35.630Z",
    "goneAt": null
   },
   {
@@ -78,33 +104,7 @@
    "endsAt": "2026-12-06T07:35:08.996Z",
    "firstSeen": "2026-12-01T19:06:11.218Z",
    "lastSeen": "2026-12-05T10:42:50.060Z",
-   "goneAt": null
-  },
-  {
-   "name": "GO Pass Deluxe: Tropical Paradise",
-   "image": "https://assets.pgo.webstore.nianticlabs.com/pgo/image_variants/v1/sku_assets/bundle.general1.small.1-7b84574d59ea/w256.webp",
-   "imageStatus": "unverified-remote",
-   "price": "A$7.99",
-   "section": "LIMITED_TIME",
-   "slug": "web-event-pass-base-tropical-paradise-26",
-   "href": "/purchase/item/web-event-pass-base-tropical-paradise-26",
-   "endsAt": "2026-12-08T19:06:11.218Z",
-   "firstSeen": "2026-12-01T02:05:34.761Z",
-   "lastSeen": "2026-12-05T10:42:50.060Z",
-   "goneAt": null
-  },
-  {
-   "name": "Pokémon GO Tour 2027 Ultra Ticket Box",
-   "image": "https://assets.pgo.webstore.nianticlabs.com/pgo/image_variants/v1/sku_assets/bundle1.sprite.b-a1f81b732c06/w256.webp",
-   "imageStatus": "unverified-remote",
-   "price": "A$22.99",
-   "section": "LIMITED_TIME",
-   "slug": "web-gotour-27-ticket-box",
-   "href": "/purchase/item/web-gotour-27-ticket-box",
-   "endsAt": null,
-   "firstSeen": "2026-12-03T05:42:05.394Z",
-   "lastSeen": "2026-12-05T10:42:50.060Z",
-   "goneAt": null
+   "goneAt": "2026-12-06T01:01:45.351Z"
   },
   {
    "name": "GO Pass Deluxe: November Ultra Box",

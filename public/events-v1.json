@@ -14728,7 +14728,7 @@
     },
     "imageReviewed": true,
     "contentHash": "9c1e84fa3e57a9dc254240da56abb3e0fe3ea75b86697d72cfd7a5408efad52a",
-    "revision": 297,
+    "revision": 303,
     "amended": true,
     "native": false,
     "collection": "events"
@@ -40803,8 +40803,8 @@
      "end": "2026-11-08"
     },
     "imageReviewed": true,
-    "contentHash": "bacd6633b4f234ba99a671b348c3ad396f0f29731378aa93804a780f9236fa0d",
-    "revision": 27,
+    "contentHash": "de058df198cd7dc1deed86f54fb9c7cbbfdc0cfdc6adb46b722d78c1cd30326a",
+    "revision": 28,
     "amended": false,
     "native": false,
     "collection": "worldEvents"
@@ -40904,7 +40904,7 @@
       "start": null,
       "end": null
      },
-     "checkedAt": "2026-12-05"
+     "checkedAt": "2026-12-06"
     },
     {
      "task": "Power up Dragon‑type Pokémon 5 times",
@@ -40939,7 +40939,7 @@
       "start": null,
       "end": null
      },
-     "checkedAt": "2026-12-05"
+     "checkedAt": "2026-12-06"
     },
     {
      "task": "Win 2 raids",
@@ -40978,7 +40978,7 @@
       "start": null,
       "end": null
      },
-     "checkedAt": "2026-12-05"
+     "checkedAt": "2026-12-06"
     },
     {
      "task": "Win a Max Battle",
@@ -41017,7 +41017,7 @@
       "start": null,
       "end": null
      },
-     "checkedAt": "2026-12-05"
+     "checkedAt": "2026-12-06"
     },
     {
      "task": "Catch 10 Steel‑type Pokémon",
@@ -41048,7 +41048,7 @@
       "start": null,
       "end": null
      },
-     "checkedAt": "2026-12-05"
+     "checkedAt": "2026-12-06"
     },
     {
      "task": "Catch a Hisuian Sliggoo",
@@ -41069,7 +41069,7 @@
       "start": null,
       "end": null
      },
-     "checkedAt": "2026-12-05"
+     "checkedAt": "2026-12-06"
     },
     {
      "task": "Hatch an Egg",
@@ -41097,7 +41097,7 @@
       "start": null,
       "end": null
      },
-     "checkedAt": "2026-12-05"
+     "checkedAt": "2026-12-06"
     },
     {
      "task": "Power up Steel‑type Pokémon 5 times",
@@ -41132,7 +41132,7 @@
       "start": null,
       "end": null
      },
-     "checkedAt": "2026-12-05"
+     "checkedAt": "2026-12-06"
     },
     {
      "task": "Use a Steel‑type Charged Attack in a battle",
@@ -41161,7 +41161,7 @@
       "start": null,
       "end": null
      },
-     "checkedAt": "2026-12-05"
+     "checkedAt": "2026-12-06"
     },
     {
      "task": "Explore 2 km",
@@ -41184,7 +41184,7 @@
       "start": null,
       "end": null
      },
-     "checkedAt": "2026-12-05"
+     "checkedAt": "2026-12-06"
     },
     {
      "task": "Use a Dragon‑type Charged Attack in a battle",
@@ -41206,7 +41206,7 @@
       "start": null,
       "end": null
      },
-     "checkedAt": "2026-12-05"
+     "checkedAt": "2026-12-06"
     },
     {
      "task": "Make an Excellent Throw",
@@ -41239,7 +41239,7 @@
       "start": null,
       "end": null
      },
-     "checkedAt": "2026-12-05"
+     "checkedAt": "2026-12-06"
     },
     {
      "text": "Two Timed Research experiences guide you through specially decorated PokéStops across the city. Spin the corresponding stops to progress; these can also help you navigate between Stamp Rally locations.",
@@ -43816,7 +43816,7 @@
     },
     "imageReviewed": true,
     "contentHash": "5ef2469d0bea8fc2039b70990141252fa3192ca3c7909b2b4a02b856cb222a87",
-    "revision": 312,
+    "revision": 318,
     "amended": true,
     "native": false,
     "collection": "source-details"
@@ -52415,8 +52415,8 @@
      "end": "2026-10-24T23:59"
     },
     "imageReviewed": true,
-    "contentHash": "0103b01b9abaf2c4a8d3342bf111d85d00fe7767745d81c28f5be357ca6bb4ed",
-    "revision": 19,
+    "contentHash": "eb6c18fca63d41efa3f3a71f66207f24f250baaa2675fb65e9893d03c0ca3fb8",
+    "revision": 20,
     "amended": false,
     "native": false,
     "collection": "events"
@@ -52537,7 +52537,7 @@
       "start": "2026-10-19T17:00",
       "end": "2026-10-24T23:59"
      },
-     "checkedAt": "2026-12-05"
+     "checkedAt": "2026-12-06"
     },
     {
      "task": "Use a Star Piece",
@@ -52568,7 +52568,7 @@
       "start": "2026-10-19T17:00",
       "end": "2026-10-24T23:59"
      },
-     "checkedAt": "2026-12-05"
+     "checkedAt": "2026-12-06"
     },
     {
      "task": "Claim Reward!",
@@ -52599,7 +52599,7 @@
       "start": "2026-10-19T17:00",
       "end": "2026-10-24T23:59"
      },
-     "checkedAt": "2026-12-05"
+     "checkedAt": "2026-12-06"
     },
     {
      "task": "Use a Star Piece",
@@ -52630,7 +52630,7 @@
       "start": "2026-10-19T17:00",
       "end": "2026-10-24T23:59"
      },
-     "checkedAt": "2026-12-05"
+     "checkedAt": "2026-12-06"
     },
     {
      "task": "Use a Star Piece",
@@ -52661,7 +52661,7 @@
       "start": "2026-10-19T17:00",
       "end": "2026-10-24T23:59"
      },
-     "checkedAt": "2026-12-05"
+     "checkedAt": "2026-12-06"
     },
     {
      "task": "Use a Star Piece",
@@ -52692,7 +52692,7 @@
       "start": "2026-10-19T17:00",
       "end": "2026-10-24T23:59"
      },
-     "checkedAt": "2026-12-05"
+     "checkedAt": "2026-12-06"
     },
     {
      "task": "Use a Star Piece",
@@ -52723,7 +52723,7 @@
       "start": "2026-10-19T17:00",
       "end": "2026-10-24T23:59"
      },
-     "checkedAt": "2026-12-05"
+     "checkedAt": "2026-12-06"
     },
     {
      "task": "Use a Star Piece",
@@ -52754,7 +52754,7 @@
       "start": "2026-10-19T17:00",
       "end": "2026-10-24T23:59"
      },
-     "checkedAt": "2026-12-05"
+     "checkedAt": "2026-12-06"
     },
     {
      "text": "Free Timed Research is available during Minior Showers, rewarding a Star Piece and a total of 116,100 Stardust .",
@@ -72350,8 +72350,8 @@
      "end": "2026-11-08"
     },
     "imageReviewed": true,
-    "contentHash": "b5af4c88a71f936eac621dbabbe3c74a2a140ac0fb3184bd7649a4b8c54239a3",
-    "revision": 29,
+    "contentHash": "639920511a271f5e68ec35ceebdcbbde6d410df92de8962a1f53ca691701cb99",
+    "revision": 30,
     "amended": false,
     "native": false,
     "collection": "events"
@@ -72477,7 +72477,7 @@
       "start": "2026-11-06T10:00",
       "end": "2026-11-08T18:00"
      },
-     "checkedAt": "2026-12-05"
+     "checkedAt": "2026-12-06"
     },
     {
      "task": "Catch 10 Steel‑type Pokémon",
@@ -72520,7 +72520,7 @@
       "start": "2026-11-06T10:00",
       "end": "2026-11-08T18:00"
      },
-     "checkedAt": "2026-12-05"
+     "checkedAt": "2026-12-06"
     },
     {
      "task": "Catch a Hisuian Sliggoo",
@@ -72553,7 +72553,7 @@
       "start": "2026-11-06T10:00",
       "end": "2026-11-08T18:00"
      },
-     "checkedAt": "2026-12-05"
+     "checkedAt": "2026-12-06"
     },
     {
      "task": "Explore 2 km",
@@ -72588,7 +72588,7 @@
       "start": "2026-11-06T10:00",
       "end": "2026-11-08T18:00"
      },
-     "checkedAt": "2026-12-05"
+     "checkedAt": "2026-12-06"
     },
     {
      "task": "Hatch an Egg",
@@ -72628,7 +72628,7 @@
       "start": "2026-11-06T10:00",
       "end": "2026-11-08T18:00"
      },
-     "checkedAt": "2026-12-05"
+     "checkedAt": "2026-12-06"
     },
     {
      "task": "Make an Excellent Throw",
@@ -72664,7 +72664,7 @@
       "start": "2026-11-06T10:00",
       "end": "2026-11-08T18:00"
      },
-     "checkedAt": "2026-12-05"
+     "checkedAt": "2026-12-06"
     },
     {
      "task": "Power up Dragon‑type Pokémon 5 times",
@@ -72697,7 +72697,7 @@
       "start": "2026-11-06T10:00",
       "end": "2026-11-08T18:00"
      },
-     "checkedAt": "2026-12-05"
+     "checkedAt": "2026-12-06"
     },
     {
      "task": "Power up Steel‑type Pokémon 5 times",
@@ -72744,7 +72744,7 @@
       "start": "2026-11-06T10:00",
       "end": "2026-11-08T18:00"
      },
-     "checkedAt": "2026-12-05"
+     "checkedAt": "2026-12-06"
     },
     {
      "task": "Use a Dragon‑type Charged Attack in a battle",
@@ -72778,7 +72778,7 @@
       "start": "2026-11-06T10:00",
       "end": "2026-11-08T18:00"
      },
-     "checkedAt": "2026-12-05"
+     "checkedAt": "2026-12-06"
     },
     {
      "task": "Use a Steel‑type Charged Attack in a battle",
@@ -72819,7 +72819,7 @@
       "start": "2026-11-06T10:00",
       "end": "2026-11-08T18:00"
      },
-     "checkedAt": "2026-12-05"
+     "checkedAt": "2026-12-06"
     },
     {
      "task": "Win 2 raids",
@@ -72862,7 +72862,7 @@
       "start": "2026-11-06T10:00",
       "end": "2026-11-08T18:00"
      },
-     "checkedAt": "2026-12-05"
+     "checkedAt": "2026-12-06"
     },
     {
      "task": "Win a Max Battle",
@@ -72904,7 +72904,7 @@
       "start": "2026-11-06T10:00",
       "end": "2026-11-08T18:00"
      },
-     "checkedAt": "2026-12-05"
+     "checkedAt": "2026-12-06"
     },
     {
      "text": "Two Timed Research experiences guide you through specially decorated PokéStops across the city. Spin the corresponding stops to progress; these can also help you navigate between Stamp Rally locations.",
@@ -79626,8 +79626,8 @@
      "end": "2026-12-07T20:00"
     },
     "imageReviewed": true,
-    "contentHash": "de08a3b3f84efa728405a02e9086ea4447f816ff28ad9be95b96d35b108549df",
-    "revision": 11,
+    "contentHash": "b5569b5454f587c708407b89272d9fe67c7bcf0700d2585edcbfd6fe363aea51",
+    "revision": 12,
     "amended": false,
     "native": false,
     "collection": "events"
@@ -79736,7 +79736,7 @@
       "start": "2026-12-01T10:00",
       "end": "2026-12-07T20:00"
      },
-     "checkedAt": "2026-12-05"
+     "checkedAt": "2026-12-06"
     },
     {
      "task": "Catch 10 Water‑type Pokémon",
@@ -79783,7 +79783,7 @@
       "start": "2026-12-01T10:00",
       "end": "2026-12-07T20:00"
      },
-     "checkedAt": "2026-12-05"
+     "checkedAt": "2026-12-06"
     },
     {
      "task": "Catch 20 Grass‑ or Water‑type Pokémon",
@@ -79830,7 +79830,7 @@
       "start": "2026-12-01T10:00",
       "end": "2026-12-07T20:00"
      },
-     "checkedAt": "2026-12-05"
+     "checkedAt": "2026-12-06"
     },
     {
      "task": "Power up Water‑type Pokémon 10 times",
@@ -79861,7 +79861,7 @@
       "start": "2026-12-01T10:00",
       "end": "2026-12-07T20:00"
      },
-     "checkedAt": "2026-12-05"
+     "checkedAt": "2026-12-06"
     },
     {
      "task": "Win a raid",
@@ -79915,7 +79915,7 @@
       "start": "2026-12-01T10:00",
       "end": "2026-12-07T20:00"
      },
-     "checkedAt": "2026-12-05"
+     "checkedAt": "2026-12-06"
     },
     {
      "text": "Event-themed Field Research tasks will be available.",
@@ -99452,7 +99452,7 @@
      "end": "2027-04-11"
     },
     "contentHash": "84950064738e11a798ef98f9fd6ab913640b138fb1594e38612f64db09c4dd24",
-    "revision": 280,
+    "revision": 286,
     "amended": true,
     "native": false,
     "collection": "world-events"
