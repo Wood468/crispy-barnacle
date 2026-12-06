@@ -10,17 +10,7 @@
  "aiAlertAt": {
   "ai-heartbeat-shiny": "2026-12-05T23:13:44.125Z"
  },
- "criticalIncident": {
-  "key": "event-importer",
-  "firstSeen": "2026-12-05T23:13:45.028Z",
-  "firstAckAt": null,
-  "lastAckAt": null,
-  "lastAttemptAt": null,
-  "escalated": false,
-  "lastBadAt": "2026-12-05T23:13:45.028Z",
-  "recovering": false,
-  "reason": "live-data-mismatch"
- },
+ "criticalIncident": null,
  "healthDigest": null,
- "parityProblemSince": "2026-12-05T20:58:54.524Z"
+ "parityProblemSince": null
 }
