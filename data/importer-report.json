@@ -1,8 +1,8 @@
 {
- "runAt": "2026-12-05T23:13:05.886Z",
+ "runAt": "2026-12-06T02:49:37.461Z",
  "artworkCoverage": {
   "selected": 46,
-  "missing": 88,
+  "missing": 87,
   "legacyUnattributed": 2,
   "bySource": {
    "Pokémon GO (official)": 31,
@@ -626,13 +626,6 @@
     "sources": [
      "https://leekduck.com/events/pokemonspotlighthour2026-10-22/"
     ]
-   },
-   {
-    "id": "leekduck:raidhour20261021",
-    "name": "Palkia Raid Hour",
-    "sources": [
-     "https://leekduck.com/events/raidhour20261021/"
-    ]
    }
   ]
  },
@@ -651,9 +644,9 @@
   }
  },
  "pagesRead": 80,
- "events": 136,
+ "events": 135,
  "worldEvents": 62,
- "worldSnapshotUpdated": "2026-12-05T23:13:05.884Z",
+ "worldSnapshotUpdated": "2026-12-06T02:49:37.460Z",
  "worldIds": [
   "w-pokemon-fossil-museum-2026",
   "w-pok-mon-fossil-museum-2026",
