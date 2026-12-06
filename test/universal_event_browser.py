@@ -381,7 +381,11 @@ with sync_playwright() as p:
     page.locator('#evd [data-save]').first.click()
     close_december()
     page.locator('#tabs [data-tab="events"]').click()
-    page.locator(f'#evtimeline [data-open="{december}"]').click()
+    schedule_december=page.locator(f'#evtimeline [data-open="{december}"]')
+    schedule_december.scroll_into_view_if_needed()
+    # The pointer Schedule journey is covered at each width above. Exercise
+    # the equivalent keyboard activation here across the preceding modal close.
+    schedule_december.press('Enter')
     assert december_groups()==today_groups
     close_december()
     page.wait_for_function('!!navigator.serviceWorker.controller')
