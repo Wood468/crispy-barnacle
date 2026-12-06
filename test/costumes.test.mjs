@@ -29,3 +29,21 @@ test("Gigantamax names come from the data and a list of every Gigantamax Pokémo
   const g = gmaxNames({ a: [{ n: "Gigantamax Duraludon" }], b: "Six-star Max Battles for Gigantamax Kingler" }, { events: {} });
   assert.ok(g.includes("Duraludon") && g.includes("Kingler") && g.includes("Charizard"), g.join());
 });
+
+import { main as findCostumes } from "../scripts/costumes.mjs";
+import { mkdtemp, mkdir, readFile, writeFile, rm } from "node:fs/promises";
+import { tmpdir } from "node:os";
+import { join } from "node:path";
+test("a Shiny costume address is saved only when the picture exists", async () => {
+  const dir = await mkdtemp(join(tmpdir(), "costumes-")), back = process.cwd();
+  try {
+    await mkdir(join(dir, "public"));
+    await writeFile(join(dir, "public/data.json"), JSON.stringify({ x: [{ n: "Pikachu", costume: 1, label: "Clone" }] }));
+    await writeFile(join(dir, "public/dex.json"), JSON.stringify([[25, "Pikachu"]]));
+    process.chdir(dir);
+    await findCostumes(async url => ({ ok: !url.includes("/shiny/"), text: async () => url.endsWith("025.shtml") ? '<img src="/pokemongo/pokemon/025-clone.png" title="Clone" class="formpic">' : "" }));
+    const out = JSON.parse(await readFile("public/costumes.json", "utf8"));
+    assert.ok(out.pictures["pikachu|clone"]);
+    assert.equal(out.shiny["pikachu|clone"], undefined);
+  } finally { process.chdir(back); await rm(dir, { recursive: true, force: true }); }
+});

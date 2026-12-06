@@ -68,7 +68,14 @@ export async function main(fetchFn = fetch) {
     try {
       if (!(id in pages)) { const r = await fetchFn(`${SEREBII}${String(id).padStart(3, "0")}.shtml`, { headers: { "user-agent": "Mozilla/5.0 go-field-notes" } }); pages[id] = r.ok ? serebiiForms(await r.text(), id) : {}; }
       const hit = pages[id][label.toLowerCase()] || (ALIAS[key] && pages[id][ALIAS[key]]);
-      if (hit) { res.pictures[key] = hit.url; res.shiny[key] = hit.shiny; continue; }
+      if (hit) {
+        res.pictures[key] = hit.url;
+        // The Shiny address is only a naming convention: an unreleased Shiny (the Clone Pokémon) has no picture there,
+        // and a picture that cannot be mirrored fails the artwork manifest and blocks the whole import.
+        const q = await fetchFn(hit.shiny, { method: "HEAD", headers: { "user-agent": "Mozilla/5.0 go-field-notes" } }).catch(() => null);
+        if (q && q.ok) res.shiny[key] = hit.shiny;
+        continue;
+      }
     } catch { /* fall through to the second source */ }
     const url = `${BASE}${id}-${slug(n)}-${slug(label)}.png`;
     try { const r = await fetchFn(url, { method: "HEAD" }); if (r.ok) res.pictures[key] = url; else res.missing.push(key); }
