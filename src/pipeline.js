@@ -86,7 +86,10 @@ export function extractFeatured(extra) {
 }
 // Some events (Max Battle days, Raid/Spotlight Hours) carry no structured Pokémon, only the title. Names read from a title are
 // labelled role "title" so they are never mistaken for the source's own structured data.
+const isPlaceholderName = (name) => /^unannounced\b/i.test(name);
+
 export function featuredFromTitle(name, type) {
+  if (isPlaceholderName(name)) return [];
   let m, list = [];
   if (/^(max-battles|max-mondays)$/.test(type) && (m = /^(?:Dynamax|Gigantamax)\s+(.+?)(?:\s+(?:during|Max Battle).*)?$/i.exec(name))) list = m[1].split(/\s*,\s*(?:and\s+)?|\s+and\s+/i);
   else if (/^(raid-hour|pokemon-spotlight-hour)$/.test(type) && (m = /^(.+?)\s+(?:Raid|Spotlight)\s+Hour$/i.exec(name))) list = [m[1]];
@@ -365,6 +368,31 @@ export async function listSources(db, now) {
   return out;
 }
 
+// The source sometimes replaces a generic calendar entry with a named one
+// in the same refresh. Last-good retention still applies to all other rows.
+function removeReplacedPlaceholders(events) {
+  return events.filter((event) => {
+    if (!event.missing || !isPlaceholderName(event.name) || event.reports.length !== 1 ||
+        event.featured.length || event.bonuses.length || event.conflict) return true;
+    const withdrawn = event.reports[0];
+    const start = parseWhen(event.start)?.ms, end = parseWhen(event.end)?.ms;
+    if (!Number.isFinite(start) || !Number.isFinite(end) || start >= end) return true;
+
+    const replacements = events.filter((candidate) =>
+      !candidate.missing && candidate.announced && !candidate.conflict && !isPlaceholderName(candidate.name) &&
+      candidate.type === event.type && candidate.scope === event.scope &&
+      candidate.region === event.region && candidate.tzMode === event.tzMode &&
+      parseWhen(candidate.start)?.ms === start && parseWhen(candidate.end)?.ms === end &&
+      candidate.reports.some((report) => report.source === withdrawn.source &&
+        report.missingSince == null && report.firstSeen === withdrawn.missingSince));
+    if (replacements.length !== 1) return true;
+
+    const replacement = replacements[0];
+    replacement.aliases = (replacement.aliases || []).concat(event.id);
+    return false;
+  });
+}
+
 export async function listEvents(db, now, opts = {}) {
   const rows = (await db.prepare("SELECT * FROM items ORDER BY id").all()).results;
   const live = rows.filter((r) => opts.includePast || !isExpired(r, now)).filter((r) => opts.includeUndated || r.tz_mode !== "unknown" || opts.includePast);
@@ -383,15 +411,19 @@ export async function listEvents(db, now, opts = {}) {
     const p = reps[0];
     const conflicting = reps.some((r) => inConflict.has(r.id));
     const best = reps.reduce((m, r) => (TIER[r.status] > TIER[m] ? r.status : m), reps[0].status);
+    const featured = parseJ(p.featured, []);
     events.push({
       id: p.id, name: p.name, type: p.type, start: p.start_raw, end: p.end_raw, tzMode: p.tz_mode, scope: p.scope, region: p.region,
-      earliest: p.earliest, latestEnd: p.latest_end, image: p.image, featured: parseJ(p.featured, []), bonuses: parseJ(p.bonuses, []),
+      earliest: p.earliest, latestEnd: p.latest_end, image: p.image,
+      featured: (Array.isArray(featured) ? featured : []).filter((f) => f && (f.role !== "title" || !isPlaceholderName(f.name))),
+      bonuses: parseJ(p.bonuses, []),
       status: conflicting ? "conflicting" : best, bestTier: best, announced: reps.some((r) => isAnnounced(r.status)),
       conflict: conflicting ? [...new Set(reps.filter((r) => inConflict.has(r.id)).map((r) => inConflict.get(r.id)))].map((c) => ({ field: c.field, a: c.a_item, b: c.b_item, aVal: c.a_val, bVal: c.b_val })) : null,
       missing: reps.every((r) => r.missing_since != null),
       reports: reps.map((r) => ({ source: r.source_id, status: r.status, link: r.link, start: r.start_raw, end: r.end_raw, region: r.region, firstSeen: r.first_seen, lastChecked: r.last_seen, lastChanged: r.last_changed, missingSince: r.missing_since })),
     });
   }
+  if (!opts.includePast) events = removeReplacedPlaceholders(events);
   if (opts.type) events = events.filter((e) => e.type === opts.type);
   events.sort((a, b) => (a.earliest ?? Infinity) - (b.earliest ?? Infinity) || a.name.localeCompare(b.name));
   return { events, sources: await listSources(db, now), openConflicts: conflicts.length };
