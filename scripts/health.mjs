@@ -76,9 +76,11 @@ async function gh(path) {
   return r.json();
 }
 async function runsFor(job) {
-  const ok = await gh("/actions/workflows/" + job.id + "/runs?status=success&per_page=1");
-  const last = await gh("/actions/workflows/" + job.id + "/runs?status=completed&per_page=1");
-  return { lastSuccess: ok.workflow_runs && ok.workflow_runs[0] ? ok.workflow_runs[0].updated_at : null, lastConclusion: last.workflow_runs && last.workflow_runs[0] ? last.workflow_runs[0].conclusion : null };
+  const base = "/actions/workflows/" + job.id + "/runs?branch=main&per_page=1&status=";
+  const [ok, last] = await Promise.all([gh(base + "success"), gh(base + "completed")]);
+  if ([ok, last].some(result => !Array.isArray(result.workflow_runs) || result.workflow_runs.some(run => run?.head_branch !== "main")))
+    throw new Error("Unexpected main run history");
+  return { lastSuccess: ok.workflow_runs[0]?.updated_at || null, lastConclusion: last.workflow_runs[0]?.conclusion || null };
 }
 // The Worker's own hourly cron (starting-soon pings, Discord forwarding, reminders) leaves a heartbeat; this reads it.
 export function judgeWorker(hb, now = Date.now()) {
@@ -169,24 +171,22 @@ async function main() {
   for (const t of AI_TASKS) rows.push(await tagRow(t));
   await tidyStrays();
   if (!rows.length) throw new Error("Could not read any job");
-  // The health workflow remains an alerting job, but may recover this one
-  // allowlisted release-critical importer after a long quiet period. A queued,
-  // running or recently attempted import prevents another dispatch.
-  try {
-    const recovery = await recoverStaleImporter(rows.find(row => row.id === "event-importer.yml"));
-    if (recovery.reason !== "not-stale") console.log("Importer recovery: " + recovery.status + " (" + recovery.reason + ")");
-  } catch (error) {
-    // A transient GitHub API failure must not hide the health report or
-    // suppress the stale-job notification already sent by this script.
-    console.log("Importer recovery unavailable: " + (error && error.name || "unknown error"));
-  }
+  const prev = await readJson("data/health-state.json", { alerted: [] });
+  const recoveryDispatchAt = { ...(prev.recoveryDispatchAt || {}) };
   if (process.env.DRY_RUN !== "true") {
-    for (const result of await recoverStaleWatchers(rows)) {
+    const id = "event-importer.yml";
+    const record = result => {
+      if (result.acceptedAt) recoveryDispatchAt[result.id] = result.acceptedAt;
       if (result.reason !== "not-stale") console.log(result.id + " recovery: " + result.status + " (" + result.reason + ")");
+    };
+    try {
+      record({ id, ...await recoverStaleImporter(rows.find(row => row.id === id), { dispatchAt: recoveryDispatchAt }) });
+    } catch (error) {
+      console.log("Importer recovery unavailable: " + (error?.name || "unknown error"));
     }
+    (await recoverStaleWatchers(rows, { dispatchAt: recoveryDispatchAt })).forEach(record);
   }
 
-  const prev = await readJson("data/health-state.json", { alerted: [] });
   const a = alerts(rows, prev), alertAt = {}, unsent = new Set(), unrecovered = new Set();
   for (const id of a.alerted) if (prev.alertAt && prev.alertAt[id]) alertAt[id] = prev.alertAt[id];
   for (const r of a.warn) { if (await tg(warnText(r) + "\n\nhttps://pogo.michaelpuff.com")) alertAt[r.id] = new Date().toISOString(); else unsent.add(r.id); }
@@ -219,7 +219,7 @@ async function main() {
     if (digest && process.env.GOFN_HEALTH_DIGEST_ENABLED === "true") plan.digest = digest;
   }
   const nextState = { alerted: saveAlerted(a.alerted, unsent, unrecovered), alertAt, unmatched: un.all, aiAlertAt: ai.sent,
-    criticalIncident: planned.incident, healthDigest: prev.healthDigest || null, parityProblemSince: trackedParity.since };
+    criticalIncident: planned.incident, healthDigest: prev.healthDigest || null, parityProblemSince: trackedParity.since, recoveryDispatchAt };
   const reserved = reserveDelivery(nextState, plan, deliveryRunKey(process.env), observedAt);
   if (reserved.plan) await writeFile(process.env.GOFN_HEALTH_PLAN_PATH, JSON.stringify(reserved.plan), { mode: 0o600, flag: "wx" });
   console.log("Live event data parity: " + parity);

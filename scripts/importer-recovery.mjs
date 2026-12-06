@@ -13,10 +13,14 @@ export function recoveryDecision(row, runs, now = Date.now()) {
   return decideRecovery(IMPORTER, row, runs, now);
 }
 
-function decideRecovery(job, row, runs, now) {
+function decideRecovery(job, row, runs, now, lastDispatch) {
   if (row?.id !== job.id || row.state !== 'stale')
     return { dispatch: false, reason: 'not-stale' };
-  if (!Array.isArray(runs)) return { dispatch: false, reason: 'run-history-unavailable' };
+  if (!Array.isArray(runs) || runs.some(run => !run || typeof run.status !== 'string' || !Number.isFinite(Date.parse(run.created_at))))
+    return { dispatch: false, reason: 'run-history-unavailable' };
+  const accepted = Date.parse(lastDispatch || '');
+  if (Number.isFinite(accepted) && accepted <= now && now - accepted < job.cooldownHours * HOUR)
+    return { dispatch: false, reason: 'recent-accepted-dispatch' };
   if (runs.some(run => ACTIVE.has(run.status)))
     return { dispatch: false, reason: job.label + '-already-active' };
   // Cron can be delayed by GitHub. Even an unsuccessful recent attempt should
@@ -32,6 +36,7 @@ async function recoverStaleJob(job, row, {
   repository = process.env.GITHUB_REPOSITORY,
   token = process.env.GITHUB_TOKEN,
   request = fetch,
+  dispatchAt = {},
   now = Date.now()
 } = {}) {
   if (row?.id !== job.id || row.state !== 'stale')
@@ -47,17 +52,20 @@ async function recoverStaleJob(job, row, {
     'content-type': 'application/json',
     'user-agent': 'go-field-notes-job-recovery'
   };
-  const lookup = await request(base + '/runs?per_page=10', { headers, signal: AbortSignal.timeout(10000) });
+  const lookup = await request(base + '/runs?branch=main&per_page=10', { headers, signal: AbortSignal.timeout(10000) });
   if (!lookup.ok) return { status: 'unavailable', reason: 'run-history-http-' + lookup.status };
   const history = await lookup.json();
-  const decision = decideRecovery(job, row, history.workflow_runs, now);
+  const runs = history?.workflow_runs;
+  if (Array.isArray(runs) && runs.some(run => run?.head_branch != null && run.head_branch !== 'main'))
+    return { status: 'unavailable', reason: 'unexpected-run-branch' };
+  const decision = decideRecovery(job, row, runs, now, dispatchAt[job.id]);
   if (!decision.dispatch) return { status: 'skipped', reason: decision.reason };
   const sent = await request(base + '/dispatches', {
     method: 'POST', headers, signal: AbortSignal.timeout(10000),
     body: JSON.stringify({ ref: 'main', ...(job.inputs ? { inputs: job.inputs } : {}) })
   });
   if (!sent.ok) return { status: 'unavailable', reason: 'dispatch-http-' + sent.status };
-  return { status: 'dispatched', reason: decision.reason };
+  return { status: 'dispatched', reason: decision.reason, acceptedAt: new Date(now).toISOString() };
 }
 
 export function recoverStaleImporter(row, options) {

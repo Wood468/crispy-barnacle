@@ -89,6 +89,15 @@ test("matching live events retain the real curated typed highlights used by card
   }
 });
 
+test("live cards keep independently identified nearby occurrences from the same publisher", () => {
+  const dedupe = evaluate(helperSource + "\n" + dedupeSource, "dedupeLive");
+  const start = Date.parse("2026-11-05T10:00:00Z");
+  const row = { name: "Regional Raid Day", start, end: start + 3600000, region: "Tokyo", featured: [], bonuses: [] };
+  const cases = [ { ...row, id: "leekduck:one" }, { ...row, id: "leekduck:two", start: start+3600000, end: start+7200000 },
+    { ...row, id: "hub:three", region: "Osaka" } ];
+  assert.deepEqual(Array.from(dedupe(cases), event => event.id), ["leekduck:one", "leekduck:two", "hub:three"]);
+});
+
 test("live API adapter passes through structured highlights when supplied", () => {
   assert.match(dash, /highlights: Array\.isArray\(x\.highlights\) \? x\.highlights : \[\]/);
 });

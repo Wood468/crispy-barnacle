@@ -836,7 +836,9 @@ async function main() {
   for (const detail of Object.values(out)) refineDetail(detail, { today: now.slice(0, 10) }); // names, cancelled, news, written dates
   await mkdir("data", { recursive: true });
   await writeFile(OUT, JSON.stringify({ updated: now, events: out }, null, 1) + "\n");
-  if (OUT === "public/event-details.json" && WORLD_OUT === "public/world-events.json") await catalogue.publish(undefined, { redirects: Object.fromEntries(redirects) });
+  const occurrenceReview = OUT === "public/event-details.json" && WORLD_OUT === "public/world-events.json"
+    ? (await catalogue.publish(undefined, { redirects: Object.fromEntries(redirects) })).warnings
+    : [];
   let undividedPhases = [];
   try {
     let rotationEventIds = new Set(); try { rotationEventIds = new Set((JSON.parse(await readFile("public/event-encounter-rotations.json", "utf8")).entries || []).flatMap(e => e.eventIds || [])); } catch { /* none */ }
@@ -847,7 +849,7 @@ async function main() {
   const artworkCoverage = { selected: Object.values(out).filter(v => !!v.image && !!v.imageProvenance).length, missing: Object.values(out).filter(v => !v.image).length, legacyUnattributed: Object.values(out).filter(v => !!v.image && !v.imageProvenance).length, bySource: {} };
   for (const v of Object.values(out)) if (v.image && v.imageProvenance) { const source = v.imageProvenance.source || "Unknown"; artworkCoverage.bySource[source] = (artworkCoverage.bySource[source] || 0) + 1; }
   artworkCoverage.missingEvents = Object.entries(out).filter(([, v]) => !v.image).map(([id, v]) => ({ id, name: v.name, sources: (v.sources || []).map(s => s.url).filter(Boolean).slice(0, 2) })).slice(0, 100);
-  await writeFile(REPORT, JSON.stringify({ runAt: now, artworkCoverage, sources: status, pagesRead: pages.length, events: Object.keys(out).length, worldEvents: world.length, worldSnapshotUpdated, worldIds: world.map(w => w.id), worldUndated: world.filter(w => !w.start).map(w => w.name), researchRetention, unmatchedPages: unmatched.slice(0, 40), intl: intlStatus, serebiiSkipped: serebiiLeft.slice(0, 30), gaps: gaps.slice(0, 80), errors: errors.slice(0, 20), undividedPhases, sourceFacetStaging }, null, 1) + "\n");
+  await writeFile(REPORT, JSON.stringify({ runAt: now, artworkCoverage, sources: status, pagesRead: pages.length, events: Object.keys(out).length, worldEvents: world.length, worldSnapshotUpdated, worldIds: world.map(w => w.id), worldUndated: world.filter(w => !w.start).map(w => w.name), researchRetention, unmatchedPages: unmatched.slice(0, 40), intl: intlStatus, serebiiSkipped: serebiiLeft.slice(0, 30), gaps: gaps.slice(0, 80), errors: errors.slice(0, 20), undividedPhases, occurrenceReview, sourceFacetStaging }, null, 1) + "\n");
   console.log(`Read ${pages.length} pages for ${byEvent.size} events; ${unmatched.length} pages matched no event; ${errors.length} errors.`);
 }
 if (import.meta.url === "file://" + process.argv[1]) main().catch(failRun);
