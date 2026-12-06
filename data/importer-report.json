@@ -1,5 +1,5 @@
 {
- "runAt": "2026-12-06T02:49:37.461Z",
+ "runAt": "2026-12-06T08:54:59.385Z",
  "artworkCoverage": {
   "selected": 46,
   "missing": 87,
@@ -646,7 +646,7 @@
  "pagesRead": 80,
  "events": 135,
  "worldEvents": 62,
- "worldSnapshotUpdated": "2026-12-06T02:49:37.460Z",
+ "worldSnapshotUpdated": "2026-12-06T08:54:59.385Z",
  "worldIds": [
   "w-pokemon-fossil-museum-2026",
   "w-pok-mon-fossil-museum-2026",
