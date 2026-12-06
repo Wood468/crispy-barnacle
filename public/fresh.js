@@ -86,7 +86,7 @@
     /* Event write-ups: written by the hourly importer from the official news, Leek Duck and Pokémon GO Hub pages. A day without a refresh means the importer is failing. */
     var ED = S.ed, edf = window.GOLIB.freshnessOf(ED && ED.updated, null, 'importer'), edMs = ED && Date.parse(ED.updated);
     bump(edf.state === 'unknown' ? 'unknown' : edf.state);
-    h += fileRow('Event write-ups and research', tchip('community'), edf.state, kv('Last published update', when(edMs)) + kv('How it is refreshed', 'Hourly check of the sources below'), edf.state === 'stale' || edf.state === 'delayed' ? 'Showing the last published details. Tasks, rewards and dates may be behind the sources.' : '');
+    h += fileRow('Event write-ups and research', tchip('community'), edf.state, kv('Last updated', when(edMs)) + kv('How it is refreshed', 'Hourly check of the sources below'), edf.state === 'stale' || edf.state === 'delayed' ? 'Showing the last published details. Tasks, rewards and dates may be behind the sources.' : '');
     var D = S.dm, dts = D && ok(D.checked) ? D.checked : null, dst = !D ? 'unknown' : dts === null ? 'never' : Date.now() - dts > 36 * HOUR ? 'stale' : 'fresh'; bump(dst);
     h += fileRow('Game files and datamine posts', tchip('datamine'), dst, kv('Last checked', dts ? when(dts) : (D ? 'Not run yet' : 'Not available')) + kv('Feeds', 'Leaks only. Never counted as announced.'), dst === 'stale' ? 'No check for over 36 hours.' : '');
     var M = window.GOMOVE && GOMOVE.data && GOMOVE.data(), ms = M && M.source ? isoMs(M.source.generated || '') : null, mst = !M ? 'unknown' : ms === null || ms > Date.now() + 5 * 60000 ? 'unknown' : Date.now() - ms > 45 * DAY ? 'stale' : 'fresh'; bump(mst);

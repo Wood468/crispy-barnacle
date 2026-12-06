@@ -394,9 +394,7 @@ with sync_playwright() as p:
     page.locator('#evd-x').click()
     feed_restored=True
     context.set_offline(False)
-    page.reload(wait_until='domcontentloaded')
     page.wait_for_function("!!window.GODETAIL&&GOEventRegistry.settled()&&GODASH.eventsState()==='live'")
-    page.evaluate("GO.showTab('saved','watch')")
     watchlist.get_by_role('button',name=re.compile('Details: December Community Day')).click()
     assert december_groups()==today_groups
     print('PASS Today, Schedule and saved December details retain the same roster through a late feed, offline and reconnect')

@@ -2686,6 +2686,19 @@ function renderHomeBrief(t) {
     var m = dedupeLive(fromApi(api.events)); if (m.length < 10) return false;
     EV = mergeLiveAndCurated(m, fromData()); usingApi = true; usingReadOnly = api.readOnly === true; return true;
   }
+  function applyFeedAnswer(answer) {
+    if(!answer)return;
+    if(!applyLive(answer)&&feedState==='live')return;
+    setSource(); renderAll(); renderCoverage();
+    if(window.GONET)window.GONET.clear();
+    setFeedState(usingApi?'live':'curated');
+  }
+  var reconnectFeed=null;
+  window.addEventListener('online',function(){
+    if(!EV_READY||reconnectFeed)return;
+    reconnectFeed=window.GOLIB.jsonOrNull('/api/events',{timeout:FEED_TIMEOUT_MS,init:{cache:'no-cache'}})
+      .then(applyFeedAnswer).finally(function(){reconnectFeed=null;});
+  });
   var dexP = window.GOLIB.getJson('/dex.json').catch(function () { return []; });
   var apiP = fetch('/api/events').then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; });
   var cpP = Promise.all([
@@ -2706,14 +2719,7 @@ function renderHomeBrief(t) {
     function refreshLate() { renderAll(); renderCoverage(); if (window.GO && GO.refreshDex) GO.refreshDex(); }
     if (dexLate) dexP.then(function (late) { if (late && late.length) { applyDex(late); refreshLate(); } });
     if (cpLate) cpP.then(function (late) { if (late) { applyCp(late); refreshLate(); } });
-    if (stalled) apiP.then(function (late) {
-      if (!late) return; // still failing: stay on the saved copy, state stays 'degraded'
-      /* The final answer decides the state, as on a normal load: usable live list -> live, feed off or too short -> curated (a complete list, so What's new may compare). */
-      applyLive(late);
-      setSource(); renderAll(); renderCoverage();
-      if (window.GONET && window.GONET.clear) window.GONET.clear();
-      setFeedState(usingApi ? 'live' : 'curated');
-    });
+    if (stalled) apiP.then(function (late) { if(feedState==='degraded'&&!reconnectFeed)applyFeedAnswer(late); });
   });
   (function () { var q = document.getElementById('evq'), tm; if (!q) return;
     q.addEventListener('input', function () { clearTimeout(tm); tm = setTimeout(function () { evQ = q.value.trim().toLowerCase(); renderStrip(); renderTimeline(); }, 150); });
