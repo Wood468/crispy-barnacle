@@ -39,6 +39,87 @@
    ],
    "observed": "2026-11-03",
    "availability": "available"
+  },
+  {
+   "id": "go-tour-alola-los-angeles",
+   "name": "Pokémon GO Tour: Alola · Los Angeles",
+   "when": "Feb 19, 20 or 21, 2027 (choose one day)",
+   "eventStart": "2027-02-19",
+   "eventEnd": "2027-02-21",
+   "price": "US$30.00 for one day, plus taxes and fees",
+   "where": "Pokémon GO ticketing site (pokemongo.com/tickets) or in the app under Events",
+   "url": "https://pokemongo.com/en/gotour/losangeles/tickets",
+   "saleStart": "2026-12-02",
+   "note": "On sale from 2 December, 4 pm PST, while supplies last. Add-ons: Raid Lover US$15, Egg-thusiast US$15, Citywide Gameplay US$20, Ultra Night US$20. Add-ons can be bought after the first order.",
+   "sources": [
+    "https://pokemongo.com/en/gotour/losangeles/tickets",
+    "https://pokemongo.com/news/live-events-ticketing-improvements-2026"
+   ],
+   "observed": "2026-12-07"
+  },
+  {
+   "id": "go-tour-alola-kaohsiung",
+   "name": "Pokémon GO Tour: Alola · Kaohsiung",
+   "when": "Feb 19, 20 or 21, 2027 (choose one day)",
+   "eventStart": "2027-02-19",
+   "eventEnd": "2027-02-21",
+   "price": "NT$818 for one day, plus taxes and fees",
+   "where": "Pokémon GO ticketing site (pokemongo.com/tickets) or in the app under Events",
+   "url": "https://pokemongo.com/gotour/kaohsiung/tickets",
+   "saleStart": "2026-12-02",
+   "note": "On sale from 2 December, 4 pm PST, while supplies last. Add-ons: Raid Lover NT$350, Egg-thusiast NT$350, Citywide Gameplay NT$500, Ultra Night NT$529. Add-ons can be bought after the first order.",
+   "sources": [
+    "https://pokemongo.com/gotour/kaohsiung/tickets",
+    "https://pokemongo.com/news/live-events-ticketing-improvements-2026"
+   ],
+   "observed": "2026-12-07"
+  },
+  {
+   "id": "pokemon-run-30-jakarta",
+   "name": "Pokémon RUN 30: Jakarta",
+   "when": "Run Dec 13, 2026; free Festival Zone Dec 12–13",
+   "eventStart": "2026-12-12",
+   "eventEnd": "2026-12-13",
+   "price": "Rp899.000 for the run, excluding tax and admin fees",
+   "where": "Loket",
+   "url": "https://loket.com/site/page-pokemonrunindonesia",
+   "note": "A running event by Pokémon, not a Pokémon GO ticket. Availability not checked.",
+   "sources": [
+    "https://id.portal-pokemon.com/30th/topics/20260603_01/"
+   ],
+   "observed": "2026-12-07"
+  },
+  {
+   "id": "pokemon-run-30-bangkok",
+   "name": "Pokémon RUN 30: Bangkok",
+   "when": "Jan 9–10, 2027",
+   "eventStart": "2027-01-09",
+   "eventEnd": "2027-01-10",
+   "price": "3,200 Baht (Premium, with plushie) or 2,800 Baht (Standard)",
+   "where": "RUNLAH",
+   "saleStart": "2026-10-26",
+   "url": "https://www.runlah.com/th/pkm27",
+   "note": "A 4.5 km fun run, not a Pokémon GO ticket. Availability not checked.",
+   "sources": [
+    "https://th.portal-pokemon.com/30th/topics/20260603_02/?lang=en"
+   ],
+   "observed": "2026-12-07"
+  },
+  {
+   "id": "pokemon-run-30-hong-kong",
+   "name": "Pokémon RUN 30: Hong Kong",
+   "when": "Jan 23–24, 2027",
+   "eventStart": "2027-01-23",
+   "eventEnd": "2027-01-24",
+   "price": "HK$600 individual; HK$1,150 for a team of two",
+   "where": "R-Aces registration",
+   "saleStart": "2026-09-01",
+   "url": "https://r-aces.hk/pokemon-run-30",
+   "note": "A 2 km run, not a Pokémon GO ticket. Registration closes when full; availability not checked.",
+   "sources": [
+    "https://hk.portal-pokemon.com/30th/topics/20260603_01/?lang=en"
+   ],
+   "observed": "2026-12-07"
   }
  ]
 }

@@ -1,4 +1,4 @@
-import { SOURCES, EVENT_WORDS } from "./sources.mjs";
+import { SOURCES, EVENT_WORDS, OFFICIAL_WORDS } from "./sources.mjs";
 import { decode } from "./text.mjs";
 
 const UA = "GO-Field-Notes-Importer/1.0 (+https://pogo.michaelpuff.com; reads public event write-ups, links back to every source)";
@@ -40,7 +40,7 @@ export async function discover(fetcher = get) {
       try {
         const body = await fetcher(list);
         const items = /<rss|<feed|<channel/i.test(body.slice(0, 600)) ? feedItems(body) : linksFrom(body, list);
-        for (const it of items) if (s.pattern.test(it.url) && (it.title ? EVENT_WORDS.test(it.title + " " + it.url) : true) && !found.some(f => f.url === it.url)) { found.push({ source: s.id, url: it.url, title: it.title }); status[s.id].listed++; }
+        for (const it of items) if (s.pattern.test(it.url) && (it.title ? (s.id === "official" ? OFFICIAL_WORDS : EVENT_WORDS).test(it.title + " " + it.url) : true) && !found.some(f => f.url === it.url)) { found.push({ source: s.id, url: it.url, title: it.title }); status[s.id].listed++; }
         if (status[s.id].listed) break;
       } catch (e) { status[s.id].error = e.message; }
     }

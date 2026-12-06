@@ -1,84 +1,10 @@
 {
- "updated": "2026-12-06T19:32:13.300Z",
+ "updated": "2026-12-06T20:20:56.891Z",
  "worldSnapshotUpdated": "2026-12-06T19:32:12.019Z",
  "applied": true,
- "joinedThisRun": [
-  {
-   "kept": "w-pokemon-fossil-museum-2026",
-   "dropped": "w-pok-mon-fossil-museum-2026",
-   "why": "same event"
-  },
-  {
-   "kept": "w-pok-mon-30th-anniversary-mall-exploration-ombak-kl",
-   "dropped": "w-pok-mon-30th-anniversary-mall-exploration-sm-mall-",
-   "why": "same event"
-  },
-  {
-   "kept": "w-pok-mon-30th-anniversary-mall-exploration-jewel",
-   "dropped": "w-pok-mon-30th-anniversary-mall-exploration-changi-a",
-   "why": "same event"
-  }
- ],
+ "joinedThisRun": [],
  "same": [],
  "crossList": [],
- "maybe": [
-  {
-   "a": {
-    "id": "gopassdec",
-    "name": "GO Pass: December",
-    "place": "",
-    "start": "2026-12-01",
-    "end": "2027-01-05",
-    "list": "curated"
-   },
-   "b": {
-    "id": "deccd",
-    "name": "December Community Day",
-    "place": "",
-    "start": "2026-12-12",
-    "end": "2026-12-13",
-    "list": "curated"
-   },
-   "why": "dates fit and 1 shared word"
-  },
-  {
-   "a": {
-    "id": "gopassdec",
-    "name": "GO Pass: December",
-    "place": "",
-    "start": "2026-12-01",
-    "end": "2027-01-05",
-    "list": "curated"
-   },
-   "b": {
-    "id": "cyp1",
-    "name": "Choose Your Path: Daydream Destinations (December)",
-    "place": "",
-    "start": "2026-12-15",
-    "end": "2026-12-21",
-    "list": "curated"
-   },
-   "why": "dates fit and 1 shared word"
-  },
-  {
-   "a": {
-    "id": "w-pok-mon-run-30-thailand",
-    "name": "Pokémon RUN 30: Bangkok",
-    "place": "Bangkok, Thailand (outdoor plaza in front of Central World)",
-    "start": "2027-01-09",
-    "end": "2027-01-10",
-    "list": "world"
-   },
-   "b": {
-    "id": "w-pok-mon-30th-anniversary-mall-exploration-centralw",
-    "name": "Pokémon 30th Anniversary Mall Exploration: centralwOrld, Bangkok",
-    "place": "Thailand (centralwOrld, Bangkok)",
-    "start": "2027-01-09",
-    "end": "2027-02-28",
-    "list": "world"
-   },
-   "why": "dates fit and 1 shared word"
-  }
- ],
+ "maybe": [],
  "odd": []
 }

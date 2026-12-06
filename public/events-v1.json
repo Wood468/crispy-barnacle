@@ -5195,6 +5195,31 @@
   },
   {
    "name": "Pikachu",
+   "label": "Clone",
+   "costumeId": "clone"
+  },
+  {
+   "name": "Venusaur",
+   "label": "Clone",
+   "costumeId": "clone"
+  },
+  {
+   "name": "Charizard",
+   "label": "Clone",
+   "costumeId": "clone"
+  },
+  {
+   "name": "Blastoise",
+   "label": "Clone",
+   "costumeId": "clone"
+  },
+  {
+   "name": "Mewtwo",
+   "label": "Armored",
+   "costumeId": "armored"
+  },
+  {
+   "name": "Pikachu",
    "label": "astronaut",
    "costumeId": "astronaut"
   },
@@ -5298,7 +5323,9 @@
    "notes": [
     "Wild: Charmander, Starly, Grookey and more, with Absol and Gible if you are lucky. More Kecleon at PokéStops.",
     "Raids: Bagon, Litten and Frigibax (one-star); Raichu, Garchomp and Rillaboom (three-star). Five-star (Dec 9 to 15): Latias, Latios, Heatran, Cobalion, Terrakion, Virizion, Regieleki and Regidrago. Some raid Pokémon can have a Special Background during the event only.",
-    "GO Pass: Rank 1 7x GO Transporter Energy per hour; Rank 10 2x catch Candy (does not stack with Community Day); Rank 20 3,000 more Raid XP, and with Deluxe up to two free Raid Passes a day. Deluxe US$4.99, Deluxe + 6 Ranks US$6.99. Claim rewards by Wed Dec 16, 8 pm local time."
+    "GO Pass: Rank 1 7x GO Transporter Energy per hour; Rank 10 2x catch Candy (does not stack with Community Day); Rank 20 3,000 more Raid XP, and with Deluxe up to two free Raid Passes a day. Deluxe US$4.99, Deluxe + 6 Ranks US$6.99. Claim rewards by Wed Dec 16, 8 pm local time.",
+    "Wild Charmander, Starly, Grookey, Absol and Gible, and the raid Pokémon, can be Shiny. The Special Background is only available until the event ends on Mon Dec 14, 8 pm, even though the five-star rotation runs to Dec 15.",
+    "Event Field Research rewards Rare Candy. GO Pass free rewards include Golden Razz Berries, Silver Pinap Berries and a Premium Battle Pass; Deluxe adds more encounters, Premium Battle Passes, an Elite Charged TM and Rare Candy XL."
    ],
    "internalValidation": {
     "warnings": [],
@@ -5681,8 +5708,8 @@
      "end": "2026-12-14T20:00"
     },
     "imageReviewed": true,
-    "contentHash": "20f8754791bb22a67501455fc4994bc8d87413ce85d6fcfed45e91f3d1d2d0be",
-    "revision": 4,
+    "contentHash": "224d0420a795746311bdad3aabfde6aac16576157497f3a104d567c67b2b6b40",
+    "revision": 5,
     "amended": false,
     "native": false,
     "collection": "events"
@@ -6467,7 +6494,8 @@
    "notes": [
     "Clone Pikachu (one-star) and Clone Venusaur, Charizard and Blastoise (three-star) from about 6 am to 9 pm, except 2 pm to 5 pm. Armored Mewtwo in five-star raids 2 pm to 5 pm, knowing Psystrike. Shiny Armored Mewtwo and Shiny Clone Pokémon are not available.",
     "Up to six free Raid Passes from Gym Photo Discs (12 am to 11:59 pm). Remote Raid limit 20 from Fri Dec 18, 2 am to Sun Dec 20, 1:59 am (Pacific time).",
-    "Optional US$4.99 ticket: up to 14 Raid Passes, more Rare Candy XL, 50% more Raid XP and 2x Raid Stardust. Sold in the shop until Dec 19, 11:59 pm local time."
+    "Optional US$4.99 ticket: up to 14 Raid Passes, more Rare Candy XL, 50% more Raid XP and 2x Raid Stardust. Sold in the shop until Dec 19, 11:59 pm local time.",
+    "Armored Mewtwo from these raids knows the Charged Attack Psystrike. A Web Store Ultra Ticket Box (US$4.99) has the event ticket and a bonus Premium Battle Pass."
    ],
    "internalValidation": {
     "warnings": [],
@@ -6847,14 +6875,69 @@
      "end": "2026-12-19T23:59"
     },
     "imageReviewed": true,
-    "contentHash": "7fd67565a2b3acdb13d15599b36cdbeaea77c9148ddc417b5e6227993a830aba",
-    "revision": 2,
+    "contentHash": "eac978c6752144203812da1791ffc5f6a03d1e71e560d507c35c778a40f3aa85",
+    "revision": 4,
     "amended": false,
     "native": false,
     "collection": "events"
    },
    "schedule": null,
-   "activities": [],
+   "activities": [
+    {
+     "id": "clone-morning-20261219",
+     "kind": "raid-day",
+     "presentation": "schedule",
+     "title": "Clone raids (morning)",
+     "schedule": {
+      "start": "2026-12-19T06:00",
+      "end": "2026-12-19T14:00",
+      "timeBasis": "player-local"
+     },
+     "encounterMethod": "raid",
+     "pokemonRefs": [
+      "25:base:clone",
+      "3:base:clone",
+      "6:base:clone",
+      "9:base:clone"
+     ],
+     "sourceUrl": "https://pokemongo.com/news/clone-special-raid-day-2026"
+    },
+    {
+     "id": "clone-mewtwo-20261219",
+     "kind": "raid-day",
+     "presentation": "schedule",
+     "title": "Armored Mewtwo five-star raids",
+     "schedule": {
+      "start": "2026-12-19T14:00",
+      "end": "2026-12-19T17:00",
+      "timeBasis": "player-local"
+     },
+     "encounterMethod": "raid",
+     "pokemonRefs": [
+      "150:base:armored"
+     ],
+     "sourceUrl": "https://pokemongo.com/news/clone-special-raid-day-2026"
+    },
+    {
+     "id": "clone-evening-20261219",
+     "kind": "raid-day",
+     "presentation": "schedule",
+     "title": "Clone raids (evening)",
+     "schedule": {
+      "start": "2026-12-19T17:00",
+      "end": "2026-12-19T21:00",
+      "timeBasis": "player-local"
+     },
+     "encounterMethod": "raid",
+     "pokemonRefs": [
+      "25:base:clone",
+      "3:base:clone",
+      "6:base:clone",
+      "9:base:clone"
+     ],
+     "sourceUrl": "https://pokemongo.com/news/clone-special-raid-day-2026"
+    }
+   ],
    "bonuses": [
     "Up to 6 free Raid Passes",
     "Remote Raid limit 20",
@@ -7026,9 +7109,249 @@
      "observed": "2026-12-03"
     }
    ],
-   "pokemon": [],
-   "encounters": [],
-   "groups": {}
+   "pokemon": [
+    {
+     "key": "150:base:armored",
+     "speciesId": "150",
+     "formId": null,
+     "costumeId": "armored",
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Mewtwo",
+     "label": "Armored",
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Mewtwo (Armored)"
+    },
+    {
+     "key": "25:base:clone",
+     "speciesId": "25",
+     "formId": null,
+     "costumeId": "clone",
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Pikachu",
+     "label": "Clone",
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Pikachu (Clone)"
+    },
+    {
+     "key": "3:base:clone",
+     "speciesId": "3",
+     "formId": null,
+     "costumeId": "clone",
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Venusaur",
+     "label": "Clone",
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Venusaur (Clone)"
+    },
+    {
+     "key": "6:base:clone",
+     "speciesId": "6",
+     "formId": null,
+     "costumeId": "clone",
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Charizard",
+     "label": "Clone",
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Charizard (Clone)"
+    },
+    {
+     "key": "9:base:clone",
+     "speciesId": "9",
+     "formId": null,
+     "costumeId": "clone",
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Blastoise",
+     "label": "Clone",
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Blastoise (Clone)"
+    }
+   ],
+   "encounters": [
+    {
+     "identityKey": "150:base:armored",
+     "method": "other",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "25:base:clone",
+     "method": "other",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "3:base:clone",
+     "method": "other",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "6:base:clone",
+     "method": "other",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "9:base:clone",
+     "method": "other",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "25:base:clone",
+     "method": "raid",
+     "activityId": "clone-evening-20261219",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "3:base:clone",
+     "method": "raid",
+     "activityId": "clone-evening-20261219",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "6:base:clone",
+     "method": "raid",
+     "activityId": "clone-evening-20261219",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "9:base:clone",
+     "method": "raid",
+     "activityId": "clone-evening-20261219",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "150:base:armored",
+     "method": "raid",
+     "activityId": "clone-mewtwo-20261219",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "25:base:clone",
+     "method": "raid",
+     "activityId": "clone-morning-20261219",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "3:base:clone",
+     "method": "raid",
+     "activityId": "clone-morning-20261219",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "6:base:clone",
+     "method": "raid",
+     "activityId": "clone-morning-20261219",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "9:base:clone",
+     "method": "raid",
+     "activityId": "clone-morning-20261219",
+     "access": "unknown"
+    }
+   ],
+   "groups": {
+    "other": [
+     {
+      "identityKey": "150:base:armored",
+      "method": "other",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "25:base:clone",
+      "method": "other",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "3:base:clone",
+      "method": "other",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "6:base:clone",
+      "method": "other",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "9:base:clone",
+      "method": "other",
+      "activityId": "main",
+      "access": "unknown"
+     }
+    ],
+    "raid": [
+     {
+      "identityKey": "25:base:clone",
+      "method": "raid",
+      "activityId": "clone-evening-20261219",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "3:base:clone",
+      "method": "raid",
+      "activityId": "clone-evening-20261219",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "6:base:clone",
+      "method": "raid",
+      "activityId": "clone-evening-20261219",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "9:base:clone",
+      "method": "raid",
+      "activityId": "clone-evening-20261219",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "150:base:armored",
+      "method": "raid",
+      "activityId": "clone-mewtwo-20261219",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "25:base:clone",
+      "method": "raid",
+      "activityId": "clone-morning-20261219",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "3:base:clone",
+      "method": "raid",
+      "activityId": "clone-morning-20261219",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "6:base:clone",
+      "method": "raid",
+      "activityId": "clone-morning-20261219",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "9:base:clone",
+      "method": "raid",
+      "activityId": "clone-morning-20261219",
+      "access": "unknown"
+     }
+    ]
+   }
   },
   {
    "schemaVersion": 1,
@@ -7163,7 +7486,8 @@
     "Sun Dec 13: Zorua, Pawniard, Sobble, Nickit and Frigibax. You might even encounter Gible and Deino.",
     "Featured attacks when evolving from Sat Dec 12, 9 am to Sun Dec 13, 9 pm local time, including: Evolve Alolan Vulpix to get an Alolan Ninetales that knows the Charged Attack Chilling Water. Evolve Drizzile to get an Inteleon that knows the Charged Attack Hydro Cannon. Evolve Bisharp to get a Kingambit that knows the Charged Attack Kowtow Cleave. Evolve Arctibax to get a Baxcalibur that knows the Charged Attack Glaive Rush. Bisharp evolves into Kingambit after defeating one Dark- or Steel-type Raid Boss with Bisharp as your buddy.",
     "2 pm to 5 pm: 2x catch XP, Stardust and Candy, 2x chance of Candy XL (level 31+), half Egg hatch distance, 3-hour Incense. Sat 9 am to Sun 9 pm: 1-hour Lures, up to two Special Trades a day, trades cost 50% less Stardust.",
-    "Special Research (US$4.99; tickets not on sale yet): encounters with 2026 Community Day Pokémon with Special Backgrounds, one Elite Charged TM, one Elite Fast TM and one Rocket Radar. Free Field Research leads to 2026 Community Day Pokémon. Check in to a Community Ambassador event for Timed Research with more 2026 Community Day encounters (Special Backgrounds) and premium items."
+    "Special Research (US$4.99; tickets not on sale yet): encounters with 2026 Community Day Pokémon with Special Backgrounds, one Elite Charged TM, one Elite Fast TM and one Rocket Radar. Free Field Research leads to 2026 Community Day Pokémon. Check in to a Community Ambassador event for Timed Research with more 2026 Community Day encounters (Special Backgrounds) and premium items.",
+    "Web Store Ultra Community Day Box (US$4.99): one Premium Battle Pass and one Special Research ticket."
    ],
    "internalValidation": {
     "warnings": [],
@@ -7589,8 +7913,8 @@
      "end": "2026-12-13T17:00"
     },
     "imageReviewed": true,
-    "contentHash": "c81c24f443cbfbc019d6b53a9b6fce79b7142e401e07fc9de04e658a0e938670",
-    "revision": 4,
+    "contentHash": "c45b9499b0bb39e5d5d83daabb38131dea9357ee59c21f074074fafa195e4ded",
+    "revision": 5,
     "amended": false,
     "native": false,
     "collection": "events"
@@ -14728,7 +15052,7 @@
     },
     "imageReviewed": true,
     "contentHash": "9c1e84fa3e57a9dc254240da56abb3e0fe3ea75b86697d72cfd7a5408efad52a",
-    "revision": 309,
+    "revision": 312,
     "amended": true,
     "native": false,
     "collection": "events"
@@ -43816,7 +44140,7 @@
     },
     "imageReviewed": true,
     "contentHash": "5ef2469d0bea8fc2039b70990141252fa3192ca3c7909b2b4a02b856cb222a87",
-    "revision": 324,
+    "revision": 327,
     "amended": true,
     "native": false,
     "collection": "source-details"
@@ -53195,7 +53519,8 @@
    "image": null,
    "notes": [
     "Minior in Meteor Form in the wild, with extra Stardust for catching it.",
-    "Best from 5 pm to 9 pm local time each day."
+    "Best from 5 pm to 9 pm local time each day.",
+    "One new Minior core colour debuts in the Northern Hemisphere and another in the Southern Hemisphere; the announcement does not name them."
    ],
    "internalValidation": {
     "warnings": [],
@@ -53313,8 +53638,8 @@
      "end": "2026-12-16T23:59"
     },
     "imageReviewed": true,
-    "contentHash": "0dedc9a7e254838304dcf4b45677519d4b704858687ce078dccbb8a291566192",
-    "revision": 5,
+    "contentHash": "178fb900faba901a0e1e8c9a7723068e26d673b59bf9f691c285d27327bc562a",
+    "revision": 6,
     "amended": false,
     "native": false,
     "collection": "events"
@@ -58233,6 +58558,82 @@
     "raid": [
      {
       "identityKey": "895:base:none",
+      "method": "raid",
+      "activityId": "main",
+      "access": "unknown"
+     }
+    ]
+   }
+  },
+  {
+   "schemaVersion": 1,
+   "eventId": "rh:2026-12-09",
+   "aliases": [],
+   "family": "raid-hour",
+   "title": "Unannounced Raid Hour",
+   "dateText": "",
+   "completeness": "partial",
+   "lifecycle": "announced",
+   "attendance": "",
+   "location": null,
+   "image": null,
+   "notes": [],
+   "internalValidation": {
+    "warnings": [],
+    "lifecycleDeclared": false,
+    "highlights": [],
+    "conflicts": [],
+    "fields": {},
+    "info": [],
+    "detailRefs": [],
+    "legacyDates": {
+     "start": "2026-12-09T18:00",
+     "end": "2026-12-09T19:00"
+    },
+    "contentHash": "6824db8fd6c043047e88cda268d1dac0f3b1f8514863da4d91fdf8d90c39b74e",
+    "revision": 1,
+    "amended": false,
+    "native": false,
+    "collection": "raidHour"
+   },
+   "schedule": {
+    "start": "2026-12-09T18:00",
+    "end": "2026-12-09T19:00",
+    "timeBasis": "player-local"
+   },
+   "activities": [],
+   "bonuses": [],
+   "research": [],
+   "passes": [],
+   "tickets": [],
+   "sources": [],
+   "pokemon": [
+    {
+     "key": "unannounced:base:none",
+     "speciesId": "unannounced",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Unannounced",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Unannounced"
+    }
+   ],
+   "encounters": [
+    {
+     "identityKey": "unannounced:base:none",
+     "method": "raid",
+     "activityId": "main",
+     "access": "unknown"
+    }
+   ],
+   "groups": {
+    "raid": [
+     {
+      "identityKey": "unannounced:base:none",
       "method": "raid",
       "activityId": "main",
       "access": "unknown"
@@ -83333,7 +83734,7 @@
    "eventId": "w-a-ringing-good-time-awaits-on-chingling-hatch-day",
    "aliases": [],
    "family": "other",
-   "title": "A ringing good time awaits on Chingling Hatch Day",
+   "title": "Chingling Hatch Day",
    "dateText": "",
    "completeness": "partial",
    "lifecycle": "announced",
@@ -83353,8 +83754,8 @@
      "start": "2026-12-26",
      "end": "2026-12-26"
     },
-    "contentHash": "c017e9129496167dcbf200efe3ea2ebadcaa104952f9de4883e3a6bafd894ec0",
-    "revision": 2,
+    "contentHash": "35a9c6a82be3b7985abfeabd69c6fb40a51ac8d7c4570cb1c07f0565f1f5fb95",
+    "revision": 3,
     "amended": false,
     "native": false,
     "collection": "world-events"
@@ -83430,6 +83831,370 @@
     },
     {
      "url": "https://pokemongo.com/ja/news/202610aeonmall-halloween",
+     "name": "Event source"
+    }
+   ],
+   "pokemon": [],
+   "encounters": [],
+   "groups": {}
+  },
+  {
+   "schemaVersion": 1,
+   "eventId": "w-ana-blue-pokemon-jet-chubu-centrair",
+   "aliases": [],
+   "family": "other",
+   "title": "ANA Blue Pokémon Jet: Chubu Centrair",
+   "dateText": "",
+   "completeness": "partial",
+   "lifecycle": "announced",
+   "attendance": "in-person",
+   "location": "Tokoname, Japan (Chubu Centrair International Airport)",
+   "image": null,
+   "notes": [],
+   "internalValidation": {
+    "warnings": [],
+    "lifecycleDeclared": false,
+    "highlights": [],
+    "conflicts": [],
+    "fields": {},
+    "info": [],
+    "detailRefs": [],
+    "legacyDates": {
+     "start": "2026-12-11",
+     "end": "2027-08-31"
+    },
+    "contentHash": "b1fae6b6adfa8ce2ab4bac3d6184d29bcb4f0f6e8b1bb0c5f5e247cf9faccafa",
+    "revision": 1,
+    "amended": false,
+    "native": false,
+    "collection": "world-events"
+   },
+   "schedule": null,
+   "activities": [],
+   "bonuses": [],
+   "research": [],
+   "passes": [],
+   "tickets": [],
+   "sources": [
+    {
+     "id": "official",
+     "name": "Pokémon GO (official)",
+     "url": "https://pokemongo.com/news/2026_ana_blue/"
+    },
+    {
+     "url": "https://pokemongo.com/news/2026_ana_blue/",
+     "name": "Event source"
+    }
+   ],
+   "pokemon": [],
+   "encounters": [],
+   "groups": {}
+  },
+  {
+   "schemaVersion": 1,
+   "eventId": "w-ana-blue-pokemon-jet-hiroshima",
+   "aliases": [],
+   "family": "other",
+   "title": "ANA Blue Pokémon Jet: Hiroshima",
+   "dateText": "",
+   "completeness": "partial",
+   "lifecycle": "announced",
+   "attendance": "in-person",
+   "location": "Hiroshima, Japan (Hiroshima Airport)",
+   "image": null,
+   "notes": [],
+   "internalValidation": {
+    "warnings": [],
+    "lifecycleDeclared": false,
+    "highlights": [],
+    "conflicts": [],
+    "fields": {},
+    "info": [],
+    "detailRefs": [],
+    "legacyDates": {
+     "start": "2026-12-11",
+     "end": "2027-08-31"
+    },
+    "contentHash": "b853c8a5312d78ffea78dc44b48f12a856c1b6a4bdb5a2b6bb966103d4a062c8",
+    "revision": 1,
+    "amended": false,
+    "native": false,
+    "collection": "world-events"
+   },
+   "schedule": null,
+   "activities": [],
+   "bonuses": [],
+   "research": [],
+   "passes": [],
+   "tickets": [],
+   "sources": [
+    {
+     "id": "official",
+     "name": "Pokémon GO (official)",
+     "url": "https://pokemongo.com/news/2026_ana_blue/"
+    },
+    {
+     "url": "https://pokemongo.com/news/2026_ana_blue/",
+     "name": "Event source"
+    }
+   ],
+   "pokemon": [],
+   "encounters": [],
+   "groups": {}
+  },
+  {
+   "schemaVersion": 1,
+   "eventId": "w-ana-blue-pokemon-jet-kansai",
+   "aliases": [],
+   "family": "other",
+   "title": "ANA Blue Pokémon Jet: Kansai",
+   "dateText": "",
+   "completeness": "partial",
+   "lifecycle": "announced",
+   "attendance": "in-person",
+   "location": "Osaka, Japan (Kansai International Airport)",
+   "image": null,
+   "notes": [],
+   "internalValidation": {
+    "warnings": [],
+    "lifecycleDeclared": false,
+    "highlights": [],
+    "conflicts": [],
+    "fields": {},
+    "info": [],
+    "detailRefs": [],
+    "legacyDates": {
+     "start": "2026-12-11",
+     "end": "2027-08-31"
+    },
+    "contentHash": "0aaed37ed47860b57a90c5b857444671c12efee0960484b50dd22732f00daa83",
+    "revision": 1,
+    "amended": false,
+    "native": false,
+    "collection": "world-events"
+   },
+   "schedule": null,
+   "activities": [],
+   "bonuses": [],
+   "research": [],
+   "passes": [],
+   "tickets": [],
+   "sources": [
+    {
+     "id": "official",
+     "name": "Pokémon GO (official)",
+     "url": "https://pokemongo.com/news/2026_ana_blue/"
+    },
+    {
+     "url": "https://pokemongo.com/news/2026_ana_blue/",
+     "name": "Event source"
+    }
+   ],
+   "pokemon": [],
+   "encounters": [],
+   "groups": {}
+  },
+  {
+   "schemaVersion": 1,
+   "eventId": "w-ana-blue-pokemon-jet-kobe",
+   "aliases": [],
+   "family": "other",
+   "title": "ANA Blue Pokémon Jet: Kobe",
+   "dateText": "",
+   "completeness": "partial",
+   "lifecycle": "announced",
+   "attendance": "in-person",
+   "location": "Kobe, Japan (Kobe Airport)",
+   "image": null,
+   "notes": [],
+   "internalValidation": {
+    "warnings": [],
+    "lifecycleDeclared": false,
+    "highlights": [],
+    "conflicts": [],
+    "fields": {},
+    "info": [],
+    "detailRefs": [],
+    "legacyDates": {
+     "start": "2026-12-11",
+     "end": "2027-08-31"
+    },
+    "contentHash": "afce1963267fdd78dfef63465224e52a5f95c5a72b6790841d0826048dec36e0",
+    "revision": 1,
+    "amended": false,
+    "native": false,
+    "collection": "world-events"
+   },
+   "schedule": null,
+   "activities": [],
+   "bonuses": [],
+   "research": [],
+   "passes": [],
+   "tickets": [],
+   "sources": [
+    {
+     "id": "official",
+     "name": "Pokémon GO (official)",
+     "url": "https://pokemongo.com/news/2026_ana_blue/"
+    },
+    {
+     "url": "https://pokemongo.com/news/2026_ana_blue/",
+     "name": "Event source"
+    }
+   ],
+   "pokemon": [],
+   "encounters": [],
+   "groups": {}
+  },
+  {
+   "schemaVersion": 1,
+   "eventId": "w-ana-blue-pokemon-jet-noto",
+   "aliases": [],
+   "family": "other",
+   "title": "ANA Blue Pokémon Jet: Noto",
+   "dateText": "",
+   "completeness": "partial",
+   "lifecycle": "announced",
+   "attendance": "in-person",
+   "location": "Noto, Japan (Noto Airport)",
+   "image": null,
+   "notes": [],
+   "internalValidation": {
+    "warnings": [],
+    "lifecycleDeclared": false,
+    "highlights": [],
+    "conflicts": [],
+    "fields": {},
+    "info": [],
+    "detailRefs": [],
+    "legacyDates": {
+     "start": "2026-12-11",
+     "end": "2027-08-31"
+    },
+    "contentHash": "f4c36e9d32078eb9bf26700573060f8c51c622a5af5a3be22048250600fcf7f0",
+    "revision": 1,
+    "amended": false,
+    "native": false,
+    "collection": "world-events"
+   },
+   "schedule": null,
+   "activities": [],
+   "bonuses": [],
+   "research": [],
+   "passes": [],
+   "tickets": [],
+   "sources": [
+    {
+     "id": "official",
+     "name": "Pokémon GO (official)",
+     "url": "https://pokemongo.com/news/2026_ana_blue/"
+    },
+    {
+     "url": "https://pokemongo.com/news/2026_ana_blue/",
+     "name": "Event source"
+    }
+   ],
+   "pokemon": [],
+   "encounters": [],
+   "groups": {}
+  },
+  {
+   "schemaVersion": 1,
+   "eventId": "w-ana-blue-pokemon-jet-okayama",
+   "aliases": [],
+   "family": "other",
+   "title": "ANA Blue Pokémon Jet: Okayama",
+   "dateText": "",
+   "completeness": "partial",
+   "lifecycle": "announced",
+   "attendance": "in-person",
+   "location": "Okayama, Japan (Okayama Airport)",
+   "image": null,
+   "notes": [],
+   "internalValidation": {
+    "warnings": [],
+    "lifecycleDeclared": false,
+    "highlights": [],
+    "conflicts": [],
+    "fields": {},
+    "info": [],
+    "detailRefs": [],
+    "legacyDates": {
+     "start": "2026-12-11",
+     "end": "2027-08-31"
+    },
+    "contentHash": "9f539d69ebd281a17294498a167e187aa56f17cfd70fe8944caea3a99b1023a0",
+    "revision": 1,
+    "amended": false,
+    "native": false,
+    "collection": "world-events"
+   },
+   "schedule": null,
+   "activities": [],
+   "bonuses": [],
+   "research": [],
+   "passes": [],
+   "tickets": [],
+   "sources": [
+    {
+     "id": "official",
+     "name": "Pokémon GO (official)",
+     "url": "https://pokemongo.com/news/2026_ana_blue/"
+    },
+    {
+     "url": "https://pokemongo.com/news/2026_ana_blue/",
+     "name": "Event source"
+    }
+   ],
+   "pokemon": [],
+   "encounters": [],
+   "groups": {}
+  },
+  {
+   "schemaVersion": 1,
+   "eventId": "w-ana-blue-pokemon-jet-osaka-itami",
+   "aliases": [],
+   "family": "other",
+   "title": "ANA Blue Pokémon Jet: Osaka Itami",
+   "dateText": "",
+   "completeness": "partial",
+   "lifecycle": "announced",
+   "attendance": "in-person",
+   "location": "Osaka, Japan (Osaka Itami Airport)",
+   "image": null,
+   "notes": [],
+   "internalValidation": {
+    "warnings": [],
+    "lifecycleDeclared": false,
+    "highlights": [],
+    "conflicts": [],
+    "fields": {},
+    "info": [],
+    "detailRefs": [],
+    "legacyDates": {
+     "start": "2026-12-11",
+     "end": "2027-08-31"
+    },
+    "contentHash": "93d6ecdd083bcd1a36a835875cb65af5d33ae85bb4ec98ce85a1b27943c72c79",
+    "revision": 1,
+    "amended": false,
+    "native": false,
+    "collection": "world-events"
+   },
+   "schedule": null,
+   "activities": [],
+   "bonuses": [],
+   "research": [],
+   "passes": [],
+   "tickets": [],
+   "sources": [
+    {
+     "id": "official",
+     "name": "Pokémon GO (official)",
+     "url": "https://pokemongo.com/news/2026_ana_blue/"
+    },
+    {
+     "url": "https://pokemongo.com/news/2026_ana_blue/",
      "name": "Event source"
     }
    ],
@@ -83983,7 +84748,7 @@
    "eventId": "w-choose-your-path-daydream-destinations",
    "aliases": [],
    "family": "other",
-   "title": "Choose Your Path Daydream Destinations 2027 01 12",
+   "title": "Choose Your Path: Daydream Destinations (January)",
    "dateText": "",
    "completeness": "partial",
    "lifecycle": "announced",
@@ -84026,8 +84791,8 @@
      "end": "2027-01-18"
     },
     "imageReviewed": true,
-    "contentHash": "0ba96de07889e65ad5a13533961f90a06724ebe4be93d5fc6ed5bb9a920a932f",
-    "revision": 1,
+    "contentHash": "e8e0d310688733f44c07dc334af8c17b72ce0497ac7b06c5060a3fe2fd6ed40e",
+    "revision": 2,
     "amended": false,
     "native": false,
     "collection": "world-events"
@@ -90959,8 +91724,8 @@
    "schemaVersion": 1,
    "eventId": "w-february-communityday2027",
    "aliases": [],
-   "family": "other",
-   "title": "February Communityday2027",
+   "family": "community-day",
+   "title": "February Community Day",
    "dateText": "",
    "completeness": "partial",
    "lifecycle": "announced",
@@ -91003,8 +91768,8 @@
      "end": "2027-02-06"
     },
     "imageReviewed": true,
-    "contentHash": "3921bb3ba044412622e8da3ad32e9985da7055d75f35a4e7b5c0d996035a68ef",
-    "revision": 1,
+    "contentHash": "2df719585f908638931fef6871b3fa442863bb55eb97b61f82cfabc202dcb2f4",
+    "revision": 2,
     "amended": false,
     "native": false,
     "collection": "world-events"
@@ -93189,8 +93954,8 @@
    "schemaVersion": 1,
    "eventId": "w-january-communityday2027",
    "aliases": [],
-   "family": "other",
-   "title": "January Communityday2027",
+   "family": "community-day",
+   "title": "January Community Day",
    "dateText": "",
    "completeness": "partial",
    "lifecycle": "announced",
@@ -93233,8 +93998,8 @@
      "end": "2027-01-16"
     },
     "imageReviewed": true,
-    "contentHash": "dfa3d334bd86a05fa502a52d58509df45e3b5c6126f0097f732e8ff5820dae26",
-    "revision": 1,
+    "contentHash": "e3b7c04c626e861f893bec55a45ea2edca09c6f1aac1bd6b42a990b774c827f5",
+    "revision": 2,
     "amended": false,
     "native": false,
     "collection": "world-events"
@@ -93271,8 +94036,8 @@
    "schemaVersion": 1,
    "eventId": "w-january-communitydayclassic2027",
    "aliases": [],
-   "family": "other",
-   "title": "January Communitydayclassic2027",
+   "family": "community-day",
+   "title": "January Community Day Classic",
    "dateText": "",
    "completeness": "partial",
    "lifecycle": "announced",
@@ -93315,8 +94080,8 @@
      "end": "2027-01-02"
     },
     "imageReviewed": true,
-    "contentHash": "7ec649914eb5f3359ce1e2204ddb74b63c4d621b11a0f5e87f9da20bd6afe195",
-    "revision": 1,
+    "contentHash": "af7fba24148b9f3766b974d9bcbc59cdf4280eb6f0055dc78f376dd72da410b4",
+    "revision": 2,
     "amended": false,
     "native": false,
     "collection": "world-events"
@@ -94427,7 +95192,7 @@
    "eventId": "w-new-years",
    "aliases": [],
    "family": "other",
-   "title": "New Years",
+   "title": "New Year's 2027",
    "dateText": "",
    "completeness": "partial",
    "lifecycle": "announced",
@@ -94470,8 +95235,8 @@
      "end": "2027-01-04"
     },
     "imageReviewed": true,
-    "contentHash": "4ee46bdab7483e5f570350d41639a10eddf0a6d914a8a86717b544a9728e70af",
-    "revision": 1,
+    "contentHash": "1cae68ee24f3fb7cb0a65246637fb56bc2d6ae367d042122037da4811ff822e6",
+    "revision": 2,
     "amended": false,
     "native": false,
     "collection": "world-events"
@@ -94497,6 +95262,58 @@
     },
     {
      "url": "https://leekduck.com/events/new-years-2027/",
+     "name": "Event source"
+    }
+   ],
+   "pokemon": [],
+   "encounters": [],
+   "groups": {}
+  },
+  {
+   "schemaVersion": 1,
+   "eventId": "w-pikachus-indonesia-journey-jakarta",
+   "aliases": [],
+   "family": "other",
+   "title": "Pikachu's Indonesia Journey: Jakarta",
+   "dateText": "",
+   "completeness": "partial",
+   "lifecycle": "announced",
+   "attendance": "in-person",
+   "location": "Jakarta, Indonesia (Central Park Mall 1 & 2)",
+   "image": null,
+   "notes": [],
+   "internalValidation": {
+    "warnings": [],
+    "lifecycleDeclared": false,
+    "highlights": [],
+    "conflicts": [],
+    "fields": {},
+    "info": [],
+    "detailRefs": [],
+    "legacyDates": {
+     "start": "2026-12-10",
+     "end": "2026-12-20"
+    },
+    "contentHash": "32954fcd8eac750491de6e6448638f97625b26e33305afbb08c27793511f8146",
+    "revision": 1,
+    "amended": false,
+    "native": false,
+    "collection": "world-events"
+   },
+   "schedule": null,
+   "activities": [],
+   "bonuses": [],
+   "research": [],
+   "passes": [],
+   "tickets": [],
+   "sources": [
+    {
+     "id": "official",
+     "name": "Pokémon GO (official)",
+     "url": "https://pokemongo.com/news/pikachus-indonesia-journey-2026/"
+    },
+    {
+     "url": "https://pokemongo.com/news/pikachus-indonesia-journey-2026/",
      "name": "Event source"
     }
    ],
@@ -99453,7 +100270,7 @@
     },
     "contentHash": "84950064738e11a798ef98f9fd6ab913640b138fb1594e38612f64db09c4dd24",
     "revision": 292,
-    "amended": true,
+    "amended": false,
     "native": false,
     "collection": "world-events"
    },
@@ -100465,6 +101282,266 @@
   },
   {
    "schemaVersion": 1,
+   "eventId": "w-summer-splash-buenos-aires",
+   "aliases": [],
+   "family": "other",
+   "title": "Pokémon GO Summer Splash: Buenos Aires",
+   "dateText": "",
+   "completeness": "partial",
+   "lifecycle": "announced",
+   "attendance": "in-person",
+   "location": "Buenos Aires, Argentina",
+   "image": null,
+   "notes": [],
+   "internalValidation": {
+    "warnings": [],
+    "lifecycleDeclared": false,
+    "highlights": [],
+    "conflicts": [],
+    "fields": {},
+    "info": [],
+    "detailRefs": [],
+    "legacyDates": {
+     "start": "2026-12-07",
+     "end": "2027-01-31"
+    },
+    "contentHash": "a9eebb7b01faf1da4ff709baeb3d45e27232442fabd3b13c273a48a0c6efc535",
+    "revision": 1,
+    "amended": false,
+    "native": false,
+    "collection": "world-events"
+   },
+   "schedule": null,
+   "activities": [],
+   "bonuses": [],
+   "research": [],
+   "passes": [],
+   "tickets": [],
+   "sources": [
+    {
+     "id": "official",
+     "name": "Pokémon GO (official)",
+     "url": "https://pokemongo.com/news/pokemon-go-summer-splash-2026/"
+    },
+    {
+     "url": "https://pokemongo.com/news/pokemon-go-summer-splash-2026/",
+     "name": "Event source"
+    }
+   ],
+   "pokemon": [],
+   "encounters": [],
+   "groups": {}
+  },
+  {
+   "schemaVersion": 1,
+   "eventId": "w-summer-splash-melbourne",
+   "aliases": [],
+   "family": "other",
+   "title": "Pokémon GO Summer Splash: Melbourne",
+   "dateText": "",
+   "completeness": "partial",
+   "lifecycle": "announced",
+   "attendance": "in-person",
+   "location": "Melbourne, Australia",
+   "image": null,
+   "notes": [],
+   "internalValidation": {
+    "warnings": [],
+    "lifecycleDeclared": false,
+    "highlights": [],
+    "conflicts": [],
+    "fields": {},
+    "info": [],
+    "detailRefs": [],
+    "legacyDates": {
+     "start": "2026-12-07",
+     "end": "2027-01-31"
+    },
+    "contentHash": "c7d7277be2053f18fe362081a999b3f522e13781c25b22cdf699dee84ae7e88e",
+    "revision": 1,
+    "amended": false,
+    "native": false,
+    "collection": "world-events"
+   },
+   "schedule": null,
+   "activities": [],
+   "bonuses": [],
+   "research": [],
+   "passes": [],
+   "tickets": [],
+   "sources": [
+    {
+     "id": "official",
+     "name": "Pokémon GO (official)",
+     "url": "https://pokemongo.com/news/pokemon-go-summer-splash-2026/"
+    },
+    {
+     "url": "https://pokemongo.com/news/pokemon-go-summer-splash-2026/",
+     "name": "Event source"
+    }
+   ],
+   "pokemon": [],
+   "encounters": [],
+   "groups": {}
+  },
+  {
+   "schemaVersion": 1,
+   "eventId": "w-summer-splash-rio-de-janeiro",
+   "aliases": [],
+   "family": "other",
+   "title": "Pokémon GO Summer Splash: Rio de Janeiro",
+   "dateText": "",
+   "completeness": "partial",
+   "lifecycle": "announced",
+   "attendance": "in-person",
+   "location": "Rio de Janeiro, Brazil",
+   "image": null,
+   "notes": [],
+   "internalValidation": {
+    "warnings": [],
+    "lifecycleDeclared": false,
+    "highlights": [],
+    "conflicts": [],
+    "fields": {},
+    "info": [],
+    "detailRefs": [],
+    "legacyDates": {
+     "start": "2026-12-07",
+     "end": "2027-01-31"
+    },
+    "contentHash": "b8fe96e2e4a928e1806edef081d91bac36bea3cf7cd6f8a48dbf2f36987b4d72",
+    "revision": 1,
+    "amended": false,
+    "native": false,
+    "collection": "world-events"
+   },
+   "schedule": null,
+   "activities": [],
+   "bonuses": [],
+   "research": [],
+   "passes": [],
+   "tickets": [],
+   "sources": [
+    {
+     "id": "official",
+     "name": "Pokémon GO (official)",
+     "url": "https://pokemongo.com/news/pokemon-go-summer-splash-2026/"
+    },
+    {
+     "url": "https://pokemongo.com/news/pokemon-go-summer-splash-2026/",
+     "name": "Event source"
+    }
+   ],
+   "pokemon": [],
+   "encounters": [],
+   "groups": {}
+  },
+  {
+   "schemaVersion": 1,
+   "eventId": "w-summer-splash-santiago",
+   "aliases": [],
+   "family": "other",
+   "title": "Pokémon GO Summer Splash: Santiago",
+   "dateText": "",
+   "completeness": "partial",
+   "lifecycle": "announced",
+   "attendance": "in-person",
+   "location": "Santiago, Chile",
+   "image": null,
+   "notes": [],
+   "internalValidation": {
+    "warnings": [],
+    "lifecycleDeclared": false,
+    "highlights": [],
+    "conflicts": [],
+    "fields": {},
+    "info": [],
+    "detailRefs": [],
+    "legacyDates": {
+     "start": "2026-12-07",
+     "end": "2027-01-31"
+    },
+    "contentHash": "993f8ba94dac352eb36574a87915e31774946a3bc249480c08a56edb55f38f58",
+    "revision": 1,
+    "amended": false,
+    "native": false,
+    "collection": "world-events"
+   },
+   "schedule": null,
+   "activities": [],
+   "bonuses": [],
+   "research": [],
+   "passes": [],
+   "tickets": [],
+   "sources": [
+    {
+     "id": "official",
+     "name": "Pokémon GO (official)",
+     "url": "https://pokemongo.com/news/pokemon-go-summer-splash-2026/"
+    },
+    {
+     "url": "https://pokemongo.com/news/pokemon-go-summer-splash-2026/",
+     "name": "Event source"
+    }
+   ],
+   "pokemon": [],
+   "encounters": [],
+   "groups": {}
+  },
+  {
+   "schemaVersion": 1,
+   "eventId": "w-summer-splash-southern-hemisphere",
+   "aliases": [],
+   "family": "other",
+   "title": "Pokémon GO Summer Splash: Southern Hemisphere",
+   "dateText": "",
+   "completeness": "partial",
+   "lifecycle": "announced",
+   "attendance": "",
+   "location": "Australia, New Zealand and South America",
+   "image": null,
+   "notes": [],
+   "internalValidation": {
+    "warnings": [],
+    "lifecycleDeclared": false,
+    "highlights": [],
+    "conflicts": [],
+    "fields": {},
+    "info": [],
+    "detailRefs": [],
+    "legacyDates": {
+     "start": "2026-12-07",
+     "end": "2027-01-31"
+    },
+    "contentHash": "f99a685b3050fa221241964c75a86e69a108a05264116511cae2aec34029aa39",
+    "revision": 1,
+    "amended": false,
+    "native": false,
+    "collection": "world-events"
+   },
+   "schedule": null,
+   "activities": [],
+   "bonuses": [],
+   "research": [],
+   "passes": [],
+   "tickets": [],
+   "sources": [
+    {
+     "id": "official",
+     "name": "Pokémon GO (official)",
+     "url": "https://pokemongo.com/news/pokemon-go-summer-splash-2026/"
+    },
+    {
+     "url": "https://pokemongo.com/news/pokemon-go-summer-splash-2026/",
+     "name": "Event source"
+    }
+   ],
+   "pokemon": [],
+   "encounters": [],
+   "groups": {}
+  },
+  {
+   "schemaVersion": 1,
    "eventId": "w-super-mega-raid-day-january",
    "aliases": [],
    "family": "raid-day",
@@ -100810,7 +101887,7 @@
    "eventId": "w-unwrap-festive-encounters-during-pok-mon-go-s-wint",
    "aliases": [],
    "family": "other",
-   "title": "Unwrap festive encounters during Pokémon GO’s Winter Holiday event",
+   "title": "Winter Holiday 2026",
    "dateText": "",
    "completeness": "partial",
    "lifecycle": "announced",
@@ -101153,8 +102230,8 @@
      "end": "2026-12-28"
     },
     "imageReviewed": true,
-    "contentHash": "5873b27699e5f708f2c3b9569a44d57213ede0baa84aefa055cc9ead2638f39d",
-    "revision": 4,
+    "contentHash": "f1f3a79bc64f5c00d51bf0c39885151c89fee16185659ccf9ceaa5303db703ff",
+    "revision": 5,
     "amended": false,
     "native": false,
     "collection": "world-events"
@@ -113530,7 +114607,7 @@
   },
   {
    "collection": "world-events",
-   "records": 59
+   "records": 70
   },
   {
    "collection": "regional-events",
@@ -113546,7 +114623,7 @@
   },
   {
    "collection": "raidHour",
-   "records": 12
+   "records": 13
   },
   {
    "collection": "rotation",
