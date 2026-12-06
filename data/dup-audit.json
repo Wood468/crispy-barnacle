@@ -1,8 +1,29 @@
 {
- "updated": "2026-12-06T21:04:48.941Z",
- "worldSnapshotUpdated": "2026-12-06T21:03:58.959Z",
+ "updated": "2026-12-06T21:20:28.749Z",
+ "worldSnapshotUpdated": "2026-12-06T21:20:27.759Z",
  "applied": true,
- "joinedThisRun": [],
+ "joinedThisRun": [
+  {
+   "kept": "w-pokemon-fossil-museum-2026",
+   "dropped": "w-pok-mon-fossil-museum-2026",
+   "why": "same event"
+  },
+  {
+   "kept": "w-pok-mon-jet-red-collaboration",
+   "dropped": "w-pokemon-jet-red-collaboration-event",
+   "why": "same event"
+  },
+  {
+   "kept": "w-pok-mon-30th-anniversary-mall-exploration-ombak-kl",
+   "dropped": "w-pok-mon-30th-anniversary-mall-exploration-sm-mall-",
+   "why": "same event"
+  },
+  {
+   "kept": "w-pok-mon-30th-anniversary-mall-exploration-jewel",
+   "dropped": "w-pok-mon-30th-anniversary-mall-exploration-changi-a",
+   "why": "same event"
+  }
+ ],
  "same": [],
  "crossList": [],
  "maybe": [],

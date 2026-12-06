@@ -1,5 +1,5 @@
 {
- "runAt": "2026-12-06T21:03:58.960Z",
+ "runAt": "2026-12-06T21:20:27.760Z",
  "artworkCoverage": {
   "selected": 49,
   "missing": 87,
@@ -645,8 +645,8 @@
  },
  "pagesRead": 80,
  "events": 138,
- "worldEvents": 75,
- "worldSnapshotUpdated": "2026-12-06T21:03:58.959Z",
+ "worldEvents": 74,
+ "worldSnapshotUpdated": "2026-12-06T21:20:27.759Z",
  "worldIds": [
   "w-pokemon-fossil-museum-2026",
   "w-pok-mon-fossil-museum-2026",
@@ -692,7 +692,6 @@
   "w-summer-splash-santiago",
   "w-pok-mon-30th-anniversary-mall-exploration-sm-north",
   "w-pikachus-indonesia-journey-jakarta",
-  "w-celebrate-the-launch-of-the-blue-pok-mon-jet-take-",
   "w-ana-blue-pokemon-jet-chubu-centrair",
   "w-ana-blue-pokemon-jet-noto",
   "w-ana-blue-pokemon-jet-hiroshima",
