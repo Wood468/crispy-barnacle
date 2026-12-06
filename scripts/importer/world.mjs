@@ -405,7 +405,7 @@ export function sharedArticleKey(url) {
   try {
     const u = new URL(normal);
     if (/^(?:www\.)?pokemongo\.com$/i.test(u.hostname)) {
-      const match = /^\/(?:[a-z]{2}(?:[_-][a-z]{2,5})?\/)?news\/([a-z0-9-]+)\/?$/i.exec(u.pathname);
+      const match = /^\/(?:[a-z]{2}(?:[_-][a-z]{2,5})?\/)?news\/([a-z0-9_-]+)\/?$/i.exec(u.pathname);
       if (match) return "pokemongo-news:" + match[1].toLowerCase();
     }
   } catch { /* keep exact URL for unknown sources */ }

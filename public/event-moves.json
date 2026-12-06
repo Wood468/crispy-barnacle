@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T12:08:08.162Z",
+  "updated": "2026-12-06T20:21:18.793Z",
   "note": "Limited-time moves from events. Never part of a Pokémon's normal moveset; the app shows them only while the window is open. Written by scripts/event-moves.mjs.",
   "moves": [
     {
@@ -55,8 +55,8 @@
       "move": "Chilling Water",
       "moveKind": "charged",
       "acquisition": "EVOLVE",
-      "windowStart": "2026-12-12T14:00",
-      "windowEnd": "2026-12-13T17:00",
+      "windowStart": "2026-12-12T09:00",
+      "windowEnd": "2026-12-13T21:00",
       "evolveProject": true,
       "text": "Featured attacks when evolving from Sat Dec 12, 9 am to Sun Dec 13, 9 pm local time, including: Evolve Alolan Vulpix to get an Alolan Ninetales that knows the Charged Attack Chilling Water.",
       "sources": []
@@ -70,8 +70,8 @@
       "move": "Hydro Cannon",
       "moveKind": "charged",
       "acquisition": "EVOLVE",
-      "windowStart": "2026-12-12T14:00",
-      "windowEnd": "2026-12-13T17:00",
+      "windowStart": "2026-12-12T09:00",
+      "windowEnd": "2026-12-13T21:00",
       "evolveProject": true,
       "text": "Evolve Drizzile to get an Inteleon that knows the Charged Attack Hydro Cannon.",
       "sources": []
@@ -85,8 +85,8 @@
       "move": "Kowtow Cleave",
       "moveKind": "charged",
       "acquisition": "EVOLVE",
-      "windowStart": "2026-12-12T14:00",
-      "windowEnd": "2026-12-13T17:00",
+      "windowStart": "2026-12-12T09:00",
+      "windowEnd": "2026-12-13T21:00",
       "evolveProject": true,
       "text": "Evolve Bisharp to get a Kingambit that knows the Charged Attack Kowtow Cleave.",
       "sources": []
@@ -100,8 +100,8 @@
       "move": "Glaive Rush",
       "moveKind": "charged",
       "acquisition": "EVOLVE",
-      "windowStart": "2026-12-12T14:00",
-      "windowEnd": "2026-12-13T17:00",
+      "windowStart": "2026-12-12T09:00",
+      "windowEnd": "2026-12-13T21:00",
       "evolveProject": true,
       "text": "Evolve Arctibax to get a Baxcalibur that knows the Charged Attack Glaive Rush.",
       "sources": []
@@ -115,8 +115,8 @@
       "move": "Energy Ball",
       "moveKind": "charged",
       "acquisition": "EVOLVE",
-      "windowStart": "2026-12-12T14:00",
-      "windowEnd": "2026-12-13T17:00",
+      "windowStart": "2026-12-12T09:00",
+      "windowEnd": "2026-12-13T21:00",
       "evolveProject": true,
       "text": "Ninetales Evolve Vulpix to get a Ninetales that knows the Charged Attack Energy Ball.",
       "sources": [
@@ -137,8 +137,8 @@
       "move": "Hydro Cannon",
       "moveKind": "charged",
       "acquisition": "EVOLVE",
-      "windowStart": "2026-12-12T14:00",
-      "windowEnd": "2026-12-13T17:00",
+      "windowStart": "2026-12-12T09:00",
+      "windowEnd": "2026-12-13T21:00",
       "evolveProject": true,
       "text": "Empoleon Evolve Prinplup (Piplup’s Evolution) to get an Empoleon that knows the Charged Attack Hydro Cannon.",
       "sources": [
@@ -159,8 +159,8 @@
       "move": "Earth Power",
       "moveKind": "charged",
       "acquisition": "EVOLVE",
-      "windowStart": "2026-12-12T14:00",
-      "windowEnd": "2026-12-13T17:00",
+      "windowStart": "2026-12-12T09:00",
+      "windowEnd": "2026-12-13T21:00",
       "evolveProject": true,
       "text": "Garchomp Evolve Gabite (Gible’s Evolution) to get a Garchomp that knows the Charged Attack Earth Power.",
       "sources": [
@@ -181,8 +181,8 @@
       "move": "Sucker Punch",
       "moveKind": "fast",
       "acquisition": "EVOLVE",
-      "windowStart": "2026-12-12T14:00",
-      "windowEnd": "2026-12-13T17:00",
+      "windowStart": "2026-12-12T09:00",
+      "windowEnd": "2026-12-13T21:00",
       "evolveProject": true,
       "text": "Zoroark Evolve Zorua to get a Zoroark that knows the Fast Attack Sucker Punch.",
       "sources": [
@@ -203,8 +203,8 @@
       "move": "Brutal Swing",
       "moveKind": "charged",
       "acquisition": "EVOLVE",
-      "windowStart": "2026-12-12T14:00",
-      "windowEnd": "2026-12-13T17:00",
+      "windowStart": "2026-12-12T09:00",
+      "windowEnd": "2026-12-13T21:00",
       "evolveProject": true,
       "text": "Hydreigon Evolve Zweilous (Deino’s Evolution) to get a Hydreigon that knows the Charged Attack Brutal Swing.",
       "sources": [
@@ -225,8 +225,8 @@
       "move": "Frenzy Plant",
       "moveKind": "charged",
       "acquisition": "EVOLVE",
-      "windowStart": "2026-12-12T14:00",
-      "windowEnd": "2026-12-13T17:00",
+      "windowStart": "2026-12-12T09:00",
+      "windowEnd": "2026-12-13T21:00",
       "evolveProject": true,
       "text": "Rillaboom Evolve Thwackey (Grookey’s Evolution) to get a Rillaboom that knows the Charged Attack Frenzy Plant.",
       "sources": [
@@ -247,8 +247,8 @@
       "move": "Blast Burn",
       "moveKind": "charged",
       "acquisition": "EVOLVE",
-      "windowStart": "2026-12-12T14:00",
-      "windowEnd": "2026-12-13T17:00",
+      "windowStart": "2026-12-12T09:00",
+      "windowEnd": "2026-12-13T21:00",
       "evolveProject": true,
       "text": "Cinderace Evolve Raboot (Scorbunny’s Evolution) to get a Cinderace that knows the Charged Attack Blast Burn.",
       "sources": [
@@ -269,8 +269,8 @@
       "move": "Icy Wind",
       "moveKind": "charged",
       "acquisition": "EVOLVE",
-      "windowStart": "2026-12-12T14:00",
-      "windowEnd": "2026-12-13T17:00",
+      "windowStart": "2026-12-12T09:00",
+      "windowEnd": "2026-12-13T21:00",
       "evolveProject": true,
       "text": "Thievul Evolve Nickit to get a Thievul that knows the Charged Attack Icy Wind.",
       "sources": [
@@ -291,8 +291,8 @@
       "move": "Mud Slap",
       "moveKind": "fast",
       "acquisition": "EVOLVE",
-      "windowStart": "2026-12-12T14:00",
-      "windowEnd": "2026-12-13T17:00",
+      "windowStart": "2026-12-12T09:00",
+      "windowEnd": "2026-12-13T21:00",
       "evolveProject": true,
       "text": "Oinkologne Evolve Lechonk to get an Oinkologne that knows the Fast Attack Mud Slap.",
       "sources": [
@@ -313,8 +313,8 @@
       "move": "Gigaton Hammer",
       "moveKind": "charged",
       "acquisition": "EVOLVE",
-      "windowStart": "2026-12-12T14:00",
-      "windowEnd": "2026-12-13T17:00",
+      "windowStart": "2026-12-12T09:00",
+      "windowEnd": "2026-12-13T21:00",
       "evolveProject": true,
       "text": "Tinkaton Evolve Tinkatuff (Tinkatink’s Evolution) to get a Tinkaton that knows the Charged Attack Gigaton Hammer.",
       "sources": [

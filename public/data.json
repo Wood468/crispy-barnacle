@@ -1,5 +1,5 @@
 {
-  "asOf": "1 Dec 2026",
+  "asOf": "7 Dec 2026",
   "events": [
     {
       "id": "space",
@@ -575,7 +575,8 @@
       ],
       "p": [
         "Minior in Meteor Form in the wild, with extra Stardust for catching it.",
-        "Best from 5 pm to 9 pm local time each day."
+        "Best from 5 pm to 9 pm local time each day.",
+        "One new Minior core colour debuts in the Northern Hemisphere and another in the Southern Hemisphere; the announcement does not name them."
       ],
       "art": [
         "Minior"
@@ -852,7 +853,9 @@
       "p": [
         "Wild: Charmander, Starly, Grookey and more, with Absol and Gible if you are lucky. More Kecleon at PokéStops.",
         "Raids: Bagon, Litten and Frigibax (one-star); Raichu, Garchomp and Rillaboom (three-star). Five-star (Dec 9 to 15): Latias, Latios, Heatran, Cobalion, Terrakion, Virizion, Regieleki and Regidrago. Some raid Pokémon can have a Special Background during the event only.",
-        "GO Pass: Rank 1 7x GO Transporter Energy per hour; Rank 10 2x catch Candy (does not stack with Community Day); Rank 20 3,000 more Raid XP, and with Deluxe up to two free Raid Passes a day. Deluxe US$4.99, Deluxe + 6 Ranks US$6.99. Claim rewards by Wed Dec 16, 8 pm local time."
+        "GO Pass: Rank 1 7x GO Transporter Energy per hour; Rank 10 2x catch Candy (does not stack with Community Day); Rank 20 3,000 more Raid XP, and with Deluxe up to two free Raid Passes a day. Deluxe US$4.99, Deluxe + 6 Ranks US$6.99. Claim rewards by Wed Dec 16, 8 pm local time.",
+        "Wild Charmander, Starly, Grookey, Absol and Gible, and the raid Pokémon, can be Shiny. The Special Background is only available until the event ends on Mon Dec 14, 8 pm, even though the five-star rotation runs to Dec 15.",
+        "Event Field Research rewards Rare Candy. GO Pass free rewards include Golden Razz Berries, Silver Pinap Berries and a Premium Battle Pass; Deluxe adds more encounters, Premium Battle Passes, an Elite Charged TM and Rare Candy XL."
       ],
       "art": [
         "Latias",
@@ -888,7 +891,8 @@
         "Sun Dec 13: Zorua, Pawniard, Sobble, Nickit and Frigibax. You might even encounter Gible and Deino.",
         "Featured attacks when evolving from Sat Dec 12, 9 am to Sun Dec 13, 9 pm local time, including: Evolve Alolan Vulpix to get an Alolan Ninetales that knows the Charged Attack Chilling Water. Evolve Drizzile to get an Inteleon that knows the Charged Attack Hydro Cannon. Evolve Bisharp to get a Kingambit that knows the Charged Attack Kowtow Cleave. Evolve Arctibax to get a Baxcalibur that knows the Charged Attack Glaive Rush. Bisharp evolves into Kingambit after defeating one Dark- or Steel-type Raid Boss with Bisharp as your buddy.",
         "2 pm to 5 pm: 2x catch XP, Stardust and Candy, 2x chance of Candy XL (level 31+), half Egg hatch distance, 3-hour Incense. Sat 9 am to Sun 9 pm: 1-hour Lures, up to two Special Trades a day, trades cost 50% less Stardust.",
-        "Special Research (US$4.99; tickets not on sale yet): encounters with 2026 Community Day Pokémon with Special Backgrounds, one Elite Charged TM, one Elite Fast TM and one Rocket Radar. Free Field Research leads to 2026 Community Day Pokémon. Check in to a Community Ambassador event for Timed Research with more 2026 Community Day encounters (Special Backgrounds) and premium items."
+        "Special Research (US$4.99; tickets not on sale yet): encounters with 2026 Community Day Pokémon with Special Backgrounds, one Elite Charged TM, one Elite Fast TM and one Rocket Radar. Free Field Research leads to 2026 Community Day Pokémon. Check in to a Community Ambassador event for Timed Research with more 2026 Community Day encounters (Special Backgrounds) and premium items.",
+        "Web Store Ultra Community Day Box (US$4.99): one Premium Battle Pass and one Special Research ticket."
       ],
       "art": [
         "Vulpix",
@@ -1016,14 +1020,98 @@
       "p": [
         "Clone Pikachu (one-star) and Clone Venusaur, Charizard and Blastoise (three-star) from about 6 am to 9 pm, except 2 pm to 5 pm. Armored Mewtwo in five-star raids 2 pm to 5 pm, knowing Psystrike. Shiny Armored Mewtwo and Shiny Clone Pokémon are not available.",
         "Up to six free Raid Passes from Gym Photo Discs (12 am to 11:59 pm). Remote Raid limit 20 from Fri Dec 18, 2 am to Sun Dec 20, 1:59 am (Pacific time).",
-        "Optional US$4.99 ticket: up to 14 Raid Passes, more Rare Candy XL, 50% more Raid XP and 2x Raid Stardust. Sold in the shop until Dec 19, 11:59 pm local time."
+        "Optional US$4.99 ticket: up to 14 Raid Passes, more Rare Candy XL, 50% more Raid XP and 2x Raid Stardust. Sold in the shop until Dec 19, 11:59 pm local time.",
+        "Armored Mewtwo from these raids knows the Charged Attack Psystrike. A Web Store Ultra Ticket Box (US$4.99) has the event ticket and a bonus Premium Battle Pass."
       ],
       "bonuses": [
         "Up to 6 free Raid Passes",
         "Remote Raid limit 20"
       ],
       "sourceUrl": "https://pokemongo.com/news/clone-special-raid-day-2026",
-      "source": "Official Pokémon GO announcement"
+      "source": "Official Pokémon GO announcement",
+      "art": [
+        {
+          "n": "Pikachu",
+          "costume": 1,
+          "label": "Clone"
+        },
+        {
+          "n": "Venusaur",
+          "costume": 1,
+          "label": "Clone"
+        },
+        {
+          "n": "Charizard",
+          "costume": 1,
+          "label": "Clone"
+        },
+        {
+          "n": "Blastoise",
+          "costume": 1,
+          "label": "Clone"
+        },
+        {
+          "n": "Mewtwo",
+          "costume": 1,
+          "label": "Armored"
+        }
+      ],
+      "activities": [
+        {
+          "id": "clone-morning-20261219",
+          "kind": "raid-day",
+          "presentation": "schedule",
+          "title": "Clone raids (morning)",
+          "schedule": {
+            "start": "2026-12-19T06:00",
+            "end": "2026-12-19T14:00",
+            "timeBasis": "player-local"
+          },
+          "encounterMethod": "raid",
+          "pokemonRefs": [
+            "25:base:clone",
+            "3:base:clone",
+            "6:base:clone",
+            "9:base:clone"
+          ],
+          "sourceUrl": "https://pokemongo.com/news/clone-special-raid-day-2026"
+        },
+        {
+          "id": "clone-mewtwo-20261219",
+          "kind": "raid-day",
+          "presentation": "schedule",
+          "title": "Armored Mewtwo five-star raids",
+          "schedule": {
+            "start": "2026-12-19T14:00",
+            "end": "2026-12-19T17:00",
+            "timeBasis": "player-local"
+          },
+          "encounterMethod": "raid",
+          "pokemonRefs": [
+            "150:base:armored"
+          ],
+          "sourceUrl": "https://pokemongo.com/news/clone-special-raid-day-2026"
+        },
+        {
+          "id": "clone-evening-20261219",
+          "kind": "raid-day",
+          "presentation": "schedule",
+          "title": "Clone raids (evening)",
+          "schedule": {
+            "start": "2026-12-19T17:00",
+            "end": "2026-12-19T21:00",
+            "timeBasis": "player-local"
+          },
+          "encounterMethod": "raid",
+          "pokemonRefs": [
+            "25:base:clone",
+            "3:base:clone",
+            "6:base:clone",
+            "9:base:clone"
+          ],
+          "sourceUrl": "https://pokemongo.com/news/clone-special-raid-day-2026"
+        }
+      ]
     }
   ],
   "spotlight": [
@@ -1124,6 +1212,10 @@
     {
       "d": "2026-12-02",
       "n": "Regidrago"
+    },
+    {
+      "d": "2026-12-09",
+      "n": "Unannounced"
     },
     {
       "d": "2026-12-16",
@@ -2556,7 +2648,7 @@
     ]
   },
   "costumeNote": "Costume and shiny pictures: a Costume tag means a costumed Pokémon. Costume artwork is shown once the game files are published; until then you see the plain Pokémon with the tag.",
-  "worldNote": "Dates and places only, no costs. Nothing is on in Australia or Oceania right now: City Safari Brisbane (Sep 26 to 27) and the LEGO collaboration have already ended. Events marked \"Play from anywhere\" can be played from Melbourne. The list comes from Serebii and Leek Duck and is not always complete. New Leek Duck events are added automatically each night.",
+  "worldNote": "Dates and places only, no costs. In Australia, Pokémon GO Summer Splash runs 7 Dec to 31 Jan, with a scavenger hunt in Melbourne (the official post's introduction says Brisbane; its hunt list says Melbourne). Events marked \"Play from anywhere\" can be played from Melbourne. The list comes from Serebii and Leek Duck and is not always complete. New Leek Duck events are added automatically each night.",
   "regionals": [
     [
       83,

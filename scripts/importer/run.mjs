@@ -59,6 +59,10 @@ export function serebiiEvents(html, today = new Date().toISOString().slice(0, 10
     const cells = l.text.split(" | ").map(c => c.trim()).filter(Boolean);
     const range = parseDateRange(cells.slice(1).join(" . "), +today.slice(0, 4), today);
     if (!range || cells[0].length < 4) continue;
+    // "May 21st - June 2022" is years old; without this the day with no year of its own was read as next May.
+    // Last year is still allowed, for a range that crosses New Year.
+    const years = cells.slice(1).join(" ").match(/\b20\d\d\b/g);
+    if (years && years.every(y => +y < +today.slice(0, 4) - 1)) continue;
     if (!placeOf(cells.join(" "), "")) continue; // no place we can pin to an area: leave it out rather than guess
     const where = placeOf(cells.join(" "), ""), plain = cells.slice(1).find(c => !/\d{4}|\b(?:jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\b/i.test(c)) || "";
     out.push({ name: cleanTitle(cells[0]), place: where ? where.place : plain, area: where ? where.area : "", scope: "regional", start: range.start, end: range.end, datesKnown: true, url: SEREBII, source: "serebii" });

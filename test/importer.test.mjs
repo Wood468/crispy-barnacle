@@ -894,3 +894,18 @@ test("a reference record gets no derived schedule, so it can never move a card t
   ref.normalizedEvent.lifecycle = "reference";
   assert.equal(refineDetail(ref, { today: "2026-11-09" }).normalizedEvent.schedule, null);
 });
+
+test("official headlines without an event word, and underscore news addresses, are still discovered", async () => {
+  const { discover } = await import("../scripts/importer/discover.mjs");
+  const html = [["/news/pikachus-indonesia-journey-2026", "Celebrate Pikachu’s Indonesia Journey"], ["/news/pokemon-go-summer-splash-2026", "Enjoy summer in the Southern Hemisphere"], ["/news/2026_ana_blue", "Take flight with the Blue Pokémon Jet"]]
+    .map(([href, title]) => `<a href="${href}">${title}</a>`).join("");
+  const { found } = await discover(async url => url.startsWith("https://pokemongo.com/") ? html : "");
+  assert.deepEqual(found.filter(f => f.source === "official").map(f => new URL(f.url).pathname), ["/news/pikachus-indonesia-journey-2026/", "/news/pokemon-go-summer-splash-2026/", "/news/2026_ana_blue/"]);
+});
+
+test("a Serebii row from years ago is not read as next year's date", async () => {
+  const { serebiiEvents } = await import("../scripts/importer/run.mjs");
+  const row = (name, dates) => `<table><tr><td>${name}</td><td>${dates}</td><td>Europe</td></tr></table>`;
+  assert.deepEqual(serebiiEvents(row("Regional Championships 2022 Europe", "May 21st - June 2022"), "2026-12-07"), []);
+  assert.equal(serebiiEvents(row("Fossil Museum", "May 22nd 2026 - April 11th 2027"), "2026-12-07").length, 1);
+});

@@ -63,6 +63,26 @@ export function movesInSentence(s) {
   return out;
 }
 
+// "The following featured attacks will be available when evolving these Pokémon from Saturday, December 12, at 9:00 a.m
+// local time to Sunday, December 13, 2026, at 9:00 p.m." states one window for every evolution move listed under it,
+// often wider than the event's own catching hours.
+const MONTHS = ["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"];
+const STAMP = "(?:[a-z]{3,6}day,?\\s+|(?:sat|sun|mon|tue|wed|thu|fri)\\s+)?(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\\.?\\s+(\\d{1,2}),?(?:\\s+20\\d\\d,?)?\\s+(?:at\\s+)?(\\d{1,2})(?::(\\d\\d))?\\s*([ap])\\.?\\s?m\\b\\.?(?:\\s+local\\s+time)?";
+export function evolveWindow(texts, ev) {
+  const year = String(ev.s || ev.start || "").slice(0, 4);
+  const re = new RegExp("featured\\s+attacks?\\b[^.]{0,80}?\\bwhen\\s+evolving\\b[^.]{0,60}?\\bfrom\\s+" + STAMP + "\\s+(?:to|until)\\s+" + STAMP, "i");
+  const at = (mon, day, h, min, ap) => `${year}-${String(MONTHS.indexOf(mon.toLowerCase()) + 1).padStart(2, "0")}-${day.padStart(2, "0")}T${String(Number(h) % 12 + (ap.toLowerCase() === "p" ? 12 : 0)).padStart(2, "0")}:${min || "00"}`;
+  for (const t of texts) {
+    const m = re.exec(t);
+    if (!m || !year) continue;
+    const start = at(...m.slice(1, 6));
+    let end = at(...m.slice(6, 11));
+    if (end < start) end = (Number(year) + 1) + end.slice(4); // the window crosses New Year
+    if (end > start) return { start, end };
+  }
+  return null;
+}
+
 // All events -> the flat list the app reads.
 function moveSources(details, move) {
   const needle = String(move.move || "").trim().toLowerCase();
@@ -88,7 +108,8 @@ export function buildEventMoves(events, details = {}) {
   for (const ev of events || []) {
     const start = String(ev.s || ev.start || "").slice(0, 16);
     const byId = new Map();
-    for (const text of textsOf(ev, details[ev.id])) {
+    const texts = textsOf(ev, details[ev.id]), stated = evolveWindow(texts, ev);
+    for (const text of texts) {
       for (const sent of sentences(text)) {
         for (const x of movesInSentence(sent)) {
           const id = [ev.id, slug(x.pokemon || "any"), slug(x.target), slug(x.move)].filter(Boolean).join(":");
@@ -102,7 +123,9 @@ export function buildEventMoves(events, details = {}) {
           byId.set(id, {
             id, eventId: ev.id, eventName: ev.t || ev.name || ev.id,
             pokemon: x.pokemon, evolutionTarget: x.target, move: x.move, moveKind: x.kind,
-            acquisition: x.acquisition, windowStart: start, windowEnd: windowEnd(sent, ev),
+            acquisition: x.acquisition,
+            windowStart: x.acquisition === "EVOLVE" && stated ? stated.start : start,
+            windowEnd: x.acquisition === "EVOLVE" && stated ? stated.end : windowEnd(sent, ev),
             evolveProject: x.acquisition === "EVOLVE",
             text: sent.slice(0, 300), sources
           });

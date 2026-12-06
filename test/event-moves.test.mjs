@@ -77,3 +77,15 @@ test("event-only move detail rows render recorded source links", () => {
   assert.match(detail, /class="evd-src">Source:/);
   assert.match(detail, /target="_blank" rel="noopener noreferrer"/);
 });
+
+test("a stated evolution window covers every evolve move, not just the event's catching hours", () => {
+  const ev = { id: "cd", t: "Community Day", s: "2026-12-12T14:00", e: "2026-12-13T17:00", p: ["Evolve Bisharp to get a Kingambit that knows the Charged Attack Kowtow Cleave."] };
+  const details = { cd: { fields: { moves: [{ text: "The following featured attacks will be available when evolving these Pokémon from Saturday, December 12, at 9:00 a.m local time to Sunday, December 13, 2026, at 9:00 p.m. local time." }] } } };
+  const [m] = buildEventMoves([ev], details);
+  assert.equal(m.windowStart, "2026-12-12T09:00");
+  assert.equal(m.windowEnd, "2026-12-13T21:00");
+});
+test("a stated evolution window can cross New Year", async () => {
+  const { evolveWindow } = await import("../scripts/event-moves.mjs");
+  assert.deepEqual(evolveWindow(["Featured attacks when evolving from Thursday, December 31, at 9:00 p.m. to Friday, January 1, 2027, at 9:00 a.m."], { s: "2026-12-31T21:00" }), { start: "2026-12-31T21:00", end: "2027-01-01T09:00" });
+});
