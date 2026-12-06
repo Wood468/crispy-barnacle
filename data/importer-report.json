@@ -1,21 +1,14 @@
 {
- "runAt": "2026-12-06T19:32:12.020Z",
+ "runAt": "2026-12-06T21:03:58.960Z",
  "artworkCoverage": {
-  "selected": 46,
+  "selected": 49,
   "missing": 87,
   "legacyUnattributed": 2,
   "bySource": {
-   "Pokémon GO (official)": 31,
+   "Pokémon GO (official)": 34,
    "Leek Duck": 15
   },
   "missingEvents": [
-   {
-    "id": "minior",
-    "name": "Orionids Meteor Shower: Minior Debut",
-    "sources": [
-     "https://pokemongohub.net/post/event/minior-showers-orionids-october-2026/"
-    ]
-   },
    {
     "id": "leekduck:max-mondays-2026-12-07",
     "name": "Dynamax Deino during Max Monday",
@@ -266,6 +259,13 @@
     "name": "Get ready for Pokémon GO Wild Area 2026: Global Community meetups in the Asia-Pacific region!",
     "sources": [
      "https://pokemongo.com/news/community-meetups-go-wild-area-2026-details-asia-pacific/"
+    ]
+   },
+   {
+    "id": "minior",
+    "name": "Orionids Meteor Shower: Minior Debut",
+    "sources": [
+     "https://pokemongohub.net/post/event/minior-showers-orionids-october-2026/"
     ]
    },
    {
@@ -631,7 +631,7 @@
  },
  "sources": {
   "official": {
-   "listed": 17,
+   "listed": 21,
    "error": ""
   },
   "leekduck": {
@@ -644,9 +644,9 @@
   }
  },
  "pagesRead": 80,
- "events": 135,
- "worldEvents": 62,
- "worldSnapshotUpdated": "2026-12-06T19:32:12.019Z",
+ "events": 138,
+ "worldEvents": 75,
+ "worldSnapshotUpdated": "2026-12-06T21:03:58.959Z",
  "worldIds": [
   "w-pokemon-fossil-museum-2026",
   "w-pok-mon-fossil-museum-2026",
@@ -685,7 +685,21 @@
   "w-go-wild-area-global-meetup-stockholm",
   "w-pok-mon-30th-anniversary-mall-exploration-sm-south",
   "w-pok-mon-run-30-malaysia",
+  "w-summer-splash-southern-hemisphere",
+  "w-summer-splash-melbourne",
+  "w-summer-splash-buenos-aires",
+  "w-summer-splash-rio-de-janeiro",
+  "w-summer-splash-santiago",
   "w-pok-mon-30th-anniversary-mall-exploration-sm-north",
+  "w-pikachus-indonesia-journey-jakarta",
+  "w-celebrate-the-launch-of-the-blue-pok-mon-jet-take-",
+  "w-ana-blue-pokemon-jet-chubu-centrair",
+  "w-ana-blue-pokemon-jet-noto",
+  "w-ana-blue-pokemon-jet-hiroshima",
+  "w-ana-blue-pokemon-jet-okayama",
+  "w-ana-blue-pokemon-jet-osaka-itami",
+  "w-ana-blue-pokemon-jet-kansai",
+  "w-ana-blue-pokemon-jet-kobe",
   "w-pok-mon-run-30-jakarta",
   "w-unwrap-festive-encounters-during-pok-mon-go-s-wint",
   "w-a-ringing-good-time-awaits-on-chingling-hatch-day",
@@ -708,30 +722,12 @@
   "w-pok-mon-30th-anniversary-mall-exploration-sm-davao",
   "w-pokemon-go-tour-2027-global",
   "w-pok-mon-30th-anniversary-mall-exploration-sm-cdo-d",
-  "w-pokemon-regional-championships-2022-europe",
   "w-go-wild-area-stamp-rally-details"
  ],
  "worldUndated": [
   "GO Wild Area Stamp Rally"
  ],
  "researchRetention": [
-  {
-   "id": "wag",
-   "name": "GO Wild Area: Global",
-   "oldTasks": 16,
-   "retained": true,
-   "reason": "event-ended-kept",
-   "sources": [
-    {
-     "url": "https://pokemongo.com/en/gowildarea/global/",
-     "status": "none",
-     "truncated": false,
-     "candidateRows": 0,
-     "headings": 0,
-     "table": false
-    }
-   ]
-  },
   {
    "id": "into",
    "name": "Into the Wild",
@@ -751,6 +747,21 @@
   }
  ],
  "unmatchedPages": [
+  {
+   "source": "official",
+   "title": "Enjoy summer in the Southern Hemisphere with Water-type Pokémon!",
+   "url": "https://pokemongo.com/news/pokemon-go-summer-splash-2026/"
+  },
+  {
+   "source": "official",
+   "title": "Celebrate Pikachu’s Indonesia Journey with Pikachu wearing a batik shirt, Eevee, and Meltan!",
+   "url": "https://pokemongo.com/news/pikachus-indonesia-journey-2026/"
+  },
+  {
+   "source": "official",
+   "title": "Celebrate the launch of the Blue Pokémon Jet: Take flight on a new adventure through the ANA and Pokémon GO partnership!",
+   "url": "https://pokemongo.com/news/2026_ana_blue/"
+  },
   {
    "source": "official",
    "title": "Discover new city adventures starting today! All Trainers can join brand-new Pokémon GO Stamp Rallies in Sendai • Tohoku, Japan, and Mexico City, Mexico.",
@@ -825,6 +836,11 @@
    "source": "official",
    "title": "Get ready for Pokémon GO Wild Area 2026: Global Community meetups in the Asia-Pacific region!",
    "url": "https://pokemongo.com/news/community-meetups-go-wild-area-2026-details-asia-pacific/"
+  },
+  {
+   "source": "official",
+   "title": "Discover more of the city during Pokémon GO Wild Area: Mexico City",
+   "url": "https://pokemongo.com/news/gowa_cdmx_additional_info/"
   }
  ],
  "intl": {
@@ -1211,9 +1227,7 @@
    ]
   }
  ],
- "errors": [
-  "https://pokemongohub.net/post/event/minior-showers-leonid-november-2026/: HTTP 403"
- ],
+ "errors": [],
  "undividedPhases": [
   {
    "id": "champions",
@@ -1228,14 +1242,14 @@
   "schemaVersion": 1,
   "publication": "audit-only",
   "sourceId": "leekduck",
-  "eligiblePages": 54,
-  "pagesWithFacets": 19,
+  "eligiblePages": 52,
+  "pagesWithFacets": 17,
   "duplicates": 0,
   "skippedLarge": 0,
   "counts": {
-   "benefits": 96,
+   "benefits": 87,
    "featuredMoves": 0,
-   "researchPrograms": 40,
+   "researchPrograms": 37,
    "unconfirmed": 0
   },
   "examples": [
@@ -1340,25 +1354,13 @@
     "benefitCount": 0,
     "featuredMoveCount": 0,
     "researchProgramCount": 2
-   },
-   {
-    "sourceUrl": "https://leekduck.com/events/ultra-night-pokemon-go-tour-alola-los-angeles-2027/",
-    "benefitCount": 2,
-    "featuredMoveCount": 0,
-    "researchProgramCount": 1
-   },
-   {
-    "sourceUrl": "https://leekduck.com/events/pokemon-go-tour-alola-global-2027/",
-    "benefitCount": 7,
-    "featuredMoveCount": 0,
-    "researchProgramCount": 2
    }
   ],
   "errors": [],
   "canonicalLinks": {
    "publication": "staging-only",
-   "eligiblePages": 54,
-   "linkedPages": 54,
+   "eligiblePages": 52,
+   "linkedPages": 52,
    "unlinkedPages": 0,
    "ambiguousPages": 0,
    "duplicatePages": 0,
@@ -1548,10 +1550,10 @@
     }
    ],
    "normalizedCounts": {
-    "events": 54,
-    "benefits": 96,
+    "events": 52,
+    "benefits": 87,
     "featuredMoves": 0,
-    "researchPrograms": 40,
+    "researchPrograms": 37,
     "disputed": 0,
     "unconfirmed": 0,
     "warnings": 0

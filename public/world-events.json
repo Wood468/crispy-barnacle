@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T19:32:12.019Z",
+ "updated": "2026-12-06T21:03:58.959Z",
  "events": [
   {
    "id": "w-pokemon-fossil-museum-2026",
@@ -375,6 +375,11 @@
      "id": "official",
      "name": "Pokémon GO (official)",
      "url": "https://pokemongo.com/news/gowildarea-mexicocity-friday-update/"
+    },
+    {
+     "id": "official",
+     "name": "Pokémon GO (official)",
+     "url": "https://pokemongo.com/news/gowa_cdmx_additional_info/"
     },
     {
      "id": "serebii",
@@ -820,6 +825,25 @@
    ],
    "status": "official",
    "seen": "2026-12-07"
+  },
+  {
+   "id": "w-celebrate-the-launch-of-the-blue-pok-mon-jet-take-",
+   "name": "Launch of the Blue Pokémon Jet: Take flight on a new adventure through the ANA and Pokémon GO partnership",
+   "place": "Japan",
+   "area": "Asia",
+   "scope": "regional",
+   "start": "2026-12-11",
+   "end": "2027-08-31",
+   "datesKnown": true,
+   "sources": [
+    {
+     "id": "official",
+     "name": "Pokémon GO (official)",
+     "url": "https://pokemongo.com/news/2026_ana_blue/"
+    }
+   ],
+   "status": "official",
+   "seen": "2026-12-06"
   },
   {
    "id": "w-ana-blue-pokemon-jet-chubu-centrair",

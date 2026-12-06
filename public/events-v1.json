@@ -5302,6 +5302,26 @@
    "name": "Toxtricity",
    "label": "low key form",
    "costumeId": "lowkeyform"
+  },
+  {
+   "name": "Pikachu",
+   "label": "clone",
+   "costumeId": "clone"
+  },
+  {
+   "name": "Venusaur",
+   "label": "clone",
+   "costumeId": "clone"
+  },
+  {
+   "name": "Charizard",
+   "label": "clone",
+   "costumeId": "clone"
+  },
+  {
+   "name": "Blastoise",
+   "label": "clone",
+   "costumeId": "clone"
   }
  ],
  "events": [
@@ -6875,9 +6895,9 @@
      "end": "2026-12-19T23:59"
     },
     "imageReviewed": true,
-    "contentHash": "eac978c6752144203812da1791ffc5f6a03d1e71e560d507c35c778a40f3aa85",
-    "revision": 4,
-    "amended": false,
+    "contentHash": "a8bc7520bc57c5b25e0294afa584d15aaa4b626d68b6117184ff724a1023d16b",
+    "revision": 5,
+    "amended": true,
     "native": false,
     "collection": "events"
    },
@@ -7131,10 +7151,10 @@
      "shiny": "unknown",
      "assetKey": null,
      "name": "Pikachu",
-     "label": "Clone",
+     "label": "clone",
      "debut": null,
      "boostedShiny": null,
-     "collectionName": "Pikachu (Clone)"
+     "collectionName": "Pikachu (clone)"
     },
     {
      "key": "3:base:clone",
@@ -7144,10 +7164,10 @@
      "shiny": "unknown",
      "assetKey": null,
      "name": "Venusaur",
-     "label": "Clone",
+     "label": "clone",
      "debut": null,
      "boostedShiny": null,
-     "collectionName": "Venusaur (Clone)"
+     "collectionName": "Venusaur (clone)"
     },
     {
      "key": "6:base:clone",
@@ -7157,10 +7177,10 @@
      "shiny": "unknown",
      "assetKey": null,
      "name": "Charizard",
-     "label": "Clone",
+     "label": "clone",
      "debut": null,
      "boostedShiny": null,
-     "collectionName": "Charizard (Clone)"
+     "collectionName": "Charizard (clone)"
     },
     {
      "key": "9:base:clone",
@@ -7170,10 +7190,10 @@
      "shiny": "unknown",
      "assetKey": null,
      "name": "Blastoise",
-     "label": "Clone",
+     "label": "clone",
      "debut": null,
      "boostedShiny": null,
-     "collectionName": "Blastoise (Clone)"
+     "collectionName": "Blastoise (clone)"
     }
    ],
    "encounters": [
@@ -15052,7 +15072,7 @@
     },
     "imageReviewed": true,
     "contentHash": "9c1e84fa3e57a9dc254240da56abb3e0fe3ea75b86697d72cfd7a5408efad52a",
-    "revision": 312,
+    "revision": 314,
     "amended": true,
     "native": false,
     "collection": "events"
@@ -44140,7 +44160,7 @@
     },
     "imageReviewed": true,
     "contentHash": "5ef2469d0bea8fc2039b70990141252fa3192ca3c7909b2b4a02b856cb222a87",
-    "revision": 327,
+    "revision": 329,
     "amended": true,
     "native": false,
     "collection": "source-details"
@@ -54191,6 +54211,123 @@
   },
   {
    "schemaVersion": 1,
+   "eventId": "official:2026_ana_blue",
+   "aliases": [],
+   "family": "other",
+   "title": "Celebrate the launch of the Blue Pokémon Jet: Take flight on a new adventure through the ANA and Pokémon GO partnership!",
+   "dateText": "",
+   "completeness": "partial",
+   "lifecycle": "reference",
+   "attendance": "",
+   "location": null,
+   "image": "https://lh3.googleusercontent.com/Jld2IxLcGvx_Pm6Zm5pz5zr6Td6kwfeN8-FrP8HKXUk1mlYRSbdAjNwvqq4VkYIuZ6c79alLPHTH0YrDF1AZX1USaSjfi1ZR1h1wUmMns40",
+   "notes": [],
+   "internalValidation": {
+    "warnings": [],
+    "lifecycleDeclared": true,
+    "highlights": [],
+    "conflicts": [],
+    "fields": {
+     "bonuses": [],
+     "featured": [],
+     "raids": [
+      {
+       "text": "The following Pokémon will appear in raids.",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Squirtle will appear with a special Blue Pokémon Jet–themed Location Background. Trainers can participate in one Raid Battle per day at each Gym.",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      }
+     ],
+     "eggs": [],
+     "research": [],
+     "shiny": [],
+     "moves": [],
+     "costumes": [],
+     "tickets": [],
+     "dates": [
+      {
+       "text": "December 11, 2026, at 1:00 p.m. to August 31, 2027, at 8:00 p.m. Raid Battle times after the start date will follow the regular Raid Battle schedule.",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      }
+     ],
+     "researchTasks": []
+    },
+    "info": [],
+    "detailRefs": [
+     "official:2026_ana_blue"
+    ],
+    "legacyDates": {
+     "start": "",
+     "end": ""
+    },
+    "imageReviewed": true,
+    "contentHash": "4d2b1be3a2b6a8c539eeee03df71ae6b7cb1e86b6fbd46a239e527f8f1f6ad98",
+    "revision": 1,
+    "amended": false,
+    "native": false,
+    "collection": "source-details"
+   },
+   "schedule": null,
+   "activities": [],
+   "bonuses": [],
+   "research": [],
+   "passes": [],
+   "tickets": [],
+   "sources": [
+    {
+     "id": "official",
+     "name": "Pokémon GO (official)",
+     "trust": "official",
+     "url": "https://pokemongo.com/news/2026_ana_blue/"
+    }
+   ],
+   "pokemon": [
+    {
+     "key": "7:base:none",
+     "speciesId": "7",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Squirtle",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Squirtle"
+    }
+   ],
+   "encounters": [
+    {
+     "identityKey": "7:base:none",
+     "method": "raid",
+     "activityId": "main",
+     "access": "unknown"
+    }
+   ],
+   "groups": {
+    "raid": [
+     {
+      "identityKey": "7:base:none",
+      "method": "raid",
+      "activityId": "main",
+      "access": "unknown"
+     }
+    ]
+   }
+  },
+  {
+   "schemaVersion": 1,
    "eventId": "official:chingling-hatch-day-2026",
    "aliases": [],
    "family": "other",
@@ -55196,6 +55333,163 @@
   },
   {
    "schemaVersion": 1,
+   "eventId": "official:gowa_cdmx_additional_info",
+   "aliases": [],
+   "family": "wild-area",
+   "title": "Discover more of the city during Pokémon GO Wild Area: Mexico City",
+   "dateText": "",
+   "completeness": "partial",
+   "lifecycle": "reference",
+   "attendance": "",
+   "location": null,
+   "image": "https://lh3.googleusercontent.com/TwRjZcGWGqReS4Tjaic5EgYT1oFjxlAfmAGM74dTR4orh5pNBWw-MvnaJPPWaQnkUbFwQPJIAmaYtDJZeAtYdo_KL3I_oCco2r61jS7ZHU4",
+   "notes": [],
+   "internalValidation": {
+    "warnings": [],
+    "lifecycleDeclared": true,
+    "highlights": [],
+    "conflicts": [],
+    "fields": {
+     "bonuses": [],
+     "featured": [],
+     "raids": [],
+     "eggs": [],
+     "research": [],
+     "shiny": [],
+     "moves": [],
+     "costumes": [
+      {
+       "text": "Dates: November 6–8, 2026",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Locations: Monumento a la Revolución; Parque México; Jardín Pushkin; Cinépolis Diana; Liverpool Polanco; Parque Hundido",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      }
+     ],
+     "tickets": [],
+     "dates": [
+      {
+       "text": "Dates: November 6–8, 2026",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "10:00 a.m. to 12:50 p.m.",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Break from 1:00 p.m. to 3:00 p.m.",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "3:00 p.m. to 5:50 p.m.",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Times From 10:00 a.m. to 12:00 p.m. each day",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "From 2:00 p.m. to 4:00 p.m. each day",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "12:30 p.m. – 1:30 p.m.: Join Jason Marino, Senior 3D Artist, who will be hosting a conference at Cinépolis Diana to discuss the process of bringing art to life in Pokémon GO.",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Dates: November 5–9, 2026",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Look up, Trainers! A special surprise will light up BBVA Tower to celebrate Pokémon GO Wild Area: Mexico City. Catch it from 6:00 p.m. to midnight on November 6–8.",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Dates: November 1–23, 2026",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "From November 1–23, Trainers may see Pokémon GO Wild Area: Mexico City advertising across the city, including Metro and Metrobús stations, Ecobici locations, and other public spaces.",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      }
+     ],
+     "researchTasks": []
+    },
+    "info": [],
+    "detailRefs": [
+     "official:gowa_cdmx_additional_info"
+    ],
+    "legacyDates": {
+     "start": "",
+     "end": ""
+    },
+    "imageReviewed": true,
+    "contentHash": "b0568ae28978def4b8aa2ffed6020d89e57f2f2a05d2f671dd996d1d7cd8d424",
+    "revision": 1,
+    "amended": false,
+    "native": false,
+    "collection": "source-details"
+   },
+   "schedule": null,
+   "activities": [],
+   "bonuses": [],
+   "research": [],
+   "passes": [],
+   "tickets": [],
+   "sources": [
+    {
+     "id": "official",
+     "name": "Pokémon GO (official)",
+     "trust": "official",
+     "url": "https://pokemongo.com/news/gowa_cdmx_additional_info/"
+    }
+   ],
+   "pokemon": [],
+   "encounters": [],
+   "groups": {}
+  },
+  {
+   "schemaVersion": 1,
    "eventId": "official:gowildarea-2026-timed-research",
    "aliases": [],
    "family": "max-battles",
@@ -55744,6 +56038,659 @@
    "pokemon": [],
    "encounters": [],
    "groups": {}
+  },
+  {
+   "schemaVersion": 1,
+   "eventId": "official:pikachus-indonesia-journey-2026",
+   "aliases": [],
+   "family": "other",
+   "title": "Celebrate Pikachu’s Indonesia Journey with Pikachu wearing a batik shirt, Eevee, and Meltan!",
+   "dateText": "",
+   "completeness": "partial",
+   "lifecycle": "reference",
+   "attendance": "",
+   "location": null,
+   "image": "https://lh3.googleusercontent.com/yWZX8ddRbxeq2Ct97-2ShQ5KociALS5fNZPXNmpCE9aDz4AnsvGUh4rZkHaW5surKjxRMjTCOBdS1aTPAeZ-UJ3IZJ1bAGA1on_bzY5E1A",
+   "notes": [],
+   "internalValidation": {
+    "warnings": [],
+    "lifecycleDeclared": true,
+    "highlights": [],
+    "conflicts": [],
+    "fields": {
+     "bonuses": [
+      {
+       "text": "3× Candy for catching Pikachu or Eevee",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "These bonuses are only available on-site at the event in Central Park Mall 1 & 2 in Jakarta.",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "2 hour Lure Module duration",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Smile! You might have a surprise encounter with event-themed Pokémon when you take a snapshot during the event!",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Supply Balloon once an hour",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Increased chance of Shiny Pokémon being attracted to Lure Modules",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      }
+     ],
+     "featured": [
+      {
+       "text": "During the event, the following Pokémon will appear in the wild.",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Pikachu wearing a batik shirt* Eevee* Bulbasaur* Charmander* Squirtle* Jigglypuff* Oddish* Psyduck* Snorlax* Dratini*",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "The following Pokémon have a chance to be attracted to normal Lure Modules at the event in Central Park Mall 1 & 2 in Jakarta.",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Butterfree* Pidgeotto* Flying Pikachu with special balloons* Vileplume* Meowth* Victreebel* Ponyta* Slowpoke* Gengar* Krabby* Starmie*",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      }
+     ],
+     "raids": [
+      {
+       "text": "These raids are only available on-site at the event in Central Park Mall 1 & 2 in Jakarta.",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Pikachu wearing a batik shirt* ** Arcanine* Exeggutor* Gyarados*",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      }
+     ],
+     "eggs": [],
+     "research": [
+      {
+       "text": "Pikachu’s Indonesia Journey: 2026–themed Timed Research will be available from Thursday, December 10, 2026, at 10:00 a.m. to Sunday, January 3, 2027, at 11:59 p.m. local time in Indonesia. This",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Complete the Timed Research to earn the following rewards.",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Encounters with select Pokémon originally discovered in the Kanto region",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Encounters with Pikachu wearing a batik shirt*",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Encounters with Meltan",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Premium Battle Pass",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Spin PokéStops to receive event-themed Field Research tasks. Complete those research tasks for rewards and encounters with event-themed Pokémon.",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      }
+     ],
+     "shiny": [
+      {
+       "text": "Increased chance of Shiny Pokémon being attracted to Lure Modules",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      }
+     ],
+     "moves": [],
+     "costumes": [
+      {
+       "text": "Pikachu wearing a batik shirt* Eevee* Bulbasaur* Charmander* Squirtle* Jigglypuff* Oddish* Psyduck* Snorlax* Dratini*",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Encounters with Pikachu wearing a batik shirt*",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Pikachu wearing a batik shirt* ** Arcanine* Exeggutor* Gyarados*",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      }
+     ],
+     "tickets": [],
+     "dates": [
+      {
+       "text": "Thursday, December 10, to Sunday, December 20, 2026, daily from 10:00 a.m. to 8:00 p.m. local time in Indonesia",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Pikachu’s Indonesia Journey: 2026–themed Timed Research will be available from Thursday, December 10, 2026, at 10:00 a.m. to Sunday, January 3, 2027, at 11:59 p.m. local time in Indonesia. This",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Event-themed raids and bonuses are waiting for you at Central Park Mall 1 & 2 in Jakarta from Thursday, December 10, to Sunday, December 20, 2026, daily from 10:00 a.m. to 8:00 p.m. local time.",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      }
+     ],
+     "researchTasks": []
+    },
+    "info": [],
+    "detailRefs": [
+     "official:pikachus-indonesia-journey-2026"
+    ],
+    "legacyDates": {
+     "start": "",
+     "end": ""
+    },
+    "imageReviewed": true,
+    "contentHash": "864d5c3c7d4a46ebc534b550fdacbc5ac228897ea0551532448dc1e3f68200a9",
+    "revision": 1,
+    "amended": false,
+    "native": false,
+    "collection": "source-details"
+   },
+   "schedule": null,
+   "activities": [],
+   "bonuses": [
+    {
+     "text": "3× Candy for catching Pikachu or Eevee",
+     "sources": [
+      "official"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "These bonuses are only available on-site at the event in Central Park Mall 1 & 2 in Jakarta.",
+     "sources": [
+      "official"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "2 hour Lure Module duration",
+     "sources": [
+      "official"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Smile! You might have a surprise encounter with event-themed Pokémon when you take a snapshot during the event!",
+     "sources": [
+      "official"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Supply Balloon once an hour",
+     "sources": [
+      "official"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Increased chance of Shiny Pokémon being attracted to Lure Modules",
+     "sources": [
+      "official"
+     ],
+     "status": "official"
+    }
+   ],
+   "research": [
+    {
+     "text": "Pikachu’s Indonesia Journey: 2026–themed Timed Research will be available from Thursday, December 10, 2026, at 10:00 a.m. to Sunday, January 3, 2027, at 11:59 p.m. local time in Indonesia. This",
+     "sources": [
+      "official"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Complete the Timed Research to earn the following rewards.",
+     "sources": [
+      "official"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Encounters with select Pokémon originally discovered in the Kanto region",
+     "sources": [
+      "official"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Encounters with Pikachu wearing a batik shirt*",
+     "sources": [
+      "official"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Encounters with Meltan",
+     "sources": [
+      "official"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Premium Battle Pass",
+     "sources": [
+      "official"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Spin PokéStops to receive event-themed Field Research tasks. Complete those research tasks for rewards and encounters with event-themed Pokémon.",
+     "sources": [
+      "official"
+     ],
+     "status": "official"
+    }
+   ],
+   "passes": [],
+   "tickets": [],
+   "sources": [
+    {
+     "id": "official",
+     "name": "Pokémon GO (official)",
+     "trust": "official",
+     "url": "https://pokemongo.com/news/pikachus-indonesia-journey-2026/"
+    }
+   ],
+   "pokemon": [
+    {
+     "key": "103:base:none",
+     "speciesId": "103",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Exeggutor",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Exeggutor"
+    },
+    {
+     "key": "130:base:none",
+     "speciesId": "130",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Gyarados",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Gyarados"
+    },
+    {
+     "key": "133:base:none",
+     "speciesId": "133",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Eevee",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Eevee"
+    },
+    {
+     "key": "143:base:none",
+     "speciesId": "143",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Snorlax",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Snorlax"
+    },
+    {
+     "key": "147:base:none",
+     "speciesId": "147",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Dratini",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Dratini"
+    },
+    {
+     "key": "1:base:none",
+     "speciesId": "1",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Bulbasaur",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Bulbasaur"
+    },
+    {
+     "key": "39:base:none",
+     "speciesId": "39",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Jigglypuff",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Jigglypuff"
+    },
+    {
+     "key": "43:base:none",
+     "speciesId": "43",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Oddish",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Oddish"
+    },
+    {
+     "key": "4:base:none",
+     "speciesId": "4",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Charmander",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Charmander"
+    },
+    {
+     "key": "54:base:none",
+     "speciesId": "54",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Psyduck",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Psyduck"
+    },
+    {
+     "key": "59:base:none",
+     "speciesId": "59",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Arcanine",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Arcanine"
+    },
+    {
+     "key": "7:base:none",
+     "speciesId": "7",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Squirtle",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Squirtle"
+    }
+   ],
+   "encounters": [
+    {
+     "identityKey": "103:base:none",
+     "method": "raid",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "130:base:none",
+     "method": "raid",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "59:base:none",
+     "method": "raid",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "1:base:none",
+     "method": "wild",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "133:base:none",
+     "method": "wild",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "143:base:none",
+     "method": "wild",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "147:base:none",
+     "method": "wild",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "39:base:none",
+     "method": "wild",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "4:base:none",
+     "method": "wild",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "43:base:none",
+     "method": "wild",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "54:base:none",
+     "method": "wild",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "7:base:none",
+     "method": "wild",
+     "activityId": "main",
+     "access": "unknown"
+    }
+   ],
+   "groups": {
+    "raid": [
+     {
+      "identityKey": "103:base:none",
+      "method": "raid",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "130:base:none",
+      "method": "raid",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "59:base:none",
+      "method": "raid",
+      "activityId": "main",
+      "access": "unknown"
+     }
+    ],
+    "wild": [
+     {
+      "identityKey": "1:base:none",
+      "method": "wild",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "133:base:none",
+      "method": "wild",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "143:base:none",
+      "method": "wild",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "147:base:none",
+      "method": "wild",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "39:base:none",
+      "method": "wild",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "4:base:none",
+      "method": "wild",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "43:base:none",
+      "method": "wild",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "54:base:none",
+      "method": "wild",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "7:base:none",
+      "method": "wild",
+      "activityId": "main",
+      "access": "unknown"
+     }
+    ]
+   }
   },
   {
    "schemaVersion": 1,
@@ -83849,7 +84796,7 @@
    "lifecycle": "announced",
    "attendance": "in-person",
    "location": "Tokoname, Japan (Chubu Centrair International Airport)",
-   "image": null,
+   "image": "https://lh3.googleusercontent.com/Jld2IxLcGvx_Pm6Zm5pz5zr6Td6kwfeN8-FrP8HKXUk1mlYRSbdAjNwvqq4VkYIuZ6c79alLPHTH0YrDF1AZX1USaSjfi1ZR1h1wUmMns40",
    "notes": [],
    "internalValidation": {
     "warnings": [],
@@ -83863,7 +84810,7 @@
      "start": "2026-12-11",
      "end": "2027-08-31"
     },
-    "contentHash": "b1fae6b6adfa8ce2ab4bac3d6184d29bcb4f0f6e8b1bb0c5f5e247cf9faccafa",
+    "contentHash": "111f47be394a03a94924ce79d02a5cd68636856c4c36eb9530e8f36cb516ee7b",
     "revision": 1,
     "amended": false,
     "native": false,
@@ -83901,7 +84848,7 @@
    "lifecycle": "announced",
    "attendance": "in-person",
    "location": "Hiroshima, Japan (Hiroshima Airport)",
-   "image": null,
+   "image": "https://lh3.googleusercontent.com/Jld2IxLcGvx_Pm6Zm5pz5zr6Td6kwfeN8-FrP8HKXUk1mlYRSbdAjNwvqq4VkYIuZ6c79alLPHTH0YrDF1AZX1USaSjfi1ZR1h1wUmMns40",
    "notes": [],
    "internalValidation": {
     "warnings": [],
@@ -83915,7 +84862,7 @@
      "start": "2026-12-11",
      "end": "2027-08-31"
     },
-    "contentHash": "b853c8a5312d78ffea78dc44b48f12a856c1b6a4bdb5a2b6bb966103d4a062c8",
+    "contentHash": "cbdb4fccd3addaa53401661bab46e8f674ace579679146dc1a81720d50b65c7f",
     "revision": 1,
     "amended": false,
     "native": false,
@@ -83953,7 +84900,7 @@
    "lifecycle": "announced",
    "attendance": "in-person",
    "location": "Osaka, Japan (Kansai International Airport)",
-   "image": null,
+   "image": "https://lh3.googleusercontent.com/Jld2IxLcGvx_Pm6Zm5pz5zr6Td6kwfeN8-FrP8HKXUk1mlYRSbdAjNwvqq4VkYIuZ6c79alLPHTH0YrDF1AZX1USaSjfi1ZR1h1wUmMns40",
    "notes": [],
    "internalValidation": {
     "warnings": [],
@@ -83967,7 +84914,7 @@
      "start": "2026-12-11",
      "end": "2027-08-31"
     },
-    "contentHash": "0aaed37ed47860b57a90c5b857444671c12efee0960484b50dd22732f00daa83",
+    "contentHash": "d39c5c1150b54c443630a0e6d259d1fffa48eef70daf797a3afe9a5f39cc4941",
     "revision": 1,
     "amended": false,
     "native": false,
@@ -84005,7 +84952,7 @@
    "lifecycle": "announced",
    "attendance": "in-person",
    "location": "Kobe, Japan (Kobe Airport)",
-   "image": null,
+   "image": "https://lh3.googleusercontent.com/Jld2IxLcGvx_Pm6Zm5pz5zr6Td6kwfeN8-FrP8HKXUk1mlYRSbdAjNwvqq4VkYIuZ6c79alLPHTH0YrDF1AZX1USaSjfi1ZR1h1wUmMns40",
    "notes": [],
    "internalValidation": {
     "warnings": [],
@@ -84019,7 +84966,7 @@
      "start": "2026-12-11",
      "end": "2027-08-31"
     },
-    "contentHash": "afce1963267fdd78dfef63465224e52a5f95c5a72b6790841d0826048dec36e0",
+    "contentHash": "deed8db8c6b2cdc3fc050c0d70e4f39245eb5402027b502005947bb724ac3b0f",
     "revision": 1,
     "amended": false,
     "native": false,
@@ -84057,7 +85004,7 @@
    "lifecycle": "announced",
    "attendance": "in-person",
    "location": "Noto, Japan (Noto Airport)",
-   "image": null,
+   "image": "https://lh3.googleusercontent.com/Jld2IxLcGvx_Pm6Zm5pz5zr6Td6kwfeN8-FrP8HKXUk1mlYRSbdAjNwvqq4VkYIuZ6c79alLPHTH0YrDF1AZX1USaSjfi1ZR1h1wUmMns40",
    "notes": [],
    "internalValidation": {
     "warnings": [],
@@ -84071,7 +85018,7 @@
      "start": "2026-12-11",
      "end": "2027-08-31"
     },
-    "contentHash": "f4c36e9d32078eb9bf26700573060f8c51c622a5af5a3be22048250600fcf7f0",
+    "contentHash": "5561d7b8d2046d4538cf31bb338a92adad45449d12320d493bae3d0ba07de62b",
     "revision": 1,
     "amended": false,
     "native": false,
@@ -84109,7 +85056,7 @@
    "lifecycle": "announced",
    "attendance": "in-person",
    "location": "Okayama, Japan (Okayama Airport)",
-   "image": null,
+   "image": "https://lh3.googleusercontent.com/Jld2IxLcGvx_Pm6Zm5pz5zr6Td6kwfeN8-FrP8HKXUk1mlYRSbdAjNwvqq4VkYIuZ6c79alLPHTH0YrDF1AZX1USaSjfi1ZR1h1wUmMns40",
    "notes": [],
    "internalValidation": {
     "warnings": [],
@@ -84123,7 +85070,7 @@
      "start": "2026-12-11",
      "end": "2027-08-31"
     },
-    "contentHash": "9f539d69ebd281a17294498a167e187aa56f17cfd70fe8944caea3a99b1023a0",
+    "contentHash": "4c509da5c117647b5a9fa6000401aaaf600425978e6a85b393afc20746e5550b",
     "revision": 1,
     "amended": false,
     "native": false,
@@ -84161,7 +85108,7 @@
    "lifecycle": "announced",
    "attendance": "in-person",
    "location": "Osaka, Japan (Osaka Itami Airport)",
-   "image": null,
+   "image": "https://lh3.googleusercontent.com/Jld2IxLcGvx_Pm6Zm5pz5zr6Td6kwfeN8-FrP8HKXUk1mlYRSbdAjNwvqq4VkYIuZ6c79alLPHTH0YrDF1AZX1USaSjfi1ZR1h1wUmMns40",
    "notes": [],
    "internalValidation": {
     "warnings": [],
@@ -84175,7 +85122,7 @@
      "start": "2026-12-11",
      "end": "2027-08-31"
     },
-    "contentHash": "93d6ecdd083bcd1a36a835875cb65af5d33ae85bb4ec98ce85a1b27943c72c79",
+    "contentHash": "5e46ec1846efacfea222f513080608566c9798d566bfcdaaf42970f3ee510e26",
     "revision": 1,
     "amended": false,
     "native": false,
@@ -84583,6 +85530,130 @@
    "pokemon": [],
    "encounters": [],
    "groups": {}
+  },
+  {
+   "schemaVersion": 1,
+   "eventId": "w-celebrate-the-launch-of-the-blue-pok-mon-jet-take-",
+   "aliases": [],
+   "family": "other",
+   "title": "Launch of the Blue Pokémon Jet: Take flight on a new adventure through the ANA and Pokémon GO partnership",
+   "dateText": "",
+   "completeness": "partial",
+   "lifecycle": "announced",
+   "attendance": "in-person",
+   "location": "Japan",
+   "image": "https://lh3.googleusercontent.com/Jld2IxLcGvx_Pm6Zm5pz5zr6Td6kwfeN8-FrP8HKXUk1mlYRSbdAjNwvqq4VkYIuZ6c79alLPHTH0YrDF1AZX1USaSjfi1ZR1h1wUmMns40",
+   "notes": [],
+   "internalValidation": {
+    "warnings": [],
+    "lifecycleDeclared": false,
+    "highlights": [],
+    "conflicts": [],
+    "fields": {
+     "bonuses": [],
+     "featured": [],
+     "raids": [
+      {
+       "text": "The following Pokémon will appear in raids.",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Squirtle will appear with a special Blue Pokémon Jet–themed Location Background. Trainers can participate in one Raid Battle per day at each Gym.",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      }
+     ],
+     "eggs": [],
+     "research": [],
+     "shiny": [],
+     "moves": [],
+     "costumes": [],
+     "tickets": [],
+     "dates": [
+      {
+       "text": "December 11, 2026, at 1:00 p.m. to August 31, 2027, at 8:00 p.m. Raid Battle times after the start date will follow the regular Raid Battle schedule.",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      }
+     ],
+     "researchTasks": []
+    },
+    "info": [],
+    "detailRefs": [],
+    "legacyDates": {
+     "start": "2026-12-11",
+     "end": "2027-08-31"
+    },
+    "imageReviewed": true,
+    "contentHash": "5a6a18eade1d2686d9ef8f8a1fc30cc1bdbe464df8c7bdfa178c8c9ce4b16960",
+    "revision": 1,
+    "amended": false,
+    "native": false,
+    "collection": "world-events"
+   },
+   "schedule": null,
+   "activities": [],
+   "bonuses": [],
+   "research": [],
+   "passes": [],
+   "tickets": [],
+   "sources": [
+    {
+     "id": "official",
+     "name": "Pokémon GO (official)",
+     "url": "https://pokemongo.com/news/2026_ana_blue/"
+    },
+    {
+     "id": "official",
+     "name": "Pokémon GO (official)",
+     "trust": "official",
+     "url": "https://pokemongo.com/news/2026_ana_blue/"
+    },
+    {
+     "url": "https://pokemongo.com/news/2026_ana_blue/",
+     "name": "Event source"
+    }
+   ],
+   "pokemon": [
+    {
+     "key": "7:base:none",
+     "speciesId": "7",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Squirtle",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Squirtle"
+    }
+   ],
+   "encounters": [
+    {
+     "identityKey": "7:base:none",
+     "method": "raid",
+     "activityId": "main",
+     "access": "unknown"
+    }
+   ],
+   "groups": {
+    "raid": [
+     {
+      "identityKey": "7:base:none",
+      "method": "raid",
+      "activityId": "main",
+      "access": "unknown"
+     }
+    ]
+   }
   },
   {
    "schemaVersion": 1,
@@ -94915,6 +95986,11 @@
     {
      "url": "https://pokemongo.com/en/gowildarea/mexico-city/",
      "name": "Event source"
+    },
+    {
+     "id": "official",
+     "name": "Pokémon GO (official)",
+     "url": "https://pokemongo.com/news/gowa_cdmx_additional_info/"
     }
    ],
    "pokemon": [],
@@ -95280,7 +96356,7 @@
    "lifecycle": "announced",
    "attendance": "in-person",
    "location": "Jakarta, Indonesia (Central Park Mall 1 & 2)",
-   "image": null,
+   "image": "https://lh3.googleusercontent.com/yWZX8ddRbxeq2Ct97-2ShQ5KociALS5fNZPXNmpCE9aDz4AnsvGUh4rZkHaW5surKjxRMjTCOBdS1aTPAeZ-UJ3IZJ1bAGA1on_bzY5E1A",
    "notes": [],
    "internalValidation": {
     "warnings": [],
@@ -95294,7 +96370,7 @@
      "start": "2026-12-10",
      "end": "2026-12-20"
     },
-    "contentHash": "32954fcd8eac750491de6e6448638f97625b26e33305afbb08c27793511f8146",
+    "contentHash": "30f86fff3ef7950e5dd16799f8ec2b300d1db4e191a22999a0a52cb0ecb31f81",
     "revision": 1,
     "amended": false,
     "native": false,
@@ -99203,7 +100279,9 @@
   {
    "schemaVersion": 1,
    "eventId": "w-pok-mon-jet-red-collaboration",
-   "aliases": [],
+   "aliases": [
+    "w-pokemon-jet-red-collaboration-event"
+   ],
    "family": "other",
    "title": "Pokémon Jet Red collaboration",
    "dateText": "",
@@ -99225,8 +100303,8 @@
      "start": "2026-07-28",
      "end": "2027-08-31"
     },
-    "contentHash": "5542ed51ad079591089b4d56b67e16fddf9e2a3e1dae78bdb43a0938f6a45d37",
-    "revision": 2,
+    "contentHash": "0fd541897156a724b4c3e6fab5c4d1c388f3251f4f42cc4f72f7842dacd0cc00",
+    "revision": 3,
     "amended": false,
     "native": false,
     "collection": "world-events"
@@ -100269,8 +101347,8 @@
      "end": "2027-04-11"
     },
     "contentHash": "84950064738e11a798ef98f9fd6ab913640b138fb1594e38612f64db09c4dd24",
-    "revision": 292,
-    "amended": false,
+    "revision": 294,
+    "amended": true,
     "native": false,
     "collection": "world-events"
    },
@@ -100964,58 +102042,6 @@
   },
   {
    "schemaVersion": 1,
-   "eventId": "w-pokemon-jet-red-collaboration-event",
-   "aliases": [],
-   "family": "other",
-   "title": "Pokemon Jet Red Collaboration Event",
-   "dateText": "",
-   "completeness": "partial",
-   "lifecycle": "announced",
-   "attendance": "in-person",
-   "location": "Sendai and Tohoku, Japan",
-   "image": null,
-   "notes": [],
-   "internalValidation": {
-    "warnings": [],
-    "lifecycleDeclared": false,
-    "highlights": [],
-    "conflicts": [],
-    "fields": {},
-    "info": [],
-    "detailRefs": [],
-    "legacyDates": {
-     "start": "2026-07-28",
-     "end": "2027-08-31"
-    },
-    "contentHash": "7bcd2d265ae869e75b963aafc3217e1de3a536a94e5eb45da762c1e537de0de1",
-    "revision": 2,
-    "amended": false,
-    "native": false,
-    "collection": "world-events"
-   },
-   "schedule": null,
-   "activities": [],
-   "bonuses": [],
-   "research": [],
-   "passes": [],
-   "tickets": [],
-   "sources": [
-    {
-     "id": "serebii",
-     "name": "Serebii",
-     "url": "https://www.serebii.net/pokemongo/reallifeevents.shtml"
-    },
-    {
-     "url": "https://www.serebii.net/pokemongo/reallifeevents.shtml",
-     "name": "Event source"
-    }
-   ],
-   "pokemon": [],
-   "encounters": [],
-   "groups": {}
-  },
-  {
-   "schemaVersion": 1,
    "eventId": "w-pokemon-regional-championships-2022-europe",
    "aliases": [],
    "family": "other",
@@ -101291,7 +102317,7 @@
    "lifecycle": "announced",
    "attendance": "in-person",
    "location": "Buenos Aires, Argentina",
-   "image": null,
+   "image": "https://lh3.googleusercontent.com/wNlWlc2KImF4pv2E5qTwSfMtnb0A8SXVv5uitCB9hNLgUg_tam2YMpIJOpKMSKw6nB6Gsig2WB5NbR8ZBhyds86qfxn4yLxIaxu9Yzrd0FE",
    "notes": [],
    "internalValidation": {
     "warnings": [],
@@ -101305,7 +102331,7 @@
      "start": "2026-12-07",
      "end": "2027-01-31"
     },
-    "contentHash": "a9eebb7b01faf1da4ff709baeb3d45e27232442fabd3b13c273a48a0c6efc535",
+    "contentHash": "63b449138d4855f01e625d9331f81d112355d12fb7a3fc578c5c48ff1331aea6",
     "revision": 1,
     "amended": false,
     "native": false,
@@ -101343,7 +102369,7 @@
    "lifecycle": "announced",
    "attendance": "in-person",
    "location": "Melbourne, Australia",
-   "image": null,
+   "image": "https://lh3.googleusercontent.com/wNlWlc2KImF4pv2E5qTwSfMtnb0A8SXVv5uitCB9hNLgUg_tam2YMpIJOpKMSKw6nB6Gsig2WB5NbR8ZBhyds86qfxn4yLxIaxu9Yzrd0FE",
    "notes": [],
    "internalValidation": {
     "warnings": [],
@@ -101357,7 +102383,7 @@
      "start": "2026-12-07",
      "end": "2027-01-31"
     },
-    "contentHash": "c7d7277be2053f18fe362081a999b3f522e13781c25b22cdf699dee84ae7e88e",
+    "contentHash": "68c105df117924a9c8110f5569ee03d8fec3e9252b3721b711e30bd4e6a17815",
     "revision": 1,
     "amended": false,
     "native": false,
@@ -101395,7 +102421,7 @@
    "lifecycle": "announced",
    "attendance": "in-person",
    "location": "Rio de Janeiro, Brazil",
-   "image": null,
+   "image": "https://lh3.googleusercontent.com/wNlWlc2KImF4pv2E5qTwSfMtnb0A8SXVv5uitCB9hNLgUg_tam2YMpIJOpKMSKw6nB6Gsig2WB5NbR8ZBhyds86qfxn4yLxIaxu9Yzrd0FE",
    "notes": [],
    "internalValidation": {
     "warnings": [],
@@ -101409,7 +102435,7 @@
      "start": "2026-12-07",
      "end": "2027-01-31"
     },
-    "contentHash": "b8fe96e2e4a928e1806edef081d91bac36bea3cf7cd6f8a48dbf2f36987b4d72",
+    "contentHash": "59d8ea611ca30aa18a225e99282ce1c215a64eba88b74de456c0165a91c4d4c2",
     "revision": 1,
     "amended": false,
     "native": false,
@@ -101447,7 +102473,7 @@
    "lifecycle": "announced",
    "attendance": "in-person",
    "location": "Santiago, Chile",
-   "image": null,
+   "image": "https://lh3.googleusercontent.com/wNlWlc2KImF4pv2E5qTwSfMtnb0A8SXVv5uitCB9hNLgUg_tam2YMpIJOpKMSKw6nB6Gsig2WB5NbR8ZBhyds86qfxn4yLxIaxu9Yzrd0FE",
    "notes": [],
    "internalValidation": {
     "warnings": [],
@@ -101461,7 +102487,7 @@
      "start": "2026-12-07",
      "end": "2027-01-31"
     },
-    "contentHash": "993f8ba94dac352eb36574a87915e31774946a3bc249480c08a56edb55f38f58",
+    "contentHash": "23516ecbe101fb3dabb38b7db2395ec8920b573c2b91beef4cffcb102758f698",
     "revision": 1,
     "amended": false,
     "native": false,
@@ -101499,7 +102525,7 @@
    "lifecycle": "announced",
    "attendance": "",
    "location": "Australia, New Zealand and South America",
-   "image": null,
+   "image": "https://lh3.googleusercontent.com/wNlWlc2KImF4pv2E5qTwSfMtnb0A8SXVv5uitCB9hNLgUg_tam2YMpIJOpKMSKw6nB6Gsig2WB5NbR8ZBhyds86qfxn4yLxIaxu9Yzrd0FE",
    "notes": [],
    "internalValidation": {
     "warnings": [],
@@ -101513,7 +102539,7 @@
      "start": "2026-12-07",
      "end": "2027-01-31"
     },
-    "contentHash": "f99a685b3050fa221241964c75a86e69a108a05264116511cae2aec34029aa39",
+    "contentHash": "f1102f8c227fddc8ecf0d0212a923de8f39bdeefdd6fa39f628fd06b1e64b73c",
     "revision": 1,
     "amended": false,
     "native": false,
@@ -114607,7 +115633,7 @@
   },
   {
    "collection": "world-events",
-   "records": 70
+   "records": 71
   },
   {
    "collection": "regional-events",

@@ -31,7 +31,7 @@
   ]
  },
  "counts": {
-  "entries": 91,
+  "entries": 95,
   "visuallyConfirmed": 8
  },
  "entries": {
@@ -183,6 +183,16 @@
    "sha256": "5438153a5857e13c7e2f12252b7b244802a5890484c384f397d07e9decdcf067",
    "bytes": 10576,
    "label": "astronaut"
+  },
+  "25|normal|costume|clone|regular": {
+   "status": "approved",
+   "url": "/img/ext/025-clone-8e9a5822.png",
+   "source": "legacy",
+   "review": "legacy-live-not-reviewed",
+   "rights": "Existing repository policy; not re-reviewed by the manifest pipeline.",
+   "sha256": "bb2673a8245c320627ac0ee369be6125484095d79c96e57c65b2002239dc46cb",
+   "bytes": 12706,
+   "label": "clone"
   },
   "25|normal|costume|hat-and-capelet|regular": {
    "status": "approved",
@@ -338,6 +348,16 @@
    "bytes": 9765,
    "label": "halloween mischief"
   },
+  "3|normal|costume|clone|regular": {
+   "status": "approved",
+   "url": "/img/ext/003-clone-6a799d67.png",
+   "source": "legacy",
+   "review": "legacy-live-not-reviewed",
+   "rights": "Existing repository policy; not re-reviewed by the manifest pipeline.",
+   "sha256": "424e5b264f541b5926712514d83746271db4a06eabbaf6f280690d2af12eb302",
+   "bytes": 19573,
+   "label": "clone"
+  },
   "3|normal|gigantamax||regular": {
    "status": "approved",
    "url": "/img/ext/003-gi-1ddc27e6.png",
@@ -469,6 +489,16 @@
    "rights": "Existing repository policy; not re-reviewed by the manifest pipeline.",
    "sha256": "0a83be91b9ff61c8f4ffd81c43834be07714d64894f2f62bdf723954634c1e0d",
    "bytes": 28084
+  },
+  "6|normal|costume|clone|regular": {
+   "status": "approved",
+   "url": "/img/ext/006-clone-132b55ed.png",
+   "source": "legacy",
+   "review": "legacy-live-not-reviewed",
+   "rights": "Existing repository policy; not re-reviewed by the manifest pipeline.",
+   "sha256": "2168c53e02c00db9911a5cc75613ee2c7375ffa20dd9cf0c4621998cfe5391b8",
+   "bytes": 15064,
+   "label": "clone"
   },
   "6|normal|gigantamax||regular": {
    "status": "approved",
@@ -948,6 +978,16 @@
    "rights": "Existing repository policy; not re-reviewed by the manifest pipeline.",
    "sha256": "657c7be9046e0cc9c73b4dab8b3f0b422146bf7591b1388ad58c55ab53acf5e8",
    "bytes": 30165
+  },
+  "9|normal|costume|clone|regular": {
+   "status": "approved",
+   "url": "/img/ext/009-clone-4c73c058.png",
+   "source": "legacy",
+   "review": "legacy-live-not-reviewed",
+   "rights": "Existing repository policy; not re-reviewed by the manifest pipeline.",
+   "sha256": "0894f79113ab38cb70e88d19439ce63a378c59d6ca9def682135478acb2c1973",
+   "bytes": 22062,
+   "label": "clone"
   },
   "9|normal|gigantamax||regular": {
    "status": "approved",

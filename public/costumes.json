@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T19:32:15.133Z",
+ "updated": "2026-12-06T21:04:08.819Z",
  "pictures": {
   "pikachu|astronaut": "/img/ext/25-pikachu-astronaut-00a1fb21.png",
   "pikachu|marathon visor": "/img/ext/025-marathon-8cf5be7d.png",
@@ -17,7 +17,11 @@
   "rowlet|halloween costume": "/img/ext/722-halloween-293d67e9.png",
   "gengar|spooky festival": "/img/ext/094-spooky-0bc8ee88.png",
   "zubat|top hat": "/img/ext/041-tophat-ca5244bb.png",
-  "toxtricity|low key form": "/img/ext/849-l-43d01243.png"
+  "toxtricity|low key form": "/img/ext/849-l-43d01243.png",
+  "pikachu|clone": "/img/ext/025-clone-8e9a5822.png",
+  "venusaur|clone": "/img/ext/003-clone-6a799d67.png",
+  "charizard|clone": "/img/ext/006-clone-132b55ed.png",
+  "blastoise|clone": "/img/ext/009-clone-4c73c058.png"
  },
  "shiny": {
   "pikachu|marathon visor": "/img/ext/025-marathon-a1644171.png",
@@ -100,6 +104,7 @@
   "pikachu (moon crown)|moon crown (no dex number)",
   "espeon (sun scarf)|sun scarf (no dex number)",
   "umbreon (moon scarf)|moon scarf (no dex number)",
+  "mewtwo|armored",
   "toxtricity|amped form"
  ]
 }
