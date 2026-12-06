@@ -350,6 +350,7 @@ with sync_playwright() as p:
     page.wait_for_function("!!window.GODETAIL&&GOEventRegistry.settled()&&GODASH.eventsState()==='live'")
     page.locator(f'#today-v1 [data-open="{december}"]').click()
     def december_groups():
+        page.locator('#evd').wait_for(state='visible')
         page.wait_for_function("document.getElementById('evd-t')?.textContent==='December Community Day'")
         page.wait_for_function("document.querySelectorAll('#evd [data-method=\"wild\"] .ue-mon').length===14")
         return page.locator('#evd [data-method="wild"] .ue-encounter-phase').evaluate_all('''groups=>groups.map(group=>[
@@ -375,23 +376,28 @@ with sync_playwright() as p:
     assert 'to Sun' not in page.locator('#evd .ue-times').inner_text()
     assert page.locator('#evd .ue-bonus-t').filter(has_text=re.compile(r'XP for catching Pokémon|Catch XP')).count()==1
     print('PASS December Community Day shows 14 featured Pokémon grouped by day, rare ones labelled')
+    def close_december():
+        page.locator('#evd-x').click()
+        # WebKit processes history.back() asynchronously. The next journey
+        # must open a visible new sheet after the previous close has settled.
+        page.wait_for_function("document.getElementById('evd').hidden&&!GONAV.internal&&GONAV.pending.length===0")
     page.locator('#evd [data-save]').first.click()
-    page.locator('#evd-x').click()
+    close_december()
     page.locator('#tabs [data-tab="events"]').click()
     page.locator(f'#evtimeline [data-open="{december}"]').click()
     assert december_groups()==today_groups
-    page.locator('#evd-x').click()
+    close_december()
     page.wait_for_function('!!navigator.serviceWorker.controller')
     context.set_offline(True)
     page.reload(wait_until='domcontentloaded')
     page.wait_for_function("!!window.GODETAIL&&GOEventRegistry.settled()&&GODASH.eventsState()==='degraded'")
-    page.evaluate("GO.showTab('saved','watch')")
+    page.locator('#hwatch').click()
     watchlist=page.locator('#savedev')
     assert 'No longer listed' not in watchlist.inner_text()
     watchlist.get_by_role('button',name=re.compile('Details: December Community Day')).click()
     assert december_groups()==today_groups
     assert page.locator('#evd [data-save]').first.get_attribute('aria-pressed')=='true'
-    page.locator('#evd-x').click()
+    close_december()
     feed_restored=True
     context.set_offline(False)
     page.wait_for_function("!!window.GODETAIL&&GOEventRegistry.settled()&&GODASH.eventsState()==='live'")
