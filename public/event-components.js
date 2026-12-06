@@ -318,7 +318,7 @@ function scheduledActivities(model,ctx,presentation){return model.activities.fil
 function sourceHighlights(model){
  var fields=model.internalValidation&&model.internalValidation.fields||{};
  var rules=[
-  {label:'Daily Raid & Max Battle hours',re:/\b(?:raid hour|max battle hour)\b/i,keys:['dates','raids','bonuses']},
+  {label:'Raid Hour',re:/\b(?:raid hour|max battle hour)s?\b/i,keys:['dates','raids','bonuses']},
   {label:'GO Pass reward',re:/\bsilver bottle cap\b/i,keys:['featured','tickets','bonuses']},
   {label:'Shiny Gimmighoul · Coin Bag',re:/\bshiny gimmighoul\b.*\bcoin bag\b|\bcoin bag\b.*\bshiny gimmighoul\b/i,keys:['bonuses','shiny','featured']},
   {label:'Shiny Meltan · Mystery Box',re:/\bshiny meltan\b.*\bmystery box\b|\bmystery box\b.*\bshiny meltan\b/i,keys:['bonuses','shiny','featured']},
@@ -330,8 +330,11 @@ function sourceHighlights(model){
    var rows=(fields[rule.keys[k]]||[]).concat(rule.label.indexOf('Shiny ')===0?(model.notes||[]).map(function(n){return {text:n,status:'single'};}):[]);
    var row=rows.find(function(item){var t=value(item);return rule.re.test(t)&&!used.has(t.toLowerCase())&&t.length<=240&&(!item.status||item.status==='official'||item.status==='corroborated'||item.status==='verified'||item.status==='single');});
    if(!row)continue;
-   var message=value(row);used.add(message.toLowerCase());
-   out.push('<li><strong>'+esc(rule.label)+'</strong><span>'+esc(message)+'</span></li>');
+   var message=value(row),label=rule.label;used.add(message.toLowerCase());
+   if(label==='Raid Hour'&&/\bmax battle hour/i.test(message)){
+    label=/\braid hour/i.test(message)?(/\bdaily\b/i.test(message)?'Daily Raid & Max Battle hours':'Raid & Max Battle hours'):'Max Battle Hour';
+   }
+   out.push('<li><strong>'+esc(label)+'</strong><span>'+esc(message)+'</span></li>');
    break;
   }
  });
@@ -520,7 +523,7 @@ function render(model,ctx){ctx=ctx||{};var view=V.project(model),fields=model.in
  var conflict=warnings.some(function(c){return c.impact==='planning-critical';})?'<p class="srcdis" role="status">Some event details conflict. Check Sources & updates before making plans.</p>':'';
  var cancelled=model.lifecycle==='cancelled'?'<p class="srcdis" role="status">Event cancelled</p>':'';
  var hasOverview=!!ctx.overview;
- var hero='<header class="evd-hero ue-hero">'+(ctx.artHtml||'')+'<div class="ue-hero-copy"><div class="ue-hero-chips"><span class="ue-family">'+esc(view.family==='other'?'Event':view.family.replace(/-/g,' '))+'</span>'+(ctx.countdown?'<span class="cdn evd-cd">'+esc(ctx.countdown)+'</span>':'')+'</div><h2 id="evd-t">'+esc(model.title)+'</h2>'+(model.location?'<p class="ue-location">'+esc(typeof model.location==='string'?model.location:model.location.name||'')+'</p>':'')+(hasOverview?'':'<p class="evc-when">'+esc(ctx.when||'Dates to be announced')+'</p>')+'</div></header>';
+ var hero='<header class="evd-hero ue-hero">'+(ctx.artHtml||'')+'<div class="ue-hero-copy"><div class="ue-hero-chips"><span class="ue-family">'+esc(ctx.familyLabel||(view.family==='other'?'Event':view.family.replace(/-/g,' ')))+'</span>'+(ctx.countdown?'<span class="cdn evd-cd">'+esc(ctx.countdown)+'</span>':'')+'</div><h2 id="evd-t">'+esc(model.title)+'</h2>'+(model.location?'<p class="ue-location">'+esc(typeof model.location==='string'?model.location:model.location.name||'')+'</p>':'')+(hasOverview?'':'<p class="evc-when">'+esc(ctx.when||'Dates to be announced')+'</p>')+'</div></header>';
  var more=section('evd-information','Details',detail+(ctx.moves||'')+(ctx.locations||''));
  var sources=ctx.sources||'';
  if(!sources){

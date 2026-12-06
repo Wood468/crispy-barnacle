@@ -37,6 +37,17 @@ FUTURE={'schemaVersion':1,'eventId':'synthetic-future-community-day','title':'Sy
 UNDATED={'schemaVersion':1,'eventId':'synthetic-undated-overseas','title':'Synthetic Overseas Announcement',
  'attendance':'in-person','location':'Synthetic overseas destination','lifecycle':'announced',
  'internalValidation':{'native':True}}
+ROTATION={
+ 'schemaVersion':1,'eventId':'synthetic-raid-rotation','title':'Synthetic 5-star Raid Battles',
+ 'schedule':{'timeBasis':'player-local','start':'2026-11-08T06:00','end':'2026-11-14T22:00'},
+ 'pokemon':[{'speciesId':'380','name':'Latias'}, {'speciesId':'381','name':'Latios'}],
+ 'encounters':[{'identityKey':'380:base:none','method':'raid'},
+               {'identityKey':'381:base:none','method':'raid'}],
+ 'internalValidation':{'native':True,'fields':{'dates':[
+  {'text':'There will also be a Raid Hour from 6:00 p.m. to 7:00 p.m. local time on November 11.','status':'single'}
+ ]}}
+}
+
 
 def api(route):
     if route.request.url.split('?',1)[0].endswith(('/api/events','/api/sources')):
@@ -51,7 +62,7 @@ with sync_playwright() as p:
         context.set_default_timeout(15000)
         context.route('**/api/**',api)
         context.route(re.compile(r'^https://fonts\.'),lambda r:r.fulfill(body='',content_type='text/css'))
-        context.route('**/events-v1.json',lambda r:r.fulfill(body=json.dumps({'schemaVersion':1,'species':DEX,'events':[FESTIVAL,FUTURE,UNDATED,NATIVE_PASS]}),content_type='application/json'))
+        context.route('**/events-v1.json',lambda r:r.fulfill(body=json.dumps({'schemaVersion':1,'species':DEX,'events':[FESTIVAL,FUTURE,UNDATED,NATIVE_PASS,ROTATION]}),content_type='application/json'))
         context.add_init_script("""localStorage.setItem('gofn-dex-v1',JSON.stringify({m:{own:{25:1}}}));localStorage.setItem('gofn-us-v1',JSON.stringify({'form:26:alola':{v:0,t:1},'costume:25:pikachutestsuncrown':{v:1,t:1}}));""")
         page=context.new_page();errors=[]
         page.on('pageerror',lambda error:errors.append(str(error)))
@@ -146,6 +157,14 @@ with sync_playwright() as p:
         page.locator('#evd .evd-nav-link[data-sec="passes"]').click()
         assert 'Rank 2' in page.locator('#evd-pass').inner_text()
         assert 'Premium Battle Pass' in page.locator('#evd-pass').inner_text()
+        page.keyboard.press('Escape')
+        page.evaluate("GODETAIL.open('synthetic-raid-rotation')")
+        page.wait_for_function("document.getElementById('evd-t')?.textContent==='Synthetic 5-star Raid Battles'")
+        assert page.locator('#evd .ev-art--themed').count()==1
+        assert page.locator('#evd .ev-art-accent').count()==0
+        assert page.locator('#evd [data-method="raid"] .ue-mon').count()==2
+        assert 'Raid Hour' in page.locator('#evd .ue-source-highlights strong').all_inner_texts()
+        assert 'Daily Raid' not in page.locator('#evd .ue-source-highlights').inner_text()
         assert errors==[],errors
         context.close()
         print(f'PASS universal {engine} {width}px: future discovery, optional sections, nested activities, exact artwork/forms, read-only Pokémon identities, source privacy, no overflow')

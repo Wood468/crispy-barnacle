@@ -279,3 +279,42 @@ test("titles supply featured Pokémon only when the source gives none, and are l
   assert.deepEqual(rh.featured.map((f) => f.name), ["Dialga"]);
   assert.equal(P.normaliseEvent(cd(), LD).featured.find((f) => f.role === "title"), undefined, "structured data wins");
 });
+
+test("a source refresh retires replaced placeholder cards without removing their history", async () => {
+  const db = await fresh();
+  const window = { start:"2026-10-11T06:00:00.000", end:"2026-10-17T22:00:00.000" };
+  const generic = raid({...window, eventID:"unannounced-bosses", name:"Unannounced Pokémon in 5-star Raid Battles", extraData:{}});
+  const named = raid({...window, eventID:"named-rotation", name:"Celebration 5-star Raid Battles"});
+  const raidHour = raid({
+    eventID:"raid-hour", name:"Unannounced Raid Hour", eventType:"raid-hour",
+    start:"2026-10-11T18:00:00.000", end:"2026-10-11T19:00:00.000", extraData:{},
+  });
+  await P.ingestFeed(db, LD, feed([generic, raidHour]), NOW);
+  assert.deepEqual(P.featuredFromTitle(raidHour.name, raidHour.eventType), []);
+  // A previously stored placeholder boss must be ignored on the read path, too.
+  await db.prepare("UPDATE items SET featured = ? WHERE id = ?")
+    .bind(JSON.stringify([{name:"Unannounced", role:"title"}]), "leekduck:raid-hour").run();
+  await P.ingestFeed(db, LD, feed([named]), NOW + HOUR);
+  const { events } = await P.listEvents(db, NOW + HOUR);
+  const focused = events.filter(e => !e.id.startsWith("leekduck:filler"));
+  assert.equal(focused.length, 2);
+  assert.deepEqual(focused.find(e => e.id === "leekduck:named-rotation").aliases, ["leekduck:unannounced-bosses"]);
+  assert.deepEqual(focused.find(e => e.id === "leekduck:raid-hour").featured, []);
+  assert.ok((await P.listEvents(db, NOW + HOUR,{includePast:true})).events.some(e => e.id === "leekduck:unannounced-bosses"));
+  assert.ok((await P.eventHistory(db,"leekduck:unannounced-bosses")).length);
+});
+
+test("simultaneously listed, ambiguous or differently timed placeholders retain their own cards", async () => {
+  const db = await fresh();
+  const window = { start:"2026-10-11T06:00:00.000", end:"2026-10-17T22:00:00.000" };
+  const generic = raid({...window, eventID:"ambiguous", name:"Unannounced Pokémon in 5-star Raid Battles", extraData:{}});
+  const separate = raid({...generic, eventID:"different-window", end:"2026-10-17T10:00:00.000"});
+  const current = raid({...generic, eventID:"still-listed"});
+  const named = raid({...window, eventID:"named-one", name:"A 5-star Raid Battles"});
+  const twin = raid({...window, eventID:"named-two", name:"B 5-star Raid Battles"});
+  await P.ingestFeed(db, LD, feed([generic, separate, current]), NOW);
+  await P.ingestFeed(db, LD, feed([named, twin, current]), NOW + HOUR);
+  const { events } = await P.listEvents(db, NOW + HOUR);
+  assert.equal(events.filter(e => e.name === generic.name).length, 3);
+  assert.equal(events.some(e => e.aliases?.length), false);
+});
