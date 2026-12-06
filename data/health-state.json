@@ -1,16 +1,32 @@
 {
  "alerted": [
+  "event-importer.yml",
+  "g47ix-infographics.yml",
+  "discord_sync.yml",
   "ai-heartbeat-pipeline",
   "ai-heartbeat-shiny"
  ],
  "alertAt": {
-  "ai-heartbeat-pipeline": "2026-12-05T19:15:38.586Z"
+  "ai-heartbeat-pipeline": "2026-12-05T19:15:38.586Z",
+  "event-importer.yml": "2026-12-06T08:53:05.028Z",
+  "g47ix-infographics.yml": "2026-12-06T08:53:05.517Z",
+  "discord_sync.yml": "2026-12-06T08:53:05.826Z"
  },
  "unmatched": [],
  "aiAlertAt": {
   "ai-heartbeat-shiny": "2026-12-05T23:13:44.125Z"
  },
- "criticalIncident": null,
+ "criticalIncident": {
+  "key": "event-importer",
+  "firstSeen": "2026-12-06T08:53:06.337Z",
+  "firstAckAt": null,
+  "lastAckAt": null,
+  "lastAttemptAt": null,
+  "escalated": false,
+  "lastBadAt": "2026-12-06T08:53:06.337Z",
+  "recovering": false,
+  "reason": "importer-stale"
+ },
  "healthDigest": null,
- "parityProblemSince": "2026-12-06T02:50:15.288Z"
+ "parityProblemSince": null
 }
