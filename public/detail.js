@@ -633,10 +633,10 @@
   function render(ev) {
     if(!window.GOEventAdapter || !window.GOEventComponents) return renderLegacy(ev);
     var snapshot=(DATA.catalogue||[]).find(function(item){return item.eventId===ev.id || item.eventId===String(ev.id).replace(/^cur:/,'') || (item.aliases||[]).indexOf(ev.id)>=0;});
-    var d=findDetails(ev,snapshot)||{},info=findInfo(ev)||{};
     // The canonical roster has explicit phases. The live feed's flat artwork list
     // cannot supplement it: that list can include move-only evolutions.
     var scoped=snapshot&&GOEventComponents.datedEncounterActivities(snapshot).length?snapshot:null;
+    var d=findDetails(ev,scoped)||{},info=findInfo(ev)||{};
     var model=window.GOEventAdapter.adapt(scoped||ev.universalModel||Object.assign({},ev,{id:snapshot?snapshot.eventId:ev.id}),d,info);
     if(snapshot && snapshot.eventId===model.eventId)model=window.GOEventAdapter.retain(snapshot,model);
     // The Coin Bag emits Roaming Form. Repair the one generic base-form
