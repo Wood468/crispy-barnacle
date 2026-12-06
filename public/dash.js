@@ -2694,11 +2694,16 @@ function renderHomeBrief(t) {
     setFeedState(usingApi?'live':'curated');
   }
   var reconnectFeed=null;
-  window.addEventListener('online',function(){
-    if(!EV_READY||reconnectFeed)return;
+  function resumeFeed(event){
+    if(!EV_READY||reconnectFeed||(event.type!=='online'&&(document.hidden||feedState!=='degraded')))return;
     reconnectFeed=window.GOLIB.jsonOrNull('/api/events',{timeout:FEED_TIMEOUT_MS,init:{cache:'no-cache'}})
       .then(applyFeedAnswer).finally(function(){reconnectFeed=null;});
-  });
+  }
+  window.addEventListener('online',resumeFeed);
+  // An installed app can return to the foreground after its network changed
+  // without receiving an online event while it was suspended.
+  document.addEventListener('visibilitychange',resumeFeed);
+  window.addEventListener('focus',resumeFeed);
   var dexP = window.GOLIB.getJson('/dex.json').catch(function () { return []; });
   var apiP = fetch('/api/events').then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; });
   var cpP = Promise.all([

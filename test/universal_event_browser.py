@@ -330,9 +330,11 @@ with sync_playwright() as p:
         'start':f'2050-01-{i:02}T13:00','end':f'2050-01-{i:02}T14:00'}
         for i in range(1,10))
     requests=[]
+    restored_requests=[]
     feed_restored=False
     def delayed_feed(route):
         if feed_restored:
+            restored_requests.append(route.request.url)
             route.fulfill(json={'enabled':True,'events':feed,'sources':[]})
         elif not requests:
             requests.append(route)
@@ -400,8 +402,13 @@ with sync_playwright() as p:
     close_december()
     feed_restored=True
     context.set_offline(False)
+    if engine=='webkit':
+        # The network emulator restores requests without an online event in
+        # WebKit. Exercise the installed app returning to the foreground.
+        page.evaluate("window.dispatchEvent(new Event('focus'))")
     page.wait_for_function("!!window.GODETAIL&&GOEventRegistry.settled()&&GODASH.eventsState()==='live'")
     watchlist.get_by_role('button',name=re.compile('Details: December Community Day')).click()
     assert december_groups()==today_groups
+    assert len(restored_requests)==1,restored_requests
     print('PASS Today, Schedule and saved December details retain the same roster through a late feed, offline and reconnect')
     context.close();browser.close()
