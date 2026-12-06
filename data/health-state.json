@@ -5,25 +5,15 @@
   "ai-heartbeat-shiny"
  ],
  "alertAt": {
-  "ai-heartbeat-pipeline": "2026-12-05T19:15:38.586Z",
-  "discord_sync.yml": "2026-12-06T18:54:46.801Z"
+  "discord_sync.yml": "2026-12-06T18:54:46.801Z",
+  "ai-heartbeat-pipeline": "2026-12-06T19:23:51.295Z"
  },
  "unmatched": [],
  "aiAlertAt": {
   "ai-heartbeat-shiny": "2026-12-05T23:13:44.125Z"
  },
- "criticalIncident": {
-  "key": "event-importer",
-  "firstSeen": "2026-12-06T17:53:55.405Z",
-  "lastBadAt": "2026-12-06T17:53:55.405Z",
-  "firstAckAt": null,
-  "lastAckAt": null,
-  "lastAttemptAt": null,
-  "escalated": false,
-  "recovering": false,
-  "reason": "importer-stale"
- },
+ "criticalIncident": null,
  "healthDigest": null,
- "parityProblemSince": "2026-12-06T18:54:47.748Z",
+ "parityProblemSince": null,
  "recoveryDispatchAt": {}
 }
