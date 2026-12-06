@@ -6897,7 +6897,7 @@
     "imageReviewed": true,
     "contentHash": "a8bc7520bc57c5b25e0294afa584d15aaa4b626d68b6117184ff724a1023d16b",
     "revision": 5,
-    "amended": true,
+    "amended": false,
     "native": false,
     "collection": "events"
    },
@@ -15072,7 +15072,7 @@
     },
     "imageReviewed": true,
     "contentHash": "9c1e84fa3e57a9dc254240da56abb3e0fe3ea75b86697d72cfd7a5408efad52a",
-    "revision": 314,
+    "revision": 315,
     "amended": true,
     "native": false,
     "collection": "events"
@@ -44160,7 +44160,7 @@
     },
     "imageReviewed": true,
     "contentHash": "5ef2469d0bea8fc2039b70990141252fa3192ca3c7909b2b4a02b856cb222a87",
-    "revision": 329,
+    "revision": 330,
     "amended": true,
     "native": false,
     "collection": "source-details"
@@ -101348,7 +101348,7 @@
     },
     "contentHash": "84950064738e11a798ef98f9fd6ab913640b138fb1594e38612f64db09c4dd24",
     "revision": 294,
-    "amended": true,
+    "amended": false,
     "native": false,
     "collection": "world-events"
    },
@@ -115633,7 +115633,7 @@
   },
   {
    "collection": "world-events",
-   "records": 71
+   "records": 70
   },
   {
    "collection": "regional-events",

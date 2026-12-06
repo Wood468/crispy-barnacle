@@ -827,25 +827,6 @@
    "seen": "2026-12-07"
   },
   {
-   "id": "w-celebrate-the-launch-of-the-blue-pok-mon-jet-take-",
-   "name": "Launch of the Blue Pokémon Jet: Take flight on a new adventure through the ANA and Pokémon GO partnership",
-   "place": "Japan",
-   "area": "Asia",
-   "scope": "regional",
-   "start": "2026-12-11",
-   "end": "2027-08-31",
-   "datesKnown": true,
-   "sources": [
-    {
-     "id": "official",
-     "name": "Pokémon GO (official)",
-     "url": "https://pokemongo.com/news/2026_ana_blue/"
-    }
-   ],
-   "status": "official",
-   "seen": "2026-12-06"
-  },
-  {
    "id": "w-ana-blue-pokemon-jet-chubu-centrair",
    "name": "ANA Blue Pokémon Jet: Chubu Centrair",
    "place": "Tokoname, Japan (Chubu Centrair International Airport)",
