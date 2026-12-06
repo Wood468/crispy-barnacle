@@ -30,6 +30,9 @@
   function lineModel() {
     var A = S.api, snap = (G.D && G.D.asOf) || '';
     if (!S.done) return null;
+    var detailsAge = window.GOLIB.freshnessOf(S.ed && S.ed.updated, null, 'importer');
+    if (detailsAge.state === 'delayed' || detailsAge.state === 'stale')
+      return { cls: detailsAge.state === 'stale' ? 'stale' : 'degraded', text: 'Event details last updated ' + age(Date.parse(S.ed.updated)) };
     if (!A) return { cls: snapshotStale(snap) ? 'stale' : 'never', text: 'Could not reach the server · ' + snapshotNote(snap) };
     if (!A.enabled) return { cls: snapshotStale(snap) ? 'stale' : 'never', text: 'Live feed not connected · ' + snapshotNote(snap) };
     var f = A.feed || {};
@@ -83,7 +86,7 @@
     /* Event write-ups: written by the hourly importer from the official news, Leek Duck and Pokémon GO Hub pages. A day without a refresh means the importer is failing. */
     var ED = S.ed, edf = window.GOLIB.freshnessOf(ED && ED.updated, null, 'importer'), edMs = ED && Date.parse(ED.updated);
     bump(edf.state === 'unknown' ? 'unknown' : edf.state);
-    h += fileRow('Event write-ups and research', tchip('community'), edf.state, kv('Last updated', edf.state === 'unknown' ? 'Not recorded' : esc(edf.label.replace(/^Updated /, '')) + (isFinite(edMs) ? ' (' + abs(edMs) + ')' : '')) + kv('How it is refreshed', 'Hourly check of the sources below'), edf.state === 'stale' ? 'No successful refresh for over 24 hours. Tasks, rewards and dates in event details may be behind the sources.' : edf.state === 'delayed' ? 'The hourly check is running late. Details may be a few hours behind.' : '');
+    h += fileRow('Event write-ups and research', tchip('community'), edf.state, kv('Last published update', when(edMs)) + kv('How it is refreshed', 'Hourly check of the sources below'), edf.state === 'stale' || edf.state === 'delayed' ? 'Showing the last published details. Tasks, rewards and dates may be behind the sources.' : '');
     var D = S.dm, dts = D && ok(D.checked) ? D.checked : null, dst = !D ? 'unknown' : dts === null ? 'never' : Date.now() - dts > 36 * HOUR ? 'stale' : 'fresh'; bump(dst);
     h += fileRow('Game files and datamine posts', tchip('datamine'), dst, kv('Last checked', dts ? when(dts) : (D ? 'Not run yet' : 'Not available')) + kv('Feeds', 'Leaks only. Never counted as announced.'), dst === 'stale' ? 'No check for over 36 hours.' : '');
     var M = window.GOMOVE && GOMOVE.data && GOMOVE.data(), ms = M && M.source ? isoMs(M.source.generated || '') : null, mst = !M ? 'unknown' : ms === null || ms > Date.now() + 5 * 60000 ? 'unknown' : Date.now() - ms > 45 * DAY ? 'stale' : 'fresh'; bump(mst);
@@ -104,9 +107,9 @@
       h += '<h3 class="srch">Background jobs</h3>';
       Hh.jobs.forEach(function (jb) {
         var ms = isoMs(jb.lastSuccess || ''), st = jb.state === 'fresh' ? 'fresh' : jb.state === 'never' ? 'never' : jb.state === 'failing' ? 'failing' : 'stale'; bump(st);
-        h += fileRow(esc(jb.name), '', st, kv('Last good run', ms ? when(ms) : 'None on record') + kv('Usually runs', jb.everyH >= 168 ? 'weekly' : jb.everyH >= 24 ? 'daily' : 'every ' + jb.everyH + ' h'), st === 'stale' ? 'It has gone quiet. You are also told on Telegram.' : st === 'failing' ? 'Its latest run failed. You are also told on Telegram.' : '');
+        h += fileRow(esc(jb.name), '', st, kv('Last good run in this report', ms ? when(ms) : 'None on record') + kv('Usually runs', jb.everyH >= 168 ? 'weekly' : jb.everyH >= 24 ? 'daily' : 'every ' + jb.everyH + ' h'), st === 'stale' ? 'The job was overdue when this report was published.' : st === 'failing' ? 'The latest run in this report failed.' : '');
       });
-      h += '<p class="fr-note">Checked ' + (ok(Date.parse(Hh.updated)) ? when(Date.parse(Hh.updated)) : 'recently') + '. This list refreshes every few hours.</p>';
+      h += '<p class="fr-note">Job health report checked ' + when(Date.parse(Hh.updated)) + '.</p>';
     }
     h += '<h3 class="srch">About this data</h3><div class="srcrow about-data"><p class="fr-note"><b>Where it comes from.</b> <a href="https://pokemongo.com/news" target="_blank" rel="noopener noreferrer">Pokémon GO news (official)</a> for announcements, <a href="https://leekduck.com/events/" target="_blank" rel="noopener noreferrer">Leek Duck</a> and <a href="https://pokemongohub.net/" target="_blank" rel="noopener noreferrer">Pokémon GO Hub</a> for community write-ups, PokeMiners game files for datamined leaks (never counted as announced), and notes curated by hand. Community and datamined information is labelled and is never presented as official.</p><p class="fr-note"><b>How often.</b> Event write-ups, research tasks and GO Pass ranks are re-read every hour; the live event feed on each load; the curated snapshot by hand. Each card shows when it was last checked. When a source has not published something it says <i>Not announced yet</i>, <i>Not available from source</i> or <i>Unverified</i>; a Shiny or boost is shown only when a source states it.</p><p class="fr-note"><b>Artwork and rights.</b> Pokémon and related names, images and game content belong to Niantic, The Pokémon Company, Nintendo, Creatures and Game Freak. This is an unofficial fan tool, not affiliated with or endorsed by them. Pictures are fetched from the sources above and served through this app so they load from one place.</p></div>';
     h += '<p class="fr-note">Freshness says how recently something was refreshed. It never changes whether an event is Official, Community or Datamined.</p><p><a href="/sources.html">Full source health page</a></p>';
@@ -127,6 +130,7 @@
   });
   document.addEventListener('gomoves', renderAll);
   document.addEventListener('gofn-netbar', renderLine);
+  document.addEventListener('visibilitychange', function () { if (!document.hidden && S.done) renderAll(); });
   document.addEventListener('click', function (e) { if (e.target.closest('#fresh-go')) { G.showTab('saved', 'menu'); var d = $('srcdd'); if (d) { d.open = true; setTimeout(function () { d.scrollIntoView({ block: 'start' }); }, 50); } } });
   window.GOFRESH = { state: function () { return S; }, lineModel: lineModel, asOfText: asOfText, render: renderAll };
 })();

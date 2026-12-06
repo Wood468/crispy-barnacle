@@ -120,7 +120,7 @@ function buildCatalogue(input){
   const priorOwner=oldIndex.resolve(originalId);
   const currentOwner=priorOwner&&out.get(priorOwner.eventId);
   let canonical=rules.get(originalId);
-  if(!canonical&&priorOwner&&!separateOccurrences(currentOwner||priorOwner,model))canonical=priorOwner.eventId;
+  if(!canonical&&priorOwner&&!(priorOwner.internalValidation?.verifiedRedirectAliases||[]).includes(originalId)&&!separateOccurrences(currentOwner||priorOwner,model))canonical=priorOwner.eventId;
   if(canonical===originalId)canonical=null;
   if(!canonical){const matches=[...out.values()].filter(e=>samePublishedEvent(e,model));if(matches.length===1)canonical=matches[0].eventId;}
   if(canonical&&canonical!==model.eventId)model=C.normalize({...model,eventId:canonical,aliases:[...(model.aliases||[]),originalId]});
@@ -168,7 +168,42 @@ function buildCatalogue(input){
     (a curated or season record before a source-details copy). A world-list entry is never the owner: it is itself a copy. */
  const rank=e=>({'source-details':1}[e.internalValidation?.collection]||0);
  const current=[...out.values()].filter(e=>e.internalValidation?.collection!=='world-events').sort((a,b)=>rank(a)-rank(b));
- const cited=new Map();for(const e of current)for(const s of e.sources||[]){const u=s&&s.url&&key(s.url);if(!u)continue;if(!cited.has(u))cited.set(u,[]);cited.get(u).push(e);}
+ const cited=new Map();for(const e of current)for(const u of urls(e)){if(!cited.has(u))cited.set(u,[]);cited.get(u).push(e);}
+ // A verified redirect can carry a renamed or rescheduled event. Require a
+ // current dated claim on one distinct event page, within the same publisher.
+ const pageId=u=>{const m=/^https:\/\/(?:www\.)?(leekduck\.com\/events|pokemongohub\.net\/post\/event)\/([a-z0-9-]+)$/i.exec(u||'');return m?(m[1].startsWith('leekduck')?'leekduck:':'hub:')+m[2]:'';};
+ const eventPage=e=>[...urls(e)].find(u=>pageId(u)===e.eventId);
+ const identityScope=(a,b)=>a.family===b.family&&a.attendance===b.attendance&&JSON.stringify(a.location)===JSON.stringify(b.location)&&a.schedule?.timeBasis===b.schedule?.timeBasis&&a.schedule?.timeZone===b.schedule?.timeZone;
+ const snapshotDay=String(input.details?.updated||'').slice(0,10);
+ const liveOrFuture=e=>!!snapshotDay&&knownWindow(e)?.end>=snapshotDay&&!['cancelled','ended','reference'].includes(e.lifecycle);
+ const redirectClaimants=new Map();
+ for(const event of previous){
+  if(out.has(event.eventId)||!liveOrFuture(event))continue;
+  const to=redirects.get(eventPage(event));
+  if(to)redirectClaimants.set(to,(redirectClaimants.get(to)||0)+1);
+ }
+ function redirectedOwner(e){
+  if(!liveOrFuture(e)||e.internalValidation?.collection!=='source-details')return null;
+  const from=eventPage(e),to=redirects.get(from),target=pageId(to);
+  if(!target||target===e.eventId||target.split(':')[0]!==e.eventId.split(':')[0])return null;
+  const owners=cited.get(to)||[];
+  if(owners.length!==1||redirectClaimants.get(to)!==1||!liveOrFuture(owners[0])||!identityScope(e,owners[0])){
+   warnings.push({kind:'ambiguous-event-redirect',eventIds:[e.eventId,...owners.map(owner=>owner.eventId)].sort(),sourcePages:[from,to]});
+   return null;
+  }
+  return owners[0].eventId;
+ }
+ function addRedirectAliases(model,aliases){
+  return C.normalize({...model,aliases:[...new Set([...model.aliases,...aliases])],internalValidation:{...model.internalValidation,
+   verifiedRedirectAliases:[...new Set([...(model.internalValidation.verifiedRedirectAliases||[]),...aliases])]}});
+ }
+ for(const model of current){
+  const prior=old.get(model.eventId),verified=prior?.internalValidation?.verifiedRedirectAliases||[];
+  if(!verified.length)continue;
+  const available=verified.filter(id=>!out.has(id));
+  const next=C.normalize({...model,aliases:model.aliases.filter(id=>!verified.includes(id)||available.includes(id))});
+  out.set(model.eventId,available.length?addRedirectAliases(next,available):next);
+ }
  /* A shared page alone is not identity (the Into the Wild record also cites the Gigantamax Machamp Timed Research page,
     6-15 Nov, and the GO Pass 9-15 Nov): both must run over the same days. Undated records never fold this way. */
  const span=e=>{const s=e.schedule||{},l=e.internalValidation?.legacyDates||{},a=String(s.start||l.start||'').slice(0,10),b=String(s.end||l.end||s.start||l.start||'').slice(0,10);return /^\d{4}-\d{2}-\d{2}$/.test(a)&&/^\d{4}-\d{2}-\d{2}$/.test(b)?[a,b]:null;};
@@ -176,7 +211,11 @@ function buildCatalogue(input){
  const supersededBy=e=>{const iv=e.internalValidation||{};if(iv.collection!=='source-details'||!/^(?:leekduck|official|hub):/.test(e.eventId))return null;
   const refs=iv.detailRefs&&iv.detailRefs.length?iv.detailRefs:[e.eventId];if(refs.some(id=>details[id]))return null;
   const named=current.find(x=>(x.internalValidation?.detailRefs||[]).includes(e.eventId));if(named)return named.eventId;
-  for(const s of e.sources||[]){const u=s&&s.url&&key(s.url);const owner=u&&[...(cited.get(u)||[]),...(cited.get(redirects.get(u))||[])].find(x=>overlaps(x,e));if(owner)return owner.eventId;}return null;};
+  for(const s of e.sources||[]){const u=s&&s.url&&key(s.url);const owner=u&&(cited.get(u)||[]).find(x=>overlaps(x,e));if(owner)return owner.eventId;
+   /* Preserve existing same-date catalogue ownership when a source page moves into a unique dated record. */
+   const to=redirects.get(u),targets=(cited.get(to)||[]).filter(x=>overlaps(x,e));
+   if(targets.length===1&&(!snapshotDay||redirectClaimants.get(to)===1))return targets[0].eventId;
+  }return null;};
  /* A world-list copy kept from an earlier snapshot whose every page is a current event's own detail page ("Raid Day
     December" = the Leek Duck page Clone Special Raid Day names as its detail) is that event: fold it too. */
  const pageDetail=u=>{const m=/^https?:\/\/(?:www\.)?leekduck\.com\/events\/([^/?#]+)\/?$/i.exec(String(u||''))||null;if(m)return 'leekduck:'+m[1];const h=/^https?:\/\/(?:www\.)?pokemongohub\.net\/post\/event\/([^/?#]+)\/?$/i.exec(String(u||''));return h?'hub:'+h[1]:'';};
@@ -186,10 +225,23 @@ function buildCatalogue(input){
   /* Any other page it cites (the official post) must be the owner's too. */
   const owner=out.get([...owners][0]),own=new Set((owner.sources||[]).map(s=>s&&s.url&&key(s.url)).filter(Boolean));
   return urls.every(u=>pageDetail(u)||own.has(key(u)))?owner.eventId:null;};
- previous.forEach(e=>{if(out.has(e.eventId)||consumed.has(e.eventId))return;const owner=supersededBy(e)||worldOwner(e);
+ previous.forEach(e=>{if(out.has(e.eventId)||consumed.has(e.eventId))return;const redirect=redirectedOwner(e),owner=redirect||supersededBy(e)||worldOwner(e);
   /* Folded into the event that holds its page: the old ID stays as an alias, so saved links still resolve. */
-  if(owner){const keep=out.get(owner);out.set(owner,C.normalize({...keep,aliases:[...new Set([...(keep.aliases||[]),e.eventId,...(e.aliases||[])])]}));return;}
+  if(owner){const keep=out.get(owner),aliases=[e.eventId,...(e.aliases||[])];const next=C.normalize({...keep,aliases:[...new Set([...keep.aliases,...aliases])]});out.set(owner,redirect?addRedirectAliases(next,[e.eventId,...(e.internalValidation?.verifiedRedirectAliases||[])]):next);return;}
   out.set(e.eventId,e);});
+ // A similarly named event on another current page may be a separate
+ // occurrence. Record exact-title candidates for source review without merging.
+ const identityCandidates=[...out.values()].filter(e=>liveOrFuture(e)&&eventPage(e));
+ const byTitle=new Map();
+ for(const event of identityCandidates){
+  const title=L.norm(event.title),publisher=event.eventId.split(':')[0],groupKey=publisher+':'+title;
+  const group=byTitle.get(groupKey)||[];
+  for(const other of group){
+   if(!identityScope(event,other)||separateOccurrences(event,other))continue;
+   warnings.push({kind:'ambiguous-source-occurrences',eventIds:[other.eventId,event.eventId].sort(),sourcePages:[other,event].map(eventPage).sort()});
+  }
+  group.push(event);byTitle.set(groupKey,group);
+ }
  inheritArtwork(out,input.artwork,input.artworkPolicy);
  const events=[...out.values()].sort((a,b)=>a.eventId.localeCompare(b.eventId));
  const checked=Catalogue.prepare({schemaVersion:1,events},input.previous),conflicts=checked.diagnostics.conflicts;
@@ -209,5 +261,10 @@ async function publish(root=path.resolve(__dirname,'../..'),extra={}){
  const result=buildCatalogue({...await loadInputs(root),...extra});
  const target=path.join(root,'public/events-v1.json'),temp=target+'.tmp';await fs.writeFile(temp,JSON.stringify(result,null,1)+'\n');await fs.rename(temp,target);return result;
 }
-module.exports={buildCatalogue,inheritArtwork,publish,digest,loadInputs};
+function redirectIdentityChanged(before,after){
+ const project=snapshot=>(snapshot.events||[]).filter(e=>e.internalValidation?.verifiedRedirectAliases?.length)
+  .map(e=>[e.eventId,[...e.internalValidation.verifiedRedirectAliases].sort()]).sort(([a],[b])=>a.localeCompare(b));
+ return JSON.stringify(project(before))!==JSON.stringify(project(after));
+}
+module.exports={buildCatalogue,inheritArtwork,publish,digest,loadInputs,redirectIdentityChanged};
 if(require.main===module)publish().then(result=>console.log('Validated universal catalogue:',result.events.length,'events across',result.coverage.length,'collections')).catch(error=>{console.error(error);process.exitCode=1;});

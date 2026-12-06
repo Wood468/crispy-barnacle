@@ -318,7 +318,7 @@ with sync_playwright() as p:
     print('PASS stalled supplementary source retains canonical details, optional sections and collection state')
     context.close()
     # Real published data: a two-day Community Day shows each featured Pokémon once, under its own day.
-    context=browser.new_context(viewport={'width':390,'height':900},timezone_id='Australia/Melbourne',service_workers='block')
+    context=browser.new_context(viewport={'width':390,'height':900},timezone_id='Australia/Melbourne')
     context.route('**/api/**',api)
     december='leekduck:december-communityday2026'
     feed=[{'id':december,'name':'December Community Day 2026','type':'community-day',
@@ -329,14 +329,34 @@ with sync_playwright() as p:
     feed.extend({'id':f'synthetic-future-padding-{i}','name':f'Synthetic Future Event {i}','type':'event',
         'start':f'2050-01-{i:02}T13:00','end':f'2050-01-{i:02}T14:00'}
         for i in range(1,10))
-    context.route('**/api/events',lambda route:route.fulfill(json={'enabled':True,'events':feed,'sources':[]}))
+    requests=[]
+    feed_restored=False
+    def delayed_feed(route):
+        if feed_restored:
+            route.fulfill(json={'enabled':True,'events':feed,'sources':[]})
+        elif not requests:
+            requests.append(route)
+        else:
+            route.abort()
+    context.route('**/api/events',delayed_feed)
     context.route(re.compile(r'^https://fonts\.'),lambda r:r.fulfill(body='',content_type='text/css'))
     context.route(re.compile(r'googleusercontent|/img/ext/|/infographics/'),lambda r:r.fulfill(status=404,body=''))
     page=context.new_page();page.clock.install(time='2026-12-10T12:00:00+11:00')
     page.goto(BASE+'/',wait_until='domcontentloaded')
+    page.wait_for_function("!!window.GOEventRegistry&&GOEventRegistry.settled()")
+    page.clock.run_for(8100)
+    page.wait_for_function("!!window.GODASH&&GODASH.eventsState()==='degraded'")
+    requests[0].fulfill(json={'enabled':True,'events':feed,'sources':[]})
     page.wait_for_function("!!window.GODETAIL&&GOEventRegistry.settled()&&GODASH.eventsState()==='live'")
     page.locator(f'#today-v1 [data-open="{december}"]').click()
-    page.wait_for_function("document.getElementById('evd-t')?.textContent==='December Community Day'")
+    def december_groups():
+        page.wait_for_function("document.getElementById('evd-t')?.textContent==='December Community Day'")
+        page.wait_for_function("document.querySelectorAll('#evd [data-method=\"wild\"] .ue-mon').length===14")
+        return page.locator('#evd [data-method="wild"] .ue-encounter-phase').evaluate_all('''groups=>groups.map(group=>[
+            group.querySelector('h5').textContent,
+            [...group.querySelectorAll('.ue-mon')].map(mon=>JSON.parse(mon.dataset.info).name).sort()
+        ])''')
+    today_groups=december_groups()
     page.evaluate("document.querySelectorAll('#evd [role=tabpanel]').forEach(p=>p.hidden=false)")
     page.wait_for_function("document.querySelectorAll('#evd [data-method=\"wild\"] .ue-mon').length>0")
     tiles=page.evaluate("""()=>[...document.querySelectorAll('#evd [data-method="wild"] .ue-mon')].map(m=>{const i=JSON.parse(m.getAttribute('data-info'));return {name:i.name,meta:i.meta.join(' / '),signals:i.signals};})""")
@@ -355,4 +375,29 @@ with sync_playwright() as p:
     assert 'to Sun' not in page.locator('#evd .ue-times').inner_text()
     assert page.locator('#evd .ue-bonus-t').filter(has_text=re.compile(r'XP for catching Pokémon|Catch XP')).count()==1
     print('PASS December Community Day shows 14 featured Pokémon grouped by day, rare ones labelled')
+    page.locator('#evd [data-save]').first.click()
+    page.locator('#evd-x').click()
+    page.locator('#tabs [data-tab="events"]').click()
+    page.locator(f'#evtimeline [data-open="{december}"]').click()
+    assert december_groups()==today_groups
+    page.locator('#evd-x').click()
+    page.wait_for_function('!!navigator.serviceWorker.controller')
+    context.set_offline(True)
+    page.reload(wait_until='domcontentloaded')
+    page.wait_for_function("!!window.GODETAIL&&GOEventRegistry.settled()&&GODASH.eventsState()==='degraded'")
+    page.evaluate("GO.showTab('saved','watch')")
+    watchlist=page.locator('#savedev')
+    assert 'No longer listed' not in watchlist.inner_text()
+    watchlist.get_by_role('button',name=re.compile('Details: December Community Day')).click()
+    assert december_groups()==today_groups
+    assert page.locator('#evd [data-save]').first.get_attribute('aria-pressed')=='true'
+    page.locator('#evd-x').click()
+    feed_restored=True
+    context.set_offline(False)
+    page.reload(wait_until='domcontentloaded')
+    page.wait_for_function("!!window.GODETAIL&&GOEventRegistry.settled()&&GODASH.eventsState()==='live'")
+    page.evaluate("GO.showTab('saved','watch')")
+    watchlist.get_by_role('button',name=re.compile('Details: December Community Day')).click()
+    assert december_groups()==today_groups
+    print('PASS Today, Schedule and saved December details retain the same roster through a late feed, offline and reconnect')
     context.close();browser.close()

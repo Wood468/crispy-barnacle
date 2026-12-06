@@ -220,9 +220,14 @@
       return window.GODEDUPE ? GODEDUPE.titleKey(s) : raw; /* word order, Part I / Part One, brackets: see dedupe.js */
     };
     var RANK = { official_confirmed: 3, community_reported: 1, conflicting: 0 }, out = [];
+    function publisher(id) { return String(id||'').split(':').slice(0,-1).join(':'); }
+    function sameSourceOccurrence(a,b) {
+      var own=publisher(a.id);
+      return !own||![b.id].concat(b.aliasIds||[]).some(function(id){return id!==a.id&&publisher(id)===own;});
+    }
     list.forEach(function (x) {
       var k = keyOf(x.name), hit = null;
-      for (var i = 0; i < out.length; i++) if (keyOf(out[i].name) === k && Math.abs(+out[i].start - +x.start) <= 6 * 36e5 && Math.abs(+out[i].end - +x.end) <= 6 * 36e5) { hit = out[i]; break; }
+      for (var i = 0; i < out.length; i++) if (sameSourceOccurrence(x,out[i]) && (out[i].region||'')===(x.region||'') && keyOf(out[i].name) === k && Math.abs(+out[i].start - +x.start) <= 6 * 36e5 && Math.abs(+out[i].end - +x.end) <= 6 * 36e5) { hit = out[i]; break; }
       if (!hit) { out.push(x); return; }
       var seen = {}; (hit.featured || []).forEach(function (f) { seen[(f.name || '').toLowerCase()] = 1; });
       (x.featured || []).forEach(function (f) { var q = (f.name || '').toLowerCase(); if (!seen[q]) { (hit.featured = hit.featured || []).push(f); seen[q] = 1; } });
@@ -247,6 +252,16 @@
     try{
     var ids=new Set(EV.flatMap(function(e){return [e.id].concat(e.aliasIds||[]);})),unknown=[];
     GOEventRegistry.events().forEach(function(model){
+      var meta=model.internalValidation||{},redirects=meta.verifiedRedirectAliases||[];
+      if(redirects.length){
+        var retired=EV.filter(function(e){return redirects.indexOf(e.id)>=0;});
+        var moved=GOEventRegistry.display(model);
+        if(retired.length&&moved.instantKnown){
+          EV=EV.filter(function(e){return redirects.indexOf(e.id)<0;});
+          if(!EV.some(function(e){return e.id===model.eventId||e.id==='cur:'+model.eventId||(model.aliases||[]).indexOf(e.id)>=0;}))
+            EV.push(Object.assign(moved,{aliasIds:model.aliases.slice()}));
+        }
+      }
       var matching=EV.find(function(e){return e.id===model.eventId||e.id==='cur:'+model.eventId||(model.aliases||[]).indexOf(e.id)>=0||(e.aliasIds||[]).indexOf(model.eventId)>=0;});
       /* The same event shows the same banner on Today as in Details: a curated card without art takes the catalogue record's verified image. */
       /* The feed's own image can be missing or fail the exact-event check while the catalogue holds the official banner (the catalogue id may only be reachable as "cur:<id>" through aliasIds). Offer the catalogue image when the current one does not verify. */
@@ -263,7 +278,6 @@
         if(published.instantKnown){var id=matching.id,name=matching.name,featured=matching.featured;Object.assign(matching,published,{id:id,name:name,featured:featured.length?featured:published.featured,aliasIds:Array.from(new Set((matching.aliasIds||[]).concat(model.aliases||[],[model.eventId])))});}
         return;
       }
-      var meta=model.internalValidation||{};
       if(!(meta.native||!meta.collection||(meta.collection==='source-details'&&model.lifecycle==='announced')))return;
       if(model.lifecycle==='cancelled'||model.lifecycle==='ended'||model.lifecycle==='reference')return;
       if(ids.has(model.eventId)||ids.has('cur:'+model.eventId)||(model.aliases||[]).some(function(a){return ids.has(a);}))return;
@@ -522,7 +536,11 @@
         if (usAgain || (shouldRetry && sig && usStall < 3)) { usAgain = false; usQueue(); }
       });
   }
-  function isSaved(id) { return usGet('saved:' + id) === true; }
+  function savedKeysFor(id) {
+    var model=window.GOEventRegistry&&GOEventRegistry.find(id);
+    return model ? Array.from(new Set([id,model.eventId].concat(model.internalValidation?.collection==='events'?['cur:'+model.eventId]:[],model.aliases||[]))) : [id];
+  }
+  function isSaved(id) { return savedKeysFor(id).some(function(key){return usGet('saved:' + key) === true;}); }
   /* A merged card answers to every id it absorbed (aliasIds), so hiding the curated copy still hides the live card that now represents it. */
   function idsOf(id) { for (var i = 0; i < EV.length; i++) if (EV[i].id === id) return [id].concat(EV[i].aliasIds || []); return [id]; }
   function isHidden(id) { return idsOf(id).some(function (x) { return usGet('hide:' + x) === true; }); }
@@ -531,7 +549,12 @@
   function savedList() { return usKeys('saved:').map(function (k) { return k.slice(6); }); }
   function followList() { return usKeys('follow:').map(function (k) { return String(usGet(k)); }); }
   function isFollowed(n) { return usGet('follow:' + baseOf(n).base.toLowerCase()) !== undefined; }
-  function toggleSave(id) { usSet('saved:' + id, isSaved(id) ? null : true); renderAll(); }
+  function toggleSave(id) {
+    var prior=savedKeysFor(id).filter(function(key){return usGet('saved:'+key)===true;});
+    if(prior.length)prior.forEach(function(key){usSet('saved:'+key,null);});
+    else usSet('saved:'+id,true);
+    renderAll();
+  }
   function toggleFollow(n) { var b = baseOf(n).base, k = 'follow:' + b.toLowerCase(); usSet(k, usGet(k) !== undefined ? null : b); renderAll(); }
   function setMark(tk, v) { usSet(tk, v); renderAll(); }
   Object.defineProperty(window, 'GOSTATE', { value: { get: usGet, set: usSet, keys: usKeys, all: function () { return US; }, sync: usSync, status: function () { return usStatus; }, pin: pinNow, setMark: setMark }, configurable: true });
@@ -1704,8 +1727,15 @@
       var x = byBase[n.toLowerCase()], o = ownState(n);
       return x ? oppCard(x) : '<article class="opp ' + o.state + '"><div class="opp-art">' + art(n, 'ea') + '</div><div class="opp-main"><div class="opp-top"><h3>' + esc(n) + '</h3><button type="button" class="fbtn" data-follow="' + esc(n) + '" aria-pressed="true" aria-label="Follow ' + esc(n) + '">★</button></div><p class="muted opp-why">Not in any scheduled event in the next four weeks.</p></div></article>';
     }).join('') + '</div>' : '<p class="empty">You are not following any Pokémon yet. Add one above and events featuring it get a highlight.</p>';
-    var byId = {}; EV.forEach(function (e) { byId[e.id] = e; });
-    sv.innerHTML = savedList().length ? savedList().map(function (id) { return byId[id] ? card(byId[id]) : '<article class="evc ended"><div class="evc-main"><h3>No longer listed</h3><p class="evc-when">' + esc(id) + '</p><div class="evc-foot"><button type="button" class="star on" data-save="' + esc(id) + '" aria-label="Remove saved event that is no longer listed">★ Remove</button></div></div></article>'; }).join('') : '<p class="empty">No saved events. Tap ☆ Save on an event.</p>';
+    var byId=new Map(EV.map(function(e){return [e.id,e];})),shown=new Set(),saved=savedList();
+    sv.innerHTML = saved.length ? saved.map(function (id) {
+      var event=savedKeysFor(id).map(function(key){return byId.get(key);}).find(Boolean),model=window.GOEventRegistry&&GOEventRegistry.find(id);
+      if(!event&&model&&model.schedule)event=GOEventRegistry.display(model);
+      var entry=model?model.eventId:id;
+      if(shown.has(entry))return '';
+      shown.add(entry);
+      return event ? card(event) : '<article class="evc ended"><div class="evc-main"><h3>No longer listed</h3><p class="evc-when">' + esc(id) + '</p><div class="evc-foot"><button type="button" class="star on" data-save="' + esc(id) + '" aria-label="Remove saved event that is no longer listed">★ Remove</button></div></div></article>';
+    }).join('') : '<p class="empty">No saved events. Tap ☆ Save on an event.</p>';
   }
 
   /* ---------- wiring ---------- */
@@ -2642,7 +2672,7 @@ function renderHomeBrief(t) {
     renderCoverage();
     if (window.GO && GO.refreshDex) GO.refreshDex();
     usSync();
-    var inf = document.createElement('script'); inf.src = '/infographic.js?v=20261202a-season-attach'; document.body.appendChild(inf); var x = document.createElement('script'); x.src = '/extra.js?v=20261102c'; document.body.appendChild(x); var z = document.createElement('script'); z.src = '/places.js?v=20261103b'; window.GOPLACES_READY = new Promise(function (resolve) { z.onload = function () { resolve(window.GOPLACES || null); }; z.onerror = function () { resolve(null); }; }); var y = document.createElement('script'); y.src = '/detail.js?v=20261206a-announced'; document.body.appendChild(y); document.body.appendChild(z); var w = document.createElement('script'); w.src = '/fresh.js?v=20261116a'; document.body.appendChild(w); var nv = document.createElement('script'); nv.src = '/nudge.js?v=20261102a'; document.body.appendChild(nv); var rv = document.createElement('script'); rv.src = '/review.js?v=20261202a-season-attach'; document.body.appendChild(rv); var by = document.createElement('script'); by.src = '/buy.js?v=20261103a'; document.body.appendChild(by);
+    var inf = document.createElement('script'); inf.src = '/infographic.js?v=20261202a-season-attach'; document.body.appendChild(inf); var x = document.createElement('script'); x.src = '/extra.js?v=20261102c'; document.body.appendChild(x); var z = document.createElement('script'); z.src = '/places.js?v=20261103b'; window.GOPLACES_READY = new Promise(function (resolve) { z.onload = function () { resolve(window.GOPLACES || null); }; z.onerror = function () { resolve(null); }; }); var y = document.createElement('script'); y.src = '/detail.js?v=20261206a-announced'; document.body.appendChild(y); document.body.appendChild(z); var w = document.createElement('script'); w.src = '/fresh.js?v=20261206b'; document.body.appendChild(w); var nv = document.createElement('script'); nv.src = '/nudge.js?v=20261102a'; document.body.appendChild(nv); var rv = document.createElement('script'); rv.src = '/review.js?v=20261202a-season-attach'; document.body.appendChild(rv); var by = document.createElement('script'); by.src = '/buy.js?v=20261103a'; document.body.appendChild(by);
   }
   envBanner();
   /* Bounded waits: a request that never answers must not leave Today blank. After FEED_TIMEOUT_MS the page renders from the curated list
