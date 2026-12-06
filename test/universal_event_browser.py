@@ -330,13 +330,8 @@ with sync_playwright() as p:
         'start':f'2050-01-{i:02}T13:00','end':f'2050-01-{i:02}T14:00'}
         for i in range(1,10))
     requests=[]
-    restored_requests=[]
-    feed_restored=False
     def delayed_feed(route):
-        if feed_restored:
-            restored_requests.append(route.request.url)
-            route.fulfill(json={'enabled':True,'events':feed,'sources':[]})
-        elif not requests:
+        if not requests:
             requests.append(route)
         else:
             route.abort()
@@ -400,13 +395,42 @@ with sync_playwright() as p:
     assert december_groups()==today_groups
     assert page.locator('#evd [data-save]').first.get_attribute('aria-pressed')=='true'
     close_december()
+    saved_state=context.storage_state()
+    context.close()
+
+    # Test resuming live data separately from the offline shell. Abort only
+    # the live feed until reconnect, so WebKit's service-worker routing does
+    # not determine whether the page receives the recovered API response.
+    context=browser.new_context(viewport={'width':390,'height':900},timezone_id='Australia/Melbourne',
+                                service_workers='block',storage_state=saved_state)
+    context.route('**/api/**',api)
+    context.route(re.compile(r'^https://fonts\.'),lambda r:r.fulfill(body='',content_type='text/css'))
+    restored_requests=[]
+    feed_restored=False
+    def resume_response(route):
+        if not feed_restored:
+            route.abort()
+            return
+        restored_requests.append(route.request.url)
+        route.fulfill(json={'enabled':True,'events':feed,'sources':[]})
+    context.route('**/api/events',resume_response)
+    page=context.new_page();page.clock.install(time='2026-12-10T12:00:00+11:00')
+    page.goto(BASE+'/',wait_until='domcontentloaded')
+    page.wait_for_function("!!window.GODETAIL&&GOEventRegistry.settled()&&GODASH.eventsState()==='degraded'")
+    page.locator('#hwatch').click()
+    watchlist=page.locator('#savedev')
+    watchlist.get_by_role('button',name=re.compile('Details: December Community Day')).click()
+    assert december_groups()==today_groups
+    close_december()
+    page.evaluate("window.__continuityTab = true")
     feed_restored=True
-    context.set_offline(False)
-    if engine=='webkit':
-        # The network emulator restores requests without an online event in
-        # WebKit. Exercise the installed app returning to the foreground.
-        page.evaluate("window.dispatchEvent(new Event('focus'))")
-    page.wait_for_function("!!window.GODETAIL&&GOEventRegistry.settled()&&GODASH.eventsState()==='live'")
+    page.evaluate("event=>window.dispatchEvent(new Event(event))", 'focus' if engine=='webkit' else 'online')
+    try:
+        page.wait_for_function("GODASH.eventsState()==='live'")
+    except Exception:
+        print('Reconnect details:', page.evaluate("({state:GODASH.eventsState(), visibility:document.visibilityState, online:navigator.onLine})"), 'requests:',len(restored_requests), flush=True)
+        raise
+    assert page.evaluate('window.__continuityTab===true'), 'reconnect reloaded the page'
     watchlist.get_by_role('button',name=re.compile('Details: December Community Day')).click()
     assert december_groups()==today_groups
     assert len(restored_requests)==1,restored_requests
