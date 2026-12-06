@@ -1,5 +1,5 @@
 {
- "runAt": "2026-12-06T18:54:10.287Z",
+ "runAt": "2026-12-06T19:32:12.020Z",
  "artworkCoverage": {
   "selected": 46,
   "missing": 87,
@@ -646,7 +646,7 @@
  "pagesRead": 80,
  "events": 135,
  "worldEvents": 62,
- "worldSnapshotUpdated": "2026-12-06T18:54:10.286Z",
+ "worldSnapshotUpdated": "2026-12-06T19:32:12.019Z",
  "worldIds": [
   "w-pokemon-fossil-museum-2026",
   "w-pok-mon-fossil-museum-2026",
@@ -1358,17 +1358,12 @@
   "canonicalLinks": {
    "publication": "staging-only",
    "eligiblePages": 54,
-   "linkedPages": 53,
-   "unlinkedPages": 1,
+   "linkedPages": 54,
+   "unlinkedPages": 0,
    "ambiguousPages": 0,
    "duplicatePages": 0,
    "rejectedPages": 0,
-   "unlinkedExamples": [
-    {
-     "sourceUrl": "https://leekduck.com/events/clone-special-raid-day-2026",
-     "expectedAlias": "leekduck:clone-special-raid-day-2026"
-    }
-   ],
+   "unlinkedExamples": [],
    "ambiguousExamples": [],
    "linkedExamples": [
     {
@@ -1462,6 +1457,15 @@
      "researchPrograms": 2
     },
     {
+     "eventId": "leekduck:clone-special-raid-day-2026",
+     "sourceUrls": [
+      "https://leekduck.com/events/clone-special-raid-day-2026/"
+     ],
+     "benefits": 0,
+     "featuredMoves": 0,
+     "researchPrograms": 0
+    },
+    {
      "eventId": "leekduck:duolingo-timed-research-2026",
      "sourceUrls": [
       "https://leekduck.com/events/duolingo-timed-research-2026/"
@@ -1541,19 +1545,10 @@
      "benefits": 0,
      "featuredMoves": 0,
      "researchPrograms": 0
-    },
-    {
-     "eventId": "leekduck:max-mondays-2026-12-21",
-     "sourceUrls": [
-      "https://leekduck.com/events/max-mondays-2026-12-21/"
-     ],
-     "benefits": 0,
-     "featuredMoves": 0,
-     "researchPrograms": 0
     }
    ],
    "normalizedCounts": {
-    "events": 53,
+    "events": 54,
     "benefits": 96,
     "featuredMoves": 0,
     "researchPrograms": 40,
