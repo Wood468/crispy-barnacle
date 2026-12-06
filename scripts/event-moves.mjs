@@ -75,7 +75,9 @@ export function evolveWindow(texts, ev) {
   for (const t of texts) {
     const m = re.exec(t);
     if (!m || !year) continue;
-    const start = at(...m.slice(1, 6)), end = at(...m.slice(6, 11));
+    const start = at(...m.slice(1, 6));
+    let end = at(...m.slice(6, 11));
+    if (end < start) end = (Number(year) + 1) + end.slice(4); // the window crosses New Year
     if (end > start) return { start, end };
   }
   return null;
