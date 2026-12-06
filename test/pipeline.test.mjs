@@ -227,6 +227,20 @@ test("agreeing sources are not flagged, and unrelated events are not merged", as
   assert.ok(events.find((e) => /Blastoise/.test(e.name)));
 });
 
+test("a second publisher's ambiguous report cannot join two independent occurrences", async () => {
+  const db = await fresh();
+  const curated = { id: "curated", name: "Calendar", url: "/", kind: "curated", defaultStatus: "community_reported", minItems: 1 };
+  const first = cd({ eventID: "zorua-morning", start: "2026-10-10T09:00", end: "2026-10-10T12:00" });
+  const second = cd({ eventID: "zorua-afternoon", start: "2026-10-10T14:00", end: "2026-10-10T17:00" });
+  await P.ingestFeed(db, LD, feed([first, second]), NOW);
+  await P.ingestFeed(db, curated, [cd({ eventID: "zorua", start: "2026-10-10T09:00", end: "2026-10-10T17:00" })], NOW);
+  assert.equal((await P.detectConflicts(db, NOW)).open, 0);
+  const { events } = await P.listEvents(db, NOW);
+  const zorua = events.filter(event => /Zorua/.test(event.name));
+  assert.deepEqual(zorua.map(event => event.id).sort(), ["curated:zorua", "leekduck:zorua-afternoon", "leekduck:zorua-morning"]);
+  assert.ok(zorua.every(event => event.reports.length === 1));
+});
+
 test("datamined items stay datamined and never count as announced", async () => {
   const db = await fresh();
   const DM = { id: "datamine", name: "Datamine", url: "x", kind: "datamine", defaultStatus: "datamined", minItems: 1 };

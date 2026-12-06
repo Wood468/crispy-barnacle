@@ -602,6 +602,36 @@ test("the catalogue drops a retained source-details twin once its detail is gone
   assert.ok(ids(after).includes("deccd") && ids(after).includes("inteleon"));
 });
 
+test('a verified publisher redirect can rename and reschedule a dated event while keeping its old ID', () => {
+  const oldId = 'leekduck:synthetic-previous', newId = 'leekduck:synthetic-rescheduled';
+  const page = id => 'https://leekduck.com/events/' + id.split(':')[1] + '/';
+  const detail = (eventId, title, day) => ({ name: title, normalizedEvent: {
+    schemaVersion: 1, eventId, title, family: 'community-day', lifecycle: 'announced',
+    sources: [{ name: 'Leek Duck', url: page(eventId) }],
+    schedule: { timeBasis: 'player-local', start: day + 'T14:00', end: day + 'T17:00' }
+  } });
+  const published = events => ({ updated: '2027-06-01T00:00:00Z', events });
+  const first = detail(oldId, 'Synthetic Summer Community Day', '2027-06-12');
+  const next = detail(newId, 'Synthetic Weekend Community Day', '2027-07-10');
+  const previous = buildCatalogue({ details: published({ [oldId]: first }) });
+  const details = published({ [newId]: next });
+  const redirects = { [page(oldId)]: page(newId) };
+  const moved = buildCatalogue({ previous, details, redirects });
+  assert.deepEqual(moved.events.map(e => e.eventId), [newId]);
+  assert.deepEqual(moved.events[0].aliases, [oldId]);
+  assert.deepEqual(moved.events[0].internalValidation.verifiedRedirectAliases, [oldId]);
+  assert.equal(moved.events[0].title, next.name);
+  assert.equal(moved.events[0].schedule.start, '2027-07-10T14:00');
+  const rebuilt = buildCatalogue({ previous: moved, details });
+  assert.deepEqual(rebuilt.events[0].internalValidation.verifiedRedirectAliases, [oldId]);
+  const unverified = buildCatalogue({ previous, details, redirects: { [page(oldId)]: 'https://leekduck.com/events/' } });
+  assert.deepEqual(unverified.events.map(e => e.eventId), [oldId, newId]);
+  const both = published({ [oldId]: detail(oldId, next.name, '2027-07-10'), [newId]: next });
+  const separate = buildCatalogue({ previous: rebuilt, details: both });
+  assert.deepEqual(separate.events.map(e => e.eventId), [oldId, newId]);
+  assert.deepEqual(separate.warnings, [{ kind: 'ambiguous-source-occurrences', eventIds: [oldId, newId], sourcePages: [page(oldId).slice(0,-1), page(newId).slice(0,-1)] }]);
+});
+
 // RES-3 / RES-5 (Dec 2026 audit): Tropical Paradise lost Frillish, and Pyukumuku's debut and Shiny claims were dropped.
 import { extractEncounters, mergeEncounters } from "../scripts/importer/encounters.mjs";
 test("gendered names and a tier label preserve the exact raid identities", () => {

@@ -190,6 +190,25 @@ export function sameEvent(a, b) {
   return ((a.type === b.type || a.type === "event" || b.type === "event") && j >= 0.5) || j >= 0.75; // hand-entered items are all typed "event"
 }
 
+function uniqueSourcePairs(rows) {
+  const candidates = rows.map(() => new Map());
+  const pairs = [];
+  for (let i = 0; i < rows.length; i++) for (let j = i + 1; j < rows.length; j++) {
+    if (!sameEvent(rows[i], rows[j])) continue;
+    const record = (from, to) => {
+      const source = rows[to].source_id;
+      const counts = candidates[from];
+      counts.set(source, (counts.get(source) || 0) + 1);
+    };
+    record(i, j);
+    record(j, i);
+    pairs.push([i, j]);
+  }
+  // One announcement can resemble several independent occurrences. Pair
+  // reports only when each is the other's sole candidate from that source.
+  return pairs.filter(([a, b]) => candidates[a].get(rows[b].source_id) === 1 && candidates[b].get(rows[a].source_id) === 1);
+}
+
 export function diffFields(a, b) {
   const out = {};
   if (a.tz_mode === b.tz_mode) {
@@ -208,9 +227,8 @@ export function diffFields(a, b) {
 
 export function findConflicts(rows) {
   const out = [];
-  for (let i = 0; i < rows.length; i++) for (let j = i + 1; j < rows.length; j++) {
+  for (const [i, j] of uniqueSourcePairs(rows)) {
     let a = rows[i], b = rows[j];
-    if (!sameEvent(a, b)) continue;
     if (a.id > b.id) [a, b] = [b, a];
     const d = diffFields(a, b), f = Object.keys(d);
     if (f.length) out.push({ id: `${a.id}|${b.id}`, a_item: a.id, b_item: b.id, field: f[0], a_val: d[f[0]][0], b_val: d[f[0]][1], detail: d });
@@ -401,8 +419,14 @@ export async function listEvents(db, now, opts = {}) {
   for (const c of conflicts) for (const id of [c.a_item, c.b_item]) inConflict.set(id, c);
   // group reports of the same event from different sources
   const parent = live.map((_, i) => i);
+  const publishers = live.map(row => new Set([row.source_id]));
   const find = (i) => (parent[i] === i ? i : (parent[i] = find(parent[i])));
-  for (let i = 0; i < live.length; i++) for (let j = i + 1; j < live.length; j++) if (sameEvent(live[i], live[j])) parent[find(j)] = find(i);
+  for (const [i, j] of uniqueSourcePairs(live)) {
+    const a = find(i), b = find(j);
+    if (a === b || [...publishers[b]].some(source => publishers[a].has(source))) continue;
+    parent[b] = a;
+    for (const source of publishers[b]) publishers[a].add(source);
+  }
   const groups = new Map();
   live.forEach((r, i) => { const k = find(i); if (!groups.has(k)) groups.set(k, []); groups.get(k).push(r); });
   let events = [];

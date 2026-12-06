@@ -5,7 +5,11 @@
   var events=[],rejections=[],conflicts=[];
   if(!snapshot||snapshot.schemaVersion!==1||!Array.isArray(snapshot.events))rejections.push({eventId:null,error:'Invalid v1 catalogue'});
   else if(!snapshot.events.length)rejections.push({eventId:null,error:'Empty public catalogue is not a published snapshot'});
-  else snapshot.events.forEach(function(raw){try{events.push(contract.normalize(raw));}catch(error){rejections.push({eventId:raw&&raw.eventId||null,error:error.message});}});
+  else snapshot.events.forEach(function(raw){try{
+   var event=contract.normalize(raw),redirects=event.internalValidation.verifiedRedirectAliases;
+   if(redirects!==undefined&&(!Array.isArray(redirects)||redirects.some(function(id){return !/^(?:leekduck|hub):[a-z0-9-]+$/i.test(id)||event.aliases.indexOf(id)<0;})))throw Error('Invalid verified event redirect aliases');
+   events.push(event);
+  }catch(error){rejections.push({eventId:raw&&raw.eventId||null,error:error.message});}});
   var index=identity.reconcile(events);conflicts=index.conflicts;
   return {valid:!rejections.length&&!conflicts.length,events:events,index:index,diagnostics:{rejectedCount:rejections.length,rejections:rejections,conflicts:conflicts}};
  }
@@ -28,6 +32,19 @@
    event.sources.some(function(old){return old.url===source.url;})&&
    !replacement.sources.some(function(current){return current.url===source.url;});});
  }
+ // A source can put the old page back online as a separately dated occurrence.
+ // Only reverse a previously verified redirect alias when its own page returns.
+ function verifiedRedirectSplit(event,replacement,target,id){
+  if(!replacement||!target||replacement.eventId!==event.eventId||target.eventId!==id||
+     (event.internalValidation.verifiedRedirectAliases||[]).indexOf(id)<0||!target.schedule||!replacement.schedule||
+     target.internalValidation.collection!=='source-details')return false;
+  var parts=/^(leekduck|hub):([a-z0-9-]+)$/i.exec(id);
+  if(!parts)return false;
+  var domain=parts[1]==='leekduck'?'leekduck.com/events/':'pokemongohub.net/post/event/';
+  var page='https://'+domain+parts[2];
+  function isPage(source){return String(source.url||'').replace(/^https:\/\/www\./i,'https://').replace(/\/$/,'')===page;}
+  return target.sources.some(isPage)&&!replacement.sources.some(isPage);
+ }
  function prepare(candidate,previous){
   var next=validate(candidate),old=validate(previous);
   // Published history is retained, including expired/cancelled events. Canonical replacements
@@ -37,7 +54,7 @@
     var replacement=next.index.resolve(event.eventId);
     [event.eventId].concat(event.aliases||[]).forEach(function(id){
      var target=next.index.resolve(id);
-     if((!target||replacement!==target)&&!verifiedOccurrenceSplit(event,replacement,target,id))next.diagnostics.rejections.push({eventId:event.eventId,error:'Published event identity disappeared or changed target: '+id});
+     if((!target||replacement!==target)&&!verifiedOccurrenceSplit(event,replacement,target,id)&&!verifiedRedirectSplit(event,replacement,target,id))next.diagnostics.rejections.push({eventId:event.eventId,error:'Published event identity disappeared or changed target: '+id});
     });
    });
    next.diagnostics.rejectedCount=next.diagnostics.rejections.length;

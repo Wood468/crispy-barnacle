@@ -136,8 +136,14 @@ jobs:
           git add -- public/events-v1.json data/seen-events.json public/event-details.json public/world-events.json data/importer-report.json data/importer-lines.json public/costumes.json data/schedule-audit.json data/audit-alerted.json data/dup-audit.json data/event-aliases.json public/season.json public/account.js public/dash.js public/event-info.json public/data.json public/event-moves.json public/event-artwork.json public/artwork-manifest.json
           node scripts/validate-public-data.mjs
           if git diff --cached --quiet; then echo "No changes."; exit 0; fi
+          redirect_identity_changed=$(git show HEAD:public/events-v1.json | node -e '
+            const {readFileSync}=require("node:fs");
+            const {redirectIdentityChanged}=require("./scripts/event-experience/build-catalogue.cjs");
+            const read=file=>JSON.parse(readFileSync(file,"utf8"));
+            console.log(redirectIdentityChanged(read(0),read("public/events-v1.json")));
+          ')
           # The "updated" stamp alone is not worth a deploy: only commit when the facts changed.
-          if [ -n "$(git diff --cached --name-only -- public/img public/costumes.json public/season.json public/account.js public/dash.js public/event-info.json public/data.json public/event-moves.json)" ] || git diff --cached -U0 -- public/event-details.json public/world-events.json | grep -E '^[+-] ' | grep -vqE '"updated"'; then
+          if [ "$redirect_identity_changed" = 'true' ] || [ -n "$(git diff --cached --name-only -- public/img public/costumes.json public/season.json public/account.js public/dash.js public/event-info.json public/data.json public/event-moves.json)" ] || git diff --cached -U0 -- public/event-details.json public/world-events.json | grep -E '^[+-] ' | grep -vqE '"updated"'; then
             git commit -m "Event details: refresh from sources"
           else
             git commit -m "Event details: refresh stamp [skip ci]"

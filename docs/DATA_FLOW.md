@@ -121,6 +121,8 @@ flowchart TD
 
 **Multi-day encounters.** `scripts/importer/encounters.mjs` records sourced dates, named phases, and encounter methods. `public/event-contract.js` normalizes those activities and distinguishes date-only evidence from local-time schedules. `data/importer-report.json` records unresolved phases. Retain last-good dated encounters when a source becomes incomplete, and preserve explicitly shared pools. See [#953](https://github.com/Wood468/crispy-barnacle/pull/953) and [#956](https://github.com/Wood468/crispy-barnacle/pull/956).
 
+**Moved or overlapping occurrences.** For upcoming dated source details, a verified Leek Duck or Pokémon GO Hub page redirect can preserve an old event ID as an alias of the new occurrence. The catalogue requires one same-publisher destination and a consistent event family, location and time basis. Check `occurrenceReview` in `data/importer-report.json` for an ambiguous redirect or overlapping same-title source pages. When both occurrences are supported, keep their own dates and source links. Alias changes trigger a production deployment even if the detail payload is otherwise unchanged.
+
 ### 2. Research tasks
 
 | Item | Detail |

@@ -31,11 +31,39 @@ test('recovery dispatches only existing event-importer workflow on main', async 
   assert.equal(outcome.status, 'dispatched');
   assert.equal(calls.length, 2);
   assert.equal(calls[0].method, undefined);
-  assert.match(calls[0].url, /\/actions\/workflows\/event-importer\.yml\/runs\?per_page=10$/);
+  assert.match(calls[0].url, /\/actions\/workflows\/event-importer\.yml\/runs\?branch=main&per_page=10$/);
   assert.equal(calls[1].method, 'POST');
   assert.match(calls[1].url, /\/actions\/workflows\/event-importer\.yml\/dispatches$/);
   assert.deepEqual(JSON.parse(calls[1].body), { ref: 'main' });
   assert.ok(!JSON.stringify(outcome).includes('fixture-token'));
+});
+
+test('a persisted accepted dispatch prevents repeats while it is missing from run history', async () => {
+  let posts = 0;
+  const request = async (url, { method }) => {
+    if (method === 'POST') { posts++; return { ok: true, status: 204 }; }
+    return { ok: true, json: async () => ({ workflow_runs: [] }) };
+  };
+  const options = { repository: 'Wood468/crispy-barnacle', token: 'fixture', request, now };
+  const first = await recoverStaleImporter(stale, options);
+  const dispatchAt = { [stale.id]: first.acceptedAt };
+  assert.equal(first.acceptedAt, new Date(now).toISOString());
+  assert.equal((await recoverStaleImporter(stale, { ...options, dispatchAt, now: now + 36e5 })).reason, 'recent-accepted-dispatch');
+  assert.equal(posts, 1);
+  assert.equal((await recoverStaleImporter(stale, { ...options, dispatchAt, now: now + 2 * 36e5 })).status, 'dispatched');
+  assert.equal(posts, 2);
+});
+
+test('an unexpected branch or malformed result makes a recovery lookup inconclusive', async () => {
+  for (const history of [[{ ...run('completed', '2026-11-10T13:01:33Z'), head_branch: 'feature' }], [null], [{ status: 'completed' }], null]) {
+    const request = async (url, { method }) => {
+      assert.equal(method, undefined);
+      assert.equal(new URL(url).searchParams.get('branch'), 'main');
+      return { ok: true, json: async () => ({ workflow_runs: history }) };
+    };
+    const result = await recoverStaleImporter(stale, { repository: 'Wood468/crispy-barnacle', token: 'fixture', request, now });
+    assert.notEqual(result.status, 'dispatched');
+  }
 });
 test('read API failures, invalid repo and fresh state do not dispatch', async () => {
   let requests = 0;
