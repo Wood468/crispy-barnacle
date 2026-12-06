@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T19:32:51.450Z",
+ "updated": "2026-12-06T20:31:23.560Z",
  "jobs": [
   {
    "id": "event-importer.yml",
@@ -12,14 +12,14 @@
    "id": "source-watch.yml",
    "name": "Source feed watcher",
    "everyH": 3,
-   "lastSuccess": "2026-12-06T11:54:40.000Z",
-   "state": "stale"
+   "lastSuccess": "2026-12-06T20:31:04.000Z",
+   "state": "fresh"
   },
   {
    "id": "location-discovery.yml",
    "name": "Community location discovery",
    "everyH": 6,
-   "lastSuccess": "2026-12-06T07:24:28.000Z",
+   "lastSuccess": "2026-12-06T20:25:27.000Z",
    "state": "fresh"
   },
   {
@@ -75,7 +75,7 @@
    "id": "worker-cron",
    "name": "Worker hourly jobs",
    "everyH": 1,
-   "lastSuccess": "2026-12-06T19:30:46.958Z",
+   "lastSuccess": "2026-12-06T20:30:56.070Z",
    "state": "fresh",
    "detail": "Discord forwarding: nothing new"
   },
