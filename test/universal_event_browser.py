@@ -349,7 +349,7 @@ with sync_playwright() as p:
     assert lucky==['Deino','Gible','Piplup'],lucky
     assert page.locator('#evd .ue-activity-window').count()==2
     groups=page.locator('#evd [data-method="wild"] .ue-encounter-phase')
-    assert groups.locator('h5').all_inner_texts()==['Saturday featured Pokémon','Sunday featured Pokémon']
+    assert groups.locator('h5').all_text_contents()==['Saturday featured Pokémon','Sunday featured Pokémon']
     assert [group.locator('.ue-mon').count() for group in groups.all()]==[7,7]
     assert page.locator('#evd [data-method="other"] .ue-mon').count()==0
     assert 'to Sun' not in page.locator('#evd .ue-times').inner_text()
