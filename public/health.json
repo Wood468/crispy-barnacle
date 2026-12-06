@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-06T21:04:43.863Z",
+ "updated": "2026-12-06T21:21:07.467Z",
  "jobs": [
   {
    "id": "event-importer.yml",
    "name": "Event importer",
    "everyH": 1,
-   "lastSuccess": "2026-12-06T21:04:23.000Z",
+   "lastSuccess": "2026-12-06T21:20:42.000Z",
    "state": "fresh"
   },
   {
