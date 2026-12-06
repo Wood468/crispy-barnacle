@@ -52,14 +52,26 @@ function eventRaidTierHtml(tier){
  var a=t==='Raid'?'Raid encounter; tier not specified':t.replace(/([1-9])★/g,'$1 star')+' raid tier';
  return '<span class="ue-raid-tier-corner" aria-label="'+esc(a)+'"><img src="/ico/g/raid.webp" alt="" width="12" height="12" loading="lazy" decoding="async">'+esc(t)+'</span>';
 }
+function datedEncounterActivities(model){
+ var ids=new Set((model.encounters||[]).map(function(e){return e.activityId;}));
+ return (model.activities||[]).filter(function(a){return ids.has(a.id)&&(a.phaseDate||a.schedule)&&
+  (a.presentation==='schedule'||a.presentation==='rotation');}).sort(function(a,b){
+   return (a.schedule?a.schedule.start:a.phaseDate).localeCompare(b.schedule?b.schedule.start:b.phaseDate);
+ });
+}
 function gallery(model,ctx){
  var featOnce=false,byKey={};model.pokemon.forEach(function(p){byKey[p.key]=p;});
+ var dated=datedEncounterActivities(model),datedIds=new Set(dated.map(function(a){return a.id;}));
+ var byActivity=new Map(model.activities.map(function(a){return [a.id,a];}));
  return Object.keys(METHODS).map(function(method){
-  var seen=new Set(),cards=(model.groups[method]||[]).map(function(edge){
-   var p=byKey[edge.identityKey];if(!p)return '';
-   var activity=model.activities.find(function(a){return a.id===edge.activityId;}),activityLabel=activity&&(activity.title||activity.name);
+  var seen=new Set(),groups=new Map();
+  (model.groups[method]||[]).forEach(function(edge){
+   var groupId=datedIds.has(edge.activityId)?edge.activityId:'';
+
+   var p=byKey[edge.identityKey];if(!p)return;
+   var activity=byActivity.get(edge.activityId),activityLabel=activity&&(activity.title||activity.name);
    var key=galleryDisplayIdentity(p)+'|'+edge.activityId+'|'+(edge.access&&edge.access!=='all'&&edge.access!=='unknown'?edge.access:'');
-   if(seen.has(key))return '';seen.add(key);
+   if(seen.has(key))return;seen.add(key);
    var name=ctx.nameFor?ctx.nameFor(p):p.name||p.speciesId,label=p.label;
    var conflict=(model.internalValidation&&model.internalValidation.conflicts||[]).some(function(c){return c.field==='shiny'&&c.identityKey===p.key;});
    var signals=[];
@@ -80,9 +92,17 @@ function gallery(model,ctx){
    var raidCp=method==='raid'?eventRaidCpHtml(name,null):'';
    if(mighty)signals.unshift('<span class="ue-signal">Mighty Pokémon</span>');
    var short=({wild:'Wild',raid:'Raid',max:'Max Battle',egg:'Egg',incense:'Incense',research:'Research',lure:'Lure',photobomb:'Snapshot',other:'Featured'})[method];var info={name:name,method:short,badge:km?km+' km egg':stars?stars+'-star raid':'',meta:meta,signals:signals.map(function(x){return x.replace(/<[^>]+>/g,'');}),form:kind};
-   var feat=!!(p.debut||p.boostedShiny),tag=feat&&!featOnce;if(tag)featOnce=true;return '<button type="button" class="ue-mon'+(feat?' ue-mon-featured':'')+'" data-identity="'+esc(p.key)+'" data-info="'+esc(JSON.stringify(info))+'" aria-haspopup="dialog" aria-label="'+esc((mighty?'Mighty ':'')+name+(p.costumeId&&label?' ('+label+')':'')+', '+(info.badge||short)+'. Show details')+'">'+(tag?'<span class="ue-feat-tag">Featured</span>':'')+(mighty?'<span class="ue-mighty-corner" aria-hidden="true">!!!</span>':'')+raidTier+(method==='egg'&&km?'<span class="ue-egg-corner ue-egg-'+esc(km)+'" aria-hidden="true"><img src="/ico/g/egg-'+esc(km)+'km.webp" alt="" loading="lazy" decoding="async" width="20" height="20"></span>':method==='incense'?'<span class="ue-incense-corner" aria-hidden="true"><img src="/ico/incense.webp" alt="" loading="lazy" decoding="async" width="20" height="20"></span>':'')+'<span class="ue-mon-art">'+art+'</span><b>'+esc(name)+'</b>'+raidCp+(p.costumeId&&label?'<small class="ue-costume">'+esc(label)+'</small>':'')+badge+(signals.length?'<span class="ue-signals">'+signals.join('')+'</span>':'')+'</button>';
+   var feat=!!(p.debut||p.boostedShiny),tag=feat&&!featOnce;if(tag)featOnce=true;var card='<button type="button" class="ue-mon'+(feat?' ue-mon-featured':'')+'" data-identity="'+esc(p.key)+'" data-info="'+esc(JSON.stringify(info))+'" aria-haspopup="dialog" aria-label="'+esc((mighty?'Mighty ':'')+name+(p.costumeId&&label?' ('+label+')':'')+', '+(info.badge||short)+'. Show details')+'">'+(tag?'<span class="ue-feat-tag">Featured</span>':'')+(mighty?'<span class="ue-mighty-corner" aria-hidden="true">!!!</span>':'')+raidTier+(method==='egg'&&km?'<span class="ue-egg-corner ue-egg-'+esc(km)+'" aria-hidden="true"><img src="/ico/g/egg-'+esc(km)+'km.webp" alt="" loading="lazy" decoding="async" width="20" height="20"></span>':method==='incense'?'<span class="ue-incense-corner" aria-hidden="true"><img src="/ico/incense.webp" alt="" loading="lazy" decoding="async" width="20" height="20"></span>':'')+'<span class="ue-mon-art">'+art+'</span><b>'+esc(name)+'</b>'+raidCp+(p.costumeId&&label?'<small class="ue-costume">'+esc(label)+'</small>':'')+badge+(signals.length?'<span class="ue-signals">'+signals.join('')+'</span>':'')+'</button>';
+   if(!groups.has(groupId))groups.set(groupId,[]);
+   groups.get(groupId).push(card);
+  });
+  var headings=dated.filter(function(a){return groups.has(a.id);});
+  var cards=headings.concat(groups.has('')?[null]:[]).map(function(a){
+   var grid='<div class="ue-gallery">'+groups.get(a?a.id:'').join('')+'</div>';
+   if(!headings.length)return grid;
+   return '<section class="ue-encounter-phase"'+(a?' data-activity="'+esc(a.id)+'"':'')+'><h5 class="ue-mini-h">'+esc(a?(a.title||a.name):'Other encounters')+'</h5>'+grid+'</section>';
   }).join('');
-  return cards?'<div class="ue-method" data-method="'+method+'">'+(method==='other'&&Object.keys(model.groups).every(function(k){return k==='other'||!model.groups[k].length;})?'':'<h4>'+METHODS[method]+'</h4>')+'<div class="ue-gallery">'+cards+'</div></div>':'';
+  return cards?'<div class="ue-method" data-method="'+method+'">'+(method==='other'&&Object.keys(model.groups).every(function(k){return k==='other'||!model.groups[k].length;})?'':'<h4>'+METHODS[method]+'</h4>')+cards+'</div>':'';
  }).join('');
 }
 
@@ -296,7 +316,41 @@ function tickets(items,ctx){
 var BONUS_ICONS=[[/stardust/i,'/ico/dust.webp'],[/\bxp\b|experience/i,'/ico/xp.webp'],[/candy/i,'/ico/candy.webp'],[/incense/i,'/ico/incense.webp'],[/\btrade|trading/i,'/ico/trade.webp'],[/shiny/i,'/ico/shiny.webp'],[/raid pass/i,'/ico/g/raidpass.webp'],[/lucky/i,'/ico/g/lucky.webp'],[/\b12 ?km|12-km/i,'/ico/g/egg-12km.webp'],[/\b10 ?km|10-km/i,'/ico/g/egg-10km.webp'],[/\b7 ?km/i,'/ico/g/egg-7km.webp'],[/\b5 ?km/i,'/ico/g/egg-5km.webp'],[/\b2 ?km/i,'/ico/g/egg-2km.webp'],[/egg|hatch/i,'/ico/egg.webp'],[/mega/i,'/ico/g/mega.webp'],[/raid/i,'/ico/g/raid.webp'],[/shadow/i,'/ico/g/shadow.webp'],[/ticket|pass\b/i,'/ico/pass.webp'],[/medal|research|avatar|background|power spot|lure/i,'/ico/g/event.webp']];
 /* Real bonuses (a gain or multiplier) versus conditions, access rules and disclaimers. Wording is never changed, only grouped. */
 var NOTE_RE=/not guaranteed|\bmay\b|subject to|separate(?:ly)?\b|requires?\b|only if|begin when you claim|last through|local time on|ticket holders (?:receive these benefits|at the)|terms|disclaimer|unavailable|while supplies/i;
-function bonusClass(t){return NOTE_RE.test(t)?'note':'bonus';}
+// These equivalent phrases occur in the curated summaries and article text.
+// Keep any explicit window on the display row and retain distinct windows.
+var BONUS_WORDS={one:'1',two:'2',three:'3'};
+function bonusIdentity(text){
+ var key=text.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/×/g,'x').replace(/[.*]+$/,'').trim();
+ var scope='',window=/\s+\(([^()]*\b(?:am|pm|local time)\b[^()]*)\)$/.exec(key);
+ if(window){scope=window[1];key=key.slice(0,window.index);}
+ var m=/^(\d+(?:\.\d+)?)x\s+(?:catch (xp|stardust|candy)|(xp|stardust|candy) for catching pokemon)$/.exec(key);
+ if(m)return {effect:'catch '+(m[2]||m[3])+' '+m[1],scope:scope};
+ m=/^(\d+(?:\.\d+)?)x\s+(?:candy xl chance \(level (\d+)\+\)|chance for trainers level (\d+) and up to receive candy xl from catching pokemon)$/.exec(key);
+ if(m)return {effect:'catch candy xl '+m[1]+' level '+(m[2]||m[3]),scope:scope};
+ if(/^(?:half egg hatch distance|1\/2 hatch distance when eggs are placed into incubators during the event period)$/.test(key))return {effect:'half egg distance',scope:scope};
+ if(/^(?:trades cost 50% less stardust|trades made during the event will require 50% less stardust)$/.test(key))return {effect:'half trade stardust',scope:scope};
+ m=/^up to (\d+|one|two|three) special trades? (?:a day|can be made per day)$/.exec(key);
+ if(m)return {effect:'daily special trades '+(BONUS_WORDS[m[1]]||m[1]),scope:scope};
+ m=/^(\d+)-hours? (incense|lures?)$/.exec(key);
+ if(m)return {effect:(m[2]==='incense'?'incense':'lure')+' hours '+m[1],scope:scope};
+ m=/^(incense \(excluding daily adventure incense\)|lure modules) activated during the event will last for (\d+|one|two|three) hours?$/.exec(key);
+ if(m)return {effect:(m[1].indexOf('incense')===0?'incense':'lure')+' hours '+(BONUS_WORDS[m[2]]||m[2]),scope:scope};
+ return null;
+}
+function publishedBonuses(model){
+ var buckets=new Map(),conflicts=model.internalValidation&&model.internalValidation.conflicts||[];
+ (model.bonuses||[]).forEach(function(row){
+  var text=value(row);if(!text||conflicts.some(function(c){return c.a&&c.a.text===text||c.b&&c.b.text===text;}))return;
+  var claim=bonusIdentity(text),key=claim?'effect:'+claim.effect:'text:'+text.toLowerCase().replace(/[.*]+$/,'').trim(),scope=claim?claim.scope:'';
+  if(!buckets.has(key))buckets.set(key,new Map());
+  var rows=buckets.get(key),prior=rows.get(scope);
+  if(!prior||(row.status==='official'&&prior.status!=='official'))rows.set(scope,row);
+ });
+ return Array.from(buckets.values()).flatMap(function(rows){
+  return rows.size>1?Array.from(rows).filter(function(pair){return pair[0];}).map(function(pair){return pair[1];}):Array.from(rows.values());
+ });
+}
+function bonusClass(t){return !bonusIdentity(t)&&NOTE_RE.test(t)?'note':'bonus';}
 function bonusIcon(t){for(var i=0;i<BONUS_ICONS.length;i++)if(BONUS_ICONS[i][0].test(t))return BONUS_ICONS[i][1];return '/ico/g/powerup.webp';}
 function bonusBody(t){var m=/^(\d+(?:\.\d+)?x|half|up to \d+)\s+(.*)$/i.exec(t);return m?'<b class="ue-bonus-mult">'+esc(m[1])+'</b> <span>'+esc(m[2])+'</span>':'<span>'+esc(t)+'</span>';}
 function bonusCard(b,ctx){
@@ -494,7 +548,7 @@ function render(model,ctx){ctx=ctx||{};var view=V.project(model),fields=model.in
  var galleryOnly=!ctx.rotationHtml&&model.encounters.every(function(e){return e.method==='other';});
  body.encounters=section('evd-pokemon',galleryOnly?'Featured Pokémon':'Pokémon',(ctx.rotationHtml||'')+gallery(model,ctx));
  if(!model.bonuses.length&&!ctx.moves)body.encounters=body.encounters.replace('<h3 class="sec2">','<h3 class="sec2" id="evd-highlights">');
- var bonusList=model.bonuses.filter(function(b){var t=value(b);return t&&!(model.internalValidation&&model.internalValidation.conflicts||[]).some(function(c){return c.a&&c.a.text===t||c.b&&c.b.text===t;});});
+ var bonusList=publishedBonuses(model);
  var realB=bonusList.filter(function(b){return bonusClass(value(b))==='bonus';}),noteB=bonusList.filter(function(b){return bonusClass(value(b))!=='bonus';});
  body.bonuses=section('evd-highlights','Event bonuses',(realB.length?'<div class="ue-bonuses">'+realB.map(function(b){return bonusCard(b,ctx);}).join('')+'</div>':'')+(noteB.length?'<div class="ue-notes"><h4 class="ue-mini-h">Conditions &amp; notes</h4><ul>'+noteB.map(function(b){return '<li class="ue-note">'+esc(value(b))+'</li>';}).join('')+'</ul></div>':''));if(!/class="ue-(bonus|note)/.test(body.bonuses))body.bonuses='';
  body.rotations=section('evd-rotations','Rotations',scheduledActivities(model,ctx,'rotation'));
@@ -550,5 +604,5 @@ function render(model,ctx){ctx=ctx||{};var view=V.project(model),fields=model.in
  var secs=sections.map(function(t){return '<section class="evd-sec" id="evd-s-'+t.id+'" aria-labelledby="evd-h-'+t.id+'" data-sec="'+t.id+'"><h2 class="evd-sec-h" id="evd-h-'+t.id+'" tabindex="-1">'+esc(t.label)+(t.id==='research'?' <small class="m evd-count">'+(view.researchTasks?view.researchTasks+(view.researchTasks===1?' task':' tasks'):'no tasks listed yet')+'</small>':'')+'</h2>'+dedupe(t.html)+'</section>';}).join('');
  return (ctx.toolbar||'')+hero+nav+'<div class="evd-sections">'+secs+'</div>';
 }
-return {render:render,gallery:gallery,shinyBoostOverview:shinyBoostOverview,rotations:function(model,ctx){return scheduledActivities(model,ctx,'rotation');},raidDayRosters:raidDayRosters,eggKm:eggKm};
+return {render:render,gallery:gallery,datedEncounterActivities:datedEncounterActivities,publishedBonuses:publishedBonuses,shinyBoostOverview:shinyBoostOverview,rotations:function(model,ctx){return scheduledActivities(model,ctx,'rotation');},raidDayRosters:raidDayRosters,eggKm:eggKm};
 }));

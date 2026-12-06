@@ -320,12 +320,22 @@ with sync_playwright() as p:
     # Real published data: a two-day Community Day shows each featured Pokémon once, under its own day.
     context=browser.new_context(viewport={'width':390,'height':900},timezone_id='Australia/Melbourne',service_workers='block')
     context.route('**/api/**',api)
+    december='leekduck:december-communityday2026'
+    feed=[{'id':december,'name':'December Community Day 2026','type':'community-day',
+        'start':'2026-12-12T14:00:00.000','end':'2026-12-13T17:00:00.000','tzMode':'local',
+        'scope':'worldwide_local','status':'community_reported',
+        'featured':[{'name':'Inteleon','role':'spawn'},{'name':'Cinderace','role':'spawn'}],
+        'bonuses':['2x Catch XP']}]
+    feed.extend({'id':f'synthetic-future-padding-{i}','name':f'Synthetic Future Event {i}','type':'event',
+        'start':f'2050-01-{i:02}T13:00','end':f'2050-01-{i:02}T14:00'}
+        for i in range(1,10))
+    context.route('**/api/events',lambda route:route.fulfill(json={'enabled':True,'events':feed,'sources':[]}))
     context.route(re.compile(r'^https://fonts\.'),lambda r:r.fulfill(body='',content_type='text/css'))
     context.route(re.compile(r'googleusercontent|/img/ext/|/infographics/'),lambda r:r.fulfill(status=404,body=''))
     page=context.new_page();page.clock.install(time='2026-12-10T12:00:00+11:00')
     page.goto(BASE+'/',wait_until='domcontentloaded')
-    page.wait_for_function('!!window.GODETAIL&&GOEventRegistry.settled()')
-    page.evaluate("GODETAIL.open('cur:deccd')")
+    page.wait_for_function("!!window.GODETAIL&&GOEventRegistry.settled()&&GODASH.eventsState()==='live'")
+    page.locator(f'#today-v1 [data-open="{december}"]').click()
     page.wait_for_function("document.getElementById('evd-t')?.textContent==='December Community Day'")
     page.evaluate("document.querySelectorAll('#evd [role=tabpanel]').forEach(p=>p.hidden=false)")
     page.wait_for_function("document.querySelectorAll('#evd [data-method=\"wild\"] .ue-mon').length>0")
@@ -338,5 +348,11 @@ with sync_playwright() as p:
     lucky=sorted(t['name'] for t in tiles if any("lucky" in s for s in t['signals']))
     assert lucky==['Deino','Gible','Piplup'],lucky
     assert page.locator('#evd .ue-activity-window').count()==2
+    groups=page.locator('#evd [data-method="wild"] .ue-encounter-phase')
+    assert groups.locator('h5').all_inner_texts()==['Saturday featured Pokémon','Sunday featured Pokémon']
+    assert [group.locator('.ue-mon').count() for group in groups.all()]==[7,7]
+    assert page.locator('#evd [data-method="other"] .ue-mon').count()==0
+    assert 'to Sun' not in page.locator('#evd .ue-times').inner_text()
+    assert page.locator('#evd .ue-bonus-t').filter(has_text=re.compile(r'XP for catching Pokémon|Catch XP')).count()==1
     print('PASS December Community Day shows 14 featured Pokémon grouped by day, rare ones labelled')
     context.close();browser.close()

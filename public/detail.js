@@ -166,11 +166,12 @@
   }
   /* "From the sources": what several write-ups say about the event, compared. Each line shows how many sources agree. */
   var CATS = [['tickets', 'Tickets and passes'], ['bonuses', 'Bonuses'], ['featured', 'Wild and featured'], ['raids', 'Raids and Max'], ['eggs', 'Eggs'], ['research', 'Research'], ['shiny', 'Shiny'], ['moves', 'Moves'], ['costumes', 'Costumes'], ['dates', 'Dates and times']];
-  function findDetails(ev) {
+  function findDetails(ev, snapshot) {
     var D = DATA.details || {}, ids = [];
     if (ev && ev.season && ev.season.detailId) ids.push(ev.season.detailId);
     if (ev && ev.id) { ids.push(ev.id); if(String(ev.id).indexOf('cur:')===0)ids.push(String(ev.id).slice(4)); }
     if (ev && Array.isArray(ev.detailIds)) ids = ids.concat(ev.detailIds);
+    if (snapshot) ids.push(snapshot.eventId);
     // Registry-only event links can open a canonical event that has fallen
     // outside Today/Schedule's current window. The generic registry display
     // model does not carry the curated record's detailIds, even when the
@@ -589,6 +590,12 @@
       }else{
         var pub=model.internalValidation&&model.internalValidation.legacyDates||{};
         if(/^\d{4}-\d{2}-\d{2}$/.test(pub.start||'')){var vd=TL.venueDays(pub.start,pub.end||pub.start,vz,viewer);h=row(vz?'Event local dates ('+vd.venueLabel+')':'Dates',vd.days)+(vd.viewerLine?row('Your time',vd.viewerLine):'')+row('Hours','Event times to be confirmed');}
+        var phases=GOEventComponents.datedEncounterActivities(model);
+        var days=Array.from(new Set(phases.map(function(a){return a.phaseDate||a.schedule.start.slice(0,10);})));
+        if(days.length>1&&phases.every(function(a){return a.schedule&&a.schedule.timeBasis==='player-local'&&a.schedule.start.slice(0,10)===a.schedule.end.slice(0,10);})){
+          var format=new Intl.DateTimeFormat('en-AU',{timeZone:'UTC',weekday:'short',day:'numeric',month:'short'});
+          h=row('Dates',days.map(function(day){return format.format(new Date(day+'T12:00:00Z'));}).join(' and ')+' · local time');
+        }
       }
     }catch(error){h='';}
     if(!h){var fw=eventWindow(model,ev);if(fw)h=row('When',fw);}
@@ -601,7 +608,8 @@
     var priced=(model.tickets||[]).filter(function(t){return t&&t.price&&Number.isFinite(t.price.amount)&&/^[A-Z]{3}$/.test(t.price.currency);})[0];
     if(priced){try{facts.push(['Ticket',new Intl.NumberFormat('en-AU',{style:'currency',currency:priced.price.currency,currencyDisplay:'code'}).format(priced.price.amount)]);}catch(e){}}
     else if((model.tickets||[]).length)facts.push(['Tickets','Optional']);
-    if((model.bonuses||[]).length)facts.push(['Bonuses',String(model.bonuses.length)]);
+    var bonuses=GOEventComponents.publishedBonuses(model);
+    if(bonuses.length)facts.push(['Bonuses',String(bonuses.length)]);
     var rtasks=window.GOEventView?GOEventView.researchTaskCount(model.research):0;
     if(rtasks)facts.push(['Research',rtasks+(rtasks===1?' task':' tasks')]);else if((model.research||[]).length)facts.push(['Research','No tasks listed yet']);
     var h=facts.length?'<ul class="ue-factchips" aria-label="At a glance">'+facts.map(function(f){return '<li><span>'+esc(f[0])+'</span><b>'+esc(f[1])+'</b></li>';}).join('')+'</ul>':'';
@@ -624,8 +632,12 @@
   var currentEv=null;
   function render(ev) {
     if(!window.GOEventAdapter || !window.GOEventComponents) return renderLegacy(ev);
-    var d=findDetails(ev)||{}, info=findInfo(ev)||{}, snapshot=(DATA.catalogue||[]).find(function(item){return item.eventId===ev.id || item.eventId===String(ev.id).replace(/^cur:/,'') || (item.aliases||[]).indexOf(ev.id)>=0;});
-    var model=window.GOEventAdapter.adapt(ev.universalModel || Object.assign({},ev,{id:snapshot?snapshot.eventId:ev.id}),d,info);
+    var snapshot=(DATA.catalogue||[]).find(function(item){return item.eventId===ev.id || item.eventId===String(ev.id).replace(/^cur:/,'') || (item.aliases||[]).indexOf(ev.id)>=0;});
+    var d=findDetails(ev,snapshot)||{},info=findInfo(ev)||{};
+    // The canonical roster has explicit phases. The live feed's flat artwork list
+    // cannot supplement it: that list can include move-only evolutions.
+    var scoped=snapshot&&GOEventComponents.datedEncounterActivities(snapshot).length?snapshot:null;
+    var model=window.GOEventAdapter.adapt(scoped||ev.universalModel||Object.assign({},ev,{id:snapshot?snapshot.eventId:ev.id}),d,info);
     if(snapshot && snapshot.eventId===model.eventId)model=window.GOEventAdapter.retain(snapshot,model);
     // The Coin Bag emits Roaming Form. Repair the one generic base-form
     // source card after catalogue retention without changing saved Collection.
