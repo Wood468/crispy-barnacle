@@ -2612,7 +2612,9 @@ with sync_playwright() as p:
         # fresh.js calls a snapshot stale after 72 hours; set the clock 4 days past asOf.
         _dt=__import__('datetime'); ASOF=json.load(open('public/data.json',encoding='utf-8'))['asOf']
         old_clock=(_dt.datetime.strptime(ASOF,'%d %b %Y')+_dt.timedelta(days=4,hours=12)).strftime('%Y-%m-%dT%H:%M:%S+11:00')
-        pg=fpage(api([],{},enabled=False),clock=old_clock); line=pg.inner_text('#fresh-line')
+        # Keep the importer's own age out of it: an old event-details.json takes over this line.
+        recent_details={'**/event-details.json':(json.dumps({'updated':old_clock,'events':{}}),200)}
+        pg=fpage(api([],{},enabled=False),clock=old_clock,extra=recent_details); line=pg.inner_text('#fresh-line')
         check('live feed off: names the snapshot date and warns when the snapshot is old', 'Live feed not connected' in line and 'as of '+ASOF in line and 'snapshot may be stale' in line and not _re.search(r'\d+:\d\d (am|pm)',line), line)
         pg=page(extra={'**/api/sources':('{}',500)}); pg.wait_for_selector('#fresh-line:not([hidden])'); line=pg.inner_text('#fresh-line')
         check('server unreachable: says freshness cannot be checked, no refresh time', 'Could not reach the server' in line and not _re.search(r'\d+:\d\d (am|pm)',line), line)
@@ -4166,6 +4168,8 @@ with sync_playwright() as p:
     if on('c'):
         # Purchase Planner: ticket availability is sourced, registration is not called a sale, and official links remain touch-sized.
         ticket_data = json.loads((ROOT / 'public' / 'tickets-external.json').read_text())
+        # Only the two Wild Area entries these checks describe; tickets added later must not change the result.
+        ticket_data['items'] = [x for x in ticket_data['items'] if x['id'] in ('wild-area-sendai','wild-area-mexico-city')]
         ticket_log = json.dumps({'updated':'2026-11-03T00:00:00Z','watchStart':'2026-10-01T00:00:00Z','items':[]})
         ticket_api = json.dumps({'enabled':True,'events':[ev('ticket-fixture-%d'%i,'Ticket fixture %d'%i,'event','2026-11-01T10:00:00','2026-11-08T20:00:00','confirmed') for i in range(10)]})
         ticket_extra = {'**/tickets-external.json':(json.dumps(ticket_data),200),'**/store-log.json':(ticket_log,200)}
