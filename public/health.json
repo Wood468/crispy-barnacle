@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T01:46:33.251Z",
+ "updated": "2026-12-06T02:21:39.783Z",
  "jobs": [
   {
    "id": "event-importer.yml",
@@ -12,7 +12,7 @@
    "id": "source-watch.yml",
    "name": "Source feed watcher",
    "everyH": 3,
-   "lastSuccess": "2026-12-05T20:30:18.000Z",
+   "lastSuccess": "2026-12-06T02:21:07.000Z",
    "state": "fresh"
   },
   {
@@ -47,7 +47,7 @@
    "id": "nudge.yml",
    "name": "Daily nudge",
    "everyH": 24,
-   "lastSuccess": "2026-12-05T02:32:57.000Z",
+   "lastSuccess": "2026-12-06T01:49:07.000Z",
    "state": "fresh"
   },
   {
