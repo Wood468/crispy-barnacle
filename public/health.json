@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T01:31:50.388Z",
+ "updated": "2026-12-07T01:56:45.718Z",
  "jobs": [
   {
    "id": "event-importer.yml",
@@ -34,8 +34,8 @@
    "id": "g47ix-infographics.yml",
    "name": "Infographic check",
    "everyH": 2,
-   "lastSuccess": "2026-12-06T18:27:03.000Z",
-   "state": "stale"
+   "lastSuccess": "2026-12-07T01:41:08.000Z",
+   "state": "fresh"
   },
   {
    "id": "store-watch.yml",
