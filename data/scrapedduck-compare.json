@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T20:30:13.406Z",
+ "updated": "2026-12-07T02:33:41.433Z",
  "state": "ok",
  "scrapedDuckEvents": 68,
  "missingHere": [
@@ -20,11 +20,6 @@
    "id": "w-pokemon-fossil-museum-2026",
    "name": "Pokemon Fossil Museum 2026",
    "start": "2026-05-22"
-  },
-  {
-   "id": "w-pokemon-jet-red-collaboration-event",
-   "name": "Pokemon Jet Red Collaboration Event",
-   "start": "2026-07-28"
   },
   {
    "id": "w-pok-mon-jet-red-collaboration",
@@ -77,9 +72,74 @@
    "start": "2026-11-07"
   },
   {
+   "id": "w-summer-splash-southern-hemisphere",
+   "name": "Pokémon GO Summer Splash: Southern Hemisphere",
+   "start": "2026-12-07"
+  },
+  {
+   "id": "w-summer-splash-melbourne",
+   "name": "Pokémon GO Summer Splash: Melbourne",
+   "start": "2026-12-07"
+  },
+  {
+   "id": "w-summer-splash-buenos-aires",
+   "name": "Pokémon GO Summer Splash: Buenos Aires",
+   "start": "2026-12-07"
+  },
+  {
+   "id": "w-summer-splash-rio-de-janeiro",
+   "name": "Pokémon GO Summer Splash: Rio de Janeiro",
+   "start": "2026-12-07"
+  },
+  {
+   "id": "w-summer-splash-santiago",
+   "name": "Pokémon GO Summer Splash: Santiago",
+   "start": "2026-12-07"
+  },
+  {
    "id": "w-pok-mon-30th-anniversary-mall-exploration-sm-north",
    "name": "Pokémon 30th Anniversary Mall Exploration: SM North EDSA",
    "start": "2026-12-10"
+  },
+  {
+   "id": "w-pikachus-indonesia-journey-jakarta",
+   "name": "Pikachu's Indonesia Journey: Jakarta",
+   "start": "2026-12-10"
+  },
+  {
+   "id": "w-ana-blue-pokemon-jet-chubu-centrair",
+   "name": "ANA Blue Pokémon Jet: Chubu Centrair",
+   "start": "2026-12-11"
+  },
+  {
+   "id": "w-ana-blue-pokemon-jet-noto",
+   "name": "ANA Blue Pokémon Jet: Noto",
+   "start": "2026-12-11"
+  },
+  {
+   "id": "w-ana-blue-pokemon-jet-hiroshima",
+   "name": "ANA Blue Pokémon Jet: Hiroshima",
+   "start": "2026-12-11"
+  },
+  {
+   "id": "w-ana-blue-pokemon-jet-okayama",
+   "name": "ANA Blue Pokémon Jet: Okayama",
+   "start": "2026-12-11"
+  },
+  {
+   "id": "w-ana-blue-pokemon-jet-osaka-itami",
+   "name": "ANA Blue Pokémon Jet: Osaka Itami",
+   "start": "2026-12-11"
+  },
+  {
+   "id": "w-ana-blue-pokemon-jet-kansai",
+   "name": "ANA Blue Pokémon Jet: Kansai",
+   "start": "2026-12-11"
+  },
+  {
+   "id": "w-ana-blue-pokemon-jet-kobe",
+   "name": "ANA Blue Pokémon Jet: Kobe",
+   "start": "2026-12-11"
   },
   {
    "id": "w-pok-mon-run-30-jakarta",

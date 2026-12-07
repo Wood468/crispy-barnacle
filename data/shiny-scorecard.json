@@ -1,9 +1,35 @@
 {
- "updated": "2026-12-05T20:30:13.292Z",
- "claims": 2,
- "official": 2,
+ "updated": "2026-12-07T02:33:41.250Z",
+ "claims": 7,
+ "official": 7,
  "communityOnly": 0,
  "unsourced": 0,
  "score": 100,
- "issues": []
+ "issues": [
+  {
+   "event": "clone",
+   "issue": "costume pikachu|clone is described as shiny-capable but has no shiny picture",
+   "level": "info"
+  },
+  {
+   "event": "clone",
+   "issue": "costume venusaur|clone is described as shiny-capable but has no shiny picture",
+   "level": "info"
+  },
+  {
+   "event": "clone",
+   "issue": "costume charizard|clone is described as shiny-capable but has no shiny picture",
+   "level": "info"
+  },
+  {
+   "event": "clone",
+   "issue": "costume blastoise|clone is described as shiny-capable but has no shiny picture",
+   "level": "info"
+  },
+  {
+   "event": "clone",
+   "issue": "costume mewtwo|armored still has no picture; event starts 2026-12-19",
+   "level": "info"
+  }
+ ]
 }
