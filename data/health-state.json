@@ -1,15 +1,27 @@
 {
  "alerted": [
+  "event-importer.yml",
   "g47ix-infographics.yml",
   "ai-heartbeat-pipeline"
  ],
  "alertAt": {
+  "g47ix-infographics.yml": "2026-12-07T00:14:55.710Z",
   "ai-heartbeat-pipeline": "2026-12-06T19:23:51.295Z",
-  "g47ix-infographics.yml": "2026-12-07T00:14:55.710Z"
+  "event-importer.yml": "2026-12-07T01:31:50.342Z"
  },
  "unmatched": [],
  "aiAlertAt": {},
- "criticalIncident": null,
+ "criticalIncident": {
+  "key": "event-importer",
+  "firstSeen": "2026-12-07T01:31:50.367Z",
+  "firstAckAt": null,
+  "lastAckAt": null,
+  "lastAttemptAt": null,
+  "escalated": false,
+  "lastBadAt": "2026-12-07T01:31:50.367Z",
+  "recovering": false,
+  "reason": "importer-failed"
+ },
  "healthDigest": null,
  "parityProblemSince": null,
  "recoveryDispatchAt": {
