@@ -101,7 +101,6 @@ async function workerRow() {
 // The scheduled AI checks end by leaving a dated marker (ai-hb-<name>-<time>); its date is when they last finished.
 export const AI_TASKS = [
   { id: "ai-heartbeat-event-check", name: "AI event check", everyH: 168, staleAfterH: 216 },
-  { id: "ai-heartbeat-pipeline", name: "AI picture matching", everyH: 24 },
   { id: "ai-heartbeat-shiny", name: "AI shiny and costume check", everyH: 96, staleAfterH: 120 },
 ];
 // Newest heartbeat for a task. The AI tasks leave a marker named ai-hb-<name>-<YYYYMMDDHHMM> (UTC) each run, never moving or force-pushing anything.

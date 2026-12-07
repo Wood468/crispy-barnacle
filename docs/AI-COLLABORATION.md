@@ -11,7 +11,7 @@ Related coordination issue: #189
 - Do not add a framework, bundler, paid API service, or new infrastructure without explicit approval.
 - Never commit secrets, PINs, tokens, credentials, or private user data.
 - Do not merge or manually deploy changes, change production data/secrets/configuration, or alter D1 schema/migrations without explicit approval.
-- Exception, approved by the owner: the scheduled AI tasks (event check, picture matching, shiny/costume check) keep opening and merging their own data-only pull requests once tests pass.
+- Exception, approved by the owner: the scheduled AI tasks (event check, shiny/costume check) keep opening and merging their own data-only pull requests once tests pass.
 - Exception, approved by the owner (2026-10-17): Claude may run the project's workflows (importer, discord sync, infographics, health) and merge pull requests itself, without asking each time, once tests pass and checks are green. Still needs explicit approval: secrets, PINs, D1 schema/migrations, the Worker's own cron, manual deploys, and changes that could damage production data. Every run and merge is recorded in the issue/PR handover.
 - Scheduled-task behaviour (prompts, timing, what a run does) may be changed by Claude or ChatGPT without asking first, provided the change is recorded in the relevant issue/PR handover and does not touch secrets, D1, or the Worker's own cron.
 - A successful GitHub Actions run is not, by itself, proof that the live deployment is healthy.
