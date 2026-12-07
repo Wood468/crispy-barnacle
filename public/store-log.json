@@ -1,6 +1,6 @@
 {
  "watchStart": "2026-10-13T06:44:45.476Z",
- "updated": "2026-12-07T13:27:50.254Z",
+ "updated": "2026-12-07T22:52:48.601Z",
  "items": [
   {
    "name": "GO Pass Deluxe: December + 10 Ranks",
@@ -12,7 +12,20 @@
    "href": "/purchase/item/web-event-pass-plusrank-december-26",
    "endsAt": null,
    "firstSeen": "2026-12-01T02:05:34.761Z",
-   "lastSeen": "2026-12-07T13:27:50.254Z",
+   "lastSeen": "2026-12-07T22:52:48.601Z",
+   "goneAt": null
+  },
+  {
+   "name": "December Community Day 2026 Ultra Ticket Box",
+   "image": "https://assets.pgo.webstore.nianticlabs.com/pgo/image_variants/v1/sku_assets/bundle.general2.small.1-0c8100e6a708/w256.webp",
+   "imageStatus": "unverified-remote",
+   "price": "A$7.99",
+   "section": "LIMITED_TIME",
+   "slug": "web-december-cd-26-ticket-box",
+   "href": "/purchase/item/web-december-cd-26-ticket-box",
+   "endsAt": "2026-12-14T22:52:48.601Z",
+   "firstSeen": "2026-12-07T22:52:48.601Z",
+   "lastSeen": "2026-12-07T22:52:48.601Z",
    "goneAt": null
   },
   {
@@ -25,7 +38,33 @@
    "href": "/purchase/item/web-event-pass-plusrank-tropical-paradise-26",
    "endsAt": "2026-12-08T04:27:50.254Z",
    "firstSeen": "2026-12-01T02:05:34.761Z",
-   "lastSeen": "2026-12-07T13:27:50.254Z",
+   "lastSeen": "2026-12-07T22:52:48.601Z",
+   "goneAt": null
+  },
+  {
+   "name": "GO Pass Deluxe: Collaboration Celebration Event Ultra Box",
+   "image": "https://assets.pgo.webstore.nianticlabs.com/pgo/image_variants/v1/sku_assets/bundle3.sprite.c-5926a10babc8/w256.webp",
+   "imageStatus": "unverified-remote",
+   "price": "A$13.99",
+   "section": "LIMITED_TIME",
+   "slug": "web-event-pass-plusrank-champions-celebration-26-ultra",
+   "href": "/purchase/item/web-event-pass-plusrank-champions-celebration-26-ultra",
+   "endsAt": null,
+   "firstSeen": "2026-12-07T22:52:48.601Z",
+   "lastSeen": "2026-12-07T22:52:48.601Z",
+   "goneAt": null
+  },
+  {
+   "name": "GO Pass Deluxe: Collaboration Celebration Event + 6 Ranks",
+   "image": "https://assets.pgo.webstore.nianticlabs.com/pgo/image_variants/v1/sku_assets/bundle3.sprite.b-48c70d11f23e/w256.webp",
+   "imageStatus": "unverified-remote",
+   "price": "A$10.99",
+   "section": "LIMITED_TIME",
+   "slug": "web-event-pass-plusrank-champions-celebration-26",
+   "href": "/purchase/item/web-event-pass-plusrank-champions-celebration-26",
+   "endsAt": null,
+   "firstSeen": "2026-12-07T22:52:48.601Z",
+   "lastSeen": "2026-12-07T22:52:48.601Z",
    "goneAt": null
   },
   {
@@ -38,7 +77,7 @@
    "href": "/purchase/item/web-event-pass-plusrank-december-26-ultra",
    "endsAt": null,
    "firstSeen": "2026-12-01T02:05:34.761Z",
-   "lastSeen": "2026-12-07T13:27:50.254Z",
+   "lastSeen": "2026-12-07T22:52:48.601Z",
    "goneAt": null
   },
   {
@@ -51,7 +90,20 @@
    "href": "/purchase/item/web-event-pass-base-december-26",
    "endsAt": null,
    "firstSeen": "2026-12-01T02:05:34.761Z",
-   "lastSeen": "2026-12-07T13:27:50.254Z",
+   "lastSeen": "2026-12-07T22:52:48.601Z",
+   "goneAt": null
+  },
+  {
+   "name": "GO Pass Deluxe: Collaboration Celebration Event",
+   "image": "https://assets.pgo.webstore.nianticlabs.com/pgo/image_variants/v1/sku_assets/bundle3.sprite.a-da6f21e79d79/w256.webp",
+   "imageStatus": "unverified-remote",
+   "price": "A$7.99",
+   "section": "LIMITED_TIME",
+   "slug": "web-event-pass-base-champions-celebration-26",
+   "href": "/purchase/item/web-event-pass-base-champions-celebration-26",
+   "endsAt": null,
+   "firstSeen": "2026-12-07T22:52:48.601Z",
+   "lastSeen": "2026-12-07T22:52:48.601Z",
    "goneAt": null
   },
   {
@@ -64,7 +116,7 @@
    "href": "/purchase/item/web-event-pass-plusrank-tropical-paradise-26-ultra",
    "endsAt": null,
    "firstSeen": "2026-12-01T02:05:34.761Z",
-   "lastSeen": "2026-12-07T13:27:50.254Z",
+   "lastSeen": "2026-12-07T22:52:48.601Z",
    "goneAt": null
   },
   {
@@ -77,7 +129,7 @@
    "href": "/purchase/item/web-event-pass-base-tropical-paradise-26",
    "endsAt": "2026-12-08T04:27:50.254Z",
    "firstSeen": "2026-12-01T02:05:34.761Z",
-   "lastSeen": "2026-12-07T13:27:50.254Z",
+   "lastSeen": "2026-12-07T22:52:48.601Z",
    "goneAt": null
   },
   {
@@ -90,7 +142,7 @@
    "href": "/purchase/item/web-gotour-27-ticket-box",
    "endsAt": null,
    "firstSeen": "2026-12-03T05:42:05.394Z",
-   "lastSeen": "2026-12-07T13:27:50.254Z",
+   "lastSeen": "2026-12-07T22:52:48.601Z",
    "goneAt": null
   },
   {

@@ -1286,6 +1286,54 @@
       "source": "Pokémon GO Web Store (explicit A$ snapshot)",
       "url": "https://store.pokemongo.com/purchase/item/web-gotour-27-ticket-box",
       "observed": "2026-12-03"
+    },
+    {
+      "product": "store-auto-web-december-cd-26-ticket-box",
+      "label": "December Community Day 2026 Ultra Ticket Box",
+      "group": "Tickets",
+      "currency": "AUD",
+      "amount": 7.99,
+      "region": "AU",
+      "verified": true,
+      "source": "Pokémon GO Web Store (explicit A$ snapshot)",
+      "url": "https://store.pokemongo.com/purchase/item/web-december-cd-26-ticket-box",
+      "observed": "2026-12-07"
+    },
+    {
+      "product": "store-auto-web-event-pass-plusrank-champions-celebration-26-ultra",
+      "label": "GO Pass Deluxe: Collaboration Celebration Event Ultra Box",
+      "group": "Tickets",
+      "currency": "AUD",
+      "amount": 13.99,
+      "region": "AU",
+      "verified": true,
+      "source": "Pokémon GO Web Store (explicit A$ snapshot)",
+      "url": "https://store.pokemongo.com/purchase/item/web-event-pass-plusrank-champions-celebration-26-ultra",
+      "observed": "2026-12-07"
+    },
+    {
+      "product": "store-auto-web-event-pass-plusrank-champions-celebration-26",
+      "label": "GO Pass Deluxe: Collaboration Celebration Event + 6 Ranks",
+      "group": "Tickets",
+      "currency": "AUD",
+      "amount": 10.99,
+      "region": "AU",
+      "verified": true,
+      "source": "Pokémon GO Web Store (explicit A$ snapshot)",
+      "url": "https://store.pokemongo.com/purchase/item/web-event-pass-plusrank-champions-celebration-26",
+      "observed": "2026-12-07"
+    },
+    {
+      "product": "store-auto-web-event-pass-base-champions-celebration-26",
+      "label": "GO Pass Deluxe: Collaboration Celebration Event",
+      "group": "Tickets",
+      "currency": "AUD",
+      "amount": 7.99,
+      "region": "AU",
+      "verified": true,
+      "source": "Pokémon GO Web Store (explicit A$ snapshot)",
+      "url": "https://store.pokemongo.com/purchase/item/web-event-pass-base-champions-celebration-26",
+      "observed": "2026-12-07"
     }
   ],
   "tiers_au": {
