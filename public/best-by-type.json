@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-03",
+ "generated": "2026-12-08",
  "method": "Estimated damage per second of the best fast + charged cycle against a neutral target at level 50 with 15 IVs, weighted by the attacker's bulk. Our own estimate from game-master data, not a battle simulation.",
  "sources": [
   "PvPoke game master (Pokémon, move pools, Elite TM moves)",
@@ -674,6 +674,15 @@
     }
    },
    {
+    "name": "Mega Clefable",
+    "dex": 36,
+    "fast": "Fairy Wind",
+    "charged": "Dazzling Gleam",
+    "charged2": "Meteor Mash",
+    "dps": 12.9,
+    "score": 177.8
+   },
+   {
     "name": "Xerneas",
     "dex": 716,
     "fast": "Geomancy",
@@ -701,26 +710,6 @@
     "charged2": "Psychic",
     "dps": 12.5,
     "score": 160.1
-   },
-   {
-    "name": "Togekiss",
-    "dex": 468,
-    "fast": "Charm",
-    "charged": "Dazzling Gleam",
-    "charged2": "Aura Sphere",
-    "dps": 11.6,
-    "score": 158.9,
-    "needs": [
-     {
-      "move": "Aura Sphere",
-      "kind": "elite"
-     }
-    ],
-    "without": {
-     "fast": "Charm",
-     "charged": "Dazzling Gleam",
-     "dps": 11.6
-    }
    }
   ],
   "Fighting": [
@@ -2399,13 +2388,13 @@
     }
    },
    {
-    "name": "Glimmora",
-    "dex": 970,
-    "fast": "Rock Throw",
+    "name": "Shadow Regirock",
+    "dex": 377,
+    "fast": "Lock On",
     "charged": "Meteor Beam",
-    "charged2": "Power Gem",
-    "dps": 14.2,
-    "score": 184
+    "charged2": "Stone Edge",
+    "dps": 13.3,
+    "score": 186.7
    }
   ],
   "Steel": [
