@@ -911,12 +911,24 @@
   }
  },
  "watchStart": "2026-10-13T06:44:45.476Z",
- "updated": "2026-12-07T22:52:48.601Z",
+ "updated": "2026-12-08T04:24:55.423Z",
  "currency": "A$",
  "lastPublishedAt": "2026-12-07T22:52:48.601Z",
  "lastCompleteAt": "2026-12-07T22:52:48.601Z",
  "lastObservation": {
-  "at": "2026-12-07T22:52:48.601Z",
-  "status": "complete"
+  "at": "2026-12-08T04:24:55.423Z",
+  "status": "held",
+  "reason": "awaiting-corroboration"
+ },
+ "pendingGone": {
+  "/purchase/item/web-event-pass-plusrank-tropical-paradise-26": {
+   "firstAbsentAt": "2026-12-08T04:24:55.423Z"
+  },
+  "/purchase/item/web-event-pass-plusrank-tropical-paradise-26-ultra": {
+   "firstAbsentAt": "2026-12-08T04:24:55.423Z"
+  },
+  "/purchase/item/web-event-pass-base-tropical-paradise-26": {
+   "firstAbsentAt": "2026-12-08T04:24:55.423Z"
+  }
  }
 }
