@@ -1,22 +1,22 @@
 {
  "alerted": [
   "event-importer.yml",
-  "source-watch.yml",
+  "location-discovery.yml",
   "g47ix-infographics.yml",
   "discord_sync.yml"
  ],
  "alertAt": {
   "event-importer.yml": "2026-12-07T01:31:50.342Z",
+  "g47ix-infographics.yml": "2026-12-07T22:53:24.223Z",
   "discord_sync.yml": "2026-12-07T08:31:35.290Z",
-  "source-watch.yml": "2026-12-07T22:53:23.741Z",
-  "g47ix-infographics.yml": "2026-12-07T22:53:24.223Z"
+  "location-discovery.yml": "2026-12-08T00:06:31.020Z"
  },
  "unmatched": [],
  "aiAlertAt": {},
  "criticalIncident": {
   "key": "event-importer",
   "firstSeen": "2026-12-07T01:31:50.367Z",
-  "lastBadAt": "2026-12-07T22:53:24.532Z",
+  "lastBadAt": "2026-12-08T00:06:32.005Z",
   "firstAckAt": null,
   "lastAckAt": null,
   "lastAttemptAt": null,
