@@ -12,7 +12,7 @@
  "criticalIncident": {
   "key": "event-importer",
   "firstSeen": "2026-12-07T01:31:50.367Z",
-  "lastBadAt": "2026-12-09T05:47:58.788Z",
+  "lastBadAt": "2026-12-09T07:14:31.977Z",
   "firstAckAt": null,
   "lastAckAt": null,
   "lastAttemptAt": null,
