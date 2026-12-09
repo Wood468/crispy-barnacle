@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T05:46:30.745Z",
+ "updated": "2026-12-09T20:58:57.434Z",
  "status": [
   {
    "id": "hub",
@@ -18,8 +18,8 @@
   },
   {
    "id": "youtube-pogo",
-   "state": "error",
-   "note": "HTTP 503"
+   "state": "ok",
+   "items": 0
   }
  ],
  "gaps": 3,
@@ -79,9 +79,21 @@
   {
    "source": "hub",
    "trust": "community",
+   "title": "Starly Spotlight Hour (December 2026): Last Minute Guide",
+   "link": "https://pokemongohub.net/post/tips-and-tricks/starly-spotlight-hour-december-2026-last-minute-guide/",
+   "date": "2026-12-09T13:46:45.000Z",
+   "summary": "Starly Spotlight Hour takes place on December 10th, 2026, from 6:00 to 7:00 pm local time, with a bonus of 2x stardust for catching Pokémon. This Spotlight Hour is the second December 2026 Pokémon spo",
+   "pokemon": [
+    "Starly"
+   ],
+   "notInOurData": []
+  },
+  {
+   "source": "hub",
+   "trust": "community",
    "title": "8 Legendary Bosses Take Over Pokémon GO’s Five-Star Raids",
    "link": "https://pokemongohub.net/post/news/pokemon-go-legendary-raids-december-9-15-2026/",
-   "date": "2026-12-09T05:20:59.000Z",
+   "date": "2026-12-09T08:35:59.000Z",
    "summary": "Trainers, eight Legendary Pokémon are featured in Pokémon GO’s five-star raid rotation from December 9 to 15, 2026. The lineup includes Latias, Latios, Heatran, Cobalion, Terrakion, Virizion, Regielek",
    "pokemon": [
     "Terrakion",
@@ -123,19 +135,6 @@
    "date": "2026-12-03T11:34:21.000Z",
    "summary": "Greetings Trainers! It has been a busy time for the game. The Tropical Paradise event has brought Pyukumuku into Pokémon GO for the first time with its shiny variant available from launch. Alongside t",
    "pokemon": [
-    "Slowbro"
-   ],
-   "notInOurData": []
-  },
-  {
-   "source": "hub",
-   "trust": "community",
-   "title": "Pokémon GO Tropical Paradise (2026)",
-   "link": "https://pokemongohub.net/post/event/pokemon-go-tropical-paradise-2026/",
-   "date": "2026-11-30T20:45:53.000Z",
-   "summary": "Pokémon GO’s Tropical Paradise event runs from Tuesday, December 1, at 10:00 a.m. to Monday, December 7, 2026, at 8:00 p.m. local time. Pyukumuku makes its Pokémon GO debut in three-star raids and thr",
-   "pokemon": [
-    "Pyukumuku",
     "Slowbro"
    ],
    "notInOurData": []
