@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-08T18:27:09.727Z",
+ "updated": "2026-12-09T05:46:30.745Z",
  "status": [
   {
    "id": "hub",
    "state": "ok",
-   "items": 7
+   "items": 8
   },
   {
    "id": "miners-assets",
@@ -18,8 +18,8 @@
   },
   {
    "id": "youtube-pogo",
-   "state": "ok",
-   "items": 0
+   "state": "error",
+   "note": "HTTP 503"
   }
  ],
  "gaps": 3,
@@ -75,6 +75,21 @@
    "notInOurData": [
     "Chingling"
    ]
+  },
+  {
+   "source": "hub",
+   "trust": "community",
+   "title": "8 Legendary Bosses Take Over Pokémon GO’s Five-Star Raids",
+   "link": "https://pokemongohub.net/post/news/pokemon-go-legendary-raids-december-9-15-2026/",
+   "date": "2026-12-09T05:20:59.000Z",
+   "summary": "Trainers, eight Legendary Pokémon are featured in Pokémon GO’s five-star raid rotation from December 9 to 15, 2026. The lineup includes Latias, Latios, Heatran, Cobalion, Terrakion, Virizion, Regielek",
+   "pokemon": [
+    "Terrakion",
+    "Regieleki",
+    "Cobalion",
+    "Virizion"
+   ],
+   "notInOurData": []
   },
   {
    "source": "hub",

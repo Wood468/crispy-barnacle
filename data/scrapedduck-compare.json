@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T18:27:09.951Z",
+ "updated": "2026-12-09T05:46:30.885Z",
  "state": "ok",
  "scrapedDuckEvents": 67,
  "missingHere": [
@@ -160,6 +160,11 @@
    "id": "w-pok-mon-30th-anniversary-mall-exploration-sm-marik",
    "name": "Pokémon 30th Anniversary Mall Exploration: SM Marikina",
    "start": "2027-01-15"
+  },
+  {
+   "id": "w-pok-mon-run-30-hong-kong",
+   "name": "Pokémon RUN 30: Hong Kong",
+   "start": "2027-01-23"
   }
  ],
  "shinyDisagree": []
