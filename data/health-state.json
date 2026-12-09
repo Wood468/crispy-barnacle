@@ -1,20 +1,18 @@
 {
  "alerted": [
   "event-importer.yml",
-  "g47ix-infographics.yml",
-  "store-watch.yml"
+  "g47ix-infographics.yml"
  ],
  "alertAt": {
   "event-importer.yml": "2026-12-09T05:47:00.499Z",
-  "g47ix-infographics.yml": "2026-12-09T05:47:57.490Z",
-  "store-watch.yml": "2026-12-09T12:57:19.182Z"
+  "g47ix-infographics.yml": "2026-12-09T05:47:57.490Z"
  },
  "unmatched": [],
  "aiAlertAt": {},
  "criticalIncident": {
   "key": "event-importer",
   "firstSeen": "2026-12-07T01:31:50.367Z",
-  "lastBadAt": "2026-12-09T20:59:29.973Z",
+  "lastBadAt": "2026-12-09T21:00:47.699Z",
   "firstAckAt": null,
   "lastAckAt": null,
   "lastAttemptAt": null,
