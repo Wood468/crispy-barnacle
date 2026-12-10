@@ -39,7 +39,7 @@ P
 cat > /tmp/more.py <<'P'
 import json,re
 def load(p): return json.load(open(p))
-def note(t,s): print(f"::notice title={t}::{s[:3800]}")
+def note(t,s): print(f"::warning title={t}::{s[:3800]}")
 a={e['id']:e for e in load('/tmp/world-before.json')['events']}; b={e['id']:e for e in load('public/world-events.json')['events']}
 ids=['w-new-years','w-january-communityday2027','w-january-communitydayclassic2027','w-february-communityday2027']
 odd=[k for k in b if k not in a]+ids
