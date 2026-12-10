@@ -161,6 +161,7 @@ const handler = {
       if (url.pathname === "/api/pipeline/preview" && request.method === "GET") return pipelinePreview(env);
       if (url.pathname === "/api/pipeline/run") return pipelineRun(request, env);
       if (url.pathname === "/api/ig-decisions") return igDecisions(request, env);
+      if (url.pathname === "/api/ig-held" && request.method === "GET") return heldReview(request, env, url);
       if (url.pathname === "/api/tg-inbox") return tgInbox(request, env);
       if (url.pathname === "/api/store-ingest") return storeIngest(request, env);
       if (url.pathname === "/api/worker-health") return env.DB ? json({ heartbeat: await jobs.heartbeat(env) }) : json({ heartbeat: null });
@@ -1180,6 +1181,21 @@ async function igDecisions(request, env) {
     for (const id of legacy) await env.DB.prepare("DELETE FROM ig_decisions WHERE id = ?").bind(id).run();
   } else await env.DB.prepare("INSERT INTO ig_decisions (id, status, event_id, event_title, at) VALUES (?, ?, ?, ?, ?) ON CONFLICT(id) DO UPDATE SET status = excluded.status, event_id = excluded.event_id, event_title = excluded.event_title, at = excluded.at").bind(legacy[0] || d.id, d.status, d.eventId, d.eventTitle, Date.now()).run();
   return json({ ok: true });
+}
+// Pictures with no permission to publish, kept under private/ in R2 for the owner to look at or discard. Owner sync PIN only,
+// never an invited person's session. Without ?picture= this is the list; with it, one picture.
+async function heldReview(request, env, url) {
+  if (!request.headers.get("x-pin")) return json({ error: "Owner only." }, 401);
+  const denied = await pinned(request, env); if (denied) return denied;
+  const root = "private/infographic-review/held/", name = url.searchParams.get("picture");
+  if (name === null) {
+    const list = env.MEDIA && await env.MEDIA.get(root + "queue.json");
+    const res = json(list ? await list.json() : { items: [] }); res.headers.set("cache-control", "private, no-store"); return res;
+  }
+  const type = /^[a-f0-9]{64}\.(png|jpg|webp)$/.exec(name);
+  const picture = type && env.MEDIA && await env.MEDIA.get(root + "pictures/" + name);
+  if (!picture) return json({ error: "Not found." }, 404);
+  return new Response(picture.body, { headers: { "content-type": "image/" + (type[1] === "jpg" ? "jpeg" : type[1]), "cache-control": "private, no-store", "x-content-type-options": "nosniff" } });
 }
 // Taps on the Approve / Reject buttons under infographics in Telegram (see telegram.js). Stored like a tap in the app.
 const INBOX_SQL = "CREATE TABLE IF NOT EXISTS tg_inbox (id TEXT PRIMARY KEY, file_id TEXT NOT NULL, caption TEXT NOT NULL, msg INTEGER NOT NULL, at INTEGER NOT NULL)";

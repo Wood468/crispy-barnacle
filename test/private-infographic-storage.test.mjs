@@ -34,6 +34,12 @@ fi
   const requestLog=readFileSync(calls,'utf8');
   assert.match(requestLog, /private\/infographic-review\/registry\.json/);
   assert.ok(!requestLog.includes('public/'));
+  mkdirSync(join(state,'held'));
+  assert.equal(run('private-save','held').status,1); // no list written: fail closed
+  writeFileSync(join(state,'held','queue.json'),'{"items":[]}');
+  assert.equal(run('private-save','held').status,0);
+  assert.match(readFileSync(calls,'utf8'), /s3 sync .*held s3:\/\/go-field-notes-images\/private\/infographic-review\/held /);
+  assert.equal(run('private-restore','held').status,1);
   writeFileSync(join(state,'registry.json'),'{}');
   assert.equal(run('private-save','registry').status,1);
 });

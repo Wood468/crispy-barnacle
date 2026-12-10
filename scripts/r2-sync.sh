@@ -11,6 +11,7 @@ if [[ "$mode" == private-* ]]; then
   case "$scope" in
     discord) old_file=infographics.json ;;
     registry) old_file=data/g47ix-infographics-review.json ;;
+    held) [ "$mode" = "private-save" ] || { echo "Unknown private review operation"; exit 1; } ;;
     *) echo "Unknown private review state scope"; exit 1 ;;
   esac
   private_dir="${RUNNER_TEMP:?Private review storage requires RUNNER_TEMP}/gofn-review"
@@ -41,6 +42,14 @@ if [[ "$mode" == private-* ]]; then
   umask 077
   mkdir -p "$private_dir"
   key="private/infographic-review/$scope.json"
+  # Pictures that may not be published, plus their list. The Worker serves them to the owner only.
+  if [ "$scope" = "held" ]; then
+    python3 -c 'import json,sys
+assert isinstance(json.load(open(sys.argv[1]))["items"],list)' "$private_dir/held/queue.json"
+    aws s3 sync "$private_dir/held" "s3://$BUCKET/private/infographic-review/held" --endpoint-url "$EP" --only-show-errors
+    echo "Private review state $mode complete ($scope)"
+    exit 0
+  fi
   validate_private_state() {
     python3 -c 'import json,sys
 value=json.load(open(sys.argv[1]))
