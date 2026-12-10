@@ -1,9 +1,11 @@
 {
  "alerted": [
+  "location-discovery.yml",
   "g47ix-infographics.yml"
  ],
  "alertAt": {
-  "g47ix-infographics.yml": "2026-12-10T10:52:45.165Z"
+  "g47ix-infographics.yml": "2026-12-10T10:52:45.165Z",
+  "location-discovery.yml": "2026-12-10T12:14:09.390Z"
  },
  "unmatched": [],
  "aiAlertAt": {},
