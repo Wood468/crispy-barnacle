@@ -5389,42 +5389,44 @@
       {
        "text": "Rank 1: 7× GO Transporter Energy gained per hour to send a Pokémon from Pokémon GO to Pokémon HOME.",
        "sources": [
-        "official"
+        "official",
+        "leekduck"
        ],
        "urls": [
-        "https://pokemongo.com/news/pokemon-champions-celebration-event-2026/"
+        "https://pokemongo.com/news/pokemon-champions-celebration-event-2026/",
+        "https://leekduck.com/events/pokemon-champions-celebration-event-2026/"
        ],
        "status": "official"
       },
       {
-       "text": "Rank 10: 2× Candy for catching Pokémon.*",
+       "text": "Rank 10: Major Milestone Bonus: 2× Catch Candy",
        "sources": [
-        "official"
+        "leekduck"
        ],
        "urls": [
-        "https://pokemongo.com/news/pokemon-champions-celebration-event-2026/"
+        "https://leekduck.com/events/pokemon-champions-celebration-event-2026/"
        ],
-       "status": "official"
+       "status": "single"
       },
       {
-       "text": "Rank 20: 3,000 additional XP from completing Raid Battles.",
+       "text": "Rank 20: Major Milestone Bonus: Additional 3,000 XP awarded for successful raids",
        "sources": [
-        "official"
+        "leekduck"
        ],
        "urls": [
-        "https://pokemongo.com/news/pokemon-champions-celebration-event-2026/"
+        "https://leekduck.com/events/pokemon-champions-celebration-event-2026/"
        ],
-       "status": "official"
+       "status": "single"
       },
       {
-       "text": "Rank 20: GO Pass Deluxe: Receive up to two free Raid Passes per day from spinning Gym Photo Discs.",
+       "text": "Rank 20 Deluxe: Major Milestone Bonus: Receive up to 2 Raid Passes at no cost by spinning Photo Discs at Gyms",
        "sources": [
-        "official"
+        "leekduck"
        ],
        "urls": [
-        "https://pokemongo.com/news/pokemon-champions-celebration-event-2026/"
+        "https://leekduck.com/events/pokemon-champions-celebration-event-2026/"
        ],
-       "status": "official"
+       "status": "single"
       }
      ],
      "featured": [
@@ -5604,6 +5606,26 @@
         "https://leekduck.com/events/pokemon-champions-celebration-event-2026/"
        ],
        "status": "official"
+      },
+      {
+       "text": "Power up Pokémon 10 times REWARD ×2 Rare Candy ×2",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-champions-celebration-event-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Win a raid REWARD ×2 Rare Candy ×2",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-champions-celebration-event-2026/"
+       ],
+       "status": "single"
       }
      ],
      "shiny": [
@@ -5690,6 +5712,346 @@
         "https://pokemongo.com/news/pokemon-champions-celebration-event-2026/"
        ],
        "status": "official"
+      },
+      {
+       "text": "Earn up to 500 extra GO Points each day by winning raids, hatching Eggs, and catching Pokémon. The point values and full rank rewards are listed below.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-champions-celebration-event-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Win a raid 100 PTS",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-champions-celebration-event-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Hatch an Egg 40 PTS",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-champions-celebration-event-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Catch a Pokémon 5 PTS",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-champions-celebration-event-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 2: Free: Revive ×2 | Deluxe: Revive ×5",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-champions-celebration-event-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 3: Free: Stardust ×500 | Deluxe: Stardust ×1500",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-champions-celebration-event-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 4: Free: Starly Candy ×15 | Deluxe: Starly",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-champions-celebration-event-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 5: Free: Hyper Potion ×2 | Deluxe: Charged TM ×1",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-champions-celebration-event-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 6: Free: Great Ball ×10 | Deluxe: Great Ball ×20",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-champions-celebration-event-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 7: Free: Wimpod | Deluxe: Wimpod",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-champions-celebration-event-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 8: Free: Hyper Potion ×5 | Deluxe: Ultra Ball ×7",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-champions-celebration-event-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 9: Free: Ultra Ball ×7 | Deluxe: Premium Battle Pass ×1",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-champions-celebration-event-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 11: Free: Bagon Candy ×15 | Deluxe: Bagon",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-champions-celebration-event-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 12: Free: Ultra Ball ×10 | Deluxe: Ultra Ball ×20",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-champions-celebration-event-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 13: Free: Hyper Potion ×2 | Deluxe: Max Potion ×1",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-champions-celebration-event-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 14: Free: Revive ×5 | Deluxe: Golden Razz Berry ×5",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-champions-celebration-event-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 15: Free: Charmeleon | Deluxe: Charmeleon",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-champions-celebration-event-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 16: Free: Hyper Potion ×5 | Deluxe: Rare Candy XL ×1",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-champions-celebration-event-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 17: Free: Max Potion ×1 | Deluxe: Fast TM ×1",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-champions-celebration-event-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 18: Free: Stardust ×1000 | Deluxe: Golden Razz Berry ×5",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-champions-celebration-event-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 19: Free: Golden Razz Berry ×5 | Deluxe: Rare Candy XL ×1",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-champions-celebration-event-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 21: Free: Max Revive ×3 | Deluxe: Premium Battle Pass ×1",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-champions-celebration-event-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 22: Free: Golden Razz Berry ×5 | Deluxe: Silver Pinap Berry ×5",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-champions-celebration-event-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 23: Free: Absol | Deluxe: Absol",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-champions-celebration-event-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 24: Free: Golden Razz Berry ×5 | Deluxe: Silver Pinap Berry ×5",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-champions-celebration-event-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 25: Free: Gible Candy ×15 | Deluxe: Gible",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-champions-celebration-event-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 26: Free: Max Potion ×3 | Deluxe: Max Potion ×3",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-champions-celebration-event-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 27: Free: Silver Pinap Berry ×5 | Deluxe: Charged TM ×1",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-champions-celebration-event-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 28: Free: Incineroar | Deluxe: Incineroar",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-champions-celebration-event-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 29: Free: Silver Pinap Berry ×10 | Deluxe: Premium Battle Pass ×1",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-champions-celebration-event-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 30: Free: Premium Battle Pass ×1 | Deluxe: Elite Charged TM ×1",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-champions-celebration-event-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 31: Free: Stardust ×50 | Deluxe: Stardust ×100",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-champions-celebration-event-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 59: Free: Stardust ×50 | Deluxe: Stardust ×100",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-champions-celebration-event-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 60: Free: Max Potion ×3 | Deluxe: Max Revive ×3",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemon-champions-celebration-event-2026/"
+       ],
+       "status": "single"
       }
      ],
      "dates": [
@@ -5728,8 +6090,8 @@
      "end": "2026-12-14T20:00"
     },
     "imageReviewed": true,
-    "contentHash": "224d0420a795746311bdad3aabfde6aac16576157497f3a104d567c67b2b6b40",
-    "revision": 5,
+    "contentHash": "10086a88dfdcb8c373e0802e3980523423029185cb9a1b11cacc52626d0480c2",
+    "revision": 6,
     "amended": false,
     "native": false,
     "collection": "events"
@@ -5775,45 +6137,171 @@
     {
      "text": "Rank 1: 7× GO Transporter Energy gained per hour to send a Pokémon from Pokémon GO to Pokémon HOME.",
      "sources": [
-      "official"
+      "official",
+      "leekduck"
      ],
      "urls": [
-      "https://pokemongo.com/news/pokemon-champions-celebration-event-2026/"
+      "https://pokemongo.com/news/pokemon-champions-celebration-event-2026/",
+      "https://leekduck.com/events/pokemon-champions-celebration-event-2026/"
      ],
      "status": "official"
     },
     {
-     "text": "Rank 10: 2× Candy for catching Pokémon.*",
+     "text": "Rank 10: Major Milestone Bonus: 2× Catch Candy",
      "sources": [
-      "official"
+      "leekduck"
      ],
      "urls": [
-      "https://pokemongo.com/news/pokemon-champions-celebration-event-2026/"
+      "https://leekduck.com/events/pokemon-champions-celebration-event-2026/"
      ],
-     "status": "official"
+     "status": "single"
     },
     {
-     "text": "Rank 20: 3,000 additional XP from completing Raid Battles.",
+     "text": "Rank 20: Major Milestone Bonus: Additional 3,000 XP awarded for successful raids",
      "sources": [
-      "official"
+      "leekduck"
      ],
      "urls": [
-      "https://pokemongo.com/news/pokemon-champions-celebration-event-2026/"
+      "https://leekduck.com/events/pokemon-champions-celebration-event-2026/"
      ],
-     "status": "official"
+     "status": "single"
     },
     {
-     "text": "Rank 20: GO Pass Deluxe: Receive up to two free Raid Passes per day from spinning Gym Photo Discs.",
+     "text": "Rank 20 Deluxe: Major Milestone Bonus: Receive up to 2 Raid Passes at no cost by spinning Photo Discs at Gyms",
      "sources": [
-      "official"
+      "leekduck"
      ],
      "urls": [
-      "https://pokemongo.com/news/pokemon-champions-celebration-event-2026/"
+      "https://leekduck.com/events/pokemon-champions-celebration-event-2026/"
      ],
-     "status": "official"
+     "status": "single"
     }
    ],
    "research": [
+    {
+     "task": "Evolve 3 Pokémon",
+     "category": "field",
+     "rewards": [
+      {
+       "type": "item",
+       "name": "Rare Candy",
+       "quantity": 5
+      }
+     ],
+     "occurrence": 1,
+     "sources": [
+      "leekduck"
+     ],
+     "sourceRefs": [
+      {
+       "id": "leekduck",
+       "name": "Leek Duck",
+       "trust": "community",
+       "url": "https://leekduck.com/events/pokemon-champions-celebration-event-2026/"
+      }
+     ],
+     "status": "single",
+     "eventId": "champions",
+     "eventName": "Pokémon Champions Celebration",
+     "eventWindow": {
+      "start": "2026-12-08T10:00",
+      "end": "2026-12-14T20:00"
+     },
+     "checkedAt": "2026-12-10"
+    },
+    {
+     "task": "Evolve a Pokémon",
+     "category": "field",
+     "rewards": [
+      {
+       "type": "item",
+       "name": "Rare Candy",
+       "quantity": 2
+      }
+     ],
+     "occurrence": 1,
+     "sources": [
+      "leekduck"
+     ],
+     "sourceRefs": [
+      {
+       "id": "leekduck",
+       "name": "Leek Duck",
+       "trust": "community",
+       "url": "https://leekduck.com/events/pokemon-champions-celebration-event-2026/"
+      }
+     ],
+     "status": "single",
+     "eventId": "champions",
+     "eventName": "Pokémon Champions Celebration",
+     "eventWindow": {
+      "start": "2026-12-08T10:00",
+      "end": "2026-12-14T20:00"
+     },
+     "checkedAt": "2026-12-10"
+    },
+    {
+     "task": "Power up Pokémon 10 times",
+     "category": "field",
+     "rewards": [
+      {
+       "type": "item",
+       "name": "Rare Candy",
+       "quantity": 2
+      }
+     ],
+     "occurrence": 1,
+     "sources": [
+      "leekduck"
+     ],
+     "sourceRefs": [
+      {
+       "id": "leekduck",
+       "name": "Leek Duck",
+       "trust": "community",
+       "url": "https://leekduck.com/events/pokemon-champions-celebration-event-2026/"
+      }
+     ],
+     "status": "single",
+     "eventId": "champions",
+     "eventName": "Pokémon Champions Celebration",
+     "eventWindow": {
+      "start": "2026-12-08T10:00",
+      "end": "2026-12-14T20:00"
+     },
+     "checkedAt": "2026-12-10"
+    },
+    {
+     "task": "Win a raid",
+     "category": "field",
+     "rewards": [
+      {
+       "type": "item",
+       "name": "Rare Candy",
+       "quantity": 2
+      }
+     ],
+     "occurrence": 1,
+     "sources": [
+      "leekduck"
+     ],
+     "sourceRefs": [
+      {
+       "id": "leekduck",
+       "name": "Leek Duck",
+       "trust": "community",
+       "url": "https://leekduck.com/events/pokemon-champions-celebration-event-2026/"
+      }
+     ],
+     "status": "single",
+     "eventId": "champions",
+     "eventName": "Pokémon Champions Celebration",
+     "eventWindow": {
+      "start": "2026-12-08T10:00",
+      "end": "2026-12-14T20:00"
+     },
+     "checkedAt": "2026-12-10"
+    },
     {
      "text": "Event-themed Field Research tasks will be available! Complete Field Research tasks to earn Rare Candy.",
      "sources": [
@@ -5825,9 +6313,545 @@
       "https://leekduck.com/events/pokemon-champions-celebration-event-2026/"
      ],
      "status": "official"
+    },
+    {
+     "text": "Power up Pokémon 10 times REWARD ×2 Rare Candy ×2",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/pokemon-champions-celebration-event-2026/"
+     ],
+     "status": "single"
+    },
+    {
+     "text": "Win a raid REWARD ×2 Rare Candy ×2",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/pokemon-champions-celebration-event-2026/"
+     ],
+     "status": "single"
     }
    ],
-   "passes": [],
+   "passes": [
+    {
+     "title": "GO Pass rewards",
+     "stages": [
+      {
+       "rank": 2,
+       "free": [
+        {
+         "type": "item",
+         "name": "Revive",
+         "quantity": 2
+        }
+       ],
+       "deluxe": [
+        {
+         "type": "item",
+         "name": "Revive",
+         "quantity": 5
+        }
+       ]
+      },
+      {
+       "rank": 3,
+       "free": [
+        {
+         "type": "item",
+         "name": "Stardust",
+         "quantity": 500
+        }
+       ],
+       "deluxe": [
+        {
+         "type": "item",
+         "name": "Stardust",
+         "quantity": 1500
+        }
+       ]
+      },
+      {
+       "rank": 4,
+       "free": [
+        {
+         "type": "item",
+         "name": "Starly Candy",
+         "quantity": 15
+        }
+       ],
+       "deluxe": [
+        {
+         "type": "encounter",
+         "name": "Starly",
+         "quantity": 1
+        }
+       ]
+      },
+      {
+       "rank": 5,
+       "free": [
+        {
+         "type": "item",
+         "name": "Hyper Potion",
+         "quantity": 2
+        }
+       ],
+       "deluxe": [
+        {
+         "type": "other",
+         "name": "Charged TM",
+         "quantity": 1
+        }
+       ]
+      },
+      {
+       "rank": 6,
+       "free": [
+        {
+         "type": "item",
+         "name": "Great Ball",
+         "quantity": 10
+        }
+       ],
+       "deluxe": [
+        {
+         "type": "item",
+         "name": "Great Ball",
+         "quantity": 20
+        }
+       ]
+      },
+      {
+       "rank": 7,
+       "free": [
+        {
+         "type": "encounter",
+         "name": "Wimpod",
+         "quantity": 1
+        }
+       ],
+       "deluxe": [
+        {
+         "type": "encounter",
+         "name": "Wimpod",
+         "quantity": 1
+        }
+       ]
+      },
+      {
+       "rank": 8,
+       "free": [
+        {
+         "type": "item",
+         "name": "Hyper Potion",
+         "quantity": 5
+        }
+       ],
+       "deluxe": [
+        {
+         "type": "item",
+         "name": "Ultra Ball",
+         "quantity": 7
+        }
+       ]
+      },
+      {
+       "rank": 9,
+       "free": [
+        {
+         "type": "item",
+         "name": "Ultra Ball",
+         "quantity": 7
+        }
+       ],
+       "deluxe": [
+        {
+         "type": "item",
+         "name": "Premium Battle Pass",
+         "quantity": 1
+        }
+       ]
+      },
+      {
+       "rank": 11,
+       "free": [
+        {
+         "type": "item",
+         "name": "Bagon Candy",
+         "quantity": 15
+        }
+       ],
+       "deluxe": [
+        {
+         "type": "encounter",
+         "name": "Bagon",
+         "quantity": 1
+        }
+       ]
+      },
+      {
+       "rank": 12,
+       "free": [
+        {
+         "type": "item",
+         "name": "Ultra Ball",
+         "quantity": 10
+        }
+       ],
+       "deluxe": [
+        {
+         "type": "item",
+         "name": "Ultra Ball",
+         "quantity": 20
+        }
+       ]
+      },
+      {
+       "rank": 13,
+       "free": [
+        {
+         "type": "item",
+         "name": "Hyper Potion",
+         "quantity": 2
+        }
+       ],
+       "deluxe": [
+        {
+         "type": "item",
+         "name": "Max Potion",
+         "quantity": 1
+        }
+       ]
+      },
+      {
+       "rank": 14,
+       "free": [
+        {
+         "type": "item",
+         "name": "Revive",
+         "quantity": 5
+        }
+       ],
+       "deluxe": [
+        {
+         "type": "item",
+         "name": "Golden Razz Berry",
+         "quantity": 5
+        }
+       ]
+      },
+      {
+       "rank": 15,
+       "free": [
+        {
+         "type": "encounter",
+         "name": "Charmeleon",
+         "quantity": 1
+        }
+       ],
+       "deluxe": [
+        {
+         "type": "encounter",
+         "name": "Charmeleon",
+         "quantity": 1
+        }
+       ]
+      },
+      {
+       "rank": 16,
+       "free": [
+        {
+         "type": "item",
+         "name": "Hyper Potion",
+         "quantity": 5
+        }
+       ],
+       "deluxe": [
+        {
+         "type": "item",
+         "name": "Rare Candy XL",
+         "quantity": 1
+        }
+       ]
+      },
+      {
+       "rank": 17,
+       "free": [
+        {
+         "type": "item",
+         "name": "Max Potion",
+         "quantity": 1
+        }
+       ],
+       "deluxe": [
+        {
+         "type": "other",
+         "name": "Fast TM",
+         "quantity": 1
+        }
+       ]
+      },
+      {
+       "rank": 18,
+       "free": [
+        {
+         "type": "item",
+         "name": "Stardust",
+         "quantity": 1000
+        }
+       ],
+       "deluxe": [
+        {
+         "type": "item",
+         "name": "Golden Razz Berry",
+         "quantity": 5
+        }
+       ]
+      },
+      {
+       "rank": 19,
+       "free": [
+        {
+         "type": "item",
+         "name": "Golden Razz Berry",
+         "quantity": 5
+        }
+       ],
+       "deluxe": [
+        {
+         "type": "item",
+         "name": "Rare Candy XL",
+         "quantity": 1
+        }
+       ]
+      },
+      {
+       "rank": 21,
+       "free": [
+        {
+         "type": "item",
+         "name": "Max Revive",
+         "quantity": 3
+        }
+       ],
+       "deluxe": [
+        {
+         "type": "item",
+         "name": "Premium Battle Pass",
+         "quantity": 1
+        }
+       ]
+      },
+      {
+       "rank": 22,
+       "free": [
+        {
+         "type": "item",
+         "name": "Golden Razz Berry",
+         "quantity": 5
+        }
+       ],
+       "deluxe": [
+        {
+         "type": "item",
+         "name": "Silver Pinap Berry",
+         "quantity": 5
+        }
+       ]
+      },
+      {
+       "rank": 23,
+       "free": [
+        {
+         "type": "encounter",
+         "name": "Absol",
+         "quantity": 1
+        }
+       ],
+       "deluxe": [
+        {
+         "type": "encounter",
+         "name": "Absol",
+         "quantity": 1
+        }
+       ]
+      },
+      {
+       "rank": 24,
+       "free": [
+        {
+         "type": "item",
+         "name": "Golden Razz Berry",
+         "quantity": 5
+        }
+       ],
+       "deluxe": [
+        {
+         "type": "item",
+         "name": "Silver Pinap Berry",
+         "quantity": 5
+        }
+       ]
+      },
+      {
+       "rank": 25,
+       "free": [
+        {
+         "type": "item",
+         "name": "Gible Candy",
+         "quantity": 15
+        }
+       ],
+       "deluxe": [
+        {
+         "type": "encounter",
+         "name": "Gible",
+         "quantity": 1
+        }
+       ]
+      },
+      {
+       "rank": 26,
+       "free": [
+        {
+         "type": "item",
+         "name": "Max Potion",
+         "quantity": 3
+        }
+       ],
+       "deluxe": [
+        {
+         "type": "item",
+         "name": "Max Potion",
+         "quantity": 3
+        }
+       ]
+      },
+      {
+       "rank": 27,
+       "free": [
+        {
+         "type": "item",
+         "name": "Silver Pinap Berry",
+         "quantity": 5
+        }
+       ],
+       "deluxe": [
+        {
+         "type": "other",
+         "name": "Charged TM",
+         "quantity": 1
+        }
+       ]
+      },
+      {
+       "rank": 28,
+       "free": [
+        {
+         "type": "encounter",
+         "name": "Incineroar",
+         "quantity": 1
+        }
+       ],
+       "deluxe": [
+        {
+         "type": "encounter",
+         "name": "Incineroar",
+         "quantity": 1
+        }
+       ]
+      },
+      {
+       "rank": 29,
+       "free": [
+        {
+         "type": "item",
+         "name": "Silver Pinap Berry",
+         "quantity": 10
+        }
+       ],
+       "deluxe": [
+        {
+         "type": "item",
+         "name": "Premium Battle Pass",
+         "quantity": 1
+        }
+       ]
+      },
+      {
+       "rank": 30,
+       "free": [
+        {
+         "type": "item",
+         "name": "Premium Battle Pass",
+         "quantity": 1
+        }
+       ],
+       "deluxe": [
+        {
+         "type": "other",
+         "name": "Elite Charged TM",
+         "quantity": 1
+        }
+       ]
+      },
+      {
+       "rank": 31,
+       "free": [
+        {
+         "type": "item",
+         "name": "Stardust",
+         "quantity": 50
+        }
+       ],
+       "deluxe": [
+        {
+         "type": "item",
+         "name": "Stardust",
+         "quantity": 100
+        }
+       ]
+      },
+      {
+       "rank": 59,
+       "free": [
+        {
+         "type": "item",
+         "name": "Stardust",
+         "quantity": 50
+        }
+       ],
+       "deluxe": [
+        {
+         "type": "item",
+         "name": "Stardust",
+         "quantity": 100
+        }
+       ]
+      },
+      {
+       "rank": 60,
+       "free": [
+        {
+         "type": "item",
+         "name": "Max Potion",
+         "quantity": 3
+        }
+       ],
+       "deluxe": [
+        {
+         "type": "item",
+         "name": "Max Revive",
+         "quantity": 3
+        }
+       ]
+      }
+     ]
+    }
+   ],
    "tickets": [
     {
      "text": "From Tuesday, December 8, at 10:00 a.m. to Monday, December 14, 2026, at 8:00 p.m. local time, the GO Pass and GO Pass Deluxe for the Pokémon Champions Celebration Event will be available in Pokémon GO!",
@@ -5898,6 +6922,46 @@
       "https://pokemongo.com/news/pokemon-champions-celebration-event-2026/"
      ],
      "status": "official"
+    },
+    {
+     "text": "Earn up to 500 extra GO Points each day by winning raids, hatching Eggs, and catching Pokémon. The point values and full rank rewards are listed below.",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/pokemon-champions-celebration-event-2026/"
+     ],
+     "status": "single"
+    },
+    {
+     "text": "Win a raid 100 PTS",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/pokemon-champions-celebration-event-2026/"
+     ],
+     "status": "single"
+    },
+    {
+     "text": "Hatch an Egg 40 PTS",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/pokemon-champions-celebration-event-2026/"
+     ],
+     "status": "single"
+    },
+    {
+     "text": "Catch a Pokémon 5 PTS",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/pokemon-champions-celebration-event-2026/"
+     ],
+     "status": "single"
     }
    ],
    "sources": [
@@ -5925,6 +6989,32 @@
    ],
    "pokemon": [
     {
+     "key": "137:base:none",
+     "speciesId": "137",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Porygon",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Porygon"
+    },
+    {
+     "key": "258:base:none",
+     "speciesId": "258",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Mudkip",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Mudkip"
+    },
+    {
      "key": "26:base:none",
      "speciesId": "26",
      "formId": null,
@@ -5936,6 +7026,32 @@
      "debut": null,
      "boostedShiny": null,
      "collectionName": "Raichu"
+    },
+    {
+     "key": "326:base:none",
+     "speciesId": "326",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Grumpig",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Grumpig"
+    },
+    {
+     "key": "330:base:none",
+     "speciesId": "330",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Flygon",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Flygon"
     },
     {
      "key": "352:base:none",
@@ -6068,6 +7184,19 @@
      "collectionName": "Charmander"
     },
     {
+     "key": "546:base:none",
+     "speciesId": "546",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Cottonee",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Cottonee"
+    },
+    {
      "key": "638:base:none",
      "speciesId": "638",
      "formId": null,
@@ -6120,6 +7249,19 @@
      "collectionName": "Litten"
     },
     {
+     "key": "767:base:none",
+     "speciesId": "767",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Wimpod",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Wimpod"
+    },
+    {
      "key": "810:base:none",
      "speciesId": "810",
      "formId": null,
@@ -6170,6 +7312,19 @@
      "debut": null,
      "boostedShiny": null,
      "collectionName": "Regidrago"
+    },
+    {
+     "key": "973:base:none",
+     "speciesId": "973",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Flamigo",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Flamigo"
     },
     {
      "key": "996:base:none",
@@ -6295,6 +7450,30 @@
      "access": "unknown"
     },
     {
+     "identityKey": "137:base:none",
+     "method": "wild",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "258:base:none",
+     "method": "wild",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "326:base:none",
+     "method": "wild",
+     "activityId": "main",
+     "access": "If you're lucky"
+    },
+    {
+     "identityKey": "330:base:none",
+     "method": "wild",
+     "activityId": "main",
+     "access": "If you're lucky"
+    },
+    {
      "identityKey": "359:base:none",
      "method": "wild",
      "activityId": "main",
@@ -6302,6 +7481,12 @@
     },
     {
      "identityKey": "359:base:none",
+     "method": "wild",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "371:base:none",
      "method": "wild",
      "activityId": "main",
      "access": "unknown"
@@ -6331,7 +7516,25 @@
      "access": "unknown"
     },
     {
+     "identityKey": "546:base:none",
+     "method": "wild",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "767:base:none",
+     "method": "wild",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
      "identityKey": "810:base:none",
+     "method": "wild",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "973:base:none",
      "method": "wild",
      "activityId": "main",
      "access": "unknown"
@@ -6452,6 +7655,30 @@
     ],
     "wild": [
      {
+      "identityKey": "137:base:none",
+      "method": "wild",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "258:base:none",
+      "method": "wild",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "326:base:none",
+      "method": "wild",
+      "activityId": "main",
+      "access": "If you're lucky"
+     },
+     {
+      "identityKey": "330:base:none",
+      "method": "wild",
+      "activityId": "main",
+      "access": "If you're lucky"
+     },
+     {
       "identityKey": "359:base:none",
       "method": "wild",
       "activityId": "main",
@@ -6459,6 +7686,12 @@
      },
      {
       "identityKey": "359:base:none",
+      "method": "wild",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "371:base:none",
       "method": "wild",
       "activityId": "main",
       "access": "unknown"
@@ -6488,7 +7721,25 @@
       "access": "unknown"
      },
      {
+      "identityKey": "546:base:none",
+      "method": "wild",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "767:base:none",
+      "method": "wild",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
       "identityKey": "810:base:none",
+      "method": "wild",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "973:base:none",
       "method": "wild",
       "activityId": "main",
       "access": "unknown"
@@ -15072,7 +16323,7 @@
     },
     "imageReviewed": true,
     "contentHash": "9c1e84fa3e57a9dc254240da56abb3e0fe3ea75b86697d72cfd7a5408efad52a",
-    "revision": 317,
+    "revision": 319,
     "amended": true,
     "native": false,
     "collection": "events"
@@ -22163,12 +23414,10 @@
       {
        "text": "The following bonuses will be active during the event.",
        "sources": [
-        "official",
-        "leekduck"
+        "official"
        ],
        "urls": [
-        "https://pokemongo.com/news/gigantamax-inteleon-max-battle-day-2026/",
-        "https://leekduck.com/events/gigantamax-inteleon-max-battle-day-2026/"
+        "https://pokemongo.com/news/gigantamax-inteleon-max-battle-day-2026/"
        ],
        "status": "official"
       },
@@ -22267,24 +23516,20 @@
       {
        "text": "The following Pokémon will appear in six-star Max Battles!",
        "sources": [
-        "official",
-        "leekduck"
+        "official"
        ],
        "urls": [
-        "https://pokemongo.com/news/gigantamax-inteleon-max-battle-day-2026/",
-        "https://leekduck.com/events/gigantamax-inteleon-max-battle-day-2026/"
+        "https://pokemongo.com/news/gigantamax-inteleon-max-battle-day-2026/"
        ],
        "status": "official"
       },
       {
        "text": "Gigantamax Inteleon",
        "sources": [
-        "official",
-        "leekduck"
+        "official"
        ],
        "urls": [
-        "https://pokemongo.com/news/gigantamax-inteleon-max-battle-day-2026/",
-        "https://leekduck.com/events/gigantamax-inteleon-max-battle-day-2026/"
+        "https://pokemongo.com/news/gigantamax-inteleon-max-battle-day-2026/"
        ],
        "status": "official"
       }
@@ -22378,12 +23623,10 @@
       {
        "text": "For the first time in Pokémon GO, you’ll be able to encounter Shiny Gigantamax Inteleon—if you’re lucky!",
        "sources": [
-        "official",
-        "leekduck"
+        "official"
        ],
        "urls": [
-        "https://pokemongo.com/news/gigantamax-inteleon-max-battle-day-2026/",
-        "https://leekduck.com/events/gigantamax-inteleon-max-battle-day-2026/"
+        "https://pokemongo.com/news/gigantamax-inteleon-max-battle-day-2026/"
        ],
        "status": "official"
       },
@@ -22404,60 +23647,50 @@
       {
        "text": "For US$4.99 (or the equivalent pricing tier in your local currency), you’ll be able to access event-exclusive Timed Research.",
        "sources": [
-        "official",
-        "leekduck"
+        "official"
        ],
        "urls": [
-        "https://pokemongo.com/news/gigantamax-inteleon-max-battle-day-2026/",
-        "https://leekduck.com/events/gigantamax-inteleon-max-battle-day-2026/"
+        "https://pokemongo.com/news/gigantamax-inteleon-max-battle-day-2026/"
        ],
        "status": "official"
       },
       {
        "text": "Timed Research rewards include the following.",
        "sources": [
-        "official",
-        "leekduck"
+        "official"
        ],
        "urls": [
-        "https://pokemongo.com/news/gigantamax-inteleon-max-battle-day-2026/",
-        "https://leekduck.com/events/gigantamax-inteleon-max-battle-day-2026/"
+        "https://pokemongo.com/news/gigantamax-inteleon-max-battle-day-2026/"
        ],
        "status": "official"
       },
       {
        "text": "1 Max Mushroom",
        "sources": [
-        "official",
-        "leekduck"
+        "official"
        ],
        "urls": [
-        "https://pokemongo.com/news/gigantamax-inteleon-max-battle-day-2026/",
-        "https://leekduck.com/events/gigantamax-inteleon-max-battle-day-2026/"
+        "https://pokemongo.com/news/gigantamax-inteleon-max-battle-day-2026/"
        ],
        "status": "official"
       },
       {
        "text": "6,400 Max Particles",
        "sources": [
-        "official",
-        "leekduck"
+        "official"
        ],
        "urls": [
-        "https://pokemongo.com/news/gigantamax-inteleon-max-battle-day-2026/",
-        "https://leekduck.com/events/gigantamax-inteleon-max-battle-day-2026/"
+        "https://pokemongo.com/news/gigantamax-inteleon-max-battle-day-2026/"
        ],
        "status": "official"
       },
       {
        "text": "You’ll also receive the following bonus.",
        "sources": [
-        "official",
-        "leekduck"
+        "official"
        ],
        "urls": [
-        "https://pokemongo.com/news/gigantamax-inteleon-max-battle-day-2026/",
-        "https://leekduck.com/events/gigantamax-inteleon-max-battle-day-2026/"
+        "https://pokemongo.com/news/gigantamax-inteleon-max-battle-day-2026/"
        ],
        "status": "official"
       },
@@ -22474,24 +23707,20 @@
       {
        "text": "This Timed Research will be effective on Saturday, December 5, 2026, from 2:00 p.m. to 5:00 p.m. local time.",
        "sources": [
-        "official",
-        "leekduck"
+        "official"
        ],
        "urls": [
-        "https://pokemongo.com/news/gigantamax-inteleon-max-battle-day-2026/",
-        "https://leekduck.com/events/gigantamax-inteleon-max-battle-day-2026/"
+        "https://pokemongo.com/news/gigantamax-inteleon-max-battle-day-2026/"
        ],
        "status": "official"
       },
       {
        "text": "The Gigantamax Inteleon Max Battle Day Ultra Ticket Box will be available for US$4.99 (or the equivalent pricing tier in your local currency) and includes an event ticket and 800 Max Particles at no additional cost!",
        "sources": [
-        "official",
-        "leekduck"
+        "official"
        ],
        "urls": [
-        "https://pokemongo.com/news/gigantamax-inteleon-max-battle-day-2026/",
-        "https://leekduck.com/events/gigantamax-inteleon-max-battle-day-2026/"
+        "https://pokemongo.com/news/gigantamax-inteleon-max-battle-day-2026/"
        ],
        "status": "official"
       },
@@ -22510,12 +23739,10 @@
       {
        "text": "Saturday, December 5, 2026, from 2:00 p.m. to 5:00 p.m. local time",
        "sources": [
-        "official",
-        "leekduck"
+        "official"
        ],
        "urls": [
-        "https://pokemongo.com/news/gigantamax-inteleon-max-battle-day-2026/",
-        "https://leekduck.com/events/gigantamax-inteleon-max-battle-day-2026/"
+        "https://pokemongo.com/news/gigantamax-inteleon-max-battle-day-2026/"
        ],
        "status": "official"
       },
@@ -22550,8 +23777,8 @@
      "end": "2026-12-05T17:00"
     },
     "imageReviewed": true,
-    "contentHash": "cbe1fea36635837921c8ab3ce377dfd02428c81f8ac332cb9de40341377f11db",
-    "revision": 3,
+    "contentHash": "297488386389ccd03d89b2e6fbc71703c6a51fb407ced3432bacad6d034b3aa9",
+    "revision": 4,
     "amended": false,
     "native": false,
     "collection": "events"
@@ -22566,12 +23793,10 @@
     {
      "text": "The following bonuses will be active during the event.",
      "sources": [
-      "official",
-      "leekduck"
+      "official"
      ],
      "urls": [
-      "https://pokemongo.com/news/gigantamax-inteleon-max-battle-day-2026/",
-      "https://leekduck.com/events/gigantamax-inteleon-max-battle-day-2026/"
+      "https://pokemongo.com/news/gigantamax-inteleon-max-battle-day-2026/"
      ],
      "status": "official"
     },
@@ -22693,60 +23918,50 @@
     {
      "text": "For US$4.99 (or the equivalent pricing tier in your local currency), you’ll be able to access event-exclusive Timed Research.",
      "sources": [
-      "official",
-      "leekduck"
+      "official"
      ],
      "urls": [
-      "https://pokemongo.com/news/gigantamax-inteleon-max-battle-day-2026/",
-      "https://leekduck.com/events/gigantamax-inteleon-max-battle-day-2026/"
+      "https://pokemongo.com/news/gigantamax-inteleon-max-battle-day-2026/"
      ],
      "status": "official"
     },
     {
      "text": "Timed Research rewards include the following.",
      "sources": [
-      "official",
-      "leekduck"
+      "official"
      ],
      "urls": [
-      "https://pokemongo.com/news/gigantamax-inteleon-max-battle-day-2026/",
-      "https://leekduck.com/events/gigantamax-inteleon-max-battle-day-2026/"
+      "https://pokemongo.com/news/gigantamax-inteleon-max-battle-day-2026/"
      ],
      "status": "official"
     },
     {
      "text": "1 Max Mushroom",
      "sources": [
-      "official",
-      "leekduck"
+      "official"
      ],
      "urls": [
-      "https://pokemongo.com/news/gigantamax-inteleon-max-battle-day-2026/",
-      "https://leekduck.com/events/gigantamax-inteleon-max-battle-day-2026/"
+      "https://pokemongo.com/news/gigantamax-inteleon-max-battle-day-2026/"
      ],
      "status": "official"
     },
     {
      "text": "6,400 Max Particles",
      "sources": [
-      "official",
-      "leekduck"
+      "official"
      ],
      "urls": [
-      "https://pokemongo.com/news/gigantamax-inteleon-max-battle-day-2026/",
-      "https://leekduck.com/events/gigantamax-inteleon-max-battle-day-2026/"
+      "https://pokemongo.com/news/gigantamax-inteleon-max-battle-day-2026/"
      ],
      "status": "official"
     },
     {
      "text": "You’ll also receive the following bonus.",
      "sources": [
-      "official",
-      "leekduck"
+      "official"
      ],
      "urls": [
-      "https://pokemongo.com/news/gigantamax-inteleon-max-battle-day-2026/",
-      "https://leekduck.com/events/gigantamax-inteleon-max-battle-day-2026/"
+      "https://pokemongo.com/news/gigantamax-inteleon-max-battle-day-2026/"
      ],
      "status": "official"
     },
@@ -22763,24 +23978,20 @@
     {
      "text": "This Timed Research will be effective on Saturday, December 5, 2026, from 2:00 p.m. to 5:00 p.m. local time.",
      "sources": [
-      "official",
-      "leekduck"
+      "official"
      ],
      "urls": [
-      "https://pokemongo.com/news/gigantamax-inteleon-max-battle-day-2026/",
-      "https://leekduck.com/events/gigantamax-inteleon-max-battle-day-2026/"
+      "https://pokemongo.com/news/gigantamax-inteleon-max-battle-day-2026/"
      ],
      "status": "official"
     },
     {
      "text": "The Gigantamax Inteleon Max Battle Day Ultra Ticket Box will be available for US$4.99 (or the equivalent pricing tier in your local currency) and includes an event ticket and 800 Max Particles at no additional cost!",
      "sources": [
-      "official",
-      "leekduck"
+      "official"
      ],
      "urls": [
-      "https://pokemongo.com/news/gigantamax-inteleon-max-battle-day-2026/",
-      "https://leekduck.com/events/gigantamax-inteleon-max-battle-day-2026/"
+      "https://pokemongo.com/news/gigantamax-inteleon-max-battle-day-2026/"
      ],
      "status": "official"
     },
@@ -33301,82 +34512,39 @@
    "eventId": "leekduck:max-mondays-2026-12-07",
    "aliases": [],
    "family": "max-battles",
-   "title": "Dynamax Deino during Max Monday",
-   "dateText": "",
+   "title": "Dynamax Deino during Max Monday - Leek Duck | Pokémon GO News and Resources",
+   "dateText": "These Dynamax Pokémon may appear in Max Battles throughout Daydream Destinations. Max Battles will be available from 6:00 a.m. to 9:00 p.m. local time on Mondays.",
    "completeness": "partial",
-   "lifecycle": "reference",
+   "lifecycle": "announced",
    "attendance": "",
    "location": null,
    "image": null,
    "notes": [],
    "internalValidation": {
     "warnings": [],
-    "lifecycleDeclared": true,
-    "highlights": [],
-    "conflicts": [],
+    "lifecycleDeclared": false,
+    "native": true,
     "fields": {
      "bonuses": [],
      "featured": [],
      "raids": [
       {
-       "text": "Dynamax Deino may appear in Max Battles from December 7, 2026 through December 13, 2026 .",
-       "sources": [
-        "leekduck"
-       ],
-       "urls": [
-        "https://leekduck.com/events/max-mondays-2026-12-07/"
-       ],
-       "status": "single"
+       "text": "Dynamax Deino may appear in Max Battles from December 7, 2026 through December 13, 2026 ."
       },
       {
-       "text": "These Dynamax Pokémon may appear in Max Battles throughout Daydream Destinations. Max Battles will be available from 6:00 a.m. to 9:00 p.m. local time on Mondays.",
-       "sources": [
-        "leekduck"
-       ],
-       "urls": [
-        "https://leekduck.com/events/max-mondays-2026-12-07/"
-       ],
-       "status": "single"
+       "text": "These Dynamax Pokémon may appear in Max Battles throughout Daydream Destinations. Max Battles will be available from 6:00 a.m. to 9:00 p.m. local time on Mondays."
       },
       {
-       "text": "Power Spots will refresh more frequently.",
-       "sources": [
-        "leekduck"
-       ],
-       "urls": [
-        "https://leekduck.com/events/max-mondays-2026-12-07/"
-       ],
-       "status": "single"
+       "text": "Power Spots will refresh more frequently."
       },
       {
-       "text": "Additional Power Spots will be active on Mondays compared to the rest of the week.",
-       "sources": [
-        "leekduck"
-       ],
-       "urls": [
-        "https://leekduck.com/events/max-mondays-2026-12-07/"
-       ],
-       "status": "single"
+       "text": "Additional Power Spots will be active on Mondays compared to the rest of the week."
       },
       {
-       "text": "Max Battles will rotate to feature different Dynamax Pokémon.",
-       "sources": [
-        "leekduck"
-       ],
-       "urls": [
-        "https://leekduck.com/events/max-mondays-2026-12-07/"
-       ],
-       "status": "single"
+       "text": "Max Battles will rotate to feature different Dynamax Pokémon."
       },
       {
-       "text": "On December 7, 2026 , the featured Dynamax Pokémon is Deino .",
-       "sources": [
-        "leekduck"
-       ],
-       "urls": [
-        "https://leekduck.com/events/max-mondays-2026-12-07/"
-       ],
-       "status": "single"
+       "text": "On December 7, 2026 , the featured Dynamax Pokémon is Deino ."
       }
      ],
      "eggs": [],
@@ -33387,33 +34555,26 @@
      "tickets": [],
      "dates": [
       {
-       "text": "These Dynamax Pokémon may appear in Max Battles throughout Daydream Destinations. Max Battles will be available from 6:00 a.m. to 9:00 p.m. local time on Mondays.",
-       "sources": [
-        "leekduck"
-       ],
-       "urls": [
-        "https://leekduck.com/events/max-mondays-2026-12-07/"
-       ],
-       "status": "single"
+       "text": "These Dynamax Pokémon may appear in Max Battles throughout Daydream Destinations. Max Battles will be available from 6:00 a.m. to 9:00 p.m. local time on Mondays."
       }
      ]
     },
-    "info": [],
-    "detailRefs": [
-     "leekduck:max-mondays-2026-12-07"
-    ],
     "legacyDates": {
      "start": "",
      "end": ""
     },
+    "conflicts": [],
     "imageReviewed": true,
-    "contentHash": "7e7678a64675cbcf30c0aeb746fe4dcc9fcbef2c47e9059999d7fea00a2c1715",
-    "revision": 1,
+    "contentHash": "97089a8e70493d317710da7f6a25b907e33c8bbd511dd7749c531da363da42b5",
+    "revision": 2,
     "amended": false,
-    "native": false,
     "collection": "source-details"
    },
-   "schedule": null,
+   "schedule": {
+    "start": "2026-12-07T06:00",
+    "end": "2026-12-07T21:00",
+    "timeBasis": "player-local"
+   },
    "activities": [],
    "bonuses": [],
    "research": [],
@@ -35137,7 +36298,7 @@
    "eventId": "leekduck:mega-slowbro-in-mega-raids-december-2026",
    "aliases": [],
    "family": "other",
-   "title": "Mega Slowbro in Mega Raids",
+   "title": "Mega Slowbro in Mega Raids - Leek Duck | Pokémon GO News and Resources",
    "dateText": "",
    "completeness": "partial",
    "lifecycle": "reference",
@@ -35159,9 +36320,6 @@
        "sources": [
         "leekduck"
        ],
-       "urls": [
-        "https://leekduck.com/events/mega-slowbro-in-mega-raids-december-2026/"
-       ],
        "status": "single"
       },
       {
@@ -35169,18 +36327,12 @@
        "sources": [
         "leekduck"
        ],
-       "urls": [
-        "https://leekduck.com/events/mega-slowbro-in-mega-raids-december-2026/"
-       ],
        "status": "single"
       },
       {
        "text": "Mega Slowbro will be in Mega Raids.",
        "sources": [
         "leekduck"
-       ],
-       "urls": [
-        "https://leekduck.com/events/mega-slowbro-in-mega-raids-december-2026/"
        ],
        "status": "single"
       }
@@ -35192,9 +36344,6 @@
        "text": "If you’re lucky, you may encounter Shiny Slowbro.",
        "sources": [
         "leekduck"
-       ],
-       "urls": [
-        "https://leekduck.com/events/mega-slowbro-in-mega-raids-december-2026/"
        ],
        "status": "single"
       }
@@ -35208,12 +36357,10 @@
        "sources": [
         "leekduck"
        ],
-       "urls": [
-        "https://leekduck.com/events/mega-slowbro-in-mega-raids-december-2026/"
-       ],
        "status": "single"
       }
-     ]
+     ],
+     "researchTasks": []
     },
     "info": [],
     "detailRefs": [
@@ -35224,8 +36371,8 @@
      "end": ""
     },
     "imageReviewed": true,
-    "contentHash": "06a789c4c27fb5798882f544614de98e8a210c157fa8b3c1bb592f82c62693e9",
-    "revision": 1,
+    "contentHash": "16364a0125bc06a11a6c05897b73c55404518b9c75c4a797eaf8c3db18ba3cb0",
+    "revision": 2,
     "amended": false,
     "native": false,
     "collection": "source-details"
@@ -35814,26 +36961,154 @@
    "lifecycle": "reference",
    "attendance": "",
    "location": null,
-   "image": null,
+   "image": "https://lh3.googleusercontent.com/lrsq_PTmEK_r1yH9-VGIE6V844HtNyec7udZCW7NtHK57TiPZH-edyIO52md6FNDWxwsylzuvgdi21ueTNiG9Ms6cn4Ci5an_aCwspiKhw",
    "notes": [],
    "internalValidation": {
     "warnings": [],
     "lifecycleDeclared": true,
-    "highlights": [],
+    "highlights": [
+     {
+      "type": "boosted-shiny",
+      "label": "BOOSTED SHINY · Abra"
+     },
+     {
+      "type": "boosted-shiny",
+      "label": "BOOSTED SHINY · Aipom"
+     },
+     {
+      "type": "boosted-shiny",
+      "label": "BOOSTED SHINY · Popplio"
+     }
+    ],
     "conflicts": [],
     "fields": {
      "bonuses": [],
      "featured": [],
-     "raids": [],
-     "eggs": [],
-     "research": [],
-     "shiny": [],
+     "raids": [
+      {
+       "text": "The following Pokémon will appear in raids.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/new-years-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Party Top Hat Pikachu",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/new-years-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Ribbon Jigglypuff",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/new-years-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "New Years Hat Hoothoot",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/new-years-2027/"
+       ],
+       "status": "single"
+      }
+     ],
+     "eggs": [
+      {
+       "text": "The following Pokémon will hatch from 2 km Eggs.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/new-years-2027/"
+       ],
+       "status": "single"
+      }
+     ],
+     "research": [
+      {
+       "text": "Choose one of three paths. Your choice determines some of the tasks and which Pokémon you can encounter as rewards. Rewards also include XP, Stardust, Rare Candy, and Rare Candy XL.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/new-years-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Event-themed Field Research tasks will be available. Complete them to earn 2,027 Stardust or encounters with Abra, Aipom, and Popplio. Task details have not been announced yet.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/new-years-2027/"
+       ],
+       "status": "single"
+      }
+     ],
+     "shiny": [
+      {
+       "text": "There will be an increased chance to encounter Shiny Abra, Shiny Aipom, and Shiny Popplio from Field Research and Timed Research during the event!",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/new-years-2027/"
+       ],
+       "status": "single"
+      }
+     ],
      "moves": [],
-     "costumes": [],
+     "costumes": [
+      {
+       "text": "Party Top Hat Pikachu",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/new-years-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "New Years Hat Hoothoot",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/new-years-2027/"
+       ],
+       "status": "single"
+      }
+     ],
      "tickets": [],
      "dates": [
       {
-       "text": "The New Year’s 2027 event will take place from December 29 to January 4, 2027. Stay tuned for more details.",
+       "text": "The event runs from December 29, 2026 at 10 am to January 4, 2027 at 8 pm local time .",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/new-years-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Starting Tuesday, December 29, 2026, at 10:00 a.m. PST , the number of guaranteed Lucky Pokémon a Trainer can receive from trades increases from 45 to 55 .",
        "sources": [
         "leekduck"
        ],
@@ -35853,16 +37128,37 @@
      "end": ""
     },
     "imageReviewed": true,
-    "contentHash": "4c5a7d886718ef55280a42b76e6e96d5b48922dd83747347f4b7aa97d4a5cadc",
-    "revision": 1,
-    "amended": false,
+    "contentHash": "c3f2ed1be937d85935fe85ef8d5cf1df343bc6204fe524aeb0219b463bd0cfdc",
+    "revision": 3,
+    "amended": true,
     "native": false,
     "collection": "source-details"
    },
    "schedule": null,
    "activities": [],
    "bonuses": [],
-   "research": [],
+   "research": [
+    {
+     "text": "Choose one of three paths. Your choice determines some of the tasks and which Pokémon you can encounter as rewards. Rewards also include XP, Stardust, Rare Candy, and Rare Candy XL.",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/new-years-2027/"
+     ],
+     "status": "single"
+    },
+    {
+     "text": "Event-themed Field Research tasks will be available. Complete them to earn 2,027 Stardust or encounters with Abra, Aipom, and Popplio. Task details have not been announced yet.",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/new-years-2027/"
+     ],
+     "status": "single"
+    }
+   ],
    "passes": [],
    "tickets": [],
    "sources": [
@@ -35873,9 +37169,464 @@
      "url": "https://leekduck.com/events/new-years-2027/"
     }
    ],
-   "pokemon": [],
-   "encounters": [],
-   "groups": {}
+   "pokemon": [
+    {
+     "key": "172:base:none",
+     "speciesId": "172",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Pichu",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Pichu"
+    },
+    {
+     "key": "173:base:none",
+     "speciesId": "173",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Cleffa",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Cleffa"
+    },
+    {
+     "key": "174:base:none",
+     "speciesId": "174",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Igglybuff",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Igglybuff"
+    },
+    {
+     "key": "175:base:none",
+     "speciesId": "175",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Togepi",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Togepi"
+    },
+    {
+     "key": "236:base:none",
+     "speciesId": "236",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Tyrogue",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Tyrogue"
+    },
+    {
+     "key": "238:base:none",
+     "speciesId": "238",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Smoochum",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Smoochum"
+    },
+    {
+     "key": "239:base:none",
+     "speciesId": "239",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Elekid",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Elekid"
+    },
+    {
+     "key": "240:base:none",
+     "speciesId": "240",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Magby",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Magby"
+    },
+    {
+     "key": "298:base:none",
+     "speciesId": "298",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Azurill",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Azurill"
+    },
+    {
+     "key": "360:base:none",
+     "speciesId": "360",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Wynaut",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Wynaut"
+    },
+    {
+     "key": "406:base:none",
+     "speciesId": "406",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Budew",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Budew"
+    },
+    {
+     "key": "433:base:none",
+     "speciesId": "433",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Chingling",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Chingling"
+    },
+    {
+     "key": "438:base:none",
+     "speciesId": "438",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Bonsly",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Bonsly"
+    },
+    {
+     "key": "440:base:none",
+     "speciesId": "440",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Happiny",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Happiny"
+    },
+    {
+     "key": "446:base:none",
+     "speciesId": "446",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Munchlax",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Munchlax"
+    },
+    {
+     "key": "447:base:none",
+     "speciesId": "447",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Riolu",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Riolu"
+    },
+    {
+     "key": "458:base:none",
+     "speciesId": "458",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Mantyke",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Mantyke"
+    },
+    {
+     "key": "848:base:none",
+     "speciesId": "848",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Toxel",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Toxel"
+    }
+   ],
+   "encounters": [
+    {
+     "identityKey": "172:base:none",
+     "method": "egg",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "173:base:none",
+     "method": "egg",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "174:base:none",
+     "method": "egg",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "175:base:none",
+     "method": "egg",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "236:base:none",
+     "method": "egg",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "238:base:none",
+     "method": "egg",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "239:base:none",
+     "method": "egg",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "240:base:none",
+     "method": "egg",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "298:base:none",
+     "method": "egg",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "360:base:none",
+     "method": "egg",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "406:base:none",
+     "method": "egg",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "433:base:none",
+     "method": "egg",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "438:base:none",
+     "method": "egg",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "440:base:none",
+     "method": "egg",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "446:base:none",
+     "method": "egg",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "447:base:none",
+     "method": "egg",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "458:base:none",
+     "method": "egg",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "848:base:none",
+     "method": "egg",
+     "activityId": "main",
+     "access": "unknown"
+    }
+   ],
+   "groups": {
+    "egg": [
+     {
+      "identityKey": "172:base:none",
+      "method": "egg",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "173:base:none",
+      "method": "egg",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "174:base:none",
+      "method": "egg",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "175:base:none",
+      "method": "egg",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "236:base:none",
+      "method": "egg",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "238:base:none",
+      "method": "egg",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "239:base:none",
+      "method": "egg",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "240:base:none",
+      "method": "egg",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "298:base:none",
+      "method": "egg",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "360:base:none",
+      "method": "egg",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "406:base:none",
+      "method": "egg",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "433:base:none",
+      "method": "egg",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "438:base:none",
+      "method": "egg",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "440:base:none",
+      "method": "egg",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "446:base:none",
+      "method": "egg",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "447:base:none",
+      "method": "egg",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "458:base:none",
+      "method": "egg",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "848:base:none",
+      "method": "egg",
+      "activityId": "main",
+      "access": "unknown"
+     }
+    ]
+   }
   },
   {
    "schemaVersion": 1,
@@ -41147,8 +42898,8 @@
      "end": "2026-11-08"
     },
     "imageReviewed": true,
-    "contentHash": "de058df198cd7dc1deed86f54fb9c7cbbfdc0cfdc6adb46b722d78c1cd30326a",
-    "revision": 28,
+    "contentHash": "b7d3c025cf48ee14758f893e7161211f3a839d09af703ceab9863add68545337",
+    "revision": 29,
     "amended": false,
     "native": false,
     "collection": "worldEvents"
@@ -41248,7 +42999,7 @@
       "start": null,
       "end": null
      },
-     "checkedAt": "2026-12-06"
+     "checkedAt": "2026-12-10"
     },
     {
      "task": "Power up Dragon‑type Pokémon 5 times",
@@ -41283,7 +43034,7 @@
       "start": null,
       "end": null
      },
-     "checkedAt": "2026-12-06"
+     "checkedAt": "2026-12-10"
     },
     {
      "task": "Win 2 raids",
@@ -41322,7 +43073,7 @@
       "start": null,
       "end": null
      },
-     "checkedAt": "2026-12-06"
+     "checkedAt": "2026-12-10"
     },
     {
      "task": "Win a Max Battle",
@@ -41361,7 +43112,7 @@
       "start": null,
       "end": null
      },
-     "checkedAt": "2026-12-06"
+     "checkedAt": "2026-12-10"
     },
     {
      "task": "Catch 10 Steel‑type Pokémon",
@@ -41392,7 +43143,7 @@
       "start": null,
       "end": null
      },
-     "checkedAt": "2026-12-06"
+     "checkedAt": "2026-12-10"
     },
     {
      "task": "Catch a Hisuian Sliggoo",
@@ -41413,7 +43164,7 @@
       "start": null,
       "end": null
      },
-     "checkedAt": "2026-12-06"
+     "checkedAt": "2026-12-10"
     },
     {
      "task": "Hatch an Egg",
@@ -41441,7 +43192,7 @@
       "start": null,
       "end": null
      },
-     "checkedAt": "2026-12-06"
+     "checkedAt": "2026-12-10"
     },
     {
      "task": "Power up Steel‑type Pokémon 5 times",
@@ -41476,7 +43227,7 @@
       "start": null,
       "end": null
      },
-     "checkedAt": "2026-12-06"
+     "checkedAt": "2026-12-10"
     },
     {
      "task": "Use a Steel‑type Charged Attack in a battle",
@@ -41505,7 +43256,7 @@
       "start": null,
       "end": null
      },
-     "checkedAt": "2026-12-06"
+     "checkedAt": "2026-12-10"
     },
     {
      "task": "Explore 2 km",
@@ -41528,7 +43279,7 @@
       "start": null,
       "end": null
      },
-     "checkedAt": "2026-12-06"
+     "checkedAt": "2026-12-10"
     },
     {
      "task": "Use a Dragon‑type Charged Attack in a battle",
@@ -41550,7 +43301,7 @@
       "start": null,
       "end": null
      },
-     "checkedAt": "2026-12-06"
+     "checkedAt": "2026-12-10"
     },
     {
      "task": "Make an Excellent Throw",
@@ -41583,7 +43334,7 @@
       "start": null,
       "end": null
      },
-     "checkedAt": "2026-12-06"
+     "checkedAt": "2026-12-10"
     },
     {
      "text": "Two Timed Research experiences guide you through specially decorated PokéStops across the city. Spin the corresponding stops to progress; these can also help you navigate between Stamp Rally locations.",
@@ -44160,7 +45911,7 @@
     },
     "imageReviewed": true,
     "contentHash": "5ef2469d0bea8fc2039b70990141252fa3192ca3c7909b2b4a02b856cb222a87",
-    "revision": 332,
+    "revision": 334,
     "amended": true,
     "native": false,
     "collection": "source-details"
@@ -47251,69 +49002,46 @@
    "eventId": "leekduck:raidhour20261209",
    "aliases": [],
    "family": "raid-hour",
-   "title": "Unannounced Raid Hour",
+   "title": "Latias, Latios, Heatran, Cobalion, Terrakion, Virizion, Regieleki, and Regidrago Raid Hour - Leek Duck | Pokémon GO News and Resources",
    "dateText": "",
    "completeness": "partial",
-   "lifecycle": "reference",
+   "lifecycle": "announced",
    "attendance": "",
    "location": null,
    "image": null,
    "notes": [],
    "internalValidation": {
     "warnings": [],
-    "lifecycleDeclared": true,
-    "highlights": [],
-    "conflicts": [],
+    "lifecycleDeclared": false,
+    "native": true,
     "fields": {
      "bonuses": [],
      "featured": [],
-     "raids": [
-      {
-       "text": "A Raid Hour is scheduled from 6:00 p.m. to 7:00 p.m. local time. The featured raid boss has not been announced yet. During this hour there will be an increased number of five-star raids.",
-       "sources": [
-        "leekduck"
-       ],
-       "urls": [
-        "https://leekduck.com/events/raidhour20261209/"
-       ],
-       "status": "single"
-      }
-     ],
+     "raids": [],
      "eggs": [],
      "research": [],
      "shiny": [],
      "moves": [],
      "costumes": [],
      "tickets": [],
-     "dates": [
-      {
-       "text": "A Raid Hour is scheduled from 6:00 p.m. to 7:00 p.m. local time. The featured raid boss has not been announced yet. During this hour there will be an increased number of five-star raids.",
-       "sources": [
-        "leekduck"
-       ],
-       "urls": [
-        "https://leekduck.com/events/raidhour20261209/"
-       ],
-       "status": "single"
-      }
-     ]
+     "dates": []
     },
-    "info": [],
-    "detailRefs": [
-     "leekduck:raidhour20261209"
-    ],
     "legacyDates": {
      "start": "",
      "end": ""
     },
+    "conflicts": [],
     "imageReviewed": true,
-    "contentHash": "c43aa144f53722839333e3361a2735e9f6195584b418b3b3118f9b684d1220bd",
-    "revision": 1,
+    "contentHash": "8fabb977b0d4d6096a141de651690be9dce7bc8e8c42ed10c9f4d2c84270d08e",
+    "revision": 2,
     "amended": false,
-    "native": false,
     "collection": "source-details"
    },
-   "schedule": null,
+   "schedule": {
+    "start": "2026-12-09T00:00",
+    "end": "2026-12-09T23:59",
+    "timeBasis": "player-local"
+   },
    "activities": [],
    "bonuses": [],
    "research": [],
@@ -47569,7 +49297,7 @@
    "eventId": "leekduck:regidrago-in-5-star-raid-battles-december-2026",
    "aliases": [],
    "family": "other",
-   "title": "Regidrago in 5-star Raid Battles",
+   "title": "Regidrago in 5-star Raid Battles - Leek Duck | Pokémon GO News and Resources",
    "dateText": "",
    "completeness": "partial",
    "lifecycle": "reference",
@@ -47591,18 +49319,12 @@
        "sources": [
         "leekduck"
        ],
-       "urls": [
-        "https://leekduck.com/events/regidrago-in-5-star-raid-battles-december-2026/"
-       ],
        "status": "single"
       },
       {
        "text": "Raid bosses change at 6:00 a.m. local time.",
        "sources": [
         "leekduck"
-       ],
-       "urls": [
-        "https://leekduck.com/events/regidrago-in-5-star-raid-battles-december-2026/"
        ],
        "status": "single"
       },
@@ -47611,8 +49333,12 @@
        "sources": [
         "leekduck"
        ],
-       "urls": [
-        "https://leekduck.com/events/regidrago-in-5-star-raid-battles-december-2026/"
+       "status": "single"
+      },
+      {
+       "text": "Regidrago will be in five-star raid battles.",
+       "sources": [
+        "leekduck"
        ],
        "status": "single"
       }
@@ -47624,9 +49350,6 @@
        "text": "If you’re lucky, you may encounter a Shiny Regidrago.",
        "sources": [
         "leekduck"
-       ],
-       "urls": [
-        "https://leekduck.com/events/regidrago-in-5-star-raid-battles-december-2026/"
        ],
        "status": "single"
       }
@@ -47640,9 +49363,6 @@
        "sources": [
         "leekduck"
        ],
-       "urls": [
-        "https://leekduck.com/events/regidrago-in-5-star-raid-battles-december-2026/"
-       ],
        "status": "single"
       },
       {
@@ -47650,12 +49370,10 @@
        "sources": [
         "leekduck"
        ],
-       "urls": [
-        "https://leekduck.com/events/regidrago-in-5-star-raid-battles-december-2026/"
-       ],
        "status": "single"
       }
-     ]
+     ],
+     "researchTasks": []
     },
     "info": [],
     "detailRefs": [
@@ -47666,8 +49384,8 @@
      "end": ""
     },
     "imageReviewed": true,
-    "contentHash": "ead771bb7e37c0fc05b7098bb949a57cca7122b20506b7e98404d569a9c64a17",
-    "revision": 1,
+    "contentHash": "16653c00decdd839b519d074dd517498297ecf16d3a848ff3c17fb95de5812d7",
+    "revision": 2,
     "amended": false,
     "native": false,
     "collection": "source-details"
@@ -56038,6 +57756,708 @@
    "pokemon": [],
    "encounters": [],
    "groups": {}
+  },
+  {
+   "schemaVersion": 1,
+   "eventId": "official:new-years-2027",
+   "aliases": [],
+   "family": "other",
+   "title": "Celebrate the start of 2027 with Pokémon GO’s New Year’s event!",
+   "dateText": "",
+   "completeness": "partial",
+   "lifecycle": "reference",
+   "attendance": "",
+   "location": null,
+   "image": "https://lh3.googleusercontent.com/lrsq_PTmEK_r1yH9-VGIE6V844HtNyec7udZCW7NtHK57TiPZH-edyIO52md6FNDWxwsylzuvgdi21ueTNiG9Ms6cn4Ci5an_aCwspiKhw",
+   "notes": [],
+   "internalValidation": {
+    "warnings": [],
+    "lifecycleDeclared": true,
+    "highlights": [
+     {
+      "type": "boosted-shiny",
+      "label": "BOOSTED SHINY · Abra"
+     },
+     {
+      "type": "boosted-shiny",
+      "label": "BOOSTED SHINY · Aipom"
+     },
+     {
+      "type": "boosted-shiny",
+      "label": "BOOSTED SHINY · Popplio"
+     }
+    ],
+    "conflicts": [],
+    "fields": {
+     "bonuses": [
+      {
+       "text": "Increased chance to encounter Shiny Abra, Shiny Aipom, and Shiny Popplio from Field Research and Timed Research.",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      }
+     ],
+     "featured": [],
+     "raids": [
+      {
+       "text": "The following Pokémon will appear in raids.",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "One-Star Raids Pikachu wearing a party top hat* Jigglypuff wearing a ribbon* Hoothoot wearing a New Year’s outfit*",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      }
+     ],
+     "eggs": [
+      {
+       "text": "The following Pokémon will hatch from 2 km Eggs.",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Pichu* Cleffa* Igglybuff* Togepi* Tyrogue* Smoochum* Elekid* Magby* Azurill* Wynaut* Budew* Chingling* Bonsly* Happiny* Munchlax* Riolu* Mantyke* Toxel*",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      }
+     ],
+     "research": [
+      {
+       "text": "You will be able to choose one of three branching paths. Your selection will determine some of your tasks and which Pokémon you encounter as rewards.",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Throw Curveballs to encounter Abra*, Galarian Mr. Mime*, and more!",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Spin PokéStops to encounter Aipom*, Gardevoir*, and more!",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Use Berries to catch Pokémon to encounter Mamoswine*, Popplio*, and more!",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Additional rewards include XP, Stardust, Rare Candy, and Rare Candy XL!",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Event-themed Field Research tasks will be available.",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Complete Field Research tasks to earn 2,027 Stardust or encounters with Abra*, Aipom*, or Popplio*!",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      }
+     ],
+     "shiny": [
+      {
+       "text": "Increased chance to encounter Shiny Abra, Shiny Aipom, and Shiny Popplio from Field Research and Timed Research.",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      }
+     ],
+     "moves": [],
+     "costumes": [
+      {
+       "text": "One-Star Raids Pikachu wearing a party top hat* Jigglypuff wearing a ribbon* Hoothoot wearing a New Year’s outfit*",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      }
+     ],
+     "tickets": [],
+     "dates": [
+      {
+       "text": "Tuesday, December 29, 2026, at 10:00 a.m. to Monday, January 4, 2027, at 8:00 p.m. local time",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      }
+     ],
+     "researchTasks": []
+    },
+    "info": [],
+    "detailRefs": [
+     "official:new-years-2027"
+    ],
+    "legacyDates": {
+     "start": "",
+     "end": ""
+    },
+    "imageReviewed": true,
+    "contentHash": "e0402bddae65e79538d679d9dc9bbb6d702270fd8908f5fa5cc13e385bbec75f",
+    "revision": 1,
+    "amended": false,
+    "native": false,
+    "collection": "source-details"
+   },
+   "schedule": null,
+   "activities": [],
+   "bonuses": [
+    {
+     "text": "Increased chance to encounter Shiny Abra, Shiny Aipom, and Shiny Popplio from Field Research and Timed Research.",
+     "sources": [
+      "official"
+     ],
+     "status": "official"
+    }
+   ],
+   "research": [
+    {
+     "text": "You will be able to choose one of three branching paths. Your selection will determine some of your tasks and which Pokémon you encounter as rewards.",
+     "sources": [
+      "official"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Throw Curveballs to encounter Abra*, Galarian Mr. Mime*, and more!",
+     "sources": [
+      "official"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Spin PokéStops to encounter Aipom*, Gardevoir*, and more!",
+     "sources": [
+      "official"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Use Berries to catch Pokémon to encounter Mamoswine*, Popplio*, and more!",
+     "sources": [
+      "official"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Additional rewards include XP, Stardust, Rare Candy, and Rare Candy XL!",
+     "sources": [
+      "official"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Event-themed Field Research tasks will be available.",
+     "sources": [
+      "official"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Complete Field Research tasks to earn 2,027 Stardust or encounters with Abra*, Aipom*, or Popplio*!",
+     "sources": [
+      "official"
+     ],
+     "status": "official"
+    }
+   ],
+   "passes": [],
+   "tickets": [],
+   "sources": [
+    {
+     "id": "official",
+     "name": "Pokémon GO (official)",
+     "trust": "official",
+     "url": "https://pokemongo.com/news/new-years-2027/"
+    }
+   ],
+   "pokemon": [
+    {
+     "key": "172:base:none",
+     "speciesId": "172",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Pichu",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Pichu"
+    },
+    {
+     "key": "173:base:none",
+     "speciesId": "173",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Cleffa",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Cleffa"
+    },
+    {
+     "key": "174:base:none",
+     "speciesId": "174",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Igglybuff",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Igglybuff"
+    },
+    {
+     "key": "175:base:none",
+     "speciesId": "175",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Togepi",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Togepi"
+    },
+    {
+     "key": "236:base:none",
+     "speciesId": "236",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Tyrogue",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Tyrogue"
+    },
+    {
+     "key": "238:base:none",
+     "speciesId": "238",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Smoochum",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Smoochum"
+    },
+    {
+     "key": "239:base:none",
+     "speciesId": "239",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Elekid",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Elekid"
+    },
+    {
+     "key": "240:base:none",
+     "speciesId": "240",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Magby",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Magby"
+    },
+    {
+     "key": "298:base:none",
+     "speciesId": "298",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Azurill",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Azurill"
+    },
+    {
+     "key": "360:base:none",
+     "speciesId": "360",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Wynaut",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Wynaut"
+    },
+    {
+     "key": "406:base:none",
+     "speciesId": "406",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Budew",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Budew"
+    },
+    {
+     "key": "433:base:none",
+     "speciesId": "433",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Chingling",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Chingling"
+    },
+    {
+     "key": "438:base:none",
+     "speciesId": "438",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Bonsly",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Bonsly"
+    },
+    {
+     "key": "440:base:none",
+     "speciesId": "440",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Happiny",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Happiny"
+    },
+    {
+     "key": "446:base:none",
+     "speciesId": "446",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Munchlax",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Munchlax"
+    },
+    {
+     "key": "447:base:none",
+     "speciesId": "447",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Riolu",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Riolu"
+    },
+    {
+     "key": "458:base:none",
+     "speciesId": "458",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Mantyke",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Mantyke"
+    },
+    {
+     "key": "848:base:none",
+     "speciesId": "848",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Toxel",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Toxel"
+    }
+   ],
+   "encounters": [
+    {
+     "identityKey": "172:base:none",
+     "method": "egg",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "173:base:none",
+     "method": "egg",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "174:base:none",
+     "method": "egg",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "175:base:none",
+     "method": "egg",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "236:base:none",
+     "method": "egg",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "238:base:none",
+     "method": "egg",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "239:base:none",
+     "method": "egg",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "240:base:none",
+     "method": "egg",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "298:base:none",
+     "method": "egg",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "360:base:none",
+     "method": "egg",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "406:base:none",
+     "method": "egg",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "433:base:none",
+     "method": "egg",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "438:base:none",
+     "method": "egg",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "440:base:none",
+     "method": "egg",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "446:base:none",
+     "method": "egg",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "447:base:none",
+     "method": "egg",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "458:base:none",
+     "method": "egg",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "848:base:none",
+     "method": "egg",
+     "activityId": "main",
+     "access": "unknown"
+    }
+   ],
+   "groups": {
+    "egg": [
+     {
+      "identityKey": "172:base:none",
+      "method": "egg",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "173:base:none",
+      "method": "egg",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "174:base:none",
+      "method": "egg",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "175:base:none",
+      "method": "egg",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "236:base:none",
+      "method": "egg",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "238:base:none",
+      "method": "egg",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "239:base:none",
+      "method": "egg",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "240:base:none",
+      "method": "egg",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "298:base:none",
+      "method": "egg",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "360:base:none",
+      "method": "egg",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "406:base:none",
+      "method": "egg",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "433:base:none",
+      "method": "egg",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "438:base:none",
+      "method": "egg",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "440:base:none",
+      "method": "egg",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "446:base:none",
+      "method": "egg",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "447:base:none",
+      "method": "egg",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "458:base:none",
+      "method": "egg",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "848:base:none",
+      "method": "egg",
+      "activityId": "main",
+      "access": "unknown"
+     }
+    ]
+   }
   },
   {
    "schemaVersion": 1,
@@ -64696,18 +67116,12 @@
        "sources": [
         "leekduck"
        ],
-       "urls": [
-        "https://leekduck.com/events/regidrago-in-5-star-raid-battles-december-2026/"
-       ],
        "status": "single"
       },
       {
        "text": "Raid bosses change at 6:00 a.m. local time.",
        "sources": [
         "leekduck"
-       ],
-       "urls": [
-        "https://leekduck.com/events/regidrago-in-5-star-raid-battles-december-2026/"
        ],
        "status": "single"
       },
@@ -64716,8 +67130,12 @@
        "sources": [
         "leekduck"
        ],
-       "urls": [
-        "https://leekduck.com/events/regidrago-in-5-star-raid-battles-december-2026/"
+       "status": "single"
+      },
+      {
+       "text": "Regidrago will be in five-star raid battles.",
+       "sources": [
+        "leekduck"
        ],
        "status": "single"
       }
@@ -64729,9 +67147,6 @@
        "text": "If you’re lucky, you may encounter a Shiny Regidrago.",
        "sources": [
         "leekduck"
-       ],
-       "urls": [
-        "https://leekduck.com/events/regidrago-in-5-star-raid-battles-december-2026/"
        ],
        "status": "single"
       }
@@ -64745,9 +67160,6 @@
        "sources": [
         "leekduck"
        ],
-       "urls": [
-        "https://leekduck.com/events/regidrago-in-5-star-raid-battles-december-2026/"
-       ],
        "status": "single"
       },
       {
@@ -64755,12 +67167,10 @@
        "sources": [
         "leekduck"
        ],
-       "urls": [
-        "https://leekduck.com/events/regidrago-in-5-star-raid-battles-december-2026/"
-       ],
        "status": "single"
       }
-     ]
+     ],
+     "researchTasks": []
     },
     "info": [],
     "detailRefs": [],
@@ -73698,8 +76108,8 @@
      "end": "2026-11-08"
     },
     "imageReviewed": true,
-    "contentHash": "639920511a271f5e68ec35ceebdcbbde6d410df92de8962a1f53ca691701cb99",
-    "revision": 30,
+    "contentHash": "7645f83cdc075225d2520da6e0fdf654d55447fc73acc6b515902dec291c7832",
+    "revision": 31,
     "amended": false,
     "native": false,
     "collection": "events"
@@ -73825,7 +76235,7 @@
       "start": "2026-11-06T10:00",
       "end": "2026-11-08T18:00"
      },
-     "checkedAt": "2026-12-06"
+     "checkedAt": "2026-12-10"
     },
     {
      "task": "Catch 10 Steel‑type Pokémon",
@@ -73868,7 +76278,7 @@
       "start": "2026-11-06T10:00",
       "end": "2026-11-08T18:00"
      },
-     "checkedAt": "2026-12-06"
+     "checkedAt": "2026-12-10"
     },
     {
      "task": "Catch a Hisuian Sliggoo",
@@ -73901,7 +76311,7 @@
       "start": "2026-11-06T10:00",
       "end": "2026-11-08T18:00"
      },
-     "checkedAt": "2026-12-06"
+     "checkedAt": "2026-12-10"
     },
     {
      "task": "Explore 2 km",
@@ -73936,7 +76346,7 @@
       "start": "2026-11-06T10:00",
       "end": "2026-11-08T18:00"
      },
-     "checkedAt": "2026-12-06"
+     "checkedAt": "2026-12-10"
     },
     {
      "task": "Hatch an Egg",
@@ -73976,7 +76386,7 @@
       "start": "2026-11-06T10:00",
       "end": "2026-11-08T18:00"
      },
-     "checkedAt": "2026-12-06"
+     "checkedAt": "2026-12-10"
     },
     {
      "task": "Make an Excellent Throw",
@@ -74012,7 +76422,7 @@
       "start": "2026-11-06T10:00",
       "end": "2026-11-08T18:00"
      },
-     "checkedAt": "2026-12-06"
+     "checkedAt": "2026-12-10"
     },
     {
      "task": "Power up Dragon‑type Pokémon 5 times",
@@ -74045,7 +76455,7 @@
       "start": "2026-11-06T10:00",
       "end": "2026-11-08T18:00"
      },
-     "checkedAt": "2026-12-06"
+     "checkedAt": "2026-12-10"
     },
     {
      "task": "Power up Steel‑type Pokémon 5 times",
@@ -74092,7 +76502,7 @@
       "start": "2026-11-06T10:00",
       "end": "2026-11-08T18:00"
      },
-     "checkedAt": "2026-12-06"
+     "checkedAt": "2026-12-10"
     },
     {
      "task": "Use a Dragon‑type Charged Attack in a battle",
@@ -74126,7 +76536,7 @@
       "start": "2026-11-06T10:00",
       "end": "2026-11-08T18:00"
      },
-     "checkedAt": "2026-12-06"
+     "checkedAt": "2026-12-10"
     },
     {
      "task": "Use a Steel‑type Charged Attack in a battle",
@@ -74167,7 +76577,7 @@
       "start": "2026-11-06T10:00",
       "end": "2026-11-08T18:00"
      },
-     "checkedAt": "2026-12-06"
+     "checkedAt": "2026-12-10"
     },
     {
      "task": "Win 2 raids",
@@ -74210,7 +76620,7 @@
       "start": "2026-11-06T10:00",
       "end": "2026-11-08T18:00"
      },
-     "checkedAt": "2026-12-06"
+     "checkedAt": "2026-12-10"
     },
     {
      "task": "Win a Max Battle",
@@ -74252,7 +76662,7 @@
       "start": "2026-11-06T10:00",
       "end": "2026-11-08T18:00"
      },
-     "checkedAt": "2026-12-06"
+     "checkedAt": "2026-12-10"
     },
     {
      "text": "Two Timed Research experiences guide you through specially decorated PokéStops across the city. Spin the corresponding stops to progress; these can also help you navigate between Stamp Rally locations.",
@@ -80158,36 +82568,30 @@
       {
        "text": "Reach Major Milestones on your event GO Pass to unlock the following bonuses.",
        "sources": [
-        "official",
-        "leekduck"
+        "official"
        ],
        "urls": [
-        "https://pokemongo.com/news/tropical-paradise-2026/",
-        "https://leekduck.com/events/tropical-paradise-2026/"
+        "https://pokemongo.com/news/tropical-paradise-2026/"
        ],
        "status": "official"
       },
       {
        "text": "Rank 10: 2× Raid XP",
        "sources": [
-        "official",
-        "leekduck"
+        "official"
        ],
        "urls": [
-        "https://pokemongo.com/news/tropical-paradise-2026/",
-        "https://leekduck.com/events/tropical-paradise-2026/"
+        "https://pokemongo.com/news/tropical-paradise-2026/"
        ],
        "status": "official"
       },
       {
        "text": "Rank 20: Earn 5× Mega Energy by exploring with Slowpoke, Slowbro, or Slowking as your buddy after Mega Evolving Slowbro at least once.",
        "sources": [
-        "official",
-        "leekduck"
+        "official"
        ],
        "urls": [
-        "https://pokemongo.com/news/tropical-paradise-2026/",
-        "https://leekduck.com/events/tropical-paradise-2026/"
+        "https://pokemongo.com/news/tropical-paradise-2026/"
        ],
        "status": "official"
       }
@@ -80226,24 +82630,20 @@
       {
        "text": "You may encounter event-themed Pokémon in the wild, including Slowpoke*, Shellder*, Wingull*, Slakoth*, and more! You might even encounter Snorlax*!",
        "sources": [
-        "official",
-        "leekduck"
+        "official"
        ],
        "urls": [
-        "https://pokemongo.com/news/tropical-paradise-2026/",
-        "https://leekduck.com/events/tropical-paradise-2026/"
+        "https://pokemongo.com/news/tropical-paradise-2026/"
        ],
        "status": "official"
       },
       {
        "text": "There will also be additional Pokémon featured at different times during the event.",
        "sources": [
-        "official",
-        "leekduck"
+        "official"
        ],
        "urls": [
-        "https://pokemongo.com/news/tropical-paradise-2026/",
-        "https://leekduck.com/events/tropical-paradise-2026/"
+        "https://pokemongo.com/news/tropical-paradise-2026/"
        ],
        "status": "official"
       },
@@ -80260,36 +82660,30 @@
       {
        "text": "Slowbro Mega Energy",
        "sources": [
-        "official",
-        "leekduck"
+        "official"
        ],
        "urls": [
-        "https://pokemongo.com/news/tropical-paradise-2026/",
-        "https://leekduck.com/events/tropical-paradise-2026/"
+        "https://pokemongo.com/news/tropical-paradise-2026/"
        ],
        "status": "official"
       },
       {
        "text": "Trainers who upgrade to the GO Pass Deluxe can also earn the following rewards.",
        "sources": [
-        "official",
-        "leekduck"
+        "official"
        ],
        "urls": [
-        "https://pokemongo.com/news/tropical-paradise-2026/",
-        "https://leekduck.com/events/tropical-paradise-2026/"
+        "https://pokemongo.com/news/tropical-paradise-2026/"
        ],
        "status": "official"
       },
       {
        "text": "Premium Battle Passes",
        "sources": [
-        "official",
-        "leekduck"
+        "official"
        ],
        "urls": [
-        "https://pokemongo.com/news/tropical-paradise-2026/",
-        "https://leekduck.com/events/tropical-paradise-2026/"
+        "https://pokemongo.com/news/tropical-paradise-2026/"
        ],
        "status": "official"
       },
@@ -80371,12 +82765,10 @@
       {
        "text": "Event-themed Field Research tasks will be available.",
        "sources": [
-        "official",
-        "leekduck"
+        "official"
        ],
        "urls": [
-        "https://pokemongo.com/news/tropical-paradise-2026/",
-        "https://leekduck.com/events/tropical-paradise-2026/"
+        "https://pokemongo.com/news/tropical-paradise-2026/"
        ],
        "status": "official"
       },
@@ -80467,36 +82859,30 @@
       {
        "text": "Starting with the event and continuing afterwards, Pyukumuku will be able to learn the Fast Attack Soak.",
        "sources": [
-        "official",
-        "leekduck"
+        "official"
        ],
        "urls": [
-        "https://pokemongo.com/news/tropical-paradise-2026/",
-        "https://leekduck.com/events/tropical-paradise-2026/"
+        "https://pokemongo.com/news/tropical-paradise-2026/"
        ],
        "status": "official"
       },
       {
        "text": "Trainer Battles : 6 power",
        "sources": [
-        "official",
-        "leekduck"
+        "official"
        ],
        "urls": [
-        "https://pokemongo.com/news/tropical-paradise-2026/",
-        "https://leekduck.com/events/tropical-paradise-2026/"
+        "https://pokemongo.com/news/tropical-paradise-2026/"
        ],
        "status": "official"
       },
       {
        "text": "Raid Battles : 6 power",
        "sources": [
-        "official",
-        "leekduck"
+        "official"
        ],
        "urls": [
-        "https://pokemongo.com/news/tropical-paradise-2026/",
-        "https://leekduck.com/events/tropical-paradise-2026/"
+        "https://pokemongo.com/news/tropical-paradise-2026/"
        ],
        "status": "official"
       }
@@ -80536,36 +82922,30 @@
       {
        "text": "For US$6.99*, Trainers can upgrade to the GO Pass Deluxe + 6 Ranks to also automatically earn enough GO Points to reach Rank 7.",
        "sources": [
-        "official",
-        "leekduck"
+        "official"
        ],
        "urls": [
-        "https://pokemongo.com/news/tropical-paradise-2026/",
-        "https://leekduck.com/events/tropical-paradise-2026/"
+        "https://pokemongo.com/news/tropical-paradise-2026/"
        ],
        "status": "official"
       },
       {
        "text": "Rewards unlocked in the GO Pass will expire on Wednesday, December 9, 2026, at 8:00 p.m. local time, so be sure to claim your rewards before they’re gone!",
        "sources": [
-        "official",
-        "leekduck"
+        "official"
        ],
        "urls": [
-        "https://pokemongo.com/news/tropical-paradise-2026/",
-        "https://leekduck.com/events/tropical-paradise-2026/"
+        "https://pokemongo.com/news/tropical-paradise-2026/"
        ],
        "status": "official"
       },
       {
        "text": "Availability of event tickets and the GO Pass Deluxe may vary by region.",
        "sources": [
-        "official",
-        "leekduck"
+        "official"
        ],
        "urls": [
-        "https://pokemongo.com/news/tropical-paradise-2026/",
-        "https://leekduck.com/events/tropical-paradise-2026/"
+        "https://pokemongo.com/news/tropical-paradise-2026/"
        ],
        "status": "official"
       },
@@ -80934,12 +83314,10 @@
       {
        "text": "Tuesday, December 1, at 10:00 a.m. to Monday, December 7, 2026, at 8:00 p.m. local time",
        "sources": [
-        "official",
-        "leekduck"
+        "official"
        ],
        "urls": [
-        "https://pokemongo.com/news/tropical-paradise-2026/",
-        "https://leekduck.com/events/tropical-paradise-2026/"
+        "https://pokemongo.com/news/tropical-paradise-2026/"
        ],
        "status": "official"
       },
@@ -80974,8 +83352,8 @@
      "end": "2026-12-07T20:00"
     },
     "imageReviewed": true,
-    "contentHash": "b5569b5454f587c708407b89272d9fe67c7bcf0700d2585edcbfd6fe363aea51",
-    "revision": 12,
+    "contentHash": "3f9f2df79b5c8484a876ac90f1f33a8c65f9b469422d3dc398c6e1e2993e3d43",
+    "revision": 13,
     "amended": false,
     "native": false,
     "collection": "events"
@@ -81004,36 +83382,30 @@
     {
      "text": "Reach Major Milestones on your event GO Pass to unlock the following bonuses.",
      "sources": [
-      "official",
-      "leekduck"
+      "official"
      ],
      "urls": [
-      "https://pokemongo.com/news/tropical-paradise-2026/",
-      "https://leekduck.com/events/tropical-paradise-2026/"
+      "https://pokemongo.com/news/tropical-paradise-2026/"
      ],
      "status": "official"
     },
     {
      "text": "Rank 10: 2× Raid XP",
      "sources": [
-      "official",
-      "leekduck"
+      "official"
      ],
      "urls": [
-      "https://pokemongo.com/news/tropical-paradise-2026/",
-      "https://leekduck.com/events/tropical-paradise-2026/"
+      "https://pokemongo.com/news/tropical-paradise-2026/"
      ],
      "status": "official"
     },
     {
      "text": "Rank 20: Earn 5× Mega Energy by exploring with Slowpoke, Slowbro, or Slowking as your buddy after Mega Evolving Slowbro at least once.",
      "sources": [
-      "official",
-      "leekduck"
+      "official"
      ],
      "urls": [
-      "https://pokemongo.com/news/tropical-paradise-2026/",
-      "https://leekduck.com/events/tropical-paradise-2026/"
+      "https://pokemongo.com/news/tropical-paradise-2026/"
      ],
      "status": "official"
     }
@@ -81268,12 +83640,10 @@
     {
      "text": "Event-themed Field Research tasks will be available.",
      "sources": [
-      "official",
-      "leekduck"
+      "official"
      ],
      "urls": [
-      "https://pokemongo.com/news/tropical-paradise-2026/",
-      "https://leekduck.com/events/tropical-paradise-2026/"
+      "https://pokemongo.com/news/tropical-paradise-2026/"
      ],
      "status": "official"
     },
@@ -81906,36 +84276,30 @@
     {
      "text": "For US$6.99*, Trainers can upgrade to the GO Pass Deluxe + 6 Ranks to also automatically earn enough GO Points to reach Rank 7.",
      "sources": [
-      "official",
-      "leekduck"
+      "official"
      ],
      "urls": [
-      "https://pokemongo.com/news/tropical-paradise-2026/",
-      "https://leekduck.com/events/tropical-paradise-2026/"
+      "https://pokemongo.com/news/tropical-paradise-2026/"
      ],
      "status": "official"
     },
     {
      "text": "Rewards unlocked in the GO Pass will expire on Wednesday, December 9, 2026, at 8:00 p.m. local time, so be sure to claim your rewards before they’re gone!",
      "sources": [
-      "official",
-      "leekduck"
+      "official"
      ],
      "urls": [
-      "https://pokemongo.com/news/tropical-paradise-2026/",
-      "https://leekduck.com/events/tropical-paradise-2026/"
+      "https://pokemongo.com/news/tropical-paradise-2026/"
      ],
      "status": "official"
     },
     {
      "text": "Availability of event tickets and the GO Pass Deluxe may vary by region.",
      "sources": [
-      "official",
-      "leekduck"
+      "official"
      ],
      "urls": [
-      "https://pokemongo.com/news/tropical-paradise-2026/",
-      "https://leekduck.com/events/tropical-paradise-2026/"
+      "https://pokemongo.com/news/tropical-paradise-2026/"
      ],
      "status": "official"
     },
@@ -82277,6 +84641,30 @@
    ],
    "encounters": [
     {
+     "identityKey": "278:base:none",
+     "method": "other",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "287:base:none",
+     "method": "other",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "80:mega:none",
+     "method": "other",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "90:base:none",
+     "method": "other",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
      "identityKey": "50:alola:none",
      "method": "raid",
      "activityId": "main",
@@ -82458,6 +84846,32 @@
     }
    ],
    "groups": {
+    "other": [
+     {
+      "identityKey": "278:base:none",
+      "method": "other",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "287:base:none",
+      "method": "other",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "80:mega:none",
+      "method": "other",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "90:base:none",
+      "method": "other",
+      "activityId": "main",
+      "access": "unknown"
+     }
+    ],
     "raid": [
      {
       "identityKey": "50:alola:none",
@@ -85813,6 +88227,721 @@
    "pokemon": [],
    "encounters": [],
    "groups": {}
+  },
+  {
+   "schemaVersion": 1,
+   "eventId": "w-celebrate-the-start-of-2027-with-pok-mon-go-s-new-",
+   "aliases": [],
+   "family": "other",
+   "title": "Celebrate the start of 2027 with Pokémon GO’s New Year’s event!",
+   "dateText": "",
+   "completeness": "partial",
+   "lifecycle": "announced",
+   "attendance": "",
+   "location": null,
+   "image": "https://lh3.googleusercontent.com/lrsq_PTmEK_r1yH9-VGIE6V844HtNyec7udZCW7NtHK57TiPZH-edyIO52md6FNDWxwsylzuvgdi21ueTNiG9Ms6cn4Ci5an_aCwspiKhw",
+   "notes": [],
+   "internalValidation": {
+    "warnings": [],
+    "lifecycleDeclared": false,
+    "highlights": [
+     {
+      "type": "boosted-shiny",
+      "label": "BOOSTED SHINY · Abra"
+     },
+     {
+      "type": "boosted-shiny",
+      "label": "BOOSTED SHINY · Aipom"
+     },
+     {
+      "type": "boosted-shiny",
+      "label": "BOOSTED SHINY · Popplio"
+     }
+    ],
+    "conflicts": [],
+    "fields": {
+     "bonuses": [
+      {
+       "text": "Increased chance to encounter Shiny Abra, Shiny Aipom, and Shiny Popplio from Field Research and Timed Research.",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      }
+     ],
+     "featured": [],
+     "raids": [
+      {
+       "text": "The following Pokémon will appear in raids.",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "One-Star Raids Pikachu wearing a party top hat* Jigglypuff wearing a ribbon* Hoothoot wearing a New Year’s outfit*",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      }
+     ],
+     "eggs": [
+      {
+       "text": "The following Pokémon will hatch from 2 km Eggs.",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Pichu* Cleffa* Igglybuff* Togepi* Tyrogue* Smoochum* Elekid* Magby* Azurill* Wynaut* Budew* Chingling* Bonsly* Happiny* Munchlax* Riolu* Mantyke* Toxel*",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      }
+     ],
+     "research": [
+      {
+       "text": "You will be able to choose one of three branching paths. Your selection will determine some of your tasks and which Pokémon you encounter as rewards.",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Throw Curveballs to encounter Abra*, Galarian Mr. Mime*, and more!",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Spin PokéStops to encounter Aipom*, Gardevoir*, and more!",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Use Berries to catch Pokémon to encounter Mamoswine*, Popplio*, and more!",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Additional rewards include XP, Stardust, Rare Candy, and Rare Candy XL!",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Event-themed Field Research tasks will be available.",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Complete Field Research tasks to earn 2,027 Stardust or encounters with Abra*, Aipom*, or Popplio*!",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      }
+     ],
+     "shiny": [
+      {
+       "text": "Increased chance to encounter Shiny Abra, Shiny Aipom, and Shiny Popplio from Field Research and Timed Research.",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      }
+     ],
+     "moves": [],
+     "costumes": [
+      {
+       "text": "One-Star Raids Pikachu wearing a party top hat* Jigglypuff wearing a ribbon* Hoothoot wearing a New Year’s outfit*",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      }
+     ],
+     "tickets": [],
+     "dates": [
+      {
+       "text": "Tuesday, December 29, 2026, at 10:00 a.m. to Monday, January 4, 2027, at 8:00 p.m. local time",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      }
+     ],
+     "researchTasks": []
+    },
+    "info": [],
+    "detailRefs": [],
+    "legacyDates": {
+     "start": "2026-12-29",
+     "end": "2027-01-04"
+    },
+    "imageReviewed": true,
+    "contentHash": "a9ab60fb664aa11dadb525b3b7ef924d6a23adb38410aa87058568fc30be4004",
+    "revision": 1,
+    "amended": false,
+    "native": false,
+    "collection": "world-events"
+   },
+   "schedule": null,
+   "activities": [],
+   "bonuses": [
+    {
+     "text": "Increased chance to encounter Shiny Abra, Shiny Aipom, and Shiny Popplio from Field Research and Timed Research.",
+     "sources": [
+      "official"
+     ],
+     "status": "official"
+    }
+   ],
+   "research": [
+    {
+     "text": "You will be able to choose one of three branching paths. Your selection will determine some of your tasks and which Pokémon you encounter as rewards.",
+     "sources": [
+      "official"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Throw Curveballs to encounter Abra*, Galarian Mr. Mime*, and more!",
+     "sources": [
+      "official"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Spin PokéStops to encounter Aipom*, Gardevoir*, and more!",
+     "sources": [
+      "official"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Use Berries to catch Pokémon to encounter Mamoswine*, Popplio*, and more!",
+     "sources": [
+      "official"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Additional rewards include XP, Stardust, Rare Candy, and Rare Candy XL!",
+     "sources": [
+      "official"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Event-themed Field Research tasks will be available.",
+     "sources": [
+      "official"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Complete Field Research tasks to earn 2,027 Stardust or encounters with Abra*, Aipom*, or Popplio*!",
+     "sources": [
+      "official"
+     ],
+     "status": "official"
+    }
+   ],
+   "passes": [],
+   "tickets": [],
+   "sources": [
+    {
+     "id": "official",
+     "name": "Pokémon GO (official)",
+     "url": "https://pokemongo.com/news/new-years-2027/"
+    },
+    {
+     "id": "leekduck",
+     "name": "Leek Duck",
+     "url": "https://leekduck.com/events/new-years-2027/",
+     "auto": true
+    },
+    {
+     "id": "official",
+     "name": "Pokémon GO (official)",
+     "trust": "official",
+     "url": "https://pokemongo.com/news/new-years-2027/"
+    },
+    {
+     "url": "https://pokemongo.com/news/new-years-2027/",
+     "name": "Event source"
+    }
+   ],
+   "pokemon": [
+    {
+     "key": "172:base:none",
+     "speciesId": "172",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Pichu",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Pichu"
+    },
+    {
+     "key": "173:base:none",
+     "speciesId": "173",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Cleffa",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Cleffa"
+    },
+    {
+     "key": "174:base:none",
+     "speciesId": "174",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Igglybuff",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Igglybuff"
+    },
+    {
+     "key": "175:base:none",
+     "speciesId": "175",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Togepi",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Togepi"
+    },
+    {
+     "key": "236:base:none",
+     "speciesId": "236",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Tyrogue",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Tyrogue"
+    },
+    {
+     "key": "238:base:none",
+     "speciesId": "238",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Smoochum",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Smoochum"
+    },
+    {
+     "key": "239:base:none",
+     "speciesId": "239",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Elekid",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Elekid"
+    },
+    {
+     "key": "240:base:none",
+     "speciesId": "240",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Magby",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Magby"
+    },
+    {
+     "key": "298:base:none",
+     "speciesId": "298",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Azurill",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Azurill"
+    },
+    {
+     "key": "360:base:none",
+     "speciesId": "360",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Wynaut",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Wynaut"
+    },
+    {
+     "key": "406:base:none",
+     "speciesId": "406",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Budew",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Budew"
+    },
+    {
+     "key": "433:base:none",
+     "speciesId": "433",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Chingling",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Chingling"
+    },
+    {
+     "key": "438:base:none",
+     "speciesId": "438",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Bonsly",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Bonsly"
+    },
+    {
+     "key": "440:base:none",
+     "speciesId": "440",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Happiny",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Happiny"
+    },
+    {
+     "key": "446:base:none",
+     "speciesId": "446",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Munchlax",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Munchlax"
+    },
+    {
+     "key": "447:base:none",
+     "speciesId": "447",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Riolu",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Riolu"
+    },
+    {
+     "key": "458:base:none",
+     "speciesId": "458",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Mantyke",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Mantyke"
+    },
+    {
+     "key": "848:base:none",
+     "speciesId": "848",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Toxel",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Toxel"
+    }
+   ],
+   "encounters": [
+    {
+     "identityKey": "172:base:none",
+     "method": "egg",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "173:base:none",
+     "method": "egg",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "174:base:none",
+     "method": "egg",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "175:base:none",
+     "method": "egg",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "236:base:none",
+     "method": "egg",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "238:base:none",
+     "method": "egg",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "239:base:none",
+     "method": "egg",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "240:base:none",
+     "method": "egg",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "298:base:none",
+     "method": "egg",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "360:base:none",
+     "method": "egg",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "406:base:none",
+     "method": "egg",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "433:base:none",
+     "method": "egg",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "438:base:none",
+     "method": "egg",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "440:base:none",
+     "method": "egg",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "446:base:none",
+     "method": "egg",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "447:base:none",
+     "method": "egg",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "458:base:none",
+     "method": "egg",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "848:base:none",
+     "method": "egg",
+     "activityId": "main",
+     "access": "unknown"
+    }
+   ],
+   "groups": {
+    "egg": [
+     {
+      "identityKey": "172:base:none",
+      "method": "egg",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "173:base:none",
+      "method": "egg",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "174:base:none",
+      "method": "egg",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "175:base:none",
+      "method": "egg",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "236:base:none",
+      "method": "egg",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "238:base:none",
+      "method": "egg",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "239:base:none",
+      "method": "egg",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "240:base:none",
+      "method": "egg",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "298:base:none",
+      "method": "egg",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "360:base:none",
+      "method": "egg",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "406:base:none",
+      "method": "egg",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "433:base:none",
+      "method": "egg",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "438:base:none",
+      "method": "egg",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "440:base:none",
+      "method": "egg",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "446:base:none",
+      "method": "egg",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "447:base:none",
+      "method": "egg",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "458:base:none",
+      "method": "egg",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "848:base:none",
+      "method": "egg",
+      "activityId": "main",
+      "access": "unknown"
+     }
+    ]
+   }
   },
   {
    "schemaVersion": 1,
@@ -92795,8 +95924,8 @@
    "schemaVersion": 1,
    "eventId": "w-february-communityday2027",
    "aliases": [],
-   "family": "community-day",
-   "title": "February Community Day",
+   "family": "other",
+   "title": "February Communityday2027",
    "dateText": "",
    "completeness": "partial",
    "lifecycle": "announced",
@@ -92839,9 +95968,9 @@
      "end": "2027-02-06"
     },
     "imageReviewed": true,
-    "contentHash": "2df719585f908638931fef6871b3fa442863bb55eb97b61f82cfabc202dcb2f4",
-    "revision": 2,
-    "amended": false,
+    "contentHash": "3921bb3ba044412622e8da3ad32e9985da7055d75f35a4e7b5c0d996035a68ef",
+    "revision": 3,
+    "amended": true,
     "native": false,
     "collection": "world-events"
    },
@@ -95025,8 +98154,8 @@
    "schemaVersion": 1,
    "eventId": "w-january-communityday2027",
    "aliases": [],
-   "family": "community-day",
-   "title": "January Community Day",
+   "family": "other",
+   "title": "January Communityday2027",
    "dateText": "",
    "completeness": "partial",
    "lifecycle": "announced",
@@ -95069,9 +98198,9 @@
      "end": "2027-01-16"
     },
     "imageReviewed": true,
-    "contentHash": "e3b7c04c626e861f893bec55a45ea2edca09c6f1aac1bd6b42a990b774c827f5",
-    "revision": 2,
-    "amended": false,
+    "contentHash": "dfa3d334bd86a05fa502a52d58509df45e3b5c6126f0097f732e8ff5820dae26",
+    "revision": 3,
+    "amended": true,
     "native": false,
     "collection": "world-events"
    },
@@ -95107,8 +98236,8 @@
    "schemaVersion": 1,
    "eventId": "w-january-communitydayclassic2027",
    "aliases": [],
-   "family": "community-day",
-   "title": "January Community Day Classic",
+   "family": "other",
+   "title": "January Communitydayclassic2027",
    "dateText": "",
    "completeness": "partial",
    "lifecycle": "announced",
@@ -95151,9 +98280,9 @@
      "end": "2027-01-02"
     },
     "imageReviewed": true,
-    "contentHash": "af7fba24148b9f3766b974d9bcbc59cdf4280eb6f0055dc78f376dd72da410b4",
-    "revision": 2,
-    "amended": false,
+    "contentHash": "7ec649914eb5f3359ce1e2204ddb74b63c4d621b11a0f5e87f9da20bd6afe195",
+    "revision": 3,
+    "amended": true,
     "native": false,
     "collection": "world-events"
    },
@@ -95927,6 +99056,145 @@
   },
   {
    "schemaVersion": 1,
+   "eventId": "w-mega-slowbro-in-mega-raids-leek-duck-pok-mon-go-ne",
+   "aliases": [],
+   "family": "other",
+   "title": "Mega Slowbro in Mega Raids - Leek Duck | Pokémon GO News and Resources",
+   "dateText": "",
+   "completeness": "partial",
+   "lifecycle": "announced",
+   "attendance": "",
+   "location": null,
+   "image": null,
+   "notes": [],
+   "internalValidation": {
+    "warnings": [],
+    "lifecycleDeclared": false,
+    "highlights": [],
+    "conflicts": [],
+    "fields": {
+     "bonuses": [],
+     "featured": [],
+     "raids": [
+      {
+       "text": "Mega Slowbro will be in Mega Raids from December 2, 2026 at 6 am to December 8, 2026 at 10 pm local time.",
+       "sources": [
+        "leekduck"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Raid bosses change at 6:00 a.m. local time.",
+       "sources": [
+        "leekduck"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Mega Slowbro will be in Mega Raids.",
+       "sources": [
+        "leekduck"
+       ],
+       "status": "single"
+      }
+     ],
+     "eggs": [],
+     "research": [],
+     "shiny": [
+      {
+       "text": "If you’re lucky, you may encounter Shiny Slowbro.",
+       "sources": [
+        "leekduck"
+       ],
+       "status": "single"
+      }
+     ],
+     "moves": [],
+     "costumes": [],
+     "tickets": [],
+     "dates": [
+      {
+       "text": "Mega Slowbro will be in Mega Raids from December 2, 2026 at 6 am to December 8, 2026 at 10 pm local time.",
+       "sources": [
+        "leekduck"
+       ],
+       "status": "single"
+      }
+     ],
+     "researchTasks": []
+    },
+    "info": [],
+    "detailRefs": [],
+    "legacyDates": {
+     "start": "2026-12-02",
+     "end": "2026-12-08"
+    },
+    "imageReviewed": true,
+    "contentHash": "ccfac08ed1a4a6bc8e720cebee138d2f1aa59716be1a344d950fe40307a14ea8",
+    "revision": 1,
+    "amended": false,
+    "native": false,
+    "collection": "world-events"
+   },
+   "schedule": null,
+   "activities": [],
+   "bonuses": [],
+   "research": [],
+   "passes": [],
+   "tickets": [],
+   "sources": [
+    {
+     "id": "leekduck",
+     "name": "Leek Duck",
+     "url": "https://leekduck.com/events/mega-slowbro-in-mega-raids-december-2026/"
+    },
+    {
+     "id": "leekduck",
+     "name": "Leek Duck",
+     "trust": "community",
+     "url": "https://leekduck.com/events/mega-slowbro-in-mega-raids-december-2026/"
+    },
+    {
+     "url": "https://leekduck.com/events/mega-slowbro-in-mega-raids-december-2026/",
+     "name": "Event source"
+    }
+   ],
+   "pokemon": [
+    {
+     "key": "80:mega:none",
+     "speciesId": "80",
+     "formId": "mega",
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Mega Slowbro",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Mega Slowbro"
+    }
+   ],
+   "encounters": [
+    {
+     "identityKey": "80:mega:none",
+     "method": "raid",
+     "activityId": "main",
+     "access": "unknown"
+    }
+   ],
+   "groups": {
+    "raid": [
+     {
+      "identityKey": "80:mega:none",
+      "method": "raid",
+      "activityId": "main",
+      "access": "unknown"
+     }
+    ]
+   }
+  },
+  {
+   "schemaVersion": 1,
    "eventId": "w-mexico-city-go-wild-area-2026",
    "aliases": [],
    "family": "wild-area",
@@ -96195,7 +99463,7 @@
    "lifecycle": "announced",
    "attendance": "",
    "location": null,
-   "image": null,
+   "image": "https://lh3.googleusercontent.com/lrsq_PTmEK_r1yH9-VGIE6V844HtNyec7udZCW7NtHK57TiPZH-edyIO52md6FNDWxwsylzuvgdi21ueTNiG9Ms6cn4Ci5an_aCwspiKhw",
    "notes": [],
    "internalValidation": {
     "warnings": [],
@@ -96274,7 +99542,7 @@
    "lifecycle": "announced",
    "attendance": "",
    "location": null,
-   "image": null,
+   "image": "https://lh3.googleusercontent.com/lrsq_PTmEK_r1yH9-VGIE6V844HtNyec7udZCW7NtHK57TiPZH-edyIO52md6FNDWxwsylzuvgdi21ueTNiG9Ms6cn4Ci5an_aCwspiKhw",
    "notes": [],
    "internalValidation": {
     "warnings": [],
@@ -101347,7 +104615,7 @@
      "end": "2027-04-11"
     },
     "contentHash": "84950064738e11a798ef98f9fd6ab913640b138fb1594e38612f64db09c4dd24",
-    "revision": 296,
+    "revision": 298,
     "amended": true,
     "native": false,
     "collection": "world-events"
@@ -102241,6 +105509,159 @@
    "pokemon": [],
    "encounters": [],
    "groups": {}
+  },
+  {
+   "schemaVersion": 1,
+   "eventId": "w-regidrago-in-5-star-raid-battles-leek-duck-pok-mon",
+   "aliases": [],
+   "family": "other",
+   "title": "Regidrago in 5-star Raid Battles - Leek Duck | Pokémon GO News and Resources",
+   "dateText": "",
+   "completeness": "partial",
+   "lifecycle": "announced",
+   "attendance": "",
+   "location": null,
+   "image": null,
+   "notes": [],
+   "internalValidation": {
+    "warnings": [],
+    "lifecycleDeclared": false,
+    "highlights": [],
+    "conflicts": [],
+    "fields": {
+     "bonuses": [],
+     "featured": [],
+     "raids": [
+      {
+       "text": "Regidrago will be in five-star raid battles from December 2, 2026 to December 8, 2026.",
+       "sources": [
+        "leekduck"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Raid bosses change at 6:00 a.m. local time.",
+       "sources": [
+        "leekduck"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "There will also be a Raid Hour featuring Regidrago from 6:00 p.m. to 7:00 p.m. local time on December 2.",
+       "sources": [
+        "leekduck"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Regidrago will be in five-star raid battles.",
+       "sources": [
+        "leekduck"
+       ],
+       "status": "single"
+      }
+     ],
+     "eggs": [],
+     "research": [],
+     "shiny": [
+      {
+       "text": "If you’re lucky, you may encounter a Shiny Regidrago.",
+       "sources": [
+        "leekduck"
+       ],
+       "status": "single"
+      }
+     ],
+     "moves": [],
+     "costumes": [],
+     "tickets": [],
+     "dates": [
+      {
+       "text": "Regidrago will be in five-star raid battles from December 2, 2026 to December 8, 2026.",
+       "sources": [
+        "leekduck"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "There will also be a Raid Hour featuring Regidrago from 6:00 p.m. to 7:00 p.m. local time on December 2.",
+       "sources": [
+        "leekduck"
+       ],
+       "status": "single"
+      }
+     ],
+     "researchTasks": []
+    },
+    "info": [],
+    "detailRefs": [],
+    "legacyDates": {
+     "start": "2026-12-02",
+     "end": "2026-12-08"
+    },
+    "imageReviewed": true,
+    "contentHash": "b2cacc8eb18e8692ce45456e8fc2b029c29dfc1d3c5cb3390af4f87fcdb0e878",
+    "revision": 1,
+    "amended": false,
+    "native": false,
+    "collection": "world-events"
+   },
+   "schedule": null,
+   "activities": [],
+   "bonuses": [],
+   "research": [],
+   "passes": [],
+   "tickets": [],
+   "sources": [
+    {
+     "id": "leekduck",
+     "name": "Leek Duck",
+     "url": "https://leekduck.com/events/regidrago-in-5-star-raid-battles-december-2026/"
+    },
+    {
+     "id": "leekduck",
+     "name": "Leek Duck",
+     "trust": "community",
+     "url": "https://leekduck.com/events/regidrago-in-5-star-raid-battles-december-2026/"
+    },
+    {
+     "url": "https://leekduck.com/events/regidrago-in-5-star-raid-battles-december-2026/",
+     "name": "Event source"
+    }
+   ],
+   "pokemon": [
+    {
+     "key": "895:base:none",
+     "speciesId": "895",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Regidrago",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Regidrago"
+    }
+   ],
+   "encounters": [
+    {
+     "identityKey": "895:base:none",
+     "method": "raid",
+     "activityId": "main",
+     "access": "unknown"
+    }
+   ],
+   "groups": {
+    "raid": [
+     {
+      "identityKey": "895:base:none",
+      "method": "raid",
+      "activityId": "main",
+      "access": "unknown"
+     }
+    ]
+   }
   },
   {
    "schemaVersion": 1,
@@ -115633,7 +119054,7 @@
   },
   {
    "collection": "world-events",
-   "records": 70
+   "records": 72
   },
   {
    "collection": "regional-events",

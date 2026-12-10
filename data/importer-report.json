@@ -1,42 +1,14 @@
 {
- "runAt": "2026-12-06T21:20:27.760Z",
+ "runAt": "2026-12-10T11:18:34.245Z",
  "artworkCoverage": {
-  "selected": 49,
-  "missing": 87,
+  "selected": 50,
+  "missing": 82,
   "legacyUnattributed": 2,
   "bySource": {
-   "Pokémon GO (official)": 34,
+   "Pokémon GO (official)": 35,
    "Leek Duck": 15
   },
   "missingEvents": [
-   {
-    "id": "leekduck:max-mondays-2026-12-07",
-    "name": "Dynamax Deino during Max Monday",
-    "sources": [
-     "https://leekduck.com/events/max-mondays-2026-12-07/"
-    ]
-   },
-   {
-    "id": "leekduck:mega-slowbro-in-mega-raids-december-2026",
-    "name": "Mega Slowbro in Mega Raids",
-    "sources": [
-     "https://leekduck.com/events/mega-slowbro-in-mega-raids-december-2026/"
-    ]
-   },
-   {
-    "id": "leekduck:regidrago-in-5-star-raid-battles-december-2026",
-    "name": "Regidrago in 5-star Raid Battles",
-    "sources": [
-     "https://leekduck.com/events/regidrago-in-5-star-raid-battles-december-2026/"
-    ]
-   },
-   {
-    "id": "leekduck:raidhour20261209",
-    "name": "Unannounced Raid Hour",
-    "sources": [
-     "https://leekduck.com/events/raidhour20261209/"
-    ]
-   },
    {
     "id": "leekduck:pokemonspotlighthour2026-12-10",
     "name": "Starly Spotlight Hour",
@@ -259,6 +231,34 @@
     "name": "Get ready for Pokémon GO Wild Area 2026: Global Community meetups in the Asia-Pacific region!",
     "sources": [
      "https://pokemongo.com/news/community-meetups-go-wild-area-2026-details-asia-pacific/"
+    ]
+   },
+   {
+    "id": "leekduck:max-mondays-2026-12-07",
+    "name": "Dynamax Deino during Max Monday - Leek Duck | Pokémon GO News and Resources",
+    "sources": [
+     "https://leekduck.com/events/max-mondays-2026-12-07/"
+    ]
+   },
+   {
+    "id": "leekduck:mega-slowbro-in-mega-raids-december-2026",
+    "name": "Mega Slowbro in Mega Raids - Leek Duck | Pokémon GO News and Resources",
+    "sources": [
+     "https://leekduck.com/events/mega-slowbro-in-mega-raids-december-2026/"
+    ]
+   },
+   {
+    "id": "leekduck:regidrago-in-5-star-raid-battles-december-2026",
+    "name": "Regidrago in 5-star Raid Battles - Leek Duck | Pokémon GO News and Resources",
+    "sources": [
+     "https://leekduck.com/events/regidrago-in-5-star-raid-battles-december-2026/"
+    ]
+   },
+   {
+    "id": "leekduck:raidhour20261209",
+    "name": "Latias, Latios, Heatran, Cobalion, Terrakion, Virizion, Regieleki, and Regidrago Raid Hour - Leek Duck | Pokémon GO News and Resources",
+    "sources": [
+     "https://leekduck.com/events/raidhour20261209/"
     ]
    },
    {
@@ -590,52 +590,16 @@
      "https://leekduck.com/events/max-mondays-2026-10-26/",
      "https://pokemongohub.net/post/event/dynamax-sableye-max-monday/"
     ]
-   },
-   {
-    "id": "leekduck:pokemon-go-city-safari-boston-2026-rescheduled",
-    "name": "Pokémon GO City Safari: Boston (Rescheduled)",
-    "sources": [
-     "https://pokemongo.com/news/city-safari-boston-rescheduled/",
-     "https://pokemongo.com/news/city-safari-boston-update/"
-    ]
-   },
-   {
-    "id": "leekduck:dynamax-uxie-mesprit-azelf-max-battle-day-2026",
-    "name": "Dynamax Uxie, Mesprit, and Azelf Max Battle Day",
-    "sources": [
-     "https://leekduck.com/events/dynamax-uxie-mesprit-azelf-max-battle-day-2026/"
-    ]
-   },
-   {
-    "id": "leekduck:pokemon-night-out-2026-twitch-drops",
-    "name": "Twitch Drops for Pokémon Night Out 2026",
-    "sources": [
-     "https://leekduck.com/events/pokemon-night-out-2026-twitch-drops/"
-    ]
-   },
-   {
-    "id": "leekduck:pokemon-night-out-los-angeles-2026",
-    "name": "Pokémon Night Out 2026 - Los Angeles",
-    "sources": [
-     "https://leekduck.com/events/pokemon-night-out-los-angeles-2026/"
-    ]
-   },
-   {
-    "id": "leekduck:pokemonspotlighthour2026-10-22",
-    "name": "Morelull Spotlight Hour",
-    "sources": [
-     "https://leekduck.com/events/pokemonspotlighthour2026-10-22/"
-    ]
    }
   ]
  },
  "sources": {
   "official": {
-   "listed": 21,
+   "listed": 22,
    "error": ""
   },
   "leekduck": {
-   "listed": 55,
+   "listed": 53,
    "error": ""
   },
   "hub": {
@@ -644,9 +608,9 @@
   }
  },
  "pagesRead": 80,
- "events": 138,
- "worldEvents": 74,
- "worldSnapshotUpdated": "2026-12-06T21:20:27.759Z",
+ "events": 134,
+ "worldEvents": 69,
+ "worldSnapshotUpdated": "2026-12-10T11:18:34.244Z",
  "worldIds": [
   "w-pokemon-fossil-museum-2026",
   "w-pok-mon-fossil-museum-2026",
@@ -685,6 +649,8 @@
   "w-go-wild-area-global-meetup-stockholm",
   "w-pok-mon-30th-anniversary-mall-exploration-sm-south",
   "w-pok-mon-run-30-malaysia",
+  "w-mega-slowbro-in-mega-raids-leek-duck-pok-mon-go-ne",
+  "w-regidrago-in-5-star-raid-battles-leek-duck-pok-mon",
   "w-summer-splash-southern-hemisphere",
   "w-summer-splash-melbourne",
   "w-summer-splash-buenos-aires",
@@ -702,20 +668,13 @@
   "w-pok-mon-run-30-jakarta",
   "w-unwrap-festive-encounters-during-pok-mon-go-s-wint",
   "w-a-ringing-good-time-awaits-on-chingling-hatch-day",
-  "w-new-years",
-  "w-january-communitydayclassic2027",
+  "w-celebrate-the-start-of-2027-with-pok-mon-go-s-new-",
   "w-pok-mon-run-30-thailand",
   "w-pok-mon-30th-anniversary-mall-exploration-centralw",
-  "w-super-mega-raid-day-january",
   "w-choose-your-path-daydream-destinations",
   "w-pok-mon-30th-anniversary-mall-exploration-sm-marik",
-  "w-january-communityday2027",
   "w-pok-mon-run-30-hong-kong",
-  "w-max-battle-day-january",
-  "w-super-mega-raid-day-january-30",
   "w-pok-mon-30th-anniversary-mall-exploration-sm-seasi",
-  "w-february-communityday2027",
-  "w-raid-day-february",
   "w-save-the-date-pok-mon-go-tour-2027",
   "w-pokemon-go-tour-2027-los-angeles",
   "w-pok-mon-30th-anniversary-mall-exploration-sm-davao",
@@ -727,6 +686,24 @@
   "GO Wild Area Stamp Rally"
  ],
  "researchRetention": [
+  {
+   "id": "tropical",
+   "name": "Tropical Paradise",
+   "oldTasks": 5,
+   "retained": true,
+   "reason": "event-ended-kept",
+   "sources": [
+    {
+     "url": "https://pokemongo.com/news/tropical-paradise-2026/",
+     "status": "incomplete",
+     "truncated": false,
+     "candidateRows": 0,
+     "headings": 1,
+     "table": false,
+     "sample": "ncounter a Shiny one! </div></div></div></div><div class=\"_containerBlock_1p4ol_2\"><div class=\"_headlineWrapper_1p4ol_37\"><h2 class=\"_containerHeadline_1p4ol_53 _size:blog-heading-h2_\">Field Research Task Rewards </h2></div><div class=\"_size:body_13f4f_161 _markdown_13f4f_273\"><p>Event-themed Field Research tasks will be available. </p><p>Complete Field Research tasks to earn encounters with event-themed Pokémon, including Psyduck*, Tentacool*, Shellder*, and more! Some Field Research tasks will </p></div></div></div><div class=\"_containerBlock_1p4ol_2\"><div class=\"_headlineWrapper_1p4ol_37\"><"
+    }
+   ]
+  },
   {
    "id": "into",
    "name": "Into the Wild",
@@ -798,6 +775,11 @@
   },
   {
    "source": "official",
+   "title": "Celebrate the start of 2027 with Pokémon GO’s New Year’s event!",
+   "url": "https://pokemongo.com/news/new-years-2027/"
+  },
+  {
+   "source": "official",
    "title": "A ringing good time awaits on Chingling Hatch Day!",
    "url": "https://pokemongo.com/news/chingling-hatch-day-2026/"
   },
@@ -840,6 +822,26 @@
    "source": "official",
    "title": "Discover more of the city during Pokémon GO Wild Area: Mexico City",
    "url": "https://pokemongo.com/news/gowa_cdmx_additional_info/"
+  },
+  {
+   "source": "leekduck",
+   "title": "Dynamax Deino during Max Monday - Leek Duck | Pokémon GO News and Resources",
+   "url": "https://leekduck.com/events/max-mondays-2026-12-07/"
+  },
+  {
+   "source": "leekduck",
+   "title": "Mega Slowbro in Mega Raids - Leek Duck | Pokémon GO News and Resources",
+   "url": "https://leekduck.com/events/mega-slowbro-in-mega-raids-december-2026/"
+  },
+  {
+   "source": "leekduck",
+   "title": "Regidrago in 5-star Raid Battles - Leek Duck | Pokémon GO News and Resources",
+   "url": "https://leekduck.com/events/regidrago-in-5-star-raid-battles-december-2026/"
+  },
+  {
+   "source": "leekduck",
+   "title": "Latias, Latios, Heatran, Cobalion, Terrakion, Virizion, Regieleki, and Regidrago Raid Hour - Leek Duck | Pokémon GO News and Resources",
+   "url": "https://leekduck.com/events/raidhour20261209/"
   }
  ],
  "intl": {
@@ -876,7 +878,7 @@
    "error": ""
   },
   "pt_br": {
-   "listed": 26,
+   "listed": 27,
    "error": ""
   },
   "th": {
@@ -995,21 +997,7 @@
    ]
   },
   {
-   "event": "Gigantamax Inteleon Max Battle Day",
-   "field": "research",
-   "missingFrom": [
-    "official"
-   ]
-  },
-  {
    "event": "Pokémon Champions Celebration",
-   "field": "shiny",
-   "missingFrom": [
-    "official"
-   ]
-  },
-  {
-   "event": "Tropical Paradise",
    "field": "shiny",
    "missingFrom": [
     "official"
@@ -1168,62 +1156,6 @@
    "missingFrom": [
     "hub"
    ]
-  },
-  {
-   "event": "Pokémon GO City Safari: Boston (Rescheduled)",
-   "field": "bonuses",
-   "missingFrom": [
-    "official",
-    "official"
-   ]
-  },
-  {
-   "event": "Pokémon GO City Safari: Boston (Rescheduled)",
-   "field": "featured",
-   "missingFrom": [
-    "official",
-    "official"
-   ]
-  },
-  {
-   "event": "Pokémon GO City Safari: Boston (Rescheduled)",
-   "field": "eggs",
-   "missingFrom": [
-    "official",
-    "official"
-   ]
-  },
-  {
-   "event": "Pokémon GO City Safari: Boston (Rescheduled)",
-   "field": "research",
-   "missingFrom": [
-    "official",
-    "official"
-   ]
-  },
-  {
-   "event": "Pokémon GO City Safari: Boston (Rescheduled)",
-   "field": "costumes",
-   "missingFrom": [
-    "official",
-    "official"
-   ]
-  },
-  {
-   "event": "Pokémon GO City Safari: Boston (Rescheduled)",
-   "field": "tickets",
-   "missingFrom": [
-    "official",
-    "official"
-   ]
-  },
-  {
-   "event": "Pokémon GO City Safari: Boston (Rescheduled)",
-   "field": "dates",
-   "missingFrom": [
-    "official",
-    "official"
-   ]
   }
  ],
  "errors": [],
@@ -1241,14 +1173,14 @@
   "schemaVersion": 1,
   "publication": "audit-only",
   "sourceId": "leekduck",
-  "eligiblePages": 52,
+  "eligiblePages": 51,
   "pagesWithFacets": 17,
   "duplicates": 0,
   "skippedLarge": 0,
   "counts": {
-   "benefits": 87,
+   "benefits": 89,
    "featuredMoves": 0,
-   "researchPrograms": 37,
+   "researchPrograms": 39,
    "unconfirmed": 0
   },
   "examples": [
@@ -1263,18 +1195,6 @@
     "benefitCount": 19,
     "featuredMoveCount": 0,
     "researchProgramCount": 3
-   },
-   {
-    "sourceUrl": "https://leekduck.com/events/gigantamax-inteleon-max-battle-day-2026/",
-    "benefitCount": 0,
-    "featuredMoveCount": 0,
-    "researchProgramCount": 1
-   },
-   {
-    "sourceUrl": "https://leekduck.com/events/tropical-paradise-2026/",
-    "benefitCount": 0,
-    "featuredMoveCount": 0,
-    "researchProgramCount": 1
    },
    {
     "sourceUrl": "https://leekduck.com/events/december-communityday2026/",
@@ -1311,6 +1231,12 @@
     "benefitCount": 0,
     "featuredMoveCount": 0,
     "researchProgramCount": 4
+   },
+   {
+    "sourceUrl": "https://leekduck.com/events/new-years-2027/",
+    "benefitCount": 0,
+    "featuredMoveCount": 0,
+    "researchProgramCount": 3
    },
    {
     "sourceUrl": "https://leekduck.com/events/pokemon-x-adidas-2026/",
@@ -1353,18 +1279,33 @@
     "benefitCount": 0,
     "featuredMoveCount": 0,
     "researchProgramCount": 2
+   },
+   {
+    "sourceUrl": "https://leekduck.com/events/ultra-night-pokemon-go-tour-alola-los-angeles-2027/",
+    "benefitCount": 2,
+    "featuredMoveCount": 0,
+    "researchProgramCount": 1
    }
   ],
   "errors": [],
   "canonicalLinks": {
    "publication": "staging-only",
-   "eligiblePages": 52,
-   "linkedPages": 52,
-   "unlinkedPages": 0,
+   "eligiblePages": 51,
+   "linkedPages": 49,
+   "unlinkedPages": 2,
    "ambiguousPages": 0,
    "duplicatePages": 0,
    "rejectedPages": 0,
-   "unlinkedExamples": [],
+   "unlinkedExamples": [
+    {
+     "sourceUrl": "https://leekduck.com/events/max-mondays-2026-12-07",
+     "expectedAlias": "leekduck:max-mondays-2026-12-07"
+    },
+    {
+     "sourceUrl": "https://leekduck.com/events/raidhour20261209",
+     "expectedAlias": "leekduck:raidhour20261209"
+    }
+   ],
    "ambiguousExamples": [],
    "linkedExamples": [
     {
@@ -1411,15 +1352,6 @@
      "benefits": 0,
      "featuredMoves": 0,
      "researchPrograms": 0
-    },
-    {
-     "eventId": "inteleon",
-     "sourceUrls": [
-      "https://leekduck.com/events/gigantamax-inteleon-max-battle-day-2026/"
-     ],
-     "benefits": 0,
-     "featuredMoves": 0,
-     "researchPrograms": 1
     },
     {
      "eventId": "leekduck:chingling-hatch-day-2026",
@@ -1530,15 +1462,6 @@
      "researchPrograms": 0
     },
     {
-     "eventId": "leekduck:max-mondays-2026-12-07",
-     "sourceUrls": [
-      "https://leekduck.com/events/max-mondays-2026-12-07/"
-     ],
-     "benefits": 0,
-     "featuredMoves": 0,
-     "researchPrograms": 0
-    },
-    {
      "eventId": "leekduck:max-mondays-2026-12-14",
      "sourceUrls": [
       "https://leekduck.com/events/max-mondays-2026-12-14/"
@@ -1546,13 +1469,31 @@
      "benefits": 0,
      "featuredMoves": 0,
      "researchPrograms": 0
+    },
+    {
+     "eventId": "leekduck:max-mondays-2026-12-21",
+     "sourceUrls": [
+      "https://leekduck.com/events/max-mondays-2026-12-21/"
+     ],
+     "benefits": 0,
+     "featuredMoves": 0,
+     "researchPrograms": 0
+    },
+    {
+     "eventId": "leekduck:max-mondays-2026-12-28",
+     "sourceUrls": [
+      "https://leekduck.com/events/max-mondays-2026-12-28/"
+     ],
+     "benefits": 0,
+     "featuredMoves": 0,
+     "researchPrograms": 0
     }
    ],
    "normalizedCounts": {
-    "events": 52,
-    "benefits": 87,
+    "events": 49,
+    "benefits": 89,
     "featuredMoves": 0,
-    "researchPrograms": 37,
+    "researchPrograms": 39,
     "disputed": 0,
     "unconfirmed": 0,
     "warnings": 0
