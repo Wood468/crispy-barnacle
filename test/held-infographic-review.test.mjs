@@ -3,7 +3,7 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import worker from "../src/worker.js";
-import { buildHeldQueue, matchingRepost } from "../scripts/g47ix-publish.mjs";
+import { buildHeldQueue, heldTally, matchingRepost } from "../scripts/g47ix-publish.mjs";
 import { applyDecisions } from "../scripts/g47ix-apply.mjs";
 import { publicReviewId } from "../scripts/infographic-publication.mjs";
 
@@ -20,6 +20,15 @@ test("the private list holds only waiting, undiscarded, unpublishable pictures, 
   assert.equal(q.items[0].held, true);
   assert.equal(q.items[0].picture, name);
   assert.doesNotMatch(JSON.stringify(q), /discord\.com|discord:\d/);
+});
+
+test("the public tally is counts only", () => {
+  const publishedAt = "2026-12-10T00:00:00Z";
+  const tally = heldTally({ candidates: [
+    held(1, { publishedAt }), held(2, { publishedAt, reviewStatus: "repost" }), held(3, { publishedAt, decision: "rejected" }),
+    held(4, { publishedAt, privatePicture: undefined }), held(5, { publishedAt, ...permitted }), held(6, { publishedAt: "2026-10-01T00:00:00Z" })
+  ] }, Date.parse("2026-12-11T00:00:00Z"));
+  assert.deepEqual(tally, { waiting: 1, repeat: 1, discarded: 1, unread: 1, other: 0 });
 });
 
 test("a held picture can be discarded but never approved, or set as the week or month picture", () => {

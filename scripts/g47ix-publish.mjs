@@ -467,6 +467,18 @@ export function buildHeldQueue(reg) {
   return { updated: new Date().toISOString(), items };
 }
 
+// Why each recent unpublishable picture is or is not in the owner's list. Counts only, so it can go in the public log.
+export function heldTally(reg, now = Date.now(), days = 7) {
+  const out = { waiting: 0, repeat: 0, discarded: 0, unread: 0, other: 0 };
+  for (const c of reg.candidates || []) {
+    if (canPublishInfographic(c) || !(Date.parse(c.publishedAt || "") > now - days * 864e5)) continue;
+    const key = c.decision === "rejected" ? "discarded" : c.reviewStatus === "repost" ? "repeat"
+      : !waiting(c) ? "other" : c.privatePicture ? "waiting" : "unread";
+    out[key]++;
+  }
+  return out;
+}
+
 export function matchingRepost(candidate, registry) {
   if (!candidate.contentHash && !candidate.stagedHash) return null;
   return registry.find(other => other.id !== candidate.id &&
@@ -634,7 +646,8 @@ async function main() {
   const heldQueue = buildHeldQueue(reg);
   await writeFile(join(HELD_DIR, "queue.json"), JSON.stringify(heldQueue) + "\n");
   // Counts only: this log is public.
-  console.log("::notice title=Private review::" + heldQueue.items.length + " waiting, " + held + " saved this run.");
+  const tally = heldTally(reg);
+  console.log("::notice title=Private review::" + heldQueue.items.length + " waiting, " + held + " saved this run. Last 7 days: " + Object.entries(tally).map(([k, n]) => n + " " + k).join(", ") + ".");
   await writeFile(REG, JSON.stringify(sanitizeRegistrySources(reg), null, 2) + "\n");
   await writeFile(QUEUE, JSON.stringify(projectReviewQueue(buildQueue(reg, events), reg), null, 1) + "\n");
   const weekly = buildWeekly({candidates:(reg.candidates || []).filter(canPublishInfographic)});
