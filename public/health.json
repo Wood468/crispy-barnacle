@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T22:49:24.203Z",
+ "updated": "2026-12-10T04:19:01.114Z",
  "jobs": [
   {
    "id": "event-importer.yml",
@@ -42,7 +42,7 @@
    "name": "Store watcher",
    "everyH": 1,
    "lastSuccess": "2026-12-09T21:00:17.000Z",
-   "state": "fresh"
+   "state": "stale"
   },
   {
    "id": "nudge.yml",
@@ -76,7 +76,7 @@
    "id": "worker-cron",
    "name": "Worker hourly jobs",
    "everyH": 1,
-   "lastSuccess": "2026-12-09T22:30:46.759Z",
+   "lastSuccess": "2026-12-10T03:30:46.954Z",
    "state": "fresh",
    "detail": "Discord forwarding: nothing new"
   },
