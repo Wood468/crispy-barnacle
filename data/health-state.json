@@ -1,10 +1,8 @@
 {
  "alerted": [
-  "event-importer.yml",
   "g47ix-infographics.yml"
  ],
  "alertAt": {
-  "event-importer.yml": "2026-12-10T09:39:05.959Z",
   "g47ix-infographics.yml": "2026-12-10T10:52:45.165Z"
  },
  "unmatched": [],
@@ -21,7 +19,7 @@
   "reason": "importer-failed"
  },
  "healthDigest": null,
- "parityProblemSince": null,
+ "parityProblemSince": "2026-12-10T11:19:16.938Z",
  "recoveryDispatchAt": {
   "source-watch.yml": "2026-12-08T13:27:09.183Z",
   "event-importer.yml": "2026-12-10T09:39:02.328Z",
