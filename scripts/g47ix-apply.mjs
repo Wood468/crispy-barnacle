@@ -68,15 +68,16 @@ function addToSeason(info, target, candidate) {
 // A decision is the wanted state: which events carry the picture. Later changes (add another event, unlink one, discard)
 // are applied to pictures that were already published too.
 // eventOf(id) may return the event (with s, e, src) so the entry is dated; without it entries are written undated, as before.
-export function applyDecisions(reg, info, decisions, today = new Date().toISOString().slice(0, 10), eventOf = () => null, seasonOf = () => null, publicationAllowed = () => true) {
+export function applyDecisions(reg, info, decisions, today = new Date().toISOString().slice(0, 10), eventOf = () => null, seasonOf = () => null, publicationAllowed = c => !c.privatePicture || canPublishInfographic(c)) {
   const out = { published: [], rejected: [], skipped: [], changed: [] };
   for (const d of decisions || []) {
     const c = (reg.candidates || []).find(x => x.id === d.id || publicReviewId(x.id) === d.id);
     if (!c) { out.skipped.push(d.id); continue; }
-    // A privately held picture (no publication permission) can only be discarded.
-    if (c.privatePicture && !canPublishInfographic(c) && d.status !== "rejected") { out.skipped.push(d.id); continue; }
     const was = c.publishedEvents || (c.publishedEvent ? [c.publishedEvent] : []);
     const wasLive = c.reviewStatus === "published";
+    // A picture with no publication permission can only be discarded, or unlinked if it is already live (that only takes it down).
+    // This holds before its private copy exists too, so it cannot leave the owner's review list unread.
+    if (!publicationAllowed(c) && d.status !== "rejected" && !(d.status === "unlinked" && wasLive)) { out.skipped.push(d.id); continue; }
     const previousTargets = Array.isArray(c.publishedTargets) ? c.publishedTargets : [];
     if (d.status === "rejected") {
       if (c.overview) { out.skipped.push(d.id); continue; } // a restored week/month picture is not re-discarded by an old Discard
@@ -94,7 +95,7 @@ export function applyDecisions(reg, info, decisions, today = new Date().toISOStr
       if (c.stagedPath) { removeFromEventInfo(info, c.stagedPath, was); removeFromPokemonGuides(info, c.stagedPath); removeFromSeasons(info, c.stagedPath); }
       c.reviewStatus = "needs_review"; c.decision = ""; c.publishedEvents = []; c.publishedTargets = []; delete c.publishedEvent; out.changed.push(c); continue;
     }
-    if (d.status !== "approved" || !c.stagedPath || !publicationAllowed(c)) { out.skipped.push(d.id); continue; }
+    if (d.status !== "approved" || !c.stagedPath) { out.skipped.push(d.id); continue; }
     let targets;
     try { targets = targetsFromInfographicDecision(d); }
     catch { out.skipped.push(d.id); continue; }
