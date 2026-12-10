@@ -161,7 +161,7 @@ const handler = {
       if (url.pathname === "/api/pipeline/preview" && request.method === "GET") return pipelinePreview(env);
       if (url.pathname === "/api/pipeline/run") return pipelineRun(request, env);
       if (url.pathname === "/api/ig-decisions") return igDecisions(request, env);
-      if (url.pathname === "/api/ig-held" && request.method === "GET") return heldReview(request, env, url);
+      if (url.pathname === "/api/ig-held" && (request.method === "GET" || request.method === "POST")) return heldReview(request, env, url);
       if (url.pathname === "/api/tg-inbox") return tgInbox(request, env);
       if (url.pathname === "/api/store-ingest") return storeIngest(request, env);
       if (url.pathname === "/api/worker-health") return env.DB ? json({ heartbeat: await jobs.heartbeat(env) }) : json({ heartbeat: null });
@@ -1140,6 +1140,13 @@ export function cleanDecision(b) {
   }
   return { id, status, eventId, eventTitle: status === "approved" ? eventTitle : "" };
 }
+async function unknownSeason(d, env) {
+  const seasons = decodeInfographicTargets(d.eventId).targets.filter(target => target.type === "season");
+  if (!seasons.length) return false;
+  const catalogue = await assetData(env, "season.json");
+  const known = new Set((catalogue?.items || []).filter(item => item.label === "Season").map(item => item.id));
+  return seasons.some(target => !known.has(target.seasonId));
+}
 async function igDecisions(request, env) {
   if (!env.DB) return json({ decisions: [] });
   await env.DB.prepare("CREATE TABLE IF NOT EXISTS ig_decisions (id TEXT PRIMARY KEY, status TEXT NOT NULL, event_id TEXT NOT NULL, event_title TEXT NOT NULL, at INTEGER NOT NULL)").run();
@@ -1163,12 +1170,7 @@ async function igDecisions(request, env) {
   const denied = await pinned(request, env); if (denied) return denied;
   let body; try { body = await request.json(); } catch { return json({ error: "Bad request." }, 400); }
   const d = cleanDecision(body); if (!d) return json({ error: "Bad decision." }, 400);
-  const seasons = decodeInfographicTargets(d.eventId).targets.filter(target => target.type === "season");
-  if (seasons.length) {
-    const catalogue = await assetData(env, "season.json");
-    const known = new Set((catalogue?.items || []).filter(item => item.label === "Season").map(item => item.id));
-    if (seasons.some(target => !known.has(target.seasonId))) return json({ error: "Unknown season." }, 400);
-  }
+  if (await unknownSeason(d, env)) return json({ error: "Unknown season." }, 400);
 
   let legacy = [];
   if (/^ig:[a-f0-9]{64}$/.test(d.id)) {
@@ -1182,20 +1184,53 @@ async function igDecisions(request, env) {
   } else await env.DB.prepare("INSERT INTO ig_decisions (id, status, event_id, event_title, at) VALUES (?, ?, ?, ?, ?) ON CONFLICT(id) DO UPDATE SET status = excluded.status, event_id = excluded.event_id, event_title = excluded.event_title, at = excluded.at").bind(legacy[0] || d.id, d.status, d.eventId, d.eventTitle, Date.now()).run();
   return json({ ok: true });
 }
-// Pictures with no permission to publish, kept under private/ in R2 for the owner to look at or discard. Owner sync PIN only,
-// never an invited person's session. Without ?picture= this is the list; with it, one picture.
+// Pictures with no permission to publish, kept under private/ in R2 for the owner to look at, link or discard. Owner sync PIN only,
+// never an invited person's session. GET without ?picture= is the waiting list plus the owner's private links; with it, one picture.
+// POST links one (or unlinks it). A link lives only here in private R2, never in ig_decisions, which anyone can read.
+const HELD_ROOT = "private/infographic-review/held/", HELD_LINKS = "private/infographic-review/links/";
+const PRIVATE_HEADERS = { "cache-control": "private, no-store" };
+async function heldQueue(env) {
+  const list = env.MEDIA && await env.MEDIA.get(HELD_ROOT + "queue.json");
+  return list ? (await list.json()).items || [] : [];
+}
+function heldLinkView(row) {
+  const parsed = decodeInfographicTargets(row.eventId);
+  return { ...row, eventId: parsed.eventId, targets: parsed.targets };
+}
 async function heldReview(request, env, url) {
   if (!request.headers.get("x-pin")) return json({ error: "Owner only." }, 401);
   const denied = await pinned(request, env); if (denied) return denied;
-  const root = "private/infographic-review/held/", name = url.searchParams.get("picture");
+  const reply = (body, status = 200) => { const res = json(body, status); res.headers.set("cache-control", PRIVATE_HEADERS["cache-control"]); return res; };
+  if (request.method === "POST") return heldLink(request, env, reply);
+  const name = url.searchParams.get("picture");
   if (name === null) {
-    const list = env.MEDIA && await env.MEDIA.get(root + "queue.json");
-    const res = json(list ? await list.json() : { items: [] }); res.headers.set("cache-control", "private, no-store"); return res;
+    const linked = [];
+    if (env.MEDIA) for (const o of (await env.MEDIA.list({ prefix: HELD_LINKS })).objects) {
+      const row = await env.MEDIA.get(o.key);
+      if (row) linked.push(heldLinkView(await row.json()));
+    }
+    return reply({ items: await heldQueue(env), linked });
   }
   const type = /^[a-f0-9]{64}\.(png|jpg|webp)$/.exec(name);
-  const picture = type && env.MEDIA && await env.MEDIA.get(root + "pictures/" + name);
+  const picture = type && env.MEDIA && await env.MEDIA.get(HELD_ROOT + "pictures/" + name);
   if (!picture) return json({ error: "Not found." }, 404);
-  return new Response(picture.body, { headers: { "content-type": "image/" + (type[1] === "jpg" ? "jpeg" : type[1]), "cache-control": "private, no-store", "x-content-type-options": "nosniff" } });
+  return new Response(picture.body, { headers: { "content-type": "image/" + (type[1] === "jpg" ? "jpeg" : type[1]), ...PRIVATE_HEADERS, "x-content-type-options": "nosniff" } });
+}
+async function heldLink(request, env, reply) {
+  if (!env.MEDIA) return reply({ error: "Not switched on." }, 503);
+  let body; try { body = await request.json(); } catch { return reply({ error: "Bad request." }, 400); }
+  const d = cleanDecision(body); if (!d || d.status === "rejected") return reply({ error: "Bad link." }, 400);
+  const key = HELD_LINKS + await infographicDigest(d.id) + ".json";
+  if (d.status === "reset" || d.status === "unlinked") { await env.MEDIA.delete(key); return reply({ ok: true, link: null }); }
+  if (await unknownSeason(d, env)) return reply({ error: "Unknown season." }, 400);
+  // Only a picture on the held list (or already linked) can be linked. A copy of its details is kept, so the link outlives the list.
+  const saved = await env.MEDIA.get(key);
+  const item = (await heldQueue(env)).find(i => i.id === d.id) || (saved && await saved.json());
+  if (!item) return reply({ error: "Not found." }, 404);
+  const row = { id: d.id, status: d.status, eventId: d.eventId, eventTitle: d.eventTitle, picture: item.picture,
+    title: item.title || "", source: item.source || "", publishedAt: item.publishedAt || "", text: item.text || "" };
+  await env.MEDIA.put(key, JSON.stringify(row));
+  return reply({ ok: true, link: heldLinkView(row) });
 }
 // Taps on the Approve / Reject buttons under infographics in Telegram (see telegram.js). Stored like a tap in the app.
 const INBOX_SQL = "CREATE TABLE IF NOT EXISTS tg_inbox (id TEXT PRIMARY KEY, file_id TEXT NOT NULL, caption TEXT NOT NULL, msg INTEGER NOT NULL, at INTEGER NOT NULL)";

@@ -13,6 +13,7 @@
   }); }
   function imageURL(value) {
     if (typeof value !== 'string' || value.length > 1500) return '';
+    if (window.GOPRIVATE && window.GOPRIVATE.has(value)) return value;
     if (/^\/infographics\/[\w./-]+$/i.test(value) && !value.includes('..')) return value;
     try {
       var u = new URL(value);
@@ -28,6 +29,22 @@
     return fetch(url, {cache:'no-cache'}).then(function (r) {
       if (!r.ok) throw new Error('HTTP ' + r.status);
       return r.json();
+    });
+  }
+  /* The owner's private links (review.js) are listed beside the published guides, in this page only. */
+  function privateGuides() {
+    var out = [];
+    (window.GOPRIVATE ? window.GOPRIVATE.list() : []).forEach(function (p) {
+      p.targets.forEach(function (t) {
+        if (t.type === 'raid-boss') out.push({ pokemonId: t.pokemonId, formId: t.formId, battleMode: t.battleMode,
+          infographics: [{ url: p.url, alt: p.title, source: 'Private, only you' }] });
+      });
+    });
+    return out;
+  }
+  function build() {
+    guides = L.entries(pub.concat(privateGuides()), queue, decisions).filter(function (g) {
+      return g.infographics.some(function (im) { return !!imageURL(im.url); });
     });
   }
   function load() {
@@ -52,9 +69,7 @@
         forms = all[4].value.f;
       error = (all[0].status === 'rejected' || all[2].status === 'rejected')
         ? 'Some guide information could not be refreshed. Previously loaded guides remain visible.' : '';
-      guides = L.entries(pub, queue, decisions).filter(function (g) {
-        return g.infographics.some(function (im) { return !!imageURL(im.url); });
-      });
+      build();
       render();
     }).finally(function(){inflight=null;});
     return inflight;
@@ -203,6 +218,13 @@
   });
   document.addEventListener('gofn-review-updated',function(e){
     if(e.detail && e.detail.decided)maybeLoad();
+  });
+  document.addEventListener('gofn-private-links',function(){
+    var h=$('boss-guide-dialog');
+    if(h){close();h.innerHTML='';}
+    build();
+    if(request){render();return;}
+    maybeLoad();
   });
   document.addEventListener('visibilitychange',function(){if(!document.hidden)maybeLoad();});
   maybeLoad();
