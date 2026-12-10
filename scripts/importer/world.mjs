@@ -454,7 +454,13 @@ export function preserveWorldSources(current, previous = [], { watchUrls = new S
 // split rule would otherwise drop. Ended regional entries not yet in the catalogue (old Serebii rows) are not added.
 export function currentWorld(listed, oldWorld, cutoff) {
   const known = new Set((oldWorld || []).map(o => o.id));
-  return listed.filter(w => w.ongoing || !w.start || (w.end || w.start) >= cutoff || (w.scope === "regional" && known.has(w.id)));
+  // One run can list a stop twice: Pokémon RUN 30's page has a "Malaysia" line, and the curated record names Kuala
+  // Lumpur. The published entry keeps the first one's id with the second one's name and venue. When the id is listed,
+  // keep the curated record past the cutoff too, so collapseWorld can still join the pair.
+  const ids = new Set(listed.map(w => w.id));
+  const published = w => !!w.place && (oldWorld || []).some(o => ids.has(o.id) && o.name === w.name && o.place === w.place &&
+    o.start === w.start && (o.sources || []).some(x => (w.sources || []).some(y => normUrl(x.url) === normUrl(y.url))));
+  return listed.filter(w => w.ongoing || !w.start || (w.end || w.start) >= cutoff || (w.scope === "regional" && (known.has(w.id) || published(w))));
 }
 
 export function keepOldWorld(o, { cutoff, today, now = Date.now(), watchUrls = new Set(), splitUrls = new Set() }) {
