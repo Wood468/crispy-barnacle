@@ -22,7 +22,7 @@ test('exact scheduled boss selector appears before optional collapsed event sugg
 test('render calculates exact roster and event options once and reuses both for open and linked cards',()=>{
   assert.match(render,/var eligibleBosses = exactScheduledChoices\(\), eligibleEvents = eventOptions\(\)/);
   assert.match(render,/return card\(it, eligibleBosses, eligibleEvents\)/);
-  assert.match(render,/return linkedCard\(it, eligibleBosses, eligibleEvents\)/);
+  assert.match(render,/return \(it\.held \? heldCard : linkedCard\)\(it, eligibleBosses, eligibleEvents\)/);
   assert.match(review,/function bossControls\(it, choices\)/);
   assert.doesNotMatch(review,/function currentBossChoices\(/);
   assert.doesNotMatch(review,/function bossFormCompatible\(/);

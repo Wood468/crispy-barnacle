@@ -5,7 +5,11 @@
   var X = window.GODASH, G = window.GO;
   if (!X || !G) return;
   var esc = G.esc;
-  function safe(u) { return typeof u === 'string' && !(window.GOLIB && window.GOLIB.isPrivateLink(u)) && (/^https:\/\//.test(u) || /^\/img\/ext\/[\w.-]+$/.test(u) || /^\/infographics\/[\w.\/-]+$/.test(u)) ? u : ''; }
+  /* The owner's private links (review.js). Their pictures exist only in this page's memory, for the PIN holder. */
+  function privateLinks() { return window.GOPRIVATE ? window.GOPRIVATE.list() : []; }
+  function privateImage(p) { var name = p.title || 'Infographic'; return { label: name, url: p.url, source: 'Private, only you', alt: name }; }
+  function bareId(x) { return String(x || '').replace(/^[a-z]+:/, ''); }
+  function safe(u) { if (window.GOPRIVATE && window.GOPRIVATE.has(u)) return u; return typeof u === 'string' && !(window.GOLIB && window.GOLIB.isPrivateLink(u)) && (/^https:\/\//.test(u) || /^\/img\/ext\/[\w.-]+$/.test(u) || /^\/infographics\/[\w.\/-]+$/.test(u)) ? u : ''; }
   var INFO = null, SEASON_INFO = {}, IMAGE_HASHES = new Map();
   var opener = null;
   /* Pictures you approved that the 2-hourly publish has not attached yet. Their image is already on the site and the decision is in
@@ -71,12 +75,14 @@
   function eventInfo(ev, all) {
     if (ev.season && ev.season.label === 'Season') {
       var entry = Object.prototype.hasOwnProperty.call(SEASON_INFO, ev.id) ? SEASON_INFO[ev.id] : {};
-      var seasonImages = (entry.infographics || []).concat(PENDING.filter(function (p) { return p.seasonId === ev.id; }).map(function (p) { return p.img; }));
+      var seasonImages = (entry.infographics || []).concat(PENDING.filter(function (p) { return p.seasonId === ev.id; }).map(function (p) { return p.img; }),
+        privateLinks().filter(function (p) { return p.targets.some(function (t) { return t.type === 'season' && t.seasonId === ev.id; }); }).map(privateImage));
       return { infographics: uniqueImages(seasonImages) };
     }
     var bare = String(ev.id || '').replace(/^[a-z]+:/, '');
     var hit = (window.GODEDUPE && GODEDUPE.findEventInfo ? GODEDUPE.findEventInfo(ev, all, otherEvents()) : (all[ev.id] || all[bare])) || {};
-    var extra = pendingFor(ev);
+    var bares = [ev.id].concat(ev.aliasIds || []).map(bareId);
+    var extra = pendingFor(ev).concat(privateLinks().filter(function (p) { return p.eventIds.some(function (id) { return bares.indexOf(bareId(id)) > -1; }); }).map(privateImage));
     if (!hit.infographics && !extra.length) return hit;
     return Object.assign({}, hit, { infographics: uniqueImages((hit.infographics || []).concat(extra)) });
   }
@@ -307,6 +313,12 @@
   /* The owner just saved a review decision: look at the decision list again (not the shared copy) so the event sheet matches. */
   document.addEventListener('gofn-review-updated', function (e) { if (e.detail && e.detail.decided) loadPending(true).then(function () { if (INFO) syncButtons(INFO); }); });
   document.addEventListener('gofn-season-ready', function () { if (INFO) syncButtons(INFO); });
+  document.addEventListener('gofn-private-links', function () {
+    var o = document.getElementById('goinfo');
+    /* An open picture that is no longer yours to see (unlinked, or signed out) is closed and removed. */
+    if (o && o.querySelectorAll && Array.prototype.some.call(o.querySelectorAll('img[src^="blob:"]'), function (img) { return !safe(img.getAttribute('src')); })) { close(true); o.innerHTML = ''; }
+    if (INFO) syncButtons(INFO);
+  });
   document.addEventListener('visibilitychange', function () { if (!document.hidden && INFO) loadInfo(true).then(function (all) { syncButtons(all); }); });
   function watchButtons() {
     loadInfo().then(function (all) {
