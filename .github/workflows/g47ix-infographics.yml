@@ -50,6 +50,7 @@ jobs:
             printf 'DISCORD_HISTORY_FILE=%s/history.json\n' "$review"
             printf 'INFOGRAPHICS_HISTORY_FILE=%s/history.json\n' "$review"
             printf 'OUTPUT_FILE=%s/candidates.json\n' "$review"
+            printf 'HELD_DIR=%s/held\n' "$review"
             printf 'TG_INBOX_ACQUIRED_FILE=%s/inbox-acquired.json\n' "$review"
           } >> "$GITHUB_ENV"
       - name: Restore existing review state from private R2
@@ -137,6 +138,7 @@ jobs:
           mkdir -p public/infographics/g47ix data/tg-inbox
           node scripts/g47ix-publish.mjs
           bash scripts/r2-sync.sh save
+          bash scripts/r2-sync.sh private-save held   # before the registry, which records these as saved
           bash scripts/r2-sync.sh private-save registry
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

@@ -695,6 +695,8 @@ button.igcheck{min-height:44px}
 /* Infographic review */
 .igr{display:grid;grid-template-columns:96px 1fr;gap:10px;padding:10px 0;border-top:1px solid var(--border-subtle)}
 .igr-img img{width:96px;height:auto;max-height:140px;object-fit:cover;border-radius:10px;display:block}
+.igr-zoom{padding:0;border:0;background:none;align-self:start;cursor:zoom-in}.igr-zoom img{min-height:84px}
+.igr.igr-big{grid-template-columns:minmax(0,1fr)}.igr.igr-big .igr-zoom{cursor:zoom-out}.igr.igr-big .igr-zoom img{width:100%;max-height:none;object-fit:contain}
 .igr-b{display:grid;gap:6px;min-width:0}.igr-b b{overflow-wrap:anywhere}
 .igr-s{display:flex;flex-wrap:wrap;gap:var(--space-1)}.igr-s span{font:600 .64rem var(--font-body);padding:2px 7px;border-radius:var(--radius-pill);background:var(--color-surface-raised)}
 .igr-g,.igr-o{display:flex;flex-wrap:wrap;gap:6px}.igr-o select{flex:1 1 140px;min-width:0}

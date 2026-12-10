@@ -73,6 +73,8 @@ export function applyDecisions(reg, info, decisions, today = new Date().toISOStr
   for (const d of decisions || []) {
     const c = (reg.candidates || []).find(x => x.id === d.id || publicReviewId(x.id) === d.id);
     if (!c) { out.skipped.push(d.id); continue; }
+    // A privately held picture (no publication permission) can only be discarded.
+    if (c.privatePicture && !canPublishInfographic(c) && d.status !== "rejected") { out.skipped.push(d.id); continue; }
     const was = c.publishedEvents || (c.publishedEvent ? [c.publishedEvent] : []);
     const wasLive = c.reviewStatus === "published";
     const previousTargets = Array.isArray(c.publishedTargets) ? c.publishedTargets : [];

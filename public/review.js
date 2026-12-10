@@ -8,6 +8,7 @@
   /* GET /api/ig-decisions returns only the newest rows: src/worker.js igDecisions() runs "ORDER BY at DESC LIMIT 500" and has no per-picture query.
      A list this long may be cut off, so a picture missing from it is UNKNOWN (it may hold an older decision), never "nothing stored". */
   var DECISIONS_CAP = 500;
+  var blobs = {}; /* private pictures: file name -> object URL (null while loading) */
   var pokemonCatalogue = [], formCatalogue = [], detailCatalogue = null;
   var NET_TIMEOUT_MS = 15000;
   function unknownErr() { var e = new Error('unknown'); e.unknown = true; return e; }
@@ -21,8 +22,9 @@
   function takeDecisions(list) { capped = list.length >= DECISIONS_CAP; list.forEach(applyLocal); }
   function pin() { try { return localStorage.getItem('gofn-pin') || ''; } catch (e) { return ''; } }
   function isOwner() { return document.documentElement.getAttribute('data-role') === 'owner'; }
+  function dropPictures() { Object.keys(blobs).forEach(function (k) { if (blobs[k]) URL.revokeObjectURL(blobs[k]); }); blobs = {}; }
   function hideOwnerUi() {
-    loadToken++; loadedForOwner = false; items = []; decided = {}; decs = {}; msg = ''; msgFor = null; msgScroll = false; decsOk = false; capped = false; queueFailed = false; pendingDiscard = {}; recheck = {}; clearUndo();
+    dropPictures(); loadToken++; loadedForOwner = false; items = []; decided = {}; decs = {}; msg = ''; msgFor = null; msgScroll = false; decsOk = false; capped = false; queueFailed = false; pendingDiscard = {}; recheck = {}; clearUndo();
     var a = $('hireview'); if (a) a.hidden = true;
     var c = $('igcount'); if (c) c.hidden = true;
     var b = $('igbanner'); if (b) b.remove();
@@ -49,7 +51,7 @@
     var by = {}, out = [];
     (list || []).forEach(function (it) {
       if (!it || !it.id) return;
-      var keys = ['id:' + it.id]; if (it.image) keys.push('img:' + imageKey(it.image)); if (safeUrl(it.post)) keys.push('post:' + it.post);
+      var keys = ['id:' + it.id]; if (it.picture) keys.push('pic:' + it.picture); if (it.image) keys.push('img:' + imageKey(it.image)); if (safeUrl(it.post)) keys.push('post:' + it.post);
       /* A picture can match two cards already listed (one by image, one by post link): they become one card. */
       var hits = []; keys.forEach(function (k) { if (by[k] && hits.indexOf(by[k]) < 0) hits.push(by[k]); });
       var first = hits[0];
@@ -67,7 +69,8 @@
     });
     return out;
   }
-  function isDecided(it) { return !!decided[it.id] || (it.also || []).some(function (i) { return !!decided[i]; }); }
+  /* A private picture can only be discarded, so no other saved choice (a Telegram "week" tap, say) takes it off the list. */
+  function isDecided(it) { return [it.id].concat(it.also || []).some(function (i) { return it.held ? decided[i] === 'rejected' : !!decided[i]; }); }
   /* Discard can be taken back for a few seconds: a small notice with Undo. Undo re-sends exactly what the site held when the Discard was made (or clears it when it held nothing).
      Several discards in a row each keep their own Undo (the newest is offered first; the older ones come back as the newer ones are used or expire).
      Nothing is written on a guess: the site's current decision is read fresh before a Discard and again before an Undo. */
@@ -235,7 +238,37 @@
       + '<div class="igr-o"><button type="button" class="pill" data-ig-ov="week">📅 This week\'s picture</button><button type="button" class="pill" data-ig-ov="month">🗓 Month overview</button></div>'
       + '</div></article>';
   }
+  /* A picture with no permission to publish: seen by the owner only, with Discard as its one choice. */
+  function heldCard(it) {
+    return '<article class="igr" data-id="' + esc(it.id) + '">'
+      + '<button type="button" class="igr-img igr-zoom" data-ig-zoom aria-label="Enlarge or shrink picture"><img data-ig-held="' + esc(it.picture) + '" alt="' + esc(it.title || 'Infographic') + '"></button>'
+      + '<div class="igr-b"><b>' + esc(it.title || 'Untitled graphic') + '</b>'
+      + '<small>' + esc(it.source === 'telegram' ? 'Telegram inbox' : it.source === 'discord' ? 'Discord' : it.source || 'Source unknown') + (it.publishedAt ? ' · Posted ' + esc(String(it.publishedAt).slice(0, 10)) : '') + '</small>'
+      + '<small><strong>Private: cannot be published.</strong> No creator credit and permission to share it are on record, so there is no Approve. Only you can see it. Tap the picture to enlarge.</small>'
+      + (it.text ? '<details class="igr-ocr"><summary>Read image text</summary><p>' + esc(it.text) + '</p></details>' : '')
+      + '<div class="igr-o"><button type="button" class="pill" data-ig-no aria-label="Discard: ' + esc(it.title || 'Untitled graphic') + '">Discard</button></div>'
+      + '</div></article>';
+  }
+  /* The picture needs the PIN header, which an <img src> cannot send, so it is fetched and shown from memory. */
+  function showPictures(host) {
+    var token = loadToken;
+    var fill = function () {
+      Array.prototype.forEach.call(host.querySelectorAll('img[data-ig-held]'), function (img) {
+        var url = blobs[img.getAttribute('data-ig-held')]; if (url && img.src !== url) img.src = url;
+      });
+    };
+    Array.prototype.forEach.call(host.querySelectorAll('img[data-ig-held]'), function (img) {
+      var name = img.getAttribute('data-ig-held'); if (name in blobs) return;
+      blobs[name] = null;
+      timedFetch('/api/ig-held?picture=' + encodeURIComponent(name), { headers: { 'x-pin': pin() }, cache: 'no-store' })
+        .then(function (r) { if (!r.ok) throw new Error(r.status); return r.blob(); })
+        .then(function (b) { if (token !== loadToken || !isOwner()) return; blobs[name] = URL.createObjectURL(b); fill(); })
+        .catch(function () { if (token === loadToken) delete blobs[name]; });
+    });
+    fill();
+  }
   function card(it, choices, eventOptionsHtml) {
+    if (it.held) return heldCard(it);
     var live = {}, liveN = {}; if (window.GODASH) GODASH.events().concat(GODASH.raidSlots ? GODASH.raidSlots() : [], GODASH.worldEvents ? GODASH.worldEvents() : [], GODASH.regionalEvents ? GODASH.regionalEvents() : []).forEach(function (e) { if (e.end.getTime() > Date.now()) { live[e.id] = 1; live[String(e.id).replace(/^[a-z]+:/, '')] = 1; liveN[String(e.name).toLowerCase()] = 1; } });
     /* Events that have already finished are not offered. */
     var g = (it.guesses || []).filter(function (x) { return x.eventId && (!window.GODASH || live[x.eventId] || live[String(x.eventId).replace(/^[a-z]+:/, '')] || (!x.occurrenceDate && liveN[String(x.eventTitle || '').toLowerCase()])); }).slice(0, 3);
@@ -261,7 +294,7 @@
     banner(open.length);
     var capNote = capped ? '<p class="igr-msg igr-cap" role="status">Showing the ' + DECISIONS_CAP + ' most recent decisions; older ones may be hidden. A picture that shows no decision here may still have one, so Discard is refused and Approve asks first.</p>' : '';
     var queueRetry = queueFailed ? '<button type="button" class="pill all" data-ig-retry="1">Retry</button>' : '';
-    var linked = items.filter(function (i) { return linkedOf(i.id).length || attachmentTargets(i.id).length; });
+    var linked = items.filter(function (i) { return !i.held && (linkedOf(i.id).length || attachmentTargets(i.id).length); });
     if (!decsOk) {
       host.hidden = false;
       host.innerHTML = '<details class="dd" open><summary>Infographic review <span class="cnt">' + open.length + '</span></summary><div class="body"><p class="igr-msg" role="alert">Could not read your saved decisions, so review is paused. Nothing can be approved or discarded until they load, so a choice you made elsewhere is never overwritten.</p>' + (msg ? '<p class="igr-msg" role="status">' + esc(msg) + '</p>' : '') + '<button type="button" class="pill all" data-ig-retry="1">Retry</button></div></details>';
@@ -277,6 +310,7 @@
       + '<p class="note" style="margin:0 0 8px">Discord and Telegram pictures appear here until you link them. Check the image text and date before approving; Event, Pokémon and Season attachments require your approval.</p>'
       + capNote + (msg ? '<p class="igr-msg" role="status">' + esc(msg) + '</p>' : '') + open.slice(0, shown).map(function (it) { return card(it, eligibleBosses, eligibleEvents); }).join('') + (open.length > shown ? '<button type="button" class="pill all" data-ig-more="1">Show 10 more (' + (open.length - shown) + ' left)</button>' : '') + queueRetry + '</div></details>'
       + (linked.length ? '<details class="dd"' + (keepLinked ? ' open' : '') + ' id="iglinked"><summary>Linked infographics <span class="cnt">' + linked.length + '</span></summary><div class="body"><p class="note" style="margin:0 0 8px">Tap ✕ to unlink from one event, add more events, or discard. Changes reach the event within a few hours.</p>' + linked.map(function (it) { return linkedCard(it, eligibleBosses, eligibleEvents); }).join('') + '</div></details>' : '');
+    showPictures(host);
     showMsgByCard(host);
   }
   /* The list-top message is off-screen on a phone, so a card button that only set it looked like it did nothing.
@@ -366,6 +400,7 @@
     if (e.target.closest && e.target.closest('[data-ig-retry]')) return retryLoad();
     if (e.target.closest && e.target.closest('[data-ig-more]')) { shown += 10; return render(); }
     var card = e.target.closest && e.target.closest('.igr'); if (!card) return;
+    if (e.target.closest('[data-ig-zoom]')) return card.classList.toggle('igr-big');
     var it = items.filter(function (i) { return i.id === card.getAttribute('data-id'); })[0]; if (!it) return;
     var ok = e.target.closest('[data-ig-ok]');
     if (ok) return send(it, 'approved', ok.getAttribute('data-ig-ok'), ok.getAttribute('data-t'));
@@ -477,10 +512,15 @@
         return { items: j.items };
       }).catch(function () { return { items: [], failed: true }; }),
       /* A failed or hung read is NOT an empty list: without saved decisions nothing may be changed (see render). */
-      timedFetch('/api/ig-decisions').then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }).then(function (j) { return Array.isArray(j && j.decisions) ? j : null; }).catch(function () { return null; })
+      timedFetch('/api/ig-decisions').then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }).then(function (j) { return Array.isArray(j && j.decisions) ? j : null; }).catch(function () { return null; }),
+      /* Owner-only pictures that may not be published. */
+      timedFetch('/api/ig-held', { headers: { 'x-pin': pin() }, cache: 'no-store' }).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }).then(function (j) {
+        if (!j || !Array.isArray(j.items)) throw new Error('bad queue');
+        return { items: j.items };
+      }).catch(function () { return { items: [], failed: true }; })
     ]).then(function (R) {
       if (token !== loadToken || !isOwner()) { hideOwnerUi(); return; }
-      items = dedupeItems(R[0].items); queueFailed = !!R[0].failed;
+      items = dedupeItems(R[0].items.concat(R[2].items)); queueFailed = !!(R[0].failed || R[2].failed);
       msg = queueFailed ? 'Could not load the infographic queue. Check your connection and tap Retry.' : '';
       decsOk = !!R[1]; if (R[1]) takeDecisions(R[1].decisions);
       if (!ensureHost()) return;

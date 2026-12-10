@@ -364,7 +364,7 @@ flowchart TD
 | `best-by-type.yml` | Weekly top attackers per type from PvPoke + PokeMiners game masters. | `public/best-by-type.json` |
 | `weekly-checks.yml` | Weekly link check and announcement archive. | R2 `archive/` |
 
-The infographic workflows restore private JSON to runner-local files with restricted permissions, then validate and save that state to the existing private R2 prefix. Only a missing object can use the pinned migration snapshot. An access or transport failure stops the affected write. Keep raw state in R2 during recovery. Public media holds also cover original image and thumbnail responses. Retain existing decisions and require positive evidence for a new public release. See [#955](https://github.com/Wood468/crispy-barnacle/pull/955) and [#957](https://github.com/Wood468/crispy-barnacle/pull/957).
+The infographic workflows restore private JSON to runner-local files with restricted permissions, then validate and save that state to the existing private R2 prefix. Only a missing object can use the pinned migration snapshot. An access or transport failure stops the affected write. Keep raw state in R2 during recovery. Public media holds also cover original image and thumbnail responses. Retain existing decisions and require positive evidence for a new public release. A waiting picture without that evidence is kept with its list under `private/infographic-review/held/`; `GET /api/ig-held` serves it to the owner sync PIN only, and the review screen offers Discard alone. See [#955](https://github.com/Wood468/crispy-barnacle/pull/955) and [#957](https://github.com/Wood468/crispy-barnacle/pull/957).
 
 ### 12. Service worker, offline caching and the asset-version rule
 

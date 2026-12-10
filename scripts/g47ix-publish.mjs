@@ -2,6 +2,7 @@
 // Read incoming image text, refresh evidence-backed suggestions and stage each unique candidate for owner review.
 import { createHash } from "node:crypto";
 import { canPublishInfographic, holdUnverifiedMedia, projectReviewQueue, publicReviewId } from "./infographic-publication.mjs";
+import { publicInfographicCaption as caption } from "../src/infographic-privacy.js";
 import { mkdir, readFile, writeFile } from "node:fs/promises";
 import { writeFileSync, readFileSync, lstatSync } from "node:fs";
 import { execFileSync } from "node:child_process";
@@ -21,6 +22,8 @@ const DETAILS = process.env.EVENT_DETAILS_FILE || "public/event-details.json";
 const QUEUE = process.env.QUEUE_FILE || "public/infographic-queue.json";
 const WEEKLY = process.env.WEEKLY_FILE || "public/weekly.json";
 const IMG_DIR = process.env.IMAGE_DIR || "public/infographics/g47ix";
+// Pictures that may not be published, and their list, are written here (never inside the repository) and uploaded to private R2.
+const HELD_DIR = process.env.HELD_DIR || join(tmpdir(), "g47ix-held");
 const MAX_PER_RUN = +process.env.G47IX_MAX_PER_RUN || 60;
 const MAX_BYTES = 6 * 1024 * 1024;
 const HARD_MAX = 40 * 1024 * 1024; // above this the picture is refused; between 6 and 40 MB it is shrunk first
@@ -454,9 +457,20 @@ export function refreshSuggestion(candidate, events, seasons, now = Date.now()) 
   return decision;
 }
 
+// A picture with no publication permission still waits for the owner, privately, until discarded.
+const waiting = c => ["needs_review", "unmatched"].includes(c.reviewStatus);
+export function buildHeldQueue(reg) {
+  const items = (reg.candidates || []).filter(c => c.privatePicture && waiting(c) && c.decision !== "rejected" && !canPublishInfographic(c)).map(c => ({
+    id: publicReviewId(c.id), held: true, picture: c.privatePicture, title: caption(c.title).slice(0, 160), source: c.source || "unknown",
+    publishedAt: c.publishedAt || "", text: caption(c.ocrText).slice(0, 700)
+  }));
+  return { updated: new Date().toISOString(), items };
+}
+
 export function matchingRepost(candidate, registry) {
   if (!candidate.contentHash && !candidate.stagedHash) return null;
-  return registry.find(other => other.id !== candidate.id && other.stagedPath &&
+  return registry.find(other => other.id !== candidate.id &&
+    (other.stagedPath || (other.privatePicture && !canPublishInfographic(candidate))) &&
     other.decision !== "rejected" && other.reviewStatus !== "repost" &&
     (candidate.contentHash && other.contentHash
       ? candidate.contentHash === other.contentHash
@@ -574,12 +588,15 @@ async function main() {
     annotateRevision(c, reg.candidates, events, info);
   }
   const proposed = [];
-  let checked = 0;
+  let checked = 0, held = 0;
+  await mkdir(join(HELD_DIR, "pictures"), { recursive: true });
+  // Discord links expire, so prefer the one from this run's channel read.
+  const freshLinks = new Map(historyItems.filter(d => d?.message_id && d.image_url).map(d => ["discord:" + d.message_id, d.image_url]));
   for (const c of reg.candidates || []) {
-    if (!c.imageUrl || c.decision === "rejected" || ["proposed", "approved", "published", "repost"].includes(c.reviewStatus) || (c.ocrChecked && (c.stagedPath || !canPublishInfographic(c)))) continue;
+    if (!c.imageUrl || c.decision === "rejected" || ["proposed", "approved", "published", "repost"].includes(c.reviewStatus) || (c.ocrChecked && (canPublishInfographic(c) ? c.stagedPath : c.privatePicture || !waiting(c)))) continue;
     try {
       if (++checked > MAX_PER_RUN) break; // the rest wait for the next run
-      const { buf, ext, contentHash } = await download(c.imageUrl);
+      const { buf, ext, contentHash } = await download(freshLinks.get(c.id) || c.imageUrl);
       const small = c.history ? shrink(buf, ext) : { buf, ext };
       c.contentHash = contentHash;
       c.stagedHash = imageHash(small.buf);
@@ -593,6 +610,10 @@ async function main() {
       if (!canPublishInfographic(c)) {
         refreshSuggestion(c, events, seasons);
         c.reviewNote = "Publication held pending verified creator credit and public-use permission.";
+        if (!waiting(c)) continue;
+        const kept = c.stagedHash + "." + small.ext;
+        await writeFile(join(HELD_DIR, "pictures", kept), small.buf);
+        c.privatePicture = kept; held++;
         continue;
       }
       await writeFile(join(IMG_DIR, name), small.buf);
@@ -610,6 +631,10 @@ async function main() {
       }
     } catch (err) { c.reviewNote = "Could not check image: " + err.message; }
   }
+  const heldQueue = buildHeldQueue(reg);
+  await writeFile(join(HELD_DIR, "queue.json"), JSON.stringify(heldQueue) + "\n");
+  // Counts only: this log is public.
+  console.log("::notice title=Private review::" + heldQueue.items.length + " waiting, " + held + " saved this run.");
   await writeFile(REG, JSON.stringify(sanitizeRegistrySources(reg), null, 2) + "\n");
   await writeFile(QUEUE, JSON.stringify(projectReviewQueue(buildQueue(reg, events), reg), null, 1) + "\n");
   const weekly = buildWeekly({candidates:(reg.candidates || []).filter(canPublishInfographic)});
