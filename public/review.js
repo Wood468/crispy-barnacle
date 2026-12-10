@@ -514,7 +514,7 @@
       /* A failed or hung read is NOT an empty list: without saved decisions nothing may be changed (see render). */
       timedFetch('/api/ig-decisions').then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }).then(function (j) { return Array.isArray(j && j.decisions) ? j : null; }).catch(function () { return null; }),
       /* Owner-only pictures that may not be published. */
-      timedFetch('/api/ig-held', { headers: { 'x-pin': pin() }, cache: 'no-store' }).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }).then(function (j) {
+      timedFetch('/api/ig-held', { headers: { 'x-pin': pin() }, cache: 'no-store' }).then(function (r) { if (r.status === 404) return { items: [] }; /* no sync here (preview, static) */ if (!r.ok) throw new Error(r.status); return r.json(); }).then(function (j) {
         if (!j || !Array.isArray(j.items)) throw new Error('bad queue');
         return { items: j.items };
       }).catch(function () { return { items: [], failed: true }; })
