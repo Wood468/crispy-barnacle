@@ -650,3 +650,30 @@ test("an ongoing event with no end is kept while its official page is watched, e
   assert.equal(keepOldWorld(rally, { ...opts, watchUrls: new Set([normUrl(url)]) }), true, "watched ongoing event is kept");
   assert.equal(keepOldWorld(rally, { ...opts, watchUrls: new Set() }), false, "unwatched ongoing event not seen for 30 days ages out");
 });
+
+test("an ended city stop published under its country-level id keeps its city name and venue", async () => {
+  const { mergeWorld, currentWorld, keepOldWorld, sameWriteupRulings, collapseWorld, normUrl } = await import("../scripts/importer/world.mjs");
+  // Regression: from 7 Dec 2026 the hourly importer gate failed with "Pokémon RUN 30: Malaysia" instead of
+  // "Pokémon RUN 30: Kuala Lumpur". The published id came from the official page's country line, so once the stop
+  // passed the 14-day cutoff the curated city record had an unknown id and was dropped before it could be joined.
+  const url = "https://pokemongo.com/news/pokemon-run-30-2026/", names = { official: "Pokémon GO (official)" };
+  const stop = { name: "Pokémon RUN 30: Malaysia", place: "Malaysia", area: "Asia", scope: "regional", start: "2026-11-21", end: "2026-11-22", datesKnown: true, url, source: "official" };
+  const city = { ...stop, name: "Pokémon RUN 30: Kuala Lumpur", place: "Kuala Lumpur, Malaysia (KLCC Plaza Petronas)" };
+  const published = { id: "w-pok-mon-run-30-malaysia", name: city.name, place: city.place, area: "Asia", scope: "regional", start: city.start, end: city.end,
+    datesKnown: true, seen: "2026-12-06", sources: [{ id: "official", name: names.official, url }] };
+  const run = (entries, old, now) => { // same order as run.mjs
+    const cutoff = new Date(Date.parse(now) - 14 * 864e5).toISOString().slice(0, 10), today = now.slice(0, 10);
+    let world = currentWorld(mergeWorld(entries, names), old, cutoff);
+    const different = sameWriteupRulings(world.filter(w => w.sources.length === 1));
+    for (const o of old) if (!world.some(w => w.id === o.id) && keepOldWorld(o, { cutoff, today, now: Date.parse(now), splitUrls: new Set([normUrl(url)]) })) world.push(o);
+    return collapseWorld(world, { different }).events;
+  };
+  for (const now of ["2026-12-06T21:20:00Z", "2026-12-07T01:29:00Z", "2027-02-01T00:00:00Z"]) {
+    const world = run([stop, city], [published], now);
+    assert.deepEqual(world.map(w => [w.id, w.name, w.place]), [[published.id, city.name, city.place]], now);
+  }
+  // An ended city record that does not match the published entry is still not added.
+  const cutoff = "2026-11-23";
+  for (const other of [{ place: "Penang, Malaysia" }, { name: "Pokémon RUN 30: Penang" }, { start: "2026-11-14", end: "2026-11-15" }, { url: "https://pokemongo.com/news/other/" }])
+    assert.deepEqual(currentWorld(mergeWorld([{ ...city, ...other }], names), [published], cutoff), [], JSON.stringify(other));
+});
