@@ -5,7 +5,7 @@ import { readFileSync } from "node:fs";
 import worker from "../src/worker.js";
 import { buildHeldQueue, heldTally, matchingRepost } from "../scripts/g47ix-publish.mjs";
 import { applyDecisions } from "../scripts/g47ix-apply.mjs";
-import { publicReviewId } from "../scripts/infographic-publication.mjs";
+import { canPublishInfographic, publicReviewId } from "../scripts/infographic-publication.mjs";
 
 const name = "a".repeat(64) + ".png";
 const held = (n, more = {}) => ({ id: "discord:" + n, source: "discord", title: "Synthetic " + n, reviewStatus: "needs_review", decision: "pending", privatePicture: name, ...more });
@@ -43,6 +43,13 @@ test("a held picture can be discarded but never approved, or set as the week or 
   applyDecisions(reg, { events: {} }, [{ id: publicReviewId("discord:1"), status: "rejected" }]);
   assert.equal(reg.candidates[0].decision, "rejected");
   assert.deepEqual(buildHeldQueue(reg).items, []);
+});
+
+test("an unpermitted picture without a private copy yet cannot be set as the week picture", () => {
+  const reg = { candidates: [held(1, { privatePicture: undefined })] };
+  const out = applyDecisions(reg, { events: {} }, [{ id: publicReviewId("discord:1"), status: "week" }], undefined, undefined, undefined, canPublishInfographic);
+  assert.equal(out.skipped.length, 1);
+  assert.equal(reg.candidates[0].reviewStatus, "needs_review");
 });
 
 test("a held repeat is listed once and never blocks a permitted copy", () => {
