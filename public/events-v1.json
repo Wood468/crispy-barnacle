@@ -16323,7 +16323,7 @@
     },
     "imageReviewed": true,
     "contentHash": "9c1e84fa3e57a9dc254240da56abb3e0fe3ea75b86697d72cfd7a5408efad52a",
-    "revision": 319,
+    "revision": 321,
     "amended": true,
     "native": false,
     "collection": "events"
@@ -37129,7 +37129,7 @@
     },
     "imageReviewed": true,
     "contentHash": "c3f2ed1be937d85935fe85ef8d5cf1df343bc6204fe524aeb0219b463bd0cfdc",
-    "revision": 3,
+    "revision": 5,
     "amended": true,
     "native": false,
     "collection": "source-details"
@@ -45911,7 +45911,7 @@
     },
     "imageReviewed": true,
     "contentHash": "5ef2469d0bea8fc2039b70990141252fa3192ca3c7909b2b4a02b856cb222a87",
-    "revision": 334,
+    "revision": 336,
     "amended": true,
     "native": false,
     "collection": "source-details"
@@ -88233,7 +88233,7 @@
    "eventId": "w-celebrate-the-start-of-2027-with-pok-mon-go-s-new-",
    "aliases": [],
    "family": "other",
-   "title": "Celebrate the start of 2027 with Pokémon GO’s New Year’s event!",
+   "title": "Start of 2027 with Pokémon GO’s New Year’s event",
    "dateText": "",
    "completeness": "partial",
    "lifecycle": "announced",
@@ -88391,8 +88391,8 @@
      "end": "2027-01-04"
     },
     "imageReviewed": true,
-    "contentHash": "a9ab60fb664aa11dadb525b3b7ef924d6a23adb38410aa87058568fc30be4004",
-    "revision": 1,
+    "contentHash": "a2d55fad6e6985a75fe60a6961ffc8aac12844e65c59667ece8d73c109e5f35c",
+    "revision": 2,
     "amended": false,
     "native": false,
     "collection": "world-events"
@@ -95924,8 +95924,8 @@
    "schemaVersion": 1,
    "eventId": "w-february-communityday2027",
    "aliases": [],
-   "family": "other",
-   "title": "February Communityday2027",
+   "family": "community-day",
+   "title": "February Community Day",
    "dateText": "",
    "completeness": "partial",
    "lifecycle": "announced",
@@ -95968,9 +95968,9 @@
      "end": "2027-02-06"
     },
     "imageReviewed": true,
-    "contentHash": "3921bb3ba044412622e8da3ad32e9985da7055d75f35a4e7b5c0d996035a68ef",
-    "revision": 3,
-    "amended": true,
+    "contentHash": "2df719585f908638931fef6871b3fa442863bb55eb97b61f82cfabc202dcb2f4",
+    "revision": 4,
+    "amended": false,
     "native": false,
     "collection": "world-events"
    },
@@ -98154,8 +98154,8 @@
    "schemaVersion": 1,
    "eventId": "w-january-communityday2027",
    "aliases": [],
-   "family": "other",
-   "title": "January Communityday2027",
+   "family": "community-day",
+   "title": "January Community Day",
    "dateText": "",
    "completeness": "partial",
    "lifecycle": "announced",
@@ -98198,9 +98198,9 @@
      "end": "2027-01-16"
     },
     "imageReviewed": true,
-    "contentHash": "dfa3d334bd86a05fa502a52d58509df45e3b5c6126f0097f732e8ff5820dae26",
-    "revision": 3,
-    "amended": true,
+    "contentHash": "e3b7c04c626e861f893bec55a45ea2edca09c6f1aac1bd6b42a990b774c827f5",
+    "revision": 4,
+    "amended": false,
     "native": false,
     "collection": "world-events"
    },
@@ -98236,8 +98236,8 @@
    "schemaVersion": 1,
    "eventId": "w-january-communitydayclassic2027",
    "aliases": [],
-   "family": "other",
-   "title": "January Communitydayclassic2027",
+   "family": "community-day",
+   "title": "January Community Day Classic",
    "dateText": "",
    "completeness": "partial",
    "lifecycle": "announced",
@@ -98280,9 +98280,9 @@
      "end": "2027-01-02"
     },
     "imageReviewed": true,
-    "contentHash": "7ec649914eb5f3359ce1e2204ddb74b63c4d621b11a0f5e87f9da20bd6afe195",
-    "revision": 3,
-    "amended": true,
+    "contentHash": "af7fba24148b9f3766b974d9bcbc59cdf4280eb6f0055dc78f376dd72da410b4",
+    "revision": 4,
+    "amended": false,
     "native": false,
     "collection": "world-events"
    },
@@ -104615,7 +104615,7 @@
      "end": "2027-04-11"
     },
     "contentHash": "84950064738e11a798ef98f9fd6ab913640b138fb1594e38612f64db09c4dd24",
-    "revision": 298,
+    "revision": 300,
     "amended": true,
     "native": false,
     "collection": "world-events"

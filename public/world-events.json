@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T11:18:41.007Z",
+ "updated": "2026-12-10T12:13:15.516Z",
  "events": [
   {
    "id": "w-pokemon-fossil-museum-2026",
@@ -1056,7 +1056,7 @@
   },
   {
    "id": "w-celebrate-the-start-of-2027-with-pok-mon-go-s-new-",
-   "name": "Celebrate the start of 2027 with Pokémon GO’s New Year’s event!",
+   "name": "Start of 2027 with Pokémon GO’s New Year’s event",
    "place": "",
    "area": "Worldwide",
    "scope": "global",
@@ -1068,15 +1068,29 @@
      "id": "official",
      "name": "Pokémon GO (official)",
      "url": "https://pokemongo.com/news/new-years-2027/"
-    },
-    {
-     "id": "leekduck",
-     "name": "Leek Duck",
-     "url": "https://leekduck.com/events/new-years-2027/",
-     "auto": true
     }
    ],
    "status": "official",
+   "seen": "2026-12-10"
+  },
+  {
+   "id": "w-january-communitydayclassic2027",
+   "name": "January Community Day Classic",
+   "place": "",
+   "area": "Worldwide",
+   "scope": "global",
+   "start": "2027-01-02",
+   "end": "2027-01-02",
+   "datesKnown": true,
+   "sources": [
+    {
+     "id": "leekduck",
+     "name": "Leek Duck",
+     "url": "https://leekduck.com/events/january-communitydayclassic2027/",
+     "auto": true
+    }
+   ],
+   "status": "single",
    "seen": "2026-12-10"
   },
   {
@@ -1115,6 +1129,26 @@
     }
    ],
    "status": "official",
+   "seen": "2026-12-10"
+  },
+  {
+   "id": "w-super-mega-raid-day-january",
+   "name": "Super Mega Raid Day January",
+   "place": "",
+   "area": "Worldwide",
+   "scope": "global",
+   "start": "2027-01-09",
+   "end": "2027-01-09",
+   "datesKnown": true,
+   "sources": [
+    {
+     "id": "leekduck",
+     "name": "Leek Duck",
+     "url": "https://leekduck.com/events/super-mega-raid-day-january-2027/",
+     "auto": true
+    }
+   ],
+   "status": "single",
    "seen": "2026-12-10"
   },
   {
@@ -1157,6 +1191,26 @@
    "seen": "2026-12-10"
   },
   {
+   "id": "w-january-communityday2027",
+   "name": "January Community Day",
+   "place": "",
+   "area": "Worldwide",
+   "scope": "global",
+   "start": "2027-01-16",
+   "end": "2027-01-16",
+   "datesKnown": true,
+   "sources": [
+    {
+     "id": "leekduck",
+     "name": "Leek Duck",
+     "url": "https://leekduck.com/events/january-communityday2027/",
+     "auto": true
+    }
+   ],
+   "status": "single",
+   "seen": "2026-12-10"
+  },
+  {
    "id": "w-pok-mon-run-30-hong-kong",
    "name": "Pokémon RUN 30: Hong Kong",
    "place": "Hong Kong (Science Park)",
@@ -1176,6 +1230,46 @@
    "seen": "2026-12-10"
   },
   {
+   "id": "w-max-battle-day-january",
+   "name": "Max Battle Day January",
+   "place": "",
+   "area": "Worldwide",
+   "scope": "global",
+   "start": "2027-01-23",
+   "end": "2027-01-23",
+   "datesKnown": true,
+   "sources": [
+    {
+     "id": "leekduck",
+     "name": "Leek Duck",
+     "url": "https://leekduck.com/events/max-battle-day-january-2027/",
+     "auto": true
+    }
+   ],
+   "status": "single",
+   "seen": "2026-12-10"
+  },
+  {
+   "id": "w-super-mega-raid-day-january-30",
+   "name": "Super Mega Raid Day January 30",
+   "place": "",
+   "area": "Worldwide",
+   "scope": "global",
+   "start": "2027-01-30",
+   "end": "2027-01-30",
+   "datesKnown": true,
+   "sources": [
+    {
+     "id": "leekduck",
+     "name": "Leek Duck",
+     "url": "https://leekduck.com/events/super-mega-raid-day-january-30-2027/",
+     "auto": true
+    }
+   ],
+   "status": "single",
+   "seen": "2026-12-10"
+  },
+  {
    "id": "w-pok-mon-30th-anniversary-mall-exploration-sm-seasi",
    "name": "Pokémon 30th Anniversary Mall Exploration: SM Seaside Cebu",
    "place": "Philippines (SM Seaside Cebu)",
@@ -1192,6 +1286,46 @@
     }
    ],
    "status": "official",
+   "seen": "2026-12-10"
+  },
+  {
+   "id": "w-february-communityday2027",
+   "name": "February Community Day",
+   "place": "",
+   "area": "Worldwide",
+   "scope": "global",
+   "start": "2027-02-06",
+   "end": "2027-02-06",
+   "datesKnown": true,
+   "sources": [
+    {
+     "id": "leekduck",
+     "name": "Leek Duck",
+     "url": "https://leekduck.com/events/february-communityday2027/",
+     "auto": true
+    }
+   ],
+   "status": "single",
+   "seen": "2026-12-10"
+  },
+  {
+   "id": "w-raid-day-february",
+   "name": "Raid Day February",
+   "place": "",
+   "area": "Worldwide",
+   "scope": "global",
+   "start": "2027-02-13",
+   "end": "2027-02-13",
+   "datesKnown": true,
+   "sources": [
+    {
+     "id": "leekduck",
+     "name": "Leek Duck",
+     "url": "https://leekduck.com/events/raid-day-february-2027/",
+     "auto": true
+    }
+   ],
+   "status": "single",
    "seen": "2026-12-10"
   },
   {
@@ -1307,146 +1441,6 @@
    ],
    "status": "official",
    "seen": "2026-11-17"
-  },
-  {
-   "id": "w-january-communitydayclassic2027",
-   "name": "January Communitydayclassic2027",
-   "place": "",
-   "area": "Worldwide",
-   "scope": "global",
-   "start": "2027-01-02",
-   "end": "2027-01-02",
-   "datesKnown": true,
-   "sources": [
-    {
-     "id": "leekduck",
-     "name": "Leek Duck",
-     "url": "https://leekduck.com/events/january-communitydayclassic2027/",
-     "auto": true
-    }
-   ],
-   "status": "single",
-   "seen": "2026-12-10"
-  },
-  {
-   "id": "w-super-mega-raid-day-january",
-   "name": "Super Mega Raid Day January",
-   "place": "",
-   "area": "Worldwide",
-   "scope": "global",
-   "start": "2027-01-09",
-   "end": "2027-01-09",
-   "datesKnown": true,
-   "sources": [
-    {
-     "id": "leekduck",
-     "name": "Leek Duck",
-     "url": "https://leekduck.com/events/super-mega-raid-day-january-2027/",
-     "auto": true
-    }
-   ],
-   "status": "single",
-   "seen": "2026-12-10"
-  },
-  {
-   "id": "w-january-communityday2027",
-   "name": "January Communityday2027",
-   "place": "",
-   "area": "Worldwide",
-   "scope": "global",
-   "start": "2027-01-16",
-   "end": "2027-01-16",
-   "datesKnown": true,
-   "sources": [
-    {
-     "id": "leekduck",
-     "name": "Leek Duck",
-     "url": "https://leekduck.com/events/january-communityday2027/",
-     "auto": true
-    }
-   ],
-   "status": "single",
-   "seen": "2026-12-10"
-  },
-  {
-   "id": "w-max-battle-day-january",
-   "name": "Max Battle Day January",
-   "place": "",
-   "area": "Worldwide",
-   "scope": "global",
-   "start": "2027-01-23",
-   "end": "2027-01-23",
-   "datesKnown": true,
-   "sources": [
-    {
-     "id": "leekduck",
-     "name": "Leek Duck",
-     "url": "https://leekduck.com/events/max-battle-day-january-2027/",
-     "auto": true
-    }
-   ],
-   "status": "single",
-   "seen": "2026-12-10"
-  },
-  {
-   "id": "w-super-mega-raid-day-january-30",
-   "name": "Super Mega Raid Day January 30",
-   "place": "",
-   "area": "Worldwide",
-   "scope": "global",
-   "start": "2027-01-30",
-   "end": "2027-01-30",
-   "datesKnown": true,
-   "sources": [
-    {
-     "id": "leekduck",
-     "name": "Leek Duck",
-     "url": "https://leekduck.com/events/super-mega-raid-day-january-30-2027/",
-     "auto": true
-    }
-   ],
-   "status": "single",
-   "seen": "2026-12-10"
-  },
-  {
-   "id": "w-february-communityday2027",
-   "name": "February Communityday2027",
-   "place": "",
-   "area": "Worldwide",
-   "scope": "global",
-   "start": "2027-02-06",
-   "end": "2027-02-06",
-   "datesKnown": true,
-   "sources": [
-    {
-     "id": "leekduck",
-     "name": "Leek Duck",
-     "url": "https://leekduck.com/events/february-communityday2027/",
-     "auto": true
-    }
-   ],
-   "status": "single",
-   "seen": "2026-12-10"
-  },
-  {
-   "id": "w-raid-day-february",
-   "name": "Raid Day February",
-   "place": "",
-   "area": "Worldwide",
-   "scope": "global",
-   "start": "2027-02-13",
-   "end": "2027-02-13",
-   "datesKnown": true,
-   "sources": [
-    {
-     "id": "leekduck",
-     "name": "Leek Duck",
-     "url": "https://leekduck.com/events/raid-day-february-2027/",
-     "auto": true
-    }
-   ],
-   "status": "single",
-   "seen": "2026-12-10"
   }
  ]
 }
