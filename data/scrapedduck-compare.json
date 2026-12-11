@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T19:54:38.954Z",
+ "updated": "2026-12-11T05:52:33.990Z",
  "state": "ok",
  "scrapedDuckEvents": 66,
  "missingHere": [
@@ -145,6 +145,11 @@
    "id": "w-pok-mon-run-30-jakarta",
    "name": "Pokémon RUN 30: Jakarta",
    "start": "2026-12-12"
+  },
+  {
+   "id": "w-ko-fossil-museum",
+   "name": "Ko Fossil Museum",
+   "start": "2026-12-18"
   },
   {
    "id": "w-pok-mon-run-30-thailand",

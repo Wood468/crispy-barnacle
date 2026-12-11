@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-10T19:54:38.771Z",
+ "updated": "2026-12-11T05:52:33.835Z",
  "status": [
   {
    "id": "hub",
-   "state": "ok",
-   "items": 8
+   "state": "error",
+   "note": "HTTP 403"
   },
   {
    "id": "miners-assets",
@@ -22,122 +22,6 @@
    "items": 0
   }
  ],
- "gaps": 3,
- "items": [
-  {
-   "source": "hub",
-   "trust": "community",
-   "title": "Pokémon GO Winter Holiday 2026 Event Guide",
-   "link": "https://pokemongohub.net/post/event/pokemon-go-winter-holiday-2026/",
-   "date": "2026-12-02T17:54:50.000Z",
-   "summary": "Shiny Rolycoly makes its Pokémon GO debut in one-star raids during Winter Holiday 2026, which runs from Tuesday, December 22, at 10:00 a.m. to Monday, December 28, at 8:00 p.m. local time. Four Pokémo",
-   "pokemon": [
-    "Tangrowth",
-    "Rolycoly",
-    "Tangela",
-    "Wooper"
-   ],
-   "notInOurData": [
-    "Tangrowth",
-    "Rolycoly",
-    "Tangela",
-    "Wooper"
-   ]
-  },
-  {
-   "source": "hub",
-   "trust": "community",
-   "title": "Pokémon GO New Year’s 2027 Event Guide",
-   "link": "https://pokemongohub.net/post/event/new-years-2027/",
-   "date": "2026-12-07T18:41:28.000Z",
-   "summary": "Pokémon GO’s New Year’s event starts on Tuesday, December 29, 2026, at 10:00 a.m. and ends on Monday, January 4, 2027, at 8:00 p.m. Both times are local. If you’re hunting Shiny Abra, Aipom, or Poppli",
-   "pokemon": [
-    "Popplio",
-    "Aipom",
-    "Abra"
-   ],
-   "notInOurData": [
-    "Popplio",
-    "Aipom",
-    "Abra"
-   ]
-  },
-  {
-   "source": "hub",
-   "trust": "community",
-   "title": "Pokémon GO Chingling Hatch Day (December 2026)",
-   "link": "https://pokemongohub.net/post/event/pokemon-go-chingling-hatch-day-december-2026/",
-   "date": "2026-12-03T17:54:52.000Z",
-   "summary": "Chingling Hatch Day takes place in Pokémon GO on Saturday, December 26, 2026, from 11:00 a.m. to 5:00 p.m. local time. Chingling will hatch more frequently from 2 km Eggs collected during the event, w",
-   "pokemon": [
-    "Chingling"
-   ],
-   "notInOurData": [
-    "Chingling"
-   ]
-  },
-  {
-   "source": "hub",
-   "trust": "community",
-   "title": "Starly Spotlight Hour (December 2026): Last Minute Guide",
-   "link": "https://pokemongohub.net/post/tips-and-tricks/starly-spotlight-hour-december-2026-last-minute-guide/",
-   "date": "2026-12-09T13:46:45.000Z",
-   "summary": "Starly Spotlight Hour takes place on December 10th, 2026, from 6:00 to 7:00 pm local time, with a bonus of 2x stardust for catching Pokémon. This Spotlight Hour is the second December 2026 Pokémon spo",
-   "pokemon": [
-    "Starly"
-   ],
-   "notInOurData": []
-  },
-  {
-   "source": "hub",
-   "trust": "community",
-   "title": "8 Legendary Bosses Take Over Pokémon GO’s Five-Star Raids",
-   "link": "https://pokemongohub.net/post/news/pokemon-go-legendary-raids-december-9-15-2026/",
-   "date": "2026-12-09T08:35:59.000Z",
-   "summary": "Trainers, eight Legendary Pokémon are featured in Pokémon GO’s five-star raid rotation from December 9 to 15, 2026. The lineup includes Latias, Latios, Heatran, Cobalion, Terrakion, Virizion, Regielek",
-   "pokemon": [
-    "Terrakion",
-    "Regieleki",
-    "Cobalion",
-    "Virizion"
-   ],
-   "notInOurData": []
-  },
-  {
-   "source": "hub",
-   "trust": "community",
-   "title": "How to Beat Gigantamax Inteleon: Best Counters &#038; Guide",
-   "link": "https://pokemongohub.net/post/guide/how-to-beat-gigantamax-inteleon-best-counters-guide/",
-   "date": "2026-12-05T13:20:12.000Z",
-   "summary": "Gigantamax Inteleon is a Tier 6 Max Battle in Pokémon GO. It will cost 800 Max Particles to participate in this Max Battle, which will only be consumed if you defeat Inteleon successfully. Gigantamax ",
-   "pokemon": [
-    "Inteleon"
-   ],
-   "notInOurData": []
-  },
-  {
-   "source": "hub",
-   "trust": "community",
-   "title": "Gigantamax Inteleon Max Battle Day",
-   "link": "https://pokemongohub.net/post/event/gigantamax-inteleon-max-battle-day-december-2026/",
-   "date": "2026-12-04T20:54:42.000Z",
-   "summary": "Gigantamax Inteleon returns to Pokémon GO for a Max Battle Day on Saturday, December 5, 2026, from 2:00 p.m. to 5:00 p.m. local time. For the first time, you could encounter a Shiny Gigantamax Inteleo",
-   "pokemon": [
-    "Inteleon"
-   ],
-   "notInOurData": []
-  },
-  {
-   "source": "hub",
-   "trust": "community",
-   "title": "Is Chilling Water+ Mega Slowbro Worth it for Pokémon GO PvE?",
-   "link": "https://pokemongohub.net/post/meta/is-chilling-water-mega-slowbro-worth-it-for-pokemon-go-pve/",
-   "date": "2026-12-03T11:34:21.000Z",
-   "summary": "Greetings Trainers! It has been a busy time for the game. The Tropical Paradise event has brought Pyukumuku into Pokémon GO for the first time with its shiny variant available from launch. Alongside t",
-   "pokemon": [
-    "Slowbro"
-   ],
-   "notInOurData": []
-  }
- ]
+ "gaps": 0,
+ "items": []
 }
