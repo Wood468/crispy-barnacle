@@ -1,12 +1,12 @@
 {
- "runAt": "2026-12-11T10:26:29.387Z",
+ "runAt": "2026-12-11T20:57:00.673Z",
  "artworkCoverage": {
-  "selected": 50,
+  "selected": 51,
   "missing": 81,
   "legacyUnattributed": 2,
   "bySource": {
    "Pokémon GO (official)": 35,
-   "Leek Duck": 15
+   "Leek Duck": 16
   },
   "missingEvents": [
    {
@@ -220,10 +220,31 @@
     ]
    },
    {
+    "id": "leekduck:minior-showers-eta-aquariids-2027",
+    "name": "Minior Showers: Eta Aquariids 2027",
+    "sources": [
+     "https://leekduck.com/events/minior-showers-eta-aquariids-2027/"
+    ]
+   },
+   {
+    "id": "leekduck:minior-showers-southern-delta-aquariids-2027",
+    "name": "Minior Showers: Southern Delta Aquariids 2027",
+    "sources": [
+     "https://leekduck.com/events/minior-showers-southern-delta-aquariids-2027/"
+    ]
+   },
+   {
     "id": "official:community-meetups-go-wild-area-2026-details-asia-pacific",
     "name": "Get ready for Pokémon GO Wild Area 2026: Global Community meetups in the Asia-Pacific region!",
     "sources": [
      "https://pokemongo.com/news/community-meetups-go-wild-area-2026-details-asia-pacific/"
+    ]
+   },
+   {
+    "id": "leekduck:pokemonspotlighthour2026-12-10",
+    "name": "Starly Spotlight Hour - Leek Duck | Pokémon GO News and Resources",
+    "sources": [
+     "https://leekduck.com/events/pokemonspotlighthour2026-12-10/"
     ]
    },
    {
@@ -252,13 +273,6 @@
     "name": "Latias, Latios, Heatran, Cobalion, Terrakion, Virizion, Regieleki, and Regidrago Raid Hour - Leek Duck | Pokémon GO News and Resources",
     "sources": [
      "https://leekduck.com/events/raidhour20261209/"
-    ]
-   },
-   {
-    "id": "leekduck:pokemonspotlighthour2026-12-10",
-    "name": "Starly Spotlight Hour - Leek Duck | Pokémon GO News and Resources",
-    "sources": [
-     "https://leekduck.com/events/pokemonspotlighthour2026-12-10/"
     ]
    },
    {
@@ -366,20 +380,6 @@
     "name": "Noibat Spotlight Hour",
     "sources": [
      "https://leekduck.com/events/pokemonspotlighthour2026-11-26/"
-    ]
-   },
-   {
-    "id": "leekduck:minior-showers-eta-aquariids-2027",
-    "name": "Minior Showers: Eta Aquariids 2027",
-    "sources": [
-     "https://leekduck.com/events/minior-showers-eta-aquariids-2027/"
-    ]
-   },
-   {
-    "id": "leekduck:minior-showers-southern-delta-aquariids-2027",
-    "name": "Minior Showers: Southern Delta Aquariids 2027",
-    "sources": [
-     "https://leekduck.com/events/minior-showers-southern-delta-aquariids-2027/"
     ]
    },
    {
@@ -591,7 +591,7 @@
    "error": ""
   },
   "leekduck": {
-   "listed": 53,
+   "listed": 49,
    "error": ""
   },
   "hub": {
@@ -600,9 +600,9 @@
   }
  },
  "pagesRead": 80,
- "events": 133,
- "worldEvents": 77,
- "worldSnapshotUpdated": "2026-12-11T10:26:29.386Z",
+ "events": 134,
+ "worldEvents": 75,
+ "worldSnapshotUpdated": "2026-12-11T20:57:00.672Z",
  "worldIds": [
   "w-pokemon-fossil-museum-2026",
   "w-pok-mon-fossil-museum-2026",
@@ -641,8 +641,6 @@
   "w-go-wild-area-global-meetup-stockholm",
   "w-pok-mon-30th-anniversary-mall-exploration-sm-south",
   "w-pok-mon-run-30-malaysia",
-  "w-mega-slowbro-in-mega-raids-leek-duck-pok-mon-go-ne",
-  "w-regidrago-in-5-star-raid-battles-leek-duck-pok-mon",
   "w-summer-splash-southern-hemisphere",
   "w-summer-splash-melbourne",
   "w-summer-splash-buenos-aires",
@@ -822,26 +820,6 @@
    "source": "official",
    "title": "Discover more of the city during Pokémon GO Wild Area: Mexico City",
    "url": "https://pokemongo.com/news/gowa_cdmx_additional_info/"
-  },
-  {
-   "source": "leekduck",
-   "title": "Dynamax Deino during Max Monday - Leek Duck | Pokémon GO News and Resources",
-   "url": "https://leekduck.com/events/max-mondays-2026-12-07/"
-  },
-  {
-   "source": "leekduck",
-   "title": "Mega Slowbro in Mega Raids - Leek Duck | Pokémon GO News and Resources",
-   "url": "https://leekduck.com/events/mega-slowbro-in-mega-raids-december-2026/"
-  },
-  {
-   "source": "leekduck",
-   "title": "Regidrago in 5-star Raid Battles - Leek Duck | Pokémon GO News and Resources",
-   "url": "https://leekduck.com/events/regidrago-in-5-star-raid-battles-december-2026/"
-  },
-  {
-   "source": "leekduck",
-   "title": "Latias, Latios, Heatran, Cobalion, Terrakion, Virizion, Regieleki, and Regidrago Raid Hour - Leek Duck | Pokémon GO News and Resources",
-   "url": "https://leekduck.com/events/raidhour20261209/"
   },
   {
    "source": "leekduck",
@@ -1151,13 +1129,13 @@
   "publication": "audit-only",
   "sourceId": "leekduck",
   "eligiblePages": 51,
-  "pagesWithFacets": 17,
+  "pagesWithFacets": 18,
   "duplicates": 0,
   "skippedLarge": 0,
   "counts": {
-   "benefits": 89,
+   "benefits": 96,
    "featuredMoves": 0,
-   "researchPrograms": 39,
+   "researchPrograms": 41,
    "unconfirmed": 0
   },
   "examples": [
@@ -1262,29 +1240,27 @@
     "benefitCount": 2,
     "featuredMoveCount": 0,
     "researchProgramCount": 1
+   },
+   {
+    "sourceUrl": "https://leekduck.com/events/pokemon-go-tour-alola-global-2027/",
+    "benefitCount": 7,
+    "featuredMoveCount": 0,
+    "researchProgramCount": 2
    }
   ],
   "errors": [],
   "canonicalLinks": {
    "publication": "staging-only",
    "eligiblePages": 51,
-   "linkedPages": 48,
-   "unlinkedPages": 3,
+   "linkedPages": 50,
+   "unlinkedPages": 1,
    "ambiguousPages": 0,
    "duplicatePages": 0,
    "rejectedPages": 0,
    "unlinkedExamples": [
     {
-     "sourceUrl": "https://leekduck.com/events/max-mondays-2026-12-07",
-     "expectedAlias": "leekduck:max-mondays-2026-12-07"
-    },
-    {
      "sourceUrl": "https://leekduck.com/events/pokemonspotlighthour2026-12-10",
      "expectedAlias": "leekduck:pokemonspotlighthour2026-12-10"
-    },
-    {
-     "sourceUrl": "https://leekduck.com/events/raidhour20261209",
-     "expectedAlias": "leekduck:raidhour20261209"
     }
    ],
    "ambiguousExamples": [],
@@ -1471,10 +1447,10 @@
     }
    ],
    "normalizedCounts": {
-    "events": 48,
-    "benefits": 89,
+    "events": 50,
+    "benefits": 96,
     "featuredMoves": 0,
-    "researchPrograms": 39,
+    "researchPrograms": 41,
     "disputed": 0,
     "unconfirmed": 0,
     "warnings": 0

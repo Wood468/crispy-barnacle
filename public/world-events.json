@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T10:26:29.386Z",
+ "updated": "2026-12-11T20:57:00.672Z",
  "events": [
   {
    "id": "w-pokemon-fossil-museum-2026",
@@ -690,44 +690,6 @@
     }
    ],
    "status": "official",
-   "seen": "2026-12-11"
-  },
-  {
-   "id": "w-mega-slowbro-in-mega-raids-leek-duck-pok-mon-go-ne",
-   "name": "Mega Slowbro in Mega Raids - Leek Duck | Pokémon GO News and Resources",
-   "place": "",
-   "area": "Worldwide",
-   "scope": "global",
-   "start": "2026-12-02",
-   "end": "2026-12-08",
-   "datesKnown": true,
-   "sources": [
-    {
-     "id": "leekduck",
-     "name": "Leek Duck",
-     "url": "https://leekduck.com/events/mega-slowbro-in-mega-raids-december-2026/"
-    }
-   ],
-   "status": "single",
-   "seen": "2026-12-11"
-  },
-  {
-   "id": "w-regidrago-in-5-star-raid-battles-leek-duck-pok-mon",
-   "name": "Regidrago in 5-star Raid Battles - Leek Duck | Pokémon GO News and Resources",
-   "place": "",
-   "area": "Worldwide",
-   "scope": "global",
-   "start": "2026-12-02",
-   "end": "2026-12-08",
-   "datesKnown": true,
-   "sources": [
-    {
-     "id": "leekduck",
-     "name": "Leek Duck",
-     "url": "https://leekduck.com/events/regidrago-in-5-star-raid-battles-december-2026/"
-    }
-   ],
-   "status": "single",
    "seen": "2026-12-11"
   },
   {
