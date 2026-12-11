@@ -1,21 +1,14 @@
 {
- "runAt": "2026-12-11T03:57:28.113Z",
+ "runAt": "2026-12-11T10:26:29.387Z",
  "artworkCoverage": {
   "selected": 50,
-  "missing": 82,
+  "missing": 81,
   "legacyUnattributed": 2,
   "bySource": {
    "Pokémon GO (official)": 35,
    "Leek Duck": 15
   },
   "missingEvents": [
-   {
-    "id": "leekduck:pokemonspotlighthour2026-12-10",
-    "name": "Starly Spotlight Hour",
-    "sources": [
-     "https://leekduck.com/events/pokemonspotlighthour2026-12-10/"
-    ]
-   },
    {
     "id": "leekduck:max-mondays-2026-12-14",
     "name": "Dynamax Eevee during Max Monday",
@@ -259,6 +252,13 @@
     "name": "Latias, Latios, Heatran, Cobalion, Terrakion, Virizion, Regieleki, and Regidrago Raid Hour - Leek Duck | Pokémon GO News and Resources",
     "sources": [
      "https://leekduck.com/events/raidhour20261209/"
+    ]
+   },
+   {
+    "id": "leekduck:pokemonspotlighthour2026-12-10",
+    "name": "Starly Spotlight Hour - Leek Duck | Pokémon GO News and Resources",
+    "sources": [
+     "https://leekduck.com/events/pokemonspotlighthour2026-12-10/"
     ]
    },
    {
@@ -582,14 +582,6 @@
     "sources": [
      "https://leekduck.com/events/palkia-in-5-star-raid-battles-october-2026/"
     ]
-   },
-   {
-    "id": "leekduck:max-mondays-2026-10-26",
-    "name": "Dynamax Sableye during Max Monday",
-    "sources": [
-     "https://leekduck.com/events/max-mondays-2026-10-26/",
-     "https://pokemongohub.net/post/event/dynamax-sableye-max-monday/"
-    ]
    }
   ]
  },
@@ -603,14 +595,14 @@
    "error": ""
   },
   "hub": {
-   "listed": 12,
+   "listed": 13,
    "error": ""
   }
  },
  "pagesRead": 80,
- "events": 134,
+ "events": 133,
  "worldEvents": 77,
- "worldSnapshotUpdated": "2026-12-11T03:57:28.112Z",
+ "worldSnapshotUpdated": "2026-12-11T10:26:29.386Z",
  "worldIds": [
   "w-pokemon-fossil-museum-2026",
   "w-pok-mon-fossil-museum-2026",
@@ -850,6 +842,11 @@
    "source": "leekduck",
    "title": "Latias, Latios, Heatran, Cobalion, Terrakion, Virizion, Regieleki, and Regidrago Raid Hour - Leek Duck | Pokémon GO News and Resources",
    "url": "https://leekduck.com/events/raidhour20261209/"
+  },
+  {
+   "source": "leekduck",
+   "title": "Starly Spotlight Hour - Leek Duck | Pokémon GO News and Resources",
+   "url": "https://leekduck.com/events/pokemonspotlighthour2026-12-10/"
   }
  ],
  "intl": {
@@ -1136,34 +1133,6 @@
    "missingFrom": [
     "hub"
    ]
-  },
-  {
-   "event": "Dynamax Sableye during Max Monday",
-   "field": "bonuses",
-   "missingFrom": [
-    "leekduck"
-   ]
-  },
-  {
-   "event": "Dynamax Sableye during Max Monday",
-   "field": "shiny",
-   "missingFrom": [
-    "leekduck"
-   ]
-  },
-  {
-   "event": "Dynamax Sableye during Max Monday",
-   "field": "moves",
-   "missingFrom": [
-    "leekduck"
-   ]
-  },
-  {
-   "event": "Dynamax Sableye during Max Monday",
-   "field": "dates",
-   "missingFrom": [
-    "hub"
-   ]
   }
  ],
  "errors": [],
@@ -1299,8 +1268,8 @@
   "canonicalLinks": {
    "publication": "staging-only",
    "eligiblePages": 51,
-   "linkedPages": 49,
-   "unlinkedPages": 2,
+   "linkedPages": 48,
+   "unlinkedPages": 3,
    "ambiguousPages": 0,
    "duplicatePages": 0,
    "rejectedPages": 0,
@@ -1308,6 +1277,10 @@
     {
      "sourceUrl": "https://leekduck.com/events/max-mondays-2026-12-07",
      "expectedAlias": "leekduck:max-mondays-2026-12-07"
+    },
+    {
+     "sourceUrl": "https://leekduck.com/events/pokemonspotlighthour2026-12-10",
+     "expectedAlias": "leekduck:pokemonspotlighthour2026-12-10"
     },
     {
      "sourceUrl": "https://leekduck.com/events/raidhour20261209",
@@ -1498,7 +1471,7 @@
     }
    ],
    "normalizedCounts": {
-    "events": 49,
+    "events": 48,
     "benefits": 89,
     "featuredMoves": 0,
     "researchPrograms": 39,

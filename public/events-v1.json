@@ -16323,7 +16323,7 @@
     },
     "imageReviewed": true,
     "contentHash": "9c1e84fa3e57a9dc254240da56abb3e0fe3ea75b86697d72cfd7a5408efad52a",
-    "revision": 327,
+    "revision": 329,
     "amended": true,
     "native": false,
     "collection": "events"
@@ -37129,7 +37129,7 @@
     },
     "imageReviewed": true,
     "contentHash": "c3f2ed1be937d85935fe85ef8d5cf1df343bc6204fe524aeb0219b463bd0cfdc",
-    "revision": 11,
+    "revision": 13,
     "amended": true,
     "native": false,
     "collection": "source-details"
@@ -45911,7 +45911,7 @@
     },
     "imageReviewed": true,
     "contentHash": "5ef2469d0bea8fc2039b70990141252fa3192ca3c7909b2b4a02b856cb222a87",
-    "revision": 342,
+    "revision": 344,
     "amended": true,
     "native": false,
     "collection": "source-details"
@@ -47941,31 +47941,23 @@
    "eventId": "leekduck:pokemonspotlighthour2026-12-10",
    "aliases": [],
    "family": "spotlight-hour",
-   "title": "Starly Spotlight Hour",
+   "title": "Starly Spotlight Hour - Leek Duck | Pokémon GO News and Resources",
    "dateText": "",
    "completeness": "partial",
-   "lifecycle": "reference",
+   "lifecycle": "announced",
    "attendance": "",
    "location": null,
    "image": null,
    "notes": [],
    "internalValidation": {
     "warnings": [],
-    "lifecycleDeclared": true,
-    "highlights": [],
-    "conflicts": [],
+    "lifecycleDeclared": false,
+    "native": true,
     "fields": {
      "bonuses": [],
      "featured": [
       {
-       "text": "The following Pokémon will appear more frequently in the wild.",
-       "sources": [
-        "leekduck"
-       ],
-       "urls": [
-        "https://leekduck.com/events/pokemonspotlighthour2026-12-10/"
-       ],
-       "status": "single"
+       "text": "The following Pokémon will appear more frequently in the wild."
       }
      ],
      "raids": [],
@@ -47977,22 +47969,22 @@
      "tickets": [],
      "dates": []
     },
-    "info": [],
-    "detailRefs": [
-     "leekduck:pokemonspotlighthour2026-12-10"
-    ],
     "legacyDates": {
      "start": "",
      "end": ""
     },
+    "conflicts": [],
     "imageReviewed": true,
-    "contentHash": "6484b7951712333c42ff71162fb2e177fbbd04563fc76e7d2443fee347e23bd5",
-    "revision": 1,
+    "contentHash": "65c1a90b1b40c29c2fde3e3a01f0a30ef675d794c643bdcab6f83d106262ac42",
+    "revision": 2,
     "amended": false,
-    "native": false,
     "collection": "source-details"
    },
-   "schedule": null,
+   "schedule": {
+    "start": "2026-12-10T00:00",
+    "end": "2026-12-10T23:59",
+    "timeBasis": "player-local"
+   },
    "activities": [],
    "bonuses": [],
    "research": [],
@@ -104667,7 +104659,7 @@
      "end": "2027-04-11"
     },
     "contentHash": "84950064738e11a798ef98f9fd6ab913640b138fb1594e38612f64db09c4dd24",
-    "revision": 306,
+    "revision": 308,
     "amended": true,
     "native": false,
     "collection": "world-events"
