@@ -6090,8 +6090,8 @@
      "end": "2026-12-14T20:00"
     },
     "imageReviewed": true,
-    "contentHash": "10086a88dfdcb8c373e0802e3980523423029185cb9a1b11cacc52626d0480c2",
-    "revision": 6,
+    "contentHash": "8a698c0454efc2ab845379daa1bd5eef7348b3814f95eba49f44cfd84d7f4021",
+    "revision": 7,
     "amended": false,
     "native": false,
     "collection": "events"
@@ -6207,7 +6207,7 @@
       "start": "2026-12-08T10:00",
       "end": "2026-12-14T20:00"
      },
-     "checkedAt": "2026-12-10"
+     "checkedAt": "2026-12-11"
     },
     {
      "task": "Evolve a Pokémon",
@@ -6238,7 +6238,7 @@
       "start": "2026-12-08T10:00",
       "end": "2026-12-14T20:00"
      },
-     "checkedAt": "2026-12-10"
+     "checkedAt": "2026-12-11"
     },
     {
      "task": "Power up Pokémon 10 times",
@@ -6269,7 +6269,7 @@
       "start": "2026-12-08T10:00",
       "end": "2026-12-14T20:00"
      },
-     "checkedAt": "2026-12-10"
+     "checkedAt": "2026-12-11"
     },
     {
      "task": "Win a raid",
@@ -6300,7 +6300,7 @@
       "start": "2026-12-08T10:00",
       "end": "2026-12-14T20:00"
      },
-     "checkedAt": "2026-12-10"
+     "checkedAt": "2026-12-11"
     },
     {
      "text": "Event-themed Field Research tasks will be available! Complete Field Research tasks to earn Rare Candy.",
@@ -16323,7 +16323,7 @@
     },
     "imageReviewed": true,
     "contentHash": "9c1e84fa3e57a9dc254240da56abb3e0fe3ea75b86697d72cfd7a5408efad52a",
-    "revision": 323,
+    "revision": 325,
     "amended": true,
     "native": false,
     "collection": "events"
@@ -37129,7 +37129,7 @@
     },
     "imageReviewed": true,
     "contentHash": "c3f2ed1be937d85935fe85ef8d5cf1df343bc6204fe524aeb0219b463bd0cfdc",
-    "revision": 7,
+    "revision": 9,
     "amended": true,
     "native": false,
     "collection": "source-details"
@@ -42898,8 +42898,8 @@
      "end": "2026-11-08"
     },
     "imageReviewed": true,
-    "contentHash": "b7d3c025cf48ee14758f893e7161211f3a839d09af703ceab9863add68545337",
-    "revision": 29,
+    "contentHash": "4cefa809dbbf5a67573909e3eaf1bc990bc12c6d50f3bb00f502804430ad7e33",
+    "revision": 30,
     "amended": false,
     "native": false,
     "collection": "worldEvents"
@@ -42999,7 +42999,7 @@
       "start": null,
       "end": null
      },
-     "checkedAt": "2026-12-10"
+     "checkedAt": "2026-12-11"
     },
     {
      "task": "Power up Dragon‑type Pokémon 5 times",
@@ -43034,7 +43034,7 @@
       "start": null,
       "end": null
      },
-     "checkedAt": "2026-12-10"
+     "checkedAt": "2026-12-11"
     },
     {
      "task": "Win 2 raids",
@@ -43073,7 +43073,7 @@
       "start": null,
       "end": null
      },
-     "checkedAt": "2026-12-10"
+     "checkedAt": "2026-12-11"
     },
     {
      "task": "Win a Max Battle",
@@ -43112,7 +43112,7 @@
       "start": null,
       "end": null
      },
-     "checkedAt": "2026-12-10"
+     "checkedAt": "2026-12-11"
     },
     {
      "task": "Catch 10 Steel‑type Pokémon",
@@ -43143,7 +43143,7 @@
       "start": null,
       "end": null
      },
-     "checkedAt": "2026-12-10"
+     "checkedAt": "2026-12-11"
     },
     {
      "task": "Catch a Hisuian Sliggoo",
@@ -43164,7 +43164,7 @@
       "start": null,
       "end": null
      },
-     "checkedAt": "2026-12-10"
+     "checkedAt": "2026-12-11"
     },
     {
      "task": "Hatch an Egg",
@@ -43192,7 +43192,7 @@
       "start": null,
       "end": null
      },
-     "checkedAt": "2026-12-10"
+     "checkedAt": "2026-12-11"
     },
     {
      "task": "Power up Steel‑type Pokémon 5 times",
@@ -43227,7 +43227,7 @@
       "start": null,
       "end": null
      },
-     "checkedAt": "2026-12-10"
+     "checkedAt": "2026-12-11"
     },
     {
      "task": "Use a Steel‑type Charged Attack in a battle",
@@ -43256,7 +43256,7 @@
       "start": null,
       "end": null
      },
-     "checkedAt": "2026-12-10"
+     "checkedAt": "2026-12-11"
     },
     {
      "task": "Explore 2 km",
@@ -43279,7 +43279,7 @@
       "start": null,
       "end": null
      },
-     "checkedAt": "2026-12-10"
+     "checkedAt": "2026-12-11"
     },
     {
      "task": "Use a Dragon‑type Charged Attack in a battle",
@@ -43301,7 +43301,7 @@
       "start": null,
       "end": null
      },
-     "checkedAt": "2026-12-10"
+     "checkedAt": "2026-12-11"
     },
     {
      "task": "Make an Excellent Throw",
@@ -43334,7 +43334,7 @@
       "start": null,
       "end": null
      },
-     "checkedAt": "2026-12-10"
+     "checkedAt": "2026-12-11"
     },
     {
      "text": "Two Timed Research experiences guide you through specially decorated PokéStops across the city. Spin the corresponding stops to progress; these can also help you navigate between Stamp Rally locations.",
@@ -45911,7 +45911,7 @@
     },
     "imageReviewed": true,
     "contentHash": "5ef2469d0bea8fc2039b70990141252fa3192ca3c7909b2b4a02b856cb222a87",
-    "revision": 338,
+    "revision": 340,
     "amended": true,
     "native": false,
     "collection": "source-details"
@@ -76108,8 +76108,8 @@
      "end": "2026-11-08"
     },
     "imageReviewed": true,
-    "contentHash": "7645f83cdc075225d2520da6e0fdf654d55447fc73acc6b515902dec291c7832",
-    "revision": 31,
+    "contentHash": "9fdb6258cc8aa01e489fdc93e288fb1c81ae3838938b7b35e26b9b64791e3e0f",
+    "revision": 32,
     "amended": false,
     "native": false,
     "collection": "events"
@@ -76235,7 +76235,7 @@
       "start": "2026-11-06T10:00",
       "end": "2026-11-08T18:00"
      },
-     "checkedAt": "2026-12-10"
+     "checkedAt": "2026-12-11"
     },
     {
      "task": "Catch 10 Steel‑type Pokémon",
@@ -76278,7 +76278,7 @@
       "start": "2026-11-06T10:00",
       "end": "2026-11-08T18:00"
      },
-     "checkedAt": "2026-12-10"
+     "checkedAt": "2026-12-11"
     },
     {
      "task": "Catch a Hisuian Sliggoo",
@@ -76311,7 +76311,7 @@
       "start": "2026-11-06T10:00",
       "end": "2026-11-08T18:00"
      },
-     "checkedAt": "2026-12-10"
+     "checkedAt": "2026-12-11"
     },
     {
      "task": "Explore 2 km",
@@ -76346,7 +76346,7 @@
       "start": "2026-11-06T10:00",
       "end": "2026-11-08T18:00"
      },
-     "checkedAt": "2026-12-10"
+     "checkedAt": "2026-12-11"
     },
     {
      "task": "Hatch an Egg",
@@ -76386,7 +76386,7 @@
       "start": "2026-11-06T10:00",
       "end": "2026-11-08T18:00"
      },
-     "checkedAt": "2026-12-10"
+     "checkedAt": "2026-12-11"
     },
     {
      "task": "Make an Excellent Throw",
@@ -76422,7 +76422,7 @@
       "start": "2026-11-06T10:00",
       "end": "2026-11-08T18:00"
      },
-     "checkedAt": "2026-12-10"
+     "checkedAt": "2026-12-11"
     },
     {
      "task": "Power up Dragon‑type Pokémon 5 times",
@@ -76455,7 +76455,7 @@
       "start": "2026-11-06T10:00",
       "end": "2026-11-08T18:00"
      },
-     "checkedAt": "2026-12-10"
+     "checkedAt": "2026-12-11"
     },
     {
      "task": "Power up Steel‑type Pokémon 5 times",
@@ -76502,7 +76502,7 @@
       "start": "2026-11-06T10:00",
       "end": "2026-11-08T18:00"
      },
-     "checkedAt": "2026-12-10"
+     "checkedAt": "2026-12-11"
     },
     {
      "task": "Use a Dragon‑type Charged Attack in a battle",
@@ -76536,7 +76536,7 @@
       "start": "2026-11-06T10:00",
       "end": "2026-11-08T18:00"
      },
-     "checkedAt": "2026-12-10"
+     "checkedAt": "2026-12-11"
     },
     {
      "task": "Use a Steel‑type Charged Attack in a battle",
@@ -76577,7 +76577,7 @@
       "start": "2026-11-06T10:00",
       "end": "2026-11-08T18:00"
      },
-     "checkedAt": "2026-12-10"
+     "checkedAt": "2026-12-11"
     },
     {
      "task": "Win 2 raids",
@@ -76620,7 +76620,7 @@
       "start": "2026-11-06T10:00",
       "end": "2026-11-08T18:00"
      },
-     "checkedAt": "2026-12-10"
+     "checkedAt": "2026-12-11"
     },
     {
      "task": "Win a Max Battle",
@@ -76662,7 +76662,7 @@
       "start": "2026-11-06T10:00",
       "end": "2026-11-08T18:00"
      },
-     "checkedAt": "2026-12-10"
+     "checkedAt": "2026-12-11"
     },
     {
      "text": "Two Timed Research experiences guide you through specially decorated PokéStops across the city. Spin the corresponding stops to progress; these can also help you navigate between Stamp Rally locations.",
@@ -98316,6 +98316,58 @@
   },
   {
    "schemaVersion": 1,
+   "eventId": "w-ko-fossil-museum",
+   "aliases": [],
+   "family": "other",
+   "title": "Ko Fossil Museum",
+   "dateText": "",
+   "completeness": "partial",
+   "lifecycle": "announced",
+   "attendance": "in-person",
+   "location": "South Korea",
+   "image": null,
+   "notes": [],
+   "internalValidation": {
+    "warnings": [],
+    "lifecycleDeclared": false,
+    "highlights": [],
+    "conflicts": [],
+    "fields": {},
+    "info": [],
+    "detailRefs": [],
+    "legacyDates": {
+     "start": "2026-12-18",
+     "end": "2027-08-31"
+    },
+    "contentHash": "a7310dedb592cfb831d91a42b9f6ae8326afb87d825c9aaff2821376fb75559a",
+    "revision": 1,
+    "amended": false,
+    "native": false,
+    "collection": "world-events"
+   },
+   "schedule": null,
+   "activities": [],
+   "bonuses": [],
+   "research": [],
+   "passes": [],
+   "tickets": [],
+   "sources": [
+    {
+     "id": "official",
+     "name": "Pokémon GO (official)",
+     "url": "https://pokemongo.com/ko/news/ko-fossil-museum/"
+    },
+    {
+     "url": "https://pokemongo.com/ko/news/ko-fossil-museum/",
+     "name": "Event source"
+    }
+   ],
+   "pokemon": [],
+   "encounters": [],
+   "groups": {}
+  },
+  {
+   "schemaVersion": 1,
    "eventId": "w-ko-gowa-global-on-site-event",
    "aliases": [],
    "family": "other",
@@ -104615,7 +104667,7 @@
      "end": "2027-04-11"
     },
     "contentHash": "84950064738e11a798ef98f9fd6ab913640b138fb1594e38612f64db09c4dd24",
-    "revision": 302,
+    "revision": 304,
     "amended": true,
     "native": false,
     "collection": "world-events"
@@ -119054,7 +119106,7 @@
   },
   {
    "collection": "world-events",
-   "records": 72
+   "records": 73
   },
   {
    "collection": "regional-events",

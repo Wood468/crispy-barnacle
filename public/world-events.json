@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T19:56:23.614Z",
+ "updated": "2026-12-11T03:32:04.941Z",
  "events": [
   {
    "id": "w-pokemon-fossil-museum-2026",
@@ -18,7 +18,7 @@
     }
    ],
    "status": "single",
-   "seen": "2026-12-10"
+   "seen": "2026-12-11"
   },
   {
    "id": "w-pok-mon-jet-red-collaboration",
@@ -37,7 +37,7 @@
     }
    ],
    "status": "single",
-   "seen": "2026-12-10"
+   "seen": "2026-12-11"
   },
   {
    "id": "w-pokemon-x-adidas",
@@ -75,7 +75,7 @@
     }
    ],
    "status": "official",
-   "seen": "2026-12-10"
+   "seen": "2026-12-11"
   },
   {
    "id": "w-pok-mon-go-partners-with-the-european-space-agency",
@@ -99,7 +99,7 @@
     }
    ],
    "status": "official",
-   "seen": "2026-12-10"
+   "seen": "2026-12-11"
   },
   {
    "id": "w-pokemon-go-x-esa-london",
@@ -261,7 +261,7 @@
     }
    ],
    "status": "official",
-   "seen": "2026-12-10"
+   "seen": "2026-12-11"
   },
   {
    "id": "w-celebrate-the-pok-mon-night-out-events-in-pok-mon-",
@@ -329,7 +329,7 @@
     }
    ],
    "status": "official",
-   "seen": "2026-12-10"
+   "seen": "2026-12-11"
   },
   {
    "id": "w-pok-mon-go-stamp-rally-mexico-city",
@@ -349,7 +349,7 @@
     }
    ],
    "status": "official",
-   "seen": "2026-12-10"
+   "seen": "2026-12-11"
   },
   {
    "id": "w-mexico-city-go-wild-area-2026",
@@ -388,7 +388,7 @@
     }
    ],
    "status": "official",
-   "seen": "2026-12-10"
+   "seen": "2026-12-11"
   },
   {
    "id": "w-go-wild-area-2026-sendai-tohoku",
@@ -417,7 +417,7 @@
     }
    ],
    "status": "official",
-   "seen": "2026-12-10"
+   "seen": "2026-12-11"
   },
   {
    "id": "w-celebrate-the-festival-of-lights-with-the-return-o",
@@ -437,7 +437,7 @@
     }
    ],
    "status": "official",
-   "seen": "2026-12-10"
+   "seen": "2026-12-11"
   },
   {
    "id": "w-go-wild-area-gigantamax-machamp-power-up-timed-res",
@@ -476,7 +476,7 @@
     }
    ],
    "status": "official",
-   "seen": "2026-12-10"
+   "seen": "2026-12-11"
   },
   {
    "id": "w-pok-mon-30th-anniversary-mall-exploration-jewel",
@@ -495,7 +495,7 @@
     }
    ],
    "status": "official",
-   "seen": "2026-12-10"
+   "seen": "2026-12-11"
   },
   {
    "id": "w-pok-xciting-lands-at-changi-airport-and-jewel-get-",
@@ -552,7 +552,7 @@
     }
    ],
    "status": "official",
-   "seen": "2026-12-10"
+   "seen": "2026-12-11"
   },
   {
    "id": "w-gowildarea-global-osaka-gameplay-update",
@@ -671,7 +671,7 @@
     }
    ],
    "status": "official",
-   "seen": "2026-12-10"
+   "seen": "2026-12-11"
   },
   {
    "id": "w-pok-mon-run-30-malaysia",
@@ -690,7 +690,7 @@
     }
    ],
    "status": "official",
-   "seen": "2026-12-10"
+   "seen": "2026-12-11"
   },
   {
    "id": "w-mega-slowbro-in-mega-raids-leek-duck-pok-mon-go-ne",
@@ -709,7 +709,7 @@
     }
    ],
    "status": "single",
-   "seen": "2026-12-10"
+   "seen": "2026-12-11"
   },
   {
    "id": "w-regidrago-in-5-star-raid-battles-leek-duck-pok-mon",
@@ -728,7 +728,7 @@
     }
    ],
    "status": "single",
-   "seen": "2026-12-10"
+   "seen": "2026-12-11"
   },
   {
    "id": "w-summer-splash-southern-hemisphere",
@@ -843,7 +843,7 @@
     }
    ],
    "status": "official",
-   "seen": "2026-12-10"
+   "seen": "2026-12-11"
   },
   {
    "id": "w-pikachus-indonesia-journey-jakarta",
@@ -1014,7 +1014,26 @@
     }
    ],
    "status": "official",
-   "seen": "2026-12-10"
+   "seen": "2026-12-11"
+  },
+  {
+   "id": "w-ko-fossil-museum",
+   "name": "Ko Fossil Museum",
+   "place": "South Korea",
+   "area": "Asia",
+   "scope": "regional",
+   "start": "2026-12-18",
+   "end": "2027-08-31",
+   "datesKnown": true,
+   "sources": [
+    {
+     "id": "official",
+     "name": "Pokémon GO (official)",
+     "url": "https://pokemongo.com/ko/news/ko-fossil-museum/"
+    }
+   ],
+   "status": "official",
+   "seen": "2026-12-11"
   },
   {
    "id": "w-unwrap-festive-encounters-during-pok-mon-go-s-wint",
@@ -1033,7 +1052,7 @@
     }
    ],
    "status": "official",
-   "seen": "2026-12-10"
+   "seen": "2026-12-11"
   },
   {
    "id": "w-a-ringing-good-time-awaits-on-chingling-hatch-day",
@@ -1052,7 +1071,7 @@
     }
    ],
    "status": "official",
-   "seen": "2026-12-10"
+   "seen": "2026-12-11"
   },
   {
    "id": "w-celebrate-the-start-of-2027-with-pok-mon-go-s-new-",
@@ -1071,7 +1090,7 @@
     }
    ],
    "status": "official",
-   "seen": "2026-12-10"
+   "seen": "2026-12-11"
   },
   {
    "id": "w-january-communitydayclassic2027",
@@ -1110,7 +1129,7 @@
     }
    ],
    "status": "official",
-   "seen": "2026-12-10"
+   "seen": "2026-12-11"
   },
   {
    "id": "w-pok-mon-30th-anniversary-mall-exploration-centralw",
@@ -1129,7 +1148,7 @@
     }
    ],
    "status": "official",
-   "seen": "2026-12-10"
+   "seen": "2026-12-11"
   },
   {
    "id": "w-super-mega-raid-day-january",
@@ -1188,7 +1207,7 @@
     }
    ],
    "status": "official",
-   "seen": "2026-12-10"
+   "seen": "2026-12-11"
   },
   {
    "id": "w-january-communityday2027",
@@ -1227,7 +1246,7 @@
     }
    ],
    "status": "official",
-   "seen": "2026-12-10"
+   "seen": "2026-12-11"
   },
   {
    "id": "w-max-battle-day-january",
@@ -1286,7 +1305,7 @@
     }
    ],
    "status": "official",
-   "seen": "2026-12-10"
+   "seen": "2026-12-11"
   },
   {
    "id": "w-february-communityday2027",
@@ -1345,7 +1364,7 @@
     }
    ],
    "status": "official",
-   "seen": "2026-12-10"
+   "seen": "2026-12-11"
   },
   {
    "id": "w-pokemon-go-tour-2027-los-angeles",
@@ -1383,7 +1402,7 @@
     }
    ],
    "status": "official",
-   "seen": "2026-12-10"
+   "seen": "2026-12-11"
   },
   {
    "id": "w-pokemon-go-tour-2027-global",
@@ -1421,7 +1440,7 @@
     }
    ],
    "status": "official",
-   "seen": "2026-12-10"
+   "seen": "2026-12-11"
   },
   {
    "id": "w-go-wild-area-stamp-rally-details",

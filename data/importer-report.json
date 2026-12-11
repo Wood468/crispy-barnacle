@@ -1,5 +1,5 @@
 {
- "runAt": "2026-12-10T19:56:23.615Z",
+ "runAt": "2026-12-11T03:32:04.942Z",
  "artworkCoverage": {
   "selected": 50,
   "missing": 82,
@@ -609,8 +609,8 @@
  },
  "pagesRead": 80,
  "events": 134,
- "worldEvents": 76,
- "worldSnapshotUpdated": "2026-12-10T19:56:23.614Z",
+ "worldEvents": 77,
+ "worldSnapshotUpdated": "2026-12-11T03:32:04.941Z",
  "worldIds": [
   "w-pokemon-fossil-museum-2026",
   "w-pok-mon-fossil-museum-2026",
@@ -666,6 +666,7 @@
   "w-ana-blue-pokemon-jet-kansai",
   "w-ana-blue-pokemon-jet-kobe",
   "w-pok-mon-run-30-jakarta",
+  "w-ko-fossil-museum",
   "w-unwrap-festive-encounters-during-pok-mon-go-s-wint",
   "w-a-ringing-good-time-awaits-on-chingling-hatch-day",
   "w-celebrate-the-start-of-2027-with-pok-mon-go-s-new-",
