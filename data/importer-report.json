@@ -1,8 +1,8 @@
 {
- "runAt": "2026-12-12T04:22:17.188Z",
+ "runAt": "2026-12-12T11:10:57.844Z",
  "artworkCoverage": {
   "selected": 51,
-  "missing": 81,
+  "missing": 79,
   "legacyUnattributed": 2,
   "bySource": {
    "Pokémon GO (official)": 35,
@@ -568,20 +568,6 @@
     "sources": [
      "https://leekduck.com/events/raidhour20261028/"
     ]
-   },
-   {
-    "id": "leekduck:mega-charizard-x-mega-charizard-y-in-mega-raids-october-2026",
-    "name": "Mega Charizard X and Mega Charizard Y in Mega Raids",
-    "sources": [
-     "https://leekduck.com/events/mega-charizard-x-mega-charizard-y-in-mega-raids-october-2026/"
-    ]
-   },
-   {
-    "id": "leekduck:palkia-in-5-star-raid-battles-october-2026",
-    "name": "Palkia in 5-star Raid Battles",
-    "sources": [
-     "https://leekduck.com/events/palkia-in-5-star-raid-battles-october-2026/"
-    ]
    }
   ]
  },
@@ -595,14 +581,14 @@
    "error": ""
   },
   "hub": {
-   "listed": 13,
+   "listed": 9,
    "error": ""
   }
  },
  "pagesRead": 80,
- "events": 134,
+ "events": 132,
  "worldEvents": 75,
- "worldSnapshotUpdated": "2026-12-12T04:22:17.187Z",
+ "worldSnapshotUpdated": "2026-12-12T11:10:57.842Z",
  "worldIds": [
   "w-pokemon-fossil-museum-2026",
   "w-pok-mon-fossil-museum-2026",

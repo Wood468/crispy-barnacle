@@ -16695,7 +16695,7 @@
     },
     "imageReviewed": true,
     "contentHash": "9c1e84fa3e57a9dc254240da56abb3e0fe3ea75b86697d72cfd7a5408efad52a",
-    "revision": 335,
+    "revision": 337,
     "amended": true,
     "native": false,
     "collection": "events"
@@ -37561,7 +37561,7 @@
     },
     "imageReviewed": true,
     "contentHash": "c3f2ed1be937d85935fe85ef8d5cf1df343bc6204fe524aeb0219b463bd0cfdc",
-    "revision": 19,
+    "revision": 21,
     "amended": true,
     "native": false,
     "collection": "source-details"
@@ -46343,7 +46343,7 @@
     },
     "imageReviewed": true,
     "contentHash": "5ef2469d0bea8fc2039b70990141252fa3192ca3c7909b2b4a02b856cb222a87",
-    "revision": 350,
+    "revision": 352,
     "amended": true,
     "native": false,
     "collection": "source-details"
@@ -63123,56 +63123,7 @@
     "lifecycleDeclared": false,
     "highlights": [],
     "conflicts": [],
-    "fields": {
-     "bonuses": [],
-     "featured": [],
-     "raids": [
-      {
-       "text": "Palkia will be in five-star raid battles from October 21, 2026 to October 27, 2026.",
-       "sources": [
-        "leekduck"
-       ],
-       "status": "single"
-      },
-      {
-       "text": "There will also be a Raid Hour featuring Palkia from 6:00 p.m. to 7:00 p.m. local time on October 21.",
-       "sources": [
-        "leekduck"
-       ],
-       "status": "single"
-      }
-     ],
-     "eggs": [],
-     "research": [],
-     "shiny": [
-      {
-       "text": "If you’re lucky, you may encounter a Shiny Palkia.",
-       "sources": [
-        "leekduck"
-       ],
-       "status": "single"
-      }
-     ],
-     "moves": [],
-     "costumes": [],
-     "tickets": [],
-     "dates": [
-      {
-       "text": "Palkia will be in five-star raid battles from October 21, 2026 to October 27, 2026.",
-       "sources": [
-        "leekduck"
-       ],
-       "status": "single"
-      },
-      {
-       "text": "There will also be a Raid Hour featuring Palkia from 6:00 p.m. to 7:00 p.m. local time on October 21.",
-       "sources": [
-        "leekduck"
-       ],
-       "status": "single"
-      }
-     ]
-    },
+    "fields": {},
     "info": [],
     "detailRefs": [],
     "legacyDates": {
@@ -106332,7 +106283,7 @@
      "end": "2027-04-11"
     },
     "contentHash": "84950064738e11a798ef98f9fd6ab913640b138fb1594e38612f64db09c4dd24",
-    "revision": 314,
+    "revision": 316,
     "amended": true,
     "native": false,
     "collection": "world-events"
