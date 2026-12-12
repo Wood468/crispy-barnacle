@@ -1,5 +1,5 @@
 {
- "runAt": "2026-12-11T21:31:19.067Z",
+ "runAt": "2026-12-12T04:22:17.188Z",
  "artworkCoverage": {
   "selected": 51,
   "missing": 81,
@@ -602,7 +602,7 @@
  "pagesRead": 80,
  "events": 134,
  "worldEvents": 75,
- "worldSnapshotUpdated": "2026-12-11T21:31:19.066Z",
+ "worldSnapshotUpdated": "2026-12-12T04:22:17.187Z",
  "worldIds": [
   "w-pokemon-fossil-museum-2026",
   "w-pok-mon-fossil-museum-2026",
@@ -1015,6 +1015,13 @@
    ]
   },
   {
+   "event": "December Community Day",
+   "field": "tickets",
+   "missingFrom": [
+    "leekduck"
+   ]
+  },
+  {
    "event": "Hatch Day",
    "field": "bonuses",
    "missingFrom": [
@@ -1135,7 +1142,7 @@
   "counts": {
    "benefits": 96,
    "featuredMoves": 0,
-   "researchPrograms": 41,
+   "researchPrograms": 43,
    "unconfirmed": 0
   },
   "examples": [
@@ -1155,7 +1162,7 @@
     "sourceUrl": "https://leekduck.com/events/december-communityday2026/",
     "benefitCount": 0,
     "featuredMoveCount": 0,
-    "researchProgramCount": 3
+    "researchProgramCount": 5
    },
    {
     "sourceUrl": "https://leekduck.com/events/pokemon-champions-celebration-event-2026/",
@@ -1290,7 +1297,7 @@
      ],
      "benefits": 0,
      "featuredMoves": 0,
-     "researchPrograms": 3
+     "researchPrograms": 5
     },
     {
      "eventId": "gopassdec",
@@ -1450,7 +1457,7 @@
     "events": 50,
     "benefits": 96,
     "featuredMoves": 0,
-    "researchPrograms": 41,
+    "researchPrograms": 43,
     "disputed": 0,
     "unconfirmed": 0,
     "warnings": 0

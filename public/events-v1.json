@@ -6090,8 +6090,8 @@
      "end": "2026-12-14T20:00"
     },
     "imageReviewed": true,
-    "contentHash": "8a698c0454efc2ab845379daa1bd5eef7348b3814f95eba49f44cfd84d7f4021",
-    "revision": 7,
+    "contentHash": "bd33f24c8c09ad619da352de0856605734315ad411acc2fc643a3472ed93e2c5",
+    "revision": 8,
     "amended": false,
     "native": false,
     "collection": "events"
@@ -6207,7 +6207,7 @@
       "start": "2026-12-08T10:00",
       "end": "2026-12-14T20:00"
      },
-     "checkedAt": "2026-12-11"
+     "checkedAt": "2026-12-12"
     },
     {
      "task": "Evolve a Pokémon",
@@ -6238,7 +6238,7 @@
       "start": "2026-12-08T10:00",
       "end": "2026-12-14T20:00"
      },
-     "checkedAt": "2026-12-11"
+     "checkedAt": "2026-12-12"
     },
     {
      "task": "Power up Pokémon 10 times",
@@ -6269,7 +6269,7 @@
       "start": "2026-12-08T10:00",
       "end": "2026-12-14T20:00"
      },
-     "checkedAt": "2026-12-11"
+     "checkedAt": "2026-12-12"
     },
     {
      "task": "Win a raid",
@@ -6300,7 +6300,7 @@
       "start": "2026-12-08T10:00",
       "end": "2026-12-14T20:00"
      },
-     "checkedAt": "2026-12-11"
+     "checkedAt": "2026-12-12"
     },
     {
      "text": "Event-themed Field Research tasks will be available! Complete Field Research tasks to earn Rare Candy.",
@@ -8890,12 +8890,10 @@
       {
        "text": "For US$4.99 (or the equivalent pricing tier in your local currency), you’ll be able to access the December Community Day–exclusive Special Research for the event.",
        "sources": [
-        "official",
-        "leekduck"
+        "official"
        ],
        "urls": [
-        "https://pokemongo.com/news/community-day-december-2026/",
-        "https://leekduck.com/events/december-communityday2026/"
+        "https://pokemongo.com/news/community-day-december-2026/"
        ],
        "status": "official"
       },
@@ -8924,36 +8922,30 @@
       {
        "text": "One Elite Charged TM",
        "sources": [
-        "official",
-        "leekduck"
+        "official"
        ],
        "urls": [
-        "https://pokemongo.com/news/community-day-december-2026/",
-        "https://leekduck.com/events/december-communityday2026/"
+        "https://pokemongo.com/news/community-day-december-2026/"
        ],
        "status": "official"
       },
       {
        "text": "One Rocket Radar",
        "sources": [
-        "official",
-        "leekduck"
+        "official"
        ],
        "urls": [
-        "https://pokemongo.com/news/community-day-december-2026/",
-        "https://leekduck.com/events/december-communityday2026/"
+        "https://pokemongo.com/news/community-day-december-2026/"
        ],
        "status": "official"
       },
       {
        "text": "Stay tuned for when tickets for the Special Research go live.",
        "sources": [
-        "official",
-        "leekduck"
+        "official"
        ],
        "urls": [
-        "https://pokemongo.com/news/community-day-december-2026/",
-        "https://leekduck.com/events/december-communityday2026/"
+        "https://pokemongo.com/news/community-day-december-2026/"
        ],
        "status": "official"
       },
@@ -8986,6 +8978,16 @@
         "https://pokemongo.com/news/community-day-december-2026/"
        ],
        "status": "official"
+      },
+      {
+       "text": "The following tasks will have encounters with Special Backgrounds.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/december-communityday2026/"
+       ],
+       "status": "single"
       }
      ],
      "shiny": [
@@ -9139,12 +9141,10 @@
       {
        "text": "For US$4.99 (or the equivalent pricing tier in your local currency), you’ll be able to access the December Community Day–exclusive Special Research for the event.",
        "sources": [
-        "official",
-        "leekduck"
+        "official"
        ],
        "urls": [
-        "https://pokemongo.com/news/community-day-december-2026/",
-        "https://leekduck.com/events/december-communityday2026/"
+        "https://pokemongo.com/news/community-day-december-2026/"
        ],
        "status": "official"
       }
@@ -9184,8 +9184,8 @@
      "end": "2026-12-13T17:00"
     },
     "imageReviewed": true,
-    "contentHash": "c45b9499b0bb39e5d5d83daabb38131dea9357ee59c21f074074fafa195e4ded",
-    "revision": 5,
+    "contentHash": "629c07a0c6d6483aefd6aa60eb509cd412fd6494cf07bf8d4f2ea80aeea763c2",
+    "revision": 6,
     "amended": false,
     "native": false,
     "collection": "events"
@@ -9317,14 +9317,384 @@
    ],
    "research": [
     {
-     "text": "For US$4.99 (or the equivalent pricing tier in your local currency), you’ll be able to access the December Community Day–exclusive Special Research for the event.",
+     "task": "Catch 3 Pokémon",
+     "category": "field",
+     "rewards": [
+      {
+       "type": "encounter",
+       "quantity": 1,
+       "name": "Vulpix",
+       "cpMin": 347,
+       "cpMax": 378
+      },
+      {
+       "type": "encounter",
+       "quantity": 1,
+       "name": "Alolan Vulpix",
+       "cpMin": 347,
+       "cpMax": 378
+      },
+      {
+       "type": "encounter",
+       "quantity": 1,
+       "name": "Grookey",
+       "cpMin": 430,
+       "cpMax": 465
+      },
+      {
+       "type": "encounter",
+       "quantity": 1,
+       "name": "Scorbunny",
+       "cpMin": 434,
+       "cpMax": 470
+      },
+      {
+       "type": "encounter",
+       "quantity": 1,
+       "name": "Lechonk",
+       "cpMin": 285,
+       "cpMax": 314
+      },
+      {
+       "type": "encounter",
+       "quantity": 1,
+       "name": "Tinkatink",
+       "cpMin": 337,
+       "cpMax": 368
+      },
+      {
+       "type": "encounter",
+       "quantity": 1,
+       "name": "Piplup",
+       "cpMin": 426,
+       "cpMax": 460
+      },
+      {
+       "type": "encounter",
+       "quantity": 1,
+       "name": "Zorua",
+       "cpMin": 466,
+       "cpMax": 503
+      },
+      {
+       "type": "encounter",
+       "quantity": 1,
+       "name": "Pawniard",
+       "cpMin": 574,
+       "cpMax": 614
+      },
+      {
+       "type": "encounter",
+       "quantity": 1,
+       "name": "Sobble",
+       "cpMin": 434,
+       "cpMax": 470
+      },
+      {
+       "type": "encounter",
+       "quantity": 1,
+       "name": "Nickit",
+       "cpMin": 278,
+       "cpMax": 306
+      },
+      {
+       "type": "encounter",
+       "quantity": 1,
+       "name": "Frigibax",
+       "cpMin": 496,
+       "cpMax": 534
+      },
+      {
+       "type": "encounter",
+       "quantity": 1,
+       "name": "Gible",
+       "cpMin": 441,
+       "cpMax": 477
+      },
+      {
+       "type": "encounter",
+       "quantity": 1,
+       "name": "Deino",
+       "cpMin": 420,
+       "cpMax": 455
+      }
+     ],
+     "occurrence": 1,
      "sources": [
-      "official",
       "leekduck"
      ],
+     "sourceRefs": [
+      {
+       "id": "leekduck",
+       "name": "Leek Duck",
+       "trust": "community",
+       "url": "https://leekduck.com/events/december-communityday2026/"
+      }
+     ],
+     "status": "single",
+     "eventId": "deccd",
+     "eventName": "December Community Day",
+     "eventWindow": {
+      "start": "2026-12-12T14:00",
+      "end": "2026-12-13T17:00"
+     },
+     "checkedAt": "2026-12-12"
+    },
+    {
+     "task": "Catch 5 Pokémon while in a party",
+     "category": "field",
+     "rewards": [
+      {
+       "type": "encounter",
+       "quantity": 1,
+       "name": "Vulpix",
+       "cpMin": 347,
+       "cpMax": 378
+      },
+      {
+       "type": "encounter",
+       "quantity": 1,
+       "name": "Alolan Vulpix",
+       "cpMin": 347,
+       "cpMax": 378
+      },
+      {
+       "type": "encounter",
+       "quantity": 1,
+       "name": "Grookey",
+       "cpMin": 430,
+       "cpMax": 465
+      },
+      {
+       "type": "encounter",
+       "quantity": 1,
+       "name": "Scorbunny",
+       "cpMin": 434,
+       "cpMax": 470
+      },
+      {
+       "type": "encounter",
+       "quantity": 1,
+       "name": "Lechonk",
+       "cpMin": 285,
+       "cpMax": 314
+      },
+      {
+       "type": "encounter",
+       "quantity": 1,
+       "name": "Tinkatink",
+       "cpMin": 337,
+       "cpMax": 368
+      },
+      {
+       "type": "encounter",
+       "quantity": 1,
+       "name": "Piplup",
+       "cpMin": 426,
+       "cpMax": 460
+      },
+      {
+       "type": "encounter",
+       "quantity": 1,
+       "name": "Zorua",
+       "cpMin": 466,
+       "cpMax": 503
+      },
+      {
+       "type": "encounter",
+       "quantity": 1,
+       "name": "Pawniard",
+       "cpMin": 574,
+       "cpMax": 614
+      },
+      {
+       "type": "encounter",
+       "quantity": 1,
+       "name": "Sobble",
+       "cpMin": 434,
+       "cpMax": 470
+      },
+      {
+       "type": "encounter",
+       "quantity": 1,
+       "name": "Nickit",
+       "cpMin": 278,
+       "cpMax": 306
+      },
+      {
+       "type": "encounter",
+       "quantity": 1,
+       "name": "Frigibax",
+       "cpMin": 496,
+       "cpMax": 534
+      },
+      {
+       "type": "encounter",
+       "quantity": 1,
+       "name": "Gible",
+       "cpMin": 441,
+       "cpMax": 477
+      },
+      {
+       "type": "encounter",
+       "quantity": 1,
+       "name": "Deino",
+       "cpMin": 420,
+       "cpMax": 455
+      }
+     ],
+     "occurrence": 1,
+     "sources": [
+      "leekduck"
+     ],
+     "sourceRefs": [
+      {
+       "id": "leekduck",
+       "name": "Leek Duck",
+       "trust": "community",
+       "url": "https://leekduck.com/events/december-communityday2026/"
+      }
+     ],
+     "status": "single",
+     "eventId": "deccd",
+     "eventName": "December Community Day",
+     "eventWindow": {
+      "start": "2026-12-12T14:00",
+      "end": "2026-12-13T17:00"
+     },
+     "checkedAt": "2026-12-12"
+    },
+    {
+     "task": "Catch 50 Pokémon",
+     "category": "field",
+     "rewards": [
+      {
+       "type": "encounter",
+       "quantity": 1,
+       "name": "Vulpix",
+       "cpMin": 347,
+       "cpMax": 378
+      },
+      {
+       "type": "encounter",
+       "quantity": 1,
+       "name": "Alolan Vulpix",
+       "cpMin": 347,
+       "cpMax": 378
+      },
+      {
+       "type": "encounter",
+       "quantity": 1,
+       "name": "Grookey",
+       "cpMin": 430,
+       "cpMax": 465
+      },
+      {
+       "type": "encounter",
+       "quantity": 1,
+       "name": "Scorbunny",
+       "cpMin": 434,
+       "cpMax": 470
+      },
+      {
+       "type": "encounter",
+       "quantity": 1,
+       "name": "Lechonk",
+       "cpMin": 285,
+       "cpMax": 314
+      },
+      {
+       "type": "encounter",
+       "quantity": 1,
+       "name": "Tinkatink",
+       "cpMin": 337,
+       "cpMax": 368
+      },
+      {
+       "type": "encounter",
+       "quantity": 1,
+       "name": "Piplup",
+       "cpMin": 426,
+       "cpMax": 460
+      },
+      {
+       "type": "encounter",
+       "quantity": 1,
+       "name": "Zorua",
+       "cpMin": 466,
+       "cpMax": 503
+      },
+      {
+       "type": "encounter",
+       "quantity": 1,
+       "name": "Pawniard",
+       "cpMin": 574,
+       "cpMax": 614
+      },
+      {
+       "type": "encounter",
+       "quantity": 1,
+       "name": "Sobble",
+       "cpMin": 434,
+       "cpMax": 470
+      },
+      {
+       "type": "encounter",
+       "quantity": 1,
+       "name": "Nickit",
+       "cpMin": 278,
+       "cpMax": 306
+      },
+      {
+       "type": "encounter",
+       "quantity": 1,
+       "name": "Frigibax",
+       "cpMin": 496,
+       "cpMax": 534
+      },
+      {
+       "type": "encounter",
+       "quantity": 1,
+       "name": "Gible",
+       "cpMin": 441,
+       "cpMax": 477
+      },
+      {
+       "type": "encounter",
+       "quantity": 1,
+       "name": "Deino",
+       "cpMin": 420,
+       "cpMax": 455
+      }
+     ],
+     "occurrence": 1,
+     "sources": [
+      "leekduck"
+     ],
+     "sourceRefs": [
+      {
+       "id": "leekduck",
+       "name": "Leek Duck",
+       "trust": "community",
+       "url": "https://leekduck.com/events/december-communityday2026/"
+      }
+     ],
+     "status": "single",
+     "eventId": "deccd",
+     "eventName": "December Community Day",
+     "eventWindow": {
+      "start": "2026-12-12T14:00",
+      "end": "2026-12-13T17:00"
+     },
+     "checkedAt": "2026-12-12"
+    },
+    {
+     "text": "For US$4.99 (or the equivalent pricing tier in your local currency), you’ll be able to access the December Community Day–exclusive Special Research for the event.",
+     "sources": [
+      "official"
+     ],
      "urls": [
-      "https://pokemongo.com/news/community-day-december-2026/",
-      "https://leekduck.com/events/december-communityday2026/"
+      "https://pokemongo.com/news/community-day-december-2026/"
      ],
      "status": "official"
     },
@@ -9353,36 +9723,30 @@
     {
      "text": "One Elite Charged TM",
      "sources": [
-      "official",
-      "leekduck"
+      "official"
      ],
      "urls": [
-      "https://pokemongo.com/news/community-day-december-2026/",
-      "https://leekduck.com/events/december-communityday2026/"
+      "https://pokemongo.com/news/community-day-december-2026/"
      ],
      "status": "official"
     },
     {
      "text": "One Rocket Radar",
      "sources": [
-      "official",
-      "leekduck"
+      "official"
      ],
      "urls": [
-      "https://pokemongo.com/news/community-day-december-2026/",
-      "https://leekduck.com/events/december-communityday2026/"
+      "https://pokemongo.com/news/community-day-december-2026/"
      ],
      "status": "official"
     },
     {
      "text": "Stay tuned for when tickets for the Special Research go live.",
      "sources": [
-      "official",
-      "leekduck"
+      "official"
      ],
      "urls": [
-      "https://pokemongo.com/news/community-day-december-2026/",
-      "https://leekduck.com/events/december-communityday2026/"
+      "https://pokemongo.com/news/community-day-december-2026/"
      ],
      "status": "official"
     },
@@ -9415,6 +9779,16 @@
       "https://pokemongo.com/news/community-day-december-2026/"
      ],
      "status": "official"
+    },
+    {
+     "text": "The following tasks will have encounters with Special Backgrounds.",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/december-communityday2026/"
+     ],
+     "status": "single"
     }
    ],
    "passes": [],
@@ -9422,12 +9796,10 @@
     {
      "text": "For US$4.99 (or the equivalent pricing tier in your local currency), you’ll be able to access the December Community Day–exclusive Special Research for the event.",
      "sources": [
-      "official",
-      "leekduck"
+      "official"
      ],
      "urls": [
-      "https://pokemongo.com/news/community-day-december-2026/",
-      "https://leekduck.com/events/december-communityday2026/"
+      "https://pokemongo.com/news/community-day-december-2026/"
      ],
      "status": "official"
     }
@@ -16323,7 +16695,7 @@
     },
     "imageReviewed": true,
     "contentHash": "9c1e84fa3e57a9dc254240da56abb3e0fe3ea75b86697d72cfd7a5408efad52a",
-    "revision": 333,
+    "revision": 335,
     "amended": true,
     "native": false,
     "collection": "events"
@@ -37189,7 +37561,7 @@
     },
     "imageReviewed": true,
     "contentHash": "c3f2ed1be937d85935fe85ef8d5cf1df343bc6204fe524aeb0219b463bd0cfdc",
-    "revision": 17,
+    "revision": 19,
     "amended": true,
     "native": false,
     "collection": "source-details"
@@ -42958,8 +43330,8 @@
      "end": "2026-11-08"
     },
     "imageReviewed": true,
-    "contentHash": "4cefa809dbbf5a67573909e3eaf1bc990bc12c6d50f3bb00f502804430ad7e33",
-    "revision": 30,
+    "contentHash": "9d25218c7084e287418416056413bf04637e5704d38fa1761cbd6f1b21c2f90d",
+    "revision": 31,
     "amended": false,
     "native": false,
     "collection": "worldEvents"
@@ -43059,7 +43431,7 @@
       "start": null,
       "end": null
      },
-     "checkedAt": "2026-12-11"
+     "checkedAt": "2026-12-12"
     },
     {
      "task": "Power up Dragon‑type Pokémon 5 times",
@@ -43094,7 +43466,7 @@
       "start": null,
       "end": null
      },
-     "checkedAt": "2026-12-11"
+     "checkedAt": "2026-12-12"
     },
     {
      "task": "Win 2 raids",
@@ -43133,7 +43505,7 @@
       "start": null,
       "end": null
      },
-     "checkedAt": "2026-12-11"
+     "checkedAt": "2026-12-12"
     },
     {
      "task": "Win a Max Battle",
@@ -43172,7 +43544,7 @@
       "start": null,
       "end": null
      },
-     "checkedAt": "2026-12-11"
+     "checkedAt": "2026-12-12"
     },
     {
      "task": "Catch 10 Steel‑type Pokémon",
@@ -43203,7 +43575,7 @@
       "start": null,
       "end": null
      },
-     "checkedAt": "2026-12-11"
+     "checkedAt": "2026-12-12"
     },
     {
      "task": "Catch a Hisuian Sliggoo",
@@ -43224,7 +43596,7 @@
       "start": null,
       "end": null
      },
-     "checkedAt": "2026-12-11"
+     "checkedAt": "2026-12-12"
     },
     {
      "task": "Hatch an Egg",
@@ -43252,7 +43624,7 @@
       "start": null,
       "end": null
      },
-     "checkedAt": "2026-12-11"
+     "checkedAt": "2026-12-12"
     },
     {
      "task": "Power up Steel‑type Pokémon 5 times",
@@ -43287,7 +43659,7 @@
       "start": null,
       "end": null
      },
-     "checkedAt": "2026-12-11"
+     "checkedAt": "2026-12-12"
     },
     {
      "task": "Use a Steel‑type Charged Attack in a battle",
@@ -43316,7 +43688,7 @@
       "start": null,
       "end": null
      },
-     "checkedAt": "2026-12-11"
+     "checkedAt": "2026-12-12"
     },
     {
      "task": "Explore 2 km",
@@ -43339,7 +43711,7 @@
       "start": null,
       "end": null
      },
-     "checkedAt": "2026-12-11"
+     "checkedAt": "2026-12-12"
     },
     {
      "task": "Use a Dragon‑type Charged Attack in a battle",
@@ -43361,7 +43733,7 @@
       "start": null,
       "end": null
      },
-     "checkedAt": "2026-12-11"
+     "checkedAt": "2026-12-12"
     },
     {
      "task": "Make an Excellent Throw",
@@ -43394,7 +43766,7 @@
       "start": null,
       "end": null
      },
-     "checkedAt": "2026-12-11"
+     "checkedAt": "2026-12-12"
     },
     {
      "text": "Two Timed Research experiences guide you through specially decorated PokéStops across the city. Spin the corresponding stops to progress; these can also help you navigate between Stamp Rally locations.",
@@ -45971,7 +46343,7 @@
     },
     "imageReviewed": true,
     "contentHash": "5ef2469d0bea8fc2039b70990141252fa3192ca3c7909b2b4a02b856cb222a87",
-    "revision": 348,
+    "revision": 350,
     "amended": true,
     "native": false,
     "collection": "source-details"
@@ -77401,8 +77773,8 @@
      "end": "2026-11-08"
     },
     "imageReviewed": true,
-    "contentHash": "9fdb6258cc8aa01e489fdc93e288fb1c81ae3838938b7b35e26b9b64791e3e0f",
-    "revision": 32,
+    "contentHash": "096c3faecf0b18ed766181bcf7ff643b3333d27db6fc96dc91077415f21d31fa",
+    "revision": 33,
     "amended": false,
     "native": false,
     "collection": "events"
@@ -77528,7 +77900,7 @@
       "start": "2026-11-06T10:00",
       "end": "2026-11-08T18:00"
      },
-     "checkedAt": "2026-12-11"
+     "checkedAt": "2026-12-12"
     },
     {
      "task": "Catch 10 Steel‑type Pokémon",
@@ -77571,7 +77943,7 @@
       "start": "2026-11-06T10:00",
       "end": "2026-11-08T18:00"
      },
-     "checkedAt": "2026-12-11"
+     "checkedAt": "2026-12-12"
     },
     {
      "task": "Catch a Hisuian Sliggoo",
@@ -77604,7 +77976,7 @@
       "start": "2026-11-06T10:00",
       "end": "2026-11-08T18:00"
      },
-     "checkedAt": "2026-12-11"
+     "checkedAt": "2026-12-12"
     },
     {
      "task": "Explore 2 km",
@@ -77639,7 +78011,7 @@
       "start": "2026-11-06T10:00",
       "end": "2026-11-08T18:00"
      },
-     "checkedAt": "2026-12-11"
+     "checkedAt": "2026-12-12"
     },
     {
      "task": "Hatch an Egg",
@@ -77679,7 +78051,7 @@
       "start": "2026-11-06T10:00",
       "end": "2026-11-08T18:00"
      },
-     "checkedAt": "2026-12-11"
+     "checkedAt": "2026-12-12"
     },
     {
      "task": "Make an Excellent Throw",
@@ -77715,7 +78087,7 @@
       "start": "2026-11-06T10:00",
       "end": "2026-11-08T18:00"
      },
-     "checkedAt": "2026-12-11"
+     "checkedAt": "2026-12-12"
     },
     {
      "task": "Power up Dragon‑type Pokémon 5 times",
@@ -77748,7 +78120,7 @@
       "start": "2026-11-06T10:00",
       "end": "2026-11-08T18:00"
      },
-     "checkedAt": "2026-12-11"
+     "checkedAt": "2026-12-12"
     },
     {
      "task": "Power up Steel‑type Pokémon 5 times",
@@ -77795,7 +78167,7 @@
       "start": "2026-11-06T10:00",
       "end": "2026-11-08T18:00"
      },
-     "checkedAt": "2026-12-11"
+     "checkedAt": "2026-12-12"
     },
     {
      "task": "Use a Dragon‑type Charged Attack in a battle",
@@ -77829,7 +78201,7 @@
       "start": "2026-11-06T10:00",
       "end": "2026-11-08T18:00"
      },
-     "checkedAt": "2026-12-11"
+     "checkedAt": "2026-12-12"
     },
     {
      "task": "Use a Steel‑type Charged Attack in a battle",
@@ -77870,7 +78242,7 @@
       "start": "2026-11-06T10:00",
       "end": "2026-11-08T18:00"
      },
-     "checkedAt": "2026-12-11"
+     "checkedAt": "2026-12-12"
     },
     {
      "task": "Win 2 raids",
@@ -77913,7 +78285,7 @@
       "start": "2026-11-06T10:00",
       "end": "2026-11-08T18:00"
      },
-     "checkedAt": "2026-12-11"
+     "checkedAt": "2026-12-12"
     },
     {
      "task": "Win a Max Battle",
@@ -77955,7 +78327,7 @@
       "start": "2026-11-06T10:00",
       "end": "2026-11-08T18:00"
      },
-     "checkedAt": "2026-12-11"
+     "checkedAt": "2026-12-12"
     },
     {
      "text": "Two Timed Research experiences guide you through specially decorated PokéStops across the city. Spin the corresponding stops to progress; these can also help you navigate between Stamp Rally locations.",
@@ -105960,7 +106332,7 @@
      "end": "2027-04-11"
     },
     "contentHash": "84950064738e11a798ef98f9fd6ab913640b138fb1594e38612f64db09c4dd24",
-    "revision": 312,
+    "revision": 314,
     "amended": true,
     "native": false,
     "collection": "world-events"
