@@ -1,13 +1,9 @@
 {
  "alerted": [
-  "event-importer.yml",
-  "source-watch.yml",
   "g47ix-infographics.yml"
  ],
  "alertAt": {
-  "event-importer.yml": "2026-12-12T04:20:22.752Z",
-  "g47ix-infographics.yml": "2026-12-11T20:55:01.641Z",
-  "source-watch.yml": "2026-12-12T11:08:57.710Z"
+  "g47ix-infographics.yml": "2026-12-11T20:55:01.641Z"
  },
  "unmatched": [],
  "aiAlertAt": {},
@@ -23,7 +19,7 @@
   "reason": "importer-stale"
  },
  "healthDigest": null,
- "parityProblemSince": null,
+ "parityProblemSince": "2026-12-12T11:34:18.815Z",
  "recoveryDispatchAt": {
   "source-watch.yml": "2026-12-12T11:08:54.812Z",
   "event-importer.yml": "2026-12-12T11:08:53.300Z",
