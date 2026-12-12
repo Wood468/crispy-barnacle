@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T20:55:10.088Z",
+ "updated": "2026-12-12T11:09:06.283Z",
  "claims": 5,
  "official": 5,
  "communityOnly": 0,
@@ -29,7 +29,7 @@
   {
    "event": "clone",
    "issue": "costume mewtwo|armored still has no picture; event starts 2026-12-19",
-   "level": "info"
+   "level": "warn"
   }
  ]
 }
