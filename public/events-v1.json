@@ -6090,8 +6090,8 @@
      "end": "2026-12-14T20:00"
     },
     "imageReviewed": true,
-    "contentHash": "bd33f24c8c09ad619da352de0856605734315ad411acc2fc643a3472ed93e2c5",
-    "revision": 8,
+    "contentHash": "6348b156dc591704159cf70c8a467b3f4690599791417f5255df6baa43592ce8",
+    "revision": 9,
     "amended": false,
     "native": false,
     "collection": "events"
@@ -6207,7 +6207,7 @@
       "start": "2026-12-08T10:00",
       "end": "2026-12-14T20:00"
      },
-     "checkedAt": "2026-12-12"
+     "checkedAt": "2026-12-13"
     },
     {
      "task": "Evolve a Pokémon",
@@ -6238,7 +6238,7 @@
       "start": "2026-12-08T10:00",
       "end": "2026-12-14T20:00"
      },
-     "checkedAt": "2026-12-12"
+     "checkedAt": "2026-12-13"
     },
     {
      "task": "Power up Pokémon 10 times",
@@ -6269,7 +6269,7 @@
       "start": "2026-12-08T10:00",
       "end": "2026-12-14T20:00"
      },
-     "checkedAt": "2026-12-12"
+     "checkedAt": "2026-12-13"
     },
     {
      "task": "Win a raid",
@@ -6300,7 +6300,7 @@
       "start": "2026-12-08T10:00",
       "end": "2026-12-14T20:00"
      },
-     "checkedAt": "2026-12-12"
+     "checkedAt": "2026-12-13"
     },
     {
      "text": "Event-themed Field Research tasks will be available! Complete Field Research tasks to earn Rare Candy.",
@@ -9184,8 +9184,8 @@
      "end": "2026-12-13T17:00"
     },
     "imageReviewed": true,
-    "contentHash": "629c07a0c6d6483aefd6aa60eb509cd412fd6494cf07bf8d4f2ea80aeea763c2",
-    "revision": 6,
+    "contentHash": "7944b17eec8707040e43cab45f1410acb1307bc5e606e2e99c868098ce2a3950",
+    "revision": 7,
     "amended": false,
     "native": false,
     "collection": "events"
@@ -9438,7 +9438,7 @@
       "start": "2026-12-12T14:00",
       "end": "2026-12-13T17:00"
      },
-     "checkedAt": "2026-12-12"
+     "checkedAt": "2026-12-13"
     },
     {
      "task": "Catch 5 Pokémon while in a party",
@@ -9562,7 +9562,7 @@
       "start": "2026-12-12T14:00",
       "end": "2026-12-13T17:00"
      },
-     "checkedAt": "2026-12-12"
+     "checkedAt": "2026-12-13"
     },
     {
      "task": "Catch 50 Pokémon",
@@ -9686,7 +9686,7 @@
       "start": "2026-12-12T14:00",
       "end": "2026-12-13T17:00"
      },
-     "checkedAt": "2026-12-12"
+     "checkedAt": "2026-12-13"
     },
     {
      "text": "For US$4.99 (or the equivalent pricing tier in your local currency), you’ll be able to access the December Community Day–exclusive Special Research for the event.",
@@ -16695,7 +16695,7 @@
     },
     "imageReviewed": true,
     "contentHash": "9c1e84fa3e57a9dc254240da56abb3e0fe3ea75b86697d72cfd7a5408efad52a",
-    "revision": 341,
+    "revision": 343,
     "amended": true,
     "native": false,
     "collection": "events"
@@ -37561,7 +37561,7 @@
     },
     "imageReviewed": true,
     "contentHash": "c3f2ed1be937d85935fe85ef8d5cf1df343bc6204fe524aeb0219b463bd0cfdc",
-    "revision": 25,
+    "revision": 27,
     "amended": true,
     "native": false,
     "collection": "source-details"
@@ -43330,8 +43330,8 @@
      "end": "2026-11-08"
     },
     "imageReviewed": true,
-    "contentHash": "9d25218c7084e287418416056413bf04637e5704d38fa1761cbd6f1b21c2f90d",
-    "revision": 31,
+    "contentHash": "d22832bb7a244722ff3ccceae1691ac6ee736a4056f5826f4047f9674510f4d3",
+    "revision": 32,
     "amended": false,
     "native": false,
     "collection": "worldEvents"
@@ -43431,7 +43431,7 @@
       "start": null,
       "end": null
      },
-     "checkedAt": "2026-12-12"
+     "checkedAt": "2026-12-13"
     },
     {
      "task": "Power up Dragon‑type Pokémon 5 times",
@@ -43466,7 +43466,7 @@
       "start": null,
       "end": null
      },
-     "checkedAt": "2026-12-12"
+     "checkedAt": "2026-12-13"
     },
     {
      "task": "Win 2 raids",
@@ -43505,7 +43505,7 @@
       "start": null,
       "end": null
      },
-     "checkedAt": "2026-12-12"
+     "checkedAt": "2026-12-13"
     },
     {
      "task": "Win a Max Battle",
@@ -43544,7 +43544,7 @@
       "start": null,
       "end": null
      },
-     "checkedAt": "2026-12-12"
+     "checkedAt": "2026-12-13"
     },
     {
      "task": "Catch 10 Steel‑type Pokémon",
@@ -43575,7 +43575,7 @@
       "start": null,
       "end": null
      },
-     "checkedAt": "2026-12-12"
+     "checkedAt": "2026-12-13"
     },
     {
      "task": "Catch a Hisuian Sliggoo",
@@ -43596,7 +43596,7 @@
       "start": null,
       "end": null
      },
-     "checkedAt": "2026-12-12"
+     "checkedAt": "2026-12-13"
     },
     {
      "task": "Hatch an Egg",
@@ -43624,7 +43624,7 @@
       "start": null,
       "end": null
      },
-     "checkedAt": "2026-12-12"
+     "checkedAt": "2026-12-13"
     },
     {
      "task": "Power up Steel‑type Pokémon 5 times",
@@ -43659,7 +43659,7 @@
       "start": null,
       "end": null
      },
-     "checkedAt": "2026-12-12"
+     "checkedAt": "2026-12-13"
     },
     {
      "task": "Use a Steel‑type Charged Attack in a battle",
@@ -43688,7 +43688,7 @@
       "start": null,
       "end": null
      },
-     "checkedAt": "2026-12-12"
+     "checkedAt": "2026-12-13"
     },
     {
      "task": "Explore 2 km",
@@ -43711,7 +43711,7 @@
       "start": null,
       "end": null
      },
-     "checkedAt": "2026-12-12"
+     "checkedAt": "2026-12-13"
     },
     {
      "task": "Use a Dragon‑type Charged Attack in a battle",
@@ -43733,7 +43733,7 @@
       "start": null,
       "end": null
      },
-     "checkedAt": "2026-12-12"
+     "checkedAt": "2026-12-13"
     },
     {
      "task": "Make an Excellent Throw",
@@ -43766,7 +43766,7 @@
       "start": null,
       "end": null
      },
-     "checkedAt": "2026-12-12"
+     "checkedAt": "2026-12-13"
     },
     {
      "text": "Two Timed Research experiences guide you through specially decorated PokéStops across the city. Spin the corresponding stops to progress; these can also help you navigate between Stamp Rally locations.",
@@ -46343,7 +46343,7 @@
     },
     "imageReviewed": true,
     "contentHash": "5ef2469d0bea8fc2039b70990141252fa3192ca3c7909b2b4a02b856cb222a87",
-    "revision": 356,
+    "revision": 358,
     "amended": true,
     "native": false,
     "collection": "source-details"
@@ -77724,8 +77724,8 @@
      "end": "2026-11-08"
     },
     "imageReviewed": true,
-    "contentHash": "096c3faecf0b18ed766181bcf7ff643b3333d27db6fc96dc91077415f21d31fa",
-    "revision": 33,
+    "contentHash": "1fe4f444b44ba99b6d65b8d37ae580388fa7ed5d0f3f554d61fa0ddf36bfe647",
+    "revision": 34,
     "amended": false,
     "native": false,
     "collection": "events"
@@ -77851,7 +77851,7 @@
       "start": "2026-11-06T10:00",
       "end": "2026-11-08T18:00"
      },
-     "checkedAt": "2026-12-12"
+     "checkedAt": "2026-12-13"
     },
     {
      "task": "Catch 10 Steel‑type Pokémon",
@@ -77894,7 +77894,7 @@
       "start": "2026-11-06T10:00",
       "end": "2026-11-08T18:00"
      },
-     "checkedAt": "2026-12-12"
+     "checkedAt": "2026-12-13"
     },
     {
      "task": "Catch a Hisuian Sliggoo",
@@ -77927,7 +77927,7 @@
       "start": "2026-11-06T10:00",
       "end": "2026-11-08T18:00"
      },
-     "checkedAt": "2026-12-12"
+     "checkedAt": "2026-12-13"
     },
     {
      "task": "Explore 2 km",
@@ -77962,7 +77962,7 @@
       "start": "2026-11-06T10:00",
       "end": "2026-11-08T18:00"
      },
-     "checkedAt": "2026-12-12"
+     "checkedAt": "2026-12-13"
     },
     {
      "task": "Hatch an Egg",
@@ -78002,7 +78002,7 @@
       "start": "2026-11-06T10:00",
       "end": "2026-11-08T18:00"
      },
-     "checkedAt": "2026-12-12"
+     "checkedAt": "2026-12-13"
     },
     {
      "task": "Make an Excellent Throw",
@@ -78038,7 +78038,7 @@
       "start": "2026-11-06T10:00",
       "end": "2026-11-08T18:00"
      },
-     "checkedAt": "2026-12-12"
+     "checkedAt": "2026-12-13"
     },
     {
      "task": "Power up Dragon‑type Pokémon 5 times",
@@ -78071,7 +78071,7 @@
       "start": "2026-11-06T10:00",
       "end": "2026-11-08T18:00"
      },
-     "checkedAt": "2026-12-12"
+     "checkedAt": "2026-12-13"
     },
     {
      "task": "Power up Steel‑type Pokémon 5 times",
@@ -78118,7 +78118,7 @@
       "start": "2026-11-06T10:00",
       "end": "2026-11-08T18:00"
      },
-     "checkedAt": "2026-12-12"
+     "checkedAt": "2026-12-13"
     },
     {
      "task": "Use a Dragon‑type Charged Attack in a battle",
@@ -78152,7 +78152,7 @@
       "start": "2026-11-06T10:00",
       "end": "2026-11-08T18:00"
      },
-     "checkedAt": "2026-12-12"
+     "checkedAt": "2026-12-13"
     },
     {
      "task": "Use a Steel‑type Charged Attack in a battle",
@@ -78193,7 +78193,7 @@
       "start": "2026-11-06T10:00",
       "end": "2026-11-08T18:00"
      },
-     "checkedAt": "2026-12-12"
+     "checkedAt": "2026-12-13"
     },
     {
      "task": "Win 2 raids",
@@ -78236,7 +78236,7 @@
       "start": "2026-11-06T10:00",
       "end": "2026-11-08T18:00"
      },
-     "checkedAt": "2026-12-12"
+     "checkedAt": "2026-12-13"
     },
     {
      "task": "Win a Max Battle",
@@ -78278,7 +78278,7 @@
       "start": "2026-11-06T10:00",
       "end": "2026-11-08T18:00"
      },
-     "checkedAt": "2026-12-12"
+     "checkedAt": "2026-12-13"
     },
     {
      "text": "Two Timed Research experiences guide you through specially decorated PokéStops across the city. Spin the corresponding stops to progress; these can also help you navigate between Stamp Rally locations.",
@@ -106283,7 +106283,7 @@
      "end": "2027-04-11"
     },
     "contentHash": "84950064738e11a798ef98f9fd6ab913640b138fb1594e38612f64db09c4dd24",
-    "revision": 320,
+    "revision": 322,
     "amended": true,
     "native": false,
     "collection": "world-events"
@@ -120236,171 +120236,7 @@
     "lifecycleDeclared": false,
     "highlights": [],
     "conflicts": [],
-    "fields": {
-     "bonuses": [
-      {
-       "text": "3× XP for catching Pokémon.",
-       "sources": [
-        "official"
-       ],
-       "status": "official"
-      },
-      {
-       "text": "2× Candy for catching Pokémon.",
-       "sources": [
-        "official"
-       ],
-       "status": "official"
-      },
-      {
-       "text": "Incense (excluding Daily Adventure Incense) activated during the event will last for three hours.",
-       "sources": [
-        "official"
-       ],
-       "status": "official"
-      },
-      {
-       "text": "Take a few snapshots during Community Day for a surprise!",
-       "sources": [
-        "official"
-       ],
-       "status": "official"
-      },
-      {
-       "text": "Lure Modules will last for one hour and may attract the featured Pokémon.*",
-       "sources": [
-        "official"
-       ],
-       "status": "official"
-      },
-      {
-       "text": "One additional Special Trade can be made for a maximum of two for the day.*",
-       "sources": [
-        "official"
-       ],
-       "status": "official"
-      },
-      {
-       "text": "Trades will require 50% less Stardust.*",
-       "sources": [
-        "official"
-       ],
-       "status": "official"
-      }
-     ],
-     "featured": [
-      {
-       "text": "Zorua will appear more frequently in the wild.*",
-       "sources": [
-        "official"
-       ],
-       "status": "official"
-      }
-     ],
-     "raids": [],
-     "eggs": [],
-     "research": [
-      {
-       "text": "For US$1.99 (or the equivalent pricing tier in your local currency), you’ll be able to access the Zorua Community Day–exclusive Special Research. Complete this research for even more rewards, including the following.",
-       "sources": [
-        "official"
-       ],
-       "status": "official"
-      },
-      {
-       "text": "3 encounters with Zorua that have a Special Background",
-       "sources": [
-        "official"
-       ],
-       "status": "official"
-      },
-      {
-       "text": "Additional encounters with Zorua",
-       "sources": [
-        "official"
-       ],
-       "status": "official"
-      },
-      {
-       "text": "1 Premium Battle Pass",
-       "sources": [
-        "official"
-       ],
-       "status": "official"
-      },
-      {
-       "text": "1 Rare Candy XL",
-       "sources": [
-        "official"
-       ],
-       "status": "official"
-      },
-      {
-       "text": "Stay tuned for when tickets for the Special Research go live.",
-       "sources": [
-        "official"
-       ],
-       "status": "official"
-      },
-      {
-       "text": "Don’t forget: You’re now able to purchase and gift tickets to any of your friends that you’ve achieved a Friendship level of Great Friends or higher with.",
-       "sources": [
-        "official"
-       ],
-       "status": "official"
-      },
-      {
-       "text": "To gift a ticket, tap the Special Research ticket in the in-game shop, then tap the Gift button instead of the Buy button.",
-       "sources": [
-        "official"
-       ],
-       "status": "official"
-      },
-      {
-       "text": "Tickets are nonrefundable (subject to applicable law and the exceptions set forth in the Terms of Service). Please note that this Special Research will not include an in-game medal and will not feature a story.",
-       "sources": [
-        "official"
-       ],
-       "status": "official"
-      }
-     ],
-     "shiny": [],
-     "moves": [
-      {
-       "text": "Evolve Zorua during the event or up to four hours afterwards to get a Zoroark that knows the Fast Attack Sucker Punch.",
-       "sources": [
-        "official"
-       ],
-       "status": "official"
-      }
-     ],
-     "costumes": [],
-     "tickets": [
-      {
-       "text": "For US$1.99 (or the equivalent pricing tier in your local currency), you’ll be able to access the Zorua Community Day–exclusive Special Research. Complete this research for even more rewards, including the following.",
-       "sources": [
-        "official"
-       ],
-       "status": "official"
-      },
-      {
-       "text": "The Community Day Ultra Box will be available soon for US$1.99 (or the equivalent pricing tier in your local currency) and includes an event ticket and five Ultra Balls!",
-       "sources": [
-        "official"
-       ],
-       "status": "official"
-      }
-     ],
-     "dates": [
-      {
-       "text": "Saturday, October 10, 2026, from 2:00 p.m. to 5:00 p.m. local time",
-       "sources": [
-        "official"
-       ],
-       "status": "official"
-      }
-     ]
-    },
+    "fields": {},
     "info": [
      {
       "k": "Spawns",
@@ -120459,8 +120295,8 @@
      "start": "2026-10-10T14:00",
      "end": "2026-10-10T17:00"
     },
-    "contentHash": "63a65851cb0c343b696da93bb9ae938032598fbc62484dc7bd13278ae0d40cbc",
-    "revision": 3,
+    "contentHash": "cf07040870fecc06b5c60917a14c41d089ef3a9c57f98936d4165afece8cd9d9",
+    "revision": 4,
     "amended": false,
     "native": false,
     "collection": "events"
@@ -120472,56 +120308,7 @@
     "2x Catch Candy",
     "More Zorua spawns",
     "Lure bonus until 9 pm",
-    "Special Trade bonus until 9 pm",
-    {
-     "text": "3× XP for catching Pokémon.",
-     "sources": [
-      "official"
-     ],
-     "status": "official"
-    },
-    {
-     "text": "2× Candy for catching Pokémon.",
-     "sources": [
-      "official"
-     ],
-     "status": "official"
-    },
-    {
-     "text": "Incense (excluding Daily Adventure Incense) activated during the event will last for three hours.",
-     "sources": [
-      "official"
-     ],
-     "status": "official"
-    },
-    {
-     "text": "Take a few snapshots during Community Day for a surprise!",
-     "sources": [
-      "official"
-     ],
-     "status": "official"
-    },
-    {
-     "text": "Lure Modules will last for one hour and may attract the featured Pokémon.*",
-     "sources": [
-      "official"
-     ],
-     "status": "official"
-    },
-    {
-     "text": "One additional Special Trade can be made for a maximum of two for the day.*",
-     "sources": [
-      "official"
-     ],
-     "status": "official"
-    },
-    {
-     "text": "Trades will require 50% less Stardust.*",
-     "sources": [
-      "official"
-     ],
-     "status": "official"
-    }
+    "Special Trade bonus until 9 pm"
    ],
    "research": [
     {

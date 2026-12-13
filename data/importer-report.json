@@ -1,8 +1,8 @@
 {
- "runAt": "2026-12-12T19:55:40.657Z",
+ "runAt": "2026-12-13T02:58:46.817Z",
  "artworkCoverage": {
   "selected": 51,
-  "missing": 79,
+  "missing": 77,
   "legacyUnattributed": 2,
   "bySource": {
    "Pokémon GO (official)": 35,
@@ -554,20 +554,6 @@
      "https://leekduck.com/events/chandelure-super-mega-raid-day-2026/",
      "https://pokemongohub.net/post/guide/super-mega-chandelure-raid-guide/"
     ]
-   },
-   {
-    "id": "zorua",
-    "name": "Zorua Community Day",
-    "sources": [
-     "https://pokemongo.com/news/communityday-october-2026-zorua/"
-    ]
-   },
-   {
-    "id": "leekduck:raidhour20261028",
-    "name": "Giratina (Origin Forme) Raid Hour",
-    "sources": [
-     "https://leekduck.com/events/raidhour20261028/"
-    ]
    }
   ]
  },
@@ -586,9 +572,9 @@
   }
  },
  "pagesRead": 80,
- "events": 132,
+ "events": 130,
  "worldEvents": 75,
- "worldSnapshotUpdated": "2026-12-12T19:55:40.656Z",
+ "worldSnapshotUpdated": "2026-12-13T02:58:46.815Z",
  "worldIds": [
   "w-pokemon-fossil-museum-2026",
   "w-pok-mon-fossil-museum-2026",
