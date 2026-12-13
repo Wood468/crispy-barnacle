@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-13T18:33:02.400Z",
+ "updated": "2026-12-13T20:35:27.535Z",
  "events": [
   {
    "id": "w-pokemon-fossil-museum-2026",
-   "name": "Pokemon Fossil Museum 2026",
+   "name": "Pokémon Fossil Museum: Chicago",
    "place": "Chicago, USA",
    "area": "Americas",
    "scope": "regional",
@@ -41,7 +41,7 @@
   },
   {
    "id": "w-pokemon-x-adidas",
-   "name": "Pokemon X Adidas",
+   "name": "Pokémon x adidas: Japan",
    "place": "Japan",
    "area": "Asia",
    "scope": "regional",
@@ -78,8 +78,27 @@
    "seen": "2026-12-13"
   },
   {
+   "id": "w-pok-mon-30th-anniversary-mall-exploration-sm-mall-",
+   "name": "Mall Exploration: Mall of Asia, Manila",
+   "place": "Philippines (SM Mall of Asia)",
+   "area": "Asia",
+   "scope": "regional",
+   "start": "2026-10-01",
+   "end": "2027-01-31",
+   "datesKnown": true,
+   "sources": [
+    {
+     "id": "official",
+     "name": "Pokémon GO (official)",
+     "url": "https://pokemongo.com/news/apac-mall-exploration-2026/"
+    }
+   ],
+   "status": "official",
+   "seen": "2026-12-14"
+  },
+  {
    "id": "w-pok-mon-go-partners-with-the-european-space-agency",
-   "name": "Pokémon GO x ESA: all locations",
+   "name": "Pokémon GO space museums: all six",
    "place": "Europe",
    "area": "Europe",
    "scope": "regional",
@@ -151,7 +170,7 @@
   },
   {
    "id": "w-pokemon-go-x-esa-nuremberg",
-   "name": "Pokémon GO x ESA: Nuremberg",
+   "name": "Pokémon GO at Deutsches Museum: Nuremberg",
    "place": "Nuremberg, Germany (Deutsches Museum)",
    "area": "Europe",
    "scope": "regional",
@@ -189,7 +208,7 @@
   },
   {
    "id": "w-pokemon-go-x-esa-noordwijk",
-   "name": "Pokémon GO x ESA: Noordwijk",
+   "name": "Pokémon GO at Space Expo: Noordwijk",
    "place": "Noordwijk, Netherlands (Space Expo)",
    "area": "Europe",
    "scope": "regional",
@@ -208,7 +227,7 @@
   },
   {
    "id": "w-pokemon-go-x-esa-transinne",
-   "name": "Pokémon GO x ESA: Transinne",
+   "name": "Pokémon GO at Euro Space Center: Transinne",
    "place": "Transinne, Belgium (Euro Space Center)",
    "area": "Europe",
    "scope": "regional",
@@ -265,7 +284,7 @@
   },
   {
    "id": "w-celebrate-the-pok-mon-night-out-events-in-pok-mon-",
-   "name": "Pokémon Night Out events in Pokémon GO!: Los Angeles",
+   "name": "Pokémon Night Out: Los Angeles",
    "place": "Los Angeles, USA",
    "area": "Americas",
    "scope": "regional",
@@ -479,6 +498,25 @@
    "seen": "2026-12-13"
   },
   {
+   "id": "w-pok-mon-30th-anniversary-mall-exploration-changi-a",
+   "name": "Mall Exploration: Changi Airport",
+   "place": "Singapore (Changi Airport)",
+   "area": "Asia",
+   "scope": "regional",
+   "start": "2026-11-07",
+   "end": "2027-02-28",
+   "datesKnown": true,
+   "sources": [
+    {
+     "id": "official",
+     "name": "Pokémon GO (official)",
+     "url": "https://pokemongo.com/news/apac-mall-exploration-2026/"
+    }
+   ],
+   "status": "official",
+   "seen": "2026-12-14"
+  },
+  {
    "id": "w-pok-mon-30th-anniversary-mall-exploration-jewel",
    "name": "Pokémon 30th Anniversary Mall Exploration: Jewel",
    "place": "Singapore (Jewel)",
@@ -499,7 +537,7 @@
   },
   {
    "id": "w-pok-xciting-lands-at-changi-airport-and-jewel-get-",
-   "name": "PokéXciting! Changi Airport and Jewel",
+   "name": "PokéXciting!: Singapore",
    "place": "Singapore",
    "area": "Asia",
    "scope": "regional",
@@ -517,8 +555,27 @@
    "seen": "2026-11-19"
   },
   {
+   "id": "w-pok-mon-30th-anniversary-mall-exploration-festival",
+   "name": "Pokémon 30th Anniversary Mall Exploration: Festival Walk",
+   "place": "Hong Kong (Festival Walk)",
+   "area": "Asia",
+   "scope": "regional",
+   "start": "2026-11-09",
+   "end": "2027-01-03",
+   "datesKnown": true,
+   "sources": [
+    {
+     "id": "official",
+     "name": "Pokémon GO (official)",
+     "url": "https://pokemongo.com/news/apac-mall-exploration-2026/"
+    }
+   ],
+   "status": "official",
+   "seen": "2026-12-14"
+  },
+  {
    "id": "w-celebrate-the-pok-mon-night-out-events-in-pok-mon--2026-11-10",
-   "name": "Pokémon Night Out events in Pokémon GO!: London",
+   "name": "Pokémon Night Out: London",
    "place": "London, UK",
    "area": "Europe",
    "scope": "regional",
@@ -556,7 +613,7 @@
   },
   {
    "id": "w-gowildarea-global-osaka-gameplay-update",
-   "name": "Gowildarea Global Osaka Gameplay Update",
+   "name": "GO Wild Area Global: Osaka notice",
    "place": "Osaka, Japan",
    "area": "Asia",
    "scope": "regional",
@@ -580,7 +637,7 @@
   },
   {
    "id": "w-community-meetups-go-wild-area-details-asia-pacifi",
-   "name": "Community Meetups Go Wild Area Details Asia Pacific",
+   "name": "GO Wild Area Community Meetups: Asia-Pacific",
    "place": "Taipei, Taiwan",
    "area": "Asia",
    "scope": "regional",
@@ -599,7 +656,7 @@
   },
   {
    "id": "w-ko-gowa-global-on-site-event",
-   "name": "Ko Gowa Global On Site Event",
+   "name": "GO Wild Area Global: Korea on-site event",
    "place": "South Korea",
    "area": "Asia",
    "scope": "regional",
@@ -697,8 +754,7 @@
    "name": "Pokémon GO Summer Splash: Southern Hemisphere",
    "place": "Australia, New Zealand and South America",
    "area": "Oceania",
-   "scope": "regional",
-   "mode": "in-game",
+   "scope": "global",
    "start": "2026-12-07",
    "end": "2027-01-31",
    "datesKnown": true,
@@ -814,7 +870,7 @@
    "area": "Asia",
    "scope": "regional",
    "start": "2026-12-10",
-   "end": "2026-12-20",
+   "end": "2027-01-03",
    "datesKnown": true,
    "sources": [
     {
@@ -824,7 +880,7 @@
     }
    ],
    "status": "official",
-   "seen": "2026-12-07"
+   "seen": "2026-12-14"
   },
   {
    "id": "w-ana-blue-pokemon-jet-chubu-centrair",
@@ -985,8 +1041,8 @@
   },
   {
    "id": "w-ko-fossil-museum",
-   "name": "Ko Fossil Museum",
-   "place": "South Korea",
+   "name": "Pokémon Fossil Museum: Gwangju",
+   "place": "Gwangju, South Korea (National Gwangju Science Museum)",
    "area": "Asia",
    "scope": "regional",
    "start": "2026-12-18",
@@ -1000,7 +1056,7 @@
     }
    ],
    "status": "official",
-   "seen": "2026-12-11"
+   "seen": "2026-12-14"
   },
   {
    "id": "w-unwrap-festive-encounters-during-pok-mon-go-s-wint",
@@ -1020,6 +1076,25 @@
    ],
    "status": "official",
    "seen": "2026-12-13"
+  },
+  {
+   "id": "w-pokemon-observatory-nagasaki",
+   "name": "Pokémon Astronomical Observatory: Nagasaki",
+   "place": "Nagasaki, Japan (Nagasaki Museum of History and Culture)",
+   "area": "Asia",
+   "scope": "regional",
+   "start": "2026-12-25",
+   "end": "2027-02-28",
+   "datesKnown": true,
+   "sources": [
+    {
+     "id": "organiser",
+     "name": "Nagasaki exhibition organisers",
+     "url": "https://event.nagasaki-np.co.jp/observatory-pokemon/"
+    }
+   ],
+   "status": "single",
+   "seen": "2026-12-14"
   },
   {
    "id": "w-a-ringing-good-time-awaits-on-chingling-hatch-day",
@@ -1042,7 +1117,7 @@
   },
   {
    "id": "w-celebrate-the-start-of-2027-with-pok-mon-go-s-new-",
-   "name": "Start of 2027 with Pokémon GO’s New Year’s event",
+   "name": "New Year's 2027",
    "place": "",
    "area": "Worldwide",
    "scope": "global",
@@ -1213,7 +1288,7 @@
     }
    ],
    "status": "official",
-   "seen": "2026-12-13"
+   "seen": "2026-12-14"
   },
   {
    "id": "w-max-battle-day-january",
@@ -1234,6 +1309,25 @@
    ],
    "status": "single",
    "seen": "2026-12-10"
+  },
+  {
+   "id": "w-pok-xciting-manila",
+   "name": "PokéXciting!: Manila",
+   "place": "Manila, Philippines (SM Mall of Asia surroundings)",
+   "area": "Asia",
+   "scope": "regional",
+   "start": "2027-01-23",
+   "end": "2027-01-24",
+   "datesKnown": true,
+   "sources": [
+    {
+     "id": "official",
+     "name": "Pokémon GO (official)",
+     "url": "https://pokemongo.com/news/event-apac-30th-anniversary-2026/"
+    }
+   ],
+   "status": "official",
+   "seen": "2026-12-14"
   },
   {
    "id": "w-super-mega-raid-day-january-30",
@@ -1313,6 +1407,25 @@
    ],
    "status": "single",
    "seen": "2026-12-10"
+  },
+  {
+   "id": "w-pok-xciting-bangkok",
+   "name": "PokéXciting!: Bangkok",
+   "place": "Bangkok, Thailand (venue to be announced)",
+   "area": "Asia",
+   "scope": "regional",
+   "start": "2027-02-13",
+   "end": "2027-02-14",
+   "datesKnown": true,
+   "sources": [
+    {
+     "id": "official",
+     "name": "Pokémon GO (official)",
+     "url": "https://pokemongo.com/news/event-apac-30th-anniversary-2026/"
+    }
+   ],
+   "status": "official",
+   "seen": "2026-12-14"
   },
   {
    "id": "w-save-the-date-pok-mon-go-tour-2027",

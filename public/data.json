@@ -1,5 +1,5 @@
 {
-  "asOf": "7 Dec 2026",
+  "asOf": "14 Dec 2026",
   "events": [
     {
       "id": "space",
@@ -566,6 +566,113 @@
       "source": "Leek Duck"
     },
     {
+      "id": "duolingo26",
+      "detailIds": [
+        "leekduck:duolingo-timed-research-2026"
+      ],
+      "t": "Duolingo Timed Research",
+      "s": "2026-11-17T10:00",
+      "e": "2026-12-31T23:59",
+      "tags": [
+        "Event"
+      ],
+      "p": [
+        "Join the Duolingo quest by Mon Dec 21, 11:59 pm. Complete at least seven Duolingo lessons on different days by Tue Dec 29, 11:59 pm to get a code, then redeem it in the Pokémon GO Web Store.",
+        "Finish the Timed Research and claim rewards by Thu Dec 31, 11:59 pm local time. Encounters include Pikachu, Meowth, Chatot and Lucario with a Special Background; they can be Shiny."
+      ],
+      "art": [
+        "Pikachu",
+        "Meowth",
+        "Chatot",
+        "Lucario"
+      ],
+      "sourceUrl": "https://pokemongo.com/en/news/duolingo-2026",
+      "source": "Official Pokémon GO announcement"
+    },
+    {
+      "id": "splash26",
+      "t": "Summer Splash (Southern Hemisphere)",
+      "s": "2026-12-07T10:00",
+      "e": "2027-01-31T20:00",
+      "tags": [
+        "Event"
+      ],
+      "p": [
+        "Free Timed Research in Australia, New Zealand and parts of South America, featuring Psyduck and Marill, with party hat Squirtle encounters. Claim by Sun Jan 31, 8 pm local time.",
+        "Further stages unlock Mon Dec 21, Mon Jan 4 and Mon Jan 18 at 10 am, each after finishing the one before.",
+        "Scavenger hunt at Gyms and PokéStops near landmarks in Melbourne, Buenos Aires, Rio de Janeiro and Santiago for another party hat Squirtle encounter."
+      ],
+      "art": [
+        "Psyduck",
+        "Marill",
+        {
+          "n": "Squirtle",
+          "costume": 1,
+          "label": "party hat"
+        }
+      ],
+      "activities": [
+        {
+          "id": "splash26-stage1-20261221",
+          "kind": "day",
+          "presentation": "schedule",
+          "title": "First Splash research unlocks",
+          "schedule": {
+            "start": "2026-12-21T10:00",
+            "end": "2027-01-31T20:00",
+            "timeBasis": "player-local"
+          },
+          "sourceUrl": "https://pokemongo.com/news/pokemon-go-summer-splash-2026"
+        },
+        {
+          "id": "splash26-stage2-20270104",
+          "kind": "day",
+          "presentation": "schedule",
+          "title": "Second Splash research unlocks",
+          "schedule": {
+            "start": "2027-01-04T10:00",
+            "end": "2027-01-31T20:00",
+            "timeBasis": "player-local"
+          },
+          "sourceUrl": "https://pokemongo.com/news/pokemon-go-summer-splash-2026"
+        },
+        {
+          "id": "splash26-stage3-20270118",
+          "kind": "day",
+          "presentation": "schedule",
+          "title": "Third Splash research unlocks",
+          "schedule": {
+            "start": "2027-01-18T10:00",
+            "end": "2027-01-31T20:00",
+            "timeBasis": "player-local"
+          },
+          "sourceUrl": "https://pokemongo.com/news/pokemon-go-summer-splash-2026"
+        }
+      ],
+      "sourceUrl": "https://pokemongo.com/news/pokemon-go-summer-splash-2026",
+      "source": "Official Pokémon GO announcement",
+      "encounters": [
+        {
+          "identityKey": "54:base:none",
+          "method": "research",
+          "activityId": "main",
+          "access": "unknown"
+        },
+        {
+          "identityKey": "183:base:none",
+          "method": "research",
+          "activityId": "main",
+          "access": "unknown"
+        },
+        {
+          "identityKey": "7:base:partyhat",
+          "method": "research",
+          "activityId": "main",
+          "access": "unknown"
+        }
+      ]
+    },
+    {
       "id": "minior3",
       "t": "Minior Showers: Geminids",
       "s": "2026-12-11T17:00",
@@ -574,9 +681,9 @@
         "Event"
       ],
       "p": [
-        "Minior in Meteor Form in the wild, with extra Stardust for catching it.",
+        "Minior in Meteor Form in the wild, with 1,000 Stardust for catching it.",
         "Best from 5 pm to 9 pm local time each day.",
-        "One new Minior core colour debuts in the Northern Hemisphere and another in the Southern Hemisphere; the announcement does not name them."
+        "Red Core Minior debuts in the Northern Hemisphere and Blue Core in the Southern Hemisphere. Yellow Core may also appear; Green Core is unconfirmed."
       ],
       "art": [
         "Minior"
@@ -1019,7 +1126,7 @@
       ],
       "p": [
         "Clone Pikachu (one-star) and Clone Venusaur, Charizard and Blastoise (three-star) from about 6 am to 9 pm, except 2 pm to 5 pm. Armored Mewtwo in five-star raids 2 pm to 5 pm, knowing Psystrike. Shiny Armored Mewtwo and Shiny Clone Pokémon are not available.",
-        "Up to six free Raid Passes from Gym Photo Discs (12 am to 11:59 pm). Remote Raid limit 20 from Fri Dec 18, 2 am to Sun Dec 20, 1:59 am (Pacific time).",
+        "Up to six free Raid Passes from Gym Photo Discs (12 am to 11:59 pm). Remote Raid limit 20 from Fri Dec 18, 2 am to Sun Dec 20, 1:59 am (Pacific time). Seasonal Mega, five-star and Shadow raids do not run that day.",
         "Optional US$4.99 ticket: up to 14 Raid Passes, more Rare Candy XL, 50% more Raid XP and 2x Raid Stardust. Sold in the shop until Dec 19, 11:59 pm local time.",
         "Armored Mewtwo from these raids knows the Charged Attack Psystrike. A Web Store Ultra Ticket Box (US$4.99) has the event ticket and a bonus Premium Battle Pass."
       ],
@@ -1112,6 +1219,221 @@
           "sourceUrl": "https://pokemongo.com/news/clone-special-raid-day-2026"
         }
       ]
+    },
+    {
+      "id": "winter26",
+      "detailIds": [
+        "leekduck:winter-holiday-2026",
+        "official:winter-holiday-2026"
+      ],
+      "t": "Winter Holiday",
+      "s": "2026-12-22T10:00",
+      "e": "2026-12-28T20:00",
+      "tags": [
+        "Event",
+        "Raids",
+        "Costume",
+        "Shiny"
+      ],
+      "p": [
+        "Debuting in holiday attire: Tangela, Tangrowth, Paldean Wooper and Clodsire. Shiny Rolycoly debuts.",
+        "Wild: Delibird (holiday ribbon), Vanillite, Cryogonal, and Tangela and Paldean Wooper in holiday attire. One-star raids: Dedenne and Wooloo in holiday attire, and Rolycoly. Three-star raids: Sudowoodo, Tangrowth, Charjabug and Clodsire in holiday attire.",
+        "Field Research: Swinub, Delibird (holiday ribbon), Cetoddle and more; some tasks give Glalie Mega Energy. Delibird (holiday ribbon), Vanillite, Cryogonal, Swinub, Cetoddle and the raid Pokémon can be Shiny.",
+        "GO Pass Rank 1: half Egg hatch distance (Deluxe: 2x Gift Stardust). Rank 20: 1.5x Raid XP (Deluxe: one extra free Raid Pass a day). More tasks from Fri Dec 25, 10 am. No daily GO Point limit Sat Dec 26, 12 am to Mon Dec 28, 8 pm.",
+        "Deluxe US$4.99, Deluxe + 6 Ranks US$6.99. Claim rewards by Wed Dec 30, 8 pm. Mega Glalie can reach Super Max Mega Level and gains Ice Beam+. All times are local."
+      ],
+      "art": [
+        {
+          "n": "Tangela",
+          "costume": 1,
+          "label": "holiday attire"
+        },
+        {
+          "n": "Tangrowth",
+          "costume": 1,
+          "label": "holiday attire"
+        },
+        {
+          "n": "Paldean Wooper",
+          "costume": 1,
+          "label": "holiday attire"
+        },
+        {
+          "n": "Clodsire",
+          "costume": 1,
+          "label": "holiday attire"
+        },
+        {
+          "n": "Delibird",
+          "costume": 1,
+          "label": "holiday ribbon"
+        },
+        {
+          "n": "Dedenne",
+          "costume": 1,
+          "label": "holiday attire"
+        },
+        {
+          "n": "Wooloo",
+          "costume": 1,
+          "label": "holiday attire"
+        },
+        {
+          "n": "Sudowoodo",
+          "costume": 1,
+          "label": "holiday attire"
+        },
+        {
+          "n": "Charjabug",
+          "costume": 1,
+          "label": "holiday attire"
+        },
+        "Vanillite",
+        "Cryogonal",
+        "Rolycoly",
+        "Swinub",
+        "Cetoddle"
+      ],
+      "encounters": [
+        {
+          "identityKey": "225:base:holidayribbon",
+          "method": "wild",
+          "activityId": "main",
+          "access": "unknown"
+        },
+        {
+          "identityKey": "582:base:none",
+          "method": "wild",
+          "activityId": "main",
+          "access": "unknown"
+        },
+        {
+          "identityKey": "615:base:none",
+          "method": "wild",
+          "activityId": "main",
+          "access": "unknown"
+        },
+        {
+          "identityKey": "114:base:holidayattire",
+          "method": "wild",
+          "activityId": "main",
+          "access": "unknown"
+        },
+        {
+          "identityKey": "194:paldea:holidayattire",
+          "method": "wild",
+          "activityId": "main",
+          "access": "unknown"
+        },
+        {
+          "identityKey": "702:base:holidayattire",
+          "method": "raid",
+          "activityId": "main",
+          "access": "unknown"
+        },
+        {
+          "identityKey": "831:base:holidayattire",
+          "method": "raid",
+          "activityId": "main",
+          "access": "unknown"
+        },
+        {
+          "identityKey": "837:base:none",
+          "method": "raid",
+          "activityId": "main",
+          "access": "unknown"
+        },
+        {
+          "identityKey": "185:base:holidayattire",
+          "method": "raid",
+          "activityId": "main",
+          "access": "unknown"
+        },
+        {
+          "identityKey": "465:base:holidayattire",
+          "method": "raid",
+          "activityId": "main",
+          "access": "unknown"
+        },
+        {
+          "identityKey": "737:base:holidayattire",
+          "method": "raid",
+          "activityId": "main",
+          "access": "unknown"
+        },
+        {
+          "identityKey": "980:base:holidayattire",
+          "method": "raid",
+          "activityId": "main",
+          "access": "unknown"
+        },
+        {
+          "identityKey": "220:base:none",
+          "method": "research",
+          "activityId": "main",
+          "access": "unknown"
+        },
+        {
+          "identityKey": "225:base:holidayribbon",
+          "method": "research",
+          "activityId": "main",
+          "access": "unknown"
+        },
+        {
+          "identityKey": "974:base:none",
+          "method": "research",
+          "activityId": "main",
+          "access": "unknown"
+        }
+      ],
+      "bonuses": [
+        "GO Pass Rank 1: half Egg hatch distance",
+        "GO Pass Deluxe Rank 1: 2x Stardust from Gifts",
+        "GO Pass Rank 20: 1.5x Raid XP",
+        "GO Pass Deluxe Rank 20: extra free Raid Pass daily",
+        "No daily GO Point limit (Dec 26, 12 am to Dec 28, 8 pm)"
+      ],
+      "sourceUrl": "https://pokemongo.com/news/winter-holiday-2026",
+      "source": "Official Pokémon GO announcement"
+    },
+    {
+      "id": "hatchdec",
+      "detailIds": [
+        "leekduck:hatch-day-december-2026",
+        "leekduck:chingling-hatch-day-2026",
+        "official:chingling-hatch-day-2026"
+      ],
+      "t": "Chingling Hatch Day",
+      "s": "2026-12-26T11:00",
+      "e": "2026-12-26T17:00",
+      "tags": [
+        "Event",
+        "Shiny"
+      ],
+      "p": [
+        "Sat Dec 26, 11 am to 5 pm local time. Chingling hatches much more often from 2 km Eggs, with a higher Shiny chance.",
+        "Free Timed Research gives an Incubator and XP. Optional US$1.99 Timed Research: 1/4 Egg hatch distance, one Star Piece, two Super Incubators and more. Claim by 5 pm.",
+        "Web Store Ultra Ticket Box (US$1.99): the ticket and one Lucky Egg. Hatch bonuses do not stack with other event or GO Pass bonuses."
+      ],
+      "art": [
+        "Chingling"
+      ],
+      "encounters": [
+        {
+          "identityKey": "433:base:none",
+          "method": "egg",
+          "activityId": "main",
+          "access": "unknown"
+        }
+      ],
+      "bonuses": [
+        "2x Hatch Candy",
+        "Half egg hatch distance",
+        "Higher Shiny Chingling chance",
+        "More 2 km Eggs from PokéStops"
+      ],
+      "sourceUrl": "https://pokemongo.com/news/chingling-hatch-day-2026",
+      "source": "Official Pokémon GO announcement"
     }
   ],
   "spotlight": [
@@ -2065,6 +2387,38 @@
         "art": [
           "Gigantamax Inteleon"
         ]
+      },
+      {
+        "kind": "Debut",
+        "name": "Minior Red and Blue Core",
+        "when": "Dec 11 to 16",
+        "note": "Geminids Minior Shower: Red Core Minior debuts in the Northern Hemisphere and Blue Core in the Southern Hemisphere (Melbourne).",
+        "art": [
+          "Minior"
+        ]
+      },
+      {
+        "kind": "Debut",
+        "name": "Shiny Rolycoly",
+        "when": "Dec 22 to 28",
+        "note": "Shiny Rolycoly debuts during Winter Holiday.",
+        "art": [
+          "Rolycoly",
+          {
+            "n": "Rolycoly",
+            "shiny": 1
+          }
+        ]
+      },
+      {
+        "kind": "Mega",
+        "name": "Mega Froslass and Mega Drampa",
+        "when": "Daydream Destinations season · dates not announced",
+        "note": "Both debut in Raid Day events this season. Dates not announced.",
+        "art": [
+          "Mega Froslass",
+          "Mega Drampa"
+        ]
       }
     ],
     "gigaReleased": [
@@ -2155,7 +2509,6 @@
       "Meganium",
       "Feraligatr",
       "Typhlosion",
-      "Skarmory",
       "Starmie",
       "Clefable",
       "Hawlucha",
@@ -2361,6 +2714,16 @@
                     "n": "Mega Floette"
                   }
                 ]
+              }
+            ]
+          },
+          {
+            "status": "Released",
+            "items": [
+              {
+                "n": "Mega Skarmory",
+                "note": "Debuted 27 Jun 2026",
+                "art": "Mega Skarmory"
               }
             ]
           },
@@ -2602,9 +2965,6 @@
                   },
                   {
                     "n": "Mega Typhlosion"
-                  },
-                  {
-                    "n": "Mega Skarmory"
                   },
                   {
                     "n": "Mega Starmie"

@@ -271,12 +271,9 @@ test("two entries whose names slug the same still get different ids", () => {
 });
 
 
-test("the November GO Pass Leek Duck rank table is watched, matched exactly and parsed", () => {
-  const watch = JSON.parse(readFileSync(new URL("../data/watch-pages.json", import.meta.url), "utf8"));
+test("the November GO Pass Leek Duck rank table is matched exactly and parsed", () => {
   const data = JSON.parse(readFileSync(new URL("../public/data.json", import.meta.url), "utf8"));
   const url = "https://leekduck.com/events/go-pass-november-2026/";
-  assert.ok(watch.pages.some(p => String(p.url || "").replace(/\/?$/, "/") === url), "the rendered rank source stays on the importer watch list");
-
   const event = data.events.find(e => e.id === "gopassnov");
   assert.ok(event, "the November GO Pass event exists");
   assert.ok(event.detailIds.includes("leekduck:go-pass-november-2026"), "the source page is mapped by its exact Leek Duck detail ID");

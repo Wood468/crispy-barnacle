@@ -120,6 +120,22 @@
     "https://hk.portal-pokemon.com/30th/topics/20260603_01/?lang=en"
    ],
    "observed": "2026-12-07"
+  },
+  {
+   "id": "pokemon-observatory-nagasaki",
+   "name": "Pokémon Astronomical Observatory: Nagasaki",
+   "when": "Dec 25, 2026 to Feb 28, 2027",
+   "eventStart": "2026-12-25",
+   "eventEnd": "2027-02-28",
+   "price": "General ¥1,300 advance / ¥1,500 same day; junior high and high school ¥800 / ¥1,000; age 3 to elementary ¥500 / ¥700; parent and child ¥1,500 / ¥2,000 (tax included)",
+   "where": "Nagasaki Museum of History and Culture, Lawson Ticket (L code 82259), Lawson and Ministop stores",
+   "saleStart": "2026-10-23",
+   "url": "https://event.nagasaki-np.co.jp/observatory-pokemon/",
+   "note": "Exhibition admission, not a Pokémon GO ticket. Advance prices apply to Dec 24. Closed Dec 30–31, Jan 4 and 18, Feb 1 and 15. Availability not checked.",
+   "sources": [
+    "https://event.nagasaki-np.co.jp/observatory-pokemon/"
+   ],
+   "observed": "2026-12-14"
   }
  ]
 }
