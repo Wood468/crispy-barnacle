@@ -1,15 +1,11 @@
 {
  "alerted": [
-  "event-importer.yml",
-  "source-watch.yml",
   "low-raids.yml",
   "g47ix-infographics.yml"
  ],
  "alertAt": {
-  "event-importer.yml": "2026-12-12T19:53:44.034Z",
   "low-raids.yml": "2026-12-12T19:53:44.728Z",
-  "g47ix-infographics.yml": "2026-12-13T02:56:43.845Z",
-  "source-watch.yml": "2026-12-13T02:56:43.351Z"
+  "g47ix-infographics.yml": "2026-12-13T02:56:43.845Z"
  },
  "unmatched": [],
  "aiAlertAt": {},
@@ -25,7 +21,7 @@
   "reason": "importer-stale"
  },
  "healthDigest": null,
- "parityProblemSince": null,
+ "parityProblemSince": "2026-12-13T03:22:18.465Z",
  "recoveryDispatchAt": {
   "source-watch.yml": "2026-12-13T02:56:40.789Z",
   "event-importer.yml": "2026-12-13T02:56:39.146Z",

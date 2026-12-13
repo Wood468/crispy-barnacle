@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-13T02:56:45.051Z",
+ "updated": "2026-12-13T03:22:18.489Z",
  "jobs": [
   {
    "id": "event-importer.yml",
    "name": "Event importer",
    "everyH": 1,
-   "lastSuccess": "2026-12-12T19:55:53.000Z",
-   "state": "stale"
+   "lastSuccess": "2026-12-13T03:21:59.000Z",
+   "state": "fresh"
   },
   {
    "id": "source-watch.yml",
    "name": "Source feed watcher",
    "everyH": 3,
-   "lastSuccess": "2026-12-12T14:48:41.000Z",
-   "state": "stale"
+   "lastSuccess": "2026-12-13T02:56:56.000Z",
+   "state": "fresh"
   },
   {
    "id": "location-discovery.yml",
