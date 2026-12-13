@@ -1,8 +1,8 @@
 {
- "runAt": "2026-12-13T08:46:41.847Z",
+ "runAt": "2026-12-13T17:48:05.254Z",
  "artworkCoverage": {
   "selected": 51,
-  "missing": 77,
+  "missing": 76,
   "legacyUnattributed": 2,
   "bySource": {
    "Pokémon GO (official)": 35,
@@ -546,14 +546,6 @@
     "sources": [
      "https://leekduck.com/events/pokemonspotlighthour2026-10-29/"
     ]
-   },
-   {
-    "id": "leekduck:chandelure-super-mega-raid-day-2026",
-    "name": "Chandelure Super Mega Raid Day",
-    "sources": [
-     "https://leekduck.com/events/chandelure-super-mega-raid-day-2026/",
-     "https://pokemongohub.net/post/guide/super-mega-chandelure-raid-guide/"
-    ]
    }
   ]
  },
@@ -572,9 +564,9 @@
   }
  },
  "pagesRead": 80,
- "events": 130,
+ "events": 129,
  "worldEvents": 75,
- "worldSnapshotUpdated": "2026-12-13T08:46:41.846Z",
+ "worldSnapshotUpdated": "2026-12-13T17:48:05.253Z",
  "worldIds": [
   "w-pokemon-fossil-museum-2026",
   "w-pok-mon-fossil-museum-2026",
@@ -1065,27 +1057,6 @@
   },
   {
    "event": "Dynamax Machop during Max Monday",
-   "field": "dates",
-   "missingFrom": [
-    "hub"
-   ]
-  },
-  {
-   "event": "Chandelure Super Mega Raid Day",
-   "field": "moves",
-   "missingFrom": [
-    "leekduck"
-   ]
-  },
-  {
-   "event": "Chandelure Super Mega Raid Day",
-   "field": "tickets",
-   "missingFrom": [
-    "hub"
-   ]
-  },
-  {
-   "event": "Chandelure Super Mega Raid Day",
    "field": "dates",
    "missingFrom": [
     "hub"

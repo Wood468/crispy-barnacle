@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T08:46:41.846Z",
+ "updated": "2026-12-13T17:48:05.253Z",
  "events": [
   {
    "id": "w-pokemon-fossil-museum-2026",
@@ -954,6 +954,11 @@
      "id": "official",
      "name": "Pokémon GO (official)",
      "url": "https://pokemongo.com/news/2026_ana_blue/"
+    },
+    {
+     "id": "serebii",
+     "name": "Serebii",
+     "url": "https://www.serebii.net/pokemongo/reallifeevents.shtml"
     }
    ],
    "status": "official",
