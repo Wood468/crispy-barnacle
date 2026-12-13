@@ -1,14 +1,8 @@
 {
- "updated": "2026-12-13T17:46:05.840Z",
+ "updated": "2026-12-13T21:37:13.105Z",
  "state": "ok",
  "scrapedDuckEvents": 61,
  "missingHere": [
-  {
-   "name": "Pokémon GO and Duolingo Timed Research",
-   "type": "timed-research",
-   "start": "2026-11-17T10:00:00.000",
-   "link": "https://leekduck.com/events/duolingo-timed-research-2026/"
-  },
   {
    "name": "Choose Your Path: Daydream Destinations (January 26, 2027)",
    "type": "choose-your-path",
@@ -18,13 +12,18 @@
  ],
  "missingThere": [
   {
+   "id": "splash26",
+   "name": "Summer Splash (Southern Hemisphere)",
+   "start": "2026-12-07T10:00"
+  },
+  {
    "id": "gopassdec",
    "name": "GO Pass: December",
    "start": "2026-12-01T10:00"
   },
   {
    "id": "w-pokemon-fossil-museum-2026",
-   "name": "Pokemon Fossil Museum 2026",
+   "name": "Pokémon Fossil Museum: Chicago",
    "start": "2026-05-22"
   },
   {
@@ -38,8 +37,13 @@
    "start": "2026-10-01"
   },
   {
+   "id": "w-pok-mon-30th-anniversary-mall-exploration-sm-mall-",
+   "name": "Mall Exploration: Mall of Asia, Manila",
+   "start": "2026-10-01"
+  },
+  {
    "id": "w-pok-mon-go-partners-with-the-european-space-agency",
-   "name": "Pokémon GO x ESA: all locations",
+   "name": "Pokémon GO space museums: all six",
    "start": "2026-10-04"
   },
   {
@@ -54,7 +58,7 @@
   },
   {
    "id": "w-pokemon-go-x-esa-nuremberg",
-   "name": "Pokémon GO x ESA: Nuremberg",
+   "name": "Pokémon GO at Deutsches Museum: Nuremberg",
    "start": "2026-10-04"
   },
   {
@@ -64,18 +68,28 @@
   },
   {
    "id": "w-pokemon-go-x-esa-noordwijk",
-   "name": "Pokémon GO x ESA: Noordwijk",
+   "name": "Pokémon GO at Space Expo: Noordwijk",
    "start": "2026-10-04"
   },
   {
    "id": "w-pokemon-go-x-esa-transinne",
-   "name": "Pokémon GO x ESA: Transinne",
+   "name": "Pokémon GO at Euro Space Center: Transinne",
    "start": "2026-10-04"
+  },
+  {
+   "id": "w-pok-mon-30th-anniversary-mall-exploration-changi-a",
+   "name": "Mall Exploration: Changi Airport",
+   "start": "2026-11-07"
   },
   {
    "id": "w-pok-mon-30th-anniversary-mall-exploration-jewel",
    "name": "Pokémon 30th Anniversary Mall Exploration: Jewel",
    "start": "2026-11-07"
+  },
+  {
+   "id": "w-pok-mon-30th-anniversary-mall-exploration-festival",
+   "name": "Pokémon 30th Anniversary Mall Exploration: Festival Walk",
+   "start": "2026-11-09"
   },
   {
    "id": "w-summer-splash-southern-hemisphere",
@@ -154,8 +168,13 @@
   },
   {
    "id": "w-ko-fossil-museum",
-   "name": "Ko Fossil Museum",
+   "name": "Pokémon Fossil Museum: Gwangju",
    "start": "2026-12-18"
+  },
+  {
+   "id": "w-pokemon-observatory-nagasaki",
+   "name": "Pokémon Astronomical Observatory: Nagasaki",
+   "start": "2026-12-25"
   },
   {
    "id": "w-pok-mon-run-30-thailand",
@@ -175,6 +194,11 @@
   {
    "id": "w-pok-mon-run-30-hong-kong",
    "name": "Pokémon RUN 30: Hong Kong",
+   "start": "2027-01-23"
+  },
+  {
+   "id": "w-pok-xciting-manila",
+   "name": "PokéXciting!: Manila",
    "start": "2027-01-23"
   }
  ],
