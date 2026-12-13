@@ -8198,7 +8198,7 @@
     "imageReviewed": true,
     "contentHash": "4b4933e93043ca90005dad799bf587ae8c9fc0bcf2409ee043751876404ee961",
     "revision": 6,
-    "amended": true,
+    "amended": false,
     "native": false,
     "collection": "events"
    },
@@ -17087,7 +17087,7 @@
     },
     "imageReviewed": true,
     "contentHash": "9c1e84fa3e57a9dc254240da56abb3e0fe3ea75b86697d72cfd7a5408efad52a",
-    "revision": 352,
+    "revision": 353,
     "amended": true,
     "native": false,
     "collection": "events"
@@ -24173,7 +24173,7 @@
      "end": "2026-12-26T17:00"
     },
     "imageReviewed": true,
-    "contentHash": "07a01a7460bc87307f6e3375cf4bf2127436220f27d426d46c0b3ff9739a13a3",
+    "contentHash": "16a3e83941809e0f7d47d1af42e941c00944bd7fc866032c9420ecda8a2278ae",
     "revision": 1,
     "amended": false,
     "native": false,
@@ -38549,7 +38549,7 @@
     },
     "imageReviewed": true,
     "contentHash": "c3f2ed1be937d85935fe85ef8d5cf1df343bc6204fe524aeb0219b463bd0cfdc",
-    "revision": 36,
+    "revision": 37,
     "amended": true,
     "native": false,
     "collection": "source-details"
@@ -47331,7 +47331,7 @@
     },
     "imageReviewed": true,
     "contentHash": "5ef2469d0bea8fc2039b70990141252fa3192ca3c7909b2b4a02b856cb222a87",
-    "revision": 367,
+    "revision": 368,
     "amended": true,
     "native": false,
     "collection": "source-details"
@@ -56810,7 +56810,7 @@
     "imageReviewed": true,
     "contentHash": "b8521787d2fa90306e8f70c07f486ae9356c6d35d6980a9949df9a3abcaaba8b",
     "revision": 7,
-    "amended": true,
+    "amended": false,
     "native": false,
     "collection": "events"
    },
@@ -62012,7 +62012,7 @@
      "start": "2026-11-07",
      "end": "2027-02-28"
     },
-    "contentHash": "f41d85b932d702958800ad3a7bf41fccbe877ea866d2cb0217362ab010a160da",
+    "contentHash": "7a8c9fcde67b576472adfb004bd3f9663bdd78f6d84c99f11b9440eafd5000f7",
     "revision": 1,
     "amended": false,
     "native": false,
@@ -62057,7 +62057,7 @@
      "start": "2026-11-09",
      "end": "2027-01-03"
     },
-    "contentHash": "4f8e40e9d67fea250783d38518cf9e1604a3ab5ae9f53a4cceb8df0673b45633",
+    "contentHash": "8218e5935db5780bc96cbe2a6d8763b769a94c053ff31b64a382ad3c4e3d29d3",
     "revision": 1,
     "amended": false,
     "native": false,
@@ -62102,7 +62102,7 @@
      "start": "2026-10-01",
      "end": "2027-01-31"
     },
-    "contentHash": "9e9b5d3d37c456bce7edce8491a14ec2053aec91939cb1c8ae9adbfd531ef3bb",
+    "contentHash": "a9839630d137255bb9809a13fe11b75f5f9fcd3edb7d3cc2f7cf36e2e492105c",
     "revision": 1,
     "amended": false,
     "native": false,
@@ -85322,7 +85322,7 @@
      "start": "2026-12-07T10:00",
      "end": "2027-01-31T20:00"
     },
-    "contentHash": "232b94f77fba6bdcd3b6f88911f2630662ca720fa86e928783aa39dcb4714e9e",
+    "contentHash": "c2bb0b5e2071566921a158b45afc7ad634e70494b41e839df9037faef5e083e6",
     "revision": 1,
     "amended": false,
     "native": false,
@@ -91832,7 +91832,7 @@
     },
     "contentHash": "29f8c1a7f3c5a0e4dba0f03904bd04539516806cd1622f2b68dcc5253598f7f8",
     "revision": 3,
-    "amended": true,
+    "amended": false,
     "native": false,
     "collection": "world-events"
    },
@@ -91895,7 +91895,7 @@
     },
     "contentHash": "c21214fcfb6609b9cf81477ccdff827b0d87b6d85938f38e1e01c28aca915cf7",
     "revision": 3,
-    "amended": true,
+    "amended": false,
     "native": false,
     "collection": "world-events"
    },
@@ -92090,7 +92090,7 @@
     "imageReviewed": true,
     "contentHash": "525bb497dec4d9cfbb4ec3332eaa64c39ef8486b2028476a58c1097031bf01ec",
     "revision": 3,
-    "amended": true,
+    "amended": false,
     "native": false,
     "collection": "world-events"
    },
@@ -92760,7 +92760,7 @@
     },
     "contentHash": "37848b650bf061d3afa0d568227c6dc92816462e8ebb3272b8517a863d487792",
     "revision": 3,
-    "amended": true,
+    "amended": false,
     "native": false,
     "collection": "world-events"
    },
@@ -101671,7 +101671,7 @@
     },
     "contentHash": "11627190806684d4cb900f9a3751c50eba512a1d07805dc027edb92e3624cd52",
     "revision": 2,
-    "amended": true,
+    "amended": false,
     "native": false,
     "collection": "world-events"
    },
@@ -101892,7 +101892,7 @@
     },
     "contentHash": "7d0b58cf7de0103cb768b94784d458431056ff81aff14a37596fad528afd0d0c",
     "revision": 2,
-    "amended": true,
+    "amended": false,
     "native": false,
     "collection": "world-events"
    },
@@ -101944,7 +101944,7 @@
     },
     "contentHash": "1a256cace86b24b9271d59066288b1035143066292406b5de05f371840e07419",
     "revision": 3,
-    "amended": true,
+    "amended": false,
     "native": false,
     "collection": "world-events"
    },
@@ -103350,7 +103350,7 @@
     },
     "contentHash": "44fd57339f33fa3b98f1bb44a2fa128cb76809298343e0ec96fcf83dd49ec773",
     "revision": 2,
-    "amended": true,
+    "amended": false,
     "native": false,
     "collection": "world-events",
     "artScope": "series",
@@ -103403,7 +103403,7 @@
      "start": "2026-11-09",
      "end": "2027-01-03"
     },
-    "contentHash": "69b9791096587d5c0f2e63ac1586a0ded425db98a673259a9b9bfc536514b86f",
+    "contentHash": "edf2536719f4abf12ec49ed8718f1a3961c57080b1f82aea942b54807cf42eff",
     "revision": 1,
     "amended": false,
     "native": false,
@@ -103735,7 +103735,7 @@
     },
     "contentHash": "f6d81b85d1785d31b4d16674bbb900977642003fa2bf37d30edca20a172cc615",
     "revision": 2,
-    "amended": true,
+    "amended": false,
     "native": false,
     "collection": "world-events",
     "artScope": "series",
@@ -104253,7 +104253,7 @@
     "imageReviewed": true,
     "contentHash": "e211487964d322ed375f85136151d762adf3bde2767715e00d38051dcf603535",
     "revision": 4,
-    "amended": true,
+    "amended": false,
     "native": false,
     "collection": "world-events"
    },
@@ -108489,7 +108489,7 @@
     },
     "contentHash": "139203c339e0e04de8ba6deb7d17ee31db79354578025457827b7ad80cf051fc",
     "revision": 3,
-    "amended": true,
+    "amended": false,
     "native": false,
     "collection": "world-events"
    },
@@ -108595,7 +108595,7 @@
     },
     "contentHash": "e8a9bcdb51ead694a9b4b4c1f18e8cdc33e8f4cbc20ab56ff7432fae2298b7ea",
     "revision": 331,
-    "amended": true,
+    "amended": false,
     "native": false,
     "collection": "world-events"
    },
@@ -108870,7 +108870,7 @@
     "imageReviewed": true,
     "contentHash": "f978b67e879ea6ca8dc906b368ae481f85ef227b1283d3aca3867e6e848724d7",
     "revision": 4,
-    "amended": true,
+    "amended": false,
     "native": false,
     "collection": "world-events"
    },
@@ -108959,7 +108959,7 @@
     "imageReviewed": true,
     "contentHash": "6ddad52d57deb95622cec787346c326271e239f8beefd9ca5e47395036ac3b1d",
     "revision": 4,
-    "amended": true,
+    "amended": false,
     "native": false,
     "collection": "world-events"
    },
@@ -109137,7 +109137,7 @@
     "imageReviewed": true,
     "contentHash": "c201ff6595f603c17ae170a02a7a57101e79e8a94d98c142b006aeff00a878e0",
     "revision": 4,
-    "amended": true,
+    "amended": false,
     "native": false,
     "collection": "world-events"
    },
@@ -109418,7 +109418,7 @@
     },
     "contentHash": "fdec661bc4efa808ab0ee436086f53271022783024002b9b5c5ddde91f91a514",
     "revision": 3,
-    "amended": true,
+    "amended": false,
     "native": false,
     "collection": "world-events"
    },
@@ -115358,7 +115358,7 @@
      "end": "2026-12-28T20:00"
     },
     "imageReviewed": true,
-    "contentHash": "77b6bc9729454a3ba7c6845716ac7163c3b1dcfa405fc0aa26ae5b487a74e033",
+    "contentHash": "531a8dccc5e2dd5a8018459ee03b317cf918dd4bd338a7fdc301fccac885017d",
     "revision": 1,
     "amended": false,
     "native": false,
