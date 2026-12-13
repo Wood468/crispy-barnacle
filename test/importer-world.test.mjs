@@ -406,7 +406,7 @@ test("Wild Area city pages retain official source coverage without merging desti
   }), true);
 
   const snapshot = JSON.parse(readFileSync(new URL("../public/world-events.json", import.meta.url), "utf8")).events;
-  const watch = JSON.parse(readFileSync(new URL("../data/watch-pages.json", import.meta.url), "utf8")).pages.map(p => p.url);
+  // The watch list is not asserted here: entries are removed once their event is over.
   // Ids come from the first source that named the event, so find each city's entry by place, not by id.
   for (const [place, officialUrl, leekduckUrl] of [
     ["Mexico City, Mexico", mexicoUrl, "https://leekduck.com/events/pokemon-go-wild-area-2026-mexico-city/"],
@@ -419,7 +419,6 @@ test("Wild Area city pages retain official source coverage without merging desti
     assert.equal(event.status, "official");
     assert.ok(event.sources.some(s => normUrl(s.url) === normUrl(officialUrl)));
     assert.ok(event.sources.some(s => normUrl(s.url) === normUrl(leekduckUrl)));
-    assert.ok(watch.includes(officialUrl), "the official city page remains watched by the importer");
   }
 });
 

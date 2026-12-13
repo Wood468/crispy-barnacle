@@ -5174,6 +5174,11 @@
    "costumeId": "spookyfestival"
   },
   {
+   "name": "Squirtle",
+   "label": "party hat",
+   "costumeId": "partyhat"
+  },
+  {
    "name": "Pikachu",
    "label": "sun crown",
    "costumeId": "suncrown"
@@ -5217,6 +5222,51 @@
    "name": "Mewtwo",
    "label": "Armored",
    "costumeId": "armored"
+  },
+  {
+   "name": "Tangela",
+   "label": "holiday attire",
+   "costumeId": "holidayattire"
+  },
+  {
+   "name": "Tangrowth",
+   "label": "holiday attire",
+   "costumeId": "holidayattire"
+  },
+  {
+   "name": "Wooper",
+   "label": "holiday attire",
+   "costumeId": "holidayattire"
+  },
+  {
+   "name": "Clodsire",
+   "label": "holiday attire",
+   "costumeId": "holidayattire"
+  },
+  {
+   "name": "Delibird",
+   "label": "holiday ribbon",
+   "costumeId": "holidayribbon"
+  },
+  {
+   "name": "Dedenne",
+   "label": "holiday attire",
+   "costumeId": "holidayattire"
+  },
+  {
+   "name": "Wooloo",
+   "label": "holiday attire",
+   "costumeId": "holidayattire"
+  },
+  {
+   "name": "Sudowoodo",
+   "label": "holiday attire",
+   "costumeId": "holidayattire"
+  },
+  {
+   "name": "Charjabug",
+   "label": "holiday attire",
+   "costumeId": "holidayattire"
   },
   {
    "name": "Pikachu",
@@ -7764,7 +7814,7 @@
    "image": "https://lh3.googleusercontent.com/aG9yK7gdGOfhtN-f24ejvJ5EnURdM8-aIBflBnO1Zt7iOm4sbKtMj06Duu9YO5UEh87wZMZFGhtaHkbU8CB9HS7I30hu8hXGG8DCXkTvTrEb",
    "notes": [
     "Clone Pikachu (one-star) and Clone Venusaur, Charizard and Blastoise (three-star) from about 6 am to 9 pm, except 2 pm to 5 pm. Armored Mewtwo in five-star raids 2 pm to 5 pm, knowing Psystrike. Shiny Armored Mewtwo and Shiny Clone Pokémon are not available.",
-    "Up to six free Raid Passes from Gym Photo Discs (12 am to 11:59 pm). Remote Raid limit 20 from Fri Dec 18, 2 am to Sun Dec 20, 1:59 am (Pacific time).",
+    "Up to six free Raid Passes from Gym Photo Discs (12 am to 11:59 pm). Remote Raid limit 20 from Fri Dec 18, 2 am to Sun Dec 20, 1:59 am (Pacific time). Seasonal Mega, five-star and Shadow raids do not run that day.",
     "Optional US$4.99 ticket: up to 14 Raid Passes, more Rare Candy XL, 50% more Raid XP and 2x Raid Stardust. Sold in the shop until Dec 19, 11:59 pm local time.",
     "Armored Mewtwo from these raids knows the Charged Attack Psystrike. A Web Store Ultra Ticket Box (US$4.99) has the event ticket and a bonus Premium Battle Pass."
    ],
@@ -8146,9 +8196,9 @@
      "end": "2026-12-19T23:59"
     },
     "imageReviewed": true,
-    "contentHash": "a8bc7520bc57c5b25e0294afa584d15aaa4b626d68b6117184ff724a1023d16b",
-    "revision": 5,
-    "amended": false,
+    "contentHash": "4b4933e93043ca90005dad799bf587ae8c9fc0bcf2409ee043751876404ee961",
+    "revision": 6,
+    "amended": true,
     "native": false,
     "collection": "events"
    },
@@ -10181,6 +10231,348 @@
       "identityKey": "996:base:none",
       "method": "wild",
       "activityId": "deccd-sun-20261213",
+      "access": "unknown"
+     }
+    ]
+   }
+  },
+  {
+   "schemaVersion": 1,
+   "eventId": "duolingo26",
+   "aliases": [],
+   "family": "other",
+   "title": "Duolingo Timed Research",
+   "dateText": "",
+   "completeness": "partial",
+   "lifecycle": "announced",
+   "attendance": "",
+   "location": null,
+   "image": "https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-11-17-duolingo-timed-research-2026/duolingo-timed-research-2026.jpg",
+   "notes": [
+    "Join the Duolingo quest by Mon Dec 21, 11:59 pm. Complete at least seven Duolingo lessons on different days by Tue Dec 29, 11:59 pm to get a code, then redeem it in the Pokémon GO Web Store.",
+    "Finish the Timed Research and claim rewards by Thu Dec 31, 11:59 pm local time. Encounters include Pikachu, Meowth, Chatot and Lucario with a Special Background; they can be Shiny."
+   ],
+   "internalValidation": {
+    "warnings": [],
+    "lifecycleDeclared": false,
+    "highlights": [],
+    "conflicts": [],
+    "fields": {
+     "bonuses": [],
+     "featured": [],
+     "raids": [],
+     "eggs": [],
+     "research": [
+      {
+       "text": "Duo’s Pokémon Party, the limited-time Duolingo quest, starts on Tuesday, November 17, 2026, at 10:00 a.m. JST (Monday, November 16, at 5:00 p.m. PST).",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/duolingo-timed-research-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Join Duo’s Pokémon Party in Duolingo by December 21.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/duolingo-timed-research-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Do at least one lesson a day on seven different days by December 29.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/duolingo-timed-research-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Redeem your offer code in the Pokémon GO Web Store .",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/duolingo-timed-research-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Offer codes are unique to each Duolingo learner, so there is no shared code to redeem.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/duolingo-timed-research-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Offer code-exclusive Timed Research",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/duolingo-timed-research-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Practice a new language with Professor Willow while you complete Pokémon GO tasks. Choose a language, and the research tasks will appear in that language. Look out for Professor Willow’s hints if you get stuck on a task!",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/duolingo-timed-research-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Complete tasks to earn XP, Stardust, and encounters with the following Pokémon that have a Special Background.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/duolingo-timed-research-2026/"
+       ],
+       "status": "single"
+      }
+     ],
+     "shiny": [],
+     "moves": [],
+     "costumes": [],
+     "tickets": [],
+     "dates": []
+    },
+    "info": [],
+    "detailRefs": [
+     "leekduck:duolingo-timed-research-2026"
+    ],
+    "legacyDates": {
+     "start": "2026-11-17T10:00",
+     "end": "2026-12-31T23:59"
+    },
+    "imageReviewed": true,
+    "contentHash": "aa6cd878fadccf172ff18e76bf926ab4592cfae8725771350b6f81143e5d5701",
+    "revision": 1,
+    "amended": false,
+    "native": false,
+    "collection": "events"
+   },
+   "schedule": null,
+   "activities": [],
+   "bonuses": [],
+   "research": [
+    {
+     "text": "Duo’s Pokémon Party, the limited-time Duolingo quest, starts on Tuesday, November 17, 2026, at 10:00 a.m. JST (Monday, November 16, at 5:00 p.m. PST).",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/duolingo-timed-research-2026/"
+     ],
+     "status": "single"
+    },
+    {
+     "text": "Join Duo’s Pokémon Party in Duolingo by December 21.",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/duolingo-timed-research-2026/"
+     ],
+     "status": "single"
+    },
+    {
+     "text": "Do at least one lesson a day on seven different days by December 29.",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/duolingo-timed-research-2026/"
+     ],
+     "status": "single"
+    },
+    {
+     "text": "Redeem your offer code in the Pokémon GO Web Store .",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/duolingo-timed-research-2026/"
+     ],
+     "status": "single"
+    },
+    {
+     "text": "Offer codes are unique to each Duolingo learner, so there is no shared code to redeem.",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/duolingo-timed-research-2026/"
+     ],
+     "status": "single"
+    },
+    {
+     "text": "Offer code-exclusive Timed Research",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/duolingo-timed-research-2026/"
+     ],
+     "status": "single"
+    },
+    {
+     "text": "Practice a new language with Professor Willow while you complete Pokémon GO tasks. Choose a language, and the research tasks will appear in that language. Look out for Professor Willow’s hints if you get stuck on a task!",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/duolingo-timed-research-2026/"
+     ],
+     "status": "single"
+    },
+    {
+     "text": "Complete tasks to earn XP, Stardust, and encounters with the following Pokémon that have a Special Background.",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/duolingo-timed-research-2026/"
+     ],
+     "status": "single"
+    }
+   ],
+   "passes": [],
+   "tickets": [],
+   "sources": [
+    {
+     "id": "leekduck",
+     "name": "Leek Duck",
+     "trust": "community",
+     "url": "https://leekduck.com/events/duolingo-timed-research-2026/"
+    },
+    {
+     "label": "G47IX",
+     "trust": "community",
+     "observed": "2026-11-21"
+    },
+    {
+     "url": "https://pokemongo.com/en/news/duolingo-2026",
+     "name": "Official Pokémon GO announcement"
+    }
+   ],
+   "pokemon": [
+    {
+     "key": "25:base:none",
+     "speciesId": "25",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Pikachu",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Pikachu"
+    },
+    {
+     "key": "441:base:none",
+     "speciesId": "441",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Chatot",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Chatot"
+    },
+    {
+     "key": "448:base:none",
+     "speciesId": "448",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Lucario",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Lucario"
+    },
+    {
+     "key": "52:base:none",
+     "speciesId": "52",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Meowth",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Meowth"
+    }
+   ],
+   "encounters": [
+    {
+     "identityKey": "25:base:none",
+     "method": "other",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "441:base:none",
+     "method": "other",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "448:base:none",
+     "method": "other",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "52:base:none",
+     "method": "other",
+     "activityId": "main",
+     "access": "unknown"
+    }
+   ],
+   "groups": {
+    "other": [
+     {
+      "identityKey": "25:base:none",
+      "method": "other",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "441:base:none",
+      "method": "other",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "448:base:none",
+      "method": "other",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "52:base:none",
+      "method": "other",
+      "activityId": "main",
       "access": "unknown"
      }
     ]
@@ -16695,7 +17087,7 @@
     },
     "imageReviewed": true,
     "contentHash": "9c1e84fa3e57a9dc254240da56abb3e0fe3ea75b86697d72cfd7a5408efad52a",
-    "revision": 351,
+    "revision": 352,
     "amended": true,
     "native": false,
     "collection": "events"
@@ -23417,6 +23809,602 @@
      {
       "identityKey": "971:base:none",
       "method": "other",
+      "activityId": "main",
+      "access": "unknown"
+     }
+    ]
+   }
+  },
+  {
+   "schemaVersion": 1,
+   "eventId": "hatchdec",
+   "aliases": [
+    "w-hatch-day",
+    "w-hatch-day-december"
+   ],
+   "family": "other",
+   "title": "Chingling Hatch Day",
+   "dateText": "",
+   "completeness": "partial",
+   "lifecycle": "announced",
+   "attendance": "",
+   "location": null,
+   "image": "https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-12-26-chingling-hatch-day-2026/chingling-hatch-day-2026.jpg",
+   "notes": [
+    "Sat Dec 26, 11 am to 5 pm local time. Chingling hatches much more often from 2 km Eggs, with a higher Shiny chance.",
+    "Free Timed Research gives an Incubator and XP. Optional US$1.99 Timed Research: 1/4 Egg hatch distance, one Star Piece, two Super Incubators and more. Claim by 5 pm.",
+    "Web Store Ultra Ticket Box (US$1.99): the ticket and one Lucky Egg. Hatch bonuses do not stack with other event or GO Pass bonuses."
+   ],
+   "internalValidation": {
+    "warnings": [],
+    "lifecycleDeclared": false,
+    "highlights": [
+     {
+      "type": "boosted-shiny",
+      "label": "BOOSTED SHINY · Chingling"
+     }
+    ],
+    "conflicts": [],
+    "fields": {
+     "bonuses": [
+      {
+       "text": "2× Candy from hatching Eggs*",
+       "sources": [
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/chingling-hatch-day-2026/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "1/2 Egg Hatch Distance*",
+       "sources": [
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/chingling-hatch-day-2026/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Increased chance of hatching Shiny Chingling",
+       "sources": [
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/chingling-hatch-day-2026/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Increased chance of receiving 2 km Eggs from spinning PokéStops",
+       "sources": [
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/chingling-hatch-day-2026/"
+       ],
+       "status": "official"
+      }
+     ],
+     "featured": [
+      {
+       "text": "Chingling will hatch much more frequently from 2 km Eggs. You’ll also have an increased chance of hatching Shiny Chingling!",
+       "sources": [
+        "official",
+        "leekduck"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/chingling-hatch-day-2026/",
+        "https://leekduck.com/events/chingling-hatch-day-2026/"
+       ],
+       "status": "official"
+      }
+     ],
+     "raids": [],
+     "eggs": [
+      {
+       "text": "Saturday, December 26, 2026, from 11:00 a.m. to 5:00 p.m. local time",
+       "sources": [
+        "official",
+        "leekduck"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/chingling-hatch-day-2026/",
+        "https://leekduck.com/events/chingling-hatch-day-2026/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Chingling Hatch Day features more Chingling hatching from 2 km Eggs and an increased chance of hatching Shiny Chingling!",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/chingling-hatch-day-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "The Chingling Hatch Day event will take place on December 26, 2026 from 11 am to 5 pm local time.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/chingling-hatch-day-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Event-exclusive Timed Research",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/chingling-hatch-day-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Premium Timed Research",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/chingling-hatch-day-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "1/4 Egg Hatch Distance*",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/chingling-hatch-day-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "This paid Timed Research will challenge you to earn Stardust and explore 1 km to earn the following items.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/chingling-hatch-day-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "One Star Piece",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/chingling-hatch-day-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Two Super Incubators",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/chingling-hatch-day-2026/"
+       ],
+       "status": "single"
+      }
+     ],
+     "research": [
+      {
+       "text": "Event-exclusive Timed Research awarding an Incubator and XP will be available at no cost!",
+       "sources": [
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/chingling-hatch-day-2026/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Please note that Timed Research expires. The tasks associated with Timed Research must be completed and their rewards must be claimed before Saturday, December 26, 2026, at 5:00 p.m. local time.",
+       "sources": [
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/chingling-hatch-day-2026/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "For US$1.99 (or the equivalent pricing tier in your local currency), you’ll be able to access event-exclusive Timed Research. Purchasing this ticket will also grant the following bonus during Chingling Hatch Day.",
+       "sources": [
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/chingling-hatch-day-2026/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "1/4 Egg Hatch Distance*",
+       "sources": [
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/chingling-hatch-day-2026/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "This paid Timed Research will challenge you to earn Stardust and explore 1 km to earn the following items.",
+       "sources": [
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/chingling-hatch-day-2026/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "One Star Piece",
+       "sources": [
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/chingling-hatch-day-2026/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Two Super Incubators",
+       "sources": [
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/chingling-hatch-day-2026/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Availability of event tickets may vary by region.",
+       "sources": [
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/chingling-hatch-day-2026/"
+       ],
+       "status": "official"
+      }
+     ],
+     "shiny": [
+      {
+       "text": "Chingling will hatch much more frequently from 2 km Eggs. You’ll also have an increased chance of hatching Shiny Chingling!",
+       "sources": [
+        "official",
+        "leekduck"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/chingling-hatch-day-2026/",
+        "https://leekduck.com/events/chingling-hatch-day-2026/"
+       ],
+       "status": "official"
+      }
+     ],
+     "moves": [],
+     "costumes": [],
+     "tickets": [
+      {
+       "text": "For US$1.99 (or the equivalent pricing tier in your local currency), you’ll be able to access event-exclusive Timed Research. Purchasing this ticket will also grant the following bonus during Chingling Hatch Day.",
+       "sources": [
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/chingling-hatch-day-2026/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "The Chingling Hatch Day Ultra Ticket Box will be available for US$1.99 (or the equivalent pricing tier in your local currency). It includes an event ticket plus one Lucky Egg at no additional cost!",
+       "sources": [
+        "official",
+        "leekduck"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/chingling-hatch-day-2026/",
+        "https://leekduck.com/events/chingling-hatch-day-2026/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Check it out in the Pokémon GO Web Store soon!",
+       "sources": [
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/chingling-hatch-day-2026/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "The optional paid Timed Research ticket grants the following bonus during the event.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/chingling-hatch-day-2026/"
+       ],
+       "status": "single"
+      }
+     ],
+     "dates": [
+      {
+       "text": "Saturday, December 26, 2026, from 11:00 a.m. to 5:00 p.m. local time",
+       "sources": [
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/chingling-hatch-day-2026/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "The Chingling Hatch Day event will take place on December 26, 2026 from 11 am to 5 pm local time.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/chingling-hatch-day-2026/"
+       ],
+       "status": "single"
+      }
+     ]
+    },
+    "info": [],
+    "detailRefs": [
+     "leekduck:hatch-day-december-2026",
+     "leekduck:chingling-hatch-day-2026",
+     "official:chingling-hatch-day-2026"
+    ],
+    "legacyDates": {
+     "start": "2026-12-26T11:00",
+     "end": "2026-12-26T17:00"
+    },
+    "imageReviewed": true,
+    "contentHash": "07a01a7460bc87307f6e3375cf4bf2127436220f27d426d46c0b3ff9739a13a3",
+    "revision": 1,
+    "amended": false,
+    "native": false,
+    "collection": "events"
+   },
+   "schedule": null,
+   "activities": [],
+   "bonuses": [
+    "2x Hatch Candy",
+    "Half egg hatch distance",
+    "Higher Shiny Chingling chance",
+    "More 2 km Eggs from PokéStops",
+    {
+     "text": "2× Candy from hatching Eggs*",
+     "sources": [
+      "official"
+     ],
+     "urls": [
+      "https://pokemongo.com/news/chingling-hatch-day-2026/"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "1/2 Egg Hatch Distance*",
+     "sources": [
+      "official"
+     ],
+     "urls": [
+      "https://pokemongo.com/news/chingling-hatch-day-2026/"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Increased chance of hatching Shiny Chingling",
+     "sources": [
+      "official"
+     ],
+     "urls": [
+      "https://pokemongo.com/news/chingling-hatch-day-2026/"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Increased chance of receiving 2 km Eggs from spinning PokéStops",
+     "sources": [
+      "official"
+     ],
+     "urls": [
+      "https://pokemongo.com/news/chingling-hatch-day-2026/"
+     ],
+     "status": "official"
+    }
+   ],
+   "research": [
+    {
+     "text": "Event-exclusive Timed Research awarding an Incubator and XP will be available at no cost!",
+     "sources": [
+      "official"
+     ],
+     "urls": [
+      "https://pokemongo.com/news/chingling-hatch-day-2026/"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Please note that Timed Research expires. The tasks associated with Timed Research must be completed and their rewards must be claimed before Saturday, December 26, 2026, at 5:00 p.m. local time.",
+     "sources": [
+      "official"
+     ],
+     "urls": [
+      "https://pokemongo.com/news/chingling-hatch-day-2026/"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "For US$1.99 (or the equivalent pricing tier in your local currency), you’ll be able to access event-exclusive Timed Research. Purchasing this ticket will also grant the following bonus during Chingling Hatch Day.",
+     "sources": [
+      "official"
+     ],
+     "urls": [
+      "https://pokemongo.com/news/chingling-hatch-day-2026/"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "1/4 Egg Hatch Distance*",
+     "sources": [
+      "official"
+     ],
+     "urls": [
+      "https://pokemongo.com/news/chingling-hatch-day-2026/"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "This paid Timed Research will challenge you to earn Stardust and explore 1 km to earn the following items.",
+     "sources": [
+      "official"
+     ],
+     "urls": [
+      "https://pokemongo.com/news/chingling-hatch-day-2026/"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "One Star Piece",
+     "sources": [
+      "official"
+     ],
+     "urls": [
+      "https://pokemongo.com/news/chingling-hatch-day-2026/"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Two Super Incubators",
+     "sources": [
+      "official"
+     ],
+     "urls": [
+      "https://pokemongo.com/news/chingling-hatch-day-2026/"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Availability of event tickets may vary by region.",
+     "sources": [
+      "official"
+     ],
+     "urls": [
+      "https://pokemongo.com/news/chingling-hatch-day-2026/"
+     ],
+     "status": "official"
+    }
+   ],
+   "passes": [],
+   "tickets": [
+    {
+     "text": "For US$1.99 (or the equivalent pricing tier in your local currency), you’ll be able to access event-exclusive Timed Research. Purchasing this ticket will also grant the following bonus during Chingling Hatch Day.",
+     "sources": [
+      "official"
+     ],
+     "urls": [
+      "https://pokemongo.com/news/chingling-hatch-day-2026/"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "The Chingling Hatch Day Ultra Ticket Box will be available for US$1.99 (or the equivalent pricing tier in your local currency). It includes an event ticket plus one Lucky Egg at no additional cost!",
+     "sources": [
+      "official",
+      "leekduck"
+     ],
+     "urls": [
+      "https://pokemongo.com/news/chingling-hatch-day-2026/",
+      "https://leekduck.com/events/chingling-hatch-day-2026/"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Check it out in the Pokémon GO Web Store soon!",
+     "sources": [
+      "official"
+     ],
+     "urls": [
+      "https://pokemongo.com/news/chingling-hatch-day-2026/"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "The optional paid Timed Research ticket grants the following bonus during the event.",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/chingling-hatch-day-2026/"
+     ],
+     "status": "single"
+    }
+   ],
+   "sources": [
+    {
+     "id": "official",
+     "name": "Pokémon GO (official)",
+     "trust": "official",
+     "url": "https://pokemongo.com/news/chingling-hatch-day-2026/"
+    },
+    {
+     "id": "leekduck",
+     "name": "Leek Duck",
+     "trust": "community",
+     "url": "https://leekduck.com/events/chingling-hatch-day-2026/"
+    },
+    {
+     "label": "G47IX",
+     "trust": "community",
+     "observed": "2026-12-05"
+    },
+    {
+     "url": "https://pokemongo.com/news/chingling-hatch-day-2026",
+     "name": "Official Pokémon GO announcement"
+    }
+   ],
+   "pokemon": [
+    {
+     "key": "433:base:none",
+     "speciesId": "433",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Chingling",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Chingling"
+    }
+   ],
+   "encounters": [
+    {
+     "identityKey": "433:base:none",
+     "method": "egg",
+     "activityId": "main",
+     "access": "unknown"
+    }
+   ],
+   "groups": {
+    "egg": [
+     {
+      "identityKey": "433:base:none",
+      "method": "egg",
       "activityId": "main",
       "access": "unknown"
      }
@@ -37561,7 +38549,7 @@
     },
     "imageReviewed": true,
     "contentHash": "c3f2ed1be937d85935fe85ef8d5cf1df343bc6204fe524aeb0219b463bd0cfdc",
-    "revision": 35,
+    "revision": 36,
     "amended": true,
     "native": false,
     "collection": "source-details"
@@ -46343,7 +47331,7 @@
     },
     "imageReviewed": true,
     "contentHash": "5ef2469d0bea8fc2039b70990141252fa3192ca3c7909b2b4a02b856cb222a87",
-    "revision": 366,
+    "revision": 367,
     "amended": true,
     "native": false,
     "collection": "source-details"
@@ -55680,9 +56668,9 @@
    "location": null,
    "image": null,
    "notes": [
-    "Minior in Meteor Form in the wild, with extra Stardust for catching it.",
+    "Minior in Meteor Form in the wild, with 1,000 Stardust for catching it.",
     "Best from 5 pm to 9 pm local time each day.",
-    "One new Minior core colour debuts in the Northern Hemisphere and another in the Southern Hemisphere; the announcement does not name them."
+    "Red Core Minior debuts in the Northern Hemisphere and Blue Core in the Southern Hemisphere. Yellow Core may also appear; Green Core is unconfirmed."
    ],
    "internalValidation": {
     "warnings": [],
@@ -55820,9 +56808,9 @@
      "end": "2026-12-16T23:59"
     },
     "imageReviewed": true,
-    "contentHash": "178fb900faba901a0e1e8c9a7723068e26d673b59bf9f691c285d27327bc562a",
-    "revision": 6,
-    "amended": false,
+    "contentHash": "b8521787d2fa90306e8f70c07f486ae9356c6d35d6980a9949df9a3abcaaba8b",
+    "revision": 7,
+    "amended": true,
     "native": false,
     "collection": "events"
    },
@@ -60728,7 +61716,7 @@
     "detailRefs": [],
     "legacyDates": {
      "start": "2026-10-04",
-     "end": "2026-12-31"
+     "end": "2027-04-30"
     },
     "contentHash": "f1e5be9671dd809e0bd8464d707ea7337c8088ce52bca5d50d94bf80fefdd8d1",
     "revision": 2,
@@ -60774,6 +61762,90 @@
     },
     "contentHash": "cd87307ce4d2f0b6c0f6f1bb89b3d88c71bf61774f0821e17e67fcb8025a13a3",
     "revision": 2,
+    "amended": false,
+    "native": false,
+    "collection": "regional-events"
+   },
+   "schedule": null,
+   "activities": [],
+   "bonuses": [],
+   "research": [],
+   "passes": [],
+   "tickets": [],
+   "sources": [],
+   "pokemon": [],
+   "encounters": [],
+   "groups": {}
+  },
+  {
+   "schemaVersion": 1,
+   "eventId": "rg-fossil-museum-gwangju",
+   "aliases": [],
+   "family": "other",
+   "title": "Fossil Museum: Gwangju",
+   "dateText": "",
+   "completeness": "partial",
+   "lifecycle": "announced",
+   "attendance": "in-person",
+   "location": "Gwangju, South Korea (National Gwangju Science Museum)",
+   "image": null,
+   "notes": [],
+   "internalValidation": {
+    "warnings": [],
+    "lifecycleDeclared": false,
+    "highlights": [],
+    "conflicts": [],
+    "fields": {},
+    "info": [],
+    "detailRefs": [],
+    "legacyDates": {
+     "start": "2026-12-18",
+     "end": "2027-08-31"
+    },
+    "contentHash": "b6d60e729a465c07f35512bd7e7ec2038ca5d2a30c9a2d936f8bfe9749111635",
+    "revision": 1,
+    "amended": false,
+    "native": false,
+    "collection": "regional-events"
+   },
+   "schedule": null,
+   "activities": [],
+   "bonuses": [],
+   "research": [],
+   "passes": [],
+   "tickets": [],
+   "sources": [],
+   "pokemon": [],
+   "encounters": [],
+   "groups": {}
+  },
+  {
+   "schemaVersion": 1,
+   "eventId": "rg-indonesia-journey-jakarta",
+   "aliases": [],
+   "family": "other",
+   "title": "Pikachu's Indonesia Journey: Jakarta",
+   "dateText": "",
+   "completeness": "partial",
+   "lifecycle": "announced",
+   "attendance": "in-person",
+   "location": "Jakarta, Indonesia (Central Park Mall 1 & 2)",
+   "image": null,
+   "notes": [],
+   "internalValidation": {
+    "warnings": [],
+    "lifecycleDeclared": false,
+    "highlights": [],
+    "conflicts": [],
+    "fields": {},
+    "info": [],
+    "detailRefs": [],
+    "legacyDates": {
+     "start": "2026-12-10",
+     "end": "2027-01-03"
+    },
+    "contentHash": "4a9ad4fd9cdf18b1a474e2fa440e8a03dedb950a2f3dd8207a8d3407f31b3209",
+    "revision": 1,
     "amended": false,
     "native": false,
     "collection": "regional-events"
@@ -60900,6 +61972,267 @@
     },
     "contentHash": "b400fe8b8eeec8ec9195a906f5ce62af457d6f90df8227694d8beba7fe9d8404",
     "revision": 2,
+    "amended": false,
+    "native": false,
+    "collection": "regional-events"
+   },
+   "schedule": null,
+   "activities": [],
+   "bonuses": [],
+   "research": [],
+   "passes": [],
+   "tickets": [],
+   "sources": [],
+   "pokemon": [],
+   "encounters": [],
+   "groups": {}
+  },
+  {
+   "schemaVersion": 1,
+   "eventId": "rg-mall-changi-airport",
+   "aliases": [],
+   "family": "other",
+   "title": "Pokémon 30th Anniversary Mall Exploration: Changi Airport",
+   "dateText": "",
+   "completeness": "partial",
+   "lifecycle": "announced",
+   "attendance": "in-person",
+   "location": "Singapore (Changi Airport)",
+   "image": "https://lh3.googleusercontent.com/dFl-bn3on9Th9YzRT-Bs14neMfLhAsomPudR7lZ0l1j-1WERlgWfMrgd-pG9Kk5sVl1L9u3viOCWpGnVSlaLwwBcDrCayaXwSkC-eex8Qg",
+   "notes": [],
+   "internalValidation": {
+    "warnings": [],
+    "lifecycleDeclared": false,
+    "highlights": [],
+    "conflicts": [],
+    "fields": {},
+    "info": [],
+    "detailRefs": [],
+    "legacyDates": {
+     "start": "2026-11-07",
+     "end": "2027-02-28"
+    },
+    "contentHash": "f41d85b932d702958800ad3a7bf41fccbe877ea866d2cb0217362ab010a160da",
+    "revision": 1,
+    "amended": false,
+    "native": false,
+    "collection": "regional-events",
+    "artScope": "series",
+    "artSourceUrl": "https://pokemongo.com/news/apac-mall-exploration-2026/",
+    "artLabel": "Series artwork shared by every location of the Pokémon 30th Anniversary Mall Exploration"
+   },
+   "schedule": null,
+   "activities": [],
+   "bonuses": [],
+   "research": [],
+   "passes": [],
+   "tickets": [],
+   "sources": [],
+   "pokemon": [],
+   "encounters": [],
+   "groups": {}
+  },
+  {
+   "schemaVersion": 1,
+   "eventId": "rg-mall-festival-walk",
+   "aliases": [],
+   "family": "other",
+   "title": "Pokémon 30th Anniversary Mall Exploration: Festival Walk",
+   "dateText": "",
+   "completeness": "partial",
+   "lifecycle": "announced",
+   "attendance": "in-person",
+   "location": "Hong Kong (Festival Walk)",
+   "image": "https://lh3.googleusercontent.com/dFl-bn3on9Th9YzRT-Bs14neMfLhAsomPudR7lZ0l1j-1WERlgWfMrgd-pG9Kk5sVl1L9u3viOCWpGnVSlaLwwBcDrCayaXwSkC-eex8Qg",
+   "notes": [],
+   "internalValidation": {
+    "warnings": [],
+    "lifecycleDeclared": false,
+    "highlights": [],
+    "conflicts": [],
+    "fields": {},
+    "info": [],
+    "detailRefs": [],
+    "legacyDates": {
+     "start": "2026-11-09",
+     "end": "2027-01-03"
+    },
+    "contentHash": "4f8e40e9d67fea250783d38518cf9e1604a3ab5ae9f53a4cceb8df0673b45633",
+    "revision": 1,
+    "amended": false,
+    "native": false,
+    "collection": "regional-events",
+    "artScope": "series",
+    "artSourceUrl": "https://pokemongo.com/news/apac-mall-exploration-2026/",
+    "artLabel": "Series artwork shared by every location of the Pokémon 30th Anniversary Mall Exploration"
+   },
+   "schedule": null,
+   "activities": [],
+   "bonuses": [],
+   "research": [],
+   "passes": [],
+   "tickets": [],
+   "sources": [],
+   "pokemon": [],
+   "encounters": [],
+   "groups": {}
+  },
+  {
+   "schemaVersion": 1,
+   "eventId": "rg-mall-sm-mall-of-asia",
+   "aliases": [],
+   "family": "other",
+   "title": "Pokémon 30th Anniversary Mall Exploration: SM Mall of Asia",
+   "dateText": "",
+   "completeness": "partial",
+   "lifecycle": "announced",
+   "attendance": "in-person",
+   "location": "Philippines (SM Mall of Asia)",
+   "image": "https://lh3.googleusercontent.com/dFl-bn3on9Th9YzRT-Bs14neMfLhAsomPudR7lZ0l1j-1WERlgWfMrgd-pG9Kk5sVl1L9u3viOCWpGnVSlaLwwBcDrCayaXwSkC-eex8Qg",
+   "notes": [],
+   "internalValidation": {
+    "warnings": [],
+    "lifecycleDeclared": false,
+    "highlights": [],
+    "conflicts": [],
+    "fields": {},
+    "info": [],
+    "detailRefs": [],
+    "legacyDates": {
+     "start": "2026-10-01",
+     "end": "2027-01-31"
+    },
+    "contentHash": "9e9b5d3d37c456bce7edce8491a14ec2053aec91939cb1c8ae9adbfd531ef3bb",
+    "revision": 1,
+    "amended": false,
+    "native": false,
+    "collection": "regional-events",
+    "artScope": "series",
+    "artSourceUrl": "https://pokemongo.com/news/apac-mall-exploration-2026/",
+    "artLabel": "Series artwork shared by every location of the Pokémon 30th Anniversary Mall Exploration"
+   },
+   "schedule": null,
+   "activities": [],
+   "bonuses": [],
+   "research": [],
+   "passes": [],
+   "tickets": [],
+   "sources": [],
+   "pokemon": [],
+   "encounters": [],
+   "groups": {}
+  },
+  {
+   "schemaVersion": 1,
+   "eventId": "rg-observatory-nagasaki",
+   "aliases": [],
+   "family": "other",
+   "title": "Pokémon Astronomical Observatory: Nagasaki",
+   "dateText": "",
+   "completeness": "partial",
+   "lifecycle": "announced",
+   "attendance": "in-person",
+   "location": "Nagasaki, Japan (Nagasaki Museum of History and Culture)",
+   "image": null,
+   "notes": [],
+   "internalValidation": {
+    "warnings": [],
+    "lifecycleDeclared": false,
+    "highlights": [],
+    "conflicts": [],
+    "fields": {},
+    "info": [],
+    "detailRefs": [],
+    "legacyDates": {
+     "start": "2026-12-25",
+     "end": "2027-02-28"
+    },
+    "contentHash": "7379f32a3558c1c6fad5fee6adcef0650d89fcc2168adce4779e2363a7198f6e",
+    "revision": 1,
+    "amended": false,
+    "native": false,
+    "collection": "regional-events"
+   },
+   "schedule": null,
+   "activities": [],
+   "bonuses": [],
+   "research": [],
+   "passes": [],
+   "tickets": [],
+   "sources": [],
+   "pokemon": [],
+   "encounters": [],
+   "groups": {}
+  },
+  {
+   "schemaVersion": 1,
+   "eventId": "rg-pokexciting-bangkok",
+   "aliases": [],
+   "family": "other",
+   "title": "PokéXciting!: Bangkok",
+   "dateText": "",
+   "completeness": "partial",
+   "lifecycle": "announced",
+   "attendance": "in-person",
+   "location": "Bangkok, Thailand (venue to be announced)",
+   "image": null,
+   "notes": [],
+   "internalValidation": {
+    "warnings": [],
+    "lifecycleDeclared": false,
+    "highlights": [],
+    "conflicts": [],
+    "fields": {},
+    "info": [],
+    "detailRefs": [],
+    "legacyDates": {
+     "start": "2027-02-13",
+     "end": "2027-02-14"
+    },
+    "contentHash": "7cbdb8c7ba109e4573d1b25d24e2dbc9318235155faecf10968cd5466a399020",
+    "revision": 1,
+    "amended": false,
+    "native": false,
+    "collection": "regional-events"
+   },
+   "schedule": null,
+   "activities": [],
+   "bonuses": [],
+   "research": [],
+   "passes": [],
+   "tickets": [],
+   "sources": [],
+   "pokemon": [],
+   "encounters": [],
+   "groups": {}
+  },
+  {
+   "schemaVersion": 1,
+   "eventId": "rg-pokexciting-manila",
+   "aliases": [],
+   "family": "other",
+   "title": "PokéXciting!: Manila",
+   "dateText": "",
+   "completeness": "partial",
+   "lifecycle": "announced",
+   "attendance": "in-person",
+   "location": "Manila, Philippines (SM Mall of Asia surroundings)",
+   "image": null,
+   "notes": [],
+   "internalValidation": {
+    "warnings": [],
+    "lifecycleDeclared": false,
+    "highlights": [],
+    "conflicts": [],
+    "fields": {},
+    "info": [],
+    "detailRefs": [],
+    "legacyDates": {
+     "start": "2027-01-23",
+     "end": "2027-01-24"
+    },
+    "contentHash": "905f2fa1b0b49e92f91e82fb0fbda31fc0342f2af63c52e3153592ecaf3712e9",
+    "revision": 1,
     "amended": false,
     "native": false,
     "collection": "regional-events"
@@ -77687,6 +79020,581 @@
   },
   {
    "schemaVersion": 1,
+   "eventId": "season:pass-winter-holiday-2026",
+   "aliases": [],
+   "family": "go-pass",
+   "title": "GO Pass: Winter Holiday",
+   "dateText": "",
+   "completeness": "partial",
+   "lifecycle": "announced",
+   "attendance": "",
+   "location": null,
+   "image": "https://lh3.googleusercontent.com/DeMWFKDLWkSmVTJCesyqs8nOdymfEpd9mB2nsdCZHHun8SIu8K7zjt7rFVv6KEsiLG5ntO924dy1t8ty96N31ERL4oIxzehGYmkhBrBTWQ",
+   "notes": [
+    "The GO Pass: Winter Holiday runs 22 to 28 December 2026; it is separate from the monthly GO Pass.",
+    "GO Pass Deluxe is US$4.99, or US$6.99 with 6 Ranks. Prices may vary by region.",
+    "No daily GO Point limit from 26 December, 12:00 am, to 28 December, 8:00 pm local time.",
+    "Claim unlocked rewards by 30 December, 8:00 pm local time."
+   ],
+   "internalValidation": {
+    "warnings": [],
+    "lifecycleDeclared": false,
+    "highlights": [],
+    "conflicts": [],
+    "fields": {
+     "bonuses": [
+      {
+       "text": "Reach Major Milestones on your event GO Pass to unlock the following bonuses.",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Rank 1: 1/2 Egg Hatch Distance when Eggs are placed in an Incubator during the event.",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Rank 1: GO Pass Deluxe: 2× Stardust from opening Gifts.",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Rank 20: 1.5× XP from Raid Battles.",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Rank 20: GO Pass Deluxe: One additional free Raid Pass per day from spinning Gym Photo Discs.",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Additional GO Pass tasks will be available starting Friday, December 25, 2026, at 10:00 a.m. local time.",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      }
+     ],
+     "featured": [
+      {
+       "text": "New costumed Pokémon will appear during this event!",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Tangela wearing holiday attire* Tangrowth wearing holiday attire* Paldean Wooper wearing holiday attire* Clodsire wearing holiday attire*",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Starting with the Winter Holiday event, you’ll be able to increase Mega Glalie’s Mega Level all the way up to Super Max Level for the first time in Pokémon GO! Learn more here .",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Glalie will now be able to use an additional Charged Attack, Ice Beam+, when it’s Mega Evolved.",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "The power of this attack will increase with the Pokémon’s Mega Level!",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Remember: You must increase a Pokémon’s Mega Level to the third level, Max, before you can increase it to Super Max.",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "To help your Pokémon reach Super Max Level, Mega Evolving alone won’t be enough—you’ll need to use that Pokémon’s Mega Energy to power it up!",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Complete Pass Tasks to rank up your GO Pass to earn the following rewards.",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Encounters with event-themed Pokémon",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Premium Battle Pass",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Golden Razz Berries",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Glalie Mega Energy",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Trainers who upgrade to the GO Pass Deluxe can also earn the following rewards.",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Additional encounters with even more event-themed Pokémon!",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      }
+     ],
+     "raids": [
+      {
+       "text": "The following Pokémon will appear in raids.",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "One-Star Raids Dedenne wearing holiday attire* Wooloo wearing holiday attire* Rolycoly*",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Three-Star Raids Sudowoodo wearing holiday attire* Tangrowth wearing holiday attire* Charjabug wearing holiday attire* Clodsire wearing holiday attire*",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      }
+     ],
+     "eggs": [],
+     "research": [
+      {
+       "text": "Event-themed Field Research tasks will be available.",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Complete Field Research tasks to earn encounters with event-themed Pokémon, including Swinub*, Delibird wearing a holiday ribbon*, Cetoddle*, and more! Some Field Research tasks will also award Glalie Mega Energy.",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      }
+     ],
+     "shiny": [
+      {
+       "text": "For the first time in Pokémon GO, you’ll be able to encounter Shiny Rolycoly—if you’re lucky!",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      }
+     ],
+     "moves": [
+      {
+       "text": "Trainer Battles : 80 power",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Raid Battles : 170 power",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      }
+     ],
+     "costumes": [
+      {
+       "text": "Tangela wearing holiday attire* Tangrowth wearing holiday attire* Paldean Wooper wearing holiday attire* Clodsire wearing holiday attire*",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "One-Star Raids Dedenne wearing holiday attire* Wooloo wearing holiday attire* Rolycoly*",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Three-Star Raids Sudowoodo wearing holiday attire* Tangrowth wearing holiday attire* Charjabug wearing holiday attire* Clodsire wearing holiday attire*",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Complete Field Research tasks to earn encounters with event-themed Pokémon, including Swinub*, Delibird wearing a holiday ribbon*, Cetoddle*, and more! Some Field Research tasks will also award Glalie Mega Energy.",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      }
+     ],
+     "tickets": [
+      {
+       "text": "From Tuesday, December 22, at 10:00 a.m. to Monday, December 28, 2026, at 8:00 p.m. local time, the GO Pass and GO Pass Deluxe for Winter Holiday will be available in Pokémon GO!",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "A GO Pass is a free, limited-time progression track available during a specified period. By collecting GO Points, you can increase your rank to earn rewards.",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Additionally, from Saturday, December 26, at 12:00 a.m. to Monday, December 28, 2026, at 8:00 p.m. local time, there’s no daily limit for how many GO Points you can earn!",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "For US$4.99*, Trainers can upgrade to the GO Pass Deluxe, a paid version of the GO Pass that offers upgraded rewards and faster progression.",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "For US$6.99*, Trainers can upgrade to the GO Pass Deluxe + 6 Ranks to also automatically earn enough GO Points to reach Rank 7.",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Rewards unlocked in the GO Pass will expire on Wednesday, December 30, 2026, at 8:00 p.m. local time, so be sure to claim your rewards before they’re gone!",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Availability of event tickets and the GO Pass Deluxe may vary by region.",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      }
+     ],
+     "dates": [
+      {
+       "text": "Tuesday, December 22, at 10:00 a.m. to Monday, December 28, 2026, at 8:00 p.m. local time",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "From Tuesday, December 22, at 10:00 a.m. to Monday, December 28, 2026, at 8:00 p.m. local time, the GO Pass and GO Pass Deluxe for Winter Holiday will be available in Pokémon GO!",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Additionally, from Saturday, December 26, at 12:00 a.m. to Monday, December 28, 2026, at 8:00 p.m. local time, there’s no daily limit for how many GO Points you can earn!",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Rewards unlocked in the GO Pass will expire on Wednesday, December 30, 2026, at 8:00 p.m. local time, so be sure to claim your rewards before they’re gone!",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      }
+     ],
+     "researchTasks": []
+    },
+    "info": [],
+    "detailRefs": [],
+    "legacyDates": {
+     "start": "2026-12-22T10:00",
+     "end": "2026-12-28T20:00"
+    },
+    "imageReviewed": true,
+    "contentHash": "469b50690ac14ec6f1c044289de37ff04061f8f8f88571df0d88e76db6e2ab37",
+    "revision": 1,
+    "amended": false,
+    "native": false,
+    "collection": "season"
+   },
+   "schedule": {
+    "start": "2026-12-22T10:00",
+    "end": "2026-12-28T20:00",
+    "timeBasis": "player-local"
+   },
+   "activities": [],
+   "bonuses": [
+    {
+     "text": "Reach Major Milestones on your event GO Pass to unlock the following bonuses.",
+     "sources": [
+      "official"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Rank 1: 1/2 Egg Hatch Distance when Eggs are placed in an Incubator during the event.",
+     "sources": [
+      "official"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Rank 1: GO Pass Deluxe: 2× Stardust from opening Gifts.",
+     "sources": [
+      "official"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Rank 20: 1.5× XP from Raid Battles.",
+     "sources": [
+      "official"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Rank 20: GO Pass Deluxe: One additional free Raid Pass per day from spinning Gym Photo Discs.",
+     "sources": [
+      "official"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Additional GO Pass tasks will be available starting Friday, December 25, 2026, at 10:00 a.m. local time.",
+     "sources": [
+      "official"
+     ],
+     "status": "official"
+    }
+   ],
+   "research": [
+    {
+     "text": "Event-themed Field Research tasks will be available.",
+     "sources": [
+      "official"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Complete Field Research tasks to earn encounters with event-themed Pokémon, including Swinub*, Delibird wearing a holiday ribbon*, Cetoddle*, and more! Some Field Research tasks will also award Glalie Mega Energy.",
+     "sources": [
+      "official"
+     ],
+     "status": "official"
+    }
+   ],
+   "passes": [],
+   "tickets": [
+    {
+     "text": "From Tuesday, December 22, at 10:00 a.m. to Monday, December 28, 2026, at 8:00 p.m. local time, the GO Pass and GO Pass Deluxe for Winter Holiday will be available in Pokémon GO!",
+     "sources": [
+      "official"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "A GO Pass is a free, limited-time progression track available during a specified period. By collecting GO Points, you can increase your rank to earn rewards.",
+     "sources": [
+      "official"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Additionally, from Saturday, December 26, at 12:00 a.m. to Monday, December 28, 2026, at 8:00 p.m. local time, there’s no daily limit for how many GO Points you can earn!",
+     "sources": [
+      "official"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "For US$4.99*, Trainers can upgrade to the GO Pass Deluxe, a paid version of the GO Pass that offers upgraded rewards and faster progression.",
+     "sources": [
+      "official"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "For US$6.99*, Trainers can upgrade to the GO Pass Deluxe + 6 Ranks to also automatically earn enough GO Points to reach Rank 7.",
+     "sources": [
+      "official"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Rewards unlocked in the GO Pass will expire on Wednesday, December 30, 2026, at 8:00 p.m. local time, so be sure to claim your rewards before they’re gone!",
+     "sources": [
+      "official"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Availability of event tickets and the GO Pass Deluxe may vary by region.",
+     "sources": [
+      "official"
+     ],
+     "status": "official"
+    }
+   ],
+   "sources": [
+    {
+     "id": "official",
+     "name": "Pokémon GO (official)",
+     "trust": "official",
+     "url": "https://pokemongo.com/news/winter-holiday-2026/"
+    },
+    {
+     "url": "https://pokemongo.com/news/winter-holiday-2026",
+     "name": "Event source"
+    }
+   ],
+   "pokemon": [
+    {
+     "key": "582:base:none",
+     "speciesId": "582",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Vanillite",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Vanillite"
+    },
+    {
+     "key": "615:base:none",
+     "speciesId": "615",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Cryogonal",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Cryogonal"
+    },
+    {
+     "key": "837:base:none",
+     "speciesId": "837",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Rolycoly",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Rolycoly"
+    }
+   ],
+   "encounters": [
+    {
+     "identityKey": "837:base:none",
+     "method": "raid",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "582:base:none",
+     "method": "wild",
+     "activityId": "main",
+     "access": "If you're lucky"
+    },
+    {
+     "identityKey": "615:base:none",
+     "method": "wild",
+     "activityId": "main",
+     "access": "If you're lucky"
+    }
+   ],
+   "groups": {
+    "raid": [
+     {
+      "identityKey": "837:base:none",
+      "method": "raid",
+      "activityId": "main",
+      "access": "unknown"
+     }
+    ],
+    "wild": [
+     {
+      "identityKey": "582:base:none",
+      "method": "wild",
+      "activityId": "main",
+      "access": "If you're lucky"
+     },
+     {
+      "identityKey": "615:base:none",
+      "method": "wild",
+      "activityId": "main",
+      "access": "If you're lucky"
+     }
+    ]
+   }
+  },
+  {
+   "schemaVersion": 1,
    "eventId": "sendai",
    "aliases": [
     "in-person:wild-area:GO Wild Area: Sendai, Japan",
@@ -83379,6 +85287,174 @@
      {
       "identityKey": "482:base:none",
       "method": "other",
+      "activityId": "main",
+      "access": "unknown"
+     }
+    ]
+   }
+  },
+  {
+   "schemaVersion": 1,
+   "eventId": "splash26",
+   "aliases": [],
+   "family": "other",
+   "title": "Summer Splash (Southern Hemisphere)",
+   "dateText": "",
+   "completeness": "partial",
+   "lifecycle": "announced",
+   "attendance": "",
+   "location": null,
+   "image": "https://lh3.googleusercontent.com/wNlWlc2KImF4pv2E5qTwSfMtnb0A8SXVv5uitCB9hNLgUg_tam2YMpIJOpKMSKw6nB6Gsig2WB5NbR8ZBhyds86qfxn4yLxIaxu9Yzrd0FE",
+   "notes": [
+    "Free Timed Research in Australia, New Zealand and parts of South America, featuring Psyduck and Marill, with party hat Squirtle encounters. Claim by Sun Jan 31, 8 pm local time.",
+    "Further stages unlock Mon Dec 21, Mon Jan 4 and Mon Jan 18 at 10 am, each after finishing the one before.",
+    "Scavenger hunt at Gyms and PokéStops near landmarks in Melbourne, Buenos Aires, Rio de Janeiro and Santiago for another party hat Squirtle encounter."
+   ],
+   "internalValidation": {
+    "warnings": [],
+    "lifecycleDeclared": false,
+    "highlights": [],
+    "conflicts": [],
+    "fields": {},
+    "info": [],
+    "detailRefs": [],
+    "legacyDates": {
+     "start": "2026-12-07T10:00",
+     "end": "2027-01-31T20:00"
+    },
+    "contentHash": "232b94f77fba6bdcd3b6f88911f2630662ca720fa86e928783aa39dcb4714e9e",
+    "revision": 1,
+    "amended": false,
+    "native": false,
+    "collection": "events"
+   },
+   "schedule": null,
+   "activities": [
+    {
+     "id": "splash26-stage1-20261221",
+     "kind": "day",
+     "presentation": "schedule",
+     "title": "First Splash research unlocks",
+     "schedule": {
+      "start": "2026-12-21T10:00",
+      "end": "2027-01-31T20:00",
+      "timeBasis": "player-local"
+     },
+     "sourceUrl": "https://pokemongo.com/news/pokemon-go-summer-splash-2026"
+    },
+    {
+     "id": "splash26-stage2-20270104",
+     "kind": "day",
+     "presentation": "schedule",
+     "title": "Second Splash research unlocks",
+     "schedule": {
+      "start": "2027-01-04T10:00",
+      "end": "2027-01-31T20:00",
+      "timeBasis": "player-local"
+     },
+     "sourceUrl": "https://pokemongo.com/news/pokemon-go-summer-splash-2026"
+    },
+    {
+     "id": "splash26-stage3-20270118",
+     "kind": "day",
+     "presentation": "schedule",
+     "title": "Third Splash research unlocks",
+     "schedule": {
+      "start": "2027-01-18T10:00",
+      "end": "2027-01-31T20:00",
+      "timeBasis": "player-local"
+     },
+     "sourceUrl": "https://pokemongo.com/news/pokemon-go-summer-splash-2026"
+    }
+   ],
+   "bonuses": [],
+   "research": [],
+   "passes": [],
+   "tickets": [],
+   "sources": [
+    {
+     "url": "https://pokemongo.com/news/pokemon-go-summer-splash-2026",
+     "name": "Official Pokémon GO announcement"
+    }
+   ],
+   "pokemon": [
+    {
+     "key": "183:base:none",
+     "speciesId": "183",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Marill",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Marill"
+    },
+    {
+     "key": "54:base:none",
+     "speciesId": "54",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Psyduck",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Psyduck"
+    },
+    {
+     "key": "7:base:partyhat",
+     "speciesId": "7",
+     "formId": null,
+     "costumeId": "partyhat",
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Squirtle",
+     "label": "party hat",
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Squirtle (party hat)"
+    }
+   ],
+   "encounters": [
+    {
+     "identityKey": "183:base:none",
+     "method": "research",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "54:base:none",
+     "method": "research",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "7:base:partyhat",
+     "method": "research",
+     "activityId": "main",
+     "access": "unknown"
+    }
+   ],
+   "groups": {
+    "research": [
+     {
+      "identityKey": "183:base:none",
+      "method": "research",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "54:base:none",
+      "method": "research",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "7:base:partyhat",
+      "method": "research",
       "activityId": "main",
       "access": "unknown"
      }
@@ -89695,7 +91771,7 @@
    "eventId": "w-celebrate-the-pok-mon-night-out-events-in-pok-mon-",
    "aliases": [],
    "family": "other",
-   "title": "Pokémon Night Out events in Pokémon GO!: Los Angeles",
+   "title": "Pokémon Night Out: Los Angeles",
    "dateText": "",
    "completeness": "partial",
    "lifecycle": "announced",
@@ -89754,9 +91830,9 @@
      "start": "2026-10-24",
      "end": "2026-11-10"
     },
-    "contentHash": "03b9cd821a2bdae689822d2bf66d4eb84e71a3917228b761748e5416fdb8ce1a",
-    "revision": 2,
-    "amended": false,
+    "contentHash": "29f8c1a7f3c5a0e4dba0f03904bd04539516806cd1622f2b68dcc5253598f7f8",
+    "revision": 3,
+    "amended": true,
     "native": false,
     "collection": "world-events"
    },
@@ -89797,7 +91873,7 @@
    "eventId": "w-celebrate-the-pok-mon-night-out-events-in-pok-mon--2026-11-10",
    "aliases": [],
    "family": "other",
-   "title": "Pokémon Night Out events in Pokémon GO!: London",
+   "title": "Pokémon Night Out: London",
    "dateText": "",
    "completeness": "partial",
    "lifecycle": "announced",
@@ -89817,9 +91893,9 @@
      "start": "2026-11-10",
      "end": "2026-11-10"
     },
-    "contentHash": "bda545b0935ca0005570fcba0910b7849440e47640058bba52347b6f5cfe17ff",
-    "revision": 2,
-    "amended": false,
+    "contentHash": "c21214fcfb6609b9cf81477ccdff827b0d87b6d85938f38e1e01c28aca915cf7",
+    "revision": 3,
+    "amended": true,
     "native": false,
     "collection": "world-events"
    },
@@ -89854,7 +91930,7 @@
    "eventId": "w-celebrate-the-start-of-2027-with-pok-mon-go-s-new-",
    "aliases": [],
    "family": "other",
-   "title": "Start of 2027 with Pokémon GO’s New Year’s event",
+   "title": "New Year's 2027",
    "dateText": "",
    "completeness": "partial",
    "lifecycle": "announced",
@@ -90012,9 +92088,9 @@
      "end": "2027-01-04"
     },
     "imageReviewed": true,
-    "contentHash": "a2d55fad6e6985a75fe60a6961ffc8aac12844e65c59667ece8d73c109e5f35c",
-    "revision": 2,
-    "amended": false,
+    "contentHash": "525bb497dec4d9cfbb4ec3332eaa64c39ef8486b2028476a58c1097031bf01ec",
+    "revision": 3,
+    "amended": true,
     "native": false,
     "collection": "world-events"
    },
@@ -90662,7 +92738,7 @@
    "eventId": "w-community-meetups-go-wild-area-details-asia-pacifi",
    "aliases": [],
    "family": "wild-area",
-   "title": "Community Meetups Go Wild Area Details Asia Pacific",
+   "title": "GO Wild Area Community Meetups: Asia-Pacific",
    "dateText": "",
    "completeness": "partial",
    "lifecycle": "announced",
@@ -90682,9 +92758,9 @@
      "start": "2026-11-14",
      "end": "2026-11-14"
     },
-    "contentHash": "095708f2c6be6c40d96f65e028601f972bf40bce6b53f115f712b7025a8e5147",
-    "revision": 2,
-    "amended": false,
+    "contentHash": "37848b650bf061d3afa0d568227c6dc92816462e8ebb3272b8517a863d487792",
+    "revision": 3,
+    "amended": true,
     "native": false,
     "collection": "world-events"
    },
@@ -99572,8 +101648,8 @@
    "schemaVersion": 1,
    "eventId": "w-gowildarea-global-osaka-gameplay-update",
    "aliases": [],
-   "family": "other",
-   "title": "Gowildarea Global Osaka Gameplay Update",
+   "family": "wild-area",
+   "title": "GO Wild Area Global: Osaka notice",
    "dateText": "",
    "completeness": "partial",
    "lifecycle": "announced",
@@ -99593,9 +101669,9 @@
      "start": "2026-11-14",
      "end": "2026-11-14"
     },
-    "contentHash": "821380ce8d17f40ae7b19606ba688cf8d67fdba9e78006c39b8dfce9d6cb25e3",
-    "revision": 1,
-    "amended": false,
+    "contentHash": "11627190806684d4cb900f9a3751c50eba512a1d07805dc027edb92e3624cd52",
+    "revision": 2,
+    "amended": true,
     "native": false,
     "collection": "world-events"
    },
@@ -99618,152 +101694,6 @@
     },
     {
      "url": "https://pokemongo.com/ja/news/gowildarea-global-2026-osaka-gameplay-update/",
-     "name": "Event source"
-    }
-   ],
-   "pokemon": [],
-   "encounters": [],
-   "groups": {}
-  },
-  {
-   "schemaVersion": 1,
-   "eventId": "w-hatch-day",
-   "aliases": [],
-   "family": "other",
-   "title": "Hatch Day",
-   "dateText": "",
-   "completeness": "partial",
-   "lifecycle": "announced",
-   "attendance": "",
-   "location": null,
-   "image": "https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-12-26-chingling-hatch-day-2026/chingling-hatch-day-2026.jpg",
-   "notes": [],
-   "internalValidation": {
-    "warnings": [],
-    "lifecycleDeclared": false,
-    "conflicts": [],
-    "fields": {
-     "bonuses": [],
-     "featured": [],
-     "raids": [],
-     "eggs": [
-      {
-       "text": "The Hatch Day event will take place on December 26, 2026 from 11 am to 5 pm. Stay tuned for more details.",
-       "sources": [
-        "leekduck"
-       ],
-       "status": "single"
-      }
-     ],
-     "research": [],
-     "shiny": [],
-     "moves": [],
-     "costumes": [],
-     "tickets": [],
-     "dates": [
-      {
-       "text": "The Hatch Day event will take place on December 26, 2026 from 11 am to 5 pm. Stay tuned for more details.",
-       "sources": [
-        "leekduck"
-       ],
-       "status": "single"
-      }
-     ],
-     "researchTasks": []
-    },
-    "info": [],
-    "detailRefs": [],
-    "legacyDates": {
-     "start": "2026-12-26",
-     "end": "2026-12-26"
-    },
-    "imageReviewed": true,
-    "contentHash": "43efaa98256c417e666e868c6e616b423ab41a0d2de0634a69451a129f443764",
-    "revision": 1,
-    "amended": false,
-    "native": false,
-    "collection": "world-events"
-   },
-   "schedule": null,
-   "activities": [],
-   "bonuses": [],
-   "research": [],
-   "passes": [],
-   "tickets": [],
-   "sources": [
-    {
-     "id": "leekduck",
-     "name": "Leek Duck",
-     "url": "https://leekduck.com/events/hatch-day-december-2026/"
-    },
-    {
-     "id": "leekduck",
-     "name": "Leek Duck",
-     "trust": "community",
-     "url": "https://leekduck.com/events/hatch-day-december-2026/"
-    },
-    {
-     "url": "https://leekduck.com/events/hatch-day-december-2026/",
-     "name": "Event source"
-    }
-   ],
-   "pokemon": [],
-   "encounters": [],
-   "groups": {}
-  },
-  {
-   "schemaVersion": 1,
-   "eventId": "w-hatch-day-december",
-   "aliases": [],
-   "family": "other",
-   "title": "Hatch Day December",
-   "dateText": "",
-   "completeness": "partial",
-   "lifecycle": "announced",
-   "attendance": "",
-   "location": null,
-   "image": "https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-12-26-chingling-hatch-day-2026/chingling-hatch-day-2026.jpg",
-   "notes": [],
-   "internalValidation": {
-    "warnings": [],
-    "lifecycleDeclared": false,
-    "highlights": [],
-    "conflicts": [],
-    "fields": {},
-    "info": [],
-    "detailRefs": [],
-    "legacyDates": {
-     "start": "2026-12-26",
-     "end": "2026-12-26"
-    },
-    "imageReviewed": true,
-    "contentHash": "b74b90cb0ac699f17271690b05bd85c4e6ebb824c82a321d328aad3bfc8d2896",
-    "revision": 1,
-    "amended": false,
-    "native": false,
-    "collection": "world-events"
-   },
-   "schedule": null,
-   "activities": [],
-   "bonuses": [],
-   "research": [],
-   "passes": [],
-   "tickets": [],
-   "sources": [
-    {
-     "id": "leekduck",
-     "name": "Leek Duck",
-     "url": "https://leekduck.com/events/hatch-day-december-2026/",
-     "auto": true
-    },
-    {
-     "id": "leekduck",
-     "name": "Leek Duck",
-     "trust": "community",
-     "url": "https://leekduck.com/events/hatch-day-december-2026/"
-    },
-    {
-     "url": "https://leekduck.com/events/hatch-day-december-2026/",
      "name": "Event source"
     }
    ],
@@ -99940,12 +101870,12 @@
    "eventId": "w-ko-fossil-museum",
    "aliases": [],
    "family": "other",
-   "title": "Ko Fossil Museum",
+   "title": "Pokémon Fossil Museum: Gwangju",
    "dateText": "",
    "completeness": "partial",
    "lifecycle": "announced",
    "attendance": "in-person",
-   "location": "South Korea",
+   "location": "Gwangju, South Korea (National Gwangju Science Museum)",
    "image": null,
    "notes": [],
    "internalValidation": {
@@ -99960,9 +101890,9 @@
      "start": "2026-12-18",
      "end": "2027-08-31"
     },
-    "contentHash": "a7310dedb592cfb831d91a42b9f6ae8326afb87d825c9aaff2821376fb75559a",
-    "revision": 1,
-    "amended": false,
+    "contentHash": "7d0b58cf7de0103cb768b94784d458431056ff81aff14a37596fad528afd0d0c",
+    "revision": 2,
+    "amended": true,
     "native": false,
     "collection": "world-events"
    },
@@ -99991,8 +101921,8 @@
    "schemaVersion": 1,
    "eventId": "w-ko-gowa-global-on-site-event",
    "aliases": [],
-   "family": "other",
-   "title": "Ko Gowa Global On Site Event",
+   "family": "wild-area",
+   "title": "GO Wild Area Global: Korea on-site event",
    "dateText": "",
    "completeness": "partial",
    "lifecycle": "announced",
@@ -100012,9 +101942,9 @@
      "start": "2026-11-14",
      "end": "2026-11-14"
     },
-    "contentHash": "3503188a2f97b8bb1c285d16b84d66637694ecdcb1817b431af4842fce08d03c",
-    "revision": 2,
-    "amended": false,
+    "contentHash": "1a256cace86b24b9271d59066288b1035143066292406b5de05f371840e07419",
+    "revision": 3,
+    "amended": true,
     "native": false,
     "collection": "world-events"
    },
@@ -101309,7 +103239,7 @@
     "detailRefs": [],
     "legacyDates": {
      "start": "2026-12-10",
-     "end": "2026-12-20"
+     "end": "2027-01-03"
     },
     "contentHash": "30f86fff3ef7950e5dd16799f8ec2b300d1db4e191a22999a0a52cb0ecb31f81",
     "revision": 1,
@@ -101398,7 +103328,7 @@
    "eventId": "w-pok-mon-30th-anniversary-mall-exploration-changi-a",
    "aliases": [],
    "family": "other",
-   "title": "Pokémon 30th Anniversary Mall Exploration: Changi Airport",
+   "title": "Mall Exploration: Changi Airport",
    "dateText": "",
    "completeness": "partial",
    "lifecycle": "announced",
@@ -101418,7 +103348,62 @@
      "start": "2026-11-07",
      "end": "2027-02-28"
     },
-    "contentHash": "b2382ff784110e84b6f0493caa94543082eff10c1212c783aff24bd7fdaeb0ae",
+    "contentHash": "44fd57339f33fa3b98f1bb44a2fa128cb76809298343e0ec96fcf83dd49ec773",
+    "revision": 2,
+    "amended": true,
+    "native": false,
+    "collection": "world-events",
+    "artScope": "series",
+    "artSourceUrl": "https://pokemongo.com/news/apac-mall-exploration-2026/",
+    "artLabel": "Series artwork shared by every location of the Pokémon 30th Anniversary Mall Exploration"
+   },
+   "schedule": null,
+   "activities": [],
+   "bonuses": [],
+   "research": [],
+   "passes": [],
+   "tickets": [],
+   "sources": [
+    {
+     "id": "official",
+     "name": "Pokémon GO (official)",
+     "url": "https://pokemongo.com/news/apac-mall-exploration-2026/"
+    },
+    {
+     "url": "https://pokemongo.com/news/apac-mall-exploration-2026/",
+     "name": "Event source"
+    }
+   ],
+   "pokemon": [],
+   "encounters": [],
+   "groups": {}
+  },
+  {
+   "schemaVersion": 1,
+   "eventId": "w-pok-mon-30th-anniversary-mall-exploration-festival",
+   "aliases": [],
+   "family": "other",
+   "title": "Pokémon 30th Anniversary Mall Exploration: Festival Walk",
+   "dateText": "",
+   "completeness": "partial",
+   "lifecycle": "announced",
+   "attendance": "in-person",
+   "location": "Hong Kong (Festival Walk)",
+   "image": "https://lh3.googleusercontent.com/dFl-bn3on9Th9YzRT-Bs14neMfLhAsomPudR7lZ0l1j-1WERlgWfMrgd-pG9Kk5sVl1L9u3viOCWpGnVSlaLwwBcDrCayaXwSkC-eex8Qg",
+   "notes": [],
+   "internalValidation": {
+    "warnings": [],
+    "lifecycleDeclared": false,
+    "highlights": [],
+    "conflicts": [],
+    "fields": {},
+    "info": [],
+    "detailRefs": [],
+    "legacyDates": {
+     "start": "2026-11-09",
+     "end": "2027-01-03"
+    },
+    "contentHash": "69b9791096587d5c0f2e63ac1586a0ded425db98a673259a9b9bfc536514b86f",
     "revision": 1,
     "amended": false,
     "native": false,
@@ -101728,7 +103713,7 @@
    "eventId": "w-pok-mon-30th-anniversary-mall-exploration-sm-mall-",
    "aliases": [],
    "family": "other",
-   "title": "Pokémon 30th Anniversary Mall Exploration: SM Mall of Asia",
+   "title": "Mall Exploration: Mall of Asia, Manila",
    "dateText": "",
    "completeness": "partial",
    "lifecycle": "announced",
@@ -101748,9 +103733,9 @@
      "start": "2026-10-01",
      "end": "2027-01-31"
     },
-    "contentHash": "362b0c6b962b3890bce0e0dbd301799fd6c6023e938d29308c8c2198218dba00",
-    "revision": 1,
-    "amended": false,
+    "contentHash": "f6d81b85d1785d31b4d16674bbb900977642003fa2bf37d30edca20a172cc615",
+    "revision": 2,
+    "amended": true,
     "native": false,
     "collection": "world-events",
     "artScope": "series",
@@ -102203,7 +104188,7 @@
    "eventId": "w-pok-mon-go-partners-with-the-european-space-agency",
    "aliases": [],
    "family": "other",
-   "title": "Pokémon GO x ESA: all locations",
+   "title": "Pokémon GO space museums: all six",
    "dateText": "",
    "completeness": "partial",
    "lifecycle": "announced",
@@ -102216,7 +104201,49 @@
     "lifecycleDeclared": false,
     "highlights": [],
     "conflicts": [],
-    "fields": {},
+    "fields": {
+     "bonuses": [],
+     "featured": [
+      {
+       "text": "Look to the skies, Trainers! From October 4 to October 10, 2026, these event-themed Pokémon will appear more frequently around participating locations.",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      }
+     ],
+     "raids": [],
+     "eggs": [],
+     "research": [],
+     "shiny": [],
+     "moves": [],
+     "costumes": [],
+     "tickets": [],
+     "dates": [
+      {
+       "text": "From October 4, 2026, to April 30, 2027, Trainers visiting participating science and space museums can discover special Pokémon GO gameplay inspired by the wonders of space, including encounters with Astronaut Pikachu!",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Look to the skies, Trainers! From October 4 to October 10, 2026, these event-themed Pokémon will appear more frequently around participating locations.",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "All the above gameplay, excluding Location Backgrounds, will be available at the following ESA locations across Europe from October 4 to October 10, 2026.",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      }
+     ],
+     "researchTasks": []
+    },
     "info": [],
     "detailRefs": [],
     "legacyDates": {
@@ -102224,9 +104251,9 @@
      "end": "2027-04-30"
     },
     "imageReviewed": true,
-    "contentHash": "c958d19d14ce2fcf1f95ad9c192ee8c4f10afd6a444cbe3db6299d8c095716ac",
-    "revision": 3,
-    "amended": false,
+    "contentHash": "e211487964d322ed375f85136151d762adf3bde2767715e00d38051dcf603535",
+    "revision": 4,
+    "amended": true,
     "native": false,
     "collection": "world-events"
    },
@@ -102260,6 +104287,97 @@
    ],
    "pokemon": [
     {
+     "key": "121:base:none",
+     "speciesId": "121",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Starmie",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Starmie"
+    },
+    {
+     "key": "25:base:none",
+     "speciesId": "25",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Pikachu",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Pikachu"
+    },
+    {
+     "key": "337:base:none",
+     "speciesId": "337",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Lunatone",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Lunatone"
+    },
+    {
+     "key": "338:base:none",
+     "speciesId": "338",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Solrock",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Solrock"
+    },
+    {
+     "key": "35:base:none",
+     "speciesId": "35",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Clefairy",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Clefairy"
+    },
+    {
+     "key": "605:base:none",
+     "speciesId": "605",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Elgyem",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Elgyem"
+    },
+    {
+     "key": "81:base:none",
+     "speciesId": "81",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Magnemite",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Magnemite"
+    },
+    {
      "key": "824:base:none",
      "speciesId": "824",
      "formId": null,
@@ -102275,6 +104393,48 @@
    ],
    "encounters": [
     {
+     "identityKey": "121:base:none",
+     "method": "wild",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "25:base:none",
+     "method": "wild",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "337:base:none",
+     "method": "wild",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "338:base:none",
+     "method": "wild",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "35:base:none",
+     "method": "wild",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "605:base:none",
+     "method": "wild",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "81:base:none",
+     "method": "wild",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
      "identityKey": "824:base:none",
      "method": "wild",
      "activityId": "main",
@@ -102283,6 +104443,48 @@
    ],
    "groups": {
     "wild": [
+     {
+      "identityKey": "121:base:none",
+      "method": "wild",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "25:base:none",
+      "method": "wild",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "337:base:none",
+      "method": "wild",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "338:base:none",
+      "method": "wild",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "35:base:none",
+      "method": "wild",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "605:base:none",
+      "method": "wild",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "81:base:none",
+      "method": "wild",
+      "activityId": "main",
+      "access": "unknown"
+     },
      {
       "identityKey": "824:base:none",
       "method": "wild",
@@ -106210,10 +108412,62 @@
   },
   {
    "schemaVersion": 1,
+   "eventId": "w-pok-xciting-bangkok",
+   "aliases": [],
+   "family": "other",
+   "title": "PokéXciting!: Bangkok",
+   "dateText": "",
+   "completeness": "partial",
+   "lifecycle": "announced",
+   "attendance": "in-person",
+   "location": "Bangkok, Thailand (venue to be announced)",
+   "image": null,
+   "notes": [],
+   "internalValidation": {
+    "warnings": [],
+    "lifecycleDeclared": false,
+    "highlights": [],
+    "conflicts": [],
+    "fields": {},
+    "info": [],
+    "detailRefs": [],
+    "legacyDates": {
+     "start": "2027-02-13",
+     "end": "2027-02-14"
+    },
+    "contentHash": "7bf786380743eb396b18ec5c2fcfd222c4de94691cc69dbf1d02b75cbbf311f2",
+    "revision": 1,
+    "amended": false,
+    "native": false,
+    "collection": "world-events"
+   },
+   "schedule": null,
+   "activities": [],
+   "bonuses": [],
+   "research": [],
+   "passes": [],
+   "tickets": [],
+   "sources": [
+    {
+     "id": "official",
+     "name": "Pokémon GO (official)",
+     "url": "https://pokemongo.com/news/event-apac-30th-anniversary-2026/"
+    },
+    {
+     "url": "https://pokemongo.com/news/event-apac-30th-anniversary-2026/",
+     "name": "Event source"
+    }
+   ],
+   "pokemon": [],
+   "encounters": [],
+   "groups": {}
+  },
+  {
+   "schemaVersion": 1,
    "eventId": "w-pok-xciting-lands-at-changi-airport-and-jewel-get-",
    "aliases": [],
    "family": "other",
-   "title": "PokéXciting! Changi Airport and Jewel",
+   "title": "PokéXciting!: Singapore",
    "dateText": "",
    "completeness": "partial",
    "lifecycle": "announced",
@@ -106233,9 +108487,9 @@
      "start": "2026-11-07",
      "end": "2026-11-08"
     },
-    "contentHash": "14183eec75b49e470842f23f3ea6ade8faeb34e80057a288d48afac280c87e50",
-    "revision": 2,
-    "amended": false,
+    "contentHash": "139203c339e0e04de8ba6deb7d17ee31db79354578025457827b7ad80cf051fc",
+    "revision": 3,
+    "amended": true,
     "native": false,
     "collection": "world-events"
    },
@@ -106262,12 +108516,64 @@
   },
   {
    "schemaVersion": 1,
+   "eventId": "w-pok-xciting-manila",
+   "aliases": [],
+   "family": "other",
+   "title": "PokéXciting!: Manila",
+   "dateText": "",
+   "completeness": "partial",
+   "lifecycle": "announced",
+   "attendance": "in-person",
+   "location": "Manila, Philippines (SM Mall of Asia surroundings)",
+   "image": null,
+   "notes": [],
+   "internalValidation": {
+    "warnings": [],
+    "lifecycleDeclared": false,
+    "highlights": [],
+    "conflicts": [],
+    "fields": {},
+    "info": [],
+    "detailRefs": [],
+    "legacyDates": {
+     "start": "2027-01-23",
+     "end": "2027-01-24"
+    },
+    "contentHash": "1c7f6b40eae6fc8d4722e3dd690edf9a59b1e0b26ecb503540fd6d78879e681b",
+    "revision": 1,
+    "amended": false,
+    "native": false,
+    "collection": "world-events"
+   },
+   "schedule": null,
+   "activities": [],
+   "bonuses": [],
+   "research": [],
+   "passes": [],
+   "tickets": [],
+   "sources": [
+    {
+     "id": "official",
+     "name": "Pokémon GO (official)",
+     "url": "https://pokemongo.com/news/event-apac-30th-anniversary-2026/"
+    },
+    {
+     "url": "https://pokemongo.com/news/event-apac-30th-anniversary-2026/",
+     "name": "Event source"
+    }
+   ],
+   "pokemon": [],
+   "encounters": [],
+   "groups": {}
+  },
+  {
+   "schemaVersion": 1,
    "eventId": "w-pokemon-fossil-museum-2026",
    "aliases": [
     "w-pok-mon-fossil-museum-2026"
    ],
    "family": "other",
-   "title": "Pokemon Fossil Museum 2026",
+   "title": "Pokémon Fossil Museum: Chicago",
    "dateText": "",
    "completeness": "partial",
    "lifecycle": "announced",
@@ -106287,8 +108593,8 @@
      "start": "2026-05-22",
      "end": "2027-04-11"
     },
-    "contentHash": "84950064738e11a798ef98f9fd6ab913640b138fb1594e38612f64db09c4dd24",
-    "revision": 330,
+    "contentHash": "e8a9bcdb51ead694a9b4b4c1f18e8cdc33e8f4cbc20ab56ff7432fae2298b7ea",
+    "revision": 331,
     "amended": true,
     "native": false,
     "collection": "world-events"
@@ -106541,7 +108847,7 @@
    "eventId": "w-pokemon-go-x-esa-noordwijk",
    "aliases": [],
    "family": "other",
-   "title": "Pokémon GO x ESA: Noordwijk",
+   "title": "Pokémon GO at Space Expo: Noordwijk",
    "dateText": "",
    "completeness": "partial",
    "lifecycle": "announced",
@@ -106562,9 +108868,9 @@
      "end": "2027-04-30"
     },
     "imageReviewed": true,
-    "contentHash": "1a17b975b4812c7b8439ff57a4da5abfd9fcd1c766eabbb8b9c0360608f19457",
-    "revision": 3,
-    "amended": false,
+    "contentHash": "f978b67e879ea6ca8dc906b368ae481f85ef227b1283d3aca3867e6e848724d7",
+    "revision": 4,
+    "amended": true,
     "native": false,
     "collection": "world-events"
    },
@@ -106630,7 +108936,7 @@
    "eventId": "w-pokemon-go-x-esa-nuremberg",
    "aliases": [],
    "family": "other",
-   "title": "Pokémon GO x ESA: Nuremberg",
+   "title": "Pokémon GO at Deutsches Museum: Nuremberg",
    "dateText": "",
    "completeness": "partial",
    "lifecycle": "announced",
@@ -106651,9 +108957,9 @@
      "end": "2027-04-30"
     },
     "imageReviewed": true,
-    "contentHash": "801e4b3d8dd044fb85c50612bbfbeb49558d11d0510cce0831893f98bf3b482d",
-    "revision": 3,
-    "amended": false,
+    "contentHash": "6ddad52d57deb95622cec787346c326271e239f8beefd9ca5e47395036ac3b1d",
+    "revision": 4,
+    "amended": true,
     "native": false,
     "collection": "world-events"
    },
@@ -106808,7 +109114,7 @@
    "eventId": "w-pokemon-go-x-esa-transinne",
    "aliases": [],
    "family": "other",
-   "title": "Pokémon GO x ESA: Transinne",
+   "title": "Pokémon GO at Euro Space Center: Transinne",
    "dateText": "",
    "completeness": "partial",
    "lifecycle": "announced",
@@ -106829,9 +109135,9 @@
      "end": "2027-04-30"
     },
     "imageReviewed": true,
-    "contentHash": "7ff0576614f589e9e8707ef34ff52b3ca48469f7f1959ea1b0fc77dbc3fac93f",
-    "revision": 3,
-    "amended": false,
+    "contentHash": "c201ff6595f603c17ae170a02a7a57101e79e8a94d98c142b006aeff00a878e0",
+    "revision": 4,
+    "amended": true,
     "native": false,
     "collection": "world-events"
    },
@@ -106983,6 +109289,58 @@
   },
   {
    "schemaVersion": 1,
+   "eventId": "w-pokemon-observatory-nagasaki",
+   "aliases": [],
+   "family": "other",
+   "title": "Pokémon Astronomical Observatory: Nagasaki",
+   "dateText": "",
+   "completeness": "partial",
+   "lifecycle": "announced",
+   "attendance": "in-person",
+   "location": "Nagasaki, Japan (Nagasaki Museum of History and Culture)",
+   "image": null,
+   "notes": [],
+   "internalValidation": {
+    "warnings": [],
+    "lifecycleDeclared": false,
+    "highlights": [],
+    "conflicts": [],
+    "fields": {},
+    "info": [],
+    "detailRefs": [],
+    "legacyDates": {
+     "start": "2026-12-25",
+     "end": "2027-02-28"
+    },
+    "contentHash": "323236fe430bf5a70772320f79dc3a7535ad09c98c9e3728ad22063de2b9ad8f",
+    "revision": 1,
+    "amended": false,
+    "native": false,
+    "collection": "world-events"
+   },
+   "schedule": null,
+   "activities": [],
+   "bonuses": [],
+   "research": [],
+   "passes": [],
+   "tickets": [],
+   "sources": [
+    {
+     "id": "organiser",
+     "name": "Nagasaki exhibition organisers",
+     "url": "https://event.nagasaki-np.co.jp/observatory-pokemon/"
+    },
+    {
+     "url": "https://event.nagasaki-np.co.jp/observatory-pokemon/",
+     "name": "Event source"
+    }
+   ],
+   "pokemon": [],
+   "encounters": [],
+   "groups": {}
+  },
+  {
+   "schemaVersion": 1,
    "eventId": "w-pokemon-regional-championships-2022-europe",
    "aliases": [],
    "family": "other",
@@ -107038,7 +109396,7 @@
    "eventId": "w-pokemon-x-adidas",
    "aliases": [],
    "family": "other",
-   "title": "Pokemon X Adidas",
+   "title": "Pokémon x adidas: Japan",
    "dateText": "",
    "completeness": "partial",
    "lifecycle": "announced",
@@ -107058,9 +109416,9 @@
      "start": "2026-09-25",
      "end": "2027-01-15"
     },
-    "contentHash": "f74f1701513b89abad4d6023f1ed47852998bdc3fb21cb79949f1d7f9bd81763",
-    "revision": 2,
-    "amended": false,
+    "contentHash": "fdec661bc4efa808ab0ee436086f53271022783024002b9b5c5ddde91f91a514",
+    "revision": 3,
+    "amended": true,
     "native": false,
     "collection": "world-events"
    },
@@ -108602,88 +110960,6 @@
      }
     ]
    }
-  },
-  {
-   "schemaVersion": 1,
-   "eventId": "w-winter-holiday",
-   "aliases": [],
-   "family": "other",
-   "title": "Winter Holiday",
-   "dateText": "",
-   "completeness": "partial",
-   "lifecycle": "announced",
-   "attendance": "",
-   "location": null,
-   "image": "https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-12-22-winter-holiday-2026/winter-holiday-2026.jpg",
-   "notes": [],
-   "internalValidation": {
-    "warnings": [],
-    "lifecycleDeclared": false,
-    "highlights": [],
-    "conflicts": [],
-    "fields": {
-     "bonuses": [],
-     "featured": [],
-     "raids": [],
-     "eggs": [],
-     "research": [],
-     "shiny": [],
-     "moves": [],
-     "costumes": [],
-     "tickets": [],
-     "dates": [
-      {
-       "text": "The Winter Holiday 2026 event will take place from December 22 to December 28, 2026. Stay tuned for more details.",
-       "sources": [
-        "leekduck"
-       ],
-       "urls": [
-        "https://leekduck.com/events/winter-holiday-2026/"
-       ],
-       "status": "single"
-      }
-     ]
-    },
-    "info": [],
-    "detailRefs": [],
-    "legacyDates": {
-     "start": "2026-12-22",
-     "end": "2026-12-28"
-    },
-    "imageReviewed": true,
-    "contentHash": "53656bcf050d1e9a1d337d7a915bea572c69417fe080b9b0b91a17a98f583883",
-    "revision": 1,
-    "amended": false,
-    "native": false,
-    "collection": "world-events"
-   },
-   "schedule": null,
-   "activities": [],
-   "bonuses": [],
-   "research": [],
-   "passes": [],
-   "tickets": [],
-   "sources": [
-    {
-     "id": "leekduck",
-     "name": "Leek Duck",
-     "url": "https://leekduck.com/events/winter-holiday-2026/",
-     "auto": true
-    },
-    {
-     "id": "leekduck",
-     "name": "Leek Duck",
-     "trust": "community",
-     "url": "https://leekduck.com/events/winter-holiday-2026/"
-    },
-    {
-     "url": "https://leekduck.com/events/winter-holiday-2026/",
-     "name": "Event source"
-    }
-   ],
-   "pokemon": [],
-   "encounters": [],
-   "groups": {}
   },
   {
    "schemaVersion": 1,
@@ -112709,6 +114985,844 @@
      },
      {
       "identityKey": "996:base:none",
+      "method": "wild",
+      "activityId": "main",
+      "access": "unknown"
+     }
+    ]
+   }
+  },
+  {
+   "schemaVersion": 1,
+   "eventId": "winter26",
+   "aliases": [
+    "w-winter-holiday"
+   ],
+   "family": "other",
+   "title": "Winter Holiday",
+   "dateText": "",
+   "completeness": "partial",
+   "lifecycle": "announced",
+   "attendance": "",
+   "location": null,
+   "image": "https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-12-22-winter-holiday-2026/winter-holiday-2026.jpg",
+   "notes": [
+    "Debuting in holiday attire: Tangela, Tangrowth, Paldean Wooper and Clodsire. Shiny Rolycoly debuts.",
+    "Wild: Delibird (holiday ribbon), Vanillite, Cryogonal, and Tangela and Paldean Wooper in holiday attire. One-star raids: Dedenne and Wooloo in holiday attire, and Rolycoly. Three-star raids: Sudowoodo, Tangrowth, Charjabug and Clodsire in holiday attire.",
+    "Field Research: Swinub, Delibird (holiday ribbon), Cetoddle and more; some tasks give Glalie Mega Energy. Delibird (holiday ribbon), Vanillite, Cryogonal, Swinub, Cetoddle and the raid Pokémon can be Shiny.",
+    "GO Pass Rank 1: half Egg hatch distance (Deluxe: 2x Gift Stardust). Rank 20: 1.5x Raid XP (Deluxe: one extra free Raid Pass a day). More tasks from Fri Dec 25, 10 am. No daily GO Point limit Sat Dec 26, 12 am to Mon Dec 28, 8 pm.",
+    "Deluxe US$4.99, Deluxe + 6 Ranks US$6.99. Claim rewards by Wed Dec 30, 8 pm. Mega Glalie can reach Super Max Mega Level and gains Ice Beam+. All times are local."
+   ],
+   "internalValidation": {
+    "warnings": [],
+    "lifecycleDeclared": false,
+    "highlights": [],
+    "conflicts": [],
+    "fields": {
+     "bonuses": [
+      {
+       "text": "Reach Major Milestones on GO Pass: Winter Holiday to unlock these bonuses.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      }
+     ],
+     "featured": [
+      {
+       "text": "These Pokémon debut wearing holiday attire:",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Winter Attire Tangela",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Winter Attire Tangrowth",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Winter Attire Paldean Wooper",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Winter Attire Clodsire",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Look for these Pokémon and other event-themed encounters in the wild.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Holiday Delibird",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "The free GO Pass includes:",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "A Premium Battle Pass",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Golden Razz Berries",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Glalie Mega Energy",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Additional rewards",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      }
+     ],
+     "raids": [
+      {
+       "text": "The following Pokémon will appear in raids.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Holiday Attire Dedenne",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Holiday Wooloo",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Winter Attire Sudowoodo",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Winter Attire Tangrowth",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Winter Attire Charjabug",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Winter Attire Clodsire",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      }
+     ],
+     "eggs": [],
+     "research": [
+      {
+       "text": "Event-themed Field Research offers encounters with Swinub, Delibird wearing a holiday ribbon, Cetoddle, and other event-themed Pokémon. Some tasks also award Glalie Mega Energy . Task details have not been announced yet.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      }
+     ],
+     "shiny": [
+      {
+       "text": "Shiny Rolycoly becomes available in Pokémon GO for the first time! Evolve it to get Shiny Carkol and Shiny Coalossal.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "The new holiday-attired Tangela, Tangrowth, Paldean Wooper, and Clodsire can also be Shiny. All announced raid Pokémon, the featured wild encounters, and the named Field Research encounters have a chance to be Shiny.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      }
+     ],
+     "moves": [],
+     "costumes": [
+      {
+       "text": "These Pokémon debut wearing holiday attire:",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "You might also encounter Tangela wearing holiday attire and Paldean Wooper wearing holiday attire !",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Event-themed Field Research offers encounters with Swinub, Delibird wearing a holiday ribbon, Cetoddle, and other event-themed Pokémon. Some tasks also award Glalie Mega Energy . Task details have not been announced yet.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      }
+     ],
+     "tickets": [
+      {
+       "text": "There is no daily GO Point limit from December 26, 2026 at 12 am through December 28 at 8 pm local time .",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "US$4.99: Upgrade to GO Pass Deluxe for additional rewards and faster progression.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "US$6.99: GO Pass Deluxe + 6 Ranks also provides enough GO Points to reach Rank 7.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Claim unlocked rewards before December 30, 2026 at 8 pm local time , when they expire.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      }
+     ],
+     "dates": [
+      {
+       "text": "The event runs from December 22, 2026 at 10 am to December 28, 2026 at 8 pm local time .",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      }
+     ]
+    },
+    "info": [],
+    "detailRefs": [
+     "leekduck:winter-holiday-2026",
+     "official:winter-holiday-2026"
+    ],
+    "legacyDates": {
+     "start": "2026-12-22T10:00",
+     "end": "2026-12-28T20:00"
+    },
+    "imageReviewed": true,
+    "contentHash": "77b6bc9729454a3ba7c6845716ac7163c3b1dcfa405fc0aa26ae5b487a74e033",
+    "revision": 1,
+    "amended": false,
+    "native": false,
+    "collection": "events"
+   },
+   "schedule": null,
+   "activities": [],
+   "bonuses": [
+    "GO Pass Rank 1: half Egg hatch distance",
+    "GO Pass Deluxe Rank 1: 2x Stardust from Gifts",
+    "GO Pass Rank 20: 1.5x Raid XP",
+    "GO Pass Deluxe Rank 20: extra free Raid Pass daily",
+    "No daily GO Point limit (Dec 26, 12 am to Dec 28, 8 pm)",
+    {
+     "text": "Reach Major Milestones on GO Pass: Winter Holiday to unlock these bonuses.",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/winter-holiday-2026/"
+     ],
+     "status": "single"
+    }
+   ],
+   "research": [
+    {
+     "text": "Event-themed Field Research offers encounters with Swinub, Delibird wearing a holiday ribbon, Cetoddle, and other event-themed Pokémon. Some tasks also award Glalie Mega Energy . Task details have not been announced yet.",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/winter-holiday-2026/"
+     ],
+     "status": "single"
+    }
+   ],
+   "passes": [],
+   "tickets": [
+    {
+     "text": "There is no daily GO Point limit from December 26, 2026 at 12 am through December 28 at 8 pm local time .",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/winter-holiday-2026/"
+     ],
+     "status": "single"
+    },
+    {
+     "text": "US$4.99: Upgrade to GO Pass Deluxe for additional rewards and faster progression.",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/winter-holiday-2026/"
+     ],
+     "status": "single"
+    },
+    {
+     "text": "US$6.99: GO Pass Deluxe + 6 Ranks also provides enough GO Points to reach Rank 7.",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/winter-holiday-2026/"
+     ],
+     "status": "single"
+    },
+    {
+     "text": "Claim unlocked rewards before December 30, 2026 at 8 pm local time , when they expire.",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/winter-holiday-2026/"
+     ],
+     "status": "single"
+    }
+   ],
+   "sources": [
+    {
+     "id": "leekduck",
+     "name": "Leek Duck",
+     "trust": "community",
+     "url": "https://leekduck.com/events/winter-holiday-2026/"
+    },
+    {
+     "label": "G47IX",
+     "trust": "community",
+     "observed": "2026-12-05"
+    },
+    {
+     "url": "https://pokemongo.com/news/winter-holiday-2026",
+     "name": "Official Pokémon GO announcement"
+    }
+   ],
+   "pokemon": [
+    {
+     "key": "114:base:holidayattire",
+     "speciesId": "114",
+     "formId": null,
+     "costumeId": "holidayattire",
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Tangela",
+     "label": "holiday attire",
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Tangela (holiday attire)"
+    },
+    {
+     "key": "185:base:holidayattire",
+     "speciesId": "185",
+     "formId": null,
+     "costumeId": "holidayattire",
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Sudowoodo",
+     "label": "holiday attire",
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Sudowoodo (holiday attire)"
+    },
+    {
+     "key": "194:paldea:holidayattire",
+     "speciesId": "194",
+     "formId": "paldea",
+     "costumeId": "holidayattire",
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Paldean Wooper",
+     "label": "holiday attire",
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Paldean Wooper"
+    },
+    {
+     "key": "220:base:none",
+     "speciesId": "220",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Swinub",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Swinub"
+    },
+    {
+     "key": "225:base:holidayribbon",
+     "speciesId": "225",
+     "formId": null,
+     "costumeId": "holidayribbon",
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Delibird",
+     "label": "holiday ribbon",
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Delibird (holiday ribbon)"
+    },
+    {
+     "key": "465:base:holidayattire",
+     "speciesId": "465",
+     "formId": null,
+     "costumeId": "holidayattire",
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Tangrowth",
+     "label": "holiday attire",
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Tangrowth (holiday attire)"
+    },
+    {
+     "key": "582:base:none",
+     "speciesId": "582",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Vanillite",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Vanillite"
+    },
+    {
+     "key": "615:base:none",
+     "speciesId": "615",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Cryogonal",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Cryogonal"
+    },
+    {
+     "key": "702:base:holidayattire",
+     "speciesId": "702",
+     "formId": null,
+     "costumeId": "holidayattire",
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Dedenne",
+     "label": "holiday attire",
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Dedenne (holiday attire)"
+    },
+    {
+     "key": "737:base:holidayattire",
+     "speciesId": "737",
+     "formId": null,
+     "costumeId": "holidayattire",
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Charjabug",
+     "label": "holiday attire",
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Charjabug (holiday attire)"
+    },
+    {
+     "key": "831:base:holidayattire",
+     "speciesId": "831",
+     "formId": null,
+     "costumeId": "holidayattire",
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Wooloo",
+     "label": "holiday attire",
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Wooloo (holiday attire)"
+    },
+    {
+     "key": "837:base:none",
+     "speciesId": "837",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Rolycoly",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Rolycoly"
+    },
+    {
+     "key": "974:base:none",
+     "speciesId": "974",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Cetoddle",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Cetoddle"
+    },
+    {
+     "key": "980:base:holidayattire",
+     "speciesId": "980",
+     "formId": null,
+     "costumeId": "holidayattire",
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Clodsire",
+     "label": "holiday attire",
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Clodsire (holiday attire)"
+    }
+   ],
+   "encounters": [
+    {
+     "identityKey": "185:base:holidayattire",
+     "method": "raid",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "465:base:holidayattire",
+     "method": "raid",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "702:base:holidayattire",
+     "method": "raid",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "737:base:holidayattire",
+     "method": "raid",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "831:base:holidayattire",
+     "method": "raid",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "837:base:none",
+     "method": "raid",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "980:base:holidayattire",
+     "method": "raid",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "220:base:none",
+     "method": "research",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "225:base:holidayribbon",
+     "method": "research",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "974:base:none",
+     "method": "research",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "114:base:holidayattire",
+     "method": "wild",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "194:paldea:holidayattire",
+     "method": "wild",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "225:base:holidayribbon",
+     "method": "wild",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "582:base:none",
+     "method": "wild",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "615:base:none",
+     "method": "wild",
+     "activityId": "main",
+     "access": "unknown"
+    }
+   ],
+   "groups": {
+    "raid": [
+     {
+      "identityKey": "185:base:holidayattire",
+      "method": "raid",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "465:base:holidayattire",
+      "method": "raid",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "702:base:holidayattire",
+      "method": "raid",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "737:base:holidayattire",
+      "method": "raid",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "831:base:holidayattire",
+      "method": "raid",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "837:base:none",
+      "method": "raid",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "980:base:holidayattire",
+      "method": "raid",
+      "activityId": "main",
+      "access": "unknown"
+     }
+    ],
+    "research": [
+     {
+      "identityKey": "220:base:none",
+      "method": "research",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "225:base:holidayribbon",
+      "method": "research",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "974:base:none",
+      "method": "research",
+      "activityId": "main",
+      "access": "unknown"
+     }
+    ],
+    "wild": [
+     {
+      "identityKey": "114:base:holidayattire",
+      "method": "wild",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "194:paldea:holidayattire",
+      "method": "wild",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "225:base:holidayribbon",
+      "method": "wild",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "582:base:none",
+      "method": "wild",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "615:base:none",
       "method": "wild",
       "activityId": "main",
       "access": "unknown"
@@ -120502,7 +123616,7 @@
  "coverage": [
   {
    "collection": "events",
-   "records": 28
+   "records": 32
   },
   {
    "collection": "worldEvents",
@@ -120514,15 +123628,15 @@
   },
   {
    "collection": "world-events",
-   "records": 71
+   "records": 77
   },
   {
    "collection": "regional-events",
-   "records": 19
+   "records": 27
   },
   {
    "collection": "season",
-   "records": 7
+   "records": 8
   },
   {
    "collection": "spotlight",

@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-04",
- "note": "Dates and venues follow each event's listed source. The end of the ESA collaboration is listed as ongoing, so 31 Dec 2026 is a placeholder end. Per-event source objects override the Serebii fallback source. Regional entries are treated as in-person unless mode is 'in-game', which marks a region-locked gameplay event rather than a physical destination.",
+ "updated": "2026-12-14",
+ "note": "Dates and venues follow each event's listed source. Per-event source objects override the Serebii fallback source. Regional entries are treated as in-person unless mode is 'in-game', which marks a region-locked gameplay event rather than a physical destination.",
  "source": {
   "label": "Serebii.net, Pokémon GO real-life events",
   "url": "https://www.serebii.net/pokemongo/reallifeevents.shtml",
@@ -77,7 +77,7 @@
    "place": "London, Toulouse, Nuremberg, Valencia, Noordwijk, Transinne",
    "area": "Europe",
    "start": "2026-10-04",
-   "end": "2026-12-31"
+   "end": "2027-04-30"
   },
   {
    "id": "rg-indonesia-patterns",
@@ -202,6 +202,14 @@
     "label": "Pokémon GO (official)",
     "url": "https://pokemongo.com/news/pokemon-run-30-2026/"
    }
-  }
+  },
+  {"id": "rg-pokexciting-manila", "worldId": "w-pok-xciting-manila", "name": "PokéXciting!: Manila", "place": "Manila, Philippines (SM Mall of Asia surroundings)", "tz": "Asia/Manila", "area": "Asia", "scope": "regional", "start": "2027-01-23", "end": "2027-01-24", "source": {"label": "Pokémon GO (official)", "url": "https://pokemongo.com/news/event-apac-30th-anniversary-2026/"}},
+  {"id": "rg-pokexciting-bangkok", "worldId": "w-pok-xciting-bangkok", "name": "PokéXciting!: Bangkok", "place": "Bangkok, Thailand (venue to be announced)", "tz": "Asia/Bangkok", "area": "Asia", "scope": "regional", "start": "2027-02-13", "end": "2027-02-14", "source": {"label": "Pokémon GO (official)", "url": "https://pokemongo.com/news/event-apac-30th-anniversary-2026/"}},
+  {"id": "rg-mall-sm-mall-of-asia", "worldId": "w-pok-mon-30th-anniversary-mall-exploration-sm-mall-", "name": "Pokémon 30th Anniversary Mall Exploration: SM Mall of Asia", "place": "Philippines (SM Mall of Asia)", "tz": "Asia/Manila", "area": "Asia", "scope": "regional", "start": "2026-10-01", "end": "2027-01-31", "source": {"label": "Pokémon GO (official)", "url": "https://pokemongo.com/news/apac-mall-exploration-2026/"}},
+  {"id": "rg-mall-changi-airport", "worldId": "w-pok-mon-30th-anniversary-mall-exploration-changi-a", "name": "Pokémon 30th Anniversary Mall Exploration: Changi Airport", "place": "Singapore (Changi Airport)", "tz": "Asia/Singapore", "area": "Asia", "scope": "regional", "start": "2026-11-07", "end": "2027-02-28", "source": {"label": "Pokémon GO (official)", "url": "https://pokemongo.com/news/apac-mall-exploration-2026/"}},
+  {"id": "rg-mall-festival-walk", "worldId": "w-pok-mon-30th-anniversary-mall-exploration-festival", "name": "Pokémon 30th Anniversary Mall Exploration: Festival Walk", "place": "Hong Kong (Festival Walk)", "tz": "Asia/Hong_Kong", "area": "Asia", "scope": "regional", "start": "2026-11-09", "end": "2027-01-03", "source": {"label": "Pokémon GO (official)", "url": "https://pokemongo.com/news/apac-mall-exploration-2026/"}},
+  {"id": "rg-observatory-nagasaki", "worldId": "w-pokemon-observatory-nagasaki", "name": "Pokémon Astronomical Observatory: Nagasaki", "place": "Nagasaki, Japan (Nagasaki Museum of History and Culture)", "tz": "Asia/Tokyo", "area": "Asia", "scope": "regional", "start": "2026-12-25", "end": "2027-02-28", "source": {"id": "organiser", "label": "Nagasaki exhibition organisers", "url": "https://event.nagasaki-np.co.jp/observatory-pokemon/"}},
+  {"id": "rg-indonesia-journey-jakarta", "worldId": "w-pikachus-indonesia-journey-jakarta", "name": "Pikachu's Indonesia Journey: Jakarta", "place": "Jakarta, Indonesia (Central Park Mall 1 & 2)", "tz": "Asia/Jakarta", "area": "Asia", "scope": "regional", "start": "2026-12-10", "end": "2027-01-03", "source": {"label": "Pokémon GO (official)", "url": "https://pokemongo.com/news/pikachus-indonesia-journey-2026/"}},
+  {"id": "rg-fossil-museum-gwangju", "worldId": "w-ko-fossil-museum", "name": "Fossil Museum: Gwangju", "place": "Gwangju, South Korea (National Gwangju Science Museum)", "tz": "Asia/Seoul", "area": "Asia", "scope": "regional", "start": "2026-12-18", "end": "2027-08-31", "source": {"label": "Pokémon GO (official)", "url": "https://pokemongo.com/ko/news/ko-fossil-museum/"}}
  ]
 }

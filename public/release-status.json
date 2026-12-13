@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-01",
+  "updated": "2026-12-14",
   "source": "Curated from announced Pokémon GO releases; absence from this list does not guarantee availability.",
   "unreleased": [
     {
@@ -50,6 +50,16 @@
       "name": "Pyukumuku",
       "type": "pokemon",
       "available": "2026-12-01"
+    },
+    {
+      "name": "Minior (Red Core)",
+      "type": "form",
+      "available": "2026-12-11"
+    },
+    {
+      "name": "Minior (Blue Core)",
+      "type": "form",
+      "available": "2026-12-11"
     }
   ]
 }

@@ -1,31 +1,68 @@
 {
- "updated": "2026-12-13T18:33:03.602Z",
- "worldSnapshotUpdated": "2026-12-13T18:33:02.400Z",
+ "updated": "2026-12-13T20:36:56.320Z",
+ "worldSnapshotUpdated": "2026-12-13T20:35:27.535Z",
  "applied": true,
- "joinedThisRun": [
+ "joinedThisRun": [],
+ "same": [],
+ "crossList": [
   {
-   "kept": "w-pokemon-fossil-museum-2026",
-   "dropped": "w-pok-mon-fossil-museum-2026",
-   "why": "same event"
+   "keep": {
+    "id": "splash26",
+    "name": "Summer Splash (Southern Hemisphere)",
+    "place": "",
+    "start": "2026-12-07",
+    "end": "2027-01-31",
+    "list": "curated"
+   },
+   "dupe": {
+    "id": "w-summer-splash-southern-hemisphere",
+    "name": "Pokémon GO Summer Splash: Southern Hemisphere",
+    "place": "Australia, New Zealand and South America",
+    "start": "2026-12-07",
+    "end": "2027-01-31",
+    "list": "world"
+   },
+   "why": "same dates, 4 shared words (100%)"
   },
   {
-   "kept": "w-pok-mon-jet-red-collaboration",
-   "dropped": "w-pokemon-jet-red-collaboration-event",
-   "why": "same event"
+   "keep": {
+    "id": "winter26",
+    "name": "Winter Holiday",
+    "place": "",
+    "start": "2026-12-22",
+    "end": "2026-12-28",
+    "list": "curated"
+   },
+   "dupe": {
+    "id": "w-unwrap-festive-encounters-during-pok-mon-go-s-wint",
+    "name": "Winter Holiday 2026",
+    "place": "",
+    "start": "2026-12-22",
+    "end": "2026-12-28",
+    "list": "world"
+   },
+   "why": "same dates, 2 shared words (100%)"
   },
   {
-   "kept": "w-pok-mon-30th-anniversary-mall-exploration-ombak-kl",
-   "dropped": "w-pok-mon-30th-anniversary-mall-exploration-sm-mall-",
-   "why": "same event"
-  },
-  {
-   "kept": "w-pok-mon-30th-anniversary-mall-exploration-jewel",
-   "dropped": "w-pok-mon-30th-anniversary-mall-exploration-changi-a",
-   "why": "same event"
+   "keep": {
+    "id": "hatchdec",
+    "name": "Chingling Hatch Day",
+    "place": "",
+    "start": "2026-12-26",
+    "end": "2026-12-26",
+    "list": "curated"
+   },
+   "dupe": {
+    "id": "w-a-ringing-good-time-awaits-on-chingling-hatch-day",
+    "name": "Chingling Hatch Day",
+    "place": "",
+    "start": "2026-12-26",
+    "end": "2026-12-26",
+    "list": "world"
+   },
+   "why": "same dates, 3 shared words (100%)"
   }
  ],
- "same": [],
- "crossList": [],
  "maybe": [],
  "odd": []
 }
