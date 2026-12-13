@@ -310,6 +310,17 @@ function separateBattlePages(a,b) {
   return battlePage(a.url)&&battlePage(b.url);
 }
 
+// Two places that name different cities, whatever their venues or dates: "Chicago, USA" and "Gwangju, South Korea
+// (National Gwangju Science Museum)". The venue in brackets is left out, so a word such as "Museum" shared with an event
+// title cannot make two cities look alike. A title that names the other's city still allows the pair.
+function separateCities(a, b) {
+  const city = e => dd.placeTokens(String(e.place || "").split("(")[0]);
+  const x = city(a), y = city(b), words = e => dd.tokens(e.name);
+  const xs = Object.keys(x), ys = Object.keys(y);
+  if (!xs.length || !ys.length || xs.some(k => y[k])) return false;
+  return !xs.some(k => words(b)[k]) && !ys.some(k => words(a)[k]);
+}
+
 export function mergeWorld(entries, sources) {
   const out = [];
   for (const e of entries) {
@@ -318,6 +329,7 @@ export function mergeWorld(entries, sources) {
     const hit = out.find(o => {
       if (o.sources.some(prior => separateBattlePages(prior, src))) return false;
       if (!similar(o.name, e.name)) return false;
+      if (separateCities(o, e)) return false;
       if (!!o.ongoing !== !!e.ongoing) return false; // a ticketed day is not the ongoing activity
       if (o.name !== e.name && o.sources.some(x => x.url === src.url)) return false;
       if (o.start && e.start && !(o.start <= (e.end || e.start) && e.start <= (o.end || o.start))) return false;
@@ -417,12 +429,23 @@ export function prioritizeWatchedPages(pages, watchedUrls = []) {
   const watched = new Set([...watchedUrls].map(normUrl));
   return [...pages].sort((a, b) => Number(watched.has(normUrl(b.url))) - Number(watched.has(normUrl(a.url))));
 }
-export function preserveWorldSources(current, previous = [], { watchUrls = new Set() } = {}) {
+export function preserveWorldSources(current, previous = [], { watchUrls = new Set(), today = new Date().toISOString().slice(0, 10) } = {}) {
   const priorById = new Map((previous || []).filter(event => event && event.id).map(event => [event.id, event]));
   const identity = ["id", "name", "place", "area", "scope", "start", "end"];
   return (current || []).map(event => {
     const prior = priorById.get(event.id);
-    if (!prior || identity.some(key => String(event[key] || "") !== String(prior[key] || ""))) return event;
+    if (!prior) return event;
+    const same = key => String(event[key] || "") === String(prior[key] || "");
+    // A finished event is history: it keeps every source it was published with, even after its watch page is removed.
+    const ended = !event.ongoing && !!event.end && event.end < today;
+    // When that removed page was the official one, what is left is a listing's wording of the same id and dates, so the
+    // published name, place and dates stay too.
+    const lostOfficial = ended && !!prior.end && prior.end < today && event.start <= prior.end && prior.start <= event.end &&
+      (prior.sources || []).some(source => source.id === "official") && !(event.sources || []).some(source => source.id === "official");
+    if (lostOfficial) {
+      event = { ...event };
+      for (const key of identity) if (prior[key] !== undefined) event[key] = prior[key];
+    } else if (!identity.every(same)) return event;
 
     // Carry forward only exact, previously recorded source objects. Current event facts
     // (name, destination, dates and scope) always come from this run's source results.
@@ -433,7 +456,7 @@ export function preserveWorldSources(current, previous = [], { watchUrls = new S
     // preferring any refreshed current-run object for the same URL.
     for (const source of Array.isArray(prior.sources) ? prior.sources : []) {
       const url = source?.url ? normUrl(source.url) : "";
-      if (!source?.id || !url || !watchUrls.has(url)) continue;
+      if (!source?.id || !url || !(ended || watchUrls.has(url))) continue;
       const refreshed = currentByUrl.get(url);
       const candidate = refreshed || source;
       if (!sources.some(existing => normUrl(existing?.url) === url)) sources.push(candidate);

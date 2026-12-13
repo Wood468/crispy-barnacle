@@ -274,20 +274,20 @@ test("unchanged world events retain last-good source attribution when a refresh 
     "https://pokemongo.com/en/gowildarea/mexico-city/",
     "https://leekduck.com/events/pokemon-go-wild-area-2026-mexico-city/"
   ]);
-  const retained = preserveWorldSources(current, prior, { watchUrls: watched })[0];
+  const retained = preserveWorldSources(current, prior, { watchUrls: watched, today: "2026-11-07" })[0];
   assert.equal(retained.status, "official");
   assert.deepEqual(retained.sources.map(source => source.id).sort(), ["leekduck", "official", "serebii"]);
   assert.deepEqual(retained.sources.map(source => source.id), ["official", "leekduck", "serebii"], "last-good source order is retained");
   assert.equal(retained.start, "2026-11-06");
   assert.equal(retained.place, "Mexico City, Mexico");
 
-  const changed = preserveWorldSources([{ ...current[0], start: "2026-11-07" }], prior, { watchUrls: watched })[0];
+  const changed = preserveWorldSources([{ ...current[0], start: "2026-11-07" }], prior, { watchUrls: watched, today: "2026-11-07" })[0];
   assert.equal(changed.start, "2026-11-07", "current event facts are never overwritten from the old snapshot");
   assert.deepEqual(changed.sources.map(source => source.id), ["serebii"], "source coverage is not carried across a changed event identity");
   assert.equal(changed.status, "single");
 
   const unmonitored = preserveWorldSources(current, prior, {
-    watchUrls: new Set(["https://pokemongo.com/en/gowildarea/mexico-city/"])
+    watchUrls: new Set(["https://pokemongo.com/en/gowildarea/mexico-city/"]), today: "2026-11-07"
   })[0];
   assert.deepEqual(unmonitored.sources.map(source => source.id).sort(), ["official", "serebii"], "unwatched prior sources are not carried forward");
 });
@@ -675,4 +675,33 @@ test("an ended city stop published under its country-level id keeps its city nam
   const cutoff = "2026-11-23";
   for (const other of [{ place: "Penang, Malaysia" }, { name: "Pokémon RUN 30: Penang" }, { start: "2026-11-14", end: "2026-11-15" }, { url: "https://pokemongo.com/news/other/" }])
     assert.deepEqual(currentWorld(mergeWorld([{ ...city, ...other }], names), [published], cutoff), [], JSON.stringify(other));
+});
+
+test("a finished event keeps its official sources after its watch page is removed", async () => {
+  const { preserveWorldSources, normUrl } = await import("../scripts/importer/world.mjs");
+  const official = { id: "official", name: "Pokémon GO (official)", url: "https://pokemongo.com/en/gowildarea/example" };
+  const serebii = { id: "serebii", name: "Serebii", url: "https://www.serebii.net/pokemongo/reallifeevents.shtml" };
+  const event = { id: "w-example", name: "Example Wild Area", place: "Sendai, Japan", area: "Asia", scope: "regional", start: "2026-11-06", end: "2026-11-08" };
+  const prior = [{ ...event, sources: [official, serebii], status: "official" }];
+  const listed = [{ ...event, sources: [serebii], status: "single" }];
+  const after = preserveWorldSources(listed, prior, { today: "2026-12-14" })[0];
+  assert.equal(after.status, "official");
+  assert.deepEqual(after.sources.map(s => s.id), ["official", "serebii"]);
+  const reworded = preserveWorldSources([{ ...listed[0], name: "Example listing name", place: "Sendai & Tohoku, Japan" }], prior, { today: "2026-12-14" })[0];
+  assert.deepEqual([reworded.name, reworded.place, reworded.status], [event.name, event.place, "official"], "the listing's wording does not replace the published one");
+  // Before it ends, only watched sources are carried, so a removed source still drops.
+  assert.equal(preserveWorldSources(listed, prior, { today: "2026-11-07" })[0].status, "single");
+  assert.equal(preserveWorldSources(listed, prior, { today: "2026-11-07", watchUrls: new Set([normUrl(official.url)]) })[0].status, "official");
+  const moved = preserveWorldSources([{ ...listed[0], start: "2026-11-13", end: "2026-11-15" }], prior, { today: "2026-12-14" })[0];
+  assert.equal(moved.status, "single", "a different date window is not the same finished event");
+});
+
+test("same-named exhibitions in different cities stay apart even when their dates barely overlap", async () => {
+  const { mergeWorld } = await import("../scripts/importer/world.mjs");
+  const merged = mergeWorld([
+    { name: "Pokémon Fossil Museum 2026", place: "Chicago, USA", area: "Americas", scope: "regional", start: "2026-05-22", end: "2027-04-11", datesKnown: true, url: "https://example.test/chicago", source: "serebii" },
+    { name: "Pokémon Fossil Museum: Gwangju", worldId: "w-ko-fossil-museum", place: "Gwangju, South Korea (National Gwangju Science Museum)", area: "Asia", scope: "regional", start: "2026-12-18", end: "2027-08-31", datesKnown: true, url: "https://example.test/gwangju", source: "official" }
+  ], { official: "Pokémon GO (official)", serebii: "Serebii" });
+  assert.deepEqual(merged.map(e => [e.place.split(",")[0], e.start, e.end]), [["Chicago", "2026-05-22", "2027-04-11"], ["Gwangju", "2026-12-18", "2027-08-31"]]);
+  assert.equal(merged[1].id, "w-ko-fossil-museum");
 });
