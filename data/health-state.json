@@ -6,9 +6,9 @@
   "discord_sync.yml"
  ],
  "alertAt": {
+  "event-importer.yml": "2026-12-13T21:27:07.021Z",
   "low-raids.yml": "2026-12-13T21:27:07.991Z",
   "g47ix-infographics.yml": "2026-12-13T02:56:43.845Z",
-  "event-importer.yml": "2026-12-13T21:27:07.021Z",
   "discord_sync.yml": "2026-12-13T21:27:07.624Z"
  },
  "unmatched": [],
@@ -16,7 +16,7 @@
  "criticalIncident": {
   "key": "event-importer",
   "firstSeen": "2026-12-13T08:44:52.241Z",
-  "lastBadAt": "2026-12-13T21:27:08.224Z",
+  "lastBadAt": "2026-12-13T21:37:41.960Z",
   "firstAckAt": null,
   "lastAckAt": null,
   "lastAttemptAt": null,
