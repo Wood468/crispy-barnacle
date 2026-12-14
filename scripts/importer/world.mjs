@@ -264,7 +264,10 @@ export function entriesFromPage(page, today) {
   return one ? [one] : [];
 }
 
-// Join entries that are the same event seen in several write-ups or lists.
+// A record of public/regional-events.json with its own world id and its own source was checked against that source by hand.
+// Its place, area and dates win over anything a feed or listing says. A symbol, so it is never written to the feed.
+const CURATED = Symbol("curated");
+
 export function regionalSeedEntries(seed) {
   const fallbackUrl = String(seed?.source?.url || "").trim();
   return (Array.isArray(seed?.events) ? seed.events : []).map(event => {
@@ -273,7 +276,8 @@ export function regionalSeedEntries(seed) {
     const url = String(sourceObject?.url || event?.url || fallbackUrl).trim();
     return {
       name: event.name, place: event.place, area: event.area, scope: event.scope || "regional",
-      mode: event.mode || "", start: event.start, end: event.end, datesKnown: true, url, source, worldId: event.worldId || ""
+      mode: event.mode || "", start: event.start, end: event.end, datesKnown: true, url, source, worldId: event.worldId || "",
+      ...(sourceObject && event.worldId ? { curated: true } : {})
     };
   });
 }
@@ -312,18 +316,36 @@ function separateBattlePages(a,b) {
 
 // Two places that name different cities, whatever their venues or dates: "Chicago, USA" and "Gwangju, South Korea
 // (National Gwangju Science Museum)". The venue in brackets is left out, so a word such as "Museum" shared with an event
-// title cannot make two cities look alike. A title that names the other's city still allows the pair.
+// title cannot make two cities look alike. A title that names the other's city still allows the pair. Places on different
+// continents differ even when one is only a country ("South Korea" has no city word to compare).
 function separateCities(a, b) {
   const city = e => dd.placeTokens(String(e.place || "").split("(")[0]);
   const x = city(a), y = city(b), words = e => dd.tokens(e.name);
   const xs = Object.keys(x), ys = Object.keys(y);
-  if (!xs.length || !ys.length || xs.some(k => y[k])) return false;
-  return !xs.some(k => words(b)[k]) && !ys.some(k => words(a)[k]);
+  if (xs.some(k => y[k]) || xs.some(k => words(b)[k]) || ys.some(k => words(a)[k])) return false;
+  const continent = e => e.place && e.area !== "Worldwide" ? String(e.area || "") : "";
+  if (continent(a) && continent(b) && continent(a) !== continent(b)) return true;
+  return !!xs.length && !!ys.length;
+}
+
+// A listing that gives a curated record's own days and place but the year before or after is a typo there
+// ("December 18 to August 31, 2026" for an event ending in August 2027), not a second event.
+function yearTypoOf(curated, entry) {
+  const day = value => String(value || "").slice(5, 10), year = value => +String(value || "").slice(0, 4);
+  const place = String(entry.place || "").trim();
+  return !!place && (place === curated.place || isMoreSpecificPlace(curated.place, place)) &&
+    day(entry.start) === day(curated.start) && day(entry.end) === day(curated.end) &&
+    Math.abs(year(entry.start) - year(curated.start)) === 1;
 }
 
 export function mergeWorld(entries, sources) {
   const out = [];
-  for (const e of entries) {
+  // Pages that give exactly one listing and back exactly one curated record: both describe one event, however the
+  // headline is worded. A page with several stops keeps them apart.
+  const count = list => list.reduce((map, e) => map.set(normUrl(e.url), (map.get(normUrl(e.url)) || 0) + 1), new Map());
+  const listed = count(entries.filter(x => !x.curated)), checked = count(entries.filter(x => x.curated));
+  // Curated records first, so every listing is compared with the checked place and dates.
+  for (const e of [...entries.filter(x => x.curated), ...entries.filter(x => !x.curated)]) {
     const src = worldSourceRecord(e, sources);
     const stableId = typeof e.worldId === "string" && /^w-[a-z0-9-]+$/.test(e.worldId) ? e.worldId : "";
     const hit = out.find(o => {
@@ -331,8 +353,10 @@ export function mergeWorld(entries, sources) {
       if (!similar(o.name, e.name)) return false;
       if (separateCities(o, e)) return false;
       if (!!o.ongoing !== !!e.ongoing) return false; // a ticketed day is not the ongoing activity
-      if (o.name !== e.name && o.sources.some(x => x.url === src.url)) return false;
-      if (o.start && e.start && !(o.start <= (e.end || e.start) && e.start <= (o.end || o.start))) return false;
+      const onePage = o[CURATED] && !e.curated && listed.get(normUrl(e.url)) === 1 && checked.get(normUrl(e.url)) === 1;
+      if (o.name !== e.name && !onePage && o.sources.some(x => x.url === src.url)) return false;
+      if (o.start && e.start && !(o.start <= (e.end || e.start) && e.start <= (o.end || o.start)) &&
+        !(o[CURATED] && yearTypoOf(o, e))) return false;
       // A shared series title/date is not enough to merge two distinct destinations.
       // Reuse the app's place-aware identity rule, but only let its explicit location
       // conflicts veto the existing source-title match. Country/city nesting still joins.
@@ -347,6 +371,7 @@ export function mergeWorld(entries, sources) {
         hit.mode = e.mode;
       }
       if (!hit.sources.some(s => s.url === src.url)) hit.sources.push(src);
+      if (hit[CURATED]) continue; // a listing adds its link; the checked facts stay
       if (!hit.start && e.start) { hit.start = e.start; hit.end = e.end; hit.datesKnown = true; }
       else if (hit.start && e.start && hit.datesKnown !== false && e.datesKnown !== false) {
         // Once place, title and overlapping dates have established the SAME
@@ -379,7 +404,7 @@ export function mergeWorld(entries, sources) {
     }
     const slug = stableId || ("w-" + e.name.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 50));
     let id = slug; for (let n = 2; out.some(o => o.id === id); n++) id = slug + "-" + (e.start || n);
-    out.push({ id, name: e.name, place: e.place, area: e.area, scope: e.scope, ...(e.mode ? { mode: e.mode } : {}), start: e.start, end: e.end, datesKnown: e.datesKnown, ...(e.ongoing ? { ongoing: true } : {}), sources: [src] });
+    out.push({ id, name: e.name, place: e.place, area: e.area, scope: e.scope, ...(e.mode ? { mode: e.mode } : {}), start: e.start, end: e.end, datesKnown: e.datesKnown, ...(e.ongoing ? { ongoing: true } : {}), sources: [src], ...(e.curated ? { [CURATED]: true } : {}) });
   }
   return out.map(o => ({ ...o, status: o.sources.some(s => s.id === "official") ? "official" : o.sources.length > 1 ? "corroborated" : "single" }));
 }
@@ -503,7 +528,7 @@ export function keepOldWorld(o, { cutoff, today, now = Date.now(), watchUrls = n
 // The same event kept under two ids (a title changed between runs, two sources worded it differently) becomes one entry.
 // `rules` are the owner's own rulings from data/event-aliases.json. Returns { events, merged: [{ kept, dropped, why }] }.
 export function collapseWorld(world, rules = null) {
-  const rank = e => (e.sources || []).length * 10 + (e.place ? 3 : 0) + (e.status === "official" ? 5 : 0) - String(e.id || "").length / 100;
+  const rank = e => (e[CURATED] ? 1000 : 0) + (e.sources || []).length * 10 + (e.place ? 3 : 0) + (e.status === "official" ? 5 : 0) - String(e.id || "").length / 100;
   const dated = world.filter(w => w.start), merged = [], drop = new Set();
   // Do not collapse an ongoing venue activity with its finite ticketed counterpart.
   const lifecyclePairs = [];
@@ -522,6 +547,7 @@ export function collapseWorld(world, rules = null) {
         k.mode = d.mode;
       }
       for (const s of d.sources || []) if (!(k.sources || []).some(x => x.url === s.url)) (k.sources = k.sources || []).push(s);
+      if (k[CURATED]) { drop.add(d); merged.push({ kept: k.id, dropped: d.id, why }); continue; }
       if (isMoreSpecificPlace(d.place, k.place) && placeDetailScore(d.place) > placeDetailScore(k.place)) {
         k.place = d.place;
         k.area = d.area || k.area;
