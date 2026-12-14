@@ -2,35 +2,6 @@
  "updated": "2026-12-14T11:25:29.451Z",
  "events": [
   {
-   "id": "w-ko-fossil-museum",
-   "name": "Pokémon Fossil Museum: Gwangju",
-   "place": "South Korea",
-   "area": "Asia",
-   "scope": "regional",
-   "start": "2025-12-18",
-   "end": "2027-04-11",
-   "datesKnown": true,
-   "sources": [
-    {
-     "id": "hub",
-     "name": "Pokémon GO Hub",
-     "url": "https://pokemongohub.net/post/event/pokemon-fossil-museum-in-gwangju-korea-exclusive-event/"
-    },
-    {
-     "id": "serebii",
-     "name": "Serebii",
-     "url": "https://www.serebii.net/pokemongo/reallifeevents.shtml"
-    },
-    {
-     "id": "official",
-     "name": "Pokémon GO (official)",
-     "url": "https://pokemongo.com/ko/news/ko-fossil-museum/"
-    }
-   ],
-   "status": "official",
-   "seen": "2026-12-14"
-  },
-  {
    "id": "w-pokemon-fossil-museum-2026",
    "name": "Pokémon Fossil Museum: Chicago",
    "place": "Chicago, USA",
@@ -1063,6 +1034,30 @@
      "id": "official",
      "name": "Pokémon GO (official)",
      "url": "https://pokemongo.com/news/pokemon-run-30-2026/"
+    }
+   ],
+   "status": "official",
+   "seen": "2026-12-14"
+  },
+  {
+   "id": "w-ko-fossil-museum",
+   "name": "Pokémon Fossil Museum: Gwangju",
+   "place": "Gwangju, South Korea (National Gwangju Science Museum)",
+   "area": "Asia",
+   "scope": "regional",
+   "start": "2026-12-18",
+   "end": "2027-08-31",
+   "datesKnown": true,
+   "sources": [
+    {
+     "id": "official",
+     "name": "Pokémon GO (official)",
+     "url": "https://pokemongo.com/ko/news/ko-fossil-museum/"
+    },
+    {
+     "id": "hub",
+     "name": "Pokémon GO Hub",
+     "url": "https://pokemongohub.net/post/event/pokemon-fossil-museum-in-gwangju-korea-exclusive-event/"
     }
    ],
    "status": "official",
