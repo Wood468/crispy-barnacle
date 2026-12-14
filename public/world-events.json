@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T11:25:29.451Z",
+ "updated": "2026-12-14T11:46:13.590Z",
  "events": [
   {
    "id": "w-pokemon-fossil-museum-2026",
@@ -59,13 +59,13 @@
    "seen": "2026-11-18"
   },
   {
-   "id": "w-pok-mon-30th-anniversary-mall-exploration-ombak-kl",
-   "name": "Pokémon 30th Anniversary Mall Exploration: Ombak KLCC",
-   "place": "Malaysia (Ombak KLCC)",
+   "id": "w-pok-mon-30th-anniversary-mall-exploration-sm-mall-",
+   "name": "Mall Exploration: Mall of Asia, Manila",
+   "place": "Philippines (SM Mall of Asia)",
    "area": "Asia",
    "scope": "regional",
    "start": "2026-10-01",
-   "end": "2026-12-31",
+   "end": "2027-01-31",
    "datesKnown": true,
    "sources": [
     {
@@ -78,13 +78,13 @@
    "seen": "2026-12-14"
   },
   {
-   "id": "w-pok-mon-30th-anniversary-mall-exploration-sm-mall-",
-   "name": "Mall Exploration: Mall of Asia, Manila",
-   "place": "Philippines (SM Mall of Asia)",
+   "id": "w-pok-mon-30th-anniversary-mall-exploration-ombak-kl",
+   "name": "Pokémon 30th Anniversary Mall Exploration: Ombak KLCC",
+   "place": "Malaysia (Ombak KLCC)",
    "area": "Asia",
    "scope": "regional",
    "start": "2026-10-01",
-   "end": "2027-01-31",
+   "end": "2026-12-31",
    "datesKnown": true,
    "sources": [
     {
@@ -371,6 +371,26 @@
    "seen": "2026-12-14"
   },
   {
+   "id": "w-celebrate-the-festival-of-lights-with-the-return-o",
+   "name": "Festival of Lights",
+   "place": "India",
+   "area": "Asia",
+   "scope": "regional",
+   "mode": "in-game",
+   "start": "2026-11-06",
+   "end": "2026-11-08",
+   "datesKnown": true,
+   "sources": [
+    {
+     "id": "official",
+     "name": "Pokémon GO (official)",
+     "url": "https://pokemongo.com/news/festival-of-lights-2026/"
+    }
+   ],
+   "status": "official",
+   "seen": "2026-12-14"
+  },
+  {
    "id": "w-go-wild-area-2026-sendai-tohoku",
    "name": "GO Wild Area 2026 Sendai Tohoku",
    "place": "Sendai and Tohoku, Japan",
@@ -394,26 +414,6 @@
      "id": "serebii",
      "name": "Serebii",
      "url": "https://www.serebii.net/pokemongo/reallifeevents.shtml"
-    }
-   ],
-   "status": "official",
-   "seen": "2026-12-14"
-  },
-  {
-   "id": "w-celebrate-the-festival-of-lights-with-the-return-o",
-   "name": "Festival of Lights",
-   "place": "India",
-   "area": "Asia",
-   "scope": "regional",
-   "mode": "in-game",
-   "start": "2026-11-06",
-   "end": "2026-11-08",
-   "datesKnown": true,
-   "sources": [
-    {
-     "id": "official",
-     "name": "Pokémon GO (official)",
-     "url": "https://pokemongo.com/news/festival-of-lights-2026/"
     }
    ],
    "status": "official",
@@ -479,25 +479,6 @@
    "seen": "2026-11-05"
   },
   {
-   "id": "w-pok-mon-run-30-singapore",
-   "name": "Pokémon RUN 30: Singapore",
-   "place": "Singapore (The Kallang)",
-   "area": "Asia",
-   "scope": "regional",
-   "start": "2026-11-07",
-   "end": "2026-11-08",
-   "datesKnown": true,
-   "sources": [
-    {
-     "id": "official",
-     "name": "Pokémon GO (official)",
-     "url": "https://pokemongo.com/news/pokemon-run-30-2026/"
-    }
-   ],
-   "status": "official",
-   "seen": "2026-12-14"
-  },
-  {
    "id": "w-pok-mon-30th-anniversary-mall-exploration-changi-a",
    "name": "Mall Exploration: Changi Airport",
    "place": "Singapore (Changi Airport)",
@@ -511,6 +492,25 @@
      "id": "official",
      "name": "Pokémon GO (official)",
      "url": "https://pokemongo.com/news/apac-mall-exploration-2026/"
+    }
+   ],
+   "status": "official",
+   "seen": "2026-12-14"
+  },
+  {
+   "id": "w-pok-mon-run-30-singapore",
+   "name": "Pokémon RUN 30: Singapore",
+   "place": "Singapore (The Kallang)",
+   "area": "Asia",
+   "scope": "regional",
+   "start": "2026-11-07",
+   "end": "2026-11-08",
+   "datesKnown": true,
+   "sources": [
+    {
+     "id": "official",
+     "name": "Pokémon GO (official)",
+     "url": "https://pokemongo.com/news/pokemon-run-30-2026/"
     }
    ],
    "status": "official",
@@ -845,25 +845,6 @@
    "seen": "2026-12-07"
   },
   {
-   "id": "w-pok-mon-30th-anniversary-mall-exploration-sm-north",
-   "name": "Pokémon 30th Anniversary Mall Exploration: SM North EDSA",
-   "place": "Philippines (SM North EDSA)",
-   "area": "Asia",
-   "scope": "regional",
-   "start": "2026-12-10",
-   "end": "2027-01-03",
-   "datesKnown": true,
-   "sources": [
-    {
-     "id": "official",
-     "name": "Pokémon GO (official)",
-     "url": "https://pokemongo.com/news/apac-mall-exploration-2026/"
-    }
-   ],
-   "status": "official",
-   "seen": "2026-12-14"
-  },
-  {
    "id": "w-pikachus-indonesia-journey-jakarta",
    "name": "Pikachu's Indonesia Journey: Jakarta",
    "place": "Jakarta, Indonesia (Central Park Mall 1 & 2)",
@@ -877,6 +858,25 @@
      "id": "official",
      "name": "Pokémon GO (official)",
      "url": "https://pokemongo.com/news/pikachus-indonesia-journey-2026/"
+    }
+   ],
+   "status": "official",
+   "seen": "2026-12-14"
+  },
+  {
+   "id": "w-pok-mon-30th-anniversary-mall-exploration-sm-north",
+   "name": "Pokémon 30th Anniversary Mall Exploration: SM North EDSA",
+   "place": "Philippines (SM North EDSA)",
+   "area": "Asia",
+   "scope": "regional",
+   "start": "2026-12-10",
+   "end": "2027-01-03",
+   "datesKnown": true,
+   "sources": [
+    {
+     "id": "official",
+     "name": "Pokémon GO (official)",
+     "url": "https://pokemongo.com/news/apac-mall-exploration-2026/"
     }
    ],
    "status": "official",
@@ -1277,25 +1277,6 @@
    "seen": "2026-12-10"
   },
   {
-   "id": "w-pok-mon-run-30-hong-kong",
-   "name": "Pokémon RUN 30: Hong Kong",
-   "place": "Hong Kong (Science Park)",
-   "area": "Asia",
-   "scope": "regional",
-   "start": "2027-01-23",
-   "end": "2027-01-24",
-   "datesKnown": true,
-   "sources": [
-    {
-     "id": "official",
-     "name": "Pokémon GO (official)",
-     "url": "https://pokemongo.com/news/pokemon-run-30-2026/"
-    }
-   ],
-   "status": "official",
-   "seen": "2026-12-14"
-  },
-  {
    "id": "w-pok-xciting-manila",
    "name": "PokéXciting!: Manila",
    "place": "Manila, Philippines (SM Mall of Asia surroundings)",
@@ -1309,6 +1290,25 @@
      "id": "official",
      "name": "Pokémon GO (official)",
      "url": "https://pokemongo.com/news/event-apac-30th-anniversary-2026/"
+    }
+   ],
+   "status": "official",
+   "seen": "2026-12-14"
+  },
+  {
+   "id": "w-pok-mon-run-30-hong-kong",
+   "name": "Pokémon RUN 30: Hong Kong",
+   "place": "Hong Kong (Science Park)",
+   "area": "Asia",
+   "scope": "regional",
+   "start": "2027-01-23",
+   "end": "2027-01-24",
+   "datesKnown": true,
+   "sources": [
+    {
+     "id": "official",
+     "name": "Pokémon GO (official)",
+     "url": "https://pokemongo.com/news/pokemon-run-30-2026/"
     }
    ],
    "status": "official",
