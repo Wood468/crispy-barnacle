@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-14T07:56:10.466Z",
+ "updated": "2026-12-14T14:06:08.825Z",
  "status": [
   {
    "id": "hub",
    "state": "ok",
-   "items": 7
+   "items": 8
   },
   {
    "id": "miners-assets",
@@ -18,11 +18,11 @@
   },
   {
    "id": "youtube-pogo",
-   "state": "error",
-   "note": "HTTP 503"
+   "state": "ok",
+   "items": 0
   }
  ],
- "gaps": 1,
+ "gaps": 2,
  "items": [
   {
    "source": "hub",
@@ -40,6 +40,20 @@
     "Popplio",
     "Aipom",
     "Abra"
+   ]
+  },
+  {
+   "source": "hub",
+   "trust": "community",
+   "title": "Treecko Community Day Classic (January 2027)",
+   "link": "https://pokemongohub.net/post/event/treecko-community-day-classic-january-2027/",
+   "date": "2026-12-14T09:22:07.000Z",
+   "summary": "Pokémon GO January 2027 Community Day Classic features Treecko, the Wood Gecko Pokémon! It returns with its exclusive move, Frenzy Plant, for Sceptile. Join the event on Saturday, January 2, 2027, fro",
+   "pokemon": [
+    "Treecko"
+   ],
+   "notInOurData": [
+    "Treecko"
    ]
   },
   {

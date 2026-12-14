@@ -1,16 +1,11 @@
 {
- "updated": "2026-12-14T07:56:10.495Z",
- "claims": 15,
- "official": 15,
+ "updated": "2026-12-14T14:06:08.861Z",
+ "claims": 16,
+ "official": 16,
  "communityOnly": 0,
  "unsourced": 0,
  "score": 100,
  "issues": [
-  {
-   "event": "splash26",
-   "issue": "costume squirtle|party hat has no picture and is not tracked as missing",
-   "level": "warn"
-  },
   {
    "event": "clone",
    "issue": "costume pikachu|clone is described as shiny-capable but has no shiny picture",
@@ -38,13 +33,13 @@
   },
   {
    "event": "winter26",
-   "issue": "costume tangela|holiday attire has no picture and is not tracked as missing",
-   "level": "warn"
+   "issue": "costume tangela|holiday attire still has no picture; event starts 2026-12-22",
+   "level": "info"
   },
   {
    "event": "winter26",
-   "issue": "costume tangrowth|holiday attire has no picture and is not tracked as missing",
-   "level": "warn"
+   "issue": "costume tangrowth|holiday attire still has no picture; event starts 2026-12-22",
+   "level": "info"
   },
   {
    "event": "winter26",
@@ -53,33 +48,28 @@
   },
   {
    "event": "winter26",
-   "issue": "costume clodsire|holiday attire has no picture and is not tracked as missing",
-   "level": "warn"
+   "issue": "costume clodsire|holiday attire still has no picture; event starts 2026-12-22",
+   "level": "info"
   },
   {
    "event": "winter26",
-   "issue": "costume delibird|holiday ribbon has no picture and is not tracked as missing",
-   "level": "warn"
+   "issue": "costume delibird|holiday ribbon still has no picture; event starts 2026-12-22",
+   "level": "info"
   },
   {
    "event": "winter26",
-   "issue": "costume dedenne|holiday attire has no picture and is not tracked as missing",
-   "level": "warn"
+   "issue": "costume wooloo|holiday attire still has no picture; event starts 2026-12-22",
+   "level": "info"
   },
   {
    "event": "winter26",
-   "issue": "costume wooloo|holiday attire has no picture and is not tracked as missing",
-   "level": "warn"
+   "issue": "costume sudowoodo|holiday attire still has no picture; event starts 2026-12-22",
+   "level": "info"
   },
   {
    "event": "winter26",
-   "issue": "costume sudowoodo|holiday attire has no picture and is not tracked as missing",
-   "level": "warn"
-  },
-  {
-   "event": "winter26",
-   "issue": "costume charjabug|holiday attire has no picture and is not tracked as missing",
-   "level": "warn"
+   "issue": "costume charjabug|holiday attire still has no picture; event starts 2026-12-22",
+   "level": "info"
   }
  ]
 }

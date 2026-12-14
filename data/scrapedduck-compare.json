@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T07:56:10.676Z",
+ "updated": "2026-12-14T14:06:08.979Z",
  "state": "ok",
  "scrapedDuckEvents": 60,
  "missingHere": [
@@ -32,13 +32,13 @@
    "start": "2026-07-28"
   },
   {
-   "id": "w-pok-mon-30th-anniversary-mall-exploration-ombak-kl",
-   "name": "Pokémon 30th Anniversary Mall Exploration: Ombak KLCC",
+   "id": "w-pok-mon-30th-anniversary-mall-exploration-sm-mall-",
+   "name": "Mall Exploration: Mall of Asia, Manila",
    "start": "2026-10-01"
   },
   {
-   "id": "w-pok-mon-30th-anniversary-mall-exploration-sm-mall-",
-   "name": "Mall Exploration: Mall of Asia, Manila",
+   "id": "w-pok-mon-30th-anniversary-mall-exploration-ombak-kl",
+   "name": "Pokémon 30th Anniversary Mall Exploration: Ombak KLCC",
    "start": "2026-10-01"
   },
   {
@@ -117,13 +117,13 @@
    "start": "2026-12-07"
   },
   {
-   "id": "w-pok-mon-30th-anniversary-mall-exploration-sm-north",
-   "name": "Pokémon 30th Anniversary Mall Exploration: SM North EDSA",
+   "id": "w-pikachus-indonesia-journey-jakarta",
+   "name": "Pikachu's Indonesia Journey: Jakarta",
    "start": "2026-12-10"
   },
   {
-   "id": "w-pikachus-indonesia-journey-jakarta",
-   "name": "Pikachu's Indonesia Journey: Jakarta",
+   "id": "w-pok-mon-30th-anniversary-mall-exploration-sm-north",
+   "name": "Pokémon 30th Anniversary Mall Exploration: SM North EDSA",
    "start": "2026-12-10"
   },
   {
@@ -187,13 +187,13 @@
    "start": "2027-01-15"
   },
   {
-   "id": "w-pok-mon-run-30-hong-kong",
-   "name": "Pokémon RUN 30: Hong Kong",
+   "id": "w-pok-xciting-manila",
+   "name": "PokéXciting!: Manila",
    "start": "2027-01-23"
   },
   {
-   "id": "w-pok-xciting-manila",
-   "name": "PokéXciting!: Manila",
+   "id": "w-pok-mon-run-30-hong-kong",
+   "name": "Pokémon RUN 30: Hong Kong",
    "start": "2027-01-23"
   }
  ],
