@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T18:33:05.150Z",
+ "updated": "2026-12-14T11:18:24.655Z",
  "pictures": {
   "pikachu|astronaut": "/img/ext/25-pikachu-astronaut-00a1fb21.png",
   "pikachu|marathon visor": "/img/ext/025-marathon-8cf5be7d.png",
@@ -21,7 +21,9 @@
   "pikachu|clone": "/img/ext/025-clone-8e9a5822.png",
   "venusaur|clone": "/img/ext/003-clone-6a799d67.png",
   "charizard|clone": "/img/ext/006-clone-132b55ed.png",
-  "blastoise|clone": "/img/ext/009-clone-4c73c058.png"
+  "blastoise|clone": "/img/ext/009-clone-4c73c058.png",
+  "squirtle|party hat": "/img/ext/007-partyhat-291dcf8f.png",
+  "dedenne|holiday attire": "/img/ext/702-holiday-8ca73746.png"
  },
  "shiny": {
   "pikachu|marathon visor": "/img/ext/025-marathon-a1644171.png",
@@ -39,7 +41,9 @@
   "rowlet|halloween costume": "/img/ext/722-halloween-31fd907e.png",
   "gengar|spooky festival": "/img/ext/094-spooky-ed20e663.png",
   "zubat|top hat": "/img/ext/041-tophat-763a8377.png",
-  "toxtricity|low key form": "/img/ext/849-l-592c6fef.png"
+  "toxtricity|low key form": "/img/ext/849-l-592c6fef.png",
+  "squirtle|party hat": "/img/ext/007-partyhat-d385775c.png",
+  "dedenne|holiday attire": "/img/ext/702-holiday-8ee017c8.png"
  },
  "gmax": {
   "gigantamax duraludon": "/img/ext/884-gi-fc4c7ccd.png",
@@ -105,6 +109,14 @@
   "espeon (sun scarf)|sun scarf (no dex number)",
   "umbreon (moon scarf)|moon scarf (no dex number)",
   "mewtwo|armored",
+  "tangela|holiday attire",
+  "tangrowth|holiday attire",
+  "paldean wooper|holiday attire (no dex number)",
+  "clodsire|holiday attire",
+  "delibird|holiday ribbon",
+  "wooloo|holiday attire",
+  "sudowoodo|holiday attire",
+  "charjabug|holiday attire",
   "geminids. minior|green core (no dex number)",
   "toxtricity|amped form"
  ]

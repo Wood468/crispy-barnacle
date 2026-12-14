@@ -1,8 +1,19 @@
 {
- "updated": "2026-12-13T21:05:59.225Z",
- "worldSnapshotUpdated": "2026-12-13T20:35:27.535Z",
+ "updated": "2026-12-14T11:18:16.127Z",
+ "worldSnapshotUpdated": "2026-12-14T11:18:14.753Z",
  "applied": true,
- "joinedThisRun": [],
+ "joinedThisRun": [
+  {
+   "kept": "w-pok-mon-jet-red-collaboration",
+   "dropped": "w-pokemon-jet-red-collaboration-event",
+   "why": "same event"
+  },
+  {
+   "kept": "w-pikachus-indonesia-journey-jakarta",
+   "dropped": "w-celebrate-pikachu-s-indonesia-journey-with-pikachu",
+   "why": "same event"
+  }
+ ],
  "same": [],
  "crossList": [
   {

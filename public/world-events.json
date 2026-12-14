@@ -1,6 +1,35 @@
 {
- "updated": "2026-12-13T20:35:27.535Z",
+ "updated": "2026-12-14T11:18:14.753Z",
  "events": [
+  {
+   "id": "w-ko-fossil-museum",
+   "name": "Pokémon Fossil Museum: Gwangju",
+   "place": "South Korea",
+   "area": "Asia",
+   "scope": "regional",
+   "start": "2025-12-18",
+   "end": "2027-04-11",
+   "datesKnown": true,
+   "sources": [
+    {
+     "id": "hub",
+     "name": "Pokémon GO Hub",
+     "url": "https://pokemongohub.net/post/event/pokemon-fossil-museum-in-gwangju-korea-exclusive-event/"
+    },
+    {
+     "id": "serebii",
+     "name": "Serebii",
+     "url": "https://www.serebii.net/pokemongo/reallifeevents.shtml"
+    },
+    {
+     "id": "official",
+     "name": "Pokémon GO (official)",
+     "url": "https://pokemongo.com/ko/news/ko-fossil-museum/"
+    }
+   ],
+   "status": "official",
+   "seen": "2026-12-14"
+  },
   {
    "id": "w-pokemon-fossil-museum-2026",
    "name": "Pokémon Fossil Museum: Chicago",
@@ -18,7 +47,7 @@
     }
    ],
    "status": "single",
-   "seen": "2026-12-13"
+   "seen": "2026-12-14"
   },
   {
    "id": "w-pok-mon-jet-red-collaboration",
@@ -37,7 +66,7 @@
     }
    ],
    "status": "single",
-   "seen": "2026-12-13"
+   "seen": "2026-12-14"
   },
   {
    "id": "w-pokemon-x-adidas",
@@ -75,7 +104,7 @@
     }
    ],
    "status": "official",
-   "seen": "2026-12-13"
+   "seen": "2026-12-14"
   },
   {
    "id": "w-pok-mon-30th-anniversary-mall-exploration-sm-mall-",
@@ -118,7 +147,7 @@
     }
    ],
    "status": "official",
-   "seen": "2026-12-13"
+   "seen": "2026-12-14"
   },
   {
    "id": "w-pokemon-go-x-esa-london",
@@ -280,7 +309,7 @@
     }
    ],
    "status": "official",
-   "seen": "2026-12-13"
+   "seen": "2026-12-14"
   },
   {
    "id": "w-celebrate-the-pok-mon-night-out-events-in-pok-mon-",
@@ -348,7 +377,7 @@
     }
    ],
    "status": "official",
-   "seen": "2026-12-13"
+   "seen": "2026-12-14"
   },
   {
    "id": "w-pok-mon-go-stamp-rally-mexico-city",
@@ -368,7 +397,56 @@
     }
    ],
    "status": "official",
-   "seen": "2026-12-13"
+   "seen": "2026-12-14"
+  },
+  {
+   "id": "w-go-wild-area-2026-sendai-tohoku",
+   "name": "GO Wild Area 2026 Sendai Tohoku",
+   "place": "Sendai and Tohoku, Japan",
+   "area": "Asia",
+   "scope": "regional",
+   "start": "2026-11-06",
+   "end": "2026-11-08",
+   "datesKnown": true,
+   "sources": [
+    {
+     "id": "official",
+     "name": "Pokémon GO (official)",
+     "url": "https://pokemongo.com/en/gowildarea/sendai"
+    },
+    {
+     "id": "leekduck",
+     "name": "Leek Duck",
+     "url": "https://leekduck.com/events/pokemon-go-wild-area-2026-sendai-japan/"
+    },
+    {
+     "id": "serebii",
+     "name": "Serebii",
+     "url": "https://www.serebii.net/pokemongo/reallifeevents.shtml"
+    }
+   ],
+   "status": "official",
+   "seen": "2026-12-14"
+  },
+  {
+   "id": "w-celebrate-the-festival-of-lights-with-the-return-o",
+   "name": "Festival of Lights",
+   "place": "India",
+   "area": "Asia",
+   "scope": "regional",
+   "mode": "in-game",
+   "start": "2026-11-06",
+   "end": "2026-11-08",
+   "datesKnown": true,
+   "sources": [
+    {
+     "id": "official",
+     "name": "Pokémon GO (official)",
+     "url": "https://pokemongo.com/news/festival-of-lights-2026/"
+    }
+   ],
+   "status": "official",
+   "seen": "2026-12-14"
   },
   {
    "id": "w-mexico-city-go-wild-area-2026",
@@ -404,55 +482,6 @@
      "id": "serebii",
      "name": "Serebii",
      "url": "https://www.serebii.net/pokemongo/reallifeevents.shtml"
-    }
-   ],
-   "status": "official",
-   "seen": "2026-12-13"
-  },
-  {
-   "id": "w-go-wild-area-2026-sendai-tohoku",
-   "name": "GO Wild Area 2026 Sendai Tohoku",
-   "place": "Sendai and Tohoku, Japan",
-   "area": "Asia",
-   "scope": "regional",
-   "start": "2026-11-06",
-   "end": "2026-11-08",
-   "datesKnown": true,
-   "sources": [
-    {
-     "id": "official",
-     "name": "Pokémon GO (official)",
-     "url": "https://pokemongo.com/en/gowildarea/sendai"
-    },
-    {
-     "id": "leekduck",
-     "name": "Leek Duck",
-     "url": "https://leekduck.com/events/pokemon-go-wild-area-2026-sendai-japan/"
-    },
-    {
-     "id": "serebii",
-     "name": "Serebii",
-     "url": "https://www.serebii.net/pokemongo/reallifeevents.shtml"
-    }
-   ],
-   "status": "official",
-   "seen": "2026-12-13"
-  },
-  {
-   "id": "w-celebrate-the-festival-of-lights-with-the-return-o",
-   "name": "Festival of Lights",
-   "place": "India",
-   "area": "Asia",
-   "scope": "regional",
-   "mode": "in-game",
-   "start": "2026-11-06",
-   "end": "2026-11-08",
-   "datesKnown": true,
-   "sources": [
-    {
-     "id": "official",
-     "name": "Pokémon GO (official)",
-     "url": "https://pokemongo.com/news/festival-of-lights-2026/"
     }
    ],
    "status": "official",
@@ -495,7 +524,7 @@
     }
    ],
    "status": "official",
-   "seen": "2026-12-13"
+   "seen": "2026-12-14"
   },
   {
    "id": "w-pok-mon-30th-anniversary-mall-exploration-changi-a",
@@ -533,7 +562,7 @@
     }
    ],
    "status": "official",
-   "seen": "2026-12-13"
+   "seen": "2026-12-14"
   },
   {
    "id": "w-pok-xciting-lands-at-changi-airport-and-jewel-get-",
@@ -609,7 +638,7 @@
     }
    ],
    "status": "official",
-   "seen": "2026-12-13"
+   "seen": "2026-12-14"
   },
   {
    "id": "w-gowildarea-global-osaka-gameplay-update",
@@ -728,7 +757,7 @@
     }
    ],
    "status": "official",
-   "seen": "2026-12-13"
+   "seen": "2026-12-14"
   },
   {
    "id": "w-pok-mon-run-30-malaysia",
@@ -747,7 +776,7 @@
     }
    ],
    "status": "official",
-   "seen": "2026-12-13"
+   "seen": "2026-12-14"
   },
   {
    "id": "w-summer-splash-southern-hemisphere",
@@ -861,7 +890,7 @@
     }
    ],
    "status": "official",
-   "seen": "2026-12-13"
+   "seen": "2026-12-14"
   },
   {
    "id": "w-pikachus-indonesia-journey-jakarta",
@@ -1037,25 +1066,6 @@
     }
    ],
    "status": "official",
-   "seen": "2026-12-13"
-  },
-  {
-   "id": "w-ko-fossil-museum",
-   "name": "Pokémon Fossil Museum: Gwangju",
-   "place": "Gwangju, South Korea (National Gwangju Science Museum)",
-   "area": "Asia",
-   "scope": "regional",
-   "start": "2026-12-18",
-   "end": "2027-08-31",
-   "datesKnown": true,
-   "sources": [
-    {
-     "id": "official",
-     "name": "Pokémon GO (official)",
-     "url": "https://pokemongo.com/ko/news/ko-fossil-museum/"
-    }
-   ],
-   "status": "official",
    "seen": "2026-12-14"
   },
   {
@@ -1132,7 +1142,7 @@
     }
    ],
    "status": "official",
-   "seen": "2026-12-13"
+   "seen": "2026-12-14"
   },
   {
    "id": "w-january-communitydayclassic2027",
@@ -1171,7 +1181,7 @@
     }
    ],
    "status": "official",
-   "seen": "2026-12-13"
+   "seen": "2026-12-14"
   },
   {
    "id": "w-pok-mon-30th-anniversary-mall-exploration-centralw",
@@ -1190,7 +1200,7 @@
     }
    ],
    "status": "official",
-   "seen": "2026-12-13"
+   "seen": "2026-12-14"
   },
   {
    "id": "w-super-mega-raid-day-january",
@@ -1249,7 +1259,7 @@
     }
    ],
    "status": "official",
-   "seen": "2026-12-13"
+   "seen": "2026-12-14"
   },
   {
    "id": "w-january-communityday2027",
@@ -1291,6 +1301,25 @@
    "seen": "2026-12-14"
   },
   {
+   "id": "w-pok-xciting-manila",
+   "name": "PokéXciting!: Manila",
+   "place": "Manila, Philippines (SM Mall of Asia surroundings)",
+   "area": "Asia",
+   "scope": "regional",
+   "start": "2027-01-23",
+   "end": "2027-01-24",
+   "datesKnown": true,
+   "sources": [
+    {
+     "id": "official",
+     "name": "Pokémon GO (official)",
+     "url": "https://pokemongo.com/news/event-apac-30th-anniversary-2026/"
+    }
+   ],
+   "status": "official",
+   "seen": "2026-12-14"
+  },
+  {
    "id": "w-max-battle-day-january",
    "name": "Max Battle Day January",
    "place": "",
@@ -1309,25 +1338,6 @@
    ],
    "status": "single",
    "seen": "2026-12-10"
-  },
-  {
-   "id": "w-pok-xciting-manila",
-   "name": "PokéXciting!: Manila",
-   "place": "Manila, Philippines (SM Mall of Asia surroundings)",
-   "area": "Asia",
-   "scope": "regional",
-   "start": "2027-01-23",
-   "end": "2027-01-24",
-   "datesKnown": true,
-   "sources": [
-    {
-     "id": "official",
-     "name": "Pokémon GO (official)",
-     "url": "https://pokemongo.com/news/event-apac-30th-anniversary-2026/"
-    }
-   ],
-   "status": "official",
-   "seen": "2026-12-14"
   },
   {
    "id": "w-super-mega-raid-day-january-30",
@@ -1366,7 +1376,7 @@
     }
    ],
    "status": "official",
-   "seen": "2026-12-13"
+   "seen": "2026-12-14"
   },
   {
    "id": "w-february-communityday2027",
@@ -1382,26 +1392,6 @@
      "id": "leekduck",
      "name": "Leek Duck",
      "url": "https://leekduck.com/events/february-communityday2027/",
-     "auto": true
-    }
-   ],
-   "status": "single",
-   "seen": "2026-12-10"
-  },
-  {
-   "id": "w-raid-day-february",
-   "name": "Raid Day February",
-   "place": "",
-   "area": "Worldwide",
-   "scope": "global",
-   "start": "2027-02-13",
-   "end": "2027-02-13",
-   "datesKnown": true,
-   "sources": [
-    {
-     "id": "leekduck",
-     "name": "Leek Duck",
-     "url": "https://leekduck.com/events/raid-day-february-2027/",
      "auto": true
     }
    ],
@@ -1428,6 +1418,26 @@
    "seen": "2026-12-14"
   },
   {
+   "id": "w-raid-day-february",
+   "name": "Raid Day February",
+   "place": "",
+   "area": "Worldwide",
+   "scope": "global",
+   "start": "2027-02-13",
+   "end": "2027-02-13",
+   "datesKnown": true,
+   "sources": [
+    {
+     "id": "leekduck",
+     "name": "Leek Duck",
+     "url": "https://leekduck.com/events/raid-day-february-2027/",
+     "auto": true
+    }
+   ],
+   "status": "single",
+   "seen": "2026-12-10"
+  },
+  {
    "id": "w-save-the-date-pok-mon-go-tour-2027",
    "name": "Pokémon GO Tour 2027: Kaohsiung",
    "place": "Kaohsiung, Taiwan",
@@ -1444,7 +1454,7 @@
     }
    ],
    "status": "official",
-   "seen": "2026-12-13"
+   "seen": "2026-12-14"
   },
   {
    "id": "w-pokemon-go-tour-2027-los-angeles",
@@ -1482,7 +1492,7 @@
     }
    ],
    "status": "official",
-   "seen": "2026-12-13"
+   "seen": "2026-12-14"
   },
   {
    "id": "w-pokemon-go-tour-2027-global",
@@ -1520,7 +1530,7 @@
     }
    ],
    "status": "official",
-   "seen": "2026-12-13"
+   "seen": "2026-12-14"
   },
   {
    "id": "w-go-wild-area-stamp-rally-details",

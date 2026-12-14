@@ -31,7 +31,7 @@
   ]
  },
  "counts": {
-  "entries": 95,
+  "entries": 99,
   "visuallyConfirmed": 8
  },
  "entries": {
@@ -518,6 +518,26 @@
    "sha256": "c4f0b55a0cd3284b06615a338e299221511b909746509aa077af466f9732ea1c",
    "bytes": 27095
   },
+  "702|normal|costume|holiday-attire|regular": {
+   "status": "approved",
+   "url": "/img/ext/702-holiday-8ca73746.png",
+   "source": "legacy",
+   "review": "legacy-live-not-reviewed",
+   "rights": "Existing repository policy; not re-reviewed by the manifest pipeline.",
+   "sha256": "9b076c89507d9806d9fba55fd29f99509b46643084e4d77cf8b6d26fe985b021",
+   "bytes": 8020,
+   "label": "holiday attire"
+  },
+  "702|normal|costume|holiday-attire|shiny": {
+   "status": "approved",
+   "url": "/img/ext/702-holiday-8ee017c8.png",
+   "source": "legacy",
+   "review": "legacy-live-not-reviewed",
+   "rights": "Existing repository policy; not re-reviewed by the manifest pipeline.",
+   "sha256": "205c1883fab2474c90a8bf349397328032d3f102556d6914d2078a082643a8b3",
+   "bytes": 7958,
+   "label": "holiday attire"
+  },
   "722|normal|costume|halloween-costume|regular": {
    "status": "approved",
    "url": "/img/ext/722-halloween-293d67e9.png",
@@ -677,6 +697,26 @@
    "sha256": "633f40d921a37f39a5a9495c054ef2168607637c11dde5c9d441912c24f55e0d",
    "bytes": 6610,
    "label": "yellow core"
+  },
+  "7|normal|costume|party-hat|regular": {
+   "status": "approved",
+   "url": "/img/ext/007-partyhat-291dcf8f.png",
+   "source": "legacy",
+   "review": "legacy-live-not-reviewed",
+   "rights": "Existing repository policy; not re-reviewed by the manifest pipeline.",
+   "sha256": "8de7a378cfe20e57075d2d5fcf175df55b8035ef738990ce0b85266a9398023f",
+   "bytes": 9695,
+   "label": "party hat"
+  },
+  "7|normal|costume|party-hat|shiny": {
+   "status": "approved",
+   "url": "/img/ext/007-partyhat-d385775c.png",
+   "source": "legacy",
+   "review": "legacy-live-not-reviewed",
+   "rights": "Existing repository policy; not re-reviewed by the manifest pipeline.",
+   "sha256": "1e806d19045c479678adae49c4a7d6cdf12cbf091e2fbbba7d105cd6850d6489",
+   "bytes": 10101,
+   "label": "party hat"
   },
   "809|normal|gigantamax||regular": {
    "status": "approved",

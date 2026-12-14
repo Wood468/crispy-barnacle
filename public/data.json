@@ -1433,7 +1433,13 @@
         "More 2 km Eggs from PokéStops"
       ],
       "sourceUrl": "https://pokemongo.com/news/chingling-hatch-day-2026",
-      "source": "Official Pokémon GO announcement"
+      "source": "Official Pokémon GO announcement",
+      "highlights": [
+        {
+          "type": "boosted-shiny",
+          "label": "BOOSTED SHINY · Chingling"
+        }
+      ]
     }
   ],
   "spotlight": [

@@ -1,12 +1,12 @@
 {
- "runAt": "2026-12-13T18:33:02.401Z",
+ "runAt": "2026-12-14T11:18:14.754Z",
  "artworkCoverage": {
-  "selected": 51,
-  "missing": 76,
+  "selected": 50,
+  "missing": 77,
   "legacyUnattributed": 2,
   "bySource": {
-   "Pokémon GO (official)": 35,
-   "Leek Duck": 16
+   "Pokémon GO (official)": 37,
+   "Leek Duck": 13
   },
   "missingEvents": [
    {
@@ -41,7 +41,8 @@
     "id": "minior3",
     "name": "Minior Showers: Geminids",
     "sources": [
-     "https://leekduck.com/events/minior-showers-geminids-2026/"
+     "https://leekduck.com/events/minior-showers-geminids-2026/",
+     "https://pokemongohub.net/post/event/minior-showers-geminids-december-2026/"
     ]
    },
    {
@@ -234,10 +235,31 @@
     ]
    },
    {
+    "id": "leekduck:minior-showers-perseids-2027",
+    "name": "Minior Showers: Perseids 2027",
+    "sources": [
+     "https://leekduck.com/events/minior-showers-perseids-2027/"
+    ]
+   },
+   {
     "id": "official:community-meetups-go-wild-area-2026-details-asia-pacific",
     "name": "Get ready for Pokémon GO Wild Area 2026: Global Community meetups in the Asia-Pacific region!",
     "sources": [
      "https://pokemongo.com/news/community-meetups-go-wild-area-2026-details-asia-pacific/"
+    ]
+   },
+   {
+    "id": "hub:pokemon-go-december-2026-community-day",
+    "name": "December 2026 Community Day: All Pokémon, Bonuses & Moves",
+    "sources": [
+     "https://pokemongohub.net/post/event/pokemon-go-december-2026-community-day/"
+    ]
+   },
+   {
+    "id": "hub:pokemon-fossil-museum-in-gwangju-korea-exclusive-event",
+    "name": "Pokémon Fossil Museum in Gwangju (Korea Exclusive Event)",
+    "sources": [
+     "https://pokemongohub.net/post/event/pokemon-fossil-museum-in-gwangju-korea-exclusive-event/"
     ]
    },
    {
@@ -380,13 +402,6 @@
     "name": "Noibat Spotlight Hour",
     "sources": [
      "https://leekduck.com/events/pokemonspotlighthour2026-11-26/"
-    ]
-   },
-   {
-    "id": "leekduck:minior-showers-perseids-2027",
-    "name": "Minior Showers: Perseids 2027",
-    "sources": [
-     "https://leekduck.com/events/minior-showers-perseids-2027/"
     ]
    },
    {
@@ -539,13 +554,6 @@
      "https://leekduck.com/events/halloween-2026-part-1/",
      "https://leekduck.com/events/halloween-2026-part-2/"
     ]
-   },
-   {
-    "id": "leekduck:pokemonspotlighthour2026-10-29",
-    "name": "Gastly Spotlight Hour",
-    "sources": [
-     "https://leekduck.com/events/pokemonspotlighthour2026-10-29/"
-    ]
    }
   ]
  },
@@ -555,21 +563,21 @@
    "error": ""
   },
   "leekduck": {
-   "listed": 49,
+   "listed": 48,
    "error": ""
   },
   "hub": {
-   "listed": 9,
+   "listed": 10,
    "error": ""
   }
  },
  "pagesRead": 80,
  "events": 129,
- "worldEvents": 75,
- "worldSnapshotUpdated": "2026-12-13T18:33:02.400Z",
+ "worldEvents": 79,
+ "worldSnapshotUpdated": "2026-12-14T11:18:14.753Z",
  "worldIds": [
+  "w-ko-fossil-museum",
   "w-pokemon-fossil-museum-2026",
-  "w-pok-mon-fossil-museum-2026",
   "w-pokemon-jet-red-collaboration-event",
   "w-pok-mon-jet-red-collaboration",
   "w-pokemon-x-adidas",
@@ -588,14 +596,15 @@
   "w-pok-mon-go-dia-de-muertos-2026-mexico-exclusive-ev",
   "w-pok-mon-go-stamp-rally-sendai-and-tohoku",
   "w-pok-mon-go-stamp-rally-mexico-city",
-  "w-mexico-city-go-wild-area-2026",
   "w-go-wild-area-2026-sendai-tohoku",
   "w-celebrate-the-festival-of-lights-with-the-return-o",
+  "w-mexico-city-go-wild-area-2026",
   "w-go-wild-area-gigantamax-machamp-power-up-timed-res",
   "w-pok-mon-run-30-singapore",
   "w-pok-mon-30th-anniversary-mall-exploration-changi-a",
   "w-pok-mon-30th-anniversary-mall-exploration-jewel",
   "w-pok-xciting-lands-at-changi-airport-and-jewel-get-",
+  "w-pok-mon-30th-anniversary-mall-exploration-festival",
   "w-celebrate-the-pok-mon-night-out-events-in-pok-mon--2026-11-10",
   "w-pok-mon-run-30-new-taipei",
   "w-gowildarea-global-osaka-gameplay-update",
@@ -610,6 +619,7 @@
   "w-summer-splash-buenos-aires",
   "w-summer-splash-rio-de-janeiro",
   "w-summer-splash-santiago",
+  "w-celebrate-pikachu-s-indonesia-journey-with-pikachu",
   "w-pok-mon-30th-anniversary-mall-exploration-sm-north",
   "w-pikachus-indonesia-journey-jakarta",
   "w-ana-blue-pokemon-jet-chubu-centrair",
@@ -620,8 +630,8 @@
   "w-ana-blue-pokemon-jet-kansai",
   "w-ana-blue-pokemon-jet-kobe",
   "w-pok-mon-run-30-jakarta",
-  "w-ko-fossil-museum",
   "w-unwrap-festive-encounters-during-pok-mon-go-s-wint",
+  "w-pokemon-observatory-nagasaki",
   "w-a-ringing-good-time-awaits-on-chingling-hatch-day",
   "w-celebrate-the-start-of-2027-with-pok-mon-go-s-new-",
   "w-january-communitydayclassic2027",
@@ -632,10 +642,12 @@
   "w-pok-mon-30th-anniversary-mall-exploration-sm-marik",
   "w-january-communityday2027",
   "w-pok-mon-run-30-hong-kong",
+  "w-pok-xciting-manila",
   "w-max-battle-day-january",
   "w-super-mega-raid-day-january-30",
   "w-pok-mon-30th-anniversary-mall-exploration-sm-seasi",
   "w-february-communityday2027",
+  "w-pok-xciting-bangkok",
   "w-raid-day-february",
   "w-save-the-date-pok-mon-go-tour-2027",
   "w-pokemon-go-tour-2027-los-angeles",
@@ -687,11 +699,6 @@
  "unmatchedPages": [
   {
    "source": "official",
-   "title": "Enjoy summer in the Southern Hemisphere with Water-type Pokémon!",
-   "url": "https://pokemongo.com/news/pokemon-go-summer-splash-2026/"
-  },
-  {
-   "source": "official",
    "title": "Celebrate Pikachu’s Indonesia Journey with Pikachu wearing a batik shirt, Eevee, and Meltan!",
    "url": "https://pokemongo.com/news/pikachus-indonesia-journey-2026/"
   },
@@ -727,28 +734,18 @@
   },
   {
    "source": "official",
-   "title": "Mexico City – GO Wild Area 2026",
-   "url": "https://pokemongo.com/en/gowildarea/mexico-city/"
+   "title": "Pokémon’s 30th anniversary celebration, PokéXciting!, is the most exciting Pokémon party ever!!",
+   "url": "https://pokemongo.com/news/event-apac-30th-anniversary-2026/"
   },
   {
-   "source": "leekduck",
-   "title": "Pokémon GO Wild Area 2026: Mexico City - Leek Duck | Pokémon GO News and Resources",
-   "url": "https://leekduck.com/events/pokemon-go-wild-area-2026-mexico-city/"
+   "source": "official",
+   "title": "화석포켓몬의 세계로 떠나는 특별한 탐험! “포켓몬 화석 박물관 in 광주” 이벤트에서 만나요!",
+   "url": "https://pokemongo.com/ko/news/ko-fossil-museum/"
   },
   {
    "source": "official",
    "title": "Celebrate the start of 2027 with Pokémon GO’s New Year’s event!",
    "url": "https://pokemongo.com/news/new-years-2027/"
-  },
-  {
-   "source": "official",
-   "title": "A ringing good time awaits on Chingling Hatch Day!",
-   "url": "https://pokemongo.com/news/chingling-hatch-day-2026/"
-  },
-  {
-   "source": "official",
-   "title": "Unwrap festive encounters during Pokémon GO’s Winter Holiday event!",
-   "url": "https://pokemongo.com/news/winter-holiday-2026/"
   },
   {
    "source": "official",
@@ -786,9 +783,14 @@
    "url": "https://pokemongo.com/news/gowa_cdmx_additional_info/"
   },
   {
-   "source": "leekduck",
-   "title": "Starly Spotlight Hour - Leek Duck | Pokémon GO News and Resources",
-   "url": "https://leekduck.com/events/pokemonspotlighthour2026-12-10/"
+   "source": "hub",
+   "title": "December 2026 Community Day: All Pokémon, Bonuses & Moves",
+   "url": "https://pokemongohub.net/post/event/pokemon-go-december-2026-community-day/"
+  },
+  {
+   "source": "hub",
+   "title": "Pokémon Fossil Museum in Gwangju (Korea Exclusive Event)",
+   "url": "https://pokemongohub.net/post/event/pokemon-fossil-museum-in-gwangju-korea-exclusive-event/"
   }
  ],
  "intl": {
@@ -867,6 +869,90 @@
  ],
  "gaps": [
   {
+   "event": "Chingling Hatch Day",
+   "field": "bonuses",
+   "missingFrom": [
+    "leekduck"
+   ]
+  },
+  {
+   "event": "Chingling Hatch Day",
+   "field": "research",
+   "missingFrom": [
+    "leekduck"
+   ]
+  },
+  {
+   "event": "Winter Holiday",
+   "field": "moves",
+   "missingFrom": [
+    "leekduck"
+   ]
+  },
+  {
+   "event": "Clone Special Raid Day",
+   "field": "bonuses",
+   "missingFrom": [
+    "leekduck"
+   ]
+  },
+  {
+   "event": "Clone Special Raid Day",
+   "field": "moves",
+   "missingFrom": [
+    "leekduck"
+   ]
+  },
+  {
+   "event": "Pokémon Champions Celebration",
+   "field": "shiny",
+   "missingFrom": [
+    "official"
+   ]
+  },
+  {
+   "event": "Choose Your Path: Daydream Destinations (December)",
+   "field": "research",
+   "missingFrom": [
+    "official"
+   ]
+  },
+  {
+   "event": "Choose Your Path: Daydream Destinations (December)",
+   "field": "dates",
+   "missingFrom": [
+    "leekduck"
+   ]
+  },
+  {
+   "event": "December Community Day",
+   "field": "bonuses",
+   "missingFrom": [
+    "leekduck"
+   ]
+  },
+  {
+   "event": "December Community Day",
+   "field": "shiny",
+   "missingFrom": [
+    "official"
+   ]
+  },
+  {
+   "event": "December Community Day",
+   "field": "tickets",
+   "missingFrom": [
+    "leekduck"
+   ]
+  },
+  {
+   "event": "Minior Showers: Geminids",
+   "field": "bonuses",
+   "missingFrom": [
+    "leekduck"
+   ]
+  },
+  {
    "event": "GO Wild Area: Sendai",
    "field": "bonuses",
    "missingFrom": [
@@ -930,76 +1016,6 @@
    ]
   },
   {
-   "event": "Clone Special Raid Day",
-   "field": "bonuses",
-   "missingFrom": [
-    "leekduck"
-   ]
-  },
-  {
-   "event": "Clone Special Raid Day",
-   "field": "moves",
-   "missingFrom": [
-    "leekduck"
-   ]
-  },
-  {
-   "event": "Pokémon Champions Celebration",
-   "field": "shiny",
-   "missingFrom": [
-    "official"
-   ]
-  },
-  {
-   "event": "Choose Your Path: Daydream Destinations (December)",
-   "field": "research",
-   "missingFrom": [
-    "official"
-   ]
-  },
-  {
-   "event": "Choose Your Path: Daydream Destinations (December)",
-   "field": "dates",
-   "missingFrom": [
-    "leekduck"
-   ]
-  },
-  {
-   "event": "December Community Day",
-   "field": "bonuses",
-   "missingFrom": [
-    "leekduck"
-   ]
-  },
-  {
-   "event": "December Community Day",
-   "field": "shiny",
-   "missingFrom": [
-    "official"
-   ]
-  },
-  {
-   "event": "December Community Day",
-   "field": "tickets",
-   "missingFrom": [
-    "leekduck"
-   ]
-  },
-  {
-   "event": "Hatch Day",
-   "field": "bonuses",
-   "missingFrom": [
-    "leekduck"
-   ]
-  },
-  {
-   "event": "Hatch Day",
-   "field": "research",
-   "missingFrom": [
-    "leekduck"
-   ]
-  },
-  {
    "event": "Grookey, Scorbunny, and Sobble Spotlight Hour",
    "field": "bonuses",
    "missingFrom": [
@@ -1063,8 +1079,17 @@
    ]
   }
  ],
- "errors": [],
+ "errors": [
+  "https://pokemongohub.net/post/event/treecko-community-day-classic-january-2027/: HTTP 403"
+ ],
  "undividedPhases": [
+  {
+   "id": "winter26",
+   "name": "Winter Holiday",
+   "hints": [
+    "Additional GO Pass tasks will be available starting Friday, December 25, 2026, at 10:00 a.m. local time."
+   ]
+  },
   {
    "id": "champions",
    "name": "Pokémon Champions Celebration",
@@ -1078,29 +1103,17 @@
   "schemaVersion": 1,
   "publication": "audit-only",
   "sourceId": "leekduck",
-  "eligiblePages": 51,
-  "pagesWithFacets": 18,
+  "eligiblePages": 48,
+  "pagesWithFacets": 16,
   "duplicates": 0,
   "skippedLarge": 0,
   "counts": {
-   "benefits": 96,
+   "benefits": 46,
    "featuredMoves": 0,
-   "researchPrograms": 43,
+   "researchPrograms": 37,
    "unconfirmed": 0
   },
   "examples": [
-   {
-    "sourceUrl": "https://leekduck.com/events/pokemon-go-wild-area-2026-mexico-city/",
-    "benefitCount": 31,
-    "featuredMoveCount": 0,
-    "researchProgramCount": 3
-   },
-   {
-    "sourceUrl": "https://leekduck.com/events/pokemon-go-wild-area-2026-sendai-japan/",
-    "benefitCount": 19,
-    "featuredMoveCount": 0,
-    "researchProgramCount": 3
-   },
    {
     "sourceUrl": "https://leekduck.com/events/december-communityday2026/",
     "benefitCount": 0,
@@ -1201,18 +1214,13 @@
   "errors": [],
   "canonicalLinks": {
    "publication": "staging-only",
-   "eligiblePages": 51,
-   "linkedPages": 50,
-   "unlinkedPages": 1,
+   "eligiblePages": 48,
+   "linkedPages": 48,
+   "unlinkedPages": 0,
    "ambiguousPages": 0,
    "duplicatePages": 0,
    "rejectedPages": 0,
-   "unlinkedExamples": [
-    {
-     "sourceUrl": "https://leekduck.com/events/pokemonspotlighthour2026-12-10",
-     "expectedAlias": "leekduck:pokemonspotlighthour2026-12-10"
-    }
-   ],
+   "unlinkedExamples": [],
    "ambiguousExamples": [],
    "linkedExamples": [
     {
@@ -1243,6 +1251,15 @@
      "researchPrograms": 5
     },
     {
+     "eventId": "duolingo26",
+     "sourceUrls": [
+      "https://leekduck.com/events/duolingo-timed-research-2026/"
+     ],
+     "benefits": 0,
+     "featuredMoves": 0,
+     "researchPrograms": 4
+    },
+    {
      "eventId": "gopassdec",
      "sourceUrls": [
       "https://leekduck.com/events/go-pass-december-2026/"
@@ -1252,16 +1269,7 @@
      "researchPrograms": 0
     },
     {
-     "eventId": "gopassnov",
-     "sourceUrls": [
-      "https://leekduck.com/events/go-pass-november-2026/"
-     ],
-     "benefits": 0,
-     "featuredMoves": 0,
-     "researchPrograms": 0
-    },
-    {
-     "eventId": "leekduck:chingling-hatch-day-2026",
+     "eventId": "hatchdec",
      "sourceUrls": [
       "https://leekduck.com/events/chingling-hatch-day-2026/"
      ],
@@ -1304,15 +1312,6 @@
      "benefits": 0,
      "featuredMoves": 0,
      "researchPrograms": 0
-    },
-    {
-     "eventId": "leekduck:duolingo-timed-research-2026",
-     "sourceUrls": [
-      "https://leekduck.com/events/duolingo-timed-research-2026/"
-     ],
-     "benefits": 0,
-     "featuredMoves": 0,
-     "researchPrograms": 4
     },
     {
      "eventId": "leekduck:february-communityday2027",
@@ -1394,13 +1393,22 @@
      "benefits": 0,
      "featuredMoves": 0,
      "researchPrograms": 0
+    },
+    {
+     "eventId": "leekduck:mega-falinks-in-mega-raids-december-2026",
+     "sourceUrls": [
+      "https://leekduck.com/events/mega-falinks-in-mega-raids-december-2026/"
+     ],
+     "benefits": 0,
+     "featuredMoves": 0,
+     "researchPrograms": 0
     }
    ],
    "normalizedCounts": {
-    "events": 50,
-    "benefits": 96,
+    "events": 48,
+    "benefits": 46,
     "featuredMoves": 0,
-    "researchPrograms": 43,
+    "researchPrograms": 37,
     "disputed": 0,
     "unconfirmed": 0,
     "warnings": 0
