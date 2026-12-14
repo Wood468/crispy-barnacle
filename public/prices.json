@@ -1334,6 +1334,18 @@
       "source": "Pokémon GO Web Store (explicit A$ snapshot)",
       "url": "https://store.pokemongo.com/purchase/item/web-event-pass-base-champions-celebration-26",
       "observed": "2026-12-07"
+    },
+    {
+      "product": "store-auto-web-armored-mewtwo-raid-ticket-box",
+      "label": "Clone Special Raid Day Ultra Ticket Box",
+      "group": "Tickets",
+      "currency": "AUD",
+      "amount": 7.99,
+      "region": "AU",
+      "verified": true,
+      "source": "Pokémon GO Web Store (explicit A$ snapshot)",
+      "url": "https://store.pokemongo.com/purchase/item/web-armored-mewtwo-raid-ticket-box",
+      "observed": "2026-12-14"
     }
   ],
   "tiers_au": {
