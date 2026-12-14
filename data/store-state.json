@@ -914,12 +914,18 @@
   }
  },
  "watchStart": "2026-10-13T06:44:45.476Z",
- "updated": "2026-12-13T17:45:18.356Z",
+ "updated": "2026-12-14T01:07:55.935Z",
  "currency": "A$",
  "lastPublishedAt": "2026-12-13T17:45:18.356Z",
  "lastCompleteAt": "2026-12-13T17:45:18.356Z",
  "lastObservation": {
-  "at": "2026-12-13T17:45:18.356Z",
-  "status": "complete"
+  "at": "2026-12-14T01:07:55.935Z",
+  "status": "held",
+  "reason": "awaiting-corroboration"
+ },
+ "pendingGone": {
+  "/purchase/item/web-december-cd-26-ticket-box": {
+   "firstAbsentAt": "2026-12-14T01:07:55.935Z"
+  }
  }
 }
