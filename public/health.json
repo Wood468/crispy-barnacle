@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-14T11:19:14.574Z",
+ "updated": "2026-12-14T11:46:46.466Z",
  "jobs": [
   {
    "id": "event-importer.yml",
    "name": "Event importer",
    "everyH": 1,
-   "lastSuccess": "2026-12-14T11:18:42.000Z",
+   "lastSuccess": "2026-12-14T11:46:30.000Z",
    "state": "fresh"
   },
   {
@@ -76,7 +76,7 @@
    "id": "worker-cron",
    "name": "Worker hourly jobs",
    "everyH": 1,
-   "lastSuccess": "2026-12-14T10:30:47.764Z",
+   "lastSuccess": "2026-12-14T11:30:46.635Z",
    "state": "fresh",
    "detail": "Discord forwarding: nothing new"
   },
