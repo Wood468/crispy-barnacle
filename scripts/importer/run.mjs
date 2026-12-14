@@ -708,7 +708,7 @@ async function main() {
   let world = currentWorld(mergeWorld(entries, SOURCE_NAMES), oldWorld, cutoff);
   const stopRulings = sameWriteupRulings(world.filter(w => (w.sources || []).length === 1));
   // Detect split destinations from this run before retaining only explicitly watched prior sources.
-  world = preserveWorldSources(world, oldWorld, { watchUrls });
+  world = preserveWorldSources(world, oldWorld, { watchUrls, today });
   for (const o of oldWorld) if (!world.some(w => w.id === o.id) && keepOldWorld(o, { cutoff, today, watchUrls, splitUrls })) world.push(o); // keep what a source stopped listing, for a while (until its end date when its official page is on the watch list)
   let rules = null; try { rules = JSON.parse(await readFile("data/event-aliases.json", "utf8")); } catch { /* no rulings yet */ }
   rules = { ...(rules || {}), different: [...((rules || {}).different || []), ...stopRulings] };
