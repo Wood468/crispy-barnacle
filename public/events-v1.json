@@ -9096,12 +9096,10 @@
       {
        "text": "A different set of Pokémon will be featured on each event day—Saturday, December 12, and Sunday, December 13, 2026—from 2:00 p.m. to 5:00 p.m. local time.",
        "sources": [
-        "official",
-        "leekduck"
+        "official"
        ],
        "urls": [
-        "https://pokemongo.com/news/community-day-december-2026/",
-        "https://leekduck.com/events/december-communityday2026/"
+        "https://pokemongo.com/news/community-day-december-2026/"
        ],
        "status": "official"
       },
@@ -9128,12 +9126,10 @@
       {
        "text": "You might even encounter Piplup*!",
        "sources": [
-        "official",
-        "leekduck"
+        "official"
        ],
        "urls": [
-        "https://pokemongo.com/news/community-day-december-2026/",
-        "https://leekduck.com/events/december-communityday2026/"
+        "https://pokemongo.com/news/community-day-december-2026/"
        ],
        "status": "official"
       }
@@ -9164,12 +9160,10 @@
       {
        "text": "Encounters with Pokémon featured in previous Community Days and Community Day Classics in 2026 with Special Backgrounds",
        "sources": [
-        "official",
-        "leekduck"
+        "official"
        ],
        "urls": [
-        "https://pokemongo.com/news/community-day-december-2026/",
-        "https://leekduck.com/events/december-communityday2026/"
+        "https://pokemongo.com/news/community-day-december-2026/"
        ],
        "status": "official"
       },
@@ -9280,12 +9274,10 @@
       {
        "text": "The following featured attacks will be available when evolving these Pokémon from Saturday, December 12, at 9:00 a.m local time to Sunday, December 13, 2026, at 9:00 p.m. local time.",
        "sources": [
-        "official",
-        "leekduck"
+        "official"
        ],
        "urls": [
-        "https://pokemongo.com/news/community-day-december-2026/",
-        "https://leekduck.com/events/december-communityday2026/"
+        "https://pokemongo.com/news/community-day-december-2026/"
        ],
        "status": "official"
       },
@@ -9407,12 +9399,10 @@
       {
        "text": "Saturday, December 12, and Sunday, December 13, 2026, from 2:00 p.m. to 5:00 p.m. local time.",
        "sources": [
-        "official",
-        "leekduck"
+        "official"
        ],
        "urls": [
-        "https://pokemongo.com/news/community-day-december-2026/",
-        "https://leekduck.com/events/december-communityday2026/"
+        "https://pokemongo.com/news/community-day-december-2026/"
        ],
        "status": "official"
       },
@@ -9438,8 +9428,8 @@
      "end": "2026-12-13T17:00"
     },
     "imageReviewed": true,
-    "contentHash": "e291cd92eb0e82f46a3548833ee7d6396d0ee489dd35d939fcdc3a5a301f9e83",
-    "revision": 9,
+    "contentHash": "a40c93d20094a49dd12b6cdff340e61f785750ad9e6aa01b85a815621717d498",
+    "revision": 10,
     "amended": false,
     "native": false,
     "collection": "events"
@@ -9965,12 +9955,10 @@
     {
      "text": "Encounters with Pokémon featured in previous Community Days and Community Day Classics in 2026 with Special Backgrounds",
      "sources": [
-      "official",
-      "leekduck"
+      "official"
      ],
      "urls": [
-      "https://pokemongo.com/news/community-day-december-2026/",
-      "https://leekduck.com/events/december-communityday2026/"
+      "https://pokemongo.com/news/community-day-december-2026/"
      ],
      "status": "official"
     },
@@ -17293,7 +17281,7 @@
     },
     "imageReviewed": true,
     "contentHash": "9c1e84fa3e57a9dc254240da56abb3e0fe3ea75b86697d72cfd7a5408efad52a",
-    "revision": 364,
+    "revision": 366,
     "amended": true,
     "native": false,
     "collection": "events"
@@ -36389,82 +36377,39 @@
    "eventId": "leekduck:max-mondays-2026-12-14",
    "aliases": [],
    "family": "max-battles",
-   "title": "Dynamax Eevee during Max Monday",
-   "dateText": "",
+   "title": "Dynamax Eevee during Max Monday - Leek Duck | Pokémon GO News and Resources",
+   "dateText": "These Dynamax Pokémon may appear in Max Battles throughout Daydream Destinations. Max Battles will be available from 6:00 a.m. to 9:00 p.m. local time on Mondays.",
    "completeness": "partial",
-   "lifecycle": "reference",
+   "lifecycle": "announced",
    "attendance": "",
    "location": null,
    "image": null,
    "notes": [],
    "internalValidation": {
     "warnings": [],
-    "lifecycleDeclared": true,
-    "highlights": [],
-    "conflicts": [],
+    "lifecycleDeclared": false,
+    "native": true,
     "fields": {
      "bonuses": [],
      "featured": [],
      "raids": [
       {
-       "text": "Dynamax Eevee may appear in Max Battles from December 14, 2026 through December 20, 2026 .",
-       "sources": [
-        "leekduck"
-       ],
-       "urls": [
-        "https://leekduck.com/events/max-mondays-2026-12-14/"
-       ],
-       "status": "single"
+       "text": "Dynamax Eevee may appear in Max Battles from December 14, 2026 through December 20, 2026 ."
       },
       {
-       "text": "These Dynamax Pokémon may appear in Max Battles throughout Daydream Destinations. Max Battles will be available from 6:00 a.m. to 9:00 p.m. local time on Mondays.",
-       "sources": [
-        "leekduck"
-       ],
-       "urls": [
-        "https://leekduck.com/events/max-mondays-2026-12-14/"
-       ],
-       "status": "single"
+       "text": "These Dynamax Pokémon may appear in Max Battles throughout Daydream Destinations. Max Battles will be available from 6:00 a.m. to 9:00 p.m. local time on Mondays."
       },
       {
-       "text": "Power Spots will refresh more frequently.",
-       "sources": [
-        "leekduck"
-       ],
-       "urls": [
-        "https://leekduck.com/events/max-mondays-2026-12-14/"
-       ],
-       "status": "single"
+       "text": "Power Spots will refresh more frequently."
       },
       {
-       "text": "Additional Power Spots will be active on Mondays compared to the rest of the week.",
-       "sources": [
-        "leekduck"
-       ],
-       "urls": [
-        "https://leekduck.com/events/max-mondays-2026-12-14/"
-       ],
-       "status": "single"
+       "text": "Additional Power Spots will be active on Mondays compared to the rest of the week."
       },
       {
-       "text": "Max Battles will rotate to feature different Dynamax Pokémon.",
-       "sources": [
-        "leekduck"
-       ],
-       "urls": [
-        "https://leekduck.com/events/max-mondays-2026-12-14/"
-       ],
-       "status": "single"
+       "text": "Max Battles will rotate to feature different Dynamax Pokémon."
       },
       {
-       "text": "On December 14, 2026 , the featured Dynamax Pokémon is Eevee .",
-       "sources": [
-        "leekduck"
-       ],
-       "urls": [
-        "https://leekduck.com/events/max-mondays-2026-12-14/"
-       ],
-       "status": "single"
+       "text": "On December 14, 2026 , the featured Dynamax Pokémon is Eevee ."
       }
      ],
      "eggs": [],
@@ -36475,33 +36420,26 @@
      "tickets": [],
      "dates": [
       {
-       "text": "These Dynamax Pokémon may appear in Max Battles throughout Daydream Destinations. Max Battles will be available from 6:00 a.m. to 9:00 p.m. local time on Mondays.",
-       "sources": [
-        "leekduck"
-       ],
-       "urls": [
-        "https://leekduck.com/events/max-mondays-2026-12-14/"
-       ],
-       "status": "single"
+       "text": "These Dynamax Pokémon may appear in Max Battles throughout Daydream Destinations. Max Battles will be available from 6:00 a.m. to 9:00 p.m. local time on Mondays."
       }
      ]
     },
-    "info": [],
-    "detailRefs": [
-     "leekduck:max-mondays-2026-12-14"
-    ],
     "legacyDates": {
      "start": "",
      "end": ""
     },
+    "conflicts": [],
     "imageReviewed": true,
-    "contentHash": "cb57e2b32588a7fb7cf496b977c76a564affe03ec1b6dfa66942e0d0402402b0",
-    "revision": 1,
+    "contentHash": "0b7d7148e327cca9e19dc3bfd4e736e90c64bbcf918e0ddb86b6a1c32d43d00d",
+    "revision": 2,
     "amended": false,
-    "native": false,
     "collection": "source-details"
    },
-   "schedule": null,
+   "schedule": {
+    "start": "2026-12-14T06:00",
+    "end": "2026-12-14T21:00",
+    "timeBasis": "player-local"
+   },
    "activities": [],
    "bonuses": [],
    "research": [],
@@ -39717,7 +39655,7 @@
     },
     "imageReviewed": true,
     "contentHash": "c3f2ed1be937d85935fe85ef8d5cf1df343bc6204fe524aeb0219b463bd0cfdc",
-    "revision": 48,
+    "revision": 50,
     "amended": true,
     "native": false,
     "collection": "source-details"
@@ -48499,7 +48437,7 @@
     },
     "imageReviewed": true,
     "contentHash": "5ef2469d0bea8fc2039b70990141252fa3192ca3c7909b2b4a02b856cb222a87",
-    "revision": 379,
+    "revision": 381,
     "amended": true,
     "native": false,
     "collection": "source-details"
@@ -51292,6 +51230,102 @@
      },
      {
       "identityKey": "456:base:none",
+      "method": "wild",
+      "activityId": "main",
+      "access": "unknown"
+     }
+    ]
+   }
+  },
+  {
+   "schemaVersion": 1,
+   "eventId": "leekduck:pokemonspotlighthour2027-01-28",
+   "aliases": [],
+   "family": "spotlight-hour",
+   "title": "Stunky Spotlight Hour - Leek Duck | Pokémon GO News and Resources",
+   "dateText": "Stunky will appear more frequently in the wild from 6:00 p.m. to 7:00 p.m. local time on January 28. The special bonus is 2× Catch XP .",
+   "completeness": "partial",
+   "lifecycle": "announced",
+   "attendance": "",
+   "location": null,
+   "image": null,
+   "notes": [],
+   "internalValidation": {
+    "warnings": [],
+    "lifecycleDeclared": false,
+    "native": true,
+    "fields": {
+     "bonuses": [],
+     "featured": [],
+     "raids": [],
+     "eggs": [],
+     "research": [],
+     "shiny": [],
+     "moves": [],
+     "costumes": [],
+     "tickets": [],
+     "dates": [
+      {
+       "text": "Stunky will appear more frequently in the wild from 6:00 p.m. to 7:00 p.m. local time on January 28. The special bonus is 2× Catch XP ."
+      }
+     ]
+    },
+    "legacyDates": {
+     "start": "",
+     "end": ""
+    },
+    "conflicts": [],
+    "imageReviewed": true,
+    "contentHash": "3631fad4ab53b338716286b9c81710e1802b7ec725ebf748e9cb21cdb39ae960",
+    "revision": 1,
+    "amended": false,
+    "collection": "source-details"
+   },
+   "schedule": {
+    "start": "2027-01-28T18:00",
+    "end": "2027-01-28T19:00",
+    "timeBasis": "player-local"
+   },
+   "activities": [],
+   "bonuses": [],
+   "research": [],
+   "passes": [],
+   "tickets": [],
+   "sources": [
+    {
+     "id": "leekduck",
+     "name": "Leek Duck",
+     "trust": "community",
+     "url": "https://leekduck.com/events/pokemonspotlighthour2027-01-28/"
+    }
+   ],
+   "pokemon": [
+    {
+     "key": "434:base:none",
+     "speciesId": "434",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Stunky",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Stunky"
+    }
+   ],
+   "encounters": [
+    {
+     "identityKey": "434:base:none",
+     "method": "wild",
+     "activityId": "main",
+     "access": "unknown"
+    }
+   ],
+   "groups": {
+    "wild": [
+     {
+      "identityKey": "434:base:none",
       "method": "wild",
       "activityId": "main",
       "access": "unknown"
@@ -111776,7 +111810,7 @@
      "end": "2027-04-11"
     },
     "contentHash": "e8a9bcdb51ead694a9b4b4c1f18e8cdc33e8f4cbc20ab56ff7432fae2298b7ea",
-    "revision": 337,
+    "revision": 339,
     "amended": true,
     "native": false,
     "collection": "world-events"

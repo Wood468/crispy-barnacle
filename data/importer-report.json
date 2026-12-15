@@ -1,21 +1,14 @@
 {
- "runAt": "2026-12-15T05:45:08.305Z",
+ "runAt": "2026-12-15T12:03:12.298Z",
  "artworkCoverage": {
   "selected": 52,
-  "missing": 93,
+  "missing": 94,
   "legacyUnattributed": 2,
   "bySource": {
    "Pokémon GO (official)": 38,
    "Leek Duck": 14
   },
   "missingEvents": [
-   {
-    "id": "leekduck:max-mondays-2026-12-14",
-    "name": "Dynamax Eevee during Max Monday",
-    "sources": [
-     "https://leekduck.com/events/max-mondays-2026-12-14/"
-    ]
-   },
    {
     "id": "leekduck:mega-gengar-in-mega-raids-december-2026",
     "name": "Mega Gengar in Mega Raids",
@@ -185,6 +178,13 @@
     ]
    },
    {
+    "id": "leekduck:max-mondays-2026-12-14",
+    "name": "Dynamax Eevee during Max Monday - Leek Duck | Pokémon GO News and Resources",
+    "sources": [
+     "https://leekduck.com/events/max-mondays-2026-12-14/"
+    ]
+   },
+   {
     "id": "leekduck:max-mondays-2027-01-04",
     "name": "Dynamax Roggenrola during Max Monday - Leek Duck | Pokémon GO News and Resources",
     "sources": [
@@ -301,6 +301,13 @@
     "name": "Reshiram Raid Hour - Leek Duck | Pokémon GO News and Resources",
     "sources": [
      "https://leekduck.com/events/raidhour20270127/"
+    ]
+   },
+   {
+    "id": "leekduck:pokemonspotlighthour2027-01-28",
+    "name": "Stunky Spotlight Hour - Leek Duck | Pokémon GO News and Resources",
+    "sources": [
+     "https://leekduck.com/events/pokemonspotlighthour2027-01-28/"
     ]
    },
    {
@@ -674,7 +681,7 @@
    "error": ""
   },
   "leekduck": {
-   "listed": 69,
+   "listed": 68,
    "error": ""
   },
   "hub": {
@@ -683,9 +690,9 @@
   }
  },
  "pagesRead": 80,
- "events": 147,
+ "events": 148,
  "worldEvents": 84,
- "worldSnapshotUpdated": "2026-12-15T05:45:08.303Z",
+ "worldSnapshotUpdated": "2026-12-15T12:03:12.297Z",
  "worldIds": [
   "w-pokemon-fossil-museum-2026",
   "w-pok-mon-fossil-museum-2026",
@@ -793,6 +800,24 @@
      "sample": "ncounter a Shiny one! </div></div></div></div><div class=\"_containerBlock_1p4ol_2\"><div class=\"_headlineWrapper_1p4ol_37\"><h2 class=\"_containerHeadline_1p4ol_53 _size:blog-heading-h2_\">Field Research Task Rewards </h2></div><div class=\"_size:body_13f4f_161 _markdown_13f4f_273\"><p>Event-themed Field Research tasks will be available. </p><p>Complete Field Research tasks to earn encounters with event-themed Pokémon, including Psyduck*, Tentacool*, Shellder*, and more! Some Field Research tasks will </p></div></div></div><div class=\"_containerBlock_1p4ol_2\"><div class=\"_headlineWrapper_1p4ol_37\"><"
     }
    ]
+  },
+  {
+   "id": "deccd",
+   "name": "December Community Day",
+   "oldTasks": 3,
+   "retained": true,
+   "reason": "event-ended-kept",
+   "sources": [
+    {
+     "url": "https://pokemongo.com/news/community-day-december-2026/",
+     "status": "incomplete",
+     "truncated": false,
+     "candidateRows": 0,
+     "headings": 2,
+     "table": false,
+     "sample": "</p></div><div class=\"_containerBlock_1p4ol_2\"><div class=\"_size:body_13f4f_161 _markdown_13f4f_273\"><p>Check in to a Community Ambassador event to get Timed Research that leads to additional encounters with Pokémon featured in Community Days in 2026 with a Special Background, as well as other premium item rewa </p></div></div><div><div><iframe class=\"_campfireMapIframe_1rtxb_2\"></iframe><div class=\"_campfireMapLegend_1rtxb_14\"><div class=\"_campfireMapLegendItem_1rtxb_28 _communityAmbassad\"><div class=\"_campfireMapLegendItemIcon_1rtxb_33\"></div><div class=\"_campfireMapLegendItemLabel_1rtxb_55\""
+    }
+   ]
   }
  ],
  "unmatchedPages": [
@@ -888,6 +913,11 @@
   },
   {
    "source": "leekduck",
+   "title": "Dynamax Eevee during Max Monday - Leek Duck | Pokémon GO News and Resources",
+   "url": "https://leekduck.com/events/max-mondays-2026-12-14/"
+  },
+  {
+   "source": "leekduck",
    "title": "Dynamax Roggenrola during Max Monday - Leek Duck | Pokémon GO News and Resources",
    "url": "https://leekduck.com/events/max-mondays-2027-01-04/"
   },
@@ -970,6 +1000,11 @@
    "source": "leekduck",
    "title": "Reshiram Raid Hour - Leek Duck | Pokémon GO News and Resources",
    "url": "https://leekduck.com/events/raidhour20270127/"
+  },
+  {
+   "source": "leekduck",
+   "title": "Stunky Spotlight Hour - Leek Duck | Pokémon GO News and Resources",
+   "url": "https://leekduck.com/events/pokemonspotlighthour2027-01-28/"
   }
  ],
  "intl": {
@@ -990,8 +1025,8 @@
    "error": ""
   },
   "fr": {
-   "listed": 26,
-   "error": ""
+   "listed": 0,
+   "error": "The operation was aborted due to timeout"
   },
   "es": {
    "listed": 26,
@@ -1106,27 +1141,6 @@
   {
    "event": "Choose Your Path: Daydream Destinations (December)",
    "field": "dates",
-   "missingFrom": [
-    "leekduck"
-   ]
-  },
-  {
-   "event": "December Community Day",
-   "field": "bonuses",
-   "missingFrom": [
-    "leekduck"
-   ]
-  },
-  {
-   "event": "December Community Day",
-   "field": "shiny",
-   "missingFrom": [
-    "official"
-   ]
-  },
-  {
-   "event": "December Community Day",
-   "field": "tickets",
    "missingFrom": [
     "leekduck"
    ]
@@ -1274,22 +1288,16 @@
   "publication": "audit-only",
   "sourceId": "leekduck",
   "eligiblePages": 51,
-  "pagesWithFacets": 10,
+  "pagesWithFacets": 9,
   "duplicates": 0,
   "skippedLarge": 0,
   "counts": {
    "benefits": 1,
    "featuredMoves": 0,
-   "researchPrograms": 29,
+   "researchPrograms": 24,
    "unconfirmed": 0
   },
   "examples": [
-   {
-    "sourceUrl": "https://leekduck.com/events/december-communityday2026/",
-    "benefitCount": 0,
-    "featuredMoveCount": 0,
-    "researchProgramCount": 5
-   },
    {
     "sourceUrl": "https://leekduck.com/events/pokemon-champions-celebration-event-2026/",
     "benefitCount": 0,
@@ -1349,12 +1357,16 @@
   "canonicalLinks": {
    "publication": "staging-only",
    "eligiblePages": 51,
-   "linkedPages": 40,
-   "unlinkedPages": 11,
+   "linkedPages": 38,
+   "unlinkedPages": 13,
    "ambiguousPages": 0,
    "duplicatePages": 0,
    "rejectedPages": 0,
    "unlinkedExamples": [
+    {
+     "sourceUrl": "https://leekduck.com/events/max-mondays-2026-12-14",
+     "expectedAlias": "leekduck:max-mondays-2026-12-14"
+    },
     {
      "sourceUrl": "https://leekduck.com/events/max-mondays-2027-01-04",
      "expectedAlias": "leekduck:max-mondays-2027-01-04"
@@ -1384,6 +1396,10 @@
      "expectedAlias": "leekduck:pokemonspotlighthour2027-01-21"
     },
     {
+     "sourceUrl": "https://leekduck.com/events/pokemonspotlighthour2027-01-28",
+     "expectedAlias": "leekduck:pokemonspotlighthour2027-01-28"
+    },
+    {
      "sourceUrl": "https://leekduck.com/events/raidhour20270106",
      "expectedAlias": "leekduck:raidhour20270106"
     },
@@ -1394,10 +1410,6 @@
     {
      "sourceUrl": "https://leekduck.com/events/raidhour20270120",
      "expectedAlias": "leekduck:raidhour20270120"
-    },
-    {
-     "sourceUrl": "https://leekduck.com/events/raidhour20270127",
-     "expectedAlias": "leekduck:raidhour20270127"
     }
    ],
    "ambiguousExamples": [],
@@ -1419,15 +1431,6 @@
      "benefits": 0,
      "featuredMoves": 0,
      "researchPrograms": 6
-    },
-    {
-     "eventId": "deccd",
-     "sourceUrls": [
-      "https://leekduck.com/events/december-communityday2026/"
-     ],
-     "benefits": 0,
-     "featuredMoves": 0,
-     "researchPrograms": 5
     },
     {
      "eventId": "duolingo26",
@@ -1520,15 +1523,6 @@
      "researchPrograms": 0
     },
     {
-     "eventId": "leekduck:max-mondays-2026-12-14",
-     "sourceUrls": [
-      "https://leekduck.com/events/max-mondays-2026-12-14/"
-     ],
-     "benefits": 0,
-     "featuredMoves": 0,
-     "researchPrograms": 0
-    },
-    {
      "eventId": "leekduck:max-mondays-2026-12-21",
      "sourceUrls": [
       "https://leekduck.com/events/max-mondays-2026-12-21/"
@@ -1581,13 +1575,31 @@
      "benefits": 0,
      "featuredMoves": 0,
      "researchPrograms": 0
+    },
+    {
+     "eventId": "leekduck:new-years-2027",
+     "sourceUrls": [
+      "https://leekduck.com/events/new-years-2027/"
+     ],
+     "benefits": 0,
+     "featuredMoves": 0,
+     "researchPrograms": 3
+    },
+    {
+     "eventId": "leekduck:pokemon-champions-celebration-5-star-raid-battles-december-2026",
+     "sourceUrls": [
+      "https://leekduck.com/events/pokemon-champions-celebration-5-star-raid-battles-december-2026/"
+     ],
+     "benefits": 0,
+     "featuredMoves": 0,
+     "researchPrograms": 0
     }
    ],
    "normalizedCounts": {
-    "events": 39,
+    "events": 37,
     "benefits": 1,
     "featuredMoves": 0,
-    "researchPrograms": 29,
+    "researchPrograms": 24,
     "disputed": 0,
     "unconfirmed": 0,
     "warnings": 0
