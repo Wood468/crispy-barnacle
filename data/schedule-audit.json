@@ -1,8 +1,8 @@
 {
- "checked": "2026-12-14T15:52:38.618Z",
- "worldSnapshotUpdated": "2026-12-14T15:52:32.837Z",
- "publishedWorldUpdated": "2026-12-14T15:52:32.837Z",
- "compared": 60,
+ "checked": "2026-12-15T05:45:22.922Z",
+ "worldSnapshotUpdated": "2026-12-15T05:45:08.303Z",
+ "publishedWorldUpdated": "2026-12-15T05:45:08.303Z",
+ "compared": 81,
  "problems": [
   {
    "id": "duolingo26",
@@ -57,7 +57,60 @@
    "end": "2027-08-15T23:59:00"
   }
  ],
- "worldFixes": [],
+ "worldFixes": [
+  {
+   "id": "w-mega-latios-in-mega-raids-leek-duck-pok-mon-go-new",
+   "name": "Mega Latios in Mega Raids - Leek Duck | Pokémon GO News and Resources",
+   "slug": "mega-latios-in-mega-raids-january-2027",
+   "from": [
+    "2027-01-06",
+    "2027-01-06"
+   ],
+   "to": [
+    "2027-01-06",
+    "2027-01-12"
+   ]
+  },
+  {
+   "id": "w-mega-latias-in-mega-raids-leek-duck-pok-mon-go-new",
+   "name": "Mega Latias in Mega Raids - Leek Duck | Pokémon GO News and Resources",
+   "slug": "mega-latias-in-mega-raids-january-2027",
+   "from": [
+    "2027-01-13",
+    "2027-01-13"
+   ],
+   "to": [
+    "2027-01-13",
+    "2027-01-19"
+   ]
+  },
+  {
+   "id": "w-gone-fishing-leek-duck-pok-mon-go-news-and-resourc",
+   "name": "Gone Fishing - Leek Duck | Pokémon GO News and Resources",
+   "slug": "gone-fishing-2027",
+   "from": [
+    "2027-01-19",
+    "2027-01-26"
+   ],
+   "to": [
+    "2027-01-19",
+    "2027-01-25"
+   ]
+  },
+  {
+   "id": "w-raikou-entei-and-suicune-in-5-star-raid-battles-le",
+   "name": "Raikou, Entei, and Suicune in 5-star Raid Battles - Leek Duck | Pokémon GO News and Resources",
+   "slug": "raikou-entei-suicune-in-5-star-raid-battles-january-2027",
+   "from": [
+    "2027-01-20",
+    "2027-01-20"
+   ],
+   "to": [
+    "2027-01-20",
+    "2027-01-26"
+   ]
+  }
+ ],
  "worldConflicts": [],
  "added": []
 }

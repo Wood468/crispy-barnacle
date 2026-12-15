@@ -1,12 +1,12 @@
 {
- "runAt": "2026-12-14T15:52:32.841Z",
+ "runAt": "2026-12-15T05:45:08.305Z",
  "artworkCoverage": {
-  "selected": 50,
-  "missing": 77,
+  "selected": 52,
+  "missing": 93,
   "legacyUnattributed": 2,
   "bySource": {
-   "Pokémon GO (official)": 37,
-   "Leek Duck": 13
+   "Pokémon GO (official)": 38,
+   "Leek Duck": 14
   },
   "missingEvents": [
    {
@@ -41,8 +41,7 @@
     "id": "minior3",
     "name": "Minior Showers: Geminids",
     "sources": [
-     "https://leekduck.com/events/minior-showers-geminids-2026/",
-     "https://pokemongohub.net/post/event/minior-showers-geminids-december-2026/"
+     "https://leekduck.com/events/minior-showers-geminids-2026/"
     ]
    },
    {
@@ -123,13 +122,6 @@
     ]
    },
    {
-    "id": "leekduck:january-communitydayclassic2027",
-    "name": "January Community Day Classic",
-    "sources": [
-     "https://leekduck.com/events/january-communitydayclassic2027/"
-    ]
-   },
-   {
     "id": "leekduck:new-years-2027",
     "name": "New Year's 2027",
     "sources": [
@@ -186,6 +178,132 @@
     ]
    },
    {
+    "id": "official:community-meetups-go-wild-area-2026-details-asia-pacific",
+    "name": "Get ready for Pokémon GO Wild Area 2026: Global Community meetups in the Asia-Pacific region!",
+    "sources": [
+     "https://pokemongo.com/news/community-meetups-go-wild-area-2026-details-asia-pacific/"
+    ]
+   },
+   {
+    "id": "leekduck:max-mondays-2027-01-04",
+    "name": "Dynamax Roggenrola during Max Monday - Leek Duck | Pokémon GO News and Resources",
+    "sources": [
+     "https://leekduck.com/events/max-mondays-2027-01-04/"
+    ]
+   },
+   {
+    "id": "leekduck:raidhour20270106",
+    "name": "Mega Latios Raid Hour - Leek Duck | Pokémon GO News and Resources",
+    "sources": [
+     "https://leekduck.com/events/raidhour20270106/"
+    ]
+   },
+   {
+    "id": "leekduck:pokemonspotlighthour2027-01-07",
+    "name": "Machop Spotlight Hour - Leek Duck | Pokémon GO News and Resources",
+    "sources": [
+     "https://leekduck.com/events/pokemonspotlighthour2027-01-07/"
+    ]
+   },
+   {
+    "id": "leekduck:winter-marathon-warming-up-2027",
+    "name": "Winter Marathon: Warming Up - Leek Duck | Pokémon GO News and Resources",
+    "sources": [
+     "https://leekduck.com/events/winter-marathon-warming-up-2027/"
+    ]
+   },
+   {
+    "id": "leekduck:max-mondays-2027-01-11",
+    "name": "Dynamax Slowpoke during Max Monday - Leek Duck | Pokémon GO News and Resources",
+    "sources": [
+     "https://leekduck.com/events/max-mondays-2027-01-11/"
+    ]
+   },
+   {
+    "id": "leekduck:mega-latios-in-mega-raids-january-2027",
+    "name": "Mega Latios in Mega Raids - Leek Duck | Pokémon GO News and Resources",
+    "sources": [
+     "https://leekduck.com/events/mega-latios-in-mega-raids-january-2027/"
+    ]
+   },
+   {
+    "id": "leekduck:raidhour20270113",
+    "name": "Mega Latias Raid Hour - Leek Duck | Pokémon GO News and Resources",
+    "sources": [
+     "https://leekduck.com/events/raidhour20270113/"
+    ]
+   },
+   {
+    "id": "leekduck:pokemonspotlighthour2027-01-14",
+    "name": "Shroomish Spotlight Hour - Leek Duck | Pokémon GO News and Resources",
+    "sources": [
+     "https://leekduck.com/events/pokemonspotlighthour2027-01-14/"
+    ]
+   },
+   {
+    "id": "leekduck:max-mondays-2027-01-18",
+    "name": "Dynamax Mareanie during Max Monday - Leek Duck | Pokémon GO News and Resources",
+    "sources": [
+     "https://leekduck.com/events/max-mondays-2027-01-18/"
+    ]
+   },
+   {
+    "id": "leekduck:mega-latias-in-mega-raids-january-2027",
+    "name": "Mega Latias in Mega Raids - Leek Duck | Pokémon GO News and Resources",
+    "sources": [
+     "https://leekduck.com/events/mega-latias-in-mega-raids-january-2027/"
+    ]
+   },
+   {
+    "id": "leekduck:raidhour20270120",
+    "name": "Raikou, Entei, and Suicune Raid Hour - Leek Duck | Pokémon GO News and Resources",
+    "sources": [
+     "https://leekduck.com/events/raidhour20270120/"
+    ]
+   },
+   {
+    "id": "leekduck:pokemonspotlighthour2027-01-21",
+    "name": "Goldeen, Remoraid, and Finneon Spotlight Hour - Leek Duck | Pokémon GO News and Resources",
+    "sources": [
+     "https://leekduck.com/events/pokemonspotlighthour2027-01-21/"
+    ]
+   },
+   {
+    "id": "leekduck:gone-fishing-2027",
+    "name": "Gone Fishing - Leek Duck | Pokémon GO News and Resources",
+    "sources": [
+     "https://leekduck.com/events/gone-fishing-2027/"
+    ]
+   },
+   {
+    "id": "leekduck:max-mondays-2027-01-25",
+    "name": "Dynamax Trapinch during Max Monday - Leek Duck | Pokémon GO News and Resources",
+    "sources": [
+     "https://leekduck.com/events/max-mondays-2027-01-25/"
+    ]
+   },
+   {
+    "id": "leekduck:mega-mawile-in-mega-raids-january-2027",
+    "name": "Mega Mawile in Mega Raids - Leek Duck | Pokémon GO News and Resources",
+    "sources": [
+     "https://leekduck.com/events/mega-mawile-in-mega-raids-january-2027/"
+    ]
+   },
+   {
+    "id": "leekduck:raikou-entei-suicune-in-5-star-raid-battles-january-2027",
+    "name": "Raikou, Entei, and Suicune in 5-star Raid Battles - Leek Duck | Pokémon GO News and Resources",
+    "sources": [
+     "https://leekduck.com/events/raikou-entei-suicune-in-5-star-raid-battles-january-2027/"
+    ]
+   },
+   {
+    "id": "leekduck:raidhour20270127",
+    "name": "Reshiram Raid Hour - Leek Duck | Pokémon GO News and Resources",
+    "sources": [
+     "https://leekduck.com/events/raidhour20270127/"
+    ]
+   },
+   {
     "id": "leekduck:super-mega-raid-day-january-30-2027",
     "name": "Super Mega Raid Day",
     "sources": [
@@ -239,13 +357,6 @@
     "name": "Minior Showers: Perseids 2027",
     "sources": [
      "https://leekduck.com/events/minior-showers-perseids-2027/"
-    ]
-   },
-   {
-    "id": "official:community-meetups-go-wild-area-2026-details-asia-pacific",
-    "name": "Get ready for Pokémon GO Wild Area 2026: Global Community meetups in the Asia-Pacific region!",
-    "sources": [
-     "https://pokemongo.com/news/community-meetups-go-wild-area-2026-details-asia-pacific/"
     ]
    },
    {
@@ -563,18 +674,18 @@
    "error": ""
   },
   "leekduck": {
-   "listed": 48,
+   "listed": 69,
    "error": ""
   },
   "hub": {
-   "listed": 10,
+   "listed": 9,
    "error": ""
   }
  },
  "pagesRead": 80,
- "events": 129,
- "worldEvents": 79,
- "worldSnapshotUpdated": "2026-12-14T15:52:32.837Z",
+ "events": 147,
+ "worldEvents": 84,
+ "worldSnapshotUpdated": "2026-12-15T05:45:08.303Z",
  "worldIds": [
   "w-pokemon-fossil-museum-2026",
   "w-pok-mon-fossil-museum-2026",
@@ -635,12 +746,17 @@
   "w-a-ringing-good-time-awaits-on-chingling-hatch-day",
   "w-celebrate-the-start-of-2027-with-pok-mon-go-s-new-",
   "w-january-communitydayclassic2027",
+  "w-winter-marathon-warming-up-leek-duck-pok-mon-go-ne",
+  "w-mega-latios-in-mega-raids-leek-duck-pok-mon-go-new",
   "w-pok-mon-run-30-thailand",
   "w-pok-mon-30th-anniversary-mall-exploration-centralw",
   "w-super-mega-raid-day-january",
   "w-choose-your-path-daydream-destinations",
+  "w-mega-latias-in-mega-raids-leek-duck-pok-mon-go-new",
   "w-pok-mon-30th-anniversary-mall-exploration-sm-marik",
   "w-january-communityday2027",
+  "w-gone-fishing-leek-duck-pok-mon-go-news-and-resourc",
+  "w-raikou-entei-and-suicune-in-5-star-raid-battles-le",
   "w-pok-xciting-manila",
   "w-pok-mon-run-30-hong-kong",
   "w-max-battle-day-january",
@@ -675,23 +791,6 @@
      "headings": 1,
      "table": false,
      "sample": "ncounter a Shiny one! </div></div></div></div><div class=\"_containerBlock_1p4ol_2\"><div class=\"_headlineWrapper_1p4ol_37\"><h2 class=\"_containerHeadline_1p4ol_53 _size:blog-heading-h2_\">Field Research Task Rewards </h2></div><div class=\"_size:body_13f4f_161 _markdown_13f4f_273\"><p>Event-themed Field Research tasks will be available. </p><p>Complete Field Research tasks to earn encounters with event-themed Pokémon, including Psyduck*, Tentacool*, Shellder*, and more! Some Field Research tasks will </p></div></div></div><div class=\"_containerBlock_1p4ol_2\"><div class=\"_headlineWrapper_1p4ol_37\"><"
-    }
-   ]
-  },
-  {
-   "id": "into",
-   "name": "Into the Wild",
-   "oldTasks": 7,
-   "retained": true,
-   "reason": "event-ended-kept",
-   "sources": [
-    {
-     "url": "https://pokemongo.com/news/get-ready-for-gowildarea-2026/",
-     "status": "incomplete",
-     "truncated": false,
-     "candidateRows": 0,
-     "headings": 1,
-     "table": false
     }
    ]
   }
@@ -744,6 +843,11 @@
   },
   {
    "source": "official",
+   "title": "January 2027 Community Day Classic: Treecko",
+   "url": "https://pokemongo.com/news/communitydayclassic-treecko-jan-2027/"
+  },
+  {
+   "source": "official",
    "title": "Celebrate the start of 2027 with Pokémon GO’s New Year’s event!",
    "url": "https://pokemongo.com/news/new-years-2027/"
   },
@@ -783,31 +887,106 @@
    "url": "https://pokemongo.com/news/gowa_cdmx_additional_info/"
   },
   {
-   "source": "hub",
-   "title": "December 2026 Community Day: All Pokémon, Bonuses & Moves",
-   "url": "https://pokemongohub.net/post/event/pokemon-go-december-2026-community-day/"
+   "source": "leekduck",
+   "title": "Dynamax Roggenrola during Max Monday - Leek Duck | Pokémon GO News and Resources",
+   "url": "https://leekduck.com/events/max-mondays-2027-01-04/"
   },
   {
-   "source": "hub",
-   "title": "Pokémon Fossil Museum in Gwangju (Korea Exclusive Event)",
-   "url": "https://pokemongohub.net/post/event/pokemon-fossil-museum-in-gwangju-korea-exclusive-event/"
+   "source": "leekduck",
+   "title": "Mega Latios Raid Hour - Leek Duck | Pokémon GO News and Resources",
+   "url": "https://leekduck.com/events/raidhour20270106/"
+  },
+  {
+   "source": "leekduck",
+   "title": "Machop Spotlight Hour - Leek Duck | Pokémon GO News and Resources",
+   "url": "https://leekduck.com/events/pokemonspotlighthour2027-01-07/"
+  },
+  {
+   "source": "leekduck",
+   "title": "Winter Marathon: Warming Up - Leek Duck | Pokémon GO News and Resources",
+   "url": "https://leekduck.com/events/winter-marathon-warming-up-2027/"
+  },
+  {
+   "source": "leekduck",
+   "title": "Dynamax Slowpoke during Max Monday - Leek Duck | Pokémon GO News and Resources",
+   "url": "https://leekduck.com/events/max-mondays-2027-01-11/"
+  },
+  {
+   "source": "leekduck",
+   "title": "Mega Latios in Mega Raids - Leek Duck | Pokémon GO News and Resources",
+   "url": "https://leekduck.com/events/mega-latios-in-mega-raids-january-2027/"
+  },
+  {
+   "source": "leekduck",
+   "title": "Mega Latias Raid Hour - Leek Duck | Pokémon GO News and Resources",
+   "url": "https://leekduck.com/events/raidhour20270113/"
+  },
+  {
+   "source": "leekduck",
+   "title": "Shroomish Spotlight Hour - Leek Duck | Pokémon GO News and Resources",
+   "url": "https://leekduck.com/events/pokemonspotlighthour2027-01-14/"
+  },
+  {
+   "source": "leekduck",
+   "title": "Dynamax Mareanie during Max Monday - Leek Duck | Pokémon GO News and Resources",
+   "url": "https://leekduck.com/events/max-mondays-2027-01-18/"
+  },
+  {
+   "source": "leekduck",
+   "title": "Mega Latias in Mega Raids - Leek Duck | Pokémon GO News and Resources",
+   "url": "https://leekduck.com/events/mega-latias-in-mega-raids-january-2027/"
+  },
+  {
+   "source": "leekduck",
+   "title": "Raikou, Entei, and Suicune Raid Hour - Leek Duck | Pokémon GO News and Resources",
+   "url": "https://leekduck.com/events/raidhour20270120/"
+  },
+  {
+   "source": "leekduck",
+   "title": "Goldeen, Remoraid, and Finneon Spotlight Hour - Leek Duck | Pokémon GO News and Resources",
+   "url": "https://leekduck.com/events/pokemonspotlighthour2027-01-21/"
+  },
+  {
+   "source": "leekduck",
+   "title": "Gone Fishing - Leek Duck | Pokémon GO News and Resources",
+   "url": "https://leekduck.com/events/gone-fishing-2027/"
+  },
+  {
+   "source": "leekduck",
+   "title": "Dynamax Trapinch during Max Monday - Leek Duck | Pokémon GO News and Resources",
+   "url": "https://leekduck.com/events/max-mondays-2027-01-25/"
+  },
+  {
+   "source": "leekduck",
+   "title": "Mega Mawile in Mega Raids - Leek Duck | Pokémon GO News and Resources",
+   "url": "https://leekduck.com/events/mega-mawile-in-mega-raids-january-2027/"
+  },
+  {
+   "source": "leekduck",
+   "title": "Raikou, Entei, and Suicune in 5-star Raid Battles - Leek Duck | Pokémon GO News and Resources",
+   "url": "https://leekduck.com/events/raikou-entei-suicune-in-5-star-raid-battles-january-2027/"
+  },
+  {
+   "source": "leekduck",
+   "title": "Reshiram Raid Hour - Leek Duck | Pokémon GO News and Resources",
+   "url": "https://leekduck.com/events/raidhour20270127/"
   }
  ],
  "intl": {
   "ja": {
-   "listed": 24,
+   "listed": 25,
    "error": ""
   },
   "ko": {
-   "listed": 26,
+   "listed": 27,
    "error": ""
   },
   "zh_hant": {
-   "listed": 26,
+   "listed": 27,
    "error": ""
   },
   "de": {
-   "listed": 26,
+   "listed": 27,
    "error": ""
   },
   "fr": {
@@ -912,6 +1091,13 @@
   },
   {
    "event": "Choose Your Path: Daydream Destinations (December)",
+   "field": "eggs",
+   "missingFrom": [
+    "official"
+   ]
+  },
+  {
+   "event": "Choose Your Path: Daydream Destinations (December)",
    "field": "research",
    "missingFrom": [
     "official"
@@ -941,13 +1127,6 @@
   {
    "event": "December Community Day",
    "field": "tickets",
-   "missingFrom": [
-    "leekduck"
-   ]
-  },
-  {
-   "event": "Minior Showers: Geminids",
-   "field": "bonuses",
    "missingFrom": [
     "leekduck"
    ]
@@ -1079,22 +1258,13 @@
    ]
   }
  ],
- "errors": [
-  "https://pokemongohub.net/post/event/treecko-community-day-classic-january-2027/: HTTP 403"
- ],
+ "errors": [],
  "undividedPhases": [
   {
    "id": "winter26",
    "name": "Winter Holiday",
    "hints": [
     "Additional GO Pass tasks will be available starting Friday, December 25, 2026, at 10:00 a.m. local time."
-   ]
-  },
-  {
-   "id": "champions",
-   "name": "Pokémon Champions Celebration",
-   "hints": [
-    "** Pokémon featured in five-star raids are part of the Seasonal rotation and will have scheduled appearances, beginning "
    ]
   }
  ],
@@ -1103,14 +1273,14 @@
   "schemaVersion": 1,
   "publication": "audit-only",
   "sourceId": "leekduck",
-  "eligiblePages": 48,
-  "pagesWithFacets": 16,
+  "eligiblePages": 51,
+  "pagesWithFacets": 10,
   "duplicates": 0,
   "skippedLarge": 0,
   "counts": {
-   "benefits": 46,
+   "benefits": 1,
    "featuredMoves": 0,
-   "researchPrograms": 37,
+   "researchPrograms": 29,
    "unconfirmed": 0
   },
   "examples": [
@@ -1130,7 +1300,7 @@
     "sourceUrl": "https://leekduck.com/events/choose-your-path-daydream-destinations-2026-12-15/",
     "benefitCount": 0,
     "featuredMoveCount": 0,
-    "researchProgramCount": 2
+    "researchProgramCount": 6
    },
    {
     "sourceUrl": "https://leekduck.com/events/chingling-hatch-day-2026/",
@@ -1151,6 +1321,12 @@
     "researchProgramCount": 4
    },
    {
+    "sourceUrl": "https://leekduck.com/events/january-communitydayclassic2027/",
+    "benefitCount": 0,
+    "featuredMoveCount": 0,
+    "researchProgramCount": 2
+   },
+   {
     "sourceUrl": "https://leekduck.com/events/new-years-2027/",
     "benefitCount": 0,
     "featuredMoveCount": 0,
@@ -1167,60 +1343,63 @@
     "benefitCount": 0,
     "featuredMoveCount": 0,
     "researchProgramCount": 2
-   },
-   {
-    "sourceUrl": "https://leekduck.com/events/choose-your-path-daydream-destinations-2027-01-26/",
-    "benefitCount": 0,
-    "featuredMoveCount": 0,
-    "researchProgramCount": 2
-   },
-   {
-    "sourceUrl": "https://leekduck.com/events/pokemon-go-tour-alola-kaohsiung-2027/",
-    "benefitCount": 17,
-    "featuredMoveCount": 0,
-    "researchProgramCount": 3
-   },
-   {
-    "sourceUrl": "https://leekduck.com/events/ultra-night-pokemon-go-tour-alola-kaohsiung-2027/",
-    "benefitCount": 2,
-    "featuredMoveCount": 0,
-    "researchProgramCount": 1
-   },
-   {
-    "sourceUrl": "https://leekduck.com/events/pokemon-go-tour-alola-los-angeles-2027/",
-    "benefitCount": 17,
-    "featuredMoveCount": 0,
-    "researchProgramCount": 3
-   },
-   {
-    "sourceUrl": "https://leekduck.com/events/choose-your-path-daydream-destinations-2027-02-16/",
-    "benefitCount": 0,
-    "featuredMoveCount": 0,
-    "researchProgramCount": 2
-   },
-   {
-    "sourceUrl": "https://leekduck.com/events/ultra-night-pokemon-go-tour-alola-los-angeles-2027/",
-    "benefitCount": 2,
-    "featuredMoveCount": 0,
-    "researchProgramCount": 1
-   },
-   {
-    "sourceUrl": "https://leekduck.com/events/pokemon-go-tour-alola-global-2027/",
-    "benefitCount": 7,
-    "featuredMoveCount": 0,
-    "researchProgramCount": 2
    }
   ],
   "errors": [],
   "canonicalLinks": {
    "publication": "staging-only",
-   "eligiblePages": 48,
-   "linkedPages": 48,
-   "unlinkedPages": 0,
+   "eligiblePages": 51,
+   "linkedPages": 40,
+   "unlinkedPages": 11,
    "ambiguousPages": 0,
    "duplicatePages": 0,
    "rejectedPages": 0,
-   "unlinkedExamples": [],
+   "unlinkedExamples": [
+    {
+     "sourceUrl": "https://leekduck.com/events/max-mondays-2027-01-04",
+     "expectedAlias": "leekduck:max-mondays-2027-01-04"
+    },
+    {
+     "sourceUrl": "https://leekduck.com/events/max-mondays-2027-01-11",
+     "expectedAlias": "leekduck:max-mondays-2027-01-11"
+    },
+    {
+     "sourceUrl": "https://leekduck.com/events/max-mondays-2027-01-18",
+     "expectedAlias": "leekduck:max-mondays-2027-01-18"
+    },
+    {
+     "sourceUrl": "https://leekduck.com/events/max-mondays-2027-01-25",
+     "expectedAlias": "leekduck:max-mondays-2027-01-25"
+    },
+    {
+     "sourceUrl": "https://leekduck.com/events/pokemonspotlighthour2027-01-07",
+     "expectedAlias": "leekduck:pokemonspotlighthour2027-01-07"
+    },
+    {
+     "sourceUrl": "https://leekduck.com/events/pokemonspotlighthour2027-01-14",
+     "expectedAlias": "leekduck:pokemonspotlighthour2027-01-14"
+    },
+    {
+     "sourceUrl": "https://leekduck.com/events/pokemonspotlighthour2027-01-21",
+     "expectedAlias": "leekduck:pokemonspotlighthour2027-01-21"
+    },
+    {
+     "sourceUrl": "https://leekduck.com/events/raidhour20270106",
+     "expectedAlias": "leekduck:raidhour20270106"
+    },
+    {
+     "sourceUrl": "https://leekduck.com/events/raidhour20270113",
+     "expectedAlias": "leekduck:raidhour20270113"
+    },
+    {
+     "sourceUrl": "https://leekduck.com/events/raidhour20270120",
+     "expectedAlias": "leekduck:raidhour20270120"
+    },
+    {
+     "sourceUrl": "https://leekduck.com/events/raidhour20270127",
+     "expectedAlias": "leekduck:raidhour20270127"
+    }
+   ],
    "ambiguousExamples": [],
    "linkedExamples": [
     {
@@ -1239,7 +1418,7 @@
      ],
      "benefits": 0,
      "featuredMoves": 0,
-     "researchPrograms": 2
+     "researchPrograms": 6
     },
     {
      "eventId": "deccd",
@@ -1287,36 +1466,9 @@
      "researchPrograms": 2
     },
     {
-     "eventId": "leekduck:choose-your-path-daydream-destinations-2027-01-26",
-     "sourceUrls": [
-      "https://leekduck.com/events/choose-your-path-daydream-destinations-2027-01-26/"
-     ],
-     "benefits": 0,
-     "featuredMoves": 0,
-     "researchPrograms": 2
-    },
-    {
-     "eventId": "leekduck:choose-your-path-daydream-destinations-2027-02-16",
-     "sourceUrls": [
-      "https://leekduck.com/events/choose-your-path-daydream-destinations-2027-02-16/"
-     ],
-     "benefits": 0,
-     "featuredMoves": 0,
-     "researchPrograms": 2
-    },
-    {
      "eventId": "leekduck:clone-special-raid-day-2026",
      "sourceUrls": [
       "https://leekduck.com/events/clone-special-raid-day-2026/"
-     ],
-     "benefits": 0,
-     "featuredMoves": 0,
-     "researchPrograms": 0
-    },
-    {
-     "eventId": "leekduck:february-communityday2027",
-     "sourceUrls": [
-      "https://leekduck.com/events/february-communityday2027/"
      ],
      "benefits": 0,
      "featuredMoves": 0,
@@ -1347,7 +1499,7 @@
      ],
      "benefits": 0,
      "featuredMoves": 0,
-     "researchPrograms": 0
+     "researchPrograms": 2
     },
     {
      "eventId": "leekduck:lugia-in-5-star-raid-battles-december-2026",
@@ -1402,13 +1554,40 @@
      "benefits": 0,
      "featuredMoves": 0,
      "researchPrograms": 0
+    },
+    {
+     "eventId": "leekduck:mega-gengar-in-mega-raids-december-2026",
+     "sourceUrls": [
+      "https://leekduck.com/events/mega-gengar-in-mega-raids-december-2026/"
+     ],
+     "benefits": 0,
+     "featuredMoves": 0,
+     "researchPrograms": 0
+    },
+    {
+     "eventId": "leekduck:mega-glalie-in-mega-raids-december-2026",
+     "sourceUrls": [
+      "https://leekduck.com/events/mega-glalie-in-mega-raids-december-2026/"
+     ],
+     "benefits": 0,
+     "featuredMoves": 0,
+     "researchPrograms": 0
+    },
+    {
+     "eventId": "leekduck:mega-skarmory-in-mega-raids-december-2026",
+     "sourceUrls": [
+      "https://leekduck.com/events/mega-skarmory-in-mega-raids-december-2026/"
+     ],
+     "benefits": 0,
+     "featuredMoves": 0,
+     "researchPrograms": 0
     }
    ],
    "normalizedCounts": {
-    "events": 48,
-    "benefits": 46,
+    "events": 39,
+    "benefits": 1,
     "featuredMoves": 0,
-    "researchPrograms": 37,
+    "researchPrograms": 29,
     "disputed": 0,
     "unconfirmed": 0,
     "warnings": 0
