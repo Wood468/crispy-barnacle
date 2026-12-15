@@ -930,12 +930,24 @@
   }
  },
  "watchStart": "2026-10-13T06:44:45.476Z",
- "updated": "2026-12-14T14:07:11.549Z",
+ "updated": "2026-12-15T05:09:40.679Z",
  "currency": "A$",
  "lastPublishedAt": "2026-12-14T14:07:11.549Z",
  "lastCompleteAt": "2026-12-14T14:07:11.549Z",
  "lastObservation": {
-  "at": "2026-12-14T14:07:11.549Z",
-  "status": "complete"
+  "at": "2026-12-15T05:09:40.679Z",
+  "status": "held",
+  "reason": "awaiting-corroboration"
+ },
+ "pendingGone": {
+  "/purchase/item/web-event-pass-plusrank-champions-celebration-26-ultra": {
+   "firstAbsentAt": "2026-12-15T05:09:40.679Z"
+  },
+  "/purchase/item/web-event-pass-plusrank-champions-celebration-26": {
+   "firstAbsentAt": "2026-12-15T05:09:40.679Z"
+  },
+  "/purchase/item/web-event-pass-base-champions-celebration-26": {
+   "firstAbsentAt": "2026-12-15T05:09:40.679Z"
+  }
  }
 }
