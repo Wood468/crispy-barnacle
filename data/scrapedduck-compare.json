@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T14:06:08.979Z",
+ "updated": "2026-12-15T05:10:18.507Z",
  "state": "ok",
  "scrapedDuckEvents": 60,
  "missingHere": [
@@ -197,5 +197,15 @@
    "start": "2027-01-23"
   }
  ],
- "shinyDisagree": []
+ "shinyDisagree": [
+  {
+   "event": "w-january-communitydayclassic2027",
+   "name": "January Community Day Classic",
+   "scrapedDuckShinies": [
+    "Treecko",
+    "Grovyle",
+    "Sceptile"
+   ]
+  }
+ ]
 }
