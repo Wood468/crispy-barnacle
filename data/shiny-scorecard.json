@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T05:10:18.404Z",
+ "updated": "2026-12-15T12:00:29.649Z",
  "claims": 16,
  "official": 16,
  "communityOnly": 0,
@@ -34,12 +34,12 @@
   {
    "event": "winter26",
    "issue": "costume tangela|holiday attire still has no picture; event starts 2026-12-22",
-   "level": "info"
+   "level": "warn"
   },
   {
    "event": "winter26",
    "issue": "costume tangrowth|holiday attire still has no picture; event starts 2026-12-22",
-   "level": "info"
+   "level": "warn"
   },
   {
    "event": "winter26",
@@ -49,27 +49,27 @@
   {
    "event": "winter26",
    "issue": "costume clodsire|holiday attire still has no picture; event starts 2026-12-22",
-   "level": "info"
+   "level": "warn"
   },
   {
    "event": "winter26",
    "issue": "costume delibird|holiday ribbon still has no picture; event starts 2026-12-22",
-   "level": "info"
+   "level": "warn"
   },
   {
    "event": "winter26",
    "issue": "costume wooloo|holiday attire still has no picture; event starts 2026-12-22",
-   "level": "info"
+   "level": "warn"
   },
   {
    "event": "winter26",
    "issue": "costume sudowoodo|holiday attire still has no picture; event starts 2026-12-22",
-   "level": "info"
+   "level": "warn"
   },
   {
    "event": "winter26",
    "issue": "costume charjabug|holiday attire still has no picture; event starts 2026-12-22",
-   "level": "info"
+   "level": "warn"
   }
  ]
 }
