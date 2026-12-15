@@ -1,26 +1,26 @@
 {
- "updated": "2026-12-15T05:45:55.046Z",
+ "updated": "2026-12-15T12:01:07.080Z",
  "jobs": [
   {
    "id": "event-importer.yml",
    "name": "Event importer",
    "everyH": 1,
    "lastSuccess": "2026-12-15T05:45:36.000Z",
-   "state": "fresh"
+   "state": "stale"
   },
   {
    "id": "source-watch.yml",
    "name": "Source feed watcher",
    "everyH": 3,
-   "lastSuccess": "2026-12-15T05:10:23.000Z",
+   "lastSuccess": "2026-12-15T12:00:36.000Z",
    "state": "fresh"
   },
   {
    "id": "location-discovery.yml",
    "name": "Community location discovery",
    "everyH": 6,
-   "lastSuccess": "2026-12-14T07:47:34.000Z",
-   "state": "stale"
+   "lastSuccess": "2026-12-15T10:00:24.000Z",
+   "state": "fresh"
   },
   {
    "id": "low-raids.yml",
@@ -42,7 +42,7 @@
    "name": "Store watcher",
    "everyH": 1,
    "lastSuccess": "2026-12-15T05:09:46.000Z",
-   "state": "fresh"
+   "state": "stale"
   },
   {
    "id": "nudge.yml",
@@ -63,7 +63,7 @@
    "name": "Discord reader",
    "everyH": 2,
    "lastSuccess": "2026-12-15T04:46:01.000Z",
-   "state": "fresh"
+   "state": "stale"
   },
   {
    "id": "data-report.yml",
@@ -76,7 +76,7 @@
    "id": "worker-cron",
    "name": "Worker hourly jobs",
    "everyH": 1,
-   "lastSuccess": "2026-12-15T05:30:47.200Z",
+   "lastSuccess": "2026-12-15T11:30:47.024Z",
    "state": "fresh",
    "detail": "Discord forwarding: nothing new"
   },
