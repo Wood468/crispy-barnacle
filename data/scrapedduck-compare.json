@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-16T05:57:12.564Z",
+ "updated": "2026-12-16T17:14:35.414Z",
  "state": "ok",
- "scrapedDuckEvents": 80,
+ "scrapedDuckEvents": 82,
  "missingHere": [
   {
    "name": "Choose Your Path: Daydream Destinations (January 26, 2027)",
@@ -162,11 +162,6 @@
    "start": "2026-12-11"
   },
   {
-   "id": "w-earn-xp-every-day",
-   "name": "Earn Xp Every Day",
-   "start": "2026-12-15"
-  },
-  {
    "id": "w-ko-fossil-museum",
    "name": "Pokémon Fossil Museum: Gwangju",
    "start": "2026-12-18"
@@ -174,11 +169,6 @@
   {
    "id": "w-pokemon-observatory-nagasaki",
    "name": "Pokémon Astronomical Observatory: Nagasaki",
-   "start": "2026-12-25"
-  },
-  {
-   "id": "w-holiday-gift-timed-research-leek-duck-pok-mon-go-n",
-   "name": "Holiday Gift Timed Research - Leek Duck | Pokémon GO News and Resources",
    "start": "2026-12-25"
   },
   {
@@ -215,6 +205,15 @@
     "Treecko",
     "Grovyle",
     "Sceptile"
+   ]
+  },
+  {
+   "event": "w-january-communityday2027",
+   "name": "January Community Day",
+   "scrapedDuckShinies": [
+    "Charcadet",
+    "Armarouge",
+    "Ceruledge"
    ]
   }
  ]
