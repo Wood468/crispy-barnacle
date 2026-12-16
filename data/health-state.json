@@ -1,6 +1,5 @@
 {
  "alerted": [
-  "event-importer.yml",
   "low-raids.yml",
   "g47ix-infographics.yml",
   "discord_sync.yml",
@@ -9,7 +8,6 @@
  "alertAt": {
   "low-raids.yml": "2026-12-16T05:57:41.536Z",
   "g47ix-infographics.yml": "2026-12-16T12:29:45.776Z",
-  "event-importer.yml": "2026-12-16T12:29:44.759Z",
   "discord_sync.yml": "2026-12-16T12:29:45.392Z"
  },
  "unmatched": [],
@@ -19,16 +17,16 @@
  "criticalIncident": {
   "key": "event-importer",
   "firstSeen": "2026-12-16T12:29:46.587Z",
+  "lastBadAt": "2026-12-16T12:29:46.587Z",
   "firstAckAt": null,
   "lastAckAt": null,
   "lastAttemptAt": null,
   "escalated": false,
-  "lastBadAt": "2026-12-16T12:29:46.587Z",
   "recovering": false,
   "reason": "importer-stale"
  },
  "healthDigest": null,
- "parityProblemSince": null,
+ "parityProblemSince": "2026-12-16T12:56:52.779Z",
  "recoveryDispatchAt": {
   "source-watch.yml": "2026-12-16T01:13:08.620Z",
   "event-importer.yml": "2026-12-16T12:29:41.892Z",
