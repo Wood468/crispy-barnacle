@@ -6140,8 +6140,8 @@
      "end": "2026-12-14T20:00"
     },
     "imageReviewed": true,
-    "contentHash": "1efb661a544c641d01fc6a6572374f08da593c4f6ff5a40b65aa8d66e2d62bc6",
-    "revision": 11,
+    "contentHash": "671d26e3022a8804fdc10d6227a356095721d82ed562d81a08e0c6345522f32c",
+    "revision": 12,
     "amended": false,
     "native": false,
     "collection": "events"
@@ -6257,7 +6257,7 @@
       "start": "2026-12-08T10:00",
       "end": "2026-12-14T20:00"
      },
-     "checkedAt": "2026-12-15"
+     "checkedAt": "2026-12-16"
     },
     {
      "task": "Evolve a Pokémon",
@@ -6288,7 +6288,7 @@
       "start": "2026-12-08T10:00",
       "end": "2026-12-14T20:00"
      },
-     "checkedAt": "2026-12-15"
+     "checkedAt": "2026-12-16"
     },
     {
      "task": "Power up Pokémon 10 times",
@@ -6319,7 +6319,7 @@
       "start": "2026-12-08T10:00",
       "end": "2026-12-14T20:00"
      },
-     "checkedAt": "2026-12-15"
+     "checkedAt": "2026-12-16"
     },
     {
      "task": "Win a raid",
@@ -6350,7 +6350,7 @@
       "start": "2026-12-08T10:00",
       "end": "2026-12-14T20:00"
      },
-     "checkedAt": "2026-12-15"
+     "checkedAt": "2026-12-16"
     },
     {
      "text": "Event-themed Field Research tasks will be available! Complete Field Research tasks to earn Rare Candy.",
@@ -8711,6 +8711,16 @@
         "https://leekduck.com/events/choose-your-path-daydream-destinations-2026-12-15/"
        ],
        "status": "single"
+      },
+      {
+       "text": "Daily Timed Research",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/choose-your-path-daydream-destinations-2026-12-15/"
+       ],
+       "status": "single"
       }
      ],
      "research": [
@@ -8773,6 +8783,16 @@
         "https://leekduck.com/events/choose-your-path-daydream-destinations-2026-12-15/"
        ],
        "status": "single"
+      },
+      {
+       "text": "Daily Timed Research",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/choose-your-path-daydream-destinations-2026-12-15/"
+       ],
+       "status": "single"
       }
      ],
      "shiny": [],
@@ -8801,8 +8821,8 @@
      "end": "2026-12-21T20:00"
     },
     "imageReviewed": true,
-    "contentHash": "26828b7810826f0981437cff8ceff6008ae16b8b9752a146c71cf8817fb7d3c0",
-    "revision": 2,
+    "contentHash": "79e5dee1df43ed834604adac0ff0c7c41585868996a3624c9d1de6d6c4169a31",
+    "revision": 3,
     "amended": false,
     "native": false,
     "collection": "events"
@@ -8840,7 +8860,7 @@
       "start": "2026-12-15T10:00",
       "end": "2026-12-21T20:00"
      },
-     "checkedAt": "2026-12-15"
+     "checkedAt": "2026-12-16"
     },
     {
      "task": "Explore 1 km",
@@ -8871,7 +8891,7 @@
       "start": "2026-12-15T10:00",
       "end": "2026-12-21T20:00"
      },
-     "checkedAt": "2026-12-15"
+     "checkedAt": "2026-12-16"
     },
     {
      "task": "Make 5 Nice Throws",
@@ -8902,7 +8922,7 @@
       "start": "2026-12-15T10:00",
       "end": "2026-12-21T20:00"
      },
-     "checkedAt": "2026-12-15"
+     "checkedAt": "2026-12-16"
     },
     {
      "text": "Make 5 Nice Throws REWARD ×1 Rare Candy ×1",
@@ -8956,6 +8976,16 @@
     },
     {
      "text": "Weekly Timed Research",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/choose-your-path-daydream-destinations-2026-12-15/"
+     ],
+     "status": "single"
+    },
+    {
+     "text": "Daily Timed Research",
      "sources": [
       "leekduck"
      ],
@@ -17281,7 +17311,7 @@
     },
     "imageReviewed": true,
     "contentHash": "9c1e84fa3e57a9dc254240da56abb3e0fe3ea75b86697d72cfd7a5408efad52a",
-    "revision": 366,
+    "revision": 368,
     "amended": true,
     "native": false,
     "collection": "events"
@@ -32288,6 +32318,64 @@
   },
   {
    "schemaVersion": 1,
+   "eventId": "leekduck:earn-xp-every-day",
+   "aliases": [],
+   "family": "other",
+   "title": "Earn XP Every Day - Leek Duck | Pokémon GO News and Resources",
+   "dateText": "",
+   "completeness": "partial",
+   "lifecycle": "announced",
+   "attendance": "",
+   "location": null,
+   "image": null,
+   "notes": [],
+   "internalValidation": {
+    "warnings": [],
+    "lifecycleDeclared": false,
+    "native": true,
+    "fields": {
+     "bonuses": [],
+     "featured": [],
+     "raids": [],
+     "eggs": [],
+     "research": [],
+     "shiny": [],
+     "moves": [],
+     "costumes": [],
+     "tickets": [],
+     "dates": []
+    },
+    "legacyDates": {
+     "start": "",
+     "end": ""
+    },
+    "conflicts": [],
+    "imageReviewed": true,
+    "contentHash": "741c0b6fa1fd92b45dec0342cce70b5bd7eeb8cebfb7505d07edc42715b8d432",
+    "revision": 1,
+    "amended": false,
+    "collection": "source-details"
+   },
+   "schedule": null,
+   "activities": [],
+   "bonuses": [],
+   "research": [],
+   "passes": [],
+   "tickets": [],
+   "sources": [
+    {
+     "id": "leekduck",
+     "name": "Leek Duck",
+     "trust": "community",
+     "url": "https://leekduck.com/events/earn-xp-every-day/"
+    }
+   ],
+   "pokemon": [],
+   "encounters": [],
+   "groups": {}
+  },
+  {
+   "schemaVersion": 1,
    "eventId": "leekduck:eternamax-eternatus-max-battles-2026",
    "aliases": [],
    "family": "other",
@@ -34066,7 +34154,7 @@
    "eventId": "leekduck:gone-fishing-2027",
    "aliases": [],
    "family": "other",
-   "title": "Gone Fishing - Leek Duck | Pokémon GO News and Resources",
+   "title": "Gone Fishing",
    "dateText": "",
    "completeness": "partial",
    "lifecycle": "reference",
@@ -34095,10 +34183,12 @@
        "sources": [
         "leekduck"
        ],
+       "urls": [
+        "https://leekduck.com/events/gone-fishing-2027/"
+       ],
        "status": "single"
       }
-     ],
-     "researchTasks": []
+     ]
     },
     "info": [],
     "detailRefs": [
@@ -34109,8 +34199,8 @@
      "end": ""
     },
     "imageReviewed": true,
-    "contentHash": "6147f43d10eaa8600675b1d0ab24441e4de05626039e07968ffac01915d4196b",
-    "revision": 1,
+    "contentHash": "20124b4641a16910d73ecd5e4ba3db89d8296344717b7308f2f6aa7388c43044",
+    "revision": 2,
     "amended": false,
     "native": false,
     "collection": "source-details"
@@ -34291,13 +34381,13 @@
   },
   {
    "schemaVersion": 1,
-   "eventId": "leekduck:january-communityday2027",
+   "eventId": "leekduck:holiday-gift-timed-research",
    "aliases": [],
-   "family": "community-day",
-   "title": "January Community Day",
+   "family": "other",
+   "title": "Holiday Gift Timed Research - Leek Duck | Pokémon GO News and Resources",
    "dateText": "",
    "completeness": "partial",
-   "lifecycle": "announced",
+   "lifecycle": "reference",
    "attendance": "",
    "location": null,
    "image": null,
@@ -34312,14 +34402,277 @@
      "featured": [],
      "raids": [],
      "eggs": [],
-     "research": [],
+     "research": [
+      {
+       "text": "Log in to Pokémon GO on Friday, December 25, 2026 , to receive the Holiday Gift Timed Research announced in the in-game news.",
+       "sources": [
+        "leekduck"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Complete the research and claim your rewards by Monday, December 28, 2026, at 8:00 p.m. local time .",
+       "sources": [
+        "leekduck"
+       ],
+       "status": "single"
+      }
+     ],
      "shiny": [],
      "moves": [],
      "costumes": [],
      "tickets": [],
      "dates": [
       {
-       "text": "The January Community Day event will take place on January 16, 2027 from 2 pm to 5 pm. Stay tuned for more details.",
+       "text": "Log in to Pokémon GO on Friday, December 25, 2026 , to receive the Holiday Gift Timed Research announced in the in-game news.",
+       "sources": [
+        "leekduck"
+       ],
+       "status": "single"
+      }
+     ],
+     "researchTasks": []
+    },
+    "info": [],
+    "detailRefs": [
+     "leekduck:holiday-gift-timed-research"
+    ],
+    "legacyDates": {
+     "start": "",
+     "end": ""
+    },
+    "imageReviewed": true,
+    "contentHash": "213216f0f9a2264c24fec72ae08ab7143190c5fb390e9637b3b9d19cedc8c73a",
+    "revision": 1,
+    "amended": false,
+    "native": false,
+    "collection": "source-details"
+   },
+   "schedule": null,
+   "activities": [],
+   "bonuses": [],
+   "research": [
+    {
+     "text": "Log in to Pokémon GO on Friday, December 25, 2026 , to receive the Holiday Gift Timed Research announced in the in-game news.",
+     "sources": [
+      "leekduck"
+     ],
+     "status": "single"
+    },
+    {
+     "text": "Complete the research and claim your rewards by Monday, December 28, 2026, at 8:00 p.m. local time .",
+     "sources": [
+      "leekduck"
+     ],
+     "status": "single"
+    }
+   ],
+   "passes": [],
+   "tickets": [],
+   "sources": [
+    {
+     "id": "leekduck",
+     "name": "Leek Duck",
+     "trust": "community",
+     "url": "https://leekduck.com/events/holiday-gift-timed-research/"
+    }
+   ],
+   "pokemon": [],
+   "encounters": [],
+   "groups": {}
+  },
+  {
+   "schemaVersion": 1,
+   "eventId": "leekduck:january-communityday2027",
+   "aliases": [],
+   "family": "community-day",
+   "title": "January Community Day",
+   "dateText": "",
+   "completeness": "partial",
+   "lifecycle": "announced",
+   "attendance": "",
+   "location": null,
+   "image": "https://cdn.leekduck.com/assets/img/events/article-images/2027/2027-01-16-january-communityday2027/charcadet-community-day.jpg",
+   "notes": [],
+   "internalValidation": {
+    "warnings": [],
+    "lifecycleDeclared": true,
+    "highlights": [
+     {
+      "type": "boosted-shiny",
+      "label": "BOOSTED SHINY · Charcadet"
+     }
+    ],
+    "conflicts": [],
+    "fields": {
+     "bonuses": [
+      {
+       "text": "The three-hour Incense bonus excludes Daily Adventure Incense. Take a few snapshots during Community Day for a surprise.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/january-communityday2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Between 2:00 p.m. and 9:00 p.m. local time , regular Lure Modules are much more likely to attract Charcadet. These Charcadet have an increased chance of being Shiny and may have a Special Background.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/january-communityday2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Catch 3 Charcadet POSSIBLE REWARDS Charcadet Max CP 313 Min CP 285 ×5 Great Ball ×5 ×2 Ultra Ball ×2 +2 ×2 Pinap Berry ×2 ×500 Stardust ×500",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/january-communityday2027/"
+       ],
+       "status": "single"
+      }
+     ],
+     "featured": [
+      {
+       "text": "Charcadet will appear more often in the wild. You may encounter a Shiny Charcadet or one with a Special Background.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/january-communityday2027/"
+       ],
+       "status": "single"
+      }
+     ],
+     "raids": [],
+     "eggs": [],
+     "research": [
+      {
+       "text": "Check in at a Community Ambassador meetup to unlock Timed Research that rewards Charcadet encounters with a Special Background and premium items. Find a nearby meetup on the Pokémon GO event map .",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/january-communityday2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Catch Charcadet to earn rewards such as Stardust, Ultra Balls, and Charcadet encounters. Some tasks may reward a Charcadet encounter with a Special Background.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/january-communityday2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Catch 3 Charcadet POSSIBLE REWARDS Charcadet Max CP 313 Min CP 285 ×5 Great Ball ×5 ×2 Ultra Ball ×2 +2 ×2 Pinap Berry ×2 ×500 Stardust ×500",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/january-communityday2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Catch 5 Pokémon while in a Party REWARD Charcadet Max CP 313 Min CP 285",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/january-communityday2027/"
+       ],
+       "status": "single"
+      }
+     ],
+     "shiny": [
+      {
+       "text": "Between 2:00 p.m. and 9:00 p.m. local time , regular Lure Modules are much more likely to attract Charcadet. These Charcadet have an increased chance of being Shiny and may have a Special Background.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/january-communityday2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Charcadet will appear more often in the wild. You may encounter a Shiny Charcadet or one with a Special Background.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/january-communityday2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "You’ll have an increased chance of encountering Shiny Charcadet during the event. Shiny Charcadet can evolve into Shiny Armarouge or Shiny Ceruledge.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/january-communityday2027/"
+       ],
+       "status": "single"
+      }
+     ],
+     "moves": [
+      {
+       "text": "Evolve Charcadet from 2:00 p.m. to 9:00 p.m. local time to get an Armarouge that knows the Charged Attack Armor Cannon or a Ceruledge that knows the Charged Attack Bitter Blade.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/january-communityday2027/"
+       ],
+       "status": "single"
+      }
+     ],
+     "costumes": [],
+     "tickets": [
+      {
+       "text": "The Pokémon GO Web Store will offer an Ultra Ticket Box containing the Special Research ticket and five Ultra Balls for US$1.99 or the equivalent in your local currency.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/january-communityday2027/"
+       ],
+       "status": "single"
+      }
+     ],
+     "dates": [
+      {
+       "text": "The event takes place on Saturday, January 16, 2027, from 2:00 p.m. to 5:00 p.m. local time .",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/january-communityday2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Evolve Charcadet from 2:00 p.m. to 9:00 p.m. local time to get an Armarouge that knows the Charged Attack Armor Cannon or a Ceruledge that knows the Charged Attack Bitter Blade.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/january-communityday2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Between 2:00 p.m. and 9:00 p.m. local time , regular Lure Modules are much more likely to attract Charcadet. These Charcadet have an increased chance of being Shiny and may have a Special Background.",
        "sources": [
         "leekduck"
        ],
@@ -34339,8 +34692,8 @@
      "end": ""
     },
     "imageReviewed": true,
-    "contentHash": "08cf1d35ad5febed9b29dcb79879cbcce9f3f248b76ee9f2b3cacd8bd3e8e50f",
-    "revision": 2,
+    "contentHash": "6eb6c862c2d668baf50613a6337930ff2cd222a341b5ad598c2dcdd5a8b9f088",
+    "revision": 3,
     "amended": false,
     "native": false,
     "collection": "source-details"
@@ -34351,10 +34704,212 @@
     "timeBasis": "player-local"
    },
    "activities": [],
-   "bonuses": [],
-   "research": [],
+   "bonuses": [
+    {
+     "text": "The three-hour Incense bonus excludes Daily Adventure Incense. Take a few snapshots during Community Day for a surprise.",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/january-communityday2027/"
+     ],
+     "status": "single"
+    },
+    {
+     "text": "Between 2:00 p.m. and 9:00 p.m. local time , regular Lure Modules are much more likely to attract Charcadet. These Charcadet have an increased chance of being Shiny and may have a Special Background.",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/january-communityday2027/"
+     ],
+     "status": "single"
+    },
+    {
+     "text": "Catch 3 Charcadet POSSIBLE REWARDS Charcadet Max CP 313 Min CP 285 ×5 Great Ball ×5 ×2 Ultra Ball ×2 +2 ×2 Pinap Berry ×2 ×500 Stardust ×500",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/january-communityday2027/"
+     ],
+     "status": "single"
+    }
+   ],
+   "research": [
+    {
+     "task": "Catch 3 Charcadet",
+     "category": "field",
+     "rewards": [
+      {
+       "type": "encounter",
+       "quantity": 1,
+       "name": "Charcadet",
+       "cpMin": 285,
+       "cpMax": 313
+      },
+      {
+       "type": "item",
+       "name": "Great Ball",
+       "quantity": 5
+      },
+      {
+       "type": "item",
+       "name": "Ultra Ball",
+       "quantity": 2
+      },
+      {
+       "type": "item",
+       "name": "Pinap Berry",
+       "quantity": 2
+      },
+      {
+       "type": "item",
+       "name": "Stardust",
+       "quantity": 500
+      }
+     ],
+     "occurrence": 1,
+     "sources": [
+      "leekduck"
+     ],
+     "sourceRefs": [
+      {
+       "id": "leekduck",
+       "name": "Leek Duck",
+       "trust": "community",
+       "url": "https://leekduck.com/events/january-communityday2027/"
+      }
+     ],
+     "status": "single",
+     "eventId": "leekduck:january-communityday2027",
+     "eventName": "January Community Day",
+     "eventWindow": {
+      "start": "2027-01-16T14:00:00.000",
+      "end": "2027-01-16T17:00:00.000"
+     },
+     "checkedAt": "2026-12-16"
+    },
+    {
+     "task": "Catch 5 Pokémon while in a Party",
+     "category": "research",
+     "rewards": [
+      {
+       "type": "encounter",
+       "quantity": 1,
+       "name": "Charcadet",
+       "cpMin": 285,
+       "cpMax": 313
+      }
+     ],
+     "occurrence": 1,
+     "sources": [
+      "leekduck"
+     ],
+     "sourceRefs": [
+      {
+       "id": "leekduck",
+       "name": "Leek Duck",
+       "trust": "community",
+       "url": "https://leekduck.com/events/january-communityday2027/"
+      }
+     ],
+     "status": "single",
+     "eventId": "leekduck:january-communityday2027",
+     "eventName": "January Community Day",
+     "eventWindow": {
+      "start": "2027-01-16T14:00:00.000",
+      "end": "2027-01-16T17:00:00.000"
+     },
+     "checkedAt": "2026-12-16"
+    },
+    {
+     "task": "Catch 50 Pokémon",
+     "category": "research",
+     "rewards": [
+      {
+       "type": "encounter",
+       "quantity": 1,
+       "name": "Charcadet",
+       "cpMin": 285,
+       "cpMax": 313
+      }
+     ],
+     "occurrence": 1,
+     "sources": [
+      "leekduck"
+     ],
+     "sourceRefs": [
+      {
+       "id": "leekduck",
+       "name": "Leek Duck",
+       "trust": "community",
+       "url": "https://leekduck.com/events/january-communityday2027/"
+      }
+     ],
+     "status": "single",
+     "eventId": "leekduck:january-communityday2027",
+     "eventName": "January Community Day",
+     "eventWindow": {
+      "start": "2027-01-16T14:00:00.000",
+      "end": "2027-01-16T17:00:00.000"
+     },
+     "checkedAt": "2026-12-16"
+    },
+    {
+     "text": "Check in at a Community Ambassador meetup to unlock Timed Research that rewards Charcadet encounters with a Special Background and premium items. Find a nearby meetup on the Pokémon GO event map .",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/january-communityday2027/"
+     ],
+     "status": "single"
+    },
+    {
+     "text": "Catch Charcadet to earn rewards such as Stardust, Ultra Balls, and Charcadet encounters. Some tasks may reward a Charcadet encounter with a Special Background.",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/january-communityday2027/"
+     ],
+     "status": "single"
+    },
+    {
+     "text": "Catch 3 Charcadet POSSIBLE REWARDS Charcadet Max CP 313 Min CP 285 ×5 Great Ball ×5 ×2 Ultra Ball ×2 +2 ×2 Pinap Berry ×2 ×500 Stardust ×500",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/january-communityday2027/"
+     ],
+     "status": "single"
+    },
+    {
+     "text": "Catch 5 Pokémon while in a Party REWARD Charcadet Max CP 313 Min CP 285",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/january-communityday2027/"
+     ],
+     "status": "single"
+    }
+   ],
    "passes": [],
-   "tickets": [],
+   "tickets": [
+    {
+     "text": "The Pokémon GO Web Store will offer an Ultra Ticket Box containing the Special Research ticket and five Ultra Balls for US$1.99 or the equivalent in your local currency.",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/january-communityday2027/"
+     ],
+     "status": "single"
+    }
+   ],
    "sources": [
     {
      "id": "leekduck",
@@ -34363,16 +34918,46 @@
      "url": "https://leekduck.com/events/january-communityday2027/"
     }
    ],
-   "pokemon": [],
-   "encounters": [],
-   "groups": {}
+   "pokemon": [
+    {
+     "key": "935:base:none",
+     "speciesId": "935",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Charcadet",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Charcadet"
+    }
+   ],
+   "encounters": [
+    {
+     "identityKey": "935:base:none",
+     "method": "wild",
+     "activityId": "main",
+     "access": "unknown"
+    }
+   ],
+   "groups": {
+    "wild": [
+     {
+      "identityKey": "935:base:none",
+      "method": "wild",
+      "activityId": "main",
+      "access": "unknown"
+     }
+    ]
+   }
   },
   {
    "schemaVersion": 1,
    "eventId": "leekduck:january-communitydayclassic2027",
    "aliases": [],
    "family": "community-day",
-   "title": "January Community Day Classic",
+   "title": "Treecko Community Day Classic",
    "dateText": "",
    "completeness": "partial",
    "lifecycle": "announced",
@@ -34528,8 +35113,8 @@
      "end": ""
     },
     "imageReviewed": true,
-    "contentHash": "fc5fd9321d298c77d7b0086a20ef8e281d98cc4067cf67e7ee8e1fbe87fbb24b",
-    "revision": 3,
+    "contentHash": "1bb923c6c81683ad714da14afc6275ab3ca53903e51fa53297379070dbd57af4",
+    "revision": 4,
     "amended": false,
     "native": false,
     "collection": "source-details"
@@ -34609,12 +35194,12 @@
      ],
      "status": "single",
      "eventId": "leekduck:january-communitydayclassic2027",
-     "eventName": "January Community Day Classic",
+     "eventName": "Treecko Community Day Classic",
      "eventWindow": {
       "start": "2027-01-02T14:00:00.000",
       "end": "2027-01-02T17:00:00.000"
      },
-     "checkedAt": "2026-12-15"
+     "checkedAt": "2026-12-16"
     },
     {
      "task": "Catch 5 Pokémon while in a Party",
@@ -34642,12 +35227,12 @@
      ],
      "status": "single",
      "eventId": "leekduck:january-communitydayclassic2027",
-     "eventName": "January Community Day Classic",
+     "eventName": "Treecko Community Day Classic",
      "eventWindow": {
       "start": "2027-01-02T14:00:00.000",
       "end": "2027-01-02T17:00:00.000"
      },
-     "checkedAt": "2026-12-15"
+     "checkedAt": "2026-12-16"
     },
     {
      "task": "Catch 50 Pokémon",
@@ -34675,12 +35260,12 @@
      ],
      "status": "single",
      "eventId": "leekduck:january-communitydayclassic2027",
-     "eventName": "January Community Day Classic",
+     "eventName": "Treecko Community Day Classic",
      "eventWindow": {
       "start": "2027-01-02T14:00:00.000",
       "end": "2027-01-02T17:00:00.000"
      },
-     "checkedAt": "2026-12-15"
+     "checkedAt": "2026-12-16"
     },
     {
      "text": "Event-themed Field Research can reward Stardust, Great Balls, Treecko encounters, and more. Some Treecko encounters may feature a Special Background.",
@@ -36732,8 +37317,8 @@
    "eventId": "leekduck:max-mondays-2027-01-04",
    "aliases": [],
    "family": "max-battles",
-   "title": "Dynamax Roggenrola during Max Monday - Leek Duck | Pokémon GO News and Resources",
-   "dateText": "During Daydream Destinations, Max Battles will be available from 6:00 a.m. to 9:00 p.m. local time on Mondays.",
+   "title": "Dynamax Roggenrola during Max Monday",
+   "dateText": "",
    "completeness": "partial",
    "lifecycle": "announced",
    "attendance": "",
@@ -36742,26 +37327,62 @@
    "notes": [],
    "internalValidation": {
     "warnings": [],
-    "lifecycleDeclared": false,
-    "native": true,
+    "lifecycleDeclared": true,
+    "highlights": [],
+    "conflicts": [],
     "fields": {
      "bonuses": [],
      "featured": [],
      "raids": [
       {
-       "text": "Dynamax Roggenrola may appear in Max Battles from January 4, 2027 through January 10, 2027 ."
+       "text": "Dynamax Roggenrola may appear in Max Battles from January 4, 2027 through January 10, 2027 .",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/max-mondays-2027-01-04/"
+       ],
+       "status": "single"
       },
       {
-       "text": "During Daydream Destinations, Max Battles will be available from 6:00 a.m. to 9:00 p.m. local time on Mondays."
+       "text": "During Daydream Destinations, Max Battles will be available from 6:00 a.m. to 9:00 p.m. local time on Mondays.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/max-mondays-2027-01-04/"
+       ],
+       "status": "single"
       },
       {
-       "text": "Power Spots will refresh more frequently."
+       "text": "Power Spots will refresh more frequently.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/max-mondays-2027-01-04/"
+       ],
+       "status": "single"
       },
       {
-       "text": "Additional Power Spots will be active on Mondays compared to the rest of the week."
+       "text": "Additional Power Spots will be active on Mondays compared to the rest of the week.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/max-mondays-2027-01-04/"
+       ],
+       "status": "single"
       },
       {
-       "text": "Max Battles will rotate to feature different Dynamax Pokémon."
+       "text": "Max Battles will rotate to feature different Dynamax Pokémon.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/max-mondays-2027-01-04/"
+       ],
+       "status": "single"
       }
      ],
      "eggs": [],
@@ -36772,19 +37393,30 @@
      "tickets": [],
      "dates": [
       {
-       "text": "During Daydream Destinations, Max Battles will be available from 6:00 a.m. to 9:00 p.m. local time on Mondays."
+       "text": "During Daydream Destinations, Max Battles will be available from 6:00 a.m. to 9:00 p.m. local time on Mondays.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/max-mondays-2027-01-04/"
+       ],
+       "status": "single"
       }
      ]
     },
+    "info": [],
+    "detailRefs": [
+     "leekduck:max-mondays-2027-01-04"
+    ],
     "legacyDates": {
      "start": "",
      "end": ""
     },
-    "conflicts": [],
     "imageReviewed": true,
-    "contentHash": "0470bdcb29ae1421219647df40f8e3a83f8a7738475dfb99b93c7e12b85dd0ef",
-    "revision": 1,
+    "contentHash": "afe314b41728eb2abc93f7326841427d5c7dacf8494f0ea5a3e86de183b96a50",
+    "revision": 2,
     "amended": false,
+    "native": false,
     "collection": "source-details"
    },
    "schedule": {
@@ -36814,8 +37446,8 @@
    "eventId": "leekduck:max-mondays-2027-01-11",
    "aliases": [],
    "family": "max-battles",
-   "title": "Dynamax Slowpoke during Max Monday - Leek Duck | Pokémon GO News and Resources",
-   "dateText": "During Daydream Destinations, Max Battles will be available from 6:00 a.m. to 9:00 p.m. local time on Mondays.",
+   "title": "Dynamax Slowpoke during Max Monday",
+   "dateText": "",
    "completeness": "partial",
    "lifecycle": "announced",
    "attendance": "",
@@ -36824,26 +37456,62 @@
    "notes": [],
    "internalValidation": {
     "warnings": [],
-    "lifecycleDeclared": false,
-    "native": true,
+    "lifecycleDeclared": true,
+    "highlights": [],
+    "conflicts": [],
     "fields": {
      "bonuses": [],
      "featured": [],
      "raids": [
       {
-       "text": "Dynamax Slowpoke may appear in Max Battles from January 11, 2027 through January 17, 2027 ."
+       "text": "Dynamax Slowpoke may appear in Max Battles from January 11, 2027 through January 17, 2027 .",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/max-mondays-2027-01-11/"
+       ],
+       "status": "single"
       },
       {
-       "text": "During Daydream Destinations, Max Battles will be available from 6:00 a.m. to 9:00 p.m. local time on Mondays."
+       "text": "During Daydream Destinations, Max Battles will be available from 6:00 a.m. to 9:00 p.m. local time on Mondays.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/max-mondays-2027-01-11/"
+       ],
+       "status": "single"
       },
       {
-       "text": "Power Spots will refresh more frequently."
+       "text": "Power Spots will refresh more frequently.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/max-mondays-2027-01-11/"
+       ],
+       "status": "single"
       },
       {
-       "text": "Additional Power Spots will be active on Mondays compared to the rest of the week."
+       "text": "Additional Power Spots will be active on Mondays compared to the rest of the week.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/max-mondays-2027-01-11/"
+       ],
+       "status": "single"
       },
       {
-       "text": "Max Battles will rotate to feature different Dynamax Pokémon."
+       "text": "Max Battles will rotate to feature different Dynamax Pokémon.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/max-mondays-2027-01-11/"
+       ],
+       "status": "single"
       }
      ],
      "eggs": [],
@@ -36854,19 +37522,30 @@
      "tickets": [],
      "dates": [
       {
-       "text": "During Daydream Destinations, Max Battles will be available from 6:00 a.m. to 9:00 p.m. local time on Mondays."
+       "text": "During Daydream Destinations, Max Battles will be available from 6:00 a.m. to 9:00 p.m. local time on Mondays.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/max-mondays-2027-01-11/"
+       ],
+       "status": "single"
       }
      ]
     },
+    "info": [],
+    "detailRefs": [
+     "leekduck:max-mondays-2027-01-11"
+    ],
     "legacyDates": {
      "start": "",
      "end": ""
     },
-    "conflicts": [],
     "imageReviewed": true,
-    "contentHash": "87422b7e6f2fe42283263ab239a6d58ca80d70d825da10034c39ec9bd6e69474",
-    "revision": 1,
+    "contentHash": "9684b51f4e4d082e095baa20b7e0dd1dd43b1325cce40f81e65ea1dbcb760886",
+    "revision": 2,
     "amended": false,
+    "native": false,
     "collection": "source-details"
    },
    "schedule": {
@@ -36896,8 +37575,8 @@
    "eventId": "leekduck:max-mondays-2027-01-18",
    "aliases": [],
    "family": "max-battles",
-   "title": "Dynamax Mareanie during Max Monday - Leek Duck | Pokémon GO News and Resources",
-   "dateText": "During Daydream Destinations, Max Battles will be available from 6:00 a.m. to 9:00 p.m. local time on Mondays.",
+   "title": "Dynamax Mareanie during Max Monday",
+   "dateText": "",
    "completeness": "partial",
    "lifecycle": "announced",
    "attendance": "",
@@ -36906,26 +37585,62 @@
    "notes": [],
    "internalValidation": {
     "warnings": [],
-    "lifecycleDeclared": false,
-    "native": true,
+    "lifecycleDeclared": true,
+    "highlights": [],
+    "conflicts": [],
     "fields": {
      "bonuses": [],
      "featured": [],
      "raids": [
       {
-       "text": "Dynamax Mareanie may appear in Max Battles from January 18, 2027 through January 24, 2027 ."
+       "text": "Dynamax Mareanie may appear in Max Battles from January 18, 2027 through January 24, 2027 .",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/max-mondays-2027-01-18/"
+       ],
+       "status": "single"
       },
       {
-       "text": "During Daydream Destinations, Max Battles will be available from 6:00 a.m. to 9:00 p.m. local time on Mondays."
+       "text": "During Daydream Destinations, Max Battles will be available from 6:00 a.m. to 9:00 p.m. local time on Mondays.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/max-mondays-2027-01-18/"
+       ],
+       "status": "single"
       },
       {
-       "text": "Power Spots will refresh more frequently."
+       "text": "Power Spots will refresh more frequently.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/max-mondays-2027-01-18/"
+       ],
+       "status": "single"
       },
       {
-       "text": "Additional Power Spots will be active on Mondays compared to the rest of the week."
+       "text": "Additional Power Spots will be active on Mondays compared to the rest of the week.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/max-mondays-2027-01-18/"
+       ],
+       "status": "single"
       },
       {
-       "text": "Max Battles will rotate to feature different Dynamax Pokémon."
+       "text": "Max Battles will rotate to feature different Dynamax Pokémon.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/max-mondays-2027-01-18/"
+       ],
+       "status": "single"
       }
      ],
      "eggs": [],
@@ -36936,19 +37651,30 @@
      "tickets": [],
      "dates": [
       {
-       "text": "During Daydream Destinations, Max Battles will be available from 6:00 a.m. to 9:00 p.m. local time on Mondays."
+       "text": "During Daydream Destinations, Max Battles will be available from 6:00 a.m. to 9:00 p.m. local time on Mondays.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/max-mondays-2027-01-18/"
+       ],
+       "status": "single"
       }
      ]
     },
+    "info": [],
+    "detailRefs": [
+     "leekduck:max-mondays-2027-01-18"
+    ],
     "legacyDates": {
      "start": "",
      "end": ""
     },
-    "conflicts": [],
     "imageReviewed": true,
-    "contentHash": "83ee4642a15ff65497af7b16cb88e612a7d07f2504241a7dbceaf05049e7fc26",
-    "revision": 1,
+    "contentHash": "5b4f8cba017a4aa0bebecea4be4da7ee3b8836a12e7fc77a8625ea71c6857a71",
+    "revision": 2,
     "amended": false,
+    "native": false,
     "collection": "source-details"
    },
    "schedule": {
@@ -36978,8 +37704,8 @@
    "eventId": "leekduck:max-mondays-2027-01-25",
    "aliases": [],
    "family": "max-battles",
-   "title": "Dynamax Trapinch during Max Monday - Leek Duck | Pokémon GO News and Resources",
-   "dateText": "During Daydream Destinations, Max Battles will be available from 6:00 a.m. to 9:00 p.m. local time on Mondays.",
+   "title": "Dynamax Trapinch during Max Monday",
+   "dateText": "",
    "completeness": "partial",
    "lifecycle": "announced",
    "attendance": "",
@@ -36988,26 +37714,62 @@
    "notes": [],
    "internalValidation": {
     "warnings": [],
-    "lifecycleDeclared": false,
-    "native": true,
+    "lifecycleDeclared": true,
+    "highlights": [],
+    "conflicts": [],
     "fields": {
      "bonuses": [],
      "featured": [],
      "raids": [
       {
-       "text": "Dynamax Trapinch may appear in Max Battles from January 25, 2027 through January 31, 2027 ."
+       "text": "Dynamax Trapinch may appear in Max Battles from January 25, 2027 through January 31, 2027 .",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/max-mondays-2027-01-25/"
+       ],
+       "status": "single"
       },
       {
-       "text": "During Daydream Destinations, Max Battles will be available from 6:00 a.m. to 9:00 p.m. local time on Mondays."
+       "text": "During Daydream Destinations, Max Battles will be available from 6:00 a.m. to 9:00 p.m. local time on Mondays.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/max-mondays-2027-01-25/"
+       ],
+       "status": "single"
       },
       {
-       "text": "Power Spots will refresh more frequently."
+       "text": "Power Spots will refresh more frequently.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/max-mondays-2027-01-25/"
+       ],
+       "status": "single"
       },
       {
-       "text": "Additional Power Spots will be active on Mondays compared to the rest of the week."
+       "text": "Additional Power Spots will be active on Mondays compared to the rest of the week.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/max-mondays-2027-01-25/"
+       ],
+       "status": "single"
       },
       {
-       "text": "Max Battles will rotate to feature different Dynamax Pokémon."
+       "text": "Max Battles will rotate to feature different Dynamax Pokémon.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/max-mondays-2027-01-25/"
+       ],
+       "status": "single"
       }
      ],
      "eggs": [],
@@ -37018,19 +37780,30 @@
      "tickets": [],
      "dates": [
       {
-       "text": "During Daydream Destinations, Max Battles will be available from 6:00 a.m. to 9:00 p.m. local time on Mondays."
+       "text": "During Daydream Destinations, Max Battles will be available from 6:00 a.m. to 9:00 p.m. local time on Mondays.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/max-mondays-2027-01-25/"
+       ],
+       "status": "single"
       }
      ]
     },
+    "info": [],
+    "detailRefs": [
+     "leekduck:max-mondays-2027-01-25"
+    ],
     "legacyDates": {
      "start": "",
      "end": ""
     },
-    "conflicts": [],
     "imageReviewed": true,
-    "contentHash": "b9319df3c7c8a7d96ed82244750305868436be6919c939b4d5876256021b2545",
-    "revision": 1,
+    "contentHash": "65c7c27c4d3cd60b49d210359d24ad6f799f5f46cf341dabda7a43f9652369eb",
+    "revision": 2,
     "amended": false,
+    "native": false,
     "collection": "source-details"
    },
    "schedule": {
@@ -37939,7 +38712,7 @@
    "eventId": "leekduck:mega-latias-in-mega-raids-january-2027",
    "aliases": [],
    "family": "other",
-   "title": "Mega Latias in Mega Raids - Leek Duck | Pokémon GO News and Resources",
+   "title": "Mega Latias in Mega Raids",
    "dateText": "",
    "completeness": "partial",
    "lifecycle": "reference",
@@ -37961,6 +38734,9 @@
        "sources": [
         "leekduck"
        ],
+       "urls": [
+        "https://leekduck.com/events/mega-latias-in-mega-raids-january-2027/"
+       ],
        "status": "single"
       },
       {
@@ -37968,12 +38744,18 @@
        "sources": [
         "leekduck"
        ],
+       "urls": [
+        "https://leekduck.com/events/mega-latias-in-mega-raids-january-2027/"
+       ],
        "status": "single"
       },
       {
        "text": "Mega Latias Raid Hour will take place on January 13 from 6:00 p.m. to 7:00 p.m. local time.",
        "sources": [
         "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/mega-latias-in-mega-raids-january-2027/"
        ],
        "status": "single"
       }
@@ -37985,6 +38767,9 @@
        "text": "If you’re lucky, you may encounter Shiny Latias.",
        "sources": [
         "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/mega-latias-in-mega-raids-january-2027/"
        ],
        "status": "single"
       }
@@ -37998,10 +38783,12 @@
        "sources": [
         "leekduck"
        ],
+       "urls": [
+        "https://leekduck.com/events/mega-latias-in-mega-raids-january-2027/"
+       ],
        "status": "single"
       }
-     ],
-     "researchTasks": []
+     ]
     },
     "info": [],
     "detailRefs": [
@@ -38012,8 +38799,8 @@
      "end": ""
     },
     "imageReviewed": true,
-    "contentHash": "ebc406bc2b12c92a1c42bc05986a42f61ecb1518a529e8232a23cb61b5b03019",
-    "revision": 1,
+    "contentHash": "0624b7eda92edd489c43a1bba51eaa4b65f068e79618cced36cc12ebc0fa07cc",
+    "revision": 2,
     "amended": false,
     "native": false,
     "collection": "source-details"
@@ -38071,7 +38858,7 @@
    "eventId": "leekduck:mega-latios-in-mega-raids-january-2027",
    "aliases": [],
    "family": "other",
-   "title": "Mega Latios in Mega Raids - Leek Duck | Pokémon GO News and Resources",
+   "title": "Mega Latios in Mega Raids",
    "dateText": "",
    "completeness": "partial",
    "lifecycle": "reference",
@@ -38093,6 +38880,9 @@
        "sources": [
         "leekduck"
        ],
+       "urls": [
+        "https://leekduck.com/events/mega-latios-in-mega-raids-january-2027/"
+       ],
        "status": "single"
       },
       {
@@ -38100,12 +38890,18 @@
        "sources": [
         "leekduck"
        ],
+       "urls": [
+        "https://leekduck.com/events/mega-latios-in-mega-raids-january-2027/"
+       ],
        "status": "single"
       },
       {
        "text": "Mega Latios Raid Hour will take place on January 6 from 6:00 p.m. to 7:00 p.m. local time.",
        "sources": [
         "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/mega-latios-in-mega-raids-january-2027/"
        ],
        "status": "single"
       }
@@ -38117,6 +38913,9 @@
        "text": "If you’re lucky, you may encounter Shiny Latios.",
        "sources": [
         "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/mega-latios-in-mega-raids-january-2027/"
        ],
        "status": "single"
       }
@@ -38130,10 +38929,12 @@
        "sources": [
         "leekduck"
        ],
+       "urls": [
+        "https://leekduck.com/events/mega-latios-in-mega-raids-january-2027/"
+       ],
        "status": "single"
       }
-     ],
-     "researchTasks": []
+     ]
     },
     "info": [],
     "detailRefs": [
@@ -38144,8 +38945,8 @@
      "end": ""
     },
     "imageReviewed": true,
-    "contentHash": "8bac149c7ae8a2f3a594baf12601042e7ea6908760322be462a9f575d3832355",
-    "revision": 1,
+    "contentHash": "a9c77fe015cf7fb53786988700c2e8345f05a0a2e2f7413d051f46a942f0a0f6",
+    "revision": 2,
     "amended": false,
     "native": false,
     "collection": "source-details"
@@ -38203,7 +39004,7 @@
    "eventId": "leekduck:mega-mawile-in-mega-raids-january-2027",
    "aliases": [],
    "family": "other",
-   "title": "Mega Mawile in Mega Raids - Leek Duck | Pokémon GO News and Resources",
+   "title": "Mega Mawile in Mega Raids",
    "dateText": "",
    "completeness": "partial",
    "lifecycle": "reference",
@@ -38225,12 +39026,18 @@
        "sources": [
         "leekduck"
        ],
+       "urls": [
+        "https://leekduck.com/events/mega-mawile-in-mega-raids-january-2027/"
+       ],
        "status": "single"
       },
       {
        "text": "Raid bosses change at 6:00 a.m. local time.",
        "sources": [
         "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/mega-mawile-in-mega-raids-january-2027/"
        ],
        "status": "single"
       }
@@ -38243,14 +39050,16 @@
        "sources": [
         "leekduck"
        ],
+       "urls": [
+        "https://leekduck.com/events/mega-mawile-in-mega-raids-january-2027/"
+       ],
        "status": "single"
       }
      ],
      "moves": [],
      "costumes": [],
      "tickets": [],
-     "dates": [],
-     "researchTasks": []
+     "dates": []
     },
     "info": [],
     "detailRefs": [
@@ -38261,8 +39070,8 @@
      "end": ""
     },
     "imageReviewed": true,
-    "contentHash": "fcefeda7fdb0b63825ce71d1976cacfe5525e4e2cfdbea4c475842e37109a2bc",
-    "revision": 1,
+    "contentHash": "0b148c77b98e8ffafefe3e7af0dcb6e8559931962f7b57788f556b106fd420df",
+    "revision": 2,
     "amended": false,
     "native": false,
     "collection": "source-details"
@@ -39655,7 +40464,7 @@
     },
     "imageReviewed": true,
     "contentHash": "c3f2ed1be937d85935fe85ef8d5cf1df343bc6204fe524aeb0219b463bd0cfdc",
-    "revision": 50,
+    "revision": 52,
     "amended": true,
     "native": false,
     "collection": "source-details"
@@ -48437,7 +49246,7 @@
     },
     "imageReviewed": true,
     "contentHash": "5ef2469d0bea8fc2039b70990141252fa3192ca3c7909b2b4a02b856cb222a87",
-    "revision": 381,
+    "revision": 383,
     "amended": true,
     "native": false,
     "collection": "source-details"
@@ -50900,8 +51709,8 @@
    "eventId": "leekduck:pokemonspotlighthour2027-01-07",
    "aliases": [],
    "family": "spotlight-hour",
-   "title": "Machop Spotlight Hour - Leek Duck | Pokémon GO News and Resources",
-   "dateText": "Machop will appear more frequently in the wild from 6:00 p.m. to 7:00 p.m. local time on January 7. The special bonus is 2× Transfer Candy .",
+   "title": "Machop Spotlight Hour",
+   "dateText": "",
    "completeness": "partial",
    "lifecycle": "announced",
    "attendance": "",
@@ -50910,8 +51719,9 @@
    "notes": [],
    "internalValidation": {
     "warnings": [],
-    "lifecycleDeclared": false,
-    "native": true,
+    "lifecycleDeclared": true,
+    "highlights": [],
+    "conflicts": [],
     "fields": {
      "bonuses": [],
      "featured": [],
@@ -50924,19 +51734,30 @@
      "tickets": [],
      "dates": [
       {
-       "text": "Machop will appear more frequently in the wild from 6:00 p.m. to 7:00 p.m. local time on January 7. The special bonus is 2× Transfer Candy ."
+       "text": "Machop will appear more frequently in the wild from 6:00 p.m. to 7:00 p.m. local time on January 7. The special bonus is 2× Transfer Candy .",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemonspotlighthour2027-01-07/"
+       ],
+       "status": "single"
       }
      ]
     },
+    "info": [],
+    "detailRefs": [
+     "leekduck:pokemonspotlighthour2027-01-07"
+    ],
     "legacyDates": {
      "start": "",
      "end": ""
     },
-    "conflicts": [],
     "imageReviewed": true,
-    "contentHash": "1eae91ab36fb36b498338167d1f4cdc599bd7d52310d5b01753e82e7dc35ea9a",
-    "revision": 1,
+    "contentHash": "9d6bb742b2c910a4af3076e2b897ec53a2f1381c6b06de28133af09746660178",
+    "revision": 2,
     "amended": false,
+    "native": false,
     "collection": "source-details"
    },
    "schedule": {
@@ -50996,8 +51817,8 @@
    "eventId": "leekduck:pokemonspotlighthour2027-01-14",
    "aliases": [],
    "family": "spotlight-hour",
-   "title": "Shroomish Spotlight Hour - Leek Duck | Pokémon GO News and Resources",
-   "dateText": "Shroomish will appear more frequently in the wild from 6:00 p.m. to 7:00 p.m. local time on January 14. The special bonus is 2× Catch Stardust .",
+   "title": "Shroomish Spotlight Hour",
+   "dateText": "",
    "completeness": "partial",
    "lifecycle": "announced",
    "attendance": "",
@@ -51006,8 +51827,9 @@
    "notes": [],
    "internalValidation": {
     "warnings": [],
-    "lifecycleDeclared": false,
-    "native": true,
+    "lifecycleDeclared": true,
+    "highlights": [],
+    "conflicts": [],
     "fields": {
      "bonuses": [],
      "featured": [],
@@ -51020,19 +51842,30 @@
      "tickets": [],
      "dates": [
       {
-       "text": "Shroomish will appear more frequently in the wild from 6:00 p.m. to 7:00 p.m. local time on January 14. The special bonus is 2× Catch Stardust ."
+       "text": "Shroomish will appear more frequently in the wild from 6:00 p.m. to 7:00 p.m. local time on January 14. The special bonus is 2× Catch Stardust .",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemonspotlighthour2027-01-14/"
+       ],
+       "status": "single"
       }
      ]
     },
+    "info": [],
+    "detailRefs": [
+     "leekduck:pokemonspotlighthour2027-01-14"
+    ],
     "legacyDates": {
      "start": "",
      "end": ""
     },
-    "conflicts": [],
     "imageReviewed": true,
-    "contentHash": "5699ba09a344fa838e264f2be969addf41f73a8c35e24312f4b4bbc67adff853",
-    "revision": 1,
+    "contentHash": "0ed6b73da69b92c5585c324f2072405c79db783145f7b44e2942e2ea6cec9146",
+    "revision": 2,
     "amended": false,
+    "native": false,
     "collection": "source-details"
    },
    "schedule": {
@@ -51092,8 +51925,8 @@
    "eventId": "leekduck:pokemonspotlighthour2027-01-21",
    "aliases": [],
    "family": "spotlight-hour",
-   "title": "Goldeen, Remoraid, and Finneon Spotlight Hour - Leek Duck | Pokémon GO News and Resources",
-   "dateText": "Goldeen, Remoraid, and Finneon will appear more frequently in the wild from 6:00 p.m. to 7:00 p.m. local time on January 21. The special bonus is 2× Evolution XP .",
+   "title": "Goldeen, Remoraid, and Finneon Spotlight Hour",
+   "dateText": "",
    "completeness": "partial",
    "lifecycle": "announced",
    "attendance": "",
@@ -51102,14 +51935,22 @@
    "notes": [],
    "internalValidation": {
     "warnings": [],
-    "lifecycleDeclared": false,
-    "native": true,
+    "lifecycleDeclared": true,
+    "highlights": [],
+    "conflicts": [],
     "fields": {
      "bonuses": [],
      "featured": [],
      "raids": [
       {
-       "text": "Goldeen, Remoraid, and Finneon will appear more frequently in the wild from 6:00 p.m. to 7:00 p.m. local time on January 21. The special bonus is 2× Evolution XP ."
+       "text": "Goldeen, Remoraid, and Finneon will appear more frequently in the wild from 6:00 p.m. to 7:00 p.m. local time on January 21. The special bonus is 2× Evolution XP .",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemonspotlighthour2027-01-21/"
+       ],
+       "status": "single"
       }
      ],
      "eggs": [],
@@ -51120,19 +51961,30 @@
      "tickets": [],
      "dates": [
       {
-       "text": "Goldeen, Remoraid, and Finneon will appear more frequently in the wild from 6:00 p.m. to 7:00 p.m. local time on January 21. The special bonus is 2× Evolution XP ."
+       "text": "Goldeen, Remoraid, and Finneon will appear more frequently in the wild from 6:00 p.m. to 7:00 p.m. local time on January 21. The special bonus is 2× Evolution XP .",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemonspotlighthour2027-01-21/"
+       ],
+       "status": "single"
       }
      ]
     },
+    "info": [],
+    "detailRefs": [
+     "leekduck:pokemonspotlighthour2027-01-21"
+    ],
     "legacyDates": {
      "start": "",
      "end": ""
     },
-    "conflicts": [],
     "imageReviewed": true,
-    "contentHash": "1acd61cae28871248b5c40d87fbbde8f5b9d5e08666b69d90a7d20979648ca15",
-    "revision": 1,
+    "contentHash": "6efefe962a5b8b61b62a15f46d0e33448de8441a74a5311f1a39c60198687d9c",
+    "revision": 2,
     "amended": false,
+    "native": false,
     "collection": "source-details"
    },
    "schedule": {
@@ -52253,8 +53105,8 @@
    "eventId": "leekduck:raidhour20270106",
    "aliases": [],
    "family": "raid-hour",
-   "title": "Mega Latios Raid Hour - Leek Duck | Pokémon GO News and Resources",
-   "dateText": "A Raid Hour featuring Mega Latios is scheduled from 6:00 p.m. to 7:00 p.m. local time. The featured Pokémon will appear more frequently in Mega Raids during this hour.",
+   "title": "Mega Latios Raid Hour",
+   "dateText": "",
    "completeness": "partial",
    "lifecycle": "announced",
    "attendance": "",
@@ -52263,14 +53115,22 @@
    "notes": [],
    "internalValidation": {
     "warnings": [],
-    "lifecycleDeclared": false,
-    "native": true,
+    "lifecycleDeclared": true,
+    "highlights": [],
+    "conflicts": [],
     "fields": {
      "bonuses": [],
      "featured": [],
      "raids": [
       {
-       "text": "A Raid Hour featuring Mega Latios is scheduled from 6:00 p.m. to 7:00 p.m. local time. The featured Pokémon will appear more frequently in Mega Raids during this hour."
+       "text": "A Raid Hour featuring Mega Latios is scheduled from 6:00 p.m. to 7:00 p.m. local time. The featured Pokémon will appear more frequently in Mega Raids during this hour.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/raidhour20270106/"
+       ],
+       "status": "single"
       }
      ],
      "eggs": [],
@@ -52281,19 +53141,30 @@
      "tickets": [],
      "dates": [
       {
-       "text": "A Raid Hour featuring Mega Latios is scheduled from 6:00 p.m. to 7:00 p.m. local time. The featured Pokémon will appear more frequently in Mega Raids during this hour."
+       "text": "A Raid Hour featuring Mega Latios is scheduled from 6:00 p.m. to 7:00 p.m. local time. The featured Pokémon will appear more frequently in Mega Raids during this hour.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/raidhour20270106/"
+       ],
+       "status": "single"
       }
      ]
     },
+    "info": [],
+    "detailRefs": [
+     "leekduck:raidhour20270106"
+    ],
     "legacyDates": {
      "start": "",
      "end": ""
     },
-    "conflicts": [],
     "imageReviewed": true,
-    "contentHash": "2673d72cf5739f7fee9ee46de8fed8e12f0a1aba75c464e49268091c6280749a",
-    "revision": 1,
+    "contentHash": "aa6b29a8b8931841a848c44a2bb4b5cc2bc23834e8879402a2188065af63224f",
+    "revision": 2,
     "amended": false,
+    "native": false,
     "collection": "source-details"
    },
    "schedule": {
@@ -52323,8 +53194,8 @@
    "eventId": "leekduck:raidhour20270113",
    "aliases": [],
    "family": "raid-hour",
-   "title": "Mega Latias Raid Hour - Leek Duck | Pokémon GO News and Resources",
-   "dateText": "A Raid Hour featuring Mega Latias is scheduled from 6:00 p.m. to 7:00 p.m. local time. The featured Pokémon will appear more frequently in Mega Raids during this hour.",
+   "title": "Mega Latias Raid Hour",
+   "dateText": "",
    "completeness": "partial",
    "lifecycle": "announced",
    "attendance": "",
@@ -52333,14 +53204,22 @@
    "notes": [],
    "internalValidation": {
     "warnings": [],
-    "lifecycleDeclared": false,
-    "native": true,
+    "lifecycleDeclared": true,
+    "highlights": [],
+    "conflicts": [],
     "fields": {
      "bonuses": [],
      "featured": [],
      "raids": [
       {
-       "text": "A Raid Hour featuring Mega Latias is scheduled from 6:00 p.m. to 7:00 p.m. local time. The featured Pokémon will appear more frequently in Mega Raids during this hour."
+       "text": "A Raid Hour featuring Mega Latias is scheduled from 6:00 p.m. to 7:00 p.m. local time. The featured Pokémon will appear more frequently in Mega Raids during this hour.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/raidhour20270113/"
+       ],
+       "status": "single"
       }
      ],
      "eggs": [],
@@ -52351,19 +53230,30 @@
      "tickets": [],
      "dates": [
       {
-       "text": "A Raid Hour featuring Mega Latias is scheduled from 6:00 p.m. to 7:00 p.m. local time. The featured Pokémon will appear more frequently in Mega Raids during this hour."
+       "text": "A Raid Hour featuring Mega Latias is scheduled from 6:00 p.m. to 7:00 p.m. local time. The featured Pokémon will appear more frequently in Mega Raids during this hour.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/raidhour20270113/"
+       ],
+       "status": "single"
       }
      ]
     },
+    "info": [],
+    "detailRefs": [
+     "leekduck:raidhour20270113"
+    ],
     "legacyDates": {
      "start": "",
      "end": ""
     },
-    "conflicts": [],
     "imageReviewed": true,
-    "contentHash": "c9db103d178b10951a804419259f4ed9871c5431af80d76f751451501066162e",
-    "revision": 1,
+    "contentHash": "b1665359d7d684fe593a06f30dcfb4ba3be6daf11cf37d23c1534c2e6d35a27b",
+    "revision": 2,
     "amended": false,
+    "native": false,
     "collection": "source-details"
    },
    "schedule": {
@@ -52393,7 +53283,7 @@
    "eventId": "leekduck:raidhour20270120",
    "aliases": [],
    "family": "raid-hour",
-   "title": "Raikou, Entei, and Suicune Raid Hour - Leek Duck | Pokémon GO News and Resources",
+   "title": "Raikou, Entei, and Suicune Raid Hour",
    "dateText": "",
    "completeness": "partial",
    "lifecycle": "announced",
@@ -52403,14 +53293,22 @@
    "notes": [],
    "internalValidation": {
     "warnings": [],
-    "lifecycleDeclared": false,
-    "native": true,
+    "lifecycleDeclared": true,
+    "highlights": [],
+    "conflicts": [],
     "fields": {
      "bonuses": [],
      "featured": [],
      "raids": [
       {
-       "text": "A Raid Hour featuring Raikou, Entei, and Suicune is scheduled from 6:00 p.m. to 7:00 p.m. local time. The featured Pokémon will appear more frequently in five-star raids during this hour."
+       "text": "A Raid Hour featuring Raikou, Entei, and Suicune is scheduled from 6:00 p.m. to 7:00 p.m. local time. The featured Pokémon will appear more frequently in five-star raids during this hour.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/raidhour20270120/"
+       ],
+       "status": "single"
       }
      ],
      "eggs": [],
@@ -52421,19 +53319,30 @@
      "tickets": [],
      "dates": [
       {
-       "text": "A Raid Hour featuring Raikou, Entei, and Suicune is scheduled from 6:00 p.m. to 7:00 p.m. local time. The featured Pokémon will appear more frequently in five-star raids during this hour."
+       "text": "A Raid Hour featuring Raikou, Entei, and Suicune is scheduled from 6:00 p.m. to 7:00 p.m. local time. The featured Pokémon will appear more frequently in five-star raids during this hour.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/raidhour20270120/"
+       ],
+       "status": "single"
       }
      ]
     },
+    "info": [],
+    "detailRefs": [
+     "leekduck:raidhour20270120"
+    ],
     "legacyDates": {
      "start": "",
      "end": ""
     },
-    "conflicts": [],
     "imageReviewed": true,
-    "contentHash": "2df7d9040be1a6ee4c1fde5c47988c20ea13ffea74f4f5ef53ad7af8ddff58ef",
-    "revision": 1,
+    "contentHash": "b7ef55f51ef02996648ccc2e094be0a6ac4980f2eb088d37bbf63e73d5527c75",
+    "revision": 2,
     "amended": false,
+    "native": false,
     "collection": "source-details"
    },
    "schedule": {
@@ -52463,8 +53372,8 @@
    "eventId": "leekduck:raidhour20270127",
    "aliases": [],
    "family": "raid-hour",
-   "title": "Reshiram Raid Hour - Leek Duck | Pokémon GO News and Resources",
-   "dateText": "A Raid Hour featuring Reshiram is scheduled from 6:00 p.m. to 7:00 p.m. local time. The featured Pokémon will appear more frequently in five-star raids during this hour.",
+   "title": "Reshiram Raid Hour",
+   "dateText": "",
    "completeness": "partial",
    "lifecycle": "announced",
    "attendance": "",
@@ -52473,14 +53382,22 @@
    "notes": [],
    "internalValidation": {
     "warnings": [],
-    "lifecycleDeclared": false,
-    "native": true,
+    "lifecycleDeclared": true,
+    "highlights": [],
+    "conflicts": [],
     "fields": {
      "bonuses": [],
      "featured": [],
      "raids": [
       {
-       "text": "A Raid Hour featuring Reshiram is scheduled from 6:00 p.m. to 7:00 p.m. local time. The featured Pokémon will appear more frequently in five-star raids during this hour."
+       "text": "A Raid Hour featuring Reshiram is scheduled from 6:00 p.m. to 7:00 p.m. local time. The featured Pokémon will appear more frequently in five-star raids during this hour.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/raidhour20270127/"
+       ],
+       "status": "single"
       }
      ],
      "eggs": [],
@@ -52491,19 +53408,30 @@
      "tickets": [],
      "dates": [
       {
-       "text": "A Raid Hour featuring Reshiram is scheduled from 6:00 p.m. to 7:00 p.m. local time. The featured Pokémon will appear more frequently in five-star raids during this hour."
+       "text": "A Raid Hour featuring Reshiram is scheduled from 6:00 p.m. to 7:00 p.m. local time. The featured Pokémon will appear more frequently in five-star raids during this hour.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/raidhour20270127/"
+       ],
+       "status": "single"
       }
      ]
     },
+    "info": [],
+    "detailRefs": [
+     "leekduck:raidhour20270127"
+    ],
     "legacyDates": {
      "start": "",
      "end": ""
     },
-    "conflicts": [],
     "imageReviewed": true,
-    "contentHash": "1f859f354ebd8987768c2892a19a9581803236b3eccc2411b736e0c59884c041",
-    "revision": 1,
+    "contentHash": "fa777195b555ff56993bc75ef5fc2a87fdff7b9155cccc4af1f074e8078a91c7",
+    "revision": 2,
     "amended": false,
+    "native": false,
     "collection": "source-details"
    },
    "schedule": {
@@ -52533,7 +53461,7 @@
    "eventId": "leekduck:raikou-entei-suicune-in-5-star-raid-battles-january-2027",
    "aliases": [],
    "family": "other",
-   "title": "Raikou, Entei, and Suicune in 5-star Raid Battles - Leek Duck | Pokémon GO News and Resources",
+   "title": "Raikou, Entei, and Suicune in 5-star Raid Battles",
    "dateText": "",
    "completeness": "partial",
    "lifecycle": "reference",
@@ -52555,6 +53483,9 @@
        "sources": [
         "leekduck"
        ],
+       "urls": [
+        "https://leekduck.com/events/raikou-entei-suicune-in-5-star-raid-battles-january-2027/"
+       ],
        "status": "single"
       },
       {
@@ -52562,12 +53493,18 @@
        "sources": [
         "leekduck"
        ],
+       "urls": [
+        "https://leekduck.com/events/raikou-entei-suicune-in-5-star-raid-battles-january-2027/"
+       ],
        "status": "single"
       },
       {
        "text": "Raikou, Entei, and Suicune Raid Hour will take place on January 20 from 6:00 p.m. to 7:00 p.m. local time.",
        "sources": [
         "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/raikou-entei-suicune-in-5-star-raid-battles-january-2027/"
        ],
        "status": "single"
       }
@@ -52579,6 +53516,9 @@
        "text": "If you’re lucky, you may encounter Shiny Raikou, Shiny Entei, or Shiny Suicune.",
        "sources": [
         "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/raikou-entei-suicune-in-5-star-raid-battles-january-2027/"
        ],
        "status": "single"
       }
@@ -52592,10 +53532,12 @@
        "sources": [
         "leekduck"
        ],
+       "urls": [
+        "https://leekduck.com/events/raikou-entei-suicune-in-5-star-raid-battles-january-2027/"
+       ],
        "status": "single"
       }
-     ],
-     "researchTasks": []
+     ]
     },
     "info": [],
     "detailRefs": [
@@ -52606,8 +53548,8 @@
      "end": ""
     },
     "imageReviewed": true,
-    "contentHash": "cac54791ed59fbd3067729db6d3ebbe770a3880672b0cd55866d1c472934be53",
-    "revision": 1,
+    "contentHash": "0809f7a8c88885b191d8c4474505e8680c9cd81d24603142ebb7dedb248a3c79",
+    "revision": 2,
     "amended": false,
     "native": false,
     "collection": "source-details"
@@ -55778,13 +56720,13 @@
    "eventId": "leekduck:winter-marathon-warming-up-2027",
    "aliases": [],
    "family": "other",
-   "title": "Winter Marathon: Warming Up - Leek Duck | Pokémon GO News and Resources",
+   "title": "Winter Marathon: Warming Up",
    "dateText": "",
    "completeness": "partial",
    "lifecycle": "reference",
    "attendance": "",
    "location": null,
-   "image": null,
+   "image": "https://cdn.leekduck.com/assets/img/events/article-images/2027/2027-01-05-winter-marathon-warming-up-2027/winter-marathon-warming-up-2027.jpg",
    "notes": [],
    "internalValidation": {
     "warnings": [],
@@ -55792,25 +56734,234 @@
     "highlights": [],
     "conflicts": [],
     "fields": {
-     "bonuses": [],
-     "featured": [],
-     "raids": [],
-     "eggs": [],
-     "research": [],
-     "shiny": [],
-     "moves": [],
-     "costumes": [],
-     "tickets": [],
-     "dates": [
+     "bonuses": [
       {
-       "text": "Winter Marathon: Warming Up is scheduled for January 5–11, 2027. Times are provisional. Stay tuned for event details.",
+       "text": "Reach the following ranks on the Winter Marathon GO Pass to unlock the corresponding bonuses.",
        "sources": [
         "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-marathon-warming-up-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 10: 2× XP for spinning PokéStops with the free GO Pass",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-marathon-warming-up-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 10: 3× XP for spinning PokéStops with GO Pass Deluxe",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-marathon-warming-up-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 20: ½ Egg Hatch Distance for Eggs incubated during the event with the free GO Pass",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-marathon-warming-up-2027/"
        ],
        "status": "single"
       }
      ],
-     "researchTasks": []
+     "featured": [
+      {
+       "text": "Look for these Pokémon and other event-themed encounters in the wild.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-marathon-warming-up-2027/"
+       ],
+       "status": "single"
+      }
+     ],
+     "raids": [],
+     "eggs": [
+      {
+       "text": "The following Pokémon will hatch from event 5 km Eggs.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-marathon-warming-up-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Galarian Farfetch'd",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-marathon-warming-up-2027/"
+       ],
+       "status": "single"
+      }
+     ],
+     "research": [
+      {
+       "text": "Complete event Field Research tasks to earn encounters with these Pokémon.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-marathon-warming-up-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "From Friday, January 8, at 10:00 a.m. through Monday, January 11, at 8:00 p.m. local time , additional Field Research will reward Medicham Mega Energy, Lopunny Mega Energy, or encounters with Clobbopus.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-marathon-warming-up-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Timed Research rewards include 12,600 XP , 12,600 Stardust , 20 Rare Candy , 10 Rare Candy XL , and an encounter with Pikachu wearing a marathon visor.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-marathon-warming-up-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Marathon Visor Pikachu",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-marathon-warming-up-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Finish the tasks and claim the rewards before Monday, January 11, at 8:00 p.m. local time .",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-marathon-warming-up-2027/"
+       ],
+       "status": "single"
+      }
+     ],
+     "shiny": [
+      {
+       "text": "Shiny Clobbopus makes its Pokémon GO debut.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-marathon-warming-up-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Shiny Clobbopus debuts in 5 km Eggs and Field Research, with GO Pass encounters also expected.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-marathon-warming-up-2027/"
+       ],
+       "status": "single"
+      }
+     ],
+     "moves": [],
+     "costumes": [
+      {
+       "text": "Hatch event-themed 5 km Eggs, unlock bonuses through the Winter Marathon GO Pass, and complete free Timed Research to encounter Pikachu wearing a marathon visor.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-marathon-warming-up-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Timed Research rewards include 12,600 XP , 12,600 Stardust , 20 Rare Candy , 10 Rare Candy XL , and an encounter with Pikachu wearing a marathon visor.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-marathon-warming-up-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Marathon Visor Pikachu",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-marathon-warming-up-2027/"
+       ],
+       "status": "single"
+      }
+     ],
+     "tickets": [
+      {
+       "text": "Clobbopus is expected to be among the GO Pass encounters.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-marathon-warming-up-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Deluxe includes rewards from both tracks. If you upgrade during the event, you can claim Deluxe rewards for ranks you have already reached.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-marathon-warming-up-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Claim your unlocked GO Pass rewards before Wednesday, January 13, 2027, at 8:00 p.m. local time .",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-marathon-warming-up-2027/"
+       ],
+       "status": "single"
+      }
+     ],
+     "dates": [
+      {
+       "text": "Winter Marathon: Warming Up runs from Tuesday, January 5, at 10:00 a.m. to Monday, January 11, 2027, at 8:00 p.m. local time .",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-marathon-warming-up-2027/"
+       ],
+       "status": "single"
+      }
+     ]
     },
     "info": [],
     "detailRefs": [
@@ -55821,18 +56972,141 @@
      "end": ""
     },
     "imageReviewed": true,
-    "contentHash": "6211bf8e92a691a1481314d54fdab9b0b8a59ae631b845d8b45084052694832a",
-    "revision": 1,
+    "contentHash": "69cb3d6b72730100bc0d51d3fe5df84fd6de36f21f99761e33e5cfc9cfa41899",
+    "revision": 2,
     "amended": false,
     "native": false,
     "collection": "source-details"
    },
    "schedule": null,
    "activities": [],
-   "bonuses": [],
-   "research": [],
+   "bonuses": [
+    {
+     "text": "Reach the following ranks on the Winter Marathon GO Pass to unlock the corresponding bonuses.",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/winter-marathon-warming-up-2027/"
+     ],
+     "status": "single"
+    },
+    {
+     "text": "Rank 10: 2× XP for spinning PokéStops with the free GO Pass",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/winter-marathon-warming-up-2027/"
+     ],
+     "status": "single"
+    },
+    {
+     "text": "Rank 10: 3× XP for spinning PokéStops with GO Pass Deluxe",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/winter-marathon-warming-up-2027/"
+     ],
+     "status": "single"
+    },
+    {
+     "text": "Rank 20: ½ Egg Hatch Distance for Eggs incubated during the event with the free GO Pass",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/winter-marathon-warming-up-2027/"
+     ],
+     "status": "single"
+    }
+   ],
+   "research": [
+    {
+     "text": "Complete event Field Research tasks to earn encounters with these Pokémon.",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/winter-marathon-warming-up-2027/"
+     ],
+     "status": "single"
+    },
+    {
+     "text": "From Friday, January 8, at 10:00 a.m. through Monday, January 11, at 8:00 p.m. local time , additional Field Research will reward Medicham Mega Energy, Lopunny Mega Energy, or encounters with Clobbopus.",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/winter-marathon-warming-up-2027/"
+     ],
+     "status": "single"
+    },
+    {
+     "text": "Timed Research rewards include 12,600 XP , 12,600 Stardust , 20 Rare Candy , 10 Rare Candy XL , and an encounter with Pikachu wearing a marathon visor.",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/winter-marathon-warming-up-2027/"
+     ],
+     "status": "single"
+    },
+    {
+     "text": "Marathon Visor Pikachu",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/winter-marathon-warming-up-2027/"
+     ],
+     "status": "single"
+    },
+    {
+     "text": "Finish the tasks and claim the rewards before Monday, January 11, at 8:00 p.m. local time .",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/winter-marathon-warming-up-2027/"
+     ],
+     "status": "single"
+    }
+   ],
    "passes": [],
-   "tickets": [],
+   "tickets": [
+    {
+     "text": "Clobbopus is expected to be among the GO Pass encounters.",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/winter-marathon-warming-up-2027/"
+     ],
+     "status": "single"
+    },
+    {
+     "text": "Deluxe includes rewards from both tracks. If you upgrade during the event, you can claim Deluxe rewards for ranks you have already reached.",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/winter-marathon-warming-up-2027/"
+     ],
+     "status": "single"
+    },
+    {
+     "text": "Claim your unlocked GO Pass rewards before Wednesday, January 13, 2027, at 8:00 p.m. local time .",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/winter-marathon-warming-up-2027/"
+     ],
+     "status": "single"
+    }
+   ],
    "sources": [
     {
      "id": "leekduck",
@@ -55841,9 +57115,191 @@
      "url": "https://leekduck.com/events/winter-marathon-warming-up-2027/"
     }
    ],
-   "pokemon": [],
-   "encounters": [],
-   "groups": {}
+   "pokemon": [
+    {
+     "key": "236:base:none",
+     "speciesId": "236",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Tyrogue",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Tyrogue"
+    },
+    {
+     "key": "296:base:none",
+     "speciesId": "296",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Makuhita",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Makuhita"
+    },
+    {
+     "key": "447:base:none",
+     "speciesId": "447",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Riolu",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Riolu"
+    },
+    {
+     "key": "559:base:none",
+     "speciesId": "559",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Scraggy",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Scraggy"
+    },
+    {
+     "key": "56:base:none",
+     "speciesId": "56",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Mankey",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Mankey"
+    },
+    {
+     "key": "66:base:none",
+     "speciesId": "66",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Machop",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Machop"
+    },
+    {
+     "key": "852:base:none",
+     "speciesId": "852",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Clobbopus",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Clobbopus"
+    }
+   ],
+   "encounters": [
+    {
+     "identityKey": "236:base:none",
+     "method": "egg",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "447:base:none",
+     "method": "egg",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "852:base:none",
+     "method": "egg",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "296:base:none",
+     "method": "wild",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "559:base:none",
+     "method": "wild",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "56:base:none",
+     "method": "wild",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "66:base:none",
+     "method": "wild",
+     "activityId": "main",
+     "access": "unknown"
+    }
+   ],
+   "groups": {
+    "egg": [
+     {
+      "identityKey": "236:base:none",
+      "method": "egg",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "447:base:none",
+      "method": "egg",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "852:base:none",
+      "method": "egg",
+      "activityId": "main",
+      "access": "unknown"
+     }
+    ],
+    "wild": [
+     {
+      "identityKey": "296:base:none",
+      "method": "wild",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "559:base:none",
+      "method": "wild",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "56:base:none",
+      "method": "wild",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "66:base:none",
+      "method": "wild",
+      "activityId": "main",
+      "access": "unknown"
+     }
+    ]
+   }
   },
   {
    "schemaVersion": 1,
@@ -59261,6 +60717,164 @@
      "name": "Pokémon GO (official)",
      "trust": "official",
      "url": "https://pokemongo.com/news/community-meetups-go-wild-area-2026-details-asia-pacific/"
+    }
+   ],
+   "pokemon": [],
+   "encounters": [],
+   "groups": {}
+  },
+  {
+   "schemaVersion": 1,
+   "eventId": "official:communityday-january-2027-charcadet",
+   "aliases": [],
+   "family": "community-day",
+   "title": "January 2027 Community Day: Charcadet",
+   "dateText": "Saturday, January 16, 2027, from 2:00 p.m. to 5:00 p.m. local time",
+   "completeness": "partial",
+   "lifecycle": "announced",
+   "attendance": "",
+   "location": null,
+   "image": "https://lh3.googleusercontent.com/t9DqxYgJ-rsBUB9SJUj0J-pqPSRw9jX5cgSrKgthMoUWJdX0PqgIPmr7GnQkc0N9uCpimVoEpoJsLKkLILCk-HIvkOQ_n8tN2VEXQmTkFw",
+   "notes": [],
+   "internalValidation": {
+    "warnings": [],
+    "lifecycleDeclared": false,
+    "native": true,
+    "fields": {
+     "bonuses": [
+      {
+       "text": "3× Stardust for catching Pokémon."
+      },
+      {
+       "text": "2× Candy for catching Pokémon."
+      },
+      {
+       "text": "2× chance for Trainers level 31 and up to receive Candy XL from catching Pokémon."
+      },
+      {
+       "text": "Incense (excluding Daily Adventure Incense) activated during the event will last for three hours."
+      },
+      {
+       "text": "Take a few snapshots during Community Day for a surprise!"
+      },
+      {
+       "text": "Lure Modules will last for one hour and may attract the featured Pokémon.**"
+      },
+      {
+       "text": "One additional Special Trade can be made for a maximum of two for the day.**"
+      },
+      {
+       "text": "Trades will require 50% less Stardust.**"
+      }
+     ],
+     "featured": [
+      {
+       "text": "Charcadet will appear more frequently in the wild.*"
+      }
+     ],
+     "raids": [],
+     "eggs": [],
+     "research": [
+      {
+       "text": "For US$1.99 (or the equivalent pricing tier in your local currency), you’ll be able to access the Charcadet Community Day Special Research. Complete this research for even more rewards, including the following."
+      },
+      {
+       "text": "3 encounters with Charcadet that have a Special Background"
+      },
+      {
+       "text": "Additional encounters with Charcadet"
+      },
+      {
+       "text": "1 Premium Battle Pass"
+      },
+      {
+       "text": "1 Rare Candy XL"
+      },
+      {
+       "text": "Stay tuned for when tickets for the Special Research go live."
+      },
+      {
+       "text": "Don’t forget: You’re now able to purchase and gift tickets to any of your friends that you’ve achieved a Friendship level of Great Friends or higher with.*"
+      },
+      {
+       "text": "To gift a ticket, tap the Special Research ticket in the in-game shop, then tap the Gift button instead of the Buy button.*"
+      },
+      {
+       "text": "Tickets are nonrefundable (subject to applicable law and the exceptions set forth in the Terms of Service). Please note that this Special Research will not include an in-game medal and will not feature a story."
+      }
+     ],
+     "shiny": [],
+     "moves": [
+      {
+       "text": "Evolve Charcadet during the event or up to four hours afterwards to get either an Armarouge that knows the Charged Attack Armor Cannon or a Ceruledge that knows the Charged Attack Bitter Blade."
+      },
+      {
+       "text": "Trainer Battles: 90 power and lowers the user’s Defense by two stages"
+      },
+      {
+       "text": "Gyms and raids: 160 power"
+      },
+      {
+       "text": "Trainer Battles: 60 power and increases the user’s Defense by one stage"
+      },
+      {
+       "text": "Gyms and raids: 75 power"
+      }
+     ],
+     "costumes": [],
+     "tickets": [
+      {
+       "text": "For US$1.99 (or the equivalent pricing tier in your local currency), you’ll be able to access the Charcadet Community Day Special Research. Complete this research for even more rewards, including the following."
+      },
+      {
+       "text": "The Charcadet Community Day Ultra Ticket Box will be available soon for US$1.99 (or the equivalent pricing tier in your local currency) and includes an event ticket and five Ultra Balls at no additional cost!"
+      }
+     ],
+     "dates": [
+      {
+       "text": "Saturday, January 16, 2027, from 2:00 p.m. to 5:00 p.m. local time"
+      }
+     ]
+    },
+    "legacyDates": {
+     "start": "",
+     "end": ""
+    },
+    "conflicts": [],
+    "imageReviewed": true,
+    "contentHash": "951cf2dcfb34e015e008e071e6302bb09f2860b569c0c31d2a9aca00456a52d1",
+    "revision": 1,
+    "amended": false,
+    "collection": "source-details"
+   },
+   "schedule": {
+    "start": "2027-01-16T14:00",
+    "end": "2027-01-16T17:00",
+    "timeBasis": "player-local"
+   },
+   "activities": [],
+   "bonuses": [
+    "3× Stardust for catching Pokémon.",
+    "2× Candy for catching Pokémon.",
+    "2× chance for Trainers level 31 and up to receive Candy XL from catching Pokémon.",
+    "Incense (excluding Daily Adventure Incense) activated during the event will last for three hours.",
+    "Take a few snapshots during Community Day for a surprise!",
+    "Lure Modules will last for one hour and may attract the featured Pokémon.**",
+    "One additional Special Trade can be made for a maximum of two for the day.**",
+    "Trades will require 50% less Stardust.**"
+   ],
+   "research": [],
+   "passes": [],
+   "tickets": [
+    "For US$1.99 (or the equivalent pricing tier in your local currency), you’ll be able to access the Charcadet Community Day Special Research. Complete this research for even more rewards, including the following.",
+    "The Charcadet Community Day Ultra Ticket Box will be available soon for US$1.99 (or the equivalent pricing tier in your local currency) and includes an event ticket and five Ultra Balls at no additional cost!"
+   ],
+   "sources": [
+    {
+     "id": "official",
+     "name": "Pokémon GO (official)",
+     "trust": "official",
+     "url": "https://pokemongo.com/news/communityday-january-2027-charcadet/"
     }
    ],
    "pokemon": [],
@@ -80594,6 +82208,16 @@
         "https://pokemongo.com/news/winter-holiday-2026/"
        ],
        "status": "official"
+      },
+      {
+       "text": "Log in on Friday, December 25 to receive the Holiday Gift Timed Research .",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
       }
      ]
     },
@@ -101495,6 +103119,78 @@
   },
   {
    "schemaVersion": 1,
+   "eventId": "w-earn-xp-every-day",
+   "aliases": [],
+   "family": "other",
+   "title": "Earn Xp Every Day",
+   "dateText": "",
+   "completeness": "partial",
+   "lifecycle": "announced",
+   "attendance": "",
+   "location": null,
+   "image": null,
+   "notes": [],
+   "internalValidation": {
+    "warnings": [],
+    "lifecycleDeclared": false,
+    "highlights": [],
+    "conflicts": [],
+    "fields": {
+     "bonuses": [],
+     "featured": [],
+     "raids": [],
+     "eggs": [],
+     "research": [],
+     "shiny": [],
+     "moves": [],
+     "costumes": [],
+     "tickets": [],
+     "dates": [],
+     "researchTasks": []
+    },
+    "info": [],
+    "detailRefs": [],
+    "legacyDates": {
+     "start": "2026-12-15",
+     "end": "2027-01-03"
+    },
+    "imageReviewed": true,
+    "contentHash": "0e4fca19d7a238239042b582cd24456b165714f083898b84af592c30adefce46",
+    "revision": 1,
+    "amended": false,
+    "native": false,
+    "collection": "world-events"
+   },
+   "schedule": null,
+   "activities": [],
+   "bonuses": [],
+   "research": [],
+   "passes": [],
+   "tickets": [],
+   "sources": [
+    {
+     "id": "leekduck",
+     "name": "Leek Duck",
+     "url": "https://leekduck.com/events/earn-xp-every-day/",
+     "auto": true
+    },
+    {
+     "id": "leekduck",
+     "name": "Leek Duck",
+     "trust": "community",
+     "url": "https://leekduck.com/events/earn-xp-every-day/"
+    },
+    {
+     "url": "https://leekduck.com/events/earn-xp-every-day/",
+     "name": "Event source"
+    }
+   ],
+   "pokemon": [],
+   "encounters": [],
+   "groups": {}
+  },
+  {
+   "schemaVersion": 1,
    "eventId": "w-eternamax-eternatus-max-battles",
    "aliases": [],
    "family": "max-battles",
@@ -103778,6 +105474,88 @@
   },
   {
    "schemaVersion": 1,
+   "eventId": "w-gone-fishing",
+   "aliases": [],
+   "family": "other",
+   "title": "Gone Fishing",
+   "dateText": "",
+   "completeness": "partial",
+   "lifecycle": "announced",
+   "attendance": "",
+   "location": null,
+   "image": null,
+   "notes": [],
+   "internalValidation": {
+    "warnings": [],
+    "lifecycleDeclared": false,
+    "highlights": [],
+    "conflicts": [],
+    "fields": {
+     "bonuses": [],
+     "featured": [],
+     "raids": [],
+     "eggs": [],
+     "research": [],
+     "shiny": [],
+     "moves": [],
+     "costumes": [],
+     "tickets": [],
+     "dates": [
+      {
+       "text": "Gone Fishing is scheduled for January 19–25, 2027. Times are provisional. Stay tuned for event details.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/gone-fishing-2027/"
+       ],
+       "status": "single"
+      }
+     ]
+    },
+    "info": [],
+    "detailRefs": [],
+    "legacyDates": {
+     "start": "2027-01-19",
+     "end": "2027-01-25"
+    },
+    "imageReviewed": true,
+    "contentHash": "b2e5faa699ea90c490bb3ad82f3fa2606cb1c8b465497830921d54a19a57a48f",
+    "revision": 1,
+    "amended": false,
+    "native": false,
+    "collection": "world-events"
+   },
+   "schedule": null,
+   "activities": [],
+   "bonuses": [],
+   "research": [],
+   "passes": [],
+   "tickets": [],
+   "sources": [
+    {
+     "id": "leekduck",
+     "name": "Leek Duck",
+     "url": "https://leekduck.com/events/gone-fishing-2027/",
+     "auto": true
+    },
+    {
+     "id": "leekduck",
+     "name": "Leek Duck",
+     "trust": "community",
+     "url": "https://leekduck.com/events/gone-fishing-2027/"
+    },
+    {
+     "url": "https://leekduck.com/events/gone-fishing-2027/",
+     "name": "Event source"
+    }
+   ],
+   "pokemon": [],
+   "encounters": [],
+   "groups": {}
+  },
+  {
+   "schemaVersion": 1,
    "eventId": "w-gone-fishing-leek-duck-pok-mon-go-news-and-resourc",
    "aliases": [],
    "family": "other",
@@ -103919,10 +105697,10 @@
   },
   {
    "schemaVersion": 1,
-   "eventId": "w-january-communityday2027",
+   "eventId": "w-holiday-gift-timed-research-leek-duck-pok-mon-go-n",
    "aliases": [],
-   "family": "community-day",
-   "title": "January Community Day",
+   "family": "other",
+   "title": "Holiday Gift Timed Research - Leek Duck | Pokémon GO News and Resources",
    "dateText": "",
    "completeness": "partial",
    "lifecycle": "announced",
@@ -103940,14 +105718,284 @@
      "featured": [],
      "raids": [],
      "eggs": [],
-     "research": [],
+     "research": [
+      {
+       "text": "Log in to Pokémon GO on Friday, December 25, 2026 , to receive the Holiday Gift Timed Research announced in the in-game news.",
+       "sources": [
+        "leekduck"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Complete the research and claim your rewards by Monday, December 28, 2026, at 8:00 p.m. local time .",
+       "sources": [
+        "leekduck"
+       ],
+       "status": "single"
+      }
+     ],
      "shiny": [],
      "moves": [],
      "costumes": [],
      "tickets": [],
      "dates": [
       {
-       "text": "The January Community Day event will take place on January 16, 2027 from 2 pm to 5 pm. Stay tuned for more details.",
+       "text": "Log in to Pokémon GO on Friday, December 25, 2026 , to receive the Holiday Gift Timed Research announced in the in-game news.",
+       "sources": [
+        "leekduck"
+       ],
+       "status": "single"
+      }
+     ],
+     "researchTasks": []
+    },
+    "info": [],
+    "detailRefs": [],
+    "legacyDates": {
+     "start": "2026-12-25",
+     "end": "2026-12-28"
+    },
+    "imageReviewed": true,
+    "contentHash": "dc4c750d11e91168dbed58523eedf46e5a58ac58b5cf057e969cbf49114d4206",
+    "revision": 1,
+    "amended": false,
+    "native": false,
+    "collection": "world-events"
+   },
+   "schedule": null,
+   "activities": [],
+   "bonuses": [],
+   "research": [
+    {
+     "text": "Log in to Pokémon GO on Friday, December 25, 2026 , to receive the Holiday Gift Timed Research announced in the in-game news.",
+     "sources": [
+      "leekduck"
+     ],
+     "status": "single"
+    },
+    {
+     "text": "Complete the research and claim your rewards by Monday, December 28, 2026, at 8:00 p.m. local time .",
+     "sources": [
+      "leekduck"
+     ],
+     "status": "single"
+    }
+   ],
+   "passes": [],
+   "tickets": [],
+   "sources": [
+    {
+     "id": "leekduck",
+     "name": "Leek Duck",
+     "url": "https://leekduck.com/events/holiday-gift-timed-research/"
+    },
+    {
+     "id": "leekduck",
+     "name": "Leek Duck",
+     "trust": "community",
+     "url": "https://leekduck.com/events/holiday-gift-timed-research/"
+    },
+    {
+     "url": "https://leekduck.com/events/holiday-gift-timed-research/",
+     "name": "Event source"
+    }
+   ],
+   "pokemon": [],
+   "encounters": [],
+   "groups": {}
+  },
+  {
+   "schemaVersion": 1,
+   "eventId": "w-january-communityday2027",
+   "aliases": [],
+   "family": "community-day",
+   "title": "January Community Day",
+   "dateText": "",
+   "completeness": "partial",
+   "lifecycle": "announced",
+   "attendance": "",
+   "location": null,
+   "image": "https://cdn.leekduck.com/assets/img/events/article-images/2027/2027-01-16-january-communityday2027/charcadet-community-day.jpg",
+   "notes": [],
+   "internalValidation": {
+    "warnings": [],
+    "lifecycleDeclared": false,
+    "highlights": [
+     {
+      "type": "boosted-shiny",
+      "label": "BOOSTED SHINY · Charcadet"
+     }
+    ],
+    "conflicts": [],
+    "fields": {
+     "bonuses": [
+      {
+       "text": "The three-hour Incense bonus excludes Daily Adventure Incense. Take a few snapshots during Community Day for a surprise.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/january-communityday2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Between 2:00 p.m. and 9:00 p.m. local time , regular Lure Modules are much more likely to attract Charcadet. These Charcadet have an increased chance of being Shiny and may have a Special Background.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/january-communityday2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Catch 3 Charcadet POSSIBLE REWARDS Charcadet Max CP 313 Min CP 285 ×5 Great Ball ×5 ×2 Ultra Ball ×2 +2 ×2 Pinap Berry ×2 ×500 Stardust ×500",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/january-communityday2027/"
+       ],
+       "status": "single"
+      }
+     ],
+     "featured": [
+      {
+       "text": "Charcadet will appear more often in the wild. You may encounter a Shiny Charcadet or one with a Special Background.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/january-communityday2027/"
+       ],
+       "status": "single"
+      }
+     ],
+     "raids": [],
+     "eggs": [],
+     "research": [
+      {
+       "text": "Check in at a Community Ambassador meetup to unlock Timed Research that rewards Charcadet encounters with a Special Background and premium items. Find a nearby meetup on the Pokémon GO event map .",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/january-communityday2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Catch Charcadet to earn rewards such as Stardust, Ultra Balls, and Charcadet encounters. Some tasks may reward a Charcadet encounter with a Special Background.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/january-communityday2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Catch 3 Charcadet POSSIBLE REWARDS Charcadet Max CP 313 Min CP 285 ×5 Great Ball ×5 ×2 Ultra Ball ×2 +2 ×2 Pinap Berry ×2 ×500 Stardust ×500",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/january-communityday2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Catch 5 Pokémon while in a Party REWARD Charcadet Max CP 313 Min CP 285",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/january-communityday2027/"
+       ],
+       "status": "single"
+      }
+     ],
+     "shiny": [
+      {
+       "text": "Between 2:00 p.m. and 9:00 p.m. local time , regular Lure Modules are much more likely to attract Charcadet. These Charcadet have an increased chance of being Shiny and may have a Special Background.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/january-communityday2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Charcadet will appear more often in the wild. You may encounter a Shiny Charcadet or one with a Special Background.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/january-communityday2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "You’ll have an increased chance of encountering Shiny Charcadet during the event. Shiny Charcadet can evolve into Shiny Armarouge or Shiny Ceruledge.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/january-communityday2027/"
+       ],
+       "status": "single"
+      }
+     ],
+     "moves": [
+      {
+       "text": "Evolve Charcadet from 2:00 p.m. to 9:00 p.m. local time to get an Armarouge that knows the Charged Attack Armor Cannon or a Ceruledge that knows the Charged Attack Bitter Blade.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/january-communityday2027/"
+       ],
+       "status": "single"
+      }
+     ],
+     "costumes": [],
+     "tickets": [
+      {
+       "text": "The Pokémon GO Web Store will offer an Ultra Ticket Box containing the Special Research ticket and five Ultra Balls for US$1.99 or the equivalent in your local currency.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/january-communityday2027/"
+       ],
+       "status": "single"
+      }
+     ],
+     "dates": [
+      {
+       "text": "The event takes place on Saturday, January 16, 2027, from 2:00 p.m. to 5:00 p.m. local time .",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/january-communityday2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Evolve Charcadet from 2:00 p.m. to 9:00 p.m. local time to get an Armarouge that knows the Charged Attack Armor Cannon or a Ceruledge that knows the Charged Attack Bitter Blade.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/january-communityday2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Between 2:00 p.m. and 9:00 p.m. local time , regular Lure Modules are much more likely to attract Charcadet. These Charcadet have an increased chance of being Shiny and may have a Special Background.",
        "sources": [
         "leekduck"
        ],
@@ -103965,18 +106013,220 @@
      "end": "2027-01-16"
     },
     "imageReviewed": true,
-    "contentHash": "e3b7c04c626e861f893bec55a45ea2edca09c6f1aac1bd6b42a990b774c827f5",
-    "revision": 4,
+    "contentHash": "757c05c1350e534035b257b0ba31a90a3e7d455321a78b36ef26ee85474995fd",
+    "revision": 5,
     "amended": false,
     "native": false,
     "collection": "world-events"
    },
    "schedule": null,
    "activities": [],
-   "bonuses": [],
-   "research": [],
+   "bonuses": [
+    {
+     "text": "The three-hour Incense bonus excludes Daily Adventure Incense. Take a few snapshots during Community Day for a surprise.",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/january-communityday2027/"
+     ],
+     "status": "single"
+    },
+    {
+     "text": "Between 2:00 p.m. and 9:00 p.m. local time , regular Lure Modules are much more likely to attract Charcadet. These Charcadet have an increased chance of being Shiny and may have a Special Background.",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/january-communityday2027/"
+     ],
+     "status": "single"
+    },
+    {
+     "text": "Catch 3 Charcadet POSSIBLE REWARDS Charcadet Max CP 313 Min CP 285 ×5 Great Ball ×5 ×2 Ultra Ball ×2 +2 ×2 Pinap Berry ×2 ×500 Stardust ×500",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/january-communityday2027/"
+     ],
+     "status": "single"
+    }
+   ],
+   "research": [
+    {
+     "task": "Catch 3 Charcadet",
+     "category": "field",
+     "rewards": [
+      {
+       "type": "encounter",
+       "quantity": 1,
+       "name": "Charcadet",
+       "cpMin": 285,
+       "cpMax": 313
+      },
+      {
+       "type": "item",
+       "name": "Great Ball",
+       "quantity": 5
+      },
+      {
+       "type": "item",
+       "name": "Ultra Ball",
+       "quantity": 2
+      },
+      {
+       "type": "item",
+       "name": "Pinap Berry",
+       "quantity": 2
+      },
+      {
+       "type": "item",
+       "name": "Stardust",
+       "quantity": 500
+      }
+     ],
+     "occurrence": 1,
+     "sources": [
+      "leekduck"
+     ],
+     "sourceRefs": [
+      {
+       "id": "leekduck",
+       "name": "Leek Duck",
+       "trust": "community",
+       "url": "https://leekduck.com/events/january-communityday2027/"
+      }
+     ],
+     "status": "single",
+     "eventId": "leekduck:january-communityday2027",
+     "eventName": "January Community Day",
+     "eventWindow": {
+      "start": "2027-01-16T14:00:00.000",
+      "end": "2027-01-16T17:00:00.000"
+     },
+     "checkedAt": "2026-12-16"
+    },
+    {
+     "task": "Catch 5 Pokémon while in a Party",
+     "category": "research",
+     "rewards": [
+      {
+       "type": "encounter",
+       "quantity": 1,
+       "name": "Charcadet",
+       "cpMin": 285,
+       "cpMax": 313
+      }
+     ],
+     "occurrence": 1,
+     "sources": [
+      "leekduck"
+     ],
+     "sourceRefs": [
+      {
+       "id": "leekduck",
+       "name": "Leek Duck",
+       "trust": "community",
+       "url": "https://leekduck.com/events/january-communityday2027/"
+      }
+     ],
+     "status": "single",
+     "eventId": "leekduck:january-communityday2027",
+     "eventName": "January Community Day",
+     "eventWindow": {
+      "start": "2027-01-16T14:00:00.000",
+      "end": "2027-01-16T17:00:00.000"
+     },
+     "checkedAt": "2026-12-16"
+    },
+    {
+     "task": "Catch 50 Pokémon",
+     "category": "research",
+     "rewards": [
+      {
+       "type": "encounter",
+       "quantity": 1,
+       "name": "Charcadet",
+       "cpMin": 285,
+       "cpMax": 313
+      }
+     ],
+     "occurrence": 1,
+     "sources": [
+      "leekduck"
+     ],
+     "sourceRefs": [
+      {
+       "id": "leekduck",
+       "name": "Leek Duck",
+       "trust": "community",
+       "url": "https://leekduck.com/events/january-communityday2027/"
+      }
+     ],
+     "status": "single",
+     "eventId": "leekduck:january-communityday2027",
+     "eventName": "January Community Day",
+     "eventWindow": {
+      "start": "2027-01-16T14:00:00.000",
+      "end": "2027-01-16T17:00:00.000"
+     },
+     "checkedAt": "2026-12-16"
+    },
+    {
+     "text": "Check in at a Community Ambassador meetup to unlock Timed Research that rewards Charcadet encounters with a Special Background and premium items. Find a nearby meetup on the Pokémon GO event map .",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/january-communityday2027/"
+     ],
+     "status": "single"
+    },
+    {
+     "text": "Catch Charcadet to earn rewards such as Stardust, Ultra Balls, and Charcadet encounters. Some tasks may reward a Charcadet encounter with a Special Background.",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/january-communityday2027/"
+     ],
+     "status": "single"
+    },
+    {
+     "text": "Catch 3 Charcadet POSSIBLE REWARDS Charcadet Max CP 313 Min CP 285 ×5 Great Ball ×5 ×2 Ultra Ball ×2 +2 ×2 Pinap Berry ×2 ×500 Stardust ×500",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/january-communityday2027/"
+     ],
+     "status": "single"
+    },
+    {
+     "text": "Catch 5 Pokémon while in a Party REWARD Charcadet Max CP 313 Min CP 285",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/january-communityday2027/"
+     ],
+     "status": "single"
+    }
+   ],
    "passes": [],
-   "tickets": [],
+   "tickets": [
+    {
+     "text": "The Pokémon GO Web Store will offer an Ultra Ticket Box containing the Special Research ticket and five Ultra Balls for US$1.99 or the equivalent in your local currency.",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/january-communityday2027/"
+     ],
+     "status": "single"
+    }
+   ],
    "sources": [
     {
      "id": "leekduck",
@@ -103995,9 +106245,39 @@
      "name": "Event source"
     }
    ],
-   "pokemon": [],
-   "encounters": [],
-   "groups": {}
+   "pokemon": [
+    {
+     "key": "935:base:none",
+     "speciesId": "935",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Charcadet",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Charcadet"
+    }
+   ],
+   "encounters": [
+    {
+     "identityKey": "935:base:none",
+     "method": "wild",
+     "activityId": "main",
+     "access": "unknown"
+    }
+   ],
+   "groups": {
+    "wild": [
+     {
+      "identityKey": "935:base:none",
+      "method": "wild",
+      "activityId": "main",
+      "access": "unknown"
+     }
+    ]
+   }
   },
   {
    "schemaVersion": 1,
@@ -104158,8 +106438,8 @@
      "end": "2027-01-02"
     },
     "imageReviewed": true,
-    "contentHash": "a2ac19b640d35b6042e60aa69ac015308d2ecae3282b6953ee198807a9a8a68b",
-    "revision": 5,
+    "contentHash": "243f92dad97ae886d4c9774cc2d59b8ba2d958d630ab2261481a69f0157b7386",
+    "revision": 6,
     "amended": false,
     "native": false,
     "collection": "world-events"
@@ -104235,12 +106515,12 @@
      ],
      "status": "single",
      "eventId": "leekduck:january-communitydayclassic2027",
-     "eventName": "January Community Day Classic",
+     "eventName": "Treecko Community Day Classic",
      "eventWindow": {
       "start": "2027-01-02T14:00:00.000",
       "end": "2027-01-02T17:00:00.000"
      },
-     "checkedAt": "2026-12-15"
+     "checkedAt": "2026-12-16"
     },
     {
      "task": "Catch 5 Pokémon while in a Party",
@@ -104268,12 +106548,12 @@
      ],
      "status": "single",
      "eventId": "leekduck:january-communitydayclassic2027",
-     "eventName": "January Community Day Classic",
+     "eventName": "Treecko Community Day Classic",
      "eventWindow": {
       "start": "2027-01-02T14:00:00.000",
       "end": "2027-01-02T17:00:00.000"
      },
-     "checkedAt": "2026-12-15"
+     "checkedAt": "2026-12-16"
     },
     {
      "task": "Catch 50 Pokémon",
@@ -104301,12 +106581,12 @@
      ],
      "status": "single",
      "eventId": "leekduck:january-communitydayclassic2027",
-     "eventName": "January Community Day Classic",
+     "eventName": "Treecko Community Day Classic",
      "eventWindow": {
       "start": "2027-01-02T14:00:00.000",
       "end": "2027-01-02T17:00:00.000"
      },
-     "checkedAt": "2026-12-15"
+     "checkedAt": "2026-12-16"
     },
     {
      "text": "Event-themed Field Research can reward Stardust, Great Balls, Treecko encounters, and more. Some Treecko encounters may feature a Special Background.",
@@ -111810,7 +114090,7 @@
      "end": "2027-04-11"
     },
     "contentHash": "e8a9bcdb51ead694a9b4b4c1f18e8cdc33e8f4cbc20ab56ff7432fae2298b7ea",
-    "revision": 339,
+    "revision": 341,
     "amended": true,
     "native": false,
     "collection": "world-events"
@@ -114485,6 +116765,16 @@
         "https://pokemongo.com/news/winter-holiday-2026/"
        ],
        "status": "official"
+      },
+      {
+       "text": "Log in on Friday, December 25 to receive the Holiday Gift Timed Research .",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
       }
      ]
     },
@@ -114953,6 +117243,600 @@
   },
   {
    "schemaVersion": 1,
+   "eventId": "w-winter-marathon-warming-up",
+   "aliases": [],
+   "family": "other",
+   "title": "Winter Marathon Warming Up",
+   "dateText": "",
+   "completeness": "partial",
+   "lifecycle": "announced",
+   "attendance": "",
+   "location": null,
+   "image": "https://cdn.leekduck.com/assets/img/events/article-images/2027/2027-01-05-winter-marathon-warming-up-2027/winter-marathon-warming-up-2027.jpg",
+   "notes": [],
+   "internalValidation": {
+    "warnings": [],
+    "lifecycleDeclared": false,
+    "highlights": [],
+    "conflicts": [],
+    "fields": {
+     "bonuses": [
+      {
+       "text": "Reach the following ranks on the Winter Marathon GO Pass to unlock the corresponding bonuses.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-marathon-warming-up-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 10: 2× XP for spinning PokéStops with the free GO Pass",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-marathon-warming-up-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 10: 3× XP for spinning PokéStops with GO Pass Deluxe",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-marathon-warming-up-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 20: ½ Egg Hatch Distance for Eggs incubated during the event with the free GO Pass",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-marathon-warming-up-2027/"
+       ],
+       "status": "single"
+      }
+     ],
+     "featured": [
+      {
+       "text": "Look for these Pokémon and other event-themed encounters in the wild.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-marathon-warming-up-2027/"
+       ],
+       "status": "single"
+      }
+     ],
+     "raids": [],
+     "eggs": [
+      {
+       "text": "The following Pokémon will hatch from event 5 km Eggs.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-marathon-warming-up-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Galarian Farfetch'd",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-marathon-warming-up-2027/"
+       ],
+       "status": "single"
+      }
+     ],
+     "research": [
+      {
+       "text": "Complete event Field Research tasks to earn encounters with these Pokémon.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-marathon-warming-up-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "From Friday, January 8, at 10:00 a.m. through Monday, January 11, at 8:00 p.m. local time , additional Field Research will reward Medicham Mega Energy, Lopunny Mega Energy, or encounters with Clobbopus.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-marathon-warming-up-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Timed Research rewards include 12,600 XP , 12,600 Stardust , 20 Rare Candy , 10 Rare Candy XL , and an encounter with Pikachu wearing a marathon visor.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-marathon-warming-up-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Marathon Visor Pikachu",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-marathon-warming-up-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Finish the tasks and claim the rewards before Monday, January 11, at 8:00 p.m. local time .",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-marathon-warming-up-2027/"
+       ],
+       "status": "single"
+      }
+     ],
+     "shiny": [
+      {
+       "text": "Shiny Clobbopus makes its Pokémon GO debut.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-marathon-warming-up-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Shiny Clobbopus debuts in 5 km Eggs and Field Research, with GO Pass encounters also expected.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-marathon-warming-up-2027/"
+       ],
+       "status": "single"
+      }
+     ],
+     "moves": [],
+     "costumes": [
+      {
+       "text": "Hatch event-themed 5 km Eggs, unlock bonuses through the Winter Marathon GO Pass, and complete free Timed Research to encounter Pikachu wearing a marathon visor.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-marathon-warming-up-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Timed Research rewards include 12,600 XP , 12,600 Stardust , 20 Rare Candy , 10 Rare Candy XL , and an encounter with Pikachu wearing a marathon visor.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-marathon-warming-up-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Marathon Visor Pikachu",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-marathon-warming-up-2027/"
+       ],
+       "status": "single"
+      }
+     ],
+     "tickets": [
+      {
+       "text": "Clobbopus is expected to be among the GO Pass encounters.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-marathon-warming-up-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Deluxe includes rewards from both tracks. If you upgrade during the event, you can claim Deluxe rewards for ranks you have already reached.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-marathon-warming-up-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Claim your unlocked GO Pass rewards before Wednesday, January 13, 2027, at 8:00 p.m. local time .",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-marathon-warming-up-2027/"
+       ],
+       "status": "single"
+      }
+     ],
+     "dates": [
+      {
+       "text": "Winter Marathon: Warming Up runs from Tuesday, January 5, at 10:00 a.m. to Monday, January 11, 2027, at 8:00 p.m. local time .",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-marathon-warming-up-2027/"
+       ],
+       "status": "single"
+      }
+     ]
+    },
+    "info": [],
+    "detailRefs": [],
+    "legacyDates": {
+     "start": "2027-01-05",
+     "end": "2027-01-11"
+    },
+    "imageReviewed": true,
+    "contentHash": "ffc6f08a4a7fc2f9eafb15de59b35dd9565f956a4329d3fa70e879f11611bb6c",
+    "revision": 1,
+    "amended": false,
+    "native": false,
+    "collection": "world-events"
+   },
+   "schedule": null,
+   "activities": [],
+   "bonuses": [
+    {
+     "text": "Reach the following ranks on the Winter Marathon GO Pass to unlock the corresponding bonuses.",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/winter-marathon-warming-up-2027/"
+     ],
+     "status": "single"
+    },
+    {
+     "text": "Rank 10: 2× XP for spinning PokéStops with the free GO Pass",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/winter-marathon-warming-up-2027/"
+     ],
+     "status": "single"
+    },
+    {
+     "text": "Rank 10: 3× XP for spinning PokéStops with GO Pass Deluxe",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/winter-marathon-warming-up-2027/"
+     ],
+     "status": "single"
+    },
+    {
+     "text": "Rank 20: ½ Egg Hatch Distance for Eggs incubated during the event with the free GO Pass",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/winter-marathon-warming-up-2027/"
+     ],
+     "status": "single"
+    }
+   ],
+   "research": [
+    {
+     "text": "Complete event Field Research tasks to earn encounters with these Pokémon.",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/winter-marathon-warming-up-2027/"
+     ],
+     "status": "single"
+    },
+    {
+     "text": "From Friday, January 8, at 10:00 a.m. through Monday, January 11, at 8:00 p.m. local time , additional Field Research will reward Medicham Mega Energy, Lopunny Mega Energy, or encounters with Clobbopus.",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/winter-marathon-warming-up-2027/"
+     ],
+     "status": "single"
+    },
+    {
+     "text": "Timed Research rewards include 12,600 XP , 12,600 Stardust , 20 Rare Candy , 10 Rare Candy XL , and an encounter with Pikachu wearing a marathon visor.",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/winter-marathon-warming-up-2027/"
+     ],
+     "status": "single"
+    },
+    {
+     "text": "Marathon Visor Pikachu",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/winter-marathon-warming-up-2027/"
+     ],
+     "status": "single"
+    },
+    {
+     "text": "Finish the tasks and claim the rewards before Monday, January 11, at 8:00 p.m. local time .",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/winter-marathon-warming-up-2027/"
+     ],
+     "status": "single"
+    }
+   ],
+   "passes": [],
+   "tickets": [
+    {
+     "text": "Clobbopus is expected to be among the GO Pass encounters.",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/winter-marathon-warming-up-2027/"
+     ],
+     "status": "single"
+    },
+    {
+     "text": "Deluxe includes rewards from both tracks. If you upgrade during the event, you can claim Deluxe rewards for ranks you have already reached.",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/winter-marathon-warming-up-2027/"
+     ],
+     "status": "single"
+    },
+    {
+     "text": "Claim your unlocked GO Pass rewards before Wednesday, January 13, 2027, at 8:00 p.m. local time .",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/winter-marathon-warming-up-2027/"
+     ],
+     "status": "single"
+    }
+   ],
+   "sources": [
+    {
+     "id": "leekduck",
+     "name": "Leek Duck",
+     "url": "https://leekduck.com/events/winter-marathon-warming-up-2027/",
+     "auto": true
+    },
+    {
+     "id": "leekduck",
+     "name": "Leek Duck",
+     "trust": "community",
+     "url": "https://leekduck.com/events/winter-marathon-warming-up-2027/"
+    },
+    {
+     "url": "https://leekduck.com/events/winter-marathon-warming-up-2027/",
+     "name": "Event source"
+    }
+   ],
+   "pokemon": [
+    {
+     "key": "236:base:none",
+     "speciesId": "236",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Tyrogue",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Tyrogue"
+    },
+    {
+     "key": "296:base:none",
+     "speciesId": "296",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Makuhita",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Makuhita"
+    },
+    {
+     "key": "447:base:none",
+     "speciesId": "447",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Riolu",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Riolu"
+    },
+    {
+     "key": "559:base:none",
+     "speciesId": "559",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Scraggy",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Scraggy"
+    },
+    {
+     "key": "56:base:none",
+     "speciesId": "56",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Mankey",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Mankey"
+    },
+    {
+     "key": "66:base:none",
+     "speciesId": "66",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Machop",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Machop"
+    },
+    {
+     "key": "852:base:none",
+     "speciesId": "852",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Clobbopus",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Clobbopus"
+    }
+   ],
+   "encounters": [
+    {
+     "identityKey": "236:base:none",
+     "method": "egg",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "447:base:none",
+     "method": "egg",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "852:base:none",
+     "method": "egg",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "296:base:none",
+     "method": "wild",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "559:base:none",
+     "method": "wild",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "56:base:none",
+     "method": "wild",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "66:base:none",
+     "method": "wild",
+     "activityId": "main",
+     "access": "unknown"
+    }
+   ],
+   "groups": {
+    "egg": [
+     {
+      "identityKey": "236:base:none",
+      "method": "egg",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "447:base:none",
+      "method": "egg",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "852:base:none",
+      "method": "egg",
+      "activityId": "main",
+      "access": "unknown"
+     }
+    ],
+    "wild": [
+     {
+      "identityKey": "296:base:none",
+      "method": "wild",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "559:base:none",
+      "method": "wild",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "56:base:none",
+      "method": "wild",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "66:base:none",
+      "method": "wild",
+      "activityId": "main",
+      "access": "unknown"
+     }
+    ]
+   }
+  },
+  {
+   "schemaVersion": 1,
    "eventId": "w-winter-marathon-warming-up-leek-duck-pok-mon-go-ne",
    "aliases": [],
    "family": "other",
@@ -114962,7 +117846,7 @@
    "lifecycle": "announced",
    "attendance": "",
    "location": null,
-   "image": null,
+   "image": "https://cdn.leekduck.com/assets/img/events/article-images/2027/2027-01-05-winter-marathon-warming-up-2027/winter-marathon-warming-up-2027.jpg",
    "notes": [],
    "internalValidation": {
     "warnings": [],
@@ -119589,6 +122473,16 @@
         "https://pokemongo.com/news/winter-holiday-2026/"
        ],
        "status": "official"
+      },
+      {
+       "text": "Log in on Friday, December 25 to receive the Holiday Gift Timed Research .",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
       }
      ]
     },
@@ -127994,7 +130888,7 @@
   },
   {
    "collection": "world-events",
-   "records": 82
+   "records": 81
   },
   {
    "collection": "regional-events",

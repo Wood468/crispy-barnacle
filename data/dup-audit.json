@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-15T12:03:13.779Z",
- "worldSnapshotUpdated": "2026-12-15T12:03:12.297Z",
+ "updated": "2026-12-16T01:15:16.275Z",
+ "worldSnapshotUpdated": "2026-12-16T01:15:13.834Z",
  "applied": true,
  "joinedThisRun": [
   {
@@ -14,27 +14,7 @@
    "why": "same event"
   }
  ],
- "same": [
-  {
-   "keep": {
-    "id": "w-gone-fishing-leek-duck-pok-mon-go-news-and-resourc",
-    "name": "Gone Fishing - Leek Duck | Pokémon GO News and Resources",
-    "place": "",
-    "start": "2027-01-19",
-    "end": "2027-01-26",
-    "list": "world"
-   },
-   "dupe": {
-    "id": "w-raikou-entei-and-suicune-in-5-star-raid-battles-le",
-    "name": "Raikou, Entei, and Suicune in 5-star Raid Battles - Leek Duck | Pokémon GO News and Resources",
-    "place": "",
-    "start": "2027-01-20",
-    "end": "2027-01-20",
-    "list": "world"
-   },
-   "why": "same dates, 3 shared words (60%)"
-  }
- ],
+ "same": [],
  "crossList": [
   {
    "keep": {
@@ -97,22 +77,41 @@
  "maybe": [
   {
    "a": {
-    "id": "w-winter-marathon-warming-up-leek-duck-pok-mon-go-ne",
-    "name": "Winter Marathon: Warming Up - Leek Duck | Pokémon GO News and Resources",
+    "id": "duolingo26",
+    "name": "Duolingo Timed Research",
     "place": "",
-    "start": "2027-01-05",
-    "end": "2027-01-11",
-    "list": "world"
+    "start": "2026-11-17",
+    "end": "2026-12-31",
+    "list": "curated"
    },
    "b": {
-    "id": "w-mega-latios-in-mega-raids-leek-duck-pok-mon-go-new",
-    "name": "Mega Latios in Mega Raids - Leek Duck | Pokémon GO News and Resources",
+    "id": "w-holiday-gift-timed-research-leek-duck-pok-mon-go-n",
+    "name": "Holiday Gift Timed Research - Leek Duck | Pokémon GO News and Resources",
     "place": "",
-    "start": "2027-01-06",
-    "end": "2027-01-06",
+    "start": "2026-12-25",
+    "end": "2026-12-25",
     "list": "world"
    },
-   "why": "dates fit and 3 shared words"
+   "why": "dates fit and 2 shared words"
+  },
+  {
+   "a": {
+    "id": "winter26",
+    "name": "Winter Holiday",
+    "place": "",
+    "start": "2026-12-22",
+    "end": "2026-12-28",
+    "list": "curated"
+   },
+   "b": {
+    "id": "w-holiday-gift-timed-research-leek-duck-pok-mon-go-n",
+    "name": "Holiday Gift Timed Research - Leek Duck | Pokémon GO News and Resources",
+    "place": "",
+    "start": "2026-12-25",
+    "end": "2026-12-25",
+    "list": "world"
+   },
+   "why": "dates fit and 1 shared word"
   }
  ],
  "odd": []
