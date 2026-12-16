@@ -1,23 +1,35 @@
 {
  "alerted": [
+  "event-importer.yml",
   "low-raids.yml",
-  "g47ix-infographics.yml",
+  "discord_sync.yml",
   "ai-heartbeat-shiny"
  ],
  "alertAt": {
   "low-raids.yml": "2026-12-16T05:57:41.536Z",
-  "g47ix-infographics.yml": "2026-12-16T12:29:45.776Z"
+  "event-importer.yml": "2026-12-16T21:45:39.870Z",
+  "discord_sync.yml": "2026-12-16T21:45:40.417Z"
  },
  "unmatched": [],
  "aiAlertAt": {
   "ai-heartbeat-shiny": "2026-12-16T05:57:42.272Z"
  },
- "criticalIncident": null,
+ "criticalIncident": {
+  "key": "event-importer",
+  "firstSeen": "2026-12-16T21:45:41.291Z",
+  "firstAckAt": null,
+  "lastAckAt": null,
+  "lastAttemptAt": null,
+  "escalated": false,
+  "lastBadAt": "2026-12-16T21:45:41.291Z",
+  "recovering": false,
+  "reason": "importer-stale"
+ },
  "healthDigest": null,
  "parityProblemSince": null,
  "recoveryDispatchAt": {
   "source-watch.yml": "2026-12-16T01:13:08.620Z",
-  "event-importer.yml": "2026-12-16T17:15:03.477Z",
+  "event-importer.yml": "2026-12-16T21:45:37.264Z",
   "store-watch.yml": "2026-12-16T17:15:05.393Z"
  }
 }
