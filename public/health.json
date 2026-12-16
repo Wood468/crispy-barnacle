@@ -1,26 +1,26 @@
 {
- "updated": "2026-12-15T12:49:14.764Z",
+ "updated": "2026-12-16T01:13:12.514Z",
  "jobs": [
   {
    "id": "event-importer.yml",
    "name": "Event importer",
    "everyH": 1,
    "lastSuccess": "2026-12-15T12:03:30.000Z",
-   "state": "fresh"
+   "state": "stale"
   },
   {
    "id": "source-watch.yml",
    "name": "Source feed watcher",
    "everyH": 3,
    "lastSuccess": "2026-12-15T12:00:36.000Z",
-   "state": "fresh"
+   "state": "stale"
   },
   {
    "id": "location-discovery.yml",
    "name": "Community location discovery",
    "everyH": 6,
    "lastSuccess": "2026-12-15T10:00:24.000Z",
-   "state": "fresh"
+   "state": "stale"
   },
   {
    "id": "low-raids.yml",
@@ -34,28 +34,28 @@
    "id": "g47ix-infographics.yml",
    "name": "Infographic check",
    "everyH": 2,
-   "lastSuccess": "2026-12-14T16:40:59.000Z",
+   "lastSuccess": "2026-12-15T13:38:15.000Z",
    "state": "stale"
   },
   {
    "id": "store-watch.yml",
    "name": "Store watcher",
    "everyH": 1,
-   "lastSuccess": "2026-12-15T12:01:21.000Z",
+   "lastSuccess": "2026-12-16T01:12:53.000Z",
    "state": "fresh"
   },
   {
    "id": "nudge.yml",
    "name": "Daily nudge",
    "everyH": 24,
-   "lastSuccess": "2026-12-14T09:01:57.000Z",
+   "lastSuccess": "2026-12-15T15:00:52.000Z",
    "state": "fresh"
   },
   {
    "id": "best-by-type.yml",
    "name": "Best-by-type rankings",
    "everyH": 168,
-   "lastSuccess": "2026-12-08T06:30:59.000Z",
+   "lastSuccess": "2026-12-15T14:46:14.000Z",
    "state": "fresh"
   },
   {
@@ -76,7 +76,7 @@
    "id": "worker-cron",
    "name": "Worker hourly jobs",
    "everyH": 1,
-   "lastSuccess": "2026-12-15T12:30:47.274Z",
+   "lastSuccess": "2026-12-16T00:30:46.928Z",
    "state": "fresh",
    "detail": "Discord forwarding: nothing new"
   },
@@ -84,7 +84,7 @@
    "id": "store-snapshot-age",
    "name": "Store snapshot age",
    "everyH": 24,
-   "lastSuccess": "2026-12-15T12:01:16.071Z",
+   "lastSuccess": "2026-12-16T01:12:47.714Z",
    "state": "fresh"
   },
   {
