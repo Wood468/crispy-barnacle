@@ -1,7 +1,7 @@
 {
- "checked": "2026-12-16T01:15:24.589Z",
- "worldSnapshotUpdated": "2026-12-16T01:15:13.834Z",
- "publishedWorldUpdated": "2026-12-16T01:15:23.623Z",
+ "checked": "2026-12-16T01:38:04.352Z",
+ "worldSnapshotUpdated": "2026-12-16T01:37:55.744Z",
+ "publishedWorldUpdated": "2026-12-16T01:37:55.744Z",
  "compared": 82,
  "problems": [
   {
@@ -73,66 +73,5 @@
   }
  ],
  "worldConflicts": [],
- "added": [
-  {
-   "id": "w-earn-xp-every-day",
-   "name": "Earn Xp Every Day",
-   "place": "",
-   "area": "Worldwide",
-   "scope": "global",
-   "start": "2026-12-15",
-   "end": "2027-01-03",
-   "datesKnown": true,
-   "sources": [
-    {
-     "id": "leekduck",
-     "name": "Leek Duck",
-     "url": "https://leekduck.com/events/earn-xp-every-day/",
-     "auto": true
-    }
-   ],
-   "status": "single",
-   "seen": "2026-12-16"
-  },
-  {
-   "id": "w-winter-marathon-warming-up",
-   "name": "Winter Marathon Warming Up",
-   "place": "",
-   "area": "Worldwide",
-   "scope": "global",
-   "start": "2027-01-05",
-   "end": "2027-01-11",
-   "datesKnown": true,
-   "sources": [
-    {
-     "id": "leekduck",
-     "name": "Leek Duck",
-     "url": "https://leekduck.com/events/winter-marathon-warming-up-2027/",
-     "auto": true
-    }
-   ],
-   "status": "single",
-   "seen": "2026-12-16"
-  },
-  {
-   "id": "w-gone-fishing",
-   "name": "Gone Fishing",
-   "place": "",
-   "area": "Worldwide",
-   "scope": "global",
-   "start": "2027-01-19",
-   "end": "2027-01-25",
-   "datesKnown": true,
-   "sources": [
-    {
-     "id": "leekduck",
-     "name": "Leek Duck",
-     "url": "https://leekduck.com/events/gone-fishing-2027/",
-     "auto": true
-    }
-   ],
-   "status": "single",
-   "seen": "2026-12-16"
-  }
- ]
+ "added": []
 }

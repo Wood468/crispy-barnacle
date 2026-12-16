@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T01:15:23.623Z",
+ "updated": "2026-12-16T01:37:55.744Z",
  "events": [
   {
    "id": "w-pokemon-fossil-museum-2026",
@@ -1040,6 +1040,26 @@
    "seen": "2026-12-16"
   },
   {
+   "id": "w-earn-xp-every-day",
+   "name": "Earn Xp Every Day",
+   "place": "",
+   "area": "Worldwide",
+   "scope": "global",
+   "start": "2026-12-15",
+   "end": "2027-01-03",
+   "datesKnown": true,
+   "sources": [
+    {
+     "id": "leekduck",
+     "name": "Leek Duck",
+     "url": "https://leekduck.com/events/earn-xp-every-day/",
+     "auto": true
+    }
+   ],
+   "status": "single",
+   "seen": "2026-12-16"
+  },
+  {
    "id": "w-ko-fossil-museum",
    "name": "Pokémon Fossil Museum: Gwangju",
    "place": "Gwangju, South Korea (National Gwangju Science Museum)",
@@ -1174,6 +1194,26 @@
    "seen": "2026-12-10"
   },
   {
+   "id": "w-winter-marathon-warming-up",
+   "name": "Winter Marathon Warming Up",
+   "place": "",
+   "area": "Worldwide",
+   "scope": "global",
+   "start": "2027-01-05",
+   "end": "2027-01-11",
+   "datesKnown": true,
+   "sources": [
+    {
+     "id": "leekduck",
+     "name": "Leek Duck",
+     "url": "https://leekduck.com/events/winter-marathon-warming-up-2027/",
+     "auto": true
+    }
+   ],
+   "status": "single",
+   "seen": "2026-12-16"
+  },
+  {
    "id": "w-pok-mon-run-30-thailand",
    "name": "Pokémon RUN 30: Bangkok",
    "place": "Bangkok, Thailand (outdoor plaza in front of Central World)",
@@ -1289,6 +1329,26 @@
    ],
    "status": "single",
    "seen": "2026-12-10"
+  },
+  {
+   "id": "w-gone-fishing",
+   "name": "Gone Fishing",
+   "place": "",
+   "area": "Worldwide",
+   "scope": "global",
+   "start": "2027-01-19",
+   "end": "2027-01-25",
+   "datesKnown": true,
+   "sources": [
+    {
+     "id": "leekduck",
+     "name": "Leek Duck",
+     "url": "https://leekduck.com/events/gone-fishing-2027/",
+     "auto": true
+    }
+   ],
+   "status": "single",
+   "seen": "2026-12-16"
   },
   {
    "id": "w-pok-xciting-manila",
@@ -1559,66 +1619,6 @@
    ],
    "status": "official",
    "seen": "2026-11-17"
-  },
-  {
-   "id": "w-earn-xp-every-day",
-   "name": "Earn Xp Every Day",
-   "place": "",
-   "area": "Worldwide",
-   "scope": "global",
-   "start": "2026-12-15",
-   "end": "2027-01-03",
-   "datesKnown": true,
-   "sources": [
-    {
-     "id": "leekduck",
-     "name": "Leek Duck",
-     "url": "https://leekduck.com/events/earn-xp-every-day/",
-     "auto": true
-    }
-   ],
-   "status": "single",
-   "seen": "2026-12-16"
-  },
-  {
-   "id": "w-winter-marathon-warming-up",
-   "name": "Winter Marathon Warming Up",
-   "place": "",
-   "area": "Worldwide",
-   "scope": "global",
-   "start": "2027-01-05",
-   "end": "2027-01-11",
-   "datesKnown": true,
-   "sources": [
-    {
-     "id": "leekduck",
-     "name": "Leek Duck",
-     "url": "https://leekduck.com/events/winter-marathon-warming-up-2027/",
-     "auto": true
-    }
-   ],
-   "status": "single",
-   "seen": "2026-12-16"
-  },
-  {
-   "id": "w-gone-fishing",
-   "name": "Gone Fishing",
-   "place": "",
-   "area": "Worldwide",
-   "scope": "global",
-   "start": "2027-01-19",
-   "end": "2027-01-25",
-   "datesKnown": true,
-   "sources": [
-    {
-     "id": "leekduck",
-     "name": "Leek Duck",
-     "url": "https://leekduck.com/events/gone-fishing-2027/",
-     "auto": true
-    }
-   ],
-   "status": "single",
-   "seen": "2026-12-16"
   }
  ]
 }
