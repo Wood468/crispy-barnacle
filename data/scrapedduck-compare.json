@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-15T12:00:29.789Z",
+ "updated": "2026-12-16T01:13:19.598Z",
  "state": "ok",
- "scrapedDuckEvents": 60,
+ "scrapedDuckEvents": 80,
  "missingHere": [
   {
    "name": "Choose Your Path: Daydream Destinations (January 26, 2027)",
@@ -172,11 +172,6 @@
    "start": "2026-12-25"
   },
   {
-   "id": "w-winter-marathon-warming-up-leek-duck-pok-mon-go-ne",
-   "name": "Winter Marathon: Warming Up - Leek Duck | Pokémon GO News and Resources",
-   "start": "2027-01-05"
-  },
-  {
    "id": "w-mega-latios-in-mega-raids-leek-duck-pok-mon-go-new",
    "name": "Mega Latios in Mega Raids - Leek Duck | Pokémon GO News and Resources",
    "start": "2027-01-06"
@@ -200,11 +195,6 @@
    "id": "w-pok-mon-30th-anniversary-mall-exploration-sm-marik",
    "name": "Pokémon 30th Anniversary Mall Exploration: SM Marikina",
    "start": "2027-01-15"
-  },
-  {
-   "id": "w-gone-fishing-leek-duck-pok-mon-go-news-and-resourc",
-   "name": "Gone Fishing - Leek Duck | Pokémon GO News and Resources",
-   "start": "2027-01-19"
   },
   {
    "id": "w-raikou-entei-and-suicune-in-5-star-raid-battles-le",

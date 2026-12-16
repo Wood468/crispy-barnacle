@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-15T12:00:29.619Z",
+ "updated": "2026-12-16T01:13:19.458Z",
  "status": [
   {
    "id": "hub",
    "state": "ok",
-   "items": 8
+   "items": 9
   },
   {
    "id": "miners-assets",
@@ -22,8 +22,26 @@
    "items": 0
   }
  ],
- "gaps": 2,
+ "gaps": 4,
  "items": [
+  {
+   "source": "hub",
+   "trust": "community",
+   "title": "Winter Marathon: Warming Up",
+   "link": "https://pokemongohub.net/post/event/winter-marathon-warming-up/",
+   "date": "2026-12-15T21:43:28.000Z",
+   "summary": "Winter Marathon: Warming Up runs from Tuesday, January 5, at 10:00 a.m. to Monday, January 11, 2027, at 8:00 p.m. local time. The event introduces Shiny Clobbopus! The event increases the chance to en",
+   "pokemon": [
+    "Clobbopus",
+    "Scraggy",
+    "Machop"
+   ],
+   "notInOurData": [
+    "Clobbopus",
+    "Scraggy",
+    "Machop"
+   ]
+  },
   {
    "source": "hub",
    "trust": "community",
@@ -40,6 +58,20 @@
     "Popplio",
     "Aipom",
     "Abra"
+   ]
+  },
+  {
+   "source": "hub",
+   "trust": "community",
+   "title": "Charcadet Community Day (January 2027)",
+   "link": "https://pokemongohub.net/post/event/charcadet-community-day-january-2027/",
+   "date": "2026-12-15T18:02:46.000Z",
+   "summary": "The January 2027 Community Day features Charcadet, the Fire Child Pokémon! Join the event on Saturday, January 16, 2027, from 2:00 p.m. to 5:00 p.m. local time to enjoy 3x Stardust, increased Charcade",
+   "pokemon": [
+    "Charcadet"
+   ],
+   "notInOurData": [
+    "Charcadet"
    ]
   },
   {
@@ -116,18 +148,6 @@
    "summary": "Chingling Hatch Day takes place in Pokémon GO on Saturday, December 26, 2026, from 11:00 a.m. to 5:00 p.m. local time. Chingling will hatch more frequently from 2 km Eggs collected during the event, w",
    "pokemon": [
     "Chingling"
-   ],
-   "notInOurData": []
-  },
-  {
-   "source": "hub",
-   "trust": "community",
-   "title": "Is Chilling Water+ Mega Slowbro Worth it for Pokémon GO PvE?",
-   "link": "https://pokemongohub.net/post/meta/is-chilling-water-mega-slowbro-worth-it-for-pokemon-go-pve/",
-   "date": "2026-12-03T11:34:21.000Z",
-   "summary": "Greetings Trainers! It has been a busy time for the game. The Tropical Paradise event has brought Pyukumuku into Pokémon GO for the first time with its shiny variant available from launch. Alongside t",
-   "pokemon": [
-    "Slowbro"
    ],
    "notInOurData": []
   }
