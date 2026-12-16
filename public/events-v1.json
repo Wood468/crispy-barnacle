@@ -17311,7 +17311,7 @@
     },
     "imageReviewed": true,
     "contentHash": "9c1e84fa3e57a9dc254240da56abb3e0fe3ea75b86697d72cfd7a5408efad52a",
-    "revision": 372,
+    "revision": 374,
     "amended": true,
     "native": false,
     "collection": "events"
@@ -38420,7 +38420,7 @@
    "eventId": "leekduck:mega-gengar-in-mega-raids-december-2026",
    "aliases": [],
    "family": "other",
-   "title": "Mega Gengar in Mega Raids",
+   "title": "Mega Gengar in Mega Raids - Leek Duck | Pokémon GO News and Resources",
    "dateText": "",
    "completeness": "partial",
    "lifecycle": "reference",
@@ -38442,9 +38442,6 @@
        "sources": [
         "leekduck"
        ],
-       "urls": [
-        "https://leekduck.com/events/mega-gengar-in-mega-raids-december-2026/"
-       ],
        "status": "single"
       },
       {
@@ -38452,18 +38449,12 @@
        "sources": [
         "leekduck"
        ],
-       "urls": [
-        "https://leekduck.com/events/mega-gengar-in-mega-raids-december-2026/"
-       ],
        "status": "single"
       },
       {
        "text": "Mega Gengar will be in Mega Raids.",
        "sources": [
         "leekduck"
-       ],
-       "urls": [
-        "https://leekduck.com/events/mega-gengar-in-mega-raids-december-2026/"
        ],
        "status": "single"
       }
@@ -38475,9 +38466,6 @@
        "text": "If you’re lucky, you may encounter Shiny Gengar.",
        "sources": [
         "leekduck"
-       ],
-       "urls": [
-        "https://leekduck.com/events/mega-gengar-in-mega-raids-december-2026/"
        ],
        "status": "single"
       }
@@ -38491,12 +38479,10 @@
        "sources": [
         "leekduck"
        ],
-       "urls": [
-        "https://leekduck.com/events/mega-gengar-in-mega-raids-december-2026/"
-       ],
        "status": "single"
       }
-     ]
+     ],
+     "researchTasks": []
     },
     "info": [],
     "detailRefs": [
@@ -38507,8 +38493,8 @@
      "end": ""
     },
     "imageReviewed": true,
-    "contentHash": "3fa5894b531273c5c859eca5df27fd9fb54d7a3eca7baa2404e88f28c3c37440",
-    "revision": 1,
+    "contentHash": "744c6b50caf67a54f75f126c69dc5980c753857c6791281c617635614eb3362e",
+    "revision": 2,
     "amended": false,
     "native": false,
     "collection": "source-details"
@@ -40464,7 +40450,7 @@
     },
     "imageReviewed": true,
     "contentHash": "c3f2ed1be937d85935fe85ef8d5cf1df343bc6204fe524aeb0219b463bd0cfdc",
-    "revision": 56,
+    "revision": 58,
     "amended": true,
     "native": false,
     "collection": "source-details"
@@ -41881,7 +41867,7 @@
    "eventId": "leekduck:pokemon-champions-celebration-5-star-raid-battles-december-2026",
    "aliases": [],
    "family": "other",
-   "title": "Pokémon Champions Celebration 5-star Raid Battles",
+   "title": "Pokémon Champions Celebration 5-star Raid Battles - Leek Duck | Pokémon GO News and Resources",
    "dateText": "",
    "completeness": "partial",
    "lifecycle": "reference",
@@ -41903,18 +41889,12 @@
        "sources": [
         "leekduck"
        ],
-       "urls": [
-        "https://leekduck.com/events/pokemon-champions-celebration-5-star-raid-battles-december-2026/"
-       ],
        "status": "single"
       },
       {
        "text": "Raid bosses change at 6:00 a.m. local time.",
        "sources": [
         "leekduck"
-       ],
-       "urls": [
-        "https://leekduck.com/events/pokemon-champions-celebration-5-star-raid-battles-december-2026/"
        ],
        "status": "single"
       },
@@ -41923,18 +41903,12 @@
        "sources": [
         "leekduck"
        ],
-       "urls": [
-        "https://leekduck.com/events/pokemon-champions-celebration-5-star-raid-battles-december-2026/"
-       ],
        "status": "single"
       },
       {
        "text": "Latias, Latios, Heatran, Cobalion, Terrakion, Virizion, Regieleki, and Regidrago will be in five-star raid battles.",
        "sources": [
         "leekduck"
-       ],
-       "urls": [
-        "https://leekduck.com/events/pokemon-champions-celebration-5-star-raid-battles-december-2026/"
        ],
        "status": "single"
       }
@@ -41946,9 +41920,6 @@
        "text": "If you’re lucky, you might encounter a Shiny one or one that has a Special Background!",
        "sources": [
         "leekduck"
-       ],
-       "urls": [
-        "https://leekduck.com/events/pokemon-champions-celebration-5-star-raid-battles-december-2026/"
        ],
        "status": "single"
       }
@@ -41962,12 +41933,10 @@
        "sources": [
         "leekduck"
        ],
-       "urls": [
-        "https://leekduck.com/events/pokemon-champions-celebration-5-star-raid-battles-december-2026/"
-       ],
        "status": "single"
       }
-     ]
+     ],
+     "researchTasks": []
     },
     "info": [],
     "detailRefs": [
@@ -41978,8 +41947,8 @@
      "end": ""
     },
     "imageReviewed": true,
-    "contentHash": "617ecbe52207e69e882834629d5a5daa12974d6532be67d2f102efee82e03519",
-    "revision": 1,
+    "contentHash": "968e5ea8e92ed3cf58164cb4a202cdf59a14924d2b42eaa42b34331942df2fbb",
+    "revision": 2,
     "amended": false,
     "native": false,
     "collection": "source-details"
@@ -49246,7 +49215,7 @@
     },
     "imageReviewed": true,
     "contentHash": "5ef2469d0bea8fc2039b70990141252fa3192ca3c7909b2b4a02b856cb222a87",
-    "revision": 387,
+    "revision": 389,
     "amended": true,
     "native": false,
     "collection": "source-details"
@@ -71688,18 +71657,12 @@
        "sources": [
         "leekduck"
        ],
-       "urls": [
-        "https://leekduck.com/events/pokemon-champions-celebration-5-star-raid-battles-december-2026/"
-       ],
        "status": "single"
       },
       {
        "text": "Raid bosses change at 6:00 a.m. local time.",
        "sources": [
         "leekduck"
-       ],
-       "urls": [
-        "https://leekduck.com/events/pokemon-champions-celebration-5-star-raid-battles-december-2026/"
        ],
        "status": "single"
       },
@@ -71708,18 +71671,12 @@
        "sources": [
         "leekduck"
        ],
-       "urls": [
-        "https://leekduck.com/events/pokemon-champions-celebration-5-star-raid-battles-december-2026/"
-       ],
        "status": "single"
       },
       {
        "text": "Latias, Latios, Heatran, Cobalion, Terrakion, Virizion, Regieleki, and Regidrago will be in five-star raid battles.",
        "sources": [
         "leekduck"
-       ],
-       "urls": [
-        "https://leekduck.com/events/pokemon-champions-celebration-5-star-raid-battles-december-2026/"
        ],
        "status": "single"
       }
@@ -71731,9 +71688,6 @@
        "text": "If you’re lucky, you might encounter a Shiny one or one that has a Special Background!",
        "sources": [
         "leekduck"
-       ],
-       "urls": [
-        "https://leekduck.com/events/pokemon-champions-celebration-5-star-raid-battles-december-2026/"
        ],
        "status": "single"
       }
@@ -71747,12 +71701,10 @@
        "sources": [
         "leekduck"
        ],
-       "urls": [
-        "https://leekduck.com/events/pokemon-champions-celebration-5-star-raid-battles-december-2026/"
-       ],
        "status": "single"
       }
-     ]
+     ],
+     "researchTasks": []
     },
     "info": [],
     "detailRefs": [],
@@ -107593,6 +107545,145 @@
   },
   {
    "schemaVersion": 1,
+   "eventId": "w-mega-gengar-in-mega-raids-leek-duck-pok-mon-go-new",
+   "aliases": [],
+   "family": "other",
+   "title": "Mega Gengar in Mega Raids - Leek Duck | Pokémon GO News and Resources",
+   "dateText": "",
+   "completeness": "partial",
+   "lifecycle": "announced",
+   "attendance": "",
+   "location": null,
+   "image": null,
+   "notes": [],
+   "internalValidation": {
+    "warnings": [],
+    "lifecycleDeclared": false,
+    "highlights": [],
+    "conflicts": [],
+    "fields": {
+     "bonuses": [],
+     "featured": [],
+     "raids": [
+      {
+       "text": "Mega Gengar will be in Mega Raids from December 9, 2026 at 6 am to December 15, 2026 at 10 pm local time.",
+       "sources": [
+        "leekduck"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Raid bosses change at 6:00 a.m. local time.",
+       "sources": [
+        "leekduck"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Mega Gengar will be in Mega Raids.",
+       "sources": [
+        "leekduck"
+       ],
+       "status": "single"
+      }
+     ],
+     "eggs": [],
+     "research": [],
+     "shiny": [
+      {
+       "text": "If you’re lucky, you may encounter Shiny Gengar.",
+       "sources": [
+        "leekduck"
+       ],
+       "status": "single"
+      }
+     ],
+     "moves": [],
+     "costumes": [],
+     "tickets": [],
+     "dates": [
+      {
+       "text": "Mega Gengar will be in Mega Raids from December 9, 2026 at 6 am to December 15, 2026 at 10 pm local time.",
+       "sources": [
+        "leekduck"
+       ],
+       "status": "single"
+      }
+     ],
+     "researchTasks": []
+    },
+    "info": [],
+    "detailRefs": [],
+    "legacyDates": {
+     "start": "2026-12-09",
+     "end": "2026-12-15"
+    },
+    "imageReviewed": true,
+    "contentHash": "a872fd643943dc576d3fdc7e45cd7df18ce8e1c520787e56f5353cf47c8b7855",
+    "revision": 1,
+    "amended": false,
+    "native": false,
+    "collection": "world-events"
+   },
+   "schedule": null,
+   "activities": [],
+   "bonuses": [],
+   "research": [],
+   "passes": [],
+   "tickets": [],
+   "sources": [
+    {
+     "id": "leekduck",
+     "name": "Leek Duck",
+     "url": "https://leekduck.com/events/mega-gengar-in-mega-raids-december-2026/"
+    },
+    {
+     "id": "leekduck",
+     "name": "Leek Duck",
+     "trust": "community",
+     "url": "https://leekduck.com/events/mega-gengar-in-mega-raids-december-2026/"
+    },
+    {
+     "url": "https://leekduck.com/events/mega-gengar-in-mega-raids-december-2026/",
+     "name": "Event source"
+    }
+   ],
+   "pokemon": [
+    {
+     "key": "94:mega:none",
+     "speciesId": "94",
+     "formId": "mega",
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Mega Gengar",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Mega Gengar"
+    }
+   ],
+   "encounters": [
+    {
+     "identityKey": "94:mega:none",
+     "method": "raid",
+     "activityId": "main",
+     "access": "unknown"
+    }
+   ],
+   "groups": {
+    "raid": [
+     {
+      "identityKey": "94:mega:none",
+      "method": "raid",
+      "activityId": "main",
+      "access": "unknown"
+     }
+    ]
+   }
+  },
+  {
+   "schemaVersion": 1,
    "eventId": "w-mega-latias-in-mega-raids-leek-duck-pok-mon-go-new",
    "aliases": [],
    "family": "other",
@@ -109478,6 +109569,327 @@
    "pokemon": [],
    "encounters": [],
    "groups": {}
+  },
+  {
+   "schemaVersion": 1,
+   "eventId": "w-pok-mon-champions-celebration-5-star-raid-battles-",
+   "aliases": [],
+   "family": "other",
+   "title": "Pokémon Champions Celebration 5-star Raid Battles - Leek Duck | Pokémon GO News and Resources",
+   "dateText": "",
+   "completeness": "partial",
+   "lifecycle": "announced",
+   "attendance": "",
+   "location": null,
+   "image": null,
+   "notes": [],
+   "internalValidation": {
+    "warnings": [],
+    "lifecycleDeclared": false,
+    "highlights": [],
+    "conflicts": [],
+    "fields": {
+     "bonuses": [],
+     "featured": [],
+     "raids": [
+      {
+       "text": "The Special Background will only be available for the duration of the Pokémon Champions Celebration Event, which ends on December 14 at 8:00 p.m. local time.",
+       "sources": [
+        "leekduck"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Raid bosses change at 6:00 a.m. local time.",
+       "sources": [
+        "leekduck"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "There will also be a Raid Hour from 6:00 p.m. to 7:00 p.m. local time on December 9.",
+       "sources": [
+        "leekduck"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Latias, Latios, Heatran, Cobalion, Terrakion, Virizion, Regieleki, and Regidrago will be in five-star raid battles.",
+       "sources": [
+        "leekduck"
+       ],
+       "status": "single"
+      }
+     ],
+     "eggs": [],
+     "research": [],
+     "shiny": [
+      {
+       "text": "If you’re lucky, you might encounter a Shiny one or one that has a Special Background!",
+       "sources": [
+        "leekduck"
+       ],
+       "status": "single"
+      }
+     ],
+     "moves": [],
+     "costumes": [],
+     "tickets": [],
+     "dates": [
+      {
+       "text": "There will also be a Raid Hour from 6:00 p.m. to 7:00 p.m. local time on December 9.",
+       "sources": [
+        "leekduck"
+       ],
+       "status": "single"
+      }
+     ],
+     "researchTasks": []
+    },
+    "info": [],
+    "detailRefs": [],
+    "legacyDates": {
+     "start": "2026-12-09",
+     "end": "2026-12-15"
+    },
+    "imageReviewed": true,
+    "contentHash": "86ee0ad2ba433a17d19d62c8aba6875bf41ff34b142eb759dbcead6583458ab5",
+    "revision": 1,
+    "amended": false,
+    "native": false,
+    "collection": "world-events"
+   },
+   "schedule": null,
+   "activities": [],
+   "bonuses": [],
+   "research": [],
+   "passes": [],
+   "tickets": [],
+   "sources": [
+    {
+     "id": "leekduck",
+     "name": "Leek Duck",
+     "url": "https://leekduck.com/events/pokemon-champions-celebration-5-star-raid-battles-december-2026/"
+    },
+    {
+     "id": "leekduck",
+     "name": "Leek Duck",
+     "trust": "community",
+     "url": "https://leekduck.com/events/pokemon-champions-celebration-5-star-raid-battles-december-2026/"
+    },
+    {
+     "url": "https://leekduck.com/events/pokemon-champions-celebration-5-star-raid-battles-december-2026/",
+     "name": "Event source"
+    }
+   ],
+   "pokemon": [
+    {
+     "key": "380:base:none",
+     "speciesId": "380",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Latias",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Latias"
+    },
+    {
+     "key": "381:base:none",
+     "speciesId": "381",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Latios",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Latios"
+    },
+    {
+     "key": "485:base:none",
+     "speciesId": "485",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Heatran",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Heatran"
+    },
+    {
+     "key": "638:base:none",
+     "speciesId": "638",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Cobalion",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Cobalion"
+    },
+    {
+     "key": "639:base:none",
+     "speciesId": "639",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Terrakion",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Terrakion"
+    },
+    {
+     "key": "640:base:none",
+     "speciesId": "640",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Virizion",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Virizion"
+    },
+    {
+     "key": "894:base:none",
+     "speciesId": "894",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Regieleki",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Regieleki"
+    },
+    {
+     "key": "895:base:none",
+     "speciesId": "895",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Regidrago",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Regidrago"
+    }
+   ],
+   "encounters": [
+    {
+     "identityKey": "380:base:none",
+     "method": "raid",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "381:base:none",
+     "method": "raid",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "485:base:none",
+     "method": "raid",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "638:base:none",
+     "method": "raid",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "639:base:none",
+     "method": "raid",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "640:base:none",
+     "method": "raid",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "894:base:none",
+     "method": "raid",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "895:base:none",
+     "method": "raid",
+     "activityId": "main",
+     "access": "unknown"
+    }
+   ],
+   "groups": {
+    "raid": [
+     {
+      "identityKey": "380:base:none",
+      "method": "raid",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "381:base:none",
+      "method": "raid",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "485:base:none",
+      "method": "raid",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "638:base:none",
+      "method": "raid",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "639:base:none",
+      "method": "raid",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "640:base:none",
+      "method": "raid",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "894:base:none",
+      "method": "raid",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "895:base:none",
+      "method": "raid",
+      "activityId": "main",
+      "access": "unknown"
+     }
+    ]
+   }
   },
   {
    "schemaVersion": 1,
@@ -114090,7 +114502,7 @@
      "end": "2027-04-11"
     },
     "contentHash": "e8a9bcdb51ead694a9b4b4c1f18e8cdc33e8f4cbc20ab56ff7432fae2298b7ea",
-    "revision": 345,
+    "revision": 347,
     "amended": true,
     "native": false,
     "collection": "world-events"
@@ -130888,7 +131300,7 @@
   },
   {
    "collection": "world-events",
-   "records": 81
+   "records": 83
   },
   {
    "collection": "regional-events",

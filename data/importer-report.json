@@ -1,5 +1,5 @@
 {
- "runAt": "2026-12-16T05:59:42.110Z",
+ "runAt": "2026-12-16T12:31:39.210Z",
  "artworkCoverage": {
   "selected": 55,
   "missing": 94,
@@ -9,20 +9,6 @@
    "Leek Duck": 16
   },
   "missingEvents": [
-   {
-    "id": "leekduck:mega-gengar-in-mega-raids-december-2026",
-    "name": "Mega Gengar in Mega Raids",
-    "sources": [
-     "https://leekduck.com/events/mega-gengar-in-mega-raids-december-2026/"
-    ]
-   },
-   {
-    "id": "leekduck:pokemon-champions-celebration-5-star-raid-battles-december-2026",
-    "name": "Pokémon Champions Celebration 5-star Raid Battles",
-    "sources": [
-     "https://leekduck.com/events/pokemon-champions-celebration-5-star-raid-battles-december-2026/"
-    ]
-   },
    {
     "id": "leekduck:raidhour20261216",
     "name": "Ho-Oh Raid Hour",
@@ -280,6 +266,20 @@
     "name": "Dynamax Eevee during Max Monday - Leek Duck | Pokémon GO News and Resources",
     "sources": [
      "https://leekduck.com/events/max-mondays-2026-12-14/"
+    ]
+   },
+   {
+    "id": "leekduck:mega-gengar-in-mega-raids-december-2026",
+    "name": "Mega Gengar in Mega Raids - Leek Duck | Pokémon GO News and Resources",
+    "sources": [
+     "https://leekduck.com/events/mega-gengar-in-mega-raids-december-2026/"
+    ]
+   },
+   {
+    "id": "leekduck:pokemon-champions-celebration-5-star-raid-battles-december-2026",
+    "name": "Pokémon Champions Celebration 5-star Raid Battles - Leek Duck | Pokémon GO News and Resources",
+    "sources": [
+     "https://leekduck.com/events/pokemon-champions-celebration-5-star-raid-battles-december-2026/"
     ]
    },
    {
@@ -691,8 +691,8 @@
  },
  "pagesRead": 80,
  "events": 151,
- "worldEvents": 83,
- "worldSnapshotUpdated": "2026-12-16T05:59:42.109Z",
+ "worldEvents": 85,
+ "worldSnapshotUpdated": "2026-12-16T12:31:39.209Z",
  "worldIds": [
   "w-pokemon-fossil-museum-2026",
   "w-pok-mon-fossil-museum-2026",
@@ -737,6 +737,8 @@
   "w-summer-splash-buenos-aires",
   "w-summer-splash-rio-de-janeiro",
   "w-summer-splash-santiago",
+  "w-mega-gengar-in-mega-raids-leek-duck-pok-mon-go-new",
+  "w-pok-mon-champions-celebration-5-star-raid-battles-",
   "w-pikachus-indonesia-journey-jakarta",
   "w-pok-mon-30th-anniversary-mall-exploration-sm-north",
   "w-ana-blue-pokemon-jet-chubu-centrair",
@@ -909,6 +911,16 @@
    "source": "leekduck",
    "title": "Dynamax Eevee during Max Monday - Leek Duck | Pokémon GO News and Resources",
    "url": "https://leekduck.com/events/max-mondays-2026-12-14/"
+  },
+  {
+   "source": "leekduck",
+   "title": "Mega Gengar in Mega Raids - Leek Duck | Pokémon GO News and Resources",
+   "url": "https://leekduck.com/events/mega-gengar-in-mega-raids-december-2026/"
+  },
+  {
+   "source": "leekduck",
+   "title": "Pokémon Champions Celebration 5-star Raid Battles - Leek Duck | Pokémon GO News and Resources",
+   "url": "https://leekduck.com/events/pokemon-champions-celebration-5-star-raid-battles-december-2026/"
   },
   {
    "source": "leekduck",

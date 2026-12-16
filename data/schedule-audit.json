@@ -1,7 +1,7 @@
 {
- "checked": "2026-12-16T05:59:46.657Z",
- "worldSnapshotUpdated": "2026-12-16T05:59:42.109Z",
- "publishedWorldUpdated": "2026-12-16T05:59:42.109Z",
+ "checked": "2026-12-16T12:31:46.821Z",
+ "worldSnapshotUpdated": "2026-12-16T12:31:39.209Z",
+ "publishedWorldUpdated": "2026-12-16T12:31:39.209Z",
  "compared": 82,
  "problems": [
   {
@@ -58,6 +58,19 @@
   }
  ],
  "worldFixes": [
+  {
+   "id": "w-pok-mon-champions-celebration-5-star-raid-battles-",
+   "name": "Pokémon Champions Celebration 5-star Raid Battles - Leek Duck | Pokémon GO News and Resources",
+   "slug": "pokemon-champions-celebration-5-star-raid-battles-december-2026",
+   "from": [
+    "2026-12-09",
+    "2026-12-09"
+   ],
+   "to": [
+    "2026-12-09",
+    "2026-12-15"
+   ]
+  },
   {
    "id": "w-holiday-gift-timed-research-leek-duck-pok-mon-go-n",
    "name": "Holiday Gift Timed Research - Leek Duck | Pokémon GO News and Resources",
