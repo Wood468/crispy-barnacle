@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T17:17:04.138Z",
+ "updated": "2026-12-16T21:48:04.957Z",
  "events": [
   {
    "id": "w-pokemon-fossil-museum-2026",
@@ -1155,25 +1155,6 @@
    "seen": "2026-12-16"
   },
   {
-   "id": "w-holiday-gift-timed-research-leek-duck-pok-mon-go-n",
-   "name": "Holiday Gift Timed Research - Leek Duck | Pokémon GO News and Resources",
-   "place": "",
-   "area": "Worldwide",
-   "scope": "global",
-   "start": "2026-12-25",
-   "end": "2026-12-28",
-   "datesKnown": true,
-   "sources": [
-    {
-     "id": "leekduck",
-     "name": "Leek Duck",
-     "url": "https://leekduck.com/events/holiday-gift-timed-research/"
-    }
-   ],
-   "status": "single",
-   "seen": "2026-12-16"
-  },
-  {
    "id": "w-a-ringing-good-time-awaits-on-chingling-hatch-day",
    "name": "Chingling Hatch Day",
    "place": "",
@@ -1657,6 +1638,26 @@
    ],
    "status": "official",
    "seen": "2026-11-17"
+  },
+  {
+   "id": "w-holiday-gift-timed-research",
+   "name": "Holiday Gift Timed Research",
+   "place": "",
+   "area": "Worldwide",
+   "scope": "global",
+   "start": "2026-12-25",
+   "end": "2026-12-28",
+   "datesKnown": true,
+   "sources": [
+    {
+     "id": "leekduck",
+     "name": "Leek Duck",
+     "url": "https://leekduck.com/events/holiday-gift-timed-research/",
+     "auto": true
+    }
+   ],
+   "status": "single",
+   "seen": "2026-12-16"
   }
  ]
 }

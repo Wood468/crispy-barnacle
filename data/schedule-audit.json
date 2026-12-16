@@ -1,7 +1,7 @@
 {
- "checked": "2026-12-16T17:17:10.089Z",
- "worldSnapshotUpdated": "2026-12-16T17:17:04.138Z",
- "publishedWorldUpdated": "2026-12-16T17:17:04.138Z",
+ "checked": "2026-12-16T21:48:05.780Z",
+ "worldSnapshotUpdated": "2026-12-16T21:47:56.812Z",
+ "publishedWorldUpdated": "2026-12-16T21:48:04.957Z",
  "compared": 82,
  "problems": [
   {
@@ -70,21 +70,29 @@
     "2026-12-09",
     "2026-12-15"
    ]
-  },
-  {
-   "id": "w-holiday-gift-timed-research-leek-duck-pok-mon-go-n",
-   "name": "Holiday Gift Timed Research - Leek Duck | Pokémon GO News and Resources",
-   "slug": "holiday-gift-timed-research",
-   "from": [
-    "2026-12-25",
-    "2026-12-25"
-   ],
-   "to": [
-    "2026-12-25",
-    "2026-12-28"
-   ]
   }
  ],
  "worldConflicts": [],
- "added": []
+ "added": [
+  {
+   "id": "w-holiday-gift-timed-research",
+   "name": "Holiday Gift Timed Research",
+   "place": "",
+   "area": "Worldwide",
+   "scope": "global",
+   "start": "2026-12-25",
+   "end": "2026-12-28",
+   "datesKnown": true,
+   "sources": [
+    {
+     "id": "leekduck",
+     "name": "Leek Duck",
+     "url": "https://leekduck.com/events/holiday-gift-timed-research/",
+     "auto": true
+    }
+   ],
+   "status": "single",
+   "seen": "2026-12-16"
+  }
+ ]
 }

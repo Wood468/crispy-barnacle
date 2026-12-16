@@ -1,8 +1,8 @@
 {
- "runAt": "2026-12-16T17:17:04.139Z",
+ "runAt": "2026-12-16T21:47:56.813Z",
  "artworkCoverage": {
   "selected": 55,
-  "missing": 94,
+  "missing": 93,
   "legacyUnattributed": 2,
   "bySource": {
    "Pokémon GO (official)": 39,
@@ -66,6 +66,13 @@
     ]
    },
    {
+    "id": "leekduck:holiday-gift-timed-research",
+    "name": "Holiday Gift Timed Research",
+    "sources": [
+     "https://leekduck.com/events/holiday-gift-timed-research/"
+    ]
+   },
+   {
     "id": "leekduck:max-mondays-2026-12-28",
     "name": "Dynamax Magikarp during Max Monday",
     "sources": [
@@ -98,6 +105,13 @@
     "name": "Plusle and Minun Spotlight Hour",
     "sources": [
      "https://leekduck.com/events/pokemonspotlighthour2026-12-31/"
+    ]
+   },
+   {
+    "id": "leekduck:earn-xp-every-day",
+    "name": "Earn XP Every Day",
+    "sources": [
+     "https://leekduck.com/events/earn-xp-every-day/"
     ]
    },
    {
@@ -280,20 +294,6 @@
     "name": "Pokémon Champions Celebration 5-star Raid Battles - Leek Duck | Pokémon GO News and Resources",
     "sources": [
      "https://leekduck.com/events/pokemon-champions-celebration-5-star-raid-battles-december-2026/"
-    ]
-   },
-   {
-    "id": "leekduck:holiday-gift-timed-research",
-    "name": "Holiday Gift Timed Research - Leek Duck | Pokémon GO News and Resources",
-    "sources": [
-     "https://leekduck.com/events/holiday-gift-timed-research/"
-    ]
-   },
-   {
-    "id": "leekduck:earn-xp-every-day",
-    "name": "Earn XP Every Day - Leek Duck | Pokémon GO News and Resources",
-    "sources": [
-     "https://leekduck.com/events/earn-xp-every-day/"
     ]
    },
    {
@@ -664,14 +664,6 @@
      "https://leekduck.com/events/max-mondays-2026-11-02/",
      "https://pokemongohub.net/post/event/dynamax-machop-max-monday/"
     ]
-   },
-   {
-    "id": "leekduck:halloween-2026-part-1",
-    "name": "Pokémon GO Halloween 2026 Part I",
-    "sources": [
-     "https://leekduck.com/events/halloween-2026-part-1/",
-     "https://leekduck.com/events/halloween-2026-part-2/"
-    ]
    }
   ]
  },
@@ -690,9 +682,9 @@
   }
  },
  "pagesRead": 80,
- "events": 151,
- "worldEvents": 85,
- "worldSnapshotUpdated": "2026-12-16T17:17:04.138Z",
+ "events": 150,
+ "worldEvents": 84,
+ "worldSnapshotUpdated": "2026-12-16T21:47:56.812Z",
  "worldIds": [
   "w-pokemon-fossil-museum-2026",
   "w-pok-mon-fossil-museum-2026",
@@ -753,7 +745,6 @@
   "w-ko-fossil-museum",
   "w-unwrap-festive-encounters-during-pok-mon-go-s-wint",
   "w-pokemon-observatory-nagasaki",
-  "w-holiday-gift-timed-research-leek-duck-pok-mon-go-n",
   "w-a-ringing-good-time-awaits-on-chingling-hatch-day",
   "w-celebrate-the-start-of-2027-with-pok-mon-go-s-new-",
   "w-january-communitydayclassic2027",
@@ -921,16 +912,6 @@
    "source": "leekduck",
    "title": "Pokémon Champions Celebration 5-star Raid Battles - Leek Duck | Pokémon GO News and Resources",
    "url": "https://leekduck.com/events/pokemon-champions-celebration-5-star-raid-battles-december-2026/"
-  },
-  {
-   "source": "leekduck",
-   "title": "Holiday Gift Timed Research - Leek Duck | Pokémon GO News and Resources",
-   "url": "https://leekduck.com/events/holiday-gift-timed-research/"
-  },
-  {
-   "source": "leekduck",
-   "title": "Earn XP Every Day - Leek Duck | Pokémon GO News and Resources",
-   "url": "https://leekduck.com/events/earn-xp-every-day/"
   }
  ],
  "intl": {
@@ -1384,6 +1365,15 @@
      "researchPrograms": 0
     },
     {
+     "eventId": "leekduck:earn-xp-every-day",
+     "sourceUrls": [
+      "https://leekduck.com/events/earn-xp-every-day/"
+     ],
+     "benefits": 0,
+     "featuredMoves": 0,
+     "researchPrograms": 1
+    },
+    {
      "eventId": "leekduck:gone-fishing-2027",
      "sourceUrls": [
       "https://leekduck.com/events/gone-fishing-2027/"
@@ -1400,6 +1390,15 @@
      "benefits": 0,
      "featuredMoves": 0,
      "researchPrograms": 0
+    },
+    {
+     "eventId": "leekduck:holiday-gift-timed-research",
+     "sourceUrls": [
+      "https://leekduck.com/events/holiday-gift-timed-research/"
+     ],
+     "benefits": 0,
+     "featuredMoves": 0,
+     "researchPrograms": 1
     },
     {
      "eventId": "leekduck:january-communityday2027",
@@ -1477,24 +1476,6 @@
      "eventId": "leekduck:max-mondays-2027-01-18",
      "sourceUrls": [
       "https://leekduck.com/events/max-mondays-2027-01-18/"
-     ],
-     "benefits": 0,
-     "featuredMoves": 0,
-     "researchPrograms": 0
-    },
-    {
-     "eventId": "leekduck:max-mondays-2027-01-25",
-     "sourceUrls": [
-      "https://leekduck.com/events/max-mondays-2027-01-25/"
-     ],
-     "benefits": 0,
-     "featuredMoves": 0,
-     "researchPrograms": 0
-    },
-    {
-     "eventId": "leekduck:mega-falinks-in-mega-raids-december-2026",
-     "sourceUrls": [
-      "https://leekduck.com/events/mega-falinks-in-mega-raids-december-2026/"
      ],
      "benefits": 0,
      "featuredMoves": 0,
