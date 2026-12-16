@@ -1,7 +1,7 @@
 {
- "checked": "2026-12-16T21:48:05.780Z",
- "worldSnapshotUpdated": "2026-12-16T21:47:56.812Z",
- "publishedWorldUpdated": "2026-12-16T21:48:04.957Z",
+ "checked": "2026-12-16T21:58:37.874Z",
+ "worldSnapshotUpdated": "2026-12-16T21:58:28.611Z",
+ "publishedWorldUpdated": "2026-12-16T21:58:28.611Z",
  "compared": 82,
  "problems": [
   {
@@ -73,26 +73,5 @@
   }
  ],
  "worldConflicts": [],
- "added": [
-  {
-   "id": "w-holiday-gift-timed-research",
-   "name": "Holiday Gift Timed Research",
-   "place": "",
-   "area": "Worldwide",
-   "scope": "global",
-   "start": "2026-12-25",
-   "end": "2026-12-28",
-   "datesKnown": true,
-   "sources": [
-    {
-     "id": "leekduck",
-     "name": "Leek Duck",
-     "url": "https://leekduck.com/events/holiday-gift-timed-research/",
-     "auto": true
-    }
-   ],
-   "status": "single",
-   "seen": "2026-12-16"
-  }
- ]
+ "added": []
 }

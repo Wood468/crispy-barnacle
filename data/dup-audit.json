@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-16T21:47:59.237Z",
- "worldSnapshotUpdated": "2026-12-16T21:47:56.812Z",
+ "updated": "2026-12-16T21:58:31.379Z",
+ "worldSnapshotUpdated": "2026-12-16T21:58:28.611Z",
  "applied": true,
  "joinedThisRun": [
   {
@@ -74,6 +74,45 @@
    "why": "same dates, 3 shared words (100%)"
   }
  ],
- "maybe": [],
+ "maybe": [
+  {
+   "a": {
+    "id": "duolingo26",
+    "name": "Duolingo Timed Research",
+    "place": "",
+    "start": "2026-11-17",
+    "end": "2026-12-31",
+    "list": "curated"
+   },
+   "b": {
+    "id": "w-holiday-gift-timed-research",
+    "name": "Holiday Gift Timed Research",
+    "place": "",
+    "start": "2026-12-25",
+    "end": "2026-12-28",
+    "list": "world"
+   },
+   "why": "dates fit and 2 shared words"
+  },
+  {
+   "a": {
+    "id": "winter26",
+    "name": "Winter Holiday",
+    "place": "",
+    "start": "2026-12-22",
+    "end": "2026-12-28",
+    "list": "curated"
+   },
+   "b": {
+    "id": "w-holiday-gift-timed-research",
+    "name": "Holiday Gift Timed Research",
+    "place": "",
+    "start": "2026-12-25",
+    "end": "2026-12-28",
+    "list": "world"
+   },
+   "why": "dates fit and 1 shared word"
+  }
+ ],
  "odd": []
 }
