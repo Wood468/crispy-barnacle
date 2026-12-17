@@ -1,7 +1,7 @@
 {
- "checked": "2026-12-17T20:51:20.129Z",
- "worldSnapshotUpdated": "2026-12-17T20:51:08.062Z",
- "publishedWorldUpdated": "2026-12-17T20:51:19.079Z",
+ "checked": "2026-12-17T23:57:58.565Z",
+ "worldSnapshotUpdated": "2026-12-17T23:57:50.194Z",
+ "publishedWorldUpdated": "2026-12-17T23:57:50.194Z",
  "compared": 77,
  "problems": [
   {
@@ -57,42 +57,7 @@
    "end": "2027-08-15T23:59:00"
   }
  ],
- "worldFixes": [
-  {
-   "id": "w-super-mega-raid-day-january",
-   "name": "Super Mega Raid Day January",
-   "slug": "super-mega-raid-day-january-30-2027",
-   "from": [
-    "2027-01-09",
-    "2027-01-09"
-   ],
-   "to": [
-    "2027-01-30",
-    "2027-01-30"
-   ]
-  }
- ],
+ "worldFixes": [],
  "worldConflicts": [],
- "added": [
-  {
-   "id": "w-froslass-super-mega-raid-day",
-   "name": "Froslass Super Mega Raid Day",
-   "place": "",
-   "area": "Worldwide",
-   "scope": "global",
-   "start": "2027-01-09",
-   "end": "2027-01-09",
-   "datesKnown": true,
-   "sources": [
-    {
-     "id": "leekduck",
-     "name": "Leek Duck",
-     "url": "https://leekduck.com/events/froslass-super-mega-raid-day-2027/",
-     "auto": true
-    }
-   ],
-   "status": "single",
-   "seen": "2026-12-17"
-  }
- ]
+ "added": []
 }

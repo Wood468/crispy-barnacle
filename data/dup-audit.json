@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-17T20:51:10.767Z",
- "worldSnapshotUpdated": "2026-12-17T20:51:08.062Z",
+ "updated": "2026-12-17T23:57:52.244Z",
+ "worldSnapshotUpdated": "2026-12-17T23:57:50.194Z",
  "applied": true,
  "joinedThisRun": [
   {
@@ -14,7 +14,27 @@
    "why": "same event"
   }
  ],
- "same": [],
+ "same": [
+  {
+   "keep": {
+    "id": "w-super-mega-raid-day-january",
+    "name": "Super Mega Raid Day January",
+    "place": "",
+    "start": "2027-01-30",
+    "end": "2027-01-30",
+    "list": "world"
+   },
+   "dupe": {
+    "id": "w-super-mega-raid-day-january-30",
+    "name": "Super Mega Raid Day January 30",
+    "place": "",
+    "start": "2027-01-30",
+    "end": "2027-01-30",
+    "list": "world"
+   },
+   "why": "same dates, 5 shared words (100%)"
+  }
+ ],
  "crossList": [
   {
    "keep": {

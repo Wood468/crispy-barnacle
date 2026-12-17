@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T20:51:19.079Z",
+ "updated": "2026-12-17T23:57:50.194Z",
  "events": [
   {
    "id": "w-pokemon-fossil-museum-2026",
@@ -1253,24 +1253,24 @@
    "seen": "2026-12-17"
   },
   {
-   "id": "w-super-mega-raid-day-january",
-   "name": "Super Mega Raid Day January",
+   "id": "w-froslass-super-mega-raid-day",
+   "name": "Froslass Super Mega Raid Day",
    "place": "",
    "area": "Worldwide",
    "scope": "global",
-   "start": "2027-01-30",
-   "end": "2027-01-30",
+   "start": "2027-01-09",
+   "end": "2027-01-09",
    "datesKnown": true,
    "sources": [
     {
      "id": "leekduck",
      "name": "Leek Duck",
-     "url": "https://leekduck.com/events/super-mega-raid-day-january-2027/",
+     "url": "https://leekduck.com/events/froslass-super-mega-raid-day-2027/",
      "auto": true
     }
    ],
    "status": "single",
-   "seen": "2026-12-10"
+   "seen": "2026-12-17"
   },
   {
    "id": "w-choose-your-path-daydream-destinations",
@@ -1403,6 +1403,26 @@
      "id": "leekduck",
      "name": "Leek Duck",
      "url": "https://leekduck.com/events/max-battle-day-january-2027/",
+     "auto": true
+    }
+   ],
+   "status": "single",
+   "seen": "2026-12-10"
+  },
+  {
+   "id": "w-super-mega-raid-day-january",
+   "name": "Super Mega Raid Day January",
+   "place": "",
+   "area": "Worldwide",
+   "scope": "global",
+   "start": "2027-01-30",
+   "end": "2027-01-30",
+   "datesKnown": true,
+   "sources": [
+    {
+     "id": "leekduck",
+     "name": "Leek Duck",
+     "url": "https://leekduck.com/events/super-mega-raid-day-january-2027/",
      "auto": true
     }
    ],
@@ -1600,26 +1620,6 @@
     }
    ],
    "status": "official",
-   "seen": "2026-12-17"
-  },
-  {
-   "id": "w-froslass-super-mega-raid-day",
-   "name": "Froslass Super Mega Raid Day",
-   "place": "",
-   "area": "Worldwide",
-   "scope": "global",
-   "start": "2027-01-09",
-   "end": "2027-01-09",
-   "datesKnown": true,
-   "sources": [
-    {
-     "id": "leekduck",
-     "name": "Leek Duck",
-     "url": "https://leekduck.com/events/froslass-super-mega-raid-day-2027/",
-     "auto": true
-    }
-   ],
-   "status": "single",
    "seen": "2026-12-17"
   }
  ]
