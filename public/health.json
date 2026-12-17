@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-17T00:05:48.025Z",
+ "updated": "2026-12-17T02:26:52.273Z",
  "jobs": [
   {
    "id": "event-importer.yml",
    "name": "Event importer",
    "everyH": 1,
    "lastSuccess": "2026-12-16T21:58:50.000Z",
-   "state": "fresh"
+   "state": "stale"
   },
   {
    "id": "source-watch.yml",
@@ -34,21 +34,21 @@
    "id": "g47ix-infographics.yml",
    "name": "Infographic check",
    "everyH": 2,
-   "lastSuccess": "2026-12-16T18:36:12.000Z",
-   "state": "stale"
+   "lastSuccess": "2026-12-17T01:15:31.000Z",
+   "state": "fresh"
   },
   {
    "id": "store-watch.yml",
    "name": "Store watcher",
    "everyH": 1,
-   "lastSuccess": "2026-12-16T21:45:20.000Z",
+   "lastSuccess": "2026-12-17T02:26:15.000Z",
    "state": "fresh"
   },
   {
    "id": "nudge.yml",
    "name": "Daily nudge",
    "everyH": 24,
-   "lastSuccess": "2026-12-16T09:15:17.000Z",
+   "lastSuccess": "2026-12-17T01:29:45.000Z",
    "state": "fresh"
   },
   {
@@ -76,15 +76,15 @@
    "id": "worker-cron",
    "name": "Worker hourly jobs",
    "everyH": 1,
-   "lastSuccess": "2026-12-16T23:30:48.119Z",
+   "lastSuccess": "2026-12-17T01:30:46.981Z",
    "state": "fresh",
-   "detail": "Discord forwarding: sent 1"
+   "detail": "Discord forwarding: nothing new"
   },
   {
    "id": "store-snapshot-age",
    "name": "Store snapshot age",
    "everyH": 24,
-   "lastSuccess": "2026-12-16T21:45:13.558Z",
+   "lastSuccess": "2026-12-17T02:26:10.084Z",
    "state": "fresh"
   },
   {
