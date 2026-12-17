@@ -1,12 +1,12 @@
 {
- "runAt": "2026-12-17T16:07:14.580Z",
+ "runAt": "2026-12-17T20:51:08.064Z",
  "artworkCoverage": {
-  "selected": 55,
-  "missing": 93,
+  "selected": 57,
+  "missing": 94,
   "legacyUnattributed": 2,
   "bySource": {
-   "Pokémon GO (official)": 39,
-   "Leek Duck": 16
+   "Pokémon GO (official)": 40,
+   "Leek Duck": 17
   },
   "missingEvents": [
    {
@@ -157,13 +157,6 @@
     ]
    },
    {
-    "id": "leekduck:super-mega-raid-day-january-2027",
-    "name": "Super Mega Raid Day",
-    "sources": [
-     "https://leekduck.com/events/super-mega-raid-day-january-2027/"
-    ]
-   },
-   {
     "id": "leekduck:max-mondays-2027-01-11",
     "name": "Dynamax Slowpoke during Max Monday",
     "sources": [
@@ -283,6 +276,34 @@
     ]
    },
    {
+    "id": "leekduck:choose-your-path-daydream-destinations-2027-01-26",
+    "name": "Choose Your Path: Daydream Destinations (January 26, 2027)",
+    "sources": [
+     "https://leekduck.com/events/choose-your-path-daydream-destinations-2027-01-26/"
+    ]
+   },
+   {
+    "id": "leekduck:shadow-palkia-in-shadow-raids-january-2027",
+    "name": "Shadow Palkia in Shadow Raids",
+    "sources": [
+     "https://leekduck.com/events/shadow-palkia-in-shadow-raids-january-2027/"
+    ]
+   },
+   {
+    "id": "leekduck:raidhour20261216",
+    "name": "Ho-Oh Raid Hour - Leek Duck | Pokémon GO News and Resources",
+    "sources": [
+     "https://leekduck.com/events/raidhour20261216/"
+    ]
+   },
+   {
+    "id": "leekduck:super-mega-raid-day-january-2027",
+    "name": "Super Mega Raid Day",
+    "sources": [
+     "https://leekduck.com/events/super-mega-raid-day-january-2027/"
+    ]
+   },
+   {
     "id": "leekduck:mega-gengar-in-mega-raids-december-2026",
     "name": "Mega Gengar in Mega Raids - Leek Duck | Pokémon GO News and Resources",
     "sources": [
@@ -297,13 +318,6 @@
     ]
    },
    {
-    "id": "leekduck:raidhour20261216",
-    "name": "Ho-Oh Raid Hour - Leek Duck | Pokémon GO News and Resources",
-    "sources": [
-     "https://leekduck.com/events/raidhour20261216/"
-    ]
-   },
-   {
     "id": "leekduck:max-mondays-2026-12-14",
     "name": "Dynamax Eevee during Max Monday - Leek Duck | Pokémon GO News and Resources",
     "sources": [
@@ -315,13 +329,6 @@
     "name": "Get ready for Pokémon GO Wild Area 2026: Global Community meetups in the Asia-Pacific region!",
     "sources": [
      "https://pokemongo.com/news/community-meetups-go-wild-area-2026-details-asia-pacific/"
-    ]
-   },
-   {
-    "id": "leekduck:choose-your-path-daydream-destinations-2027-01-26",
-    "name": "Choose Your Path: Daydream Destinations (January 26, 2027)",
-    "sources": [
-     "https://leekduck.com/events/choose-your-path-daydream-destinations-2027-01-26/"
     ]
    },
    {
@@ -673,18 +680,18 @@
    "error": ""
   },
   "leekduck": {
-   "listed": 68,
+   "listed": 66,
    "error": ""
   },
   "hub": {
-   "listed": 8,
+   "listed": 9,
    "error": ""
   }
  },
  "pagesRead": 80,
- "events": 150,
- "worldEvents": 84,
- "worldSnapshotUpdated": "2026-12-17T16:07:14.579Z",
+ "events": 153,
+ "worldEvents": 82,
+ "worldSnapshotUpdated": "2026-12-17T20:51:08.062Z",
  "worldIds": [
   "w-pokemon-fossil-museum-2026",
   "w-pok-mon-fossil-museum-2026",
@@ -729,8 +736,6 @@
   "w-summer-splash-buenos-aires",
   "w-summer-splash-rio-de-janeiro",
   "w-summer-splash-santiago",
-  "w-mega-gengar-in-mega-raids-leek-duck-pok-mon-go-new",
-  "w-pok-mon-champions-celebration-5-star-raid-battles-",
   "w-pikachus-indonesia-journey-jakarta",
   "w-pok-mon-30th-anniversary-mall-exploration-sm-north",
   "w-ana-blue-pokemon-jet-chubu-centrair",
@@ -875,6 +880,11 @@
   },
   {
    "source": "official",
+   "title": "A chilling spectral presence arrives for Froslass Super Mega Raid Day!",
+   "url": "https://pokemongo.com/news/froslass-super-mega-raid-day-2027/"
+  },
+  {
+   "source": "official",
    "title": "January 2027 Community Day: Charcadet",
    "url": "https://pokemongo.com/news/communityday-january-2027-charcadet/"
   },
@@ -915,18 +925,13 @@
   },
   {
    "source": "leekduck",
-   "title": "Mega Gengar in Mega Raids - Leek Duck | Pokémon GO News and Resources",
-   "url": "https://leekduck.com/events/mega-gengar-in-mega-raids-december-2026/"
-  },
-  {
-   "source": "leekduck",
-   "title": "Pokémon Champions Celebration 5-star Raid Battles - Leek Duck | Pokémon GO News and Resources",
-   "url": "https://leekduck.com/events/pokemon-champions-celebration-5-star-raid-battles-december-2026/"
-  },
-  {
-   "source": "leekduck",
    "title": "Ho-Oh Raid Hour - Leek Duck | Pokémon GO News and Resources",
    "url": "https://leekduck.com/events/raidhour20261216/"
+  },
+  {
+   "source": "leekduck",
+   "title": "Froslass Super Mega Raid Day - Leek Duck | Pokémon GO News and Resources",
+   "url": "https://leekduck.com/events/froslass-super-mega-raid-day-2027/"
   }
  ],
  "intl": {
@@ -1203,13 +1208,13 @@
   "publication": "audit-only",
   "sourceId": "leekduck",
   "eligiblePages": 52,
-  "pagesWithFacets": 12,
+  "pagesWithFacets": 13,
   "duplicates": 0,
   "skippedLarge": 0,
   "counts": {
    "benefits": 1,
    "featuredMoves": 0,
-   "researchPrograms": 32,
+   "researchPrograms": 34,
    "unconfirmed": 0
   },
   "examples": [
@@ -1284,18 +1289,28 @@
     "benefitCount": 0,
     "featuredMoveCount": 0,
     "researchProgramCount": 2
+   },
+   {
+    "sourceUrl": "https://leekduck.com/events/choose-your-path-daydream-destinations-2027-01-26/",
+    "benefitCount": 0,
+    "featuredMoveCount": 0,
+    "researchProgramCount": 2
    }
   ],
   "errors": [],
   "canonicalLinks": {
    "publication": "staging-only",
    "eligiblePages": 52,
-   "linkedPages": 51,
-   "unlinkedPages": 1,
+   "linkedPages": 50,
+   "unlinkedPages": 2,
    "ambiguousPages": 0,
    "duplicatePages": 0,
    "rejectedPages": 0,
    "unlinkedExamples": [
+    {
+     "sourceUrl": "https://leekduck.com/events/froslass-super-mega-raid-day-2027",
+     "expectedAlias": "leekduck:froslass-super-mega-raid-day-2027"
+    },
     {
      "sourceUrl": "https://leekduck.com/events/raidhour20261216",
      "expectedAlias": "leekduck:raidhour20261216"
@@ -1343,6 +1358,15 @@
      "eventId": "leekduck:choose-your-path-daydream-destinations-2027-01-12",
      "sourceUrls": [
       "https://leekduck.com/events/choose-your-path-daydream-destinations-2027-01-12/"
+     ],
+     "benefits": 0,
+     "featuredMoves": 0,
+     "researchPrograms": 2
+    },
+    {
+     "eventId": "leekduck:choose-your-path-daydream-destinations-2027-01-26",
+     "sourceUrls": [
+      "https://leekduck.com/events/choose-your-path-daydream-destinations-2027-01-26/"
      ],
      "benefits": 0,
      "featuredMoves": 0,
@@ -1473,22 +1497,13 @@
      "benefits": 0,
      "featuredMoves": 0,
      "researchPrograms": 0
-    },
-    {
-     "eventId": "leekduck:max-mondays-2027-01-25",
-     "sourceUrls": [
-      "https://leekduck.com/events/max-mondays-2027-01-25/"
-     ],
-     "benefits": 0,
-     "featuredMoves": 0,
-     "researchPrograms": 0
     }
    ],
    "normalizedCounts": {
-    "events": 51,
+    "events": 50,
     "benefits": 1,
     "featuredMoves": 0,
-    "researchPrograms": 32,
+    "researchPrograms": 34,
     "disputed": 0,
     "unconfirmed": 0,
     "warnings": 0

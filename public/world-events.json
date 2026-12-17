@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T16:07:14.579Z",
+ "updated": "2026-12-17T20:51:19.079Z",
  "events": [
   {
    "id": "w-pokemon-fossil-museum-2026",
@@ -845,44 +845,6 @@
    "seen": "2026-12-07"
   },
   {
-   "id": "w-mega-gengar-in-mega-raids-leek-duck-pok-mon-go-new",
-   "name": "Mega Gengar in Mega Raids - Leek Duck | Pokémon GO News and Resources",
-   "place": "",
-   "area": "Worldwide",
-   "scope": "global",
-   "start": "2026-12-09",
-   "end": "2026-12-15",
-   "datesKnown": true,
-   "sources": [
-    {
-     "id": "leekduck",
-     "name": "Leek Duck",
-     "url": "https://leekduck.com/events/mega-gengar-in-mega-raids-december-2026/"
-    }
-   ],
-   "status": "single",
-   "seen": "2026-12-17"
-  },
-  {
-   "id": "w-pok-mon-champions-celebration-5-star-raid-battles-",
-   "name": "Pokémon Champions Celebration 5-star Raid Battles - Leek Duck | Pokémon GO News and Resources",
-   "place": "",
-   "area": "Worldwide",
-   "scope": "global",
-   "start": "2026-12-09",
-   "end": "2026-12-15",
-   "datesKnown": true,
-   "sources": [
-    {
-     "id": "leekduck",
-     "name": "Leek Duck",
-     "url": "https://leekduck.com/events/pokemon-champions-celebration-5-star-raid-battles-december-2026/"
-    }
-   ],
-   "status": "single",
-   "seen": "2026-12-17"
-  },
-  {
    "id": "w-pikachus-indonesia-journey-jakarta",
    "name": "Pikachu's Indonesia Journey: Jakarta",
    "place": "Jakarta, Indonesia (Central Park Mall 1 & 2)",
@@ -1296,8 +1258,8 @@
    "place": "",
    "area": "Worldwide",
    "scope": "global",
-   "start": "2027-01-09",
-   "end": "2027-01-09",
+   "start": "2027-01-30",
+   "end": "2027-01-30",
    "datesKnown": true,
    "sources": [
     {
@@ -1638,6 +1600,26 @@
     }
    ],
    "status": "official",
+   "seen": "2026-12-17"
+  },
+  {
+   "id": "w-froslass-super-mega-raid-day",
+   "name": "Froslass Super Mega Raid Day",
+   "place": "",
+   "area": "Worldwide",
+   "scope": "global",
+   "start": "2027-01-09",
+   "end": "2027-01-09",
+   "datesKnown": true,
+   "sources": [
+    {
+     "id": "leekduck",
+     "name": "Leek Duck",
+     "url": "https://leekduck.com/events/froslass-super-mega-raid-day-2027/",
+     "auto": true
+    }
+   ],
+   "status": "single",
    "seen": "2026-12-17"
   }
  ]
