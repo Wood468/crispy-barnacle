@@ -1,5 +1,5 @@
 {
- "runAt": "2026-12-16T21:58:28.612Z",
+ "runAt": "2026-12-17T02:29:01.160Z",
  "artworkCoverage": {
   "selected": 55,
   "missing": 93,
@@ -276,10 +276,17 @@
     ]
    },
    {
-    "id": "leekduck:max-mondays-2026-12-14",
-    "name": "Dynamax Eevee during Max Monday - Leek Duck | Pokémon GO News and Resources",
+    "id": "leekduck:pokemonspotlighthour2027-01-28",
+    "name": "Stunky Spotlight Hour",
     "sources": [
-     "https://leekduck.com/events/max-mondays-2026-12-14/"
+     "https://leekduck.com/events/pokemonspotlighthour2027-01-28/"
+    ]
+   },
+   {
+    "id": "leekduck:super-mega-raid-day-january-30-2027",
+    "name": "Super Mega Raid Day",
+    "sources": [
+     "https://leekduck.com/events/super-mega-raid-day-january-30-2027/"
     ]
    },
    {
@@ -297,24 +304,17 @@
     ]
    },
    {
+    "id": "leekduck:max-mondays-2026-12-14",
+    "name": "Dynamax Eevee during Max Monday - Leek Duck | Pokémon GO News and Resources",
+    "sources": [
+     "https://leekduck.com/events/max-mondays-2026-12-14/"
+    ]
+   },
+   {
     "id": "official:community-meetups-go-wild-area-2026-details-asia-pacific",
     "name": "Get ready for Pokémon GO Wild Area 2026: Global Community meetups in the Asia-Pacific region!",
     "sources": [
      "https://pokemongo.com/news/community-meetups-go-wild-area-2026-details-asia-pacific/"
-    ]
-   },
-   {
-    "id": "leekduck:pokemonspotlighthour2027-01-28",
-    "name": "Stunky Spotlight Hour - Leek Duck | Pokémon GO News and Resources",
-    "sources": [
-     "https://leekduck.com/events/pokemonspotlighthour2027-01-28/"
-    ]
-   },
-   {
-    "id": "leekduck:super-mega-raid-day-january-30-2027",
-    "name": "Super Mega Raid Day",
-    "sources": [
-     "https://leekduck.com/events/super-mega-raid-day-january-30-2027/"
     ]
    },
    {
@@ -673,7 +673,7 @@
    "error": ""
   },
   "leekduck": {
-   "listed": 70,
+   "listed": 68,
    "error": ""
   },
   "hub": {
@@ -683,8 +683,8 @@
  },
  "pagesRead": 80,
  "events": 150,
- "worldEvents": 85,
- "worldSnapshotUpdated": "2026-12-16T21:58:28.611Z",
+ "worldEvents": 84,
+ "worldSnapshotUpdated": "2026-12-17T02:29:01.158Z",
  "worldIds": [
   "w-pokemon-fossil-museum-2026",
   "w-pok-mon-fossil-museum-2026",
@@ -769,13 +769,27 @@
   "w-pokemon-go-tour-2027-los-angeles",
   "w-pok-mon-30th-anniversary-mall-exploration-sm-davao",
   "w-pokemon-go-tour-2027-global",
-  "w-pok-mon-30th-anniversary-mall-exploration-sm-cdo-d",
-  "w-go-wild-area-stamp-rally-details"
+  "w-pok-mon-30th-anniversary-mall-exploration-sm-cdo-d"
  ],
- "worldUndated": [
-  "GO Wild Area Stamp Rally"
- ],
+ "worldUndated": [],
  "researchRetention": [
+  {
+   "id": "champions",
+   "name": "Pokémon Champions Celebration",
+   "oldTasks": 4,
+   "retained": true,
+   "reason": "event-ended-kept",
+   "sources": [
+    {
+     "url": "https://pokemongo.com/news/pokemon-champions-celebration-event-2026/",
+     "status": "incomplete",
+     "truncated": false,
+     "candidateRows": 0,
+     "headings": 1,
+     "table": false
+    }
+   ]
+  },
   {
    "id": "tropical",
    "name": "Tropical Paradise",
@@ -901,11 +915,6 @@
   },
   {
    "source": "leekduck",
-   "title": "Dynamax Eevee during Max Monday - Leek Duck | Pokémon GO News and Resources",
-   "url": "https://leekduck.com/events/max-mondays-2026-12-14/"
-  },
-  {
-   "source": "leekduck",
    "title": "Mega Gengar in Mega Raids - Leek Duck | Pokémon GO News and Resources",
    "url": "https://leekduck.com/events/mega-gengar-in-mega-raids-december-2026/"
   },
@@ -1023,13 +1032,6 @@
    "field": "moves",
    "missingFrom": [
     "leekduck"
-   ]
-  },
-  {
-   "event": "Pokémon Champions Celebration",
-   "field": "shiny",
-   "missingFrom": [
-    "official"
    ]
   },
   {
@@ -1196,22 +1198,16 @@
   "publication": "audit-only",
   "sourceId": "leekduck",
   "eligiblePages": 52,
-  "pagesWithFacets": 13,
+  "pagesWithFacets": 12,
   "duplicates": 0,
   "skippedLarge": 0,
   "counts": {
    "benefits": 1,
    "featuredMoves": 0,
-   "researchPrograms": 33,
+   "researchPrograms": 32,
    "unconfirmed": 0
   },
   "examples": [
-   {
-    "sourceUrl": "https://leekduck.com/events/pokemon-champions-celebration-event-2026/",
-    "benefitCount": 0,
-    "featuredMoveCount": 0,
-    "researchProgramCount": 1
-   },
    {
     "sourceUrl": "https://leekduck.com/events/choose-your-path-daydream-destinations-2026-12-15/",
     "benefitCount": 0,
@@ -1289,28 +1285,14 @@
   "canonicalLinks": {
    "publication": "staging-only",
    "eligiblePages": 52,
-   "linkedPages": 51,
-   "unlinkedPages": 1,
+   "linkedPages": 52,
+   "unlinkedPages": 0,
    "ambiguousPages": 0,
    "duplicatePages": 0,
    "rejectedPages": 0,
-   "unlinkedExamples": [
-    {
-     "sourceUrl": "https://leekduck.com/events/max-mondays-2026-12-14",
-     "expectedAlias": "leekduck:max-mondays-2026-12-14"
-    }
-   ],
+   "unlinkedExamples": [],
    "ambiguousExamples": [],
    "linkedExamples": [
-    {
-     "eventId": "champions",
-     "sourceUrls": [
-      "https://leekduck.com/events/pokemon-champions-celebration-event-2026/"
-     ],
-     "benefits": 0,
-     "featuredMoves": 0,
-     "researchPrograms": 1
-    },
     {
      "eventId": "cyp1",
      "sourceUrls": [
@@ -1481,13 +1463,22 @@
      "benefits": 0,
      "featuredMoves": 0,
      "researchPrograms": 0
+    },
+    {
+     "eventId": "leekduck:max-mondays-2027-01-25",
+     "sourceUrls": [
+      "https://leekduck.com/events/max-mondays-2027-01-25/"
+     ],
+     "benefits": 0,
+     "featuredMoves": 0,
+     "researchPrograms": 0
     }
    ],
    "normalizedCounts": {
-    "events": 51,
+    "events": 52,
     "benefits": 1,
     "featuredMoves": 0,
-    "researchPrograms": 33,
+    "researchPrograms": 32,
     "disputed": 0,
     "unconfirmed": 0,
     "warnings": 0

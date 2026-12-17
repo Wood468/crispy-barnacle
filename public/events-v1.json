@@ -5417,12 +5417,50 @@
       {
        "text": "Reach Major Milestones on your event GO Pass to unlock the following bonuses.",
        "sources": [
-        "official",
-        "leekduck"
+        "official"
        ],
        "urls": [
-        "https://pokemongo.com/news/pokemon-champions-celebration-event-2026/",
-        "https://leekduck.com/events/pokemon-champions-celebration-event-2026/"
+        "https://pokemongo.com/news/pokemon-champions-celebration-event-2026/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Rank 1: 7× GO Transporter Energy gained per hour to send a Pokémon from Pokémon GO to Pokémon HOME.",
+       "sources": [
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/pokemon-champions-celebration-event-2026/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Rank 10: 2× Candy for catching Pokémon.*",
+       "sources": [
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/pokemon-champions-celebration-event-2026/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Rank 20: 3,000 additional XP from completing Raid Battles.",
+       "sources": [
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/pokemon-champions-celebration-event-2026/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Rank 20: GO Pass Deluxe: Receive up to two free Raid Passes per day from spinning Gym Photo Discs.",
+       "sources": [
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/pokemon-champions-celebration-event-2026/"
        ],
        "status": "official"
       },
@@ -5435,18 +5473,6 @@
         "https://leekduck.com/events/pokemon-champions-celebration-event-2026/"
        ],
        "status": "single"
-      },
-      {
-       "text": "Rank 1: 7× GO Transporter Energy gained per hour to send a Pokémon from Pokémon GO to Pokémon HOME.",
-       "sources": [
-        "official",
-        "leekduck"
-       ],
-       "urls": [
-        "https://pokemongo.com/news/pokemon-champions-celebration-event-2026/",
-        "https://leekduck.com/events/pokemon-champions-celebration-event-2026/"
-       ],
-       "status": "official"
       },
       {
        "text": "Rank 10: Major Milestone Bonus: 2× Catch Candy",
@@ -5483,108 +5509,90 @@
       {
        "text": "During the event, Trainers may encounter Charmander*, Starly*, Grookey*, and more. If you’re lucky, you might even encounter Absol*, Gible*, and others!",
        "sources": [
-        "official",
-        "leekduck"
+        "official"
        ],
        "urls": [
-        "https://pokemongo.com/news/pokemon-champions-celebration-event-2026/",
-        "https://leekduck.com/events/pokemon-champions-celebration-event-2026/"
+        "https://pokemongo.com/news/pokemon-champions-celebration-event-2026/"
        ],
        "status": "official"
       },
       {
        "text": "Complete Pass Tasks to rank up your GO Pass to earn the following rewards.",
        "sources": [
-        "official",
-        "leekduck"
+        "official"
        ],
        "urls": [
-        "https://pokemongo.com/news/pokemon-champions-celebration-event-2026/",
-        "https://leekduck.com/events/pokemon-champions-celebration-event-2026/"
+        "https://pokemongo.com/news/pokemon-champions-celebration-event-2026/"
        ],
        "status": "official"
       },
       {
        "text": "Encounters with event-themed Pokémon",
        "sources": [
-        "official",
-        "leekduck"
+        "official"
        ],
        "urls": [
-        "https://pokemongo.com/news/pokemon-champions-celebration-event-2026/",
-        "https://leekduck.com/events/pokemon-champions-celebration-event-2026/"
+        "https://pokemongo.com/news/pokemon-champions-celebration-event-2026/"
        ],
        "status": "official"
       },
       {
        "text": "Golden Razz Berries",
        "sources": [
-        "official",
-        "leekduck"
+        "official"
        ],
        "urls": [
-        "https://pokemongo.com/news/pokemon-champions-celebration-event-2026/",
-        "https://leekduck.com/events/pokemon-champions-celebration-event-2026/"
+        "https://pokemongo.com/news/pokemon-champions-celebration-event-2026/"
        ],
        "status": "official"
       },
       {
        "text": "Silver Pinap Berries",
        "sources": [
-        "official",
-        "leekduck"
+        "official"
        ],
        "urls": [
-        "https://pokemongo.com/news/pokemon-champions-celebration-event-2026/",
-        "https://leekduck.com/events/pokemon-champions-celebration-event-2026/"
+        "https://pokemongo.com/news/pokemon-champions-celebration-event-2026/"
        ],
        "status": "official"
       },
       {
        "text": "Premium Battle Pass",
        "sources": [
-        "official",
-        "leekduck"
+        "official"
        ],
        "urls": [
-        "https://pokemongo.com/news/pokemon-champions-celebration-event-2026/",
-        "https://leekduck.com/events/pokemon-champions-celebration-event-2026/"
+        "https://pokemongo.com/news/pokemon-champions-celebration-event-2026/"
        ],
        "status": "official"
       },
       {
        "text": "Trainers who upgrade to the GO Pass Deluxe can also earn the following rewards.",
        "sources": [
-        "official",
-        "leekduck"
+        "official"
        ],
        "urls": [
-        "https://pokemongo.com/news/pokemon-champions-celebration-event-2026/",
-        "https://leekduck.com/events/pokemon-champions-celebration-event-2026/"
+        "https://pokemongo.com/news/pokemon-champions-celebration-event-2026/"
        ],
        "status": "official"
       },
       {
        "text": "Premium Battle Passes",
        "sources": [
-        "official",
-        "leekduck"
+        "official"
        ],
        "urls": [
-        "https://pokemongo.com/news/pokemon-champions-celebration-event-2026/",
-        "https://leekduck.com/events/pokemon-champions-celebration-event-2026/"
+        "https://pokemongo.com/news/pokemon-champions-celebration-event-2026/"
        ],
        "status": "official"
       },
       {
        "text": "Elite Charged TM",
        "sources": [
-        "official",
-        "leekduck"
+        "official"
        ],
        "urls": [
-        "https://pokemongo.com/news/pokemon-champions-celebration-event-2026/",
-        "https://leekduck.com/events/pokemon-champions-celebration-event-2026/"
+        "https://pokemongo.com/news/pokemon-champions-celebration-event-2026/"
        ],
        "status": "official"
       },
@@ -5603,12 +5611,10 @@
       {
        "text": "The following Pokémon will appear in raids.",
        "sources": [
-        "official",
-        "leekduck"
+        "official"
        ],
        "urls": [
-        "https://pokemongo.com/news/pokemon-champions-celebration-event-2026/",
-        "https://leekduck.com/events/pokemon-champions-celebration-event-2026/"
+        "https://pokemongo.com/news/pokemon-champions-celebration-event-2026/"
        ],
        "status": "official"
       },
@@ -5648,12 +5654,10 @@
       {
        "text": "Event-themed Field Research tasks will be available! Complete Field Research tasks to earn Rare Candy.",
        "sources": [
-        "official",
-        "leekduck"
+        "official"
        ],
        "urls": [
-        "https://pokemongo.com/news/pokemon-champions-celebration-event-2026/",
-        "https://leekduck.com/events/pokemon-champions-celebration-event-2026/"
+        "https://pokemongo.com/news/pokemon-champions-celebration-event-2026/"
        ],
        "status": "official"
       },
@@ -5696,60 +5700,50 @@
       {
        "text": "From Tuesday, December 8, at 10:00 a.m. to Monday, December 14, 2026, at 8:00 p.m. local time, the GO Pass and GO Pass Deluxe for the Pokémon Champions Celebration Event will be available in Pokémon GO!",
        "sources": [
-        "official",
-        "leekduck"
+        "official"
        ],
        "urls": [
-        "https://pokemongo.com/news/pokemon-champions-celebration-event-2026/",
-        "https://leekduck.com/events/pokemon-champions-celebration-event-2026/"
+        "https://pokemongo.com/news/pokemon-champions-celebration-event-2026/"
        ],
        "status": "official"
       },
       {
        "text": "A GO Pass is a free, limited-time progression track available during a specified period. By collecting GO Points, you can increase your rank to earn rewards.",
        "sources": [
-        "official",
-        "leekduck"
+        "official"
        ],
        "urls": [
-        "https://pokemongo.com/news/pokemon-champions-celebration-event-2026/",
-        "https://leekduck.com/events/pokemon-champions-celebration-event-2026/"
+        "https://pokemongo.com/news/pokemon-champions-celebration-event-2026/"
        ],
        "status": "official"
       },
       {
        "text": "For US$4.99*, Trainers can upgrade to the GO Pass Deluxe, a paid version of the GO Pass that offers upgraded rewards and faster progression.",
        "sources": [
-        "official",
-        "leekduck"
+        "official"
        ],
        "urls": [
-        "https://pokemongo.com/news/pokemon-champions-celebration-event-2026/",
-        "https://leekduck.com/events/pokemon-champions-celebration-event-2026/"
+        "https://pokemongo.com/news/pokemon-champions-celebration-event-2026/"
        ],
        "status": "official"
       },
       {
        "text": "For US$6.99*, Trainers can upgrade to the GO Pass Deluxe + 6 Ranks to also automatically earn enough GO Points to reach Rank 7.",
        "sources": [
-        "official",
-        "leekduck"
+        "official"
        ],
        "urls": [
-        "https://pokemongo.com/news/pokemon-champions-celebration-event-2026/",
-        "https://leekduck.com/events/pokemon-champions-celebration-event-2026/"
+        "https://pokemongo.com/news/pokemon-champions-celebration-event-2026/"
        ],
        "status": "official"
       },
       {
        "text": "Rewards unlocked in the GO Pass will expire on Wednesday, December 16, 2026, at 8:00 p.m. local time, so be sure to claim your rewards before they’re gone!",
        "sources": [
-        "official",
-        "leekduck"
+        "official"
        ],
        "urls": [
-        "https://pokemongo.com/news/pokemon-champions-celebration-event-2026/",
-        "https://leekduck.com/events/pokemon-champions-celebration-event-2026/"
+        "https://pokemongo.com/news/pokemon-champions-celebration-event-2026/"
        ],
        "status": "official"
       },
@@ -6108,24 +6102,20 @@
       {
        "text": "Tuesday, December 8, at 10:00 a.m. to Monday, December 14, 2026, at 8:00 p.m. local time",
        "sources": [
-        "official",
-        "leekduck"
+        "official"
        ],
        "urls": [
-        "https://pokemongo.com/news/pokemon-champions-celebration-event-2026/",
-        "https://leekduck.com/events/pokemon-champions-celebration-event-2026/"
+        "https://pokemongo.com/news/pokemon-champions-celebration-event-2026/"
        ],
        "status": "official"
       },
       {
        "text": "Rewards unlocked in the GO Pass will expire on Wednesday, December 16, 2026, at 8:00 p.m. local time, so be sure to claim your rewards before they’re gone!",
        "sources": [
-        "official",
-        "leekduck"
+        "official"
        ],
        "urls": [
-        "https://pokemongo.com/news/pokemon-champions-celebration-event-2026/",
-        "https://leekduck.com/events/pokemon-champions-celebration-event-2026/"
+        "https://pokemongo.com/news/pokemon-champions-celebration-event-2026/"
        ],
        "status": "official"
       }
@@ -6140,8 +6130,8 @@
      "end": "2026-12-14T20:00"
     },
     "imageReviewed": true,
-    "contentHash": "671d26e3022a8804fdc10d6227a356095721d82ed562d81a08e0c6345522f32c",
-    "revision": 12,
+    "contentHash": "ab927274f1bb3fc6b02f28661180b542e4d24bc56e0c5b1114f1d4d55c01d07e",
+    "revision": 13,
     "amended": false,
     "native": false,
     "collection": "events"
@@ -6165,12 +6155,50 @@
     {
      "text": "Reach Major Milestones on your event GO Pass to unlock the following bonuses.",
      "sources": [
-      "official",
-      "leekduck"
+      "official"
      ],
      "urls": [
-      "https://pokemongo.com/news/pokemon-champions-celebration-event-2026/",
-      "https://leekduck.com/events/pokemon-champions-celebration-event-2026/"
+      "https://pokemongo.com/news/pokemon-champions-celebration-event-2026/"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Rank 1: 7× GO Transporter Energy gained per hour to send a Pokémon from Pokémon GO to Pokémon HOME.",
+     "sources": [
+      "official"
+     ],
+     "urls": [
+      "https://pokemongo.com/news/pokemon-champions-celebration-event-2026/"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Rank 10: 2× Candy for catching Pokémon.*",
+     "sources": [
+      "official"
+     ],
+     "urls": [
+      "https://pokemongo.com/news/pokemon-champions-celebration-event-2026/"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Rank 20: 3,000 additional XP from completing Raid Battles.",
+     "sources": [
+      "official"
+     ],
+     "urls": [
+      "https://pokemongo.com/news/pokemon-champions-celebration-event-2026/"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Rank 20: GO Pass Deluxe: Receive up to two free Raid Passes per day from spinning Gym Photo Discs.",
+     "sources": [
+      "official"
+     ],
+     "urls": [
+      "https://pokemongo.com/news/pokemon-champions-celebration-event-2026/"
      ],
      "status": "official"
     },
@@ -6183,18 +6211,6 @@
       "https://leekduck.com/events/pokemon-champions-celebration-event-2026/"
      ],
      "status": "single"
-    },
-    {
-     "text": "Rank 1: 7× GO Transporter Energy gained per hour to send a Pokémon from Pokémon GO to Pokémon HOME.",
-     "sources": [
-      "official",
-      "leekduck"
-     ],
-     "urls": [
-      "https://pokemongo.com/news/pokemon-champions-celebration-event-2026/",
-      "https://leekduck.com/events/pokemon-champions-celebration-event-2026/"
-     ],
-     "status": "official"
     },
     {
      "text": "Rank 10: Major Milestone Bonus: 2× Catch Candy",
@@ -6355,12 +6371,10 @@
     {
      "text": "Event-themed Field Research tasks will be available! Complete Field Research tasks to earn Rare Candy.",
      "sources": [
-      "official",
-      "leekduck"
+      "official"
      ],
      "urls": [
-      "https://pokemongo.com/news/pokemon-champions-celebration-event-2026/",
-      "https://leekduck.com/events/pokemon-champions-celebration-event-2026/"
+      "https://pokemongo.com/news/pokemon-champions-celebration-event-2026/"
      ],
      "status": "official"
     },
@@ -6906,60 +6920,50 @@
     {
      "text": "From Tuesday, December 8, at 10:00 a.m. to Monday, December 14, 2026, at 8:00 p.m. local time, the GO Pass and GO Pass Deluxe for the Pokémon Champions Celebration Event will be available in Pokémon GO!",
      "sources": [
-      "official",
-      "leekduck"
+      "official"
      ],
      "urls": [
-      "https://pokemongo.com/news/pokemon-champions-celebration-event-2026/",
-      "https://leekduck.com/events/pokemon-champions-celebration-event-2026/"
+      "https://pokemongo.com/news/pokemon-champions-celebration-event-2026/"
      ],
      "status": "official"
     },
     {
      "text": "A GO Pass is a free, limited-time progression track available during a specified period. By collecting GO Points, you can increase your rank to earn rewards.",
      "sources": [
-      "official",
-      "leekduck"
+      "official"
      ],
      "urls": [
-      "https://pokemongo.com/news/pokemon-champions-celebration-event-2026/",
-      "https://leekduck.com/events/pokemon-champions-celebration-event-2026/"
+      "https://pokemongo.com/news/pokemon-champions-celebration-event-2026/"
      ],
      "status": "official"
     },
     {
      "text": "For US$4.99*, Trainers can upgrade to the GO Pass Deluxe, a paid version of the GO Pass that offers upgraded rewards and faster progression.",
      "sources": [
-      "official",
-      "leekduck"
+      "official"
      ],
      "urls": [
-      "https://pokemongo.com/news/pokemon-champions-celebration-event-2026/",
-      "https://leekduck.com/events/pokemon-champions-celebration-event-2026/"
+      "https://pokemongo.com/news/pokemon-champions-celebration-event-2026/"
      ],
      "status": "official"
     },
     {
      "text": "For US$6.99*, Trainers can upgrade to the GO Pass Deluxe + 6 Ranks to also automatically earn enough GO Points to reach Rank 7.",
      "sources": [
-      "official",
-      "leekduck"
+      "official"
      ],
      "urls": [
-      "https://pokemongo.com/news/pokemon-champions-celebration-event-2026/",
-      "https://leekduck.com/events/pokemon-champions-celebration-event-2026/"
+      "https://pokemongo.com/news/pokemon-champions-celebration-event-2026/"
      ],
      "status": "official"
     },
     {
      "text": "Rewards unlocked in the GO Pass will expire on Wednesday, December 16, 2026, at 8:00 p.m. local time, so be sure to claim your rewards before they’re gone!",
      "sources": [
-      "official",
-      "leekduck"
+      "official"
      ],
      "urls": [
-      "https://pokemongo.com/news/pokemon-champions-celebration-event-2026/",
-      "https://leekduck.com/events/pokemon-champions-celebration-event-2026/"
+      "https://pokemongo.com/news/pokemon-champions-celebration-event-2026/"
      ],
      "status": "official"
     },
@@ -7923,10 +7927,12 @@
       {
        "text": "Five-Star Raids",
        "sources": [
-        "official"
+        "official",
+        "leekduck"
        ],
        "urls": [
-        "https://pokemongo.com/news/clone-special-raid-day-2026/"
+        "https://pokemongo.com/news/clone-special-raid-day-2026/",
+        "https://leekduck.com/events/clone-special-raid-day-2026/"
        ],
        "status": "official"
       },
@@ -8821,8 +8827,8 @@
      "end": "2026-12-21T20:00"
     },
     "imageReviewed": true,
-    "contentHash": "79e5dee1df43ed834604adac0ff0c7c41585868996a3624c9d1de6d6c4169a31",
-    "revision": 3,
+    "contentHash": "f036a0a933e41f0f7395f35429cd277b35e32df200d57d62c4fa5bd173e1291d",
+    "revision": 4,
     "amended": false,
     "native": false,
     "collection": "events"
@@ -8860,7 +8866,7 @@
       "start": "2026-12-15T10:00",
       "end": "2026-12-21T20:00"
      },
-     "checkedAt": "2026-12-16"
+     "checkedAt": "2026-12-17"
     },
     {
      "task": "Explore 1 km",
@@ -8891,7 +8897,7 @@
       "start": "2026-12-15T10:00",
       "end": "2026-12-21T20:00"
      },
-     "checkedAt": "2026-12-16"
+     "checkedAt": "2026-12-17"
     },
     {
      "task": "Make 5 Nice Throws",
@@ -8922,7 +8928,7 @@
       "start": "2026-12-15T10:00",
       "end": "2026-12-21T20:00"
      },
-     "checkedAt": "2026-12-16"
+     "checkedAt": "2026-12-17"
     },
     {
      "text": "Make 5 Nice Throws REWARD ×1 Rare Candy ×1",
@@ -17311,7 +17317,7 @@
     },
     "imageReviewed": true,
     "contentHash": "9c1e84fa3e57a9dc254240da56abb3e0fe3ea75b86697d72cfd7a5408efad52a",
-    "revision": 382,
+    "revision": 384,
     "amended": true,
     "native": false,
     "collection": "events"
@@ -34711,8 +34717,8 @@
      "end": ""
     },
     "imageReviewed": true,
-    "contentHash": "085cb4eb7d95d57ac1012c8bb84f5d43e699f68301b808fd10faa0dbb2af6262",
-    "revision": 4,
+    "contentHash": "d17c78fe1cffed4b8778c16c7a8bffac272dda816fd5d1e64bfdd3ea49b790e2",
+    "revision": 5,
     "amended": false,
     "native": false,
     "collection": "source-details"
@@ -34807,7 +34813,7 @@
       "start": "2027-01-16T14:00:00.000",
       "end": "2027-01-16T17:00:00.000"
      },
-     "checkedAt": "2026-12-16"
+     "checkedAt": "2026-12-17"
     },
     {
      "task": "Catch 5 Pokémon while in a Party",
@@ -34840,7 +34846,7 @@
       "start": "2027-01-16T14:00:00.000",
       "end": "2027-01-16T17:00:00.000"
      },
-     "checkedAt": "2026-12-16"
+     "checkedAt": "2026-12-17"
     },
     {
      "task": "Catch 50 Pokémon",
@@ -34873,7 +34879,7 @@
       "start": "2027-01-16T14:00:00.000",
       "end": "2027-01-16T17:00:00.000"
      },
-     "checkedAt": "2026-12-16"
+     "checkedAt": "2026-12-17"
     },
     {
      "text": "Check in at a Community Ambassador meetup to unlock Timed Research that rewards Charcadet encounters with a Special Background and premium items. Find a nearby meetup on the Pokémon GO event map .",
@@ -35132,8 +35138,8 @@
      "end": ""
     },
     "imageReviewed": true,
-    "contentHash": "1bb923c6c81683ad714da14afc6275ab3ca53903e51fa53297379070dbd57af4",
-    "revision": 4,
+    "contentHash": "14465a3e2f720808d22364a26a627d61cb16d1be9aeebbec588ed4d0029a1e4a",
+    "revision": 5,
     "amended": false,
     "native": false,
     "collection": "source-details"
@@ -35218,7 +35224,7 @@
       "start": "2027-01-02T14:00:00.000",
       "end": "2027-01-02T17:00:00.000"
      },
-     "checkedAt": "2026-12-16"
+     "checkedAt": "2026-12-17"
     },
     {
      "task": "Catch 5 Pokémon while in a Party",
@@ -35251,7 +35257,7 @@
       "start": "2027-01-02T14:00:00.000",
       "end": "2027-01-02T17:00:00.000"
      },
-     "checkedAt": "2026-12-16"
+     "checkedAt": "2026-12-17"
     },
     {
      "task": "Catch 50 Pokémon",
@@ -35284,7 +35290,7 @@
       "start": "2027-01-02T14:00:00.000",
       "end": "2027-01-02T17:00:00.000"
      },
-     "checkedAt": "2026-12-16"
+     "checkedAt": "2026-12-17"
     },
     {
      "text": "Event-themed Field Research can reward Stardust, Great Balls, Treecko encounters, and more. Some Treecko encounters may feature a Special Background.",
@@ -40469,7 +40475,7 @@
     },
     "imageReviewed": true,
     "contentHash": "c3f2ed1be937d85935fe85ef8d5cf1df343bc6204fe524aeb0219b463bd0cfdc",
-    "revision": 66,
+    "revision": 68,
     "amended": true,
     "native": false,
     "collection": "source-details"
@@ -49234,7 +49240,7 @@
     },
     "imageReviewed": true,
     "contentHash": "5ef2469d0bea8fc2039b70990141252fa3192ca3c7909b2b4a02b856cb222a87",
-    "revision": 397,
+    "revision": 399,
     "amended": true,
     "native": false,
     "collection": "source-details"
@@ -52082,8 +52088,8 @@
    "eventId": "leekduck:pokemonspotlighthour2027-01-28",
    "aliases": [],
    "family": "spotlight-hour",
-   "title": "Stunky Spotlight Hour - Leek Duck | Pokémon GO News and Resources",
-   "dateText": "Stunky will appear more frequently in the wild from 6:00 p.m. to 7:00 p.m. local time on January 28. The special bonus is 2× Catch XP .",
+   "title": "Stunky Spotlight Hour",
+   "dateText": "",
    "completeness": "partial",
    "lifecycle": "announced",
    "attendance": "",
@@ -52092,8 +52098,9 @@
    "notes": [],
    "internalValidation": {
     "warnings": [],
-    "lifecycleDeclared": false,
-    "native": true,
+    "lifecycleDeclared": true,
+    "highlights": [],
+    "conflicts": [],
     "fields": {
      "bonuses": [],
      "featured": [],
@@ -52106,19 +52113,30 @@
      "tickets": [],
      "dates": [
       {
-       "text": "Stunky will appear more frequently in the wild from 6:00 p.m. to 7:00 p.m. local time on January 28. The special bonus is 2× Catch XP ."
+       "text": "Stunky will appear more frequently in the wild from 6:00 p.m. to 7:00 p.m. local time on January 28. The special bonus is 2× Catch XP .",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/pokemonspotlighthour2027-01-28/"
+       ],
+       "status": "single"
       }
      ]
     },
+    "info": [],
+    "detailRefs": [
+     "leekduck:pokemonspotlighthour2027-01-28"
+    ],
     "legacyDates": {
      "start": "",
      "end": ""
     },
-    "conflicts": [],
     "imageReviewed": true,
-    "contentHash": "3631fad4ab53b338716286b9c81710e1802b7ec725ebf748e9cb21cdb39ae960",
-    "revision": 1,
+    "contentHash": "c6f75e6b949b7624281be8e5366cbd5104ab08820607e353af17844898edccf6",
+    "revision": 2,
     "amended": false,
+    "native": false,
     "collection": "source-details"
    },
    "schedule": {
@@ -106107,8 +106125,8 @@
      "end": "2027-01-16"
     },
     "imageReviewed": true,
-    "contentHash": "f76e5ea7dbe20e76e5bde1dab5e9c4e688ca208edede9dd1aafc143b80c6aeed",
-    "revision": 6,
+    "contentHash": "2648592b88bdb896ab0c0b47b4e6c44284d4a9048f0411ac49403b6211b850a8",
+    "revision": 7,
     "amended": false,
     "native": false,
     "collection": "world-events"
@@ -106199,7 +106217,7 @@
       "start": "2027-01-16T14:00:00.000",
       "end": "2027-01-16T17:00:00.000"
      },
-     "checkedAt": "2026-12-16"
+     "checkedAt": "2026-12-17"
     },
     {
      "task": "Catch 5 Pokémon while in a Party",
@@ -106232,7 +106250,7 @@
       "start": "2027-01-16T14:00:00.000",
       "end": "2027-01-16T17:00:00.000"
      },
-     "checkedAt": "2026-12-16"
+     "checkedAt": "2026-12-17"
     },
     {
      "task": "Catch 50 Pokémon",
@@ -106265,7 +106283,7 @@
       "start": "2027-01-16T14:00:00.000",
       "end": "2027-01-16T17:00:00.000"
      },
-     "checkedAt": "2026-12-16"
+     "checkedAt": "2026-12-17"
     },
     {
      "text": "Check in at a Community Ambassador meetup to unlock Timed Research that rewards Charcadet encounters with a Special Background and premium items. Find a nearby meetup on the Pokémon GO event map .",
@@ -106532,8 +106550,8 @@
      "end": "2027-01-02"
     },
     "imageReviewed": true,
-    "contentHash": "243f92dad97ae886d4c9774cc2d59b8ba2d958d630ab2261481a69f0157b7386",
-    "revision": 6,
+    "contentHash": "03baa5b468f42172bd52e5cb5ec8717861c01cd0b12002f744d818d57ba79901",
+    "revision": 7,
     "amended": false,
     "native": false,
     "collection": "world-events"
@@ -106614,7 +106632,7 @@
       "start": "2027-01-02T14:00:00.000",
       "end": "2027-01-02T17:00:00.000"
      },
-     "checkedAt": "2026-12-16"
+     "checkedAt": "2026-12-17"
     },
     {
      "task": "Catch 5 Pokémon while in a Party",
@@ -106647,7 +106665,7 @@
       "start": "2027-01-02T14:00:00.000",
       "end": "2027-01-02T17:00:00.000"
      },
-     "checkedAt": "2026-12-16"
+     "checkedAt": "2026-12-17"
     },
     {
      "task": "Catch 50 Pokémon",
@@ -106680,7 +106698,7 @@
       "start": "2027-01-02T14:00:00.000",
       "end": "2027-01-02T17:00:00.000"
      },
-     "checkedAt": "2026-12-16"
+     "checkedAt": "2026-12-17"
     },
     {
      "text": "Event-themed Field Research can reward Stardust, Great Balls, Treecko encounters, and more. Some Treecko encounters may feature a Special Background.",
@@ -114644,7 +114662,7 @@
      "end": "2027-04-11"
     },
     "contentHash": "e8a9bcdb51ead694a9b4b4c1f18e8cdc33e8f4cbc20ab56ff7432fae2298b7ea",
-    "revision": 355,
+    "revision": 357,
     "amended": true,
     "native": false,
     "collection": "world-events"
@@ -131442,7 +131460,7 @@
   },
   {
    "collection": "world-events",
-   "records": 83
+   "records": 82
   },
   {
    "collection": "regional-events",

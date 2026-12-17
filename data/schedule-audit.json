@@ -1,8 +1,8 @@
 {
- "checked": "2026-12-16T21:58:37.874Z",
- "worldSnapshotUpdated": "2026-12-16T21:58:28.611Z",
- "publishedWorldUpdated": "2026-12-16T21:58:28.611Z",
- "compared": 82,
+ "checked": "2026-12-17T02:29:08.661Z",
+ "worldSnapshotUpdated": "2026-12-17T02:29:01.158Z",
+ "publishedWorldUpdated": "2026-12-17T02:29:01.158Z",
+ "compared": 80,
  "problems": [
   {
    "id": "duolingo26",
@@ -11,6 +11,22 @@
    "ours": "2026-11-17T10:00",
    "leekduck": "2026-11-17T01:00:00+00:00",
    "slug": "duolingo-timed-research-2026"
+  },
+  {
+   "id": "champions",
+   "name": "Pokémon Champions Celebration",
+   "field": "start",
+   "ours": "2026-12-08T10:00",
+   "leekduck": "2026-12-09T06:00:00",
+   "slug": "pokemon-champions-celebration-5-star-raid-battles-december-2026"
+  },
+  {
+   "id": "champions",
+   "name": "Pokémon Champions Celebration",
+   "field": "end",
+   "ours": "2026-12-14T20:00",
+   "leekduck": "2026-12-15T22:00:00",
+   "slug": "pokemon-champions-celebration-5-star-raid-battles-december-2026"
   }
  ],
  "missing": [
