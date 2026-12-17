@@ -1,5 +1,5 @@
 {
- "runAt": "2026-12-17T02:53:20.299Z",
+ "runAt": "2026-12-17T08:58:09.539Z",
  "artworkCoverage": {
   "selected": 55,
   "missing": 93,
@@ -9,13 +9,6 @@
    "Leek Duck": 16
   },
   "missingEvents": [
-   {
-    "id": "leekduck:raidhour20261216",
-    "name": "Ho-Oh Raid Hour",
-    "sources": [
-     "https://leekduck.com/events/raidhour20261216/"
-    ]
-   },
    {
     "id": "minior3",
     "name": "Minior Showers: Geminids",
@@ -301,6 +294,13 @@
     "name": "Pokémon Champions Celebration 5-star Raid Battles - Leek Duck | Pokémon GO News and Resources",
     "sources": [
      "https://leekduck.com/events/pokemon-champions-celebration-5-star-raid-battles-december-2026/"
+    ]
+   },
+   {
+    "id": "leekduck:raidhour20261216",
+    "name": "Ho-Oh Raid Hour - Leek Duck | Pokémon GO News and Resources",
+    "sources": [
+     "https://leekduck.com/events/raidhour20261216/"
     ]
    },
    {
@@ -677,14 +677,14 @@
    "error": ""
   },
   "hub": {
-   "listed": 9,
+   "listed": 8,
    "error": ""
   }
  },
  "pagesRead": 80,
  "events": 150,
  "worldEvents": 84,
- "worldSnapshotUpdated": "2026-12-17T02:53:20.297Z",
+ "worldSnapshotUpdated": "2026-12-17T08:58:09.538Z",
  "worldIds": [
   "w-pokemon-fossil-museum-2026",
   "w-pok-mon-fossil-museum-2026",
@@ -922,6 +922,11 @@
    "source": "leekduck",
    "title": "Pokémon Champions Celebration 5-star Raid Battles - Leek Duck | Pokémon GO News and Resources",
    "url": "https://leekduck.com/events/pokemon-champions-celebration-5-star-raid-battles-december-2026/"
+  },
+  {
+   "source": "leekduck",
+   "title": "Ho-Oh Raid Hour - Leek Duck | Pokémon GO News and Resources",
+   "url": "https://leekduck.com/events/raidhour20261216/"
   }
  ],
  "intl": {
@@ -1285,12 +1290,17 @@
   "canonicalLinks": {
    "publication": "staging-only",
    "eligiblePages": 52,
-   "linkedPages": 52,
-   "unlinkedPages": 0,
+   "linkedPages": 51,
+   "unlinkedPages": 1,
    "ambiguousPages": 0,
    "duplicatePages": 0,
    "rejectedPages": 0,
-   "unlinkedExamples": [],
+   "unlinkedExamples": [
+    {
+     "sourceUrl": "https://leekduck.com/events/raidhour20261216",
+     "expectedAlias": "leekduck:raidhour20261216"
+    }
+   ],
    "ambiguousExamples": [],
    "linkedExamples": [
     {
@@ -1475,7 +1485,7 @@
     }
    ],
    "normalizedCounts": {
-    "events": 52,
+    "events": 51,
     "benefits": 1,
     "featuredMoves": 0,
     "researchPrograms": 32,

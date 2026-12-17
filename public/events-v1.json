@@ -17317,7 +17317,7 @@
     },
     "imageReviewed": true,
     "contentHash": "9c1e84fa3e57a9dc254240da56abb3e0fe3ea75b86697d72cfd7a5408efad52a",
-    "revision": 386,
+    "revision": 388,
     "amended": true,
     "native": false,
     "collection": "events"
@@ -40475,7 +40475,7 @@
     },
     "imageReviewed": true,
     "contentHash": "c3f2ed1be937d85935fe85ef8d5cf1df343bc6204fe524aeb0219b463bd0cfdc",
-    "revision": 70,
+    "revision": 72,
     "amended": true,
     "native": false,
     "collection": "source-details"
@@ -49240,7 +49240,7 @@
     },
     "imageReviewed": true,
     "contentHash": "5ef2469d0bea8fc2039b70990141252fa3192ca3c7909b2b4a02b856cb222a87",
-    "revision": 401,
+    "revision": 403,
     "amended": true,
     "native": false,
     "collection": "source-details"
@@ -52878,32 +52878,24 @@
    "eventId": "leekduck:raidhour20261216",
    "aliases": [],
    "family": "raid-hour",
-   "title": "Ho-Oh Raid Hour",
-   "dateText": "",
+   "title": "Ho-Oh Raid Hour - Leek Duck | Pokémon GO News and Resources",
+   "dateText": "A Raid Hour featuring Ho-Oh is scheduled from 6:00 p.m. to 7:00 p.m. local time. During this hour there will be an increased number of five-star raids.",
    "completeness": "partial",
-   "lifecycle": "reference",
+   "lifecycle": "announced",
    "attendance": "",
    "location": null,
    "image": null,
    "notes": [],
    "internalValidation": {
     "warnings": [],
-    "lifecycleDeclared": true,
-    "highlights": [],
-    "conflicts": [],
+    "lifecycleDeclared": false,
+    "native": true,
     "fields": {
      "bonuses": [],
      "featured": [],
      "raids": [
       {
-       "text": "A Raid Hour featuring Ho-Oh is scheduled from 6:00 p.m. to 7:00 p.m. local time. During this hour there will be an increased number of five-star raids.",
-       "sources": [
-        "leekduck"
-       ],
-       "urls": [
-        "https://leekduck.com/events/raidhour20261216/"
-       ],
-       "status": "single"
+       "text": "A Raid Hour featuring Ho-Oh is scheduled from 6:00 p.m. to 7:00 p.m. local time. During this hour there will be an increased number of five-star raids."
       }
      ],
      "eggs": [],
@@ -52914,33 +52906,26 @@
      "tickets": [],
      "dates": [
       {
-       "text": "A Raid Hour featuring Ho-Oh is scheduled from 6:00 p.m. to 7:00 p.m. local time. During this hour there will be an increased number of five-star raids.",
-       "sources": [
-        "leekduck"
-       ],
-       "urls": [
-        "https://leekduck.com/events/raidhour20261216/"
-       ],
-       "status": "single"
+       "text": "A Raid Hour featuring Ho-Oh is scheduled from 6:00 p.m. to 7:00 p.m. local time. During this hour there will be an increased number of five-star raids."
       }
      ]
     },
-    "info": [],
-    "detailRefs": [
-     "leekduck:raidhour20261216"
-    ],
     "legacyDates": {
      "start": "",
      "end": ""
     },
+    "conflicts": [],
     "imageReviewed": true,
-    "contentHash": "f2098c83761247acd0d3536fe017e9a200a7aae68ce6e08f30e1d590ea7d0683",
-    "revision": 1,
+    "contentHash": "8ad0c180bd75cc42439808124fcce6da36d1033e9ca060548ae063698c42f374",
+    "revision": 2,
     "amended": false,
-    "native": false,
     "collection": "source-details"
    },
-   "schedule": null,
+   "schedule": {
+    "start": "2026-12-16T18:00",
+    "end": "2026-12-16T19:00",
+    "timeBasis": "player-local"
+   },
    "activities": [],
    "bonuses": [],
    "research": [],
@@ -114662,7 +114647,7 @@
      "end": "2027-04-11"
     },
     "contentHash": "e8a9bcdb51ead694a9b4b4c1f18e8cdc33e8f4cbc20ab56ff7432fae2298b7ea",
-    "revision": 359,
+    "revision": 361,
     "amended": true,
     "native": false,
     "collection": "world-events"
