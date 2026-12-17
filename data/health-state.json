@@ -1,7 +1,5 @@
 {
- "alerted": [
-  "store-watch.yml"
- ],
+ "alerted": [],
  "alertAt": {},
  "unmatched": [],
  "aiAlertAt": {},
