@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T05:52:50.186Z",
+ "updated": "2026-12-17T13:05:41.779Z",
  "status": [
   {
    "id": "hub",
@@ -22,7 +22,7 @@
    "items": 0
   }
  ],
- "gaps": 4,
+ "gaps": 5,
  "items": [
   {
    "source": "hub",
@@ -58,6 +58,20 @@
     "Popplio",
     "Aipom",
     "Abra"
+   ]
+  },
+  {
+   "source": "hub",
+   "trust": "community",
+   "title": "Pokémon News This Week: Shiny Yveltal, Bear Walker Skateboards, Mystery Gifts, Plushies and More",
+   "link": "https://pokemongohub.net/post/news/pokemon-news-this-week-shiny-yveltal-bear-walker-skateboards-mystery-gifts-plushies-and-more/",
+   "date": "2026-12-17T08:52:08.000Z",
+   "summary": "The holiday season is in full swing, and the Pokémon news just keeps on coming! From Shiny Yveltal mystery gift in Legends: Z-A, to new plushies galore, Bear Walker Skateboards, 30th Anniversary t-shi",
+   "pokemon": [
+    "Yveltal"
+   ],
+   "notInOurData": [
+    "Yveltal"
    ]
   },
   {
@@ -112,18 +126,6 @@
     "Regieleki",
     "Cobalion",
     "Virizion"
-   ],
-   "notInOurData": []
-  },
-  {
-   "source": "hub",
-   "trust": "community",
-   "title": "How to Beat Gigantamax Inteleon: Best Counters &#038; Guide",
-   "link": "https://pokemongohub.net/post/guide/how-to-beat-gigantamax-inteleon-best-counters-guide/",
-   "date": "2026-12-05T13:20:12.000Z",
-   "summary": "Gigantamax Inteleon is a Tier 6 Max Battle in Pokémon GO. It will cost 800 Max Particles to participate in this Max Battle, which will only be consumed if you defeat Inteleon successfully. Gigantamax ",
-   "pokemon": [
-    "Inteleon"
    ],
    "notInOurData": []
   }
