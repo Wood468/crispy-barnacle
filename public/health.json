@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T00:46:59.888Z",
+ "updated": "2026-12-18T02:30:11.613Z",
  "jobs": [
   {
    "id": "event-importer.yml",
@@ -33,7 +33,7 @@
    "id": "g47ix-infographics.yml",
    "name": "Infographic check",
    "everyH": 2,
-   "lastSuccess": "2026-12-17T20:17:40.000Z",
+   "lastSuccess": "2026-12-18T01:07:51.000Z",
    "state": "fresh"
   },
   {
@@ -75,7 +75,7 @@
    "id": "worker-cron",
    "name": "Worker hourly jobs",
    "everyH": 1,
-   "lastSuccess": "2026-12-18T00:30:47.507Z",
+   "lastSuccess": "2026-12-18T01:30:47.064Z",
    "state": "fresh",
    "detail": "Discord forwarding: nothing new"
   },
