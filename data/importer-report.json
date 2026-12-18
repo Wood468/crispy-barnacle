@@ -1,8 +1,8 @@
 {
- "runAt": "2026-12-18T05:58:28.659Z",
+ "runAt": "2026-12-18T13:27:40.351Z",
  "artworkCoverage": {
   "selected": 58,
-  "missing": 94,
+  "missing": 93,
   "legacyUnattributed": 2,
   "bySource": {
    "Pokémon GO (official)": 41,
@@ -14,13 +14,6 @@
     "name": "Minior Showers: Geminids",
     "sources": [
      "https://leekduck.com/events/minior-showers-geminids-2026/"
-    ]
-   },
-   {
-    "id": "leekduck:pokemonspotlighthour2026-12-17",
-    "name": "Bergmite Spotlight Hour",
-    "sources": [
-     "https://leekduck.com/events/pokemonspotlighthour2026-12-17/"
     ]
    },
    {
@@ -283,17 +276,24 @@
     ]
    },
    {
-    "id": "leekduck:raidhour20261216",
-    "name": "Ho-Oh Raid Hour - Leek Duck | Pokémon GO News and Resources",
-    "sources": [
-     "https://leekduck.com/events/raidhour20261216/"
-    ]
-   },
-   {
     "id": "leekduck:shadow-palkia-in-shadow-raids-january-2027",
     "name": "Shadow Palkia in Shadow Raids",
     "sources": [
      "https://leekduck.com/events/shadow-palkia-in-shadow-raids-january-2027/"
+    ]
+   },
+   {
+    "id": "leekduck:pokemonspotlighthour2026-12-17",
+    "name": "Bergmite Spotlight Hour - Leek Duck | Pokémon GO News and Resources",
+    "sources": [
+     "https://leekduck.com/events/pokemonspotlighthour2026-12-17/"
+    ]
+   },
+   {
+    "id": "leekduck:raidhour20261216",
+    "name": "Ho-Oh Raid Hour - Leek Duck | Pokémon GO News and Resources",
+    "sources": [
+     "https://leekduck.com/events/raidhour20261216/"
     ]
    },
    {
@@ -663,14 +663,6 @@
      "https://leekduck.com/events/halloween-2026-part-2/",
      "https://pokemongohub.net/post/event/pokemon-go-halloween-2026-part-two/"
     ]
-   },
-   {
-    "id": "leekduck:max-mondays-2026-11-02",
-    "name": "Dynamax Machop during Max Monday",
-    "sources": [
-     "https://leekduck.com/events/max-mondays-2026-11-02/",
-     "https://pokemongohub.net/post/event/dynamax-machop-max-monday/"
-    ]
    }
   ]
  },
@@ -680,7 +672,7 @@
    "error": ""
   },
   "leekduck": {
-   "listed": 67,
+   "listed": 66,
    "error": ""
   },
   "hub": {
@@ -689,9 +681,9 @@
   }
  },
  "pagesRead": 80,
- "events": 154,
+ "events": 153,
  "worldEvents": 83,
- "worldSnapshotUpdated": "2026-12-18T05:58:28.657Z",
+ "worldSnapshotUpdated": "2026-12-18T13:27:40.350Z",
  "worldIds": [
   "w-pokemon-fossil-museum-2026",
   "w-pok-mon-fossil-museum-2026",
@@ -926,8 +918,8 @@
   },
   {
    "source": "leekduck",
-   "title": "Ho-Oh Raid Hour - Leek Duck | Pokémon GO News and Resources",
-   "url": "https://leekduck.com/events/raidhour20261216/"
+   "title": "Bergmite Spotlight Hour - Leek Duck | Pokémon GO News and Resources",
+   "url": "https://leekduck.com/events/pokemonspotlighthour2026-12-17/"
   },
   {
    "source": "leekduck",
@@ -1156,41 +1148,6 @@
    "missingFrom": [
     "leekduck"
    ]
-  },
-  {
-   "event": "Dynamax Machop during Max Monday",
-   "field": "bonuses",
-   "missingFrom": [
-    "leekduck"
-   ]
-  },
-  {
-   "event": "Dynamax Machop during Max Monday",
-   "field": "research",
-   "missingFrom": [
-    "leekduck"
-   ]
-  },
-  {
-   "event": "Dynamax Machop during Max Monday",
-   "field": "shiny",
-   "missingFrom": [
-    "leekduck"
-   ]
-  },
-  {
-   "event": "Dynamax Machop during Max Monday",
-   "field": "moves",
-   "missingFrom": [
-    "leekduck"
-   ]
-  },
-  {
-   "event": "Dynamax Machop during Max Monday",
-   "field": "dates",
-   "missingFrom": [
-    "hub"
-   ]
   }
  ],
  "errors": [],
@@ -1313,8 +1270,8 @@
      "expectedAlias": "leekduck:gigantamax-inteleon-max-battle-day-makeup"
     },
     {
-     "sourceUrl": "https://leekduck.com/events/raidhour20261216",
-     "expectedAlias": "leekduck:raidhour20261216"
+     "sourceUrl": "https://leekduck.com/events/pokemonspotlighthour2026-12-17",
+     "expectedAlias": "leekduck:pokemonspotlighthour2026-12-17"
     }
    ],
    "ambiguousExamples": [],
