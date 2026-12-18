@@ -8827,8 +8827,8 @@
      "end": "2026-12-21T20:00"
     },
     "imageReviewed": true,
-    "contentHash": "f036a0a933e41f0f7395f35429cd277b35e32df200d57d62c4fa5bd173e1291d",
-    "revision": 4,
+    "contentHash": "82f319e64c6844a3466b22c999df3e7be8462d7023377b6101a974bd034cb573",
+    "revision": 5,
     "amended": false,
     "native": false,
     "collection": "events"
@@ -8866,7 +8866,7 @@
       "start": "2026-12-15T10:00",
       "end": "2026-12-21T20:00"
      },
-     "checkedAt": "2026-12-17"
+     "checkedAt": "2026-12-18"
     },
     {
      "task": "Explore 1 km",
@@ -8897,7 +8897,7 @@
       "start": "2026-12-15T10:00",
       "end": "2026-12-21T20:00"
      },
-     "checkedAt": "2026-12-17"
+     "checkedAt": "2026-12-18"
     },
     {
      "task": "Make 5 Nice Throws",
@@ -8928,7 +8928,7 @@
       "start": "2026-12-15T10:00",
       "end": "2026-12-21T20:00"
      },
-     "checkedAt": "2026-12-17"
+     "checkedAt": "2026-12-18"
     },
     {
      "text": "Make 5 Nice Throws REWARD ×1 Rare Candy ×1",
@@ -17317,7 +17317,7 @@
     },
     "imageReviewed": true,
     "contentHash": "9c1e84fa3e57a9dc254240da56abb3e0fe3ea75b86697d72cfd7a5408efad52a",
-    "revision": 396,
+    "revision": 398,
     "amended": true,
     "native": false,
     "collection": "events"
@@ -25870,10 +25870,12 @@
       {
        "text": "The following bonuses will be active during the event.",
        "sources": [
-        "official"
+        "official",
+        "leekduck"
        ],
        "urls": [
-        "https://pokemongo.com/news/gigantamax-inteleon-max-battle-day-2026/"
+        "https://pokemongo.com/news/gigantamax-inteleon-max-battle-day-2026/",
+        "https://leekduck.com/events/gigantamax-inteleon-max-battle-day-makeup/"
        ],
        "status": "official"
       },
@@ -25982,10 +25984,12 @@
       {
        "text": "Gigantamax Inteleon",
        "sources": [
-        "official"
+        "official",
+        "leekduck"
        ],
        "urls": [
-        "https://pokemongo.com/news/gigantamax-inteleon-max-battle-day-2026/"
+        "https://pokemongo.com/news/gigantamax-inteleon-max-battle-day-2026/",
+        "https://leekduck.com/events/gigantamax-inteleon-max-battle-day-makeup/"
        ],
        "status": "official"
       }
@@ -26020,6 +26024,36 @@
         "https://pokemongo.com/news/gigantamax-inteleon-max-battle-day-2026/"
        ],
        "status": "official"
+      },
+      {
+       "text": "Gigantamax Inteleon returns on Sunday, January 17, 2027, from 2:00 p.m. to 5:00 p.m. local time . This makeup event is only available in time zones from GMT+8 through GMT+14 .",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/gigantamax-inteleon-max-battle-day-makeup/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Pokémon GO announced this makeup event after technical issues affected Trainers during the December 5 Max Battle Day .",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/gigantamax-inteleon-max-battle-day-makeup/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "The daily Remote Raid limit increases from 10 to 20 from Saturday, January 16, at 4:00 p.m. to Sunday, January 17, at 1:00 a.m. PST (GMT−8) .",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/gigantamax-inteleon-max-battle-day-makeup/"
+       ],
+       "status": "single"
       },
       {
        "text": "The Gigantamax Inteleon Max Battle Day event will take place on December 5, 2026 from 2 pm to 5 pm local time.",
@@ -26085,6 +26119,16 @@
         "https://pokemongo.com/news/gigantamax-inteleon-max-battle-day-2026/"
        ],
        "status": "official"
+      },
+      {
+       "text": "Gigantamax Inteleon returns to six-star Max Battles at Power Spots. If you’re lucky, you may encounter a Shiny one!",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/gigantamax-inteleon-max-battle-day-makeup/"
+       ],
+       "status": "single"
       },
       {
        "text": "Shiny Gigantamax Inteleon will be released with the start of the event.",
@@ -26189,28 +26233,62 @@
         "https://pokemongo.com/news/gigantamax-inteleon-max-battle-day-2026/"
        ],
        "status": "official"
+      },
+      {
+       "text": "Trainers in affected regions who bought a ticket for the original event will automatically receive the same ticket, Timed Research, and bonuses for the makeup event. No new tickets will be available for purchase.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/gigantamax-inteleon-max-battle-day-makeup/"
+       ],
+       "status": "single"
       }
      ],
      "dates": [
       {
        "text": "Saturday, December 5, 2026, from 2:00 p.m. to 5:00 p.m. local time",
        "sources": [
-        "official"
+        "official",
+        "leekduck"
        ],
        "urls": [
-        "https://pokemongo.com/news/gigantamax-inteleon-max-battle-day-2026/"
+        "https://pokemongo.com/news/gigantamax-inteleon-max-battle-day-2026/",
+        "https://leekduck.com/events/gigantamax-inteleon-max-battle-day-makeup/"
        ],
        "status": "official"
       },
       {
        "text": "From December 4 at 4:00 p.m. to December 5 at 8:00 p.m. PST (GMT −8), the daily Remote Raid limit will increase from 10 to 20",
        "sources": [
-        "official"
+        "official",
+        "leekduck"
        ],
        "urls": [
-        "https://pokemongo.com/news/gigantamax-inteleon-max-battle-day-2026/"
+        "https://pokemongo.com/news/gigantamax-inteleon-max-battle-day-2026/",
+        "https://leekduck.com/events/gigantamax-inteleon-max-battle-day-makeup/"
        ],
        "status": "official"
+      },
+      {
+       "text": "Gigantamax Inteleon returns on Sunday, January 17, 2027, from 2:00 p.m. to 5:00 p.m. local time . This makeup event is only available in time zones from GMT+8 through GMT+14 .",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/gigantamax-inteleon-max-battle-day-makeup/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "From midnight to 5:00 p.m. local time on January 17, collect all available Max Particles in the Nearby menu to activate these bonuses.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/gigantamax-inteleon-max-battle-day-makeup/"
+       ],
+       "status": "single"
       },
       {
        "text": "The Gigantamax Inteleon Max Battle Day event will take place on December 5, 2026 from 2 pm to 5 pm local time.",
@@ -26233,8 +26311,8 @@
      "end": "2026-12-05T17:00"
     },
     "imageReviewed": true,
-    "contentHash": "297488386389ccd03d89b2e6fbc71703c6a51fb407ced3432bacad6d034b3aa9",
-    "revision": 4,
+    "contentHash": "809f1e2255cd21c5066af3f576ea84a216025ce2bb98e6ce4d347fdccd9991bc",
+    "revision": 5,
     "amended": false,
     "native": false,
     "collection": "events"
@@ -26249,10 +26327,12 @@
     {
      "text": "The following bonuses will be active during the event.",
      "sources": [
-      "official"
+      "official",
+      "leekduck"
      ],
      "urls": [
-      "https://pokemongo.com/news/gigantamax-inteleon-max-battle-day-2026/"
+      "https://pokemongo.com/news/gigantamax-inteleon-max-battle-day-2026/",
+      "https://leekduck.com/events/gigantamax-inteleon-max-battle-day-makeup/"
      ],
      "status": "official"
     },
@@ -26460,6 +26540,16 @@
       "https://pokemongo.com/news/gigantamax-inteleon-max-battle-day-2026/"
      ],
      "status": "official"
+    },
+    {
+     "text": "Trainers in affected regions who bought a ticket for the original event will automatically receive the same ticket, Timed Research, and bonuses for the makeup event. No new tickets will be available for purchase.",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/gigantamax-inteleon-max-battle-day-makeup/"
+     ],
+     "status": "single"
     }
    ],
    "sources": [
@@ -26483,6 +26573,12 @@
     {
      "url": "https://pokemongo.com/news/gigantamax-inteleon-max-battle-day-2026",
      "name": "Official Pokémon GO announcement"
+    },
+    {
+     "id": "leekduck",
+     "name": "Leek Duck",
+     "trust": "community",
+     "url": "https://leekduck.com/events/gigantamax-inteleon-max-battle-day-makeup/"
     }
    ],
    "pokemon": [
@@ -34843,8 +34939,8 @@
      "end": ""
     },
     "imageReviewed": true,
-    "contentHash": "d17c78fe1cffed4b8778c16c7a8bffac272dda816fd5d1e64bfdd3ea49b790e2",
-    "revision": 5,
+    "contentHash": "f214e7e62d352a44e7095f8f024c57a52423e3d9c2faa666759ad5c3eaa01672",
+    "revision": 6,
     "amended": false,
     "native": false,
     "collection": "source-details"
@@ -34939,7 +35035,7 @@
       "start": "2027-01-16T14:00:00.000",
       "end": "2027-01-16T17:00:00.000"
      },
-     "checkedAt": "2026-12-17"
+     "checkedAt": "2026-12-18"
     },
     {
      "task": "Catch 5 Pokémon while in a Party",
@@ -34972,7 +35068,7 @@
       "start": "2027-01-16T14:00:00.000",
       "end": "2027-01-16T17:00:00.000"
      },
-     "checkedAt": "2026-12-17"
+     "checkedAt": "2026-12-18"
     },
     {
      "task": "Catch 50 Pokémon",
@@ -35005,7 +35101,7 @@
       "start": "2027-01-16T14:00:00.000",
       "end": "2027-01-16T17:00:00.000"
      },
-     "checkedAt": "2026-12-17"
+     "checkedAt": "2026-12-18"
     },
     {
      "text": "Check in at a Community Ambassador meetup to unlock Timed Research that rewards Charcadet encounters with a Special Background and premium items. Find a nearby meetup on the Pokémon GO event map .",
@@ -35264,8 +35360,8 @@
      "end": ""
     },
     "imageReviewed": true,
-    "contentHash": "14465a3e2f720808d22364a26a627d61cb16d1be9aeebbec588ed4d0029a1e4a",
-    "revision": 5,
+    "contentHash": "81e24a4c61ab5a586b7894510bbef045ee57cebbe026606144dadfa0ccd161b4",
+    "revision": 6,
     "amended": false,
     "native": false,
     "collection": "source-details"
@@ -35350,7 +35446,7 @@
       "start": "2027-01-02T14:00:00.000",
       "end": "2027-01-02T17:00:00.000"
      },
-     "checkedAt": "2026-12-17"
+     "checkedAt": "2026-12-18"
     },
     {
      "task": "Catch 5 Pokémon while in a Party",
@@ -35383,7 +35479,7 @@
       "start": "2027-01-02T14:00:00.000",
       "end": "2027-01-02T17:00:00.000"
      },
-     "checkedAt": "2026-12-17"
+     "checkedAt": "2026-12-18"
     },
     {
      "task": "Catch 50 Pokémon",
@@ -35416,7 +35512,7 @@
       "start": "2027-01-02T14:00:00.000",
       "end": "2027-01-02T17:00:00.000"
      },
-     "checkedAt": "2026-12-17"
+     "checkedAt": "2026-12-18"
     },
     {
      "text": "Event-themed Field Research can reward Stardust, Great Balls, Treecko encounters, and more. Some Treecko encounters may feature a Special Background.",
@@ -40601,7 +40697,7 @@
     },
     "imageReviewed": true,
     "contentHash": "c3f2ed1be937d85935fe85ef8d5cf1df343bc6204fe524aeb0219b463bd0cfdc",
-    "revision": 80,
+    "revision": 82,
     "amended": true,
     "native": false,
     "collection": "source-details"
@@ -49366,7 +49462,7 @@
     },
     "imageReviewed": true,
     "contentHash": "5ef2469d0bea8fc2039b70990141252fa3192ca3c7909b2b4a02b856cb222a87",
-    "revision": 411,
+    "revision": 413,
     "amended": true,
     "native": false,
     "collection": "source-details"
@@ -62105,6 +62201,277 @@
      "name": "Pokémon GO (official)",
      "trust": "official",
      "url": "https://pokemongo.com/news/froslass-super-mega-raid-day-2027/"
+    }
+   ],
+   "pokemon": [],
+   "encounters": [],
+   "groups": {}
+  },
+  {
+   "schemaVersion": 1,
+   "eventId": "official:gmax-inteleon-returns",
+   "aliases": [],
+   "family": "max-battles",
+   "title": "Gigantamax Inteleon returns in a special Max Battle event.",
+   "dateText": "",
+   "completeness": "partial",
+   "lifecycle": "reference",
+   "attendance": "",
+   "location": null,
+   "image": "https://lh3.googleusercontent.com/888Loq1T5DFCRDq3sK8yLv4eGMtc4A27YQ52O4aTy9epQ0jefToZtmmOWQHg_THwPQtPsj9pVyxl2rXK0Tp-7lCJII4ejpCyH862C_8ifZQ",
+   "notes": [],
+   "internalValidation": {
+    "warnings": [],
+    "lifecycleDeclared": true,
+    "highlights": [],
+    "conflicts": [],
+    "fields": {
+     "bonuses": [
+      {
+       "text": "The following bonuses will be active during the event.",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Max Particle collection limit increased to 1,600",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "All Power Spots will host Gigantamax Battles",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Power Spots will refresh more frequently",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Additional Power Spots will be active",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "8× Max Particles from Power Spots",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Up to three Special Trades for the day",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "From January 16 at 4:00 p.m. to January 17 at 1:00 a.m. PST (GMT−8), the daily Remote Raid limit will increase from 10 to 20",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "The following bonuses will be active on January 17, 2027, from 12:00 a.m. to 5:00 p.m. local time.",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "2× Max Particles from exploring*",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "1/4 Adventuring distance to receive Max Particles**",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      }
+     ],
+     "featured": [],
+     "raids": [
+      {
+       "text": "Sunday, January 17, 2027, from 2:00 p.m. to 5:00 p.m. in the GMT+8 to GMT+14 time zones",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "We sincerely apologize for any inconvenience our Trainers in certain regions experienced during Gigantamax Inteleon Max Battle Day .",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "To compensate for the technical issues that occurred during this event, we’re holding a special Max Battle makeup event for affected Trainers on Sunday, January 17, 2027.",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Thank you for your understanding, and we appreciate your continued passion for Pokémon GO!",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      }
+     ],
+     "eggs": [],
+     "research": [],
+     "shiny": [],
+     "moves": [],
+     "costumes": [],
+     "tickets": [],
+     "dates": [
+      {
+       "text": "Sunday, January 17, 2027, from 2:00 p.m. to 5:00 p.m. in the GMT+8 to GMT+14 time zones",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "From January 16 at 4:00 p.m. to January 17 at 1:00 a.m. PST (GMT−8), the daily Remote Raid limit will increase from 10 to 20",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "The following bonuses will be active on January 17, 2027, from 12:00 a.m. to 5:00 p.m. local time.",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      }
+     ],
+     "researchTasks": []
+    },
+    "info": [],
+    "detailRefs": [
+     "official:gmax-inteleon-returns"
+    ],
+    "legacyDates": {
+     "start": "",
+     "end": ""
+    },
+    "imageReviewed": true,
+    "contentHash": "ce880ba45793fad4c5fd4fcfcb63c017f7e05408448608ad83a01c0fac68f7a5",
+    "revision": 1,
+    "amended": false,
+    "native": false,
+    "collection": "source-details"
+   },
+   "schedule": null,
+   "activities": [],
+   "bonuses": [
+    {
+     "text": "The following bonuses will be active during the event.",
+     "sources": [
+      "official"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Max Particle collection limit increased to 1,600",
+     "sources": [
+      "official"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "All Power Spots will host Gigantamax Battles",
+     "sources": [
+      "official"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Power Spots will refresh more frequently",
+     "sources": [
+      "official"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Additional Power Spots will be active",
+     "sources": [
+      "official"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "8× Max Particles from Power Spots",
+     "sources": [
+      "official"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Up to three Special Trades for the day",
+     "sources": [
+      "official"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "From January 16 at 4:00 p.m. to January 17 at 1:00 a.m. PST (GMT−8), the daily Remote Raid limit will increase from 10 to 20",
+     "sources": [
+      "official"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "The following bonuses will be active on January 17, 2027, from 12:00 a.m. to 5:00 p.m. local time.",
+     "sources": [
+      "official"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "2× Max Particles from exploring*",
+     "sources": [
+      "official"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "1/4 Adventuring distance to receive Max Particles**",
+     "sources": [
+      "official"
+     ],
+     "status": "official"
+    }
+   ],
+   "research": [],
+   "passes": [],
+   "tickets": [],
+   "sources": [
+    {
+     "id": "official",
+     "name": "Pokémon GO (official)",
+     "trust": "official",
+     "url": "https://pokemongo.com/news/gmax-inteleon-returns/"
     }
    ],
    "pokemon": [],
@@ -104239,6 +104606,284 @@
   },
   {
    "schemaVersion": 1,
+   "eventId": "w-gigantamax-inteleon-returns-in-a-special-max-battl",
+   "aliases": [],
+   "family": "max-battles",
+   "title": "Gigantamax Inteleon returns in a special Max Battle event",
+   "dateText": "",
+   "completeness": "partial",
+   "lifecycle": "announced",
+   "attendance": "",
+   "location": null,
+   "image": "https://lh3.googleusercontent.com/888Loq1T5DFCRDq3sK8yLv4eGMtc4A27YQ52O4aTy9epQ0jefToZtmmOWQHg_THwPQtPsj9pVyxl2rXK0Tp-7lCJII4ejpCyH862C_8ifZQ",
+   "notes": [],
+   "internalValidation": {
+    "warnings": [],
+    "lifecycleDeclared": false,
+    "highlights": [],
+    "conflicts": [],
+    "fields": {
+     "bonuses": [
+      {
+       "text": "The following bonuses will be active during the event.",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Max Particle collection limit increased to 1,600",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "All Power Spots will host Gigantamax Battles",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Power Spots will refresh more frequently",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Additional Power Spots will be active",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "8× Max Particles from Power Spots",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Up to three Special Trades for the day",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "From January 16 at 4:00 p.m. to January 17 at 1:00 a.m. PST (GMT−8), the daily Remote Raid limit will increase from 10 to 20",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "The following bonuses will be active on January 17, 2027, from 12:00 a.m. to 5:00 p.m. local time.",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "2× Max Particles from exploring*",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "1/4 Adventuring distance to receive Max Particles**",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      }
+     ],
+     "featured": [],
+     "raids": [
+      {
+       "text": "Sunday, January 17, 2027, from 2:00 p.m. to 5:00 p.m. in the GMT+8 to GMT+14 time zones",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "We sincerely apologize for any inconvenience our Trainers in certain regions experienced during Gigantamax Inteleon Max Battle Day .",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "To compensate for the technical issues that occurred during this event, we’re holding a special Max Battle makeup event for affected Trainers on Sunday, January 17, 2027.",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Thank you for your understanding, and we appreciate your continued passion for Pokémon GO!",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      }
+     ],
+     "eggs": [],
+     "research": [],
+     "shiny": [],
+     "moves": [],
+     "costumes": [],
+     "tickets": [],
+     "dates": [
+      {
+       "text": "Sunday, January 17, 2027, from 2:00 p.m. to 5:00 p.m. in the GMT+8 to GMT+14 time zones",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "From January 16 at 4:00 p.m. to January 17 at 1:00 a.m. PST (GMT−8), the daily Remote Raid limit will increase from 10 to 20",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "The following bonuses will be active on January 17, 2027, from 12:00 a.m. to 5:00 p.m. local time.",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      }
+     ],
+     "researchTasks": []
+    },
+    "info": [],
+    "detailRefs": [],
+    "legacyDates": {
+     "start": "2027-01-17",
+     "end": "2028-01-16"
+    },
+    "imageReviewed": true,
+    "contentHash": "b08506ba4ad30bf901e2e4d4d4eca960ddd1841042b800a03f1ec4f1e1f94a1c",
+    "revision": 1,
+    "amended": false,
+    "native": false,
+    "collection": "world-events"
+   },
+   "schedule": null,
+   "activities": [],
+   "bonuses": [
+    {
+     "text": "The following bonuses will be active during the event.",
+     "sources": [
+      "official"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Max Particle collection limit increased to 1,600",
+     "sources": [
+      "official"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "All Power Spots will host Gigantamax Battles",
+     "sources": [
+      "official"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Power Spots will refresh more frequently",
+     "sources": [
+      "official"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Additional Power Spots will be active",
+     "sources": [
+      "official"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "8× Max Particles from Power Spots",
+     "sources": [
+      "official"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Up to three Special Trades for the day",
+     "sources": [
+      "official"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "From January 16 at 4:00 p.m. to January 17 at 1:00 a.m. PST (GMT−8), the daily Remote Raid limit will increase from 10 to 20",
+     "sources": [
+      "official"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "The following bonuses will be active on January 17, 2027, from 12:00 a.m. to 5:00 p.m. local time.",
+     "sources": [
+      "official"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "2× Max Particles from exploring*",
+     "sources": [
+      "official"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "1/4 Adventuring distance to receive Max Particles**",
+     "sources": [
+      "official"
+     ],
+     "status": "official"
+    }
+   ],
+   "research": [],
+   "passes": [],
+   "tickets": [],
+   "sources": [
+    {
+     "id": "official",
+     "name": "Pokémon GO (official)",
+     "url": "https://pokemongo.com/news/gmax-inteleon-returns/"
+    },
+    {
+     "id": "official",
+     "name": "Pokémon GO (official)",
+     "trust": "official",
+     "url": "https://pokemongo.com/news/gmax-inteleon-returns/"
+    },
+    {
+     "url": "https://pokemongo.com/news/gmax-inteleon-returns/",
+     "name": "Event source"
+    }
+   ],
+   "pokemon": [],
+   "encounters": [],
+   "groups": {}
+  },
+  {
+   "schemaVersion": 1,
    "eventId": "w-giratina-altered-forme-in-5-star-raid-battles",
    "aliases": [],
    "family": "other",
@@ -106731,8 +107376,8 @@
      "end": "2027-01-16"
     },
     "imageReviewed": true,
-    "contentHash": "2648592b88bdb896ab0c0b47b4e6c44284d4a9048f0411ac49403b6211b850a8",
-    "revision": 7,
+    "contentHash": "1404a318895bd5fca3ade31a845f8b31c5e30827be2178bfc32ea27f175ba507",
+    "revision": 8,
     "amended": false,
     "native": false,
     "collection": "world-events"
@@ -106823,7 +107468,7 @@
       "start": "2027-01-16T14:00:00.000",
       "end": "2027-01-16T17:00:00.000"
      },
-     "checkedAt": "2026-12-17"
+     "checkedAt": "2026-12-18"
     },
     {
      "task": "Catch 5 Pokémon while in a Party",
@@ -106856,7 +107501,7 @@
       "start": "2027-01-16T14:00:00.000",
       "end": "2027-01-16T17:00:00.000"
      },
-     "checkedAt": "2026-12-17"
+     "checkedAt": "2026-12-18"
     },
     {
      "task": "Catch 50 Pokémon",
@@ -106889,7 +107534,7 @@
       "start": "2027-01-16T14:00:00.000",
       "end": "2027-01-16T17:00:00.000"
      },
-     "checkedAt": "2026-12-17"
+     "checkedAt": "2026-12-18"
     },
     {
      "text": "Check in at a Community Ambassador meetup to unlock Timed Research that rewards Charcadet encounters with a Special Background and premium items. Find a nearby meetup on the Pokémon GO event map .",
@@ -107156,8 +107801,8 @@
      "end": "2027-01-02"
     },
     "imageReviewed": true,
-    "contentHash": "03baa5b468f42172bd52e5cb5ec8717861c01cd0b12002f744d818d57ba79901",
-    "revision": 7,
+    "contentHash": "2060a430c1679a6bafe2363636dc161a1510b4c4aa285e84125920b1d915cca9",
+    "revision": 8,
     "amended": false,
     "native": false,
     "collection": "world-events"
@@ -107238,7 +107883,7 @@
       "start": "2027-01-02T14:00:00.000",
       "end": "2027-01-02T17:00:00.000"
      },
-     "checkedAt": "2026-12-17"
+     "checkedAt": "2026-12-18"
     },
     {
      "task": "Catch 5 Pokémon while in a Party",
@@ -107271,7 +107916,7 @@
       "start": "2027-01-02T14:00:00.000",
       "end": "2027-01-02T17:00:00.000"
      },
-     "checkedAt": "2026-12-17"
+     "checkedAt": "2026-12-18"
     },
     {
      "task": "Catch 50 Pokémon",
@@ -107304,7 +107949,7 @@
       "start": "2027-01-02T14:00:00.000",
       "end": "2027-01-02T17:00:00.000"
      },
-     "checkedAt": "2026-12-17"
+     "checkedAt": "2026-12-18"
     },
     {
      "text": "Event-themed Field Research can reward Stardust, Great Balls, Treecko encounters, and more. Some Treecko encounters may feature a Special Background.",
@@ -115268,7 +115913,7 @@
      "end": "2027-04-11"
     },
     "contentHash": "e8a9bcdb51ead694a9b4b4c1f18e8cdc33e8f4cbc20ab56ff7432fae2298b7ea",
-    "revision": 369,
+    "revision": 371,
     "amended": true,
     "native": false,
     "collection": "world-events"

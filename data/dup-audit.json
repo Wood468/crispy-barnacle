@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-17T23:57:52.244Z",
- "worldSnapshotUpdated": "2026-12-17T23:57:50.194Z",
+ "updated": "2026-12-18T05:58:30.800Z",
+ "worldSnapshotUpdated": "2026-12-18T05:58:28.657Z",
  "applied": true,
  "joinedThisRun": [
   {
@@ -132,6 +132,25 @@
     "list": "world"
    },
    "why": "dates fit and 1 shared word"
+  },
+  {
+   "a": {
+    "id": "w-gigantamax-inteleon-returns-in-a-special-max-battl",
+    "name": "Gigantamax Inteleon returns in a special Max Battle event",
+    "place": "",
+    "start": "2027-01-17",
+    "end": "2028-01-16",
+    "list": "world"
+   },
+   "b": {
+    "id": "w-max-battle-day-january",
+    "name": "Max Battle Day January",
+    "place": "",
+    "start": "2027-01-23",
+    "end": "2027-01-23",
+    "list": "world"
+   },
+   "why": "dates fit and 2 shared words"
   }
  ],
  "odd": []

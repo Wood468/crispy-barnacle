@@ -1,11 +1,11 @@
 {
- "runAt": "2026-12-17T23:57:50.196Z",
+ "runAt": "2026-12-18T05:58:28.659Z",
  "artworkCoverage": {
-  "selected": 57,
+  "selected": 58,
   "missing": 94,
   "legacyUnattributed": 2,
   "bySource": {
-   "Pokémon GO (official)": 40,
+   "Pokémon GO (official)": 41,
    "Leek Duck": 17
   },
   "missingEvents": [
@@ -283,17 +283,17 @@
     ]
    },
    {
-    "id": "leekduck:shadow-palkia-in-shadow-raids-january-2027",
-    "name": "Shadow Palkia in Shadow Raids",
-    "sources": [
-     "https://leekduck.com/events/shadow-palkia-in-shadow-raids-january-2027/"
-    ]
-   },
-   {
     "id": "leekduck:raidhour20261216",
     "name": "Ho-Oh Raid Hour - Leek Duck | Pokémon GO News and Resources",
     "sources": [
      "https://leekduck.com/events/raidhour20261216/"
+    ]
+   },
+   {
+    "id": "leekduck:shadow-palkia-in-shadow-raids-january-2027",
+    "name": "Shadow Palkia in Shadow Raids",
+    "sources": [
+     "https://leekduck.com/events/shadow-palkia-in-shadow-raids-january-2027/"
     ]
    },
    {
@@ -680,24 +680,23 @@
    "error": ""
   },
   "leekduck": {
-   "listed": 66,
+   "listed": 67,
    "error": ""
   },
   "hub": {
-   "listed": 9,
+   "listed": 10,
    "error": ""
   }
  },
  "pagesRead": 80,
- "events": 153,
+ "events": 154,
  "worldEvents": 83,
- "worldSnapshotUpdated": "2026-12-17T23:57:50.194Z",
+ "worldSnapshotUpdated": "2026-12-18T05:58:28.657Z",
  "worldIds": [
   "w-pokemon-fossil-museum-2026",
   "w-pok-mon-fossil-museum-2026",
   "w-pokemon-jet-red-collaboration-event",
   "w-pok-mon-jet-red-collaboration",
-  "w-pokemon-x-adidas",
   "w-pok-mon-30th-anniversary-mall-exploration-sm-mall-",
   "w-pok-mon-30th-anniversary-mall-exploration-ombak-kl",
   "w-pok-mon-go-partners-with-the-european-space-agency",
@@ -761,6 +760,7 @@
   "w-choose-your-path-daydream-destinations",
   "w-pok-mon-30th-anniversary-mall-exploration-sm-marik",
   "w-january-communityday2027",
+  "w-gigantamax-inteleon-returns-in-a-special-max-battl",
   "w-gone-fishing",
   "w-pok-xciting-manila",
   "w-pok-mon-run-30-hong-kong",
@@ -881,6 +881,11 @@
   },
   {
    "source": "official",
+   "title": "Gigantamax Inteleon returns in a special Max Battle event.",
+   "url": "https://pokemongo.com/news/gmax-inteleon-returns/"
+  },
+  {
+   "source": "official",
    "title": "A chilling spectral presence arrives for Froslass Super Mega Raid Day!",
    "url": "https://pokemongo.com/news/froslass-super-mega-raid-day-2027/"
   },
@@ -918,11 +923,6 @@
    "source": "official",
    "title": "This weekend only! Log in November 6–8 for free Timed Research featuring Gigantamax Machamp!",
    "url": "https://pokemongo.com/news/gowildarea-2026-timed-research/"
-  },
-  {
-   "source": "official",
-   "title": "Friday experience update for Pokémon GO Wild Area: Mexico City",
-   "url": "https://pokemongo.com/news/gowildarea-mexicocity-friday-update/"
   },
   {
    "source": "leekduck",
@@ -1302,12 +1302,16 @@
   "canonicalLinks": {
    "publication": "staging-only",
    "eligiblePages": 52,
-   "linkedPages": 51,
-   "unlinkedPages": 1,
+   "linkedPages": 50,
+   "unlinkedPages": 2,
    "ambiguousPages": 0,
    "duplicatePages": 0,
    "rejectedPages": 0,
    "unlinkedExamples": [
+    {
+     "sourceUrl": "https://leekduck.com/events/gigantamax-inteleon-max-battle-day-makeup",
+     "expectedAlias": "leekduck:gigantamax-inteleon-max-battle-day-makeup"
+    },
     {
      "sourceUrl": "https://leekduck.com/events/raidhour20261216",
      "expectedAlias": "leekduck:raidhour20261216"
@@ -1497,7 +1501,7 @@
     }
    ],
    "normalizedCounts": {
-    "events": 51,
+    "events": 50,
     "benefits": 1,
     "featuredMoves": 0,
     "researchPrograms": 34,

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T23:57:50.196Z",
+ "updated": "2026-12-18T05:58:28.659Z",
  "events": {
   "splash26": {
    "name": "Summer Splash (Southern Hemisphere)",
@@ -9,10 +9,10 @@
     "sourceUrl": "https://pokemongo.com/news/pokemon-go-summer-splash-2026/",
     "imageUrl": "https://lh3.googleusercontent.com/wNlWlc2KImF4pv2E5qTwSfMtnb0A8SXVv5uitCB9hNLgUg_tam2YMpIJOpKMSKw6nB6Gsig2WB5NbR8ZBhyds86qfxn4yLxIaxu9Yzrd0FE",
     "checkedFor": "Summer Splash (Southern Hemisphere)",
-    "checkedAt": "2026-12-17",
-    "retrievedAt": "2026-12-17T23:57:50.196Z"
+    "checkedAt": "2026-12-18",
+    "retrievedAt": "2026-12-18T05:58:28.659Z"
    },
-   "updated": "2026-12-17T23:57:50.196Z",
+   "updated": "2026-12-18T05:58:28.659Z",
    "sources": [
     {
      "id": "official",
@@ -152,10 +152,10 @@
     "sourceUrl": "https://pokemongo.com/news/chingling-hatch-day-2026/",
     "imageUrl": "https://lh3.googleusercontent.com/sZJXGjNoOv3jl5JryL0kTYFfESB9_OMRJ7EKIclRgWr1p5lBtA7vGXsj2Zh1L6wexO7wV43p9rzaQp0ynMCanCDfshlgN6G4GNr9i_WiQ4rZ",
     "checkedFor": "Chingling Hatch Day",
-    "checkedAt": "2026-12-17",
-    "retrievedAt": "2026-12-17T23:57:50.196Z"
+    "checkedAt": "2026-12-18",
+    "retrievedAt": "2026-12-18T05:58:28.659Z"
    },
-   "updated": "2026-12-17T23:57:50.196Z",
+   "updated": "2026-12-18T05:58:28.659Z",
    "sources": [
     {
      "id": "official",
@@ -516,10 +516,10 @@
     "sourceUrl": "https://pokemongo.com/news/winter-holiday-2026/",
     "imageUrl": "https://lh3.googleusercontent.com/DeMWFKDLWkSmVTJCesyqs8nOdymfEpd9mB2nsdCZHHun8SIu8K7zjt7rFVv6KEsiLG5ntO924dy1t8ty96N31ERL4oIxzehGYmkhBrBTWQ",
     "checkedFor": "Winter Holiday",
-    "checkedAt": "2026-12-17",
-    "retrievedAt": "2026-12-17T23:57:50.196Z"
+    "checkedAt": "2026-12-18",
+    "retrievedAt": "2026-12-18T05:58:28.659Z"
    },
-   "updated": "2026-12-17T23:57:50.196Z",
+   "updated": "2026-12-18T05:58:28.659Z",
    "sources": [
     {
      "id": "official",
@@ -1243,10 +1243,10 @@
     "sourceUrl": "https://pokemongo.com/news/clone-special-raid-day-2026/",
     "imageUrl": "https://lh3.googleusercontent.com/aG9yK7gdGOfhtN-f24ejvJ5EnURdM8-aIBflBnO1Zt7iOm4sbKtMj06Duu9YO5UEh87wZMZFGhtaHkbU8CB9HS7I30hu8hXGG8DCXkTvTrEb",
     "checkedFor": "Clone Special Raid Day",
-    "checkedAt": "2026-12-17",
-    "retrievedAt": "2026-12-17T23:57:50.196Z"
+    "checkedAt": "2026-12-18",
+    "retrievedAt": "2026-12-18T05:58:28.659Z"
    },
-   "updated": "2026-12-17T23:57:50.196Z",
+   "updated": "2026-12-18T05:58:28.659Z",
    "sources": [
     {
      "id": "official",
@@ -1656,16 +1656,22 @@
     "sourceUrl": "https://pokemongo.com/news/gigantamax-inteleon-max-battle-day-2026/",
     "imageUrl": "https://lh3.googleusercontent.com/888Loq1T5DFCRDq3sK8yLv4eGMtc4A27YQ52O4aTy9epQ0jefToZtmmOWQHg_THwPQtPsj9pVyxl2rXK0Tp-7lCJII4ejpCyH862C_8ifZQ",
     "checkedFor": "Gigantamax Inteleon Max Battle Day",
-    "checkedAt": "2026-12-17",
-    "retrievedAt": "2026-12-17T23:57:50.196Z"
+    "checkedAt": "2026-12-18",
+    "retrievedAt": "2026-12-18T05:58:28.659Z"
    },
-   "updated": "2026-12-17T23:57:50.196Z",
+   "updated": "2026-12-18T05:58:28.659Z",
    "sources": [
     {
      "id": "official",
      "name": "Pokémon GO (official)",
      "trust": "official",
      "url": "https://pokemongo.com/news/gigantamax-inteleon-max-battle-day-2026/"
+    },
+    {
+     "id": "leekduck",
+     "name": "Leek Duck",
+     "trust": "community",
+     "url": "https://leekduck.com/events/gigantamax-inteleon-max-battle-day-makeup/"
     },
     {
      "id": "leekduck",
@@ -1679,10 +1685,12 @@
      {
       "text": "The following bonuses will be active during the event.",
       "sources": [
-       "official"
+       "official",
+       "leekduck"
       ],
       "urls": [
-       "https://pokemongo.com/news/gigantamax-inteleon-max-battle-day-2026/"
+       "https://pokemongo.com/news/gigantamax-inteleon-max-battle-day-2026/",
+       "https://leekduck.com/events/gigantamax-inteleon-max-battle-day-makeup/"
       ],
       "status": "official"
      },
@@ -1791,10 +1799,12 @@
      {
       "text": "Gigantamax Inteleon",
       "sources": [
-       "official"
+       "official",
+       "leekduck"
       ],
       "urls": [
-       "https://pokemongo.com/news/gigantamax-inteleon-max-battle-day-2026/"
+       "https://pokemongo.com/news/gigantamax-inteleon-max-battle-day-2026/",
+       "https://leekduck.com/events/gigantamax-inteleon-max-battle-day-makeup/"
       ],
       "status": "official"
      }
@@ -1829,6 +1839,36 @@
        "https://pokemongo.com/news/gigantamax-inteleon-max-battle-day-2026/"
       ],
       "status": "official"
+     },
+     {
+      "text": "Gigantamax Inteleon returns on Sunday, January 17, 2027, from 2:00 p.m. to 5:00 p.m. local time . This makeup event is only available in time zones from GMT+8 through GMT+14 .",
+      "sources": [
+       "leekduck"
+      ],
+      "urls": [
+       "https://leekduck.com/events/gigantamax-inteleon-max-battle-day-makeup/"
+      ],
+      "status": "single"
+     },
+     {
+      "text": "Pokémon GO announced this makeup event after technical issues affected Trainers during the December 5 Max Battle Day .",
+      "sources": [
+       "leekduck"
+      ],
+      "urls": [
+       "https://leekduck.com/events/gigantamax-inteleon-max-battle-day-makeup/"
+      ],
+      "status": "single"
+     },
+     {
+      "text": "The daily Remote Raid limit increases from 10 to 20 from Saturday, January 16, at 4:00 p.m. to Sunday, January 17, at 1:00 a.m. PST (GMT−8) .",
+      "sources": [
+       "leekduck"
+      ],
+      "urls": [
+       "https://leekduck.com/events/gigantamax-inteleon-max-battle-day-makeup/"
+      ],
+      "status": "single"
      },
      {
       "text": "The Gigantamax Inteleon Max Battle Day event will take place on December 5, 2026 from 2 pm to 5 pm local time.",
@@ -1894,6 +1934,16 @@
        "https://pokemongo.com/news/gigantamax-inteleon-max-battle-day-2026/"
       ],
       "status": "official"
+     },
+     {
+      "text": "Gigantamax Inteleon returns to six-star Max Battles at Power Spots. If you’re lucky, you may encounter a Shiny one!",
+      "sources": [
+       "leekduck"
+      ],
+      "urls": [
+       "https://leekduck.com/events/gigantamax-inteleon-max-battle-day-makeup/"
+      ],
+      "status": "single"
      },
      {
       "text": "Shiny Gigantamax Inteleon will be released with the start of the event.",
@@ -1998,28 +2048,62 @@
        "https://pokemongo.com/news/gigantamax-inteleon-max-battle-day-2026/"
       ],
       "status": "official"
+     },
+     {
+      "text": "Trainers in affected regions who bought a ticket for the original event will automatically receive the same ticket, Timed Research, and bonuses for the makeup event. No new tickets will be available for purchase.",
+      "sources": [
+       "leekduck"
+      ],
+      "urls": [
+       "https://leekduck.com/events/gigantamax-inteleon-max-battle-day-makeup/"
+      ],
+      "status": "single"
      }
     ],
     "dates": [
      {
       "text": "Saturday, December 5, 2026, from 2:00 p.m. to 5:00 p.m. local time",
       "sources": [
-       "official"
+       "official",
+       "leekduck"
       ],
       "urls": [
-       "https://pokemongo.com/news/gigantamax-inteleon-max-battle-day-2026/"
+       "https://pokemongo.com/news/gigantamax-inteleon-max-battle-day-2026/",
+       "https://leekduck.com/events/gigantamax-inteleon-max-battle-day-makeup/"
       ],
       "status": "official"
      },
      {
       "text": "From December 4 at 4:00 p.m. to December 5 at 8:00 p.m. PST (GMT −8), the daily Remote Raid limit will increase from 10 to 20",
       "sources": [
-       "official"
+       "official",
+       "leekduck"
       ],
       "urls": [
-       "https://pokemongo.com/news/gigantamax-inteleon-max-battle-day-2026/"
+       "https://pokemongo.com/news/gigantamax-inteleon-max-battle-day-2026/",
+       "https://leekduck.com/events/gigantamax-inteleon-max-battle-day-makeup/"
       ],
       "status": "official"
+     },
+     {
+      "text": "Gigantamax Inteleon returns on Sunday, January 17, 2027, from 2:00 p.m. to 5:00 p.m. local time . This makeup event is only available in time zones from GMT+8 through GMT+14 .",
+      "sources": [
+       "leekduck"
+      ],
+      "urls": [
+       "https://leekduck.com/events/gigantamax-inteleon-max-battle-day-makeup/"
+      ],
+      "status": "single"
+     },
+     {
+      "text": "From midnight to 5:00 p.m. local time on January 17, collect all available Max Particles in the Nearby menu to activate these bonuses.",
+      "sources": [
+       "leekduck"
+      ],
+      "urls": [
+       "https://leekduck.com/events/gigantamax-inteleon-max-battle-day-makeup/"
+      ],
+      "status": "single"
      },
      {
       "text": "The Gigantamax Inteleon Max Battle Day event will take place on December 5, 2026 from 2 pm to 5 pm local time.",
@@ -2070,10 +2154,10 @@
     "sourceUrl": "https://pokemongo.com/news/pokemon-champions-celebration-event-2026/",
     "imageUrl": "https://lh3.googleusercontent.com/9c67O7XVZjVfvANIgmgMm2lqhIXp_5UGC1sYS9TAVvhbzBsE59bsRSS6nR-DSoqylugJSXcvX6RGZvpTRUG5CiL-B1vFOyj9JO4Gq3muoAJW",
     "checkedFor": "Pokémon Champions Celebration",
-    "checkedAt": "2026-12-17",
-    "retrievedAt": "2026-12-17T23:57:50.196Z"
+    "checkedAt": "2026-12-18",
+    "retrievedAt": "2026-12-18T05:58:28.659Z"
    },
-   "updated": "2026-12-17T23:57:50.196Z",
+   "updated": "2026-12-18T05:58:28.659Z",
    "sources": [
     {
      "id": "official",
@@ -3273,10 +3357,10 @@
     "sourceUrl": "https://pokemongo.com/news/tropical-paradise-2026/",
     "imageUrl": "https://lh3.googleusercontent.com/Xm5QFepUKlbitWVqkoEagfdpPBIe5aUjss60XUhm906VD8qBcckn4LeWbbgCf_wuVyMwbMgIeeO66cxrGEhT-niFpxq-_ASpDHP5eJDtitg",
     "checkedFor": "Tropical Paradise",
-    "checkedAt": "2026-12-17",
-    "retrievedAt": "2026-12-17T23:57:50.196Z"
+    "checkedAt": "2026-12-18",
+    "retrievedAt": "2026-12-18T05:58:28.659Z"
    },
-   "updated": "2026-12-17T23:57:50.196Z",
+   "updated": "2026-12-18T05:58:28.659Z",
    "sources": [
     {
      "id": "official",
@@ -4561,10 +4645,10 @@
     "sourceUrl": "https://pokemongo.com/news/choose-your-path-daydream-destinations-2026/",
     "imageUrl": "https://lh3.googleusercontent.com/FxWwk2TaiBOgUxK6N306DVGMjaVykMUeRbWLiJUZbVLj8AtM-peHHwQXJXkxXX3biiFhJEooI2-sggHgyPsH2pGYKpYGSHkaNROajEIgtkpR",
     "checkedFor": "Choose Your Path: Daydream Destinations (December)",
-    "checkedAt": "2026-12-17",
-    "retrievedAt": "2026-12-17T23:57:50.196Z"
+    "checkedAt": "2026-12-18",
+    "retrievedAt": "2026-12-18T05:58:28.659Z"
    },
-   "updated": "2026-12-17T23:57:50.196Z",
+   "updated": "2026-12-18T05:58:28.659Z",
    "sources": [
     {
      "id": "official",
@@ -4745,7 +4829,7 @@
       "start": "2026-12-15T10:00",
       "end": "2026-12-21T20:00"
      },
-     "checkedAt": "2026-12-17"
+     "checkedAt": "2026-12-18"
     },
     {
      "task": "Explore 1 km",
@@ -4776,7 +4860,7 @@
       "start": "2026-12-15T10:00",
       "end": "2026-12-21T20:00"
      },
-     "checkedAt": "2026-12-17"
+     "checkedAt": "2026-12-18"
     },
     {
      "task": "Make 5 Nice Throws",
@@ -4807,7 +4891,7 @@
       "start": "2026-12-15T10:00",
       "end": "2026-12-21T20:00"
      },
-     "checkedAt": "2026-12-17"
+     "checkedAt": "2026-12-18"
     }
    ],
    "pokemon": [],
@@ -4823,10 +4907,10 @@
     "sourceUrl": "https://pokemongo.com/news/go-pass-december-2026/",
     "imageUrl": "https://lh3.googleusercontent.com/mfgxi9NslcfD0zP17URCKOyJwMcOvr4gYcE4wrUcY9x39lAEulq2tk3PmP5y4Y0Eyw3rStlot29OuCgzXE7cp2uLTjWAw3ubXkeV-uianA0",
     "checkedFor": "GO Pass: December",
-    "checkedAt": "2026-12-17",
-    "retrievedAt": "2026-12-17T23:57:50.196Z"
+    "checkedAt": "2026-12-18",
+    "retrievedAt": "2026-12-18T05:58:28.659Z"
    },
-   "updated": "2026-12-17T23:57:50.196Z",
+   "updated": "2026-12-18T05:58:28.659Z",
    "sources": [
     {
      "id": "official",
@@ -6207,10 +6291,10 @@
     "sourceUrl": "https://pokemongo.com/news/community-day-december-2026/",
     "imageUrl": "https://lh3.googleusercontent.com/U20hOVDIiWk8lDJuVvR9R_xUJyzaeFnc7cgploqPDPd_mmekMRr-Dg0S3wcKbrTg9rUr3ncm7jOBjiTBr-usJM6vXVY9CTIk8JFZC9vjDQ",
     "checkedFor": "December Community Day",
-    "checkedAt": "2026-12-17",
-    "retrievedAt": "2026-12-17T23:57:50.196Z"
+    "checkedAt": "2026-12-18",
+    "retrievedAt": "2026-12-18T05:58:28.659Z"
    },
-   "updated": "2026-12-17T23:57:50.196Z",
+   "updated": "2026-12-18T05:58:28.659Z",
    "sources": [
     {
      "id": "official",
@@ -7287,7 +7371,7 @@
    "name": "Minior Showers: Geminids",
    "image": null,
    "imageProvenance": null,
-   "updated": "2026-12-17T23:57:50.196Z",
+   "updated": "2026-12-18T05:58:28.659Z",
    "sources": [
     {
      "id": "leekduck",
@@ -7432,7 +7516,7 @@
    "name": "Bergmite Spotlight Hour",
    "image": null,
    "imageProvenance": null,
-   "updated": "2026-12-17T23:57:50.196Z",
+   "updated": "2026-12-18T05:58:28.659Z",
    "sources": [
     {
      "id": "leekduck",
@@ -7497,7 +7581,7 @@
    "name": "Dynamax Alolan Sandshrew during Max Monday",
    "image": null,
    "imageProvenance": null,
-   "updated": "2026-12-17T23:57:50.196Z",
+   "updated": "2026-12-18T05:58:28.659Z",
    "sources": [
     {
      "id": "leekduck",
@@ -7602,7 +7686,7 @@
    "name": "Ho-Oh in 5-star Raid Battles",
    "image": null,
    "imageProvenance": null,
-   "updated": "2026-12-17T23:57:50.196Z",
+   "updated": "2026-12-18T05:58:28.659Z",
    "sources": [
     {
      "id": "leekduck",
@@ -7719,7 +7803,7 @@
    "name": "Mega Skarmory in Mega Raids",
    "image": null,
    "imageProvenance": null,
-   "updated": "2026-12-17T23:57:50.196Z",
+   "updated": "2026-12-18T05:58:28.659Z",
    "sources": [
     {
      "id": "leekduck",
@@ -7826,7 +7910,7 @@
    "name": "Lugia Raid Hour",
    "image": null,
    "imageProvenance": null,
-   "updated": "2026-12-17T23:57:50.196Z",
+   "updated": "2026-12-18T05:58:28.659Z",
    "sources": [
     {
      "id": "leekduck",
@@ -7881,7 +7965,7 @@
    "name": "Delibird Spotlight Hour",
    "image": null,
    "imageProvenance": null,
-   "updated": "2026-12-17T23:57:50.196Z",
+   "updated": "2026-12-18T05:58:28.659Z",
    "sources": [
     {
      "id": "leekduck",
@@ -7946,7 +8030,7 @@
    "name": "Holiday Gift Timed Research",
    "image": null,
    "imageProvenance": null,
-   "updated": "2026-12-17T23:57:50.196Z",
+   "updated": "2026-12-18T05:58:28.659Z",
    "sources": [
     {
      "id": "leekduck",
@@ -8011,7 +8095,7 @@
    "name": "Dynamax Magikarp during Max Monday",
    "image": null,
    "imageProvenance": null,
-   "updated": "2026-12-17T23:57:50.196Z",
+   "updated": "2026-12-18T05:58:28.659Z",
    "sources": [
     {
      "id": "leekduck",
@@ -8116,7 +8200,7 @@
    "name": "Lugia in 5-star Raid Battles",
    "image": null,
    "imageProvenance": null,
-   "updated": "2026-12-17T23:57:50.196Z",
+   "updated": "2026-12-18T05:58:28.659Z",
    "sources": [
     {
      "id": "leekduck",
@@ -8233,7 +8317,7 @@
    "name": "Mega Glalie in Mega Raids",
    "image": null,
    "imageProvenance": null,
-   "updated": "2026-12-17T23:57:50.196Z",
+   "updated": "2026-12-18T05:58:28.659Z",
    "sources": [
     {
      "id": "leekduck",
@@ -8340,7 +8424,7 @@
    "name": "Tornadus (Therian Forme), Thundurus (Therian Forme), and Landorus (Therian Forme) Raid Hour",
    "image": null,
    "imageProvenance": null,
-   "updated": "2026-12-17T23:57:50.196Z",
+   "updated": "2026-12-18T05:58:28.659Z",
    "sources": [
     {
      "id": "leekduck",
@@ -8373,7 +8457,7 @@
    "name": "Plusle and Minun Spotlight Hour",
    "image": null,
    "imageProvenance": null,
-   "updated": "2026-12-17T23:57:50.196Z",
+   "updated": "2026-12-18T05:58:28.659Z",
    "sources": [
     {
      "id": "leekduck",
@@ -8461,10 +8545,10 @@
     "sourceUrl": "https://leekduck.com/events/duolingo-timed-research-2026/",
     "imageUrl": "https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-11-17-duolingo-timed-research-2026/duolingo-timed-research-2026.jpg",
     "checkedFor": "Duolingo Timed Research",
-    "checkedAt": "2026-12-17",
-    "retrievedAt": "2026-12-17T23:57:50.196Z"
+    "checkedAt": "2026-12-18",
+    "retrievedAt": "2026-12-18T05:58:28.659Z"
    },
-   "updated": "2026-12-17T23:57:50.196Z",
+   "updated": "2026-12-18T05:58:28.659Z",
    "sources": [
     {
      "id": "leekduck",
@@ -8582,10 +8666,10 @@
     "sourceUrl": "https://leekduck.com/events/january-communitydayclassic2027/",
     "imageUrl": "https://cdn.leekduck.com/assets/img/events/article-images/2027/2027-01-02-january-communitydayclassic2027/treecko-community-day-classic.jpg",
     "checkedFor": "Treecko Community Day Classic",
-    "checkedAt": "2026-12-17",
-    "retrievedAt": "2026-12-17T23:57:50.196Z"
+    "checkedAt": "2026-12-18",
+    "retrievedAt": "2026-12-18T05:58:28.659Z"
    },
-   "updated": "2026-12-17T23:57:50.196Z",
+   "updated": "2026-12-18T05:58:28.659Z",
    "sources": [
     {
      "id": "leekduck",
@@ -8777,7 +8861,7 @@
       "start": "2027-01-02T14:00:00.000",
       "end": "2027-01-02T17:00:00.000"
      },
-     "checkedAt": "2026-12-17"
+     "checkedAt": "2026-12-18"
     },
     {
      "task": "Catch 5 Pokémon while in a Party",
@@ -8810,7 +8894,7 @@
       "start": "2027-01-02T14:00:00.000",
       "end": "2027-01-02T17:00:00.000"
      },
-     "checkedAt": "2026-12-17"
+     "checkedAt": "2026-12-18"
     },
     {
      "task": "Catch 50 Pokémon",
@@ -8843,7 +8927,7 @@
       "start": "2027-01-02T14:00:00.000",
       "end": "2027-01-02T17:00:00.000"
      },
-     "checkedAt": "2026-12-17"
+     "checkedAt": "2026-12-18"
     }
    ],
    "pokemon": [
@@ -8882,7 +8966,7 @@
    "name": "Earn XP Every Day",
    "image": null,
    "imageProvenance": null,
-   "updated": "2026-12-17T23:57:50.196Z",
+   "updated": "2026-12-18T05:58:28.659Z",
    "sources": [
     {
      "id": "leekduck",
@@ -8915,7 +8999,7 @@
    "name": "New Year's 2027",
    "image": null,
    "imageProvenance": null,
-   "updated": "2026-12-17T23:57:50.196Z",
+   "updated": "2026-12-18T05:58:28.659Z",
    "sources": [
     {
      "id": "leekduck",
@@ -9432,7 +9516,7 @@
    "name": "Dynamax Roggenrola during Max Monday",
    "image": null,
    "imageProvenance": null,
-   "updated": "2026-12-17T23:57:50.196Z",
+   "updated": "2026-12-18T05:58:28.659Z",
    "sources": [
     {
      "id": "leekduck",
@@ -9527,7 +9611,7 @@
    "name": "Shadow Dialga in Shadow Raids",
    "image": null,
    "imageProvenance": null,
-   "updated": "2026-12-17T23:57:50.196Z",
+   "updated": "2026-12-18T05:58:28.659Z",
    "sources": [
     {
      "id": "leekduck",
@@ -9614,7 +9698,7 @@
    "name": "Mega Falinks in Mega Raids",
    "image": null,
    "imageProvenance": null,
-   "updated": "2026-12-17T23:57:50.196Z",
+   "updated": "2026-12-18T05:58:28.659Z",
    "sources": [
     {
      "id": "leekduck",
@@ -9721,7 +9805,7 @@
    "name": "Tornadus, Thundurus, and Landorus (Therian Formes) in 5-star Raid Battles",
    "image": null,
    "imageProvenance": null,
-   "updated": "2026-12-17T23:57:50.196Z",
+   "updated": "2026-12-18T05:58:28.659Z",
    "sources": [
     {
      "id": "leekduck",
@@ -9906,7 +9990,7 @@
    "name": "Mega Latios Raid Hour",
    "image": null,
    "imageProvenance": null,
-   "updated": "2026-12-17T23:57:50.196Z",
+   "updated": "2026-12-18T05:58:28.659Z",
    "sources": [
     {
      "id": "leekduck",
@@ -9961,7 +10045,7 @@
    "name": "Machop Spotlight Hour",
    "image": null,
    "imageProvenance": null,
-   "updated": "2026-12-17T23:57:50.196Z",
+   "updated": "2026-12-18T05:58:28.659Z",
    "sources": [
     {
      "id": "leekduck",
@@ -10030,10 +10114,10 @@
     "sourceUrl": "https://leekduck.com/events/winter-marathon-warming-up-2027/",
     "imageUrl": "https://cdn.leekduck.com/assets/img/events/article-images/2027/2027-01-05-winter-marathon-warming-up-2027/winter-marathon-warming-up-2027.jpg",
     "checkedFor": "Winter Marathon: Warming Up",
-    "checkedAt": "2026-12-17",
-    "retrievedAt": "2026-12-17T23:57:50.196Z"
+    "checkedAt": "2026-12-18",
+    "retrievedAt": "2026-12-18T05:58:28.659Z"
    },
-   "updated": "2026-12-17T23:57:50.196Z",
+   "updated": "2026-12-18T05:58:28.659Z",
    "sources": [
     {
      "id": "leekduck",
@@ -10419,7 +10503,7 @@
    "name": "Dynamax Slowpoke during Max Monday",
    "image": null,
    "imageProvenance": null,
-   "updated": "2026-12-17T23:57:50.196Z",
+   "updated": "2026-12-18T05:58:28.659Z",
    "sources": [
     {
      "id": "leekduck",
@@ -10514,7 +10598,7 @@
    "name": "Mega Latios in Mega Raids",
    "image": null,
    "imageProvenance": null,
-   "updated": "2026-12-17T23:57:50.196Z",
+   "updated": "2026-12-18T05:58:28.659Z",
    "sources": [
     {
      "id": "leekduck",
@@ -10621,7 +10705,7 @@
    "name": "Mega Latias Raid Hour",
    "image": null,
    "imageProvenance": null,
-   "updated": "2026-12-17T23:57:50.196Z",
+   "updated": "2026-12-18T05:58:28.659Z",
    "sources": [
     {
      "id": "leekduck",
@@ -10676,7 +10760,7 @@
    "name": "Shroomish Spotlight Hour",
    "image": null,
    "imageProvenance": null,
-   "updated": "2026-12-17T23:57:50.196Z",
+   "updated": "2026-12-18T05:58:28.659Z",
    "sources": [
     {
      "id": "leekduck",
@@ -10745,10 +10829,10 @@
     "sourceUrl": "https://leekduck.com/events/pokemon-x-adidas-2026/",
     "imageUrl": "https://cdn.leekduck.com/assets/img/events/pokemon-x-adidas-2026.jpg",
     "checkedFor": "adidas × Pokémon Timed Research",
-    "checkedAt": "2026-12-17",
-    "retrievedAt": "2026-12-17T23:57:50.196Z"
+    "checkedAt": "2026-12-18",
+    "retrievedAt": "2026-12-18T05:58:28.659Z"
    },
-   "updated": "2026-12-17T23:57:50.196Z",
+   "updated": "2026-12-18T05:58:28.659Z",
    "sources": [
     {
      "id": "leekduck",
@@ -10858,10 +10942,10 @@
     "sourceUrl": "https://leekduck.com/events/january-communityday2027/",
     "imageUrl": "https://cdn.leekduck.com/assets/img/events/article-images/2027/2027-01-16-january-communityday2027/charcadet-community-day.jpg",
     "checkedFor": "Charcadet Community Day",
-    "checkedAt": "2026-12-17",
-    "retrievedAt": "2026-12-17T23:57:50.196Z"
+    "checkedAt": "2026-12-18",
+    "retrievedAt": "2026-12-18T05:58:28.659Z"
    },
-   "updated": "2026-12-17T23:57:50.196Z",
+   "updated": "2026-12-18T05:58:28.659Z",
    "sources": [
     {
      "id": "leekduck",
@@ -11103,7 +11187,7 @@
       "start": "2027-01-16T14:00:00.000",
       "end": "2027-01-16T17:00:00.000"
      },
-     "checkedAt": "2026-12-17"
+     "checkedAt": "2026-12-18"
     },
     {
      "task": "Catch 5 Pokémon while in a Party",
@@ -11136,7 +11220,7 @@
       "start": "2027-01-16T14:00:00.000",
       "end": "2027-01-16T17:00:00.000"
      },
-     "checkedAt": "2026-12-17"
+     "checkedAt": "2026-12-18"
     },
     {
      "task": "Catch 50 Pokémon",
@@ -11169,7 +11253,7 @@
       "start": "2027-01-16T14:00:00.000",
       "end": "2027-01-16T17:00:00.000"
      },
-     "checkedAt": "2026-12-17"
+     "checkedAt": "2026-12-18"
     }
    ],
    "pokemon": [
@@ -11208,7 +11292,7 @@
    "name": "Choose Your Path: Daydream Destinations (January 12, 2027)",
    "image": null,
    "imageProvenance": null,
-   "updated": "2026-12-17T23:57:50.196Z",
+   "updated": "2026-12-18T05:58:28.659Z",
    "sources": [
     {
      "id": "leekduck",
@@ -11252,7 +11336,7 @@
    "name": "Dynamax Mareanie during Max Monday",
    "image": null,
    "imageProvenance": null,
-   "updated": "2026-12-17T23:57:50.196Z",
+   "updated": "2026-12-18T05:58:28.659Z",
    "sources": [
     {
      "id": "leekduck",
@@ -11347,7 +11431,7 @@
    "name": "Mega Latias in Mega Raids",
    "image": null,
    "imageProvenance": null,
-   "updated": "2026-12-17T23:57:50.196Z",
+   "updated": "2026-12-18T05:58:28.659Z",
    "sources": [
     {
      "id": "leekduck",
@@ -11454,7 +11538,7 @@
    "name": "Raikou, Entei, and Suicune Raid Hour",
    "image": null,
    "imageProvenance": null,
-   "updated": "2026-12-17T23:57:50.196Z",
+   "updated": "2026-12-18T05:58:28.659Z",
    "sources": [
     {
      "id": "leekduck",
@@ -11509,7 +11593,7 @@
    "name": "Goldeen, Remoraid, and Finneon Spotlight Hour",
    "image": null,
    "imageProvenance": null,
-   "updated": "2026-12-17T23:57:50.196Z",
+   "updated": "2026-12-18T05:58:28.659Z",
    "sources": [
     {
      "id": "leekduck",
@@ -11623,7 +11707,7 @@
    "name": "Max Battle Day",
    "image": null,
    "imageProvenance": null,
-   "updated": "2026-12-17T23:57:50.196Z",
+   "updated": "2026-12-18T05:58:28.659Z",
    "sources": [
     {
      "id": "leekduck",
@@ -11678,7 +11762,7 @@
    "name": "Gone Fishing",
    "image": null,
    "imageProvenance": null,
-   "updated": "2026-12-17T23:57:50.196Z",
+   "updated": "2026-12-18T05:58:28.659Z",
    "sources": [
     {
      "id": "leekduck",
@@ -11722,7 +11806,7 @@
    "name": "Dynamax Trapinch during Max Monday",
    "image": null,
    "imageProvenance": null,
-   "updated": "2026-12-17T23:57:50.196Z",
+   "updated": "2026-12-18T05:58:28.659Z",
    "sources": [
     {
      "id": "leekduck",
@@ -11817,7 +11901,7 @@
    "name": "Mega Mawile in Mega Raids",
    "image": null,
    "imageProvenance": null,
-   "updated": "2026-12-17T23:57:50.196Z",
+   "updated": "2026-12-18T05:58:28.659Z",
    "sources": [
     {
      "id": "leekduck",
@@ -11903,7 +11987,7 @@
    "name": "Raikou, Entei, and Suicune in 5-star Raid Battles",
    "image": null,
    "imageProvenance": null,
-   "updated": "2026-12-17T23:57:50.196Z",
+   "updated": "2026-12-18T05:58:28.659Z",
    "sources": [
     {
      "id": "leekduck",
@@ -12048,7 +12132,7 @@
    "name": "Reshiram Raid Hour",
    "image": null,
    "imageProvenance": null,
-   "updated": "2026-12-17T23:57:50.196Z",
+   "updated": "2026-12-18T05:58:28.659Z",
    "sources": [
     {
      "id": "leekduck",
@@ -12103,7 +12187,7 @@
    "name": "Stunky Spotlight Hour",
    "image": null,
    "imageProvenance": null,
-   "updated": "2026-12-17T23:57:50.196Z",
+   "updated": "2026-12-18T05:58:28.659Z",
    "sources": [
     {
      "id": "leekduck",
@@ -12168,7 +12252,7 @@
    "name": "Super Mega Raid Day",
    "image": null,
    "imageProvenance": null,
-   "updated": "2026-12-17T23:57:50.196Z",
+   "updated": "2026-12-18T05:58:28.659Z",
    "sources": [
     {
      "id": "leekduck",
@@ -12223,7 +12307,7 @@
    "name": "Choose Your Path: Daydream Destinations (January 26, 2027)",
    "image": null,
    "imageProvenance": null,
-   "updated": "2026-12-17T23:57:50.196Z",
+   "updated": "2026-12-18T05:58:28.659Z",
    "sources": [
     {
      "id": "leekduck",
@@ -12263,75 +12347,10 @@
    "activities": [],
    "encounterConflicts": []
   },
-  "leekduck:shadow-palkia-in-shadow-raids-january-2027": {
-   "name": "Shadow Palkia in Shadow Raids",
-   "image": null,
-   "imageProvenance": null,
-   "updated": "2026-12-17T23:57:50.196Z",
-   "sources": [
-    {
-     "id": "leekduck",
-     "name": "Leek Duck",
-     "trust": "community",
-     "url": "https://leekduck.com/events/shadow-palkia-in-shadow-raids-january-2027/"
-    }
-   ],
-   "fields": {
-    "bonuses": [],
-    "featured": [],
-    "raids": [
-     {
-      "text": "Shadow Palkia will appear in five-star Shadow Raids from January 6, 2027 through February 2, 2027.",
-      "sources": [
-       "leekduck"
-      ],
-      "urls": [
-       "https://leekduck.com/events/shadow-palkia-in-shadow-raids-january-2027/"
-      ],
-      "status": "single"
-     }
-    ],
-    "eggs": [],
-    "research": [],
-    "shiny": [],
-    "moves": [],
-    "costumes": [],
-    "tickets": [],
-    "dates": []
-   },
-   "conflicts": [],
-   "gaps": [],
-   "researchTasks": [],
-   "pokemon": [
-    {
-     "key": "484:base:none",
-     "speciesId": "484",
-     "formId": null,
-     "costumeId": null,
-     "shiny": "unknown",
-     "assetKey": null,
-     "name": "Palkia",
-     "label": null,
-     "debut": null,
-     "boostedShiny": null,
-     "collectionName": "Palkia"
-    }
-   ],
-   "encounters": [
-    {
-     "identityKey": "484:base:none",
-     "method": "raid",
-     "activityId": "main",
-     "access": "unknown"
-    }
-   ],
-   "activities": [],
-   "encounterConflicts": []
-  },
   "official:pikachus-indonesia-journey-2026": {
    "name": "Celebrate Pikachu’s Indonesia Journey with Pikachu wearing a batik shirt, Eevee, and Meltan!",
    "researchTasks": [],
-   "updated": "2026-12-17T23:57:50.196Z",
+   "updated": "2026-12-18T05:58:28.659Z",
    "sources": [
     {
      "id": "official",
@@ -12346,8 +12365,8 @@
     "sourceUrl": "https://pokemongo.com/news/pikachus-indonesia-journey-2026/",
     "imageUrl": "https://lh3.googleusercontent.com/yWZX8ddRbxeq2Ct97-2ShQ5KociALS5fNZPXNmpCE9aDz4AnsvGUh4rZkHaW5surKjxRMjTCOBdS1aTPAeZ-UJ3IZJ1bAGA1on_bzY5E1A",
     "checkedFor": "Celebrate Pikachu’s Indonesia Journey with Pikachu wearing a batik shirt, Eevee, and Meltan!",
-    "checkedAt": "2026-12-17",
-    "retrievedAt": "2026-12-17T23:57:50.196Z"
+    "checkedAt": "2026-12-18",
+    "retrievedAt": "2026-12-18T05:58:28.659Z"
    },
    "fields": {
     "bonuses": [
@@ -12894,7 +12913,7 @@
   "official:2026_ana_blue": {
    "name": "Celebrate the launch of the Blue Pokémon Jet: Take flight on a new adventure through the ANA and Pokémon GO partnership!",
    "researchTasks": [],
-   "updated": "2026-12-17T23:57:50.196Z",
+   "updated": "2026-12-18T05:58:28.659Z",
    "sources": [
     {
      "id": "official",
@@ -12909,8 +12928,8 @@
     "sourceUrl": "https://pokemongo.com/news/2026_ana_blue/",
     "imageUrl": "https://lh3.googleusercontent.com/Jld2IxLcGvx_Pm6Zm5pz5zr6Td6kwfeN8-FrP8HKXUk1mlYRSbdAjNwvqq4VkYIuZ6c79alLPHTH0YrDF1AZX1USaSjfi1ZR1h1wUmMns40",
     "checkedFor": "Celebrate the launch of the Blue Pokémon Jet: Take flight on a new adventure through the ANA and Pokémon GO partnership!",
-    "checkedAt": "2026-12-17",
-    "retrievedAt": "2026-12-17T23:57:50.196Z"
+    "checkedAt": "2026-12-18",
+    "retrievedAt": "2026-12-18T05:58:28.659Z"
    },
    "fields": {
     "bonuses": [],
@@ -13008,7 +13027,7 @@
   "official:pokemon-run-30-2026": {
    "name": "Ready, set, GO! Join the Pokémon RUN 30 event near you!",
    "researchTasks": [],
-   "updated": "2026-12-17T23:57:50.196Z",
+   "updated": "2026-12-18T05:58:28.659Z",
    "sources": [
     {
      "id": "official",
@@ -13023,8 +13042,8 @@
     "sourceUrl": "https://pokemongo.com/news/pokemon-run-30-2026/",
     "imageUrl": "https://lh3.googleusercontent.com/c7e36ASB48bmKd_kOL4e61NU9Y3EPaXd0xmQJldeDAa9zn-W9CSwx6Taf_ENgLcx8K7RE3yP62zaLqwkUSACC6GUcEua_kus5gsm_xoljQ",
     "checkedFor": "Ready, set, GO! Join the Pokémon RUN 30 event near you!",
-    "checkedAt": "2026-12-17",
-    "retrievedAt": "2026-12-17T23:57:50.196Z"
+    "checkedAt": "2026-12-18",
+    "retrievedAt": "2026-12-18T05:58:28.659Z"
    },
    "fields": {
     "bonuses": [
@@ -13282,7 +13301,7 @@
   "official:save-the-date-go-tour-2027": {
    "name": "Save the Date: Pokémon GO Tour 2027",
    "researchTasks": [],
-   "updated": "2026-12-17T23:57:50.196Z",
+   "updated": "2026-12-18T05:58:28.659Z",
    "sources": [
     {
      "id": "official",
@@ -13297,8 +13316,8 @@
     "sourceUrl": "https://pokemongo.com/news/save-the-date-go-tour-2027/",
     "imageUrl": "https://lh3.googleusercontent.com/ZD_ZnJIVRb8a2RWD8L9wF4UR3f0fBAT2ZKk9lLB58yOlXhKOrghIstmijArGABhFlVacGQU56R514Pl0NsA9tTqEpGxbIo4D4oipystojQ",
     "checkedFor": "Save the Date: Pokémon GO Tour 2027",
-    "checkedAt": "2026-12-17",
-    "retrievedAt": "2026-12-17T23:57:50.196Z"
+    "checkedAt": "2026-12-18",
+    "retrievedAt": "2026-12-18T05:58:28.659Z"
    },
    "fields": {
     "bonuses": [],
@@ -13341,7 +13360,7 @@
   "official:european-space-agency-event": {
    "name": "Pokémon GO partners with the European Space Agency",
    "researchTasks": [],
-   "updated": "2026-12-17T23:57:50.196Z",
+   "updated": "2026-12-18T05:58:28.659Z",
    "sources": [
     {
      "id": "official",
@@ -13356,8 +13375,8 @@
     "sourceUrl": "https://pokemongo.com/news/european-space-agency-event/",
     "imageUrl": "https://lh3.googleusercontent.com/7CITEYsKb4CAwdYOln7q7h5K6U1cIVu2cnWRbDZtixs10PkfYfHzPn5Iz9wwbMFE3bosgBEiKnZlEZJZmGiyl-YqYRKHlIL8d7VAzR4DjA",
     "checkedFor": "Pokémon GO partners with the European Space Agency",
-    "checkedAt": "2026-12-17",
-    "retrievedAt": "2026-12-17T23:57:50.196Z"
+    "checkedAt": "2026-12-18",
+    "retrievedAt": "2026-12-18T05:58:28.659Z"
    },
    "fields": {
     "bonuses": [],
@@ -13598,7 +13617,7 @@
   "official:event-apac-30th-anniversary-2026": {
    "name": "Pokémon’s 30th anniversary celebration, PokéXciting!, is the most exciting Pokémon party ever!!",
    "researchTasks": [],
-   "updated": "2026-12-17T23:57:50.196Z",
+   "updated": "2026-12-18T05:58:28.659Z",
    "sources": [
     {
      "id": "official",
@@ -13613,8 +13632,8 @@
     "sourceUrl": "https://pokemongo.com/news/event-apac-30th-anniversary-2026/",
     "imageUrl": "https://lh3.googleusercontent.com/JeRu4g5duzaVNIBOkkkNArX1ciAZ1n4QaB699nrXh4wuKXgs8UV16dsizwt0Ci9q15ksRq9150vamFJK2ulbT7Gt552-2UdFy86eLUA4Ag",
     "checkedFor": "Pokémon’s 30th anniversary celebration, PokéXciting!, is the most exciting Pokémon party ever!!",
-    "checkedAt": "2026-12-17",
-    "retrievedAt": "2026-12-17T23:57:50.196Z"
+    "checkedAt": "2026-12-18",
+    "retrievedAt": "2026-12-18T05:58:28.659Z"
    },
    "fields": {
     "bonuses": [
@@ -13835,10 +13854,255 @@
     "conflicts": []
    }
   },
+  "official:gmax-inteleon-returns": {
+   "name": "Gigantamax Inteleon returns in a special Max Battle event.",
+   "researchTasks": [],
+   "updated": "2026-12-18T05:58:28.659Z",
+   "sources": [
+    {
+     "id": "official",
+     "name": "Pokémon GO (official)",
+     "trust": "official",
+     "url": "https://pokemongo.com/news/gmax-inteleon-returns/"
+    }
+   ],
+   "image": "https://lh3.googleusercontent.com/888Loq1T5DFCRDq3sK8yLv4eGMtc4A27YQ52O4aTy9epQ0jefToZtmmOWQHg_THwPQtPsj9pVyxl2rXK0Tp-7lCJII4ejpCyH862C_8ifZQ",
+   "imageProvenance": {
+    "source": "Pokémon GO (official)",
+    "sourceUrl": "https://pokemongo.com/news/gmax-inteleon-returns/",
+    "imageUrl": "https://lh3.googleusercontent.com/888Loq1T5DFCRDq3sK8yLv4eGMtc4A27YQ52O4aTy9epQ0jefToZtmmOWQHg_THwPQtPsj9pVyxl2rXK0Tp-7lCJII4ejpCyH862C_8ifZQ",
+    "checkedFor": "Gigantamax Inteleon returns in a special Max Battle event.",
+    "checkedAt": "2026-12-18",
+    "retrievedAt": "2026-12-18T05:58:28.659Z"
+   },
+   "fields": {
+    "bonuses": [
+     {
+      "text": "The following bonuses will be active during the event.",
+      "sources": [
+       "official"
+      ],
+      "status": "official"
+     },
+     {
+      "text": "Max Particle collection limit increased to 1,600",
+      "sources": [
+       "official"
+      ],
+      "status": "official"
+     },
+     {
+      "text": "All Power Spots will host Gigantamax Battles",
+      "sources": [
+       "official"
+      ],
+      "status": "official"
+     },
+     {
+      "text": "Power Spots will refresh more frequently",
+      "sources": [
+       "official"
+      ],
+      "status": "official"
+     },
+     {
+      "text": "Additional Power Spots will be active",
+      "sources": [
+       "official"
+      ],
+      "status": "official"
+     },
+     {
+      "text": "8× Max Particles from Power Spots",
+      "sources": [
+       "official"
+      ],
+      "status": "official"
+     },
+     {
+      "text": "Up to three Special Trades for the day",
+      "sources": [
+       "official"
+      ],
+      "status": "official"
+     },
+     {
+      "text": "From January 16 at 4:00 p.m. to January 17 at 1:00 a.m. PST (GMT−8), the daily Remote Raid limit will increase from 10 to 20",
+      "sources": [
+       "official"
+      ],
+      "status": "official"
+     },
+     {
+      "text": "The following bonuses will be active on January 17, 2027, from 12:00 a.m. to 5:00 p.m. local time.",
+      "sources": [
+       "official"
+      ],
+      "status": "official"
+     },
+     {
+      "text": "2× Max Particles from exploring*",
+      "sources": [
+       "official"
+      ],
+      "status": "official"
+     },
+     {
+      "text": "1/4 Adventuring distance to receive Max Particles**",
+      "sources": [
+       "official"
+      ],
+      "status": "official"
+     }
+    ],
+    "featured": [],
+    "raids": [
+     {
+      "text": "Sunday, January 17, 2027, from 2:00 p.m. to 5:00 p.m. in the GMT+8 to GMT+14 time zones",
+      "sources": [
+       "official"
+      ],
+      "status": "official"
+     },
+     {
+      "text": "We sincerely apologize for any inconvenience our Trainers in certain regions experienced during Gigantamax Inteleon Max Battle Day .",
+      "sources": [
+       "official"
+      ],
+      "status": "official"
+     },
+     {
+      "text": "To compensate for the technical issues that occurred during this event, we’re holding a special Max Battle makeup event for affected Trainers on Sunday, January 17, 2027.",
+      "sources": [
+       "official"
+      ],
+      "status": "official"
+     },
+     {
+      "text": "Thank you for your understanding, and we appreciate your continued passion for Pokémon GO!",
+      "sources": [
+       "official"
+      ],
+      "status": "official"
+     }
+    ],
+    "eggs": [],
+    "research": [],
+    "shiny": [],
+    "moves": [],
+    "costumes": [],
+    "tickets": [],
+    "dates": [
+     {
+      "text": "Sunday, January 17, 2027, from 2:00 p.m. to 5:00 p.m. in the GMT+8 to GMT+14 time zones",
+      "sources": [
+       "official"
+      ],
+      "status": "official"
+     },
+     {
+      "text": "From January 16 at 4:00 p.m. to January 17 at 1:00 a.m. PST (GMT−8), the daily Remote Raid limit will increase from 10 to 20",
+      "sources": [
+       "official"
+      ],
+      "status": "official"
+     },
+     {
+      "text": "The following bonuses will be active on January 17, 2027, from 12:00 a.m. to 5:00 p.m. local time.",
+      "sources": [
+       "official"
+      ],
+      "status": "official"
+     }
+    ],
+    "researchTasks": []
+   },
+   "pokemon": [],
+   "encounters": [],
+   "activities": [],
+   "internalValidation": {
+    "warnings": [],
+    "lifecycleDeclared": false,
+    "fields": {
+     "bonuses": [
+      {
+       "text": "The following bonuses will be active during the event."
+      },
+      {
+       "text": "Max Particle collection limit increased to 1,600"
+      },
+      {
+       "text": "All Power Spots will host Gigantamax Battles"
+      },
+      {
+       "text": "Power Spots will refresh more frequently"
+      },
+      {
+       "text": "Additional Power Spots will be active"
+      },
+      {
+       "text": "8× Max Particles from Power Spots"
+      },
+      {
+       "text": "Up to three Special Trades for the day"
+      },
+      {
+       "text": "From January 16 at 4:00 p.m. to January 17 at 1:00 a.m. PST (GMT−8), the daily Remote Raid limit will increase from 10 to 20"
+      },
+      {
+       "text": "The following bonuses will be active on January 17, 2027, from 12:00 a.m. to 5:00 p.m. local time."
+      },
+      {
+       "text": "2× Max Particles from exploring*"
+      },
+      {
+       "text": "1/4 Adventuring distance to receive Max Particles**"
+      }
+     ],
+     "featured": [],
+     "raids": [
+      {
+       "text": "Sunday, January 17, 2027, from 2:00 p.m. to 5:00 p.m. in the GMT+8 to GMT+14 time zones"
+      },
+      {
+       "text": "We sincerely apologize for any inconvenience our Trainers in certain regions experienced during Gigantamax Inteleon Max Battle Day ."
+      },
+      {
+       "text": "To compensate for the technical issues that occurred during this event, we’re holding a special Max Battle makeup event for affected Trainers on Sunday, January 17, 2027."
+      },
+      {
+       "text": "Thank you for your understanding, and we appreciate your continued passion for Pokémon GO!"
+      }
+     ],
+     "eggs": [],
+     "research": [],
+     "shiny": [],
+     "moves": [],
+     "costumes": [],
+     "tickets": [],
+     "dates": [
+      {
+       "text": "Sunday, January 17, 2027, from 2:00 p.m. to 5:00 p.m. in the GMT+8 to GMT+14 time zones"
+      },
+      {
+       "text": "From January 16 at 4:00 p.m. to January 17 at 1:00 a.m. PST (GMT−8), the daily Remote Raid limit will increase from 10 to 20"
+      },
+      {
+       "text": "The following bonuses will be active on January 17, 2027, from 12:00 a.m. to 5:00 p.m. local time."
+      }
+     ]
+    },
+    "legacyDates": {
+     "start": "",
+     "end": ""
+    },
+    "conflicts": []
+   }
+  },
   "official:froslass-super-mega-raid-day-2027": {
    "name": "A chilling spectral presence arrives for Froslass Super Mega Raid Day!",
    "researchTasks": [],
-   "updated": "2026-12-17T23:57:50.196Z",
+   "updated": "2026-12-18T05:58:28.659Z",
    "sources": [
     {
      "id": "official",
@@ -13853,8 +14117,8 @@
     "sourceUrl": "https://pokemongo.com/news/froslass-super-mega-raid-day-2027/",
     "imageUrl": "https://lh3.googleusercontent.com/ixgWLGmjHePq9E1Ogoia-oEIMRn6yFRBGXECQrRODQl0PTB0yI1uhEejhE3nyWeogSVUmpICWipiwOKgADazZaIqxFHrazfmGn-TrnPDWA",
     "checkedFor": "A chilling spectral presence arrives for Froslass Super Mega Raid Day!",
-    "checkedAt": "2026-12-17",
-    "retrievedAt": "2026-12-17T23:57:50.196Z"
+    "checkedAt": "2026-12-18",
+    "retrievedAt": "2026-12-18T05:58:28.659Z"
    },
    "fields": {
     "bonuses": [
@@ -14306,7 +14570,7 @@
   "official:communityday-january-2027-charcadet": {
    "name": "January 2027 Community Day: Charcadet",
    "researchTasks": [],
-   "updated": "2026-12-17T23:57:50.196Z",
+   "updated": "2026-12-18T05:58:28.659Z",
    "sources": [
     {
      "id": "official",
@@ -14321,8 +14585,8 @@
     "sourceUrl": "https://pokemongo.com/news/communityday-january-2027-charcadet/",
     "imageUrl": "https://lh3.googleusercontent.com/t9DqxYgJ-rsBUB9SJUj0J-pqPSRw9jX5cgSrKgthMoUWJdX0PqgIPmr7GnQkc0N9uCpimVoEpoJsLKkLILCk-HIvkOQ_n8tN2VEXQmTkFw",
     "checkedFor": "January 2027 Community Day: Charcadet",
-    "checkedAt": "2026-12-17",
-    "retrievedAt": "2026-12-17T23:57:50.196Z"
+    "checkedAt": "2026-12-18",
+    "retrievedAt": "2026-12-18T05:58:28.659Z"
    },
    "fields": {
     "bonuses": [
@@ -14790,7 +15054,7 @@
   "official:communitydayclassic-treecko-jan-2027": {
    "name": "January 2027 Community Day Classic: Treecko",
    "researchTasks": [],
-   "updated": "2026-12-17T23:57:50.196Z",
+   "updated": "2026-12-18T05:58:28.659Z",
    "sources": [
     {
      "id": "official",
@@ -14805,8 +15069,8 @@
     "sourceUrl": "https://pokemongo.com/news/communitydayclassic-treecko-jan-2027/",
     "imageUrl": "https://lh3.googleusercontent.com/F-Hiip-9hJUCLFpVKgsSWv39mb-eTsm_Yuv-uM0RcCcu9csgMndSCzZN6-pGAgsS8Rapd-6h4YQHtQ6LE2PIQ92jnRW304rHCUe5EMqOD5U",
     "checkedFor": "January 2027 Community Day Classic: Treecko",
-    "checkedAt": "2026-12-17",
-    "retrievedAt": "2026-12-17T23:57:50.196Z"
+    "checkedAt": "2026-12-18",
+    "retrievedAt": "2026-12-18T05:58:28.659Z"
    },
    "fields": {
     "bonuses": [
@@ -15206,7 +15470,7 @@
   "official:new-years-2027": {
    "name": "Celebrate the start of 2027 with Pokémon GO’s New Year’s event!",
    "researchTasks": [],
-   "updated": "2026-12-17T23:57:50.196Z",
+   "updated": "2026-12-18T05:58:28.659Z",
    "sources": [
     {
      "id": "official",
@@ -15221,8 +15485,8 @@
     "sourceUrl": "https://pokemongo.com/news/new-years-2027/",
     "imageUrl": "https://lh3.googleusercontent.com/lrsq_PTmEK_r1yH9-VGIE6V844HtNyec7udZCW7NtHK57TiPZH-edyIO52md6FNDWxwsylzuvgdi21ueTNiG9Ms6cn4Ci5an_aCwspiKhw",
     "checkedFor": "Celebrate the start of 2027 with Pokémon GO’s New Year’s event!",
-    "checkedAt": "2026-12-17",
-    "retrievedAt": "2026-12-17T23:57:50.196Z"
+    "checkedAt": "2026-12-18",
+    "retrievedAt": "2026-12-18T05:58:28.659Z"
    },
    "fields": {
     "bonuses": [
@@ -15787,7 +16051,7 @@
   "official:gowildarea-global-2026-osaka-gameplay-update": {
    "name": "Notice Regarding Gameplay in Osaka During Pokémon GO Wild Area: Global",
    "researchTasks": [],
-   "updated": "2026-12-17T23:57:50.196Z",
+   "updated": "2026-12-18T05:58:28.659Z",
    "sources": [
     {
      "id": "official",
@@ -15802,8 +16066,8 @@
     "sourceUrl": "https://pokemongo.com/news/gowildarea-global-2026-osaka-gameplay-update/",
     "imageUrl": "https://lh3.googleusercontent.com/bup0wWISTZ3O0vrWPQWqhldwW4KfZ5NK5ryVAi4WH9QbIhTbOruURsTgNo1YkmRqIHNjE8y_1rwotBus0gXX6_F--7Aww_qvO-Aw-yTgw9M",
     "checkedFor": "Notice Regarding Gameplay in Osaka During Pokémon GO Wild Area: Global",
-    "checkedAt": "2026-12-17",
-    "retrievedAt": "2026-12-17T23:57:50.196Z"
+    "checkedAt": "2026-12-18",
+    "retrievedAt": "2026-12-18T05:58:28.659Z"
    },
    "fields": {
     "bonuses": [],
@@ -15858,7 +16122,7 @@
   "official:save-the-date-s25": {
    "name": "Save the dates for next Season’s Community Days!",
    "researchTasks": [],
-   "updated": "2026-12-17T23:57:50.196Z",
+   "updated": "2026-12-18T05:58:28.659Z",
    "sources": [
     {
      "id": "official",
@@ -15873,8 +16137,8 @@
     "sourceUrl": "https://pokemongo.com/news/save-the-date-s25/",
     "imageUrl": "https://lh3.googleusercontent.com/GMESDlJRw5GMsmroW_oK6TLXA4OerLjNY43b0JkjCoSXrez97CwCflnTBTh-uzMhJZYQvQbtA8nK8YPEknYHu0tearwDyBVUoi8",
     "checkedFor": "Save the dates for next Season’s Community Days!",
-    "checkedAt": "2026-12-17",
-    "retrievedAt": "2026-12-17T23:57:50.196Z"
+    "checkedAt": "2026-12-18",
+    "retrievedAt": "2026-12-18T05:58:28.659Z"
    },
    "fields": {
     "bonuses": [],
@@ -15986,7 +16250,7 @@
   "official:gowildarea-2026-timed-research": {
    "name": "This weekend only! Log in November 6–8 for free Timed Research featuring Gigantamax Machamp!",
    "researchTasks": [],
-   "updated": "2026-12-17T23:57:50.196Z",
+   "updated": "2026-12-18T05:58:28.659Z",
    "sources": [
     {
      "id": "official",
@@ -16001,8 +16265,8 @@
     "sourceUrl": "https://pokemongo.com/news/gowildarea-2026-timed-research/",
     "imageUrl": "https://lh3.googleusercontent.com/ou9s1BeQ2dxKpKmtjCjzqmE7LInbAzbD6UxkhtK6DMHRPpfxjkCxIfoVyfWpulXpmXnCCuTOluKKw_e_5n6yMhRFnYOq4OBwe5KoWt4HCeU",
     "checkedFor": "This weekend only! Log in November 6–8 for free Timed Research featuring Gigantamax Machamp!",
-    "checkedAt": "2026-12-17",
-    "retrievedAt": "2026-12-17T23:57:50.196Z"
+    "checkedAt": "2026-12-18",
+    "retrievedAt": "2026-12-18T05:58:28.659Z"
    },
    "fields": {
     "bonuses": [],
@@ -16096,91 +16360,10 @@
     "conflicts": []
    }
   },
-  "official:gowildarea-mexicocity-friday-update": {
-   "name": "Friday experience update for Pokémon GO Wild Area: Mexico City",
-   "researchTasks": [],
-   "updated": "2026-12-17T23:57:50.196Z",
-   "sources": [
-    {
-     "id": "official",
-     "name": "Pokémon GO (official)",
-     "trust": "official",
-     "url": "https://pokemongo.com/news/gowildarea-mexicocity-friday-update/"
-    }
-   ],
-   "image": "https://lh3.googleusercontent.com/HTRHhRfsm0cILX-H3EJ03aILmCzRB95KY8pzCeLzd2yJQg7vTbr-OpzV9t1Vg8mAoqx6ztvEgeDtnwHfa6i4qepx0eHl1DnGl-1hXA8ONkk",
-   "imageProvenance": {
-    "source": "Pokémon GO (official)",
-    "sourceUrl": "https://pokemongo.com/news/gowildarea-mexicocity-friday-update/",
-    "imageUrl": "https://lh3.googleusercontent.com/HTRHhRfsm0cILX-H3EJ03aILmCzRB95KY8pzCeLzd2yJQg7vTbr-OpzV9t1Vg8mAoqx6ztvEgeDtnwHfa6i4qepx0eHl1DnGl-1hXA8ONkk",
-    "checkedFor": "Friday experience update for Pokémon GO Wild Area: Mexico City",
-    "checkedAt": "2026-12-17",
-    "retrievedAt": "2026-12-17T23:57:50.196Z"
-   },
-   "fields": {
-    "bonuses": [],
-    "featured": [],
-    "raids": [],
-    "eggs": [],
-    "research": [],
-    "shiny": [],
-    "moves": [],
-    "costumes": [],
-    "tickets": [],
-    "dates": [
-     {
-      "text": "The following notable Trainers will appear from 12:00 p.m. to 2:00 p.m. on Friday, November 6, 2026.",
-      "sources": [
-       "official"
-      ],
-      "status": "official"
-     },
-     {
-      "text": "The Pokémon meet-and-greet with Pikachu and Eevee will be available from 10:00 a.m. to 12:50 p.m. only on Friday, November 6, 2026.",
-      "sources": [
-       "official"
-      ],
-      "status": "official"
-     }
-    ],
-    "researchTasks": []
-   },
-   "pokemon": [],
-   "encounters": [],
-   "activities": [],
-   "internalValidation": {
-    "warnings": [],
-    "lifecycleDeclared": false,
-    "fields": {
-     "bonuses": [],
-     "featured": [],
-     "raids": [],
-     "eggs": [],
-     "research": [],
-     "shiny": [],
-     "moves": [],
-     "costumes": [],
-     "tickets": [],
-     "dates": [
-      {
-       "text": "The following notable Trainers will appear from 12:00 p.m. to 2:00 p.m. on Friday, November 6, 2026."
-      },
-      {
-       "text": "The Pokémon meet-and-greet with Pikachu and Eevee will be available from 10:00 a.m. to 12:50 p.m. only on Friday, November 6, 2026."
-      }
-     ]
-    },
-    "legacyDates": {
-     "start": "",
-     "end": ""
-    },
-    "conflicts": []
-   }
-  },
   "leekduck:raidhour20261216": {
    "name": "Ho-Oh Raid Hour - Leek Duck | Pokémon GO News and Resources",
    "researchTasks": [],
-   "updated": "2026-12-17T23:57:50.196Z",
+   "updated": "2026-12-18T05:58:28.659Z",
    "sources": [
     {
      "id": "leekduck",
@@ -16321,7 +16504,7 @@
   "leekduck:froslass-super-mega-raid-day-2027": {
    "name": "Froslass Super Mega Raid Day - Leek Duck | Pokémon GO News and Resources",
    "researchTasks": [],
-   "updated": "2026-12-17T23:57:50.196Z",
+   "updated": "2026-12-18T05:58:28.659Z",
    "sources": [
     {
      "id": "leekduck",
@@ -16336,8 +16519,8 @@
     "sourceUrl": "https://leekduck.com/events/froslass-super-mega-raid-day-2027/",
     "imageUrl": "https://cdn.leekduck.com/assets/img/events/froslass-super-mega-raid-day-2027.jpg",
     "checkedFor": "Froslass Super Mega Raid Day - Leek Duck | Pokémon GO News and Resources",
-    "checkedAt": "2026-12-17",
-    "retrievedAt": "2026-12-17T23:57:50.196Z"
+    "checkedAt": "2026-12-18",
+    "retrievedAt": "2026-12-18T05:58:28.659Z"
    },
    "fields": {
     "bonuses": [],
@@ -16693,6 +16876,152 @@
      "label": "BOOSTED SHINY · Froslass"
     }
    ]
+  },
+  "leekduck:shadow-palkia-in-shadow-raids-january-2027": {
+   "name": "Shadow Palkia in Shadow Raids",
+   "image": null,
+   "imageProvenance": null,
+   "updated": "2026-12-17T23:57:50.196Z",
+   "sources": [
+    {
+     "id": "leekduck",
+     "name": "Leek Duck",
+     "trust": "community",
+     "url": "https://leekduck.com/events/shadow-palkia-in-shadow-raids-january-2027/"
+    }
+   ],
+   "fields": {
+    "bonuses": [],
+    "featured": [],
+    "raids": [
+     {
+      "text": "Shadow Palkia will appear in five-star Shadow Raids from January 6, 2027 through February 2, 2027.",
+      "sources": [
+       "leekduck"
+      ],
+      "urls": [
+       "https://leekduck.com/events/shadow-palkia-in-shadow-raids-january-2027/"
+      ],
+      "status": "single"
+     }
+    ],
+    "eggs": [],
+    "research": [],
+    "shiny": [],
+    "moves": [],
+    "costumes": [],
+    "tickets": [],
+    "dates": []
+   },
+   "conflicts": [],
+   "gaps": [],
+   "researchTasks": [],
+   "pokemon": [
+    {
+     "key": "484:base:none",
+     "speciesId": "484",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Palkia",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Palkia"
+    }
+   ],
+   "encounters": [
+    {
+     "identityKey": "484:base:none",
+     "method": "raid",
+     "activityId": "main",
+     "access": "unknown"
+    }
+   ],
+   "activities": [],
+   "encounterConflicts": []
+  },
+  "official:gowildarea-mexicocity-friday-update": {
+   "name": "Friday experience update for Pokémon GO Wild Area: Mexico City",
+   "researchTasks": [],
+   "updated": "2026-12-17T23:57:50.196Z",
+   "sources": [
+    {
+     "id": "official",
+     "name": "Pokémon GO (official)",
+     "trust": "official",
+     "url": "https://pokemongo.com/news/gowildarea-mexicocity-friday-update/"
+    }
+   ],
+   "image": "https://lh3.googleusercontent.com/HTRHhRfsm0cILX-H3EJ03aILmCzRB95KY8pzCeLzd2yJQg7vTbr-OpzV9t1Vg8mAoqx6ztvEgeDtnwHfa6i4qepx0eHl1DnGl-1hXA8ONkk",
+   "imageProvenance": {
+    "source": "Pokémon GO (official)",
+    "sourceUrl": "https://pokemongo.com/news/gowildarea-mexicocity-friday-update/",
+    "imageUrl": "https://lh3.googleusercontent.com/HTRHhRfsm0cILX-H3EJ03aILmCzRB95KY8pzCeLzd2yJQg7vTbr-OpzV9t1Vg8mAoqx6ztvEgeDtnwHfa6i4qepx0eHl1DnGl-1hXA8ONkk",
+    "checkedFor": "Friday experience update for Pokémon GO Wild Area: Mexico City",
+    "checkedAt": "2026-12-17",
+    "retrievedAt": "2026-12-17T23:57:50.196Z"
+   },
+   "fields": {
+    "bonuses": [],
+    "featured": [],
+    "raids": [],
+    "eggs": [],
+    "research": [],
+    "shiny": [],
+    "moves": [],
+    "costumes": [],
+    "tickets": [],
+    "dates": [
+     {
+      "text": "The following notable Trainers will appear from 12:00 p.m. to 2:00 p.m. on Friday, November 6, 2026.",
+      "sources": [
+       "official"
+      ],
+      "status": "official"
+     },
+     {
+      "text": "The Pokémon meet-and-greet with Pikachu and Eevee will be available from 10:00 a.m. to 12:50 p.m. only on Friday, November 6, 2026.",
+      "sources": [
+       "official"
+      ],
+      "status": "official"
+     }
+    ],
+    "researchTasks": []
+   },
+   "pokemon": [],
+   "encounters": [],
+   "activities": [],
+   "internalValidation": {
+    "warnings": [],
+    "lifecycleDeclared": false,
+    "fields": {
+     "bonuses": [],
+     "featured": [],
+     "raids": [],
+     "eggs": [],
+     "research": [],
+     "shiny": [],
+     "moves": [],
+     "costumes": [],
+     "tickets": [],
+     "dates": [
+      {
+       "text": "The following notable Trainers will appear from 12:00 p.m. to 2:00 p.m. on Friday, November 6, 2026."
+      },
+      {
+       "text": "The Pokémon meet-and-greet with Pikachu and Eevee will be available from 10:00 a.m. to 12:50 p.m. only on Friday, November 6, 2026."
+      }
+     ]
+    },
+    "legacyDates": {
+     "start": "",
+     "end": ""
+    },
+    "conflicts": []
+   }
   },
   "smr2": {
    "name": "Clefable Super Mega Raid Day",

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T23:57:50.194Z",
+ "updated": "2026-12-18T05:58:28.657Z",
  "events": [
   {
    "id": "w-pokemon-fossil-museum-2026",
@@ -18,7 +18,7 @@
     }
    ],
    "status": "single",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   {
    "id": "w-pok-mon-jet-red-collaboration",
@@ -37,26 +37,7 @@
     }
    ],
    "status": "single",
-   "seen": "2026-12-17"
-  },
-  {
-   "id": "w-pokemon-x-adidas",
-   "name": "Pokémon x adidas: Japan",
-   "place": "Japan",
-   "area": "Asia",
-   "scope": "regional",
-   "start": "2026-09-25",
-   "end": "2027-01-15",
-   "datesKnown": true,
-   "sources": [
-    {
-     "id": "official",
-     "name": "Pokémon GO (official)",
-     "url": "https://pokemongo.com/ja/news/pokemon-x-adidas-2026/"
-    }
-   ],
-   "status": "official",
-   "seen": "2026-11-18"
+   "seen": "2026-12-18"
   },
   {
    "id": "w-pok-mon-30th-anniversary-mall-exploration-sm-mall-",
@@ -75,7 +56,7 @@
     }
    ],
    "status": "official",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   {
    "id": "w-pok-mon-30th-anniversary-mall-exploration-ombak-kl",
@@ -94,7 +75,7 @@
     }
    ],
    "status": "official",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   {
    "id": "w-pok-mon-go-partners-with-the-european-space-agency",
@@ -118,7 +99,7 @@
     }
    ],
    "status": "official",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   {
    "id": "w-pokemon-go-x-esa-london",
@@ -280,7 +261,7 @@
     }
    ],
    "status": "official",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   {
    "id": "w-celebrate-the-pok-mon-night-out-events-in-pok-mon-",
@@ -348,7 +329,7 @@
     }
    ],
    "status": "official",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   {
    "id": "w-pok-mon-go-stamp-rally-mexico-city",
@@ -368,7 +349,7 @@
     }
    ],
    "status": "official",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   {
    "id": "w-celebrate-the-festival-of-lights-with-the-return-o",
@@ -388,7 +369,7 @@
     }
    ],
    "status": "official",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   {
    "id": "w-go-wild-area-2026-sendai-tohoku",
@@ -417,7 +398,7 @@
     }
    ],
    "status": "official",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   {
    "id": "w-mexico-city-go-wild-area-2026",
@@ -495,7 +476,7 @@
     }
    ],
    "status": "official",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   {
    "id": "w-pok-mon-run-30-singapore",
@@ -514,7 +495,7 @@
     }
    ],
    "status": "official",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   {
    "id": "w-pok-mon-30th-anniversary-mall-exploration-jewel",
@@ -533,7 +514,7 @@
     }
    ],
    "status": "official",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   {
    "id": "w-pok-xciting-lands-at-changi-airport-and-jewel-get-",
@@ -571,7 +552,7 @@
     }
    ],
    "status": "official",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   {
    "id": "w-celebrate-the-pok-mon-night-out-events-in-pok-mon--2026-11-10",
@@ -609,7 +590,7 @@
     }
    ],
    "status": "official",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   {
    "id": "w-gowildarea-global-osaka-gameplay-update",
@@ -728,7 +709,7 @@
     }
    ],
    "status": "official",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   {
    "id": "w-pok-mon-run-30-malaysia",
@@ -747,7 +728,7 @@
     }
    ],
    "status": "official",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   {
    "id": "w-summer-splash-southern-hemisphere",
@@ -861,7 +842,7 @@
     }
    ],
    "status": "official",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   {
    "id": "w-pok-mon-30th-anniversary-mall-exploration-sm-north",
@@ -880,7 +861,7 @@
     }
    ],
    "status": "official",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   {
    "id": "w-ana-blue-pokemon-jet-chubu-centrair",
@@ -1037,7 +1018,7 @@
     }
    ],
    "status": "official",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   {
    "id": "w-earn-xp-every-day",
@@ -1076,7 +1057,7 @@
     }
    ],
    "status": "official",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   {
    "id": "w-unwrap-festive-encounters-during-pok-mon-go-s-wint",
@@ -1114,7 +1095,7 @@
     }
    ],
    "status": "single",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   {
    "id": "w-holiday-gift-timed-research",
@@ -1172,7 +1153,7 @@
     }
    ],
    "status": "official",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   {
    "id": "w-january-communitydayclassic2027",
@@ -1231,7 +1212,7 @@
     }
    ],
    "status": "official",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   {
    "id": "w-pok-mon-30th-anniversary-mall-exploration-centralw",
@@ -1250,7 +1231,7 @@
     }
    ],
    "status": "official",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   {
    "id": "w-froslass-super-mega-raid-day",
@@ -1309,7 +1290,7 @@
     }
    ],
    "status": "official",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   {
    "id": "w-january-communityday2027",
@@ -1330,6 +1311,25 @@
    ],
    "status": "single",
    "seen": "2026-12-10"
+  },
+  {
+   "id": "w-gigantamax-inteleon-returns-in-a-special-max-battl",
+   "name": "Gigantamax Inteleon returns in a special Max Battle event",
+   "place": "",
+   "area": "Worldwide",
+   "scope": "global",
+   "start": "2027-01-17",
+   "end": "2028-01-16",
+   "datesKnown": true,
+   "sources": [
+    {
+     "id": "official",
+     "name": "Pokémon GO (official)",
+     "url": "https://pokemongo.com/news/gmax-inteleon-returns/"
+    }
+   ],
+   "status": "official",
+   "seen": "2026-12-18"
   },
   {
    "id": "w-gone-fishing",
@@ -1368,7 +1368,7 @@
     }
    ],
    "status": "official",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   {
    "id": "w-pok-mon-run-30-hong-kong",
@@ -1387,7 +1387,7 @@
     }
    ],
    "status": "official",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   {
    "id": "w-max-battle-day-january",
@@ -1466,7 +1466,7 @@
     }
    ],
    "status": "official",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   {
    "id": "w-february-communityday2027",
@@ -1505,7 +1505,7 @@
     }
    ],
    "status": "official",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   {
    "id": "w-raid-day-february",
@@ -1544,7 +1544,7 @@
     }
    ],
    "status": "official",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   {
    "id": "w-pokemon-go-tour-2027-los-angeles",
@@ -1582,7 +1582,7 @@
     }
    ],
    "status": "official",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   {
    "id": "w-pokemon-go-tour-2027-global",
@@ -1620,7 +1620,7 @@
     }
    ],
    "status": "official",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   }
  ]
 }
