@@ -17317,7 +17317,7 @@
     },
     "imageReviewed": true,
     "contentHash": "9c1e84fa3e57a9dc254240da56abb3e0fe3ea75b86697d72cfd7a5408efad52a",
-    "revision": 402,
+    "revision": 404,
     "amended": true,
     "native": false,
     "collection": "events"
@@ -33724,6 +33724,169 @@
   },
   {
    "schemaVersion": 1,
+   "eventId": "leekduck:go-pass-january-2027",
+   "aliases": [],
+   "family": "go-pass",
+   "title": "GO Pass: January - Leek Duck | Pokémon GO News and Resources",
+   "dateText": "The GO Pass and GO Pass Deluxe for January will be available from January 5, 2027 at 10:00 am to February 2, 2027 at 10:00 am local time.",
+   "completeness": "partial",
+   "lifecycle": "announced",
+   "attendance": "",
+   "location": null,
+   "image": "https://cdn.leekduck.com/assets/img/events/article-images/2027/2027-01-05-go-pass-january-2027/go-pass-january-2027.jpg",
+   "notes": [],
+   "internalValidation": {
+    "warnings": [],
+    "lifecycleDeclared": false,
+    "native": true,
+    "fields": {
+     "bonuses": [
+      {
+       "text": "Reach Major Milestones on your GO Pass to unlock the following bonuses."
+      },
+      {
+       "text": "Rank 1: Increased XP from increasing Friendship levels"
+      },
+      {
+       "text": "Rank 1: 2× Friendship bonus damage in raids"
+      },
+      {
+       "text": "Rank 25: Open up to 40 Gifts per day"
+      },
+      {
+       "text": "Rank 25: Receive up to 125 Gifts per day from spinning PokéStop and Gym Photo Discs"
+      },
+      {
+       "text": "Rank 25: Hold 10 more Gifts in your Item Bag"
+      },
+      {
+       "text": "Rank 50: 2× Daily Adventure Incense duration"
+      },
+      {
+       "text": "Rank 75: Increased XP and Stardust from hatching Eggs"
+      },
+      {
+       "text": "Rank 25 Deluxe: Open up to 50 Gifts per day"
+      },
+      {
+       "text": "Rank 25 Deluxe: Receive up to 150 Gifts per day from spinning PokéStop and Gym Photo Discs"
+      },
+      {
+       "text": "Rank 25 Deluxe: Hold up to 20 more Gifts in your Item Bag"
+      }
+     ],
+     "featured": [
+      {
+       "text": "Complete Pass Tasks to rank up your GO Pass to earn the following rewards."
+      },
+      {
+       "text": "Encounter with Reshiram*"
+      },
+      {
+       "text": "Premium Battle Pass"
+      },
+      {
+       "text": "Trainers who upgrade to the GO Pass Deluxe can also earn the following rewards."
+      },
+      {
+       "text": "A Lucky Trinket"
+      },
+      {
+       "text": "Additional encounters with even more Pokémon!"
+      }
+     ],
+     "raids": [],
+     "eggs": [],
+     "research": [],
+     "shiny": [],
+     "moves": [],
+     "costumes": [],
+     "tickets": [
+      {
+       "text": "Reshiram and the Lucky Trinket ring in the new year on GO Pass: January!"
+      },
+      {
+       "text": "The GO Pass and GO Pass Deluxe for January will be available from January 5, 2027 at 10:00 am to February 2, 2027 at 10:00 am local time."
+      },
+      {
+       "text": "Additionally, from Saturday, January 30, 2027, at 12:00 a.m. to Sunday, January 31, 2027, at 11:59 p.m. local time, there’s no daily limit for how many GO Points you can earn!"
+      },
+      {
+       "text": "For US$7.99*, Trainers can upgrade to the GO Pass Deluxe, a paid version of the GO Pass that offers upgraded rewards and faster progression."
+      },
+      {
+       "text": "For US$9.99*, Trainers can upgrade to the GO Pass Deluxe + 10 Ranks to also automatically earn enough GO Points to reach Rank 11."
+      },
+      {
+       "text": "Rewards unlocked in the GO Pass will expire on Thursday, February 4, 2027, at 10:00 a.m. local time, so be sure to claim your rewards before they’re gone!"
+      }
+     ],
+     "dates": [
+      {
+       "text": "The GO Pass and GO Pass Deluxe for January will be available from January 5, 2027 at 10:00 am to February 2, 2027 at 10:00 am local time."
+      },
+      {
+       "text": "Additionally, from Saturday, January 30, 2027, at 12:00 a.m. to Sunday, January 31, 2027, at 11:59 p.m. local time, there’s no daily limit for how many GO Points you can earn!"
+      },
+      {
+       "text": "Rewards unlocked in the GO Pass will expire on Thursday, February 4, 2027, at 10:00 a.m. local time, so be sure to claim your rewards before they’re gone!"
+      }
+     ]
+    },
+    "legacyDates": {
+     "start": "",
+     "end": ""
+    },
+    "conflicts": [],
+    "imageReviewed": true,
+    "contentHash": "57c33f7c9cabfe50d0431903eecaba5e7276bd3fa1f9522e2c74ec43e21f4fa6",
+    "revision": 1,
+    "amended": false,
+    "collection": "source-details"
+   },
+   "schedule": {
+    "start": "2027-01-05T00:00",
+    "end": "2027-02-02T23:59",
+    "timeBasis": "player-local"
+   },
+   "activities": [],
+   "bonuses": [
+    "Reach Major Milestones on your GO Pass to unlock the following bonuses.",
+    "Rank 1: Increased XP from increasing Friendship levels",
+    "Rank 1: 2× Friendship bonus damage in raids",
+    "Rank 25: Open up to 40 Gifts per day",
+    "Rank 25: Receive up to 125 Gifts per day from spinning PokéStop and Gym Photo Discs",
+    "Rank 25: Hold 10 more Gifts in your Item Bag",
+    "Rank 50: 2× Daily Adventure Incense duration",
+    "Rank 75: Increased XP and Stardust from hatching Eggs",
+    "Rank 25 Deluxe: Open up to 50 Gifts per day",
+    "Rank 25 Deluxe: Receive up to 150 Gifts per day from spinning PokéStop and Gym Photo Discs",
+    "Rank 25 Deluxe: Hold up to 20 more Gifts in your Item Bag"
+   ],
+   "research": [],
+   "passes": [],
+   "tickets": [
+    "Reshiram and the Lucky Trinket ring in the new year on GO Pass: January!",
+    "The GO Pass and GO Pass Deluxe for January will be available from January 5, 2027 at 10:00 am to February 2, 2027 at 10:00 am local time.",
+    "Additionally, from Saturday, January 30, 2027, at 12:00 a.m. to Sunday, January 31, 2027, at 11:59 p.m. local time, there’s no daily limit for how many GO Points you can earn!",
+    "For US$7.99*, Trainers can upgrade to the GO Pass Deluxe, a paid version of the GO Pass that offers upgraded rewards and faster progression.",
+    "For US$9.99*, Trainers can upgrade to the GO Pass Deluxe + 10 Ranks to also automatically earn enough GO Points to reach Rank 11.",
+    "Rewards unlocked in the GO Pass will expire on Thursday, February 4, 2027, at 10:00 a.m. local time, so be sure to claim your rewards before they’re gone!"
+   ],
+   "sources": [
+    {
+     "id": "leekduck",
+     "name": "Leek Duck",
+     "trust": "community",
+     "url": "https://leekduck.com/events/go-pass-january-2027/"
+    }
+   ],
+   "pokemon": [],
+   "encounters": [],
+   "groups": {}
+  },
+  {
+   "schemaVersion": 1,
    "eventId": "leekduck:go-pass-october-2026",
    "aliases": [],
    "family": "go-pass",
@@ -40697,7 +40860,7 @@
     },
     "imageReviewed": true,
     "contentHash": "c3f2ed1be937d85935fe85ef8d5cf1df343bc6204fe524aeb0219b463bd0cfdc",
-    "revision": 86,
+    "revision": 88,
     "amended": true,
     "native": false,
     "collection": "source-details"
@@ -49462,7 +49625,7 @@
     },
     "imageReviewed": true,
     "contentHash": "5ef2469d0bea8fc2039b70990141252fa3192ca3c7909b2b4a02b856cb222a87",
-    "revision": 417,
+    "revision": 419,
     "amended": true,
     "native": false,
     "collection": "source-details"
@@ -62464,6 +62627,169 @@
      "name": "Pokémon GO (official)",
      "trust": "official",
      "url": "https://pokemongo.com/news/gmax-inteleon-returns/"
+    }
+   ],
+   "pokemon": [],
+   "encounters": [],
+   "groups": {}
+  },
+  {
+   "schemaVersion": 1,
+   "eventId": "official:go-pass-january-2027",
+   "aliases": [],
+   "family": "go-pass",
+   "title": "Reshiram and the Lucky Trinket ring in the new year on the GO Pass: January!",
+   "dateText": "From Tuesday, January 5, at 10:00 a.m. to Tuesday, February 2, 2027, at 10:00 a.m. local time, the GO Pass and GO Pass Deluxe for January will be available in Pokémon GO!",
+   "completeness": "partial",
+   "lifecycle": "announced",
+   "attendance": "",
+   "location": null,
+   "image": "https://lh3.googleusercontent.com/L0vnH7TDl-wSp7pOgIrIULKhTlZgaqc3F1zHcpglggLUv7ZZJ8PFFVXsM7d3YpTLd7SS20a93ctOJWrjFaSc0RAU2CEbNMP8QOqM1wDxwzKA",
+   "notes": [],
+   "internalValidation": {
+    "warnings": [],
+    "lifecycleDeclared": false,
+    "native": true,
+    "fields": {
+     "bonuses": [
+      {
+       "text": "Reach Major Milestones on your GO Pass to unlock the following bonuses."
+      },
+      {
+       "text": "Rank 1: Increased XP for increasing Friendship levels."
+      },
+      {
+       "text": "Rank 1: 2× Friendship bonus damage in raids."
+      },
+      {
+       "text": "Rank 25: Open up to 40 Gifts per day."
+      },
+      {
+       "text": "Rank 25: Receive up to 125 Gifts per day from spinning PokéStop and Gym Photo Discs."
+      },
+      {
+       "text": "Rank 25: Hold 10 more Gifts in your Item Bag."
+      },
+      {
+       "text": "Rank 50: 2× Daily Adventure Incense duration."
+      },
+      {
+       "text": "Rank 75: Increased XP and Stardust from hatching Eggs."
+      },
+      {
+       "text": "Rank 25 Deluxe: Open up to 50 Gifts per day."
+      },
+      {
+       "text": "Rank 25 Deluxe: Receive up to 150 Gifts per day from spinning PokéStop and Gym Photo Discs."
+      },
+      {
+       "text": "Rank 25 Deluxe: Hold up to 20 more Gifts in your Item Bag."
+      }
+     ],
+     "featured": [
+      {
+       "text": "Complete Pass Tasks to rank up your GO Pass to earn the following rewards."
+      },
+      {
+       "text": "Encounter with Reshiram*"
+      },
+      {
+       "text": "Premium Battle Pass"
+      },
+      {
+       "text": "Trainers who upgrade to the GO Pass Deluxe can also earn the following rewards."
+      },
+      {
+       "text": "A Lucky Trinket"
+      },
+      {
+       "text": "Additional encounters with even more Pokémon!"
+      }
+     ],
+     "raids": [],
+     "eggs": [],
+     "research": [],
+     "shiny": [],
+     "moves": [],
+     "costumes": [],
+     "tickets": [
+      {
+       "text": "From Tuesday, January 5, at 10:00 a.m. to Tuesday, February 2, 2027, at 10:00 a.m. local time, the GO Pass and GO Pass Deluxe for January will be available in Pokémon GO!"
+      },
+      {
+       "text": "Additionally, from Saturday, January 30, at 12:00 a.m. to Sunday, January 31, at 11:59 p.m. local time , there’s no daily limit for how many GO Points you can earn!"
+      },
+      {
+       "text": "For US$7.99*, Trainers can upgrade to the GO Pass Deluxe, a paid version of the GO Pass that offers upgraded rewards and faster progression."
+      },
+      {
+       "text": "For US$9.99*, Trainers can upgrade to the GO Pass Deluxe + 10 Ranks to also automatically earn enough GO Points to reach Rank 11."
+      },
+      {
+       "text": "Rewards unlocked in the GO Pass will expire on Thursday, February 4, at 10:00 a.m. local time, so be sure to claim your rewards before they’re gone!"
+      },
+      {
+       "text": "^Please note, you may have different Pass Task and activity rewards than other Trainers."
+      }
+     ],
+     "dates": [
+      {
+       "text": "From Tuesday, January 5, at 10:00 a.m. to Tuesday, February 2, 2027, at 10:00 a.m. local time, the GO Pass and GO Pass Deluxe for January will be available in Pokémon GO!"
+      },
+      {
+       "text": "Additionally, from Saturday, January 30, at 12:00 a.m. to Sunday, January 31, at 11:59 p.m. local time , there’s no daily limit for how many GO Points you can earn!"
+      },
+      {
+       "text": "Rewards unlocked in the GO Pass will expire on Thursday, February 4, at 10:00 a.m. local time, so be sure to claim your rewards before they’re gone!"
+      }
+     ]
+    },
+    "legacyDates": {
+     "start": "",
+     "end": ""
+    },
+    "conflicts": [],
+    "imageReviewed": true,
+    "contentHash": "9fce8d536377fc60b71247b04cf1626e50367e471e7e00fd60bd1e19ac84fd61",
+    "revision": 1,
+    "amended": false,
+    "collection": "source-details"
+   },
+   "schedule": {
+    "start": "2027-01-05T00:00",
+    "end": "2027-02-02T23:59",
+    "timeBasis": "player-local"
+   },
+   "activities": [],
+   "bonuses": [
+    "Reach Major Milestones on your GO Pass to unlock the following bonuses.",
+    "Rank 1: Increased XP for increasing Friendship levels.",
+    "Rank 1: 2× Friendship bonus damage in raids.",
+    "Rank 25: Open up to 40 Gifts per day.",
+    "Rank 25: Receive up to 125 Gifts per day from spinning PokéStop and Gym Photo Discs.",
+    "Rank 25: Hold 10 more Gifts in your Item Bag.",
+    "Rank 50: 2× Daily Adventure Incense duration.",
+    "Rank 75: Increased XP and Stardust from hatching Eggs.",
+    "Rank 25 Deluxe: Open up to 50 Gifts per day.",
+    "Rank 25 Deluxe: Receive up to 150 Gifts per day from spinning PokéStop and Gym Photo Discs.",
+    "Rank 25 Deluxe: Hold up to 20 more Gifts in your Item Bag."
+   ],
+   "research": [],
+   "passes": [],
+   "tickets": [
+    "From Tuesday, January 5, at 10:00 a.m. to Tuesday, February 2, 2027, at 10:00 a.m. local time, the GO Pass and GO Pass Deluxe for January will be available in Pokémon GO!",
+    "Additionally, from Saturday, January 30, at 12:00 a.m. to Sunday, January 31, at 11:59 p.m. local time , there’s no daily limit for how many GO Points you can earn!",
+    "For US$7.99*, Trainers can upgrade to the GO Pass Deluxe, a paid version of the GO Pass that offers upgraded rewards and faster progression.",
+    "For US$9.99*, Trainers can upgrade to the GO Pass Deluxe + 10 Ranks to also automatically earn enough GO Points to reach Rank 11.",
+    "Rewards unlocked in the GO Pass will expire on Thursday, February 4, at 10:00 a.m. local time, so be sure to claim your rewards before they’re gone!",
+    "^Please note, you may have different Pass Task and activity rewards than other Trainers."
+   ],
+   "sources": [
+    {
+     "id": "official",
+     "name": "Pokémon GO (official)",
+     "trust": "official",
+     "url": "https://pokemongo.com/news/go-pass-january-2027/"
     }
    ],
    "pokemon": [],
@@ -114787,7 +115113,7 @@
      "end": "2027-04-11"
     },
     "contentHash": "e8a9bcdb51ead694a9b4b4c1f18e8cdc33e8f4cbc20ab56ff7432fae2298b7ea",
-    "revision": 375,
+    "revision": 377,
     "amended": true,
     "native": false,
     "collection": "world-events"

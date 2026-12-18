@@ -1,21 +1,14 @@
 {
- "runAt": "2026-12-18T17:46:00.251Z",
+ "runAt": "2026-12-18T18:27:35.156Z",
  "artworkCoverage": {
-  "selected": 58,
+  "selected": 60,
   "missing": 91,
   "legacyUnattributed": 2,
   "bySource": {
-   "Pokémon GO (official)": 41,
-   "Leek Duck": 17
+   "Pokémon GO (official)": 42,
+   "Leek Duck": 18
   },
   "missingEvents": [
-   {
-    "id": "minior3",
-    "name": "Minior Showers: Geminids",
-    "sources": [
-     "https://leekduck.com/events/minior-showers-geminids-2026/"
-    ]
-   },
    {
     "id": "leekduck:max-mondays-2026-12-21",
     "name": "Dynamax Alolan Sandshrew during Max Monday",
@@ -287,6 +280,13 @@
     "name": "Bergmite Spotlight Hour - Leek Duck | Pokémon GO News and Resources",
     "sources": [
      "https://leekduck.com/events/pokemonspotlighthour2026-12-17/"
+    ]
+   },
+   {
+    "id": "minior3",
+    "name": "Minior Showers: Geminids",
+    "sources": [
+     "https://leekduck.com/events/minior-showers-geminids-2026/"
     ]
    },
    {
@@ -665,9 +665,9 @@
   }
  },
  "pagesRead": 80,
- "events": 151,
+ "events": 153,
  "worldEvents": 83,
- "worldSnapshotUpdated": "2026-12-18T17:46:00.249Z",
+ "worldSnapshotUpdated": "2026-12-18T18:27:35.154Z",
  "worldIds": [
   "w-pokemon-fossil-museum-2026",
   "w-pok-mon-fossil-museum-2026",
@@ -857,6 +857,11 @@
   },
   {
    "source": "official",
+   "title": "Reshiram and the Lucky Trinket ring in the new year on the GO Pass: January!",
+   "url": "https://pokemongo.com/news/go-pass-january-2027/"
+  },
+  {
+   "source": "official",
    "title": "Gigantamax Inteleon returns in a special Max Battle event.",
    "url": "https://pokemongo.com/news/gmax-inteleon-returns/"
   },
@@ -896,11 +901,6 @@
    "url": "https://pokemongo.com/news/save-the-date-s25/"
   },
   {
-   "source": "official",
-   "title": "This weekend only! Log in November 6–8 for free Timed Research featuring Gigantamax Machamp!",
-   "url": "https://pokemongo.com/news/gowildarea-2026-timed-research/"
-  },
-  {
    "source": "leekduck",
    "title": "Bergmite Spotlight Hour - Leek Duck | Pokémon GO News and Resources",
    "url": "https://leekduck.com/events/pokemonspotlighthour2026-12-17/"
@@ -909,6 +909,11 @@
    "source": "leekduck",
    "title": "Froslass Super Mega Raid Day - Leek Duck | Pokémon GO News and Resources",
    "url": "https://leekduck.com/events/froslass-super-mega-raid-day-2027/"
+  },
+  {
+   "source": "leekduck",
+   "title": "GO Pass: January - Leek Duck | Pokémon GO News and Resources",
+   "url": "https://leekduck.com/events/go-pass-january-2027/"
   }
  ],
  "intl": {
@@ -1243,8 +1248,8 @@
   "canonicalLinks": {
    "publication": "staging-only",
    "eligiblePages": 52,
-   "linkedPages": 50,
-   "unlinkedPages": 2,
+   "linkedPages": 49,
+   "unlinkedPages": 3,
    "ambiguousPages": 0,
    "duplicatePages": 0,
    "rejectedPages": 0,
@@ -1252,6 +1257,10 @@
     {
      "sourceUrl": "https://leekduck.com/events/gigantamax-inteleon-max-battle-day-makeup",
      "expectedAlias": "leekduck:gigantamax-inteleon-max-battle-day-makeup"
+    },
+    {
+     "sourceUrl": "https://leekduck.com/events/go-pass-january-2027",
+     "expectedAlias": "leekduck:go-pass-january-2027"
     },
     {
      "sourceUrl": "https://leekduck.com/events/pokemonspotlighthour2026-12-17",
@@ -1442,7 +1451,7 @@
     }
    ],
    "normalizedCounts": {
-    "events": 50,
+    "events": 49,
     "benefits": 1,
     "featuredMoves": 0,
     "researchPrograms": 34,
