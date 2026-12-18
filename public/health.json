@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-18T17:43:44.629Z",
+ "updated": "2026-12-18T18:28:22.684Z",
  "jobs": [
   {
    "id": "event-importer.yml",
    "name": "Event importer",
    "everyH": 1,
-   "lastSuccess": "2026-12-18T13:28:00.000Z",
-   "state": "stale"
+   "lastSuccess": "2026-12-18T18:27:55.000Z",
+   "state": "fresh"
   },
   {
    "id": "source-watch.yml",
    "name": "Source feed watcher",
    "everyH": 3,
-   "lastSuccess": "2026-12-18T09:36:57.000Z",
-   "state": "stale"
+   "lastSuccess": "2026-12-18T17:43:14.000Z",
+   "state": "fresh"
   },
   {
    "id": "location-discovery.yml",
@@ -41,7 +41,7 @@
    "name": "Store watcher",
    "everyH": 1,
    "lastSuccess": "2026-12-18T13:54:20.000Z",
-   "state": "fresh"
+   "state": "stale"
   },
   {
    "id": "nudge.yml",
