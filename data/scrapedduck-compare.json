@@ -1,8 +1,14 @@
 {
- "updated": "2026-12-18T00:35:33.891Z",
+ "updated": "2026-12-18T09:36:51.249Z",
  "state": "ok",
- "scrapedDuckEvents": 77,
+ "scrapedDuckEvents": 78,
  "missingHere": [
+  {
+   "name": "adidas × Pokémon Timed Research",
+   "type": "research",
+   "start": "2026-09-25T10:00:00.000",
+   "link": "https://leekduck.com/events/pokemon-x-adidas-2026/"
+  },
   {
    "name": "Choose Your Path: Daydream Destinations (January 26, 2027)",
    "type": "choose-your-path",
