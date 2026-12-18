@@ -1,10 +1,6 @@
 {
- "alerted": [
-  "g47ix-infographics.yml"
- ],
- "alertAt": {
-  "g47ix-infographics.yml": "2026-12-18T06:37:07.287Z"
- },
+ "alerted": [],
+ "alertAt": {},
  "unmatched": [],
  "aiAlertAt": {},
  "criticalIncident": null,
