@@ -1,14 +1,18 @@
 {
- "alerted": [],
- "alertAt": {},
+ "alerted": [
+  "store-watch.yml"
+ ],
+ "alertAt": {
+  "store-watch.yml": "2026-12-18T05:59:13.506Z"
+ },
  "unmatched": [],
  "aiAlertAt": {},
  "criticalIncident": null,
  "healthDigest": null,
- "parityProblemSince": null,
+ "parityProblemSince": "2026-12-18T05:59:13.782Z",
  "recoveryDispatchAt": {
   "source-watch.yml": "2026-12-16T01:13:08.620Z",
   "event-importer.yml": "2026-12-17T13:06:13.415Z",
-  "store-watch.yml": "2026-12-17T20:52:10.045Z"
+  "store-watch.yml": "2026-12-18T05:59:11.209Z"
  }
 }
