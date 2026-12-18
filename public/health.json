@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T22:30:46.260Z",
+ "updated": "2026-12-18T22:48:53.630Z",
  "jobs": [
   {
    "id": "event-importer.yml",
@@ -40,7 +40,7 @@
    "id": "store-watch.yml",
    "name": "Store watcher",
    "everyH": 1,
-   "lastSuccess": "2026-12-18T18:55:44.000Z",
+   "lastSuccess": "2026-12-18T22:48:30.000Z",
    "state": "fresh"
   },
   {
@@ -75,15 +75,15 @@
    "id": "worker-cron",
    "name": "Worker hourly jobs",
    "everyH": 1,
-   "lastSuccess": "2026-12-18T21:30:54.295Z",
+   "lastSuccess": "2026-12-18T22:30:47.149Z",
    "state": "fresh",
-   "detail": "Discord forwarding: sent 2"
+   "detail": "Discord forwarding: nothing new"
   },
   {
    "id": "store-snapshot-age",
    "name": "Store snapshot age",
    "everyH": 24,
-   "lastSuccess": "2026-12-18T18:55:39.698Z",
+   "lastSuccess": "2026-12-18T22:48:24.716Z",
    "state": "fresh"
   },
   {
