@@ -17317,7 +17317,7 @@
     },
     "imageReviewed": true,
     "contentHash": "9c1e84fa3e57a9dc254240da56abb3e0fe3ea75b86697d72cfd7a5408efad52a",
-    "revision": 404,
+    "revision": 406,
     "amended": true,
     "native": false,
     "collection": "events"
@@ -25870,12 +25870,10 @@
       {
        "text": "The following bonuses will be active during the event.",
        "sources": [
-        "official",
-        "leekduck"
+        "official"
        ],
        "urls": [
-        "https://pokemongo.com/news/gigantamax-inteleon-max-battle-day-2026/",
-        "https://leekduck.com/events/gigantamax-inteleon-max-battle-day-makeup/"
+        "https://pokemongo.com/news/gigantamax-inteleon-max-battle-day-2026/"
        ],
        "status": "official"
       },
@@ -25984,12 +25982,10 @@
       {
        "text": "Gigantamax Inteleon",
        "sources": [
-        "official",
-        "leekduck"
+        "official"
        ],
        "urls": [
-        "https://pokemongo.com/news/gigantamax-inteleon-max-battle-day-2026/",
-        "https://leekduck.com/events/gigantamax-inteleon-max-battle-day-makeup/"
+        "https://pokemongo.com/news/gigantamax-inteleon-max-battle-day-2026/"
        ],
        "status": "official"
       }
@@ -26249,24 +26245,20 @@
       {
        "text": "Saturday, December 5, 2026, from 2:00 p.m. to 5:00 p.m. local time",
        "sources": [
-        "official",
-        "leekduck"
+        "official"
        ],
        "urls": [
-        "https://pokemongo.com/news/gigantamax-inteleon-max-battle-day-2026/",
-        "https://leekduck.com/events/gigantamax-inteleon-max-battle-day-makeup/"
+        "https://pokemongo.com/news/gigantamax-inteleon-max-battle-day-2026/"
        ],
        "status": "official"
       },
       {
        "text": "From December 4 at 4:00 p.m. to December 5 at 8:00 p.m. PST (GMT −8), the daily Remote Raid limit will increase from 10 to 20",
        "sources": [
-        "official",
-        "leekduck"
+        "official"
        ],
        "urls": [
-        "https://pokemongo.com/news/gigantamax-inteleon-max-battle-day-2026/",
-        "https://leekduck.com/events/gigantamax-inteleon-max-battle-day-makeup/"
+        "https://pokemongo.com/news/gigantamax-inteleon-max-battle-day-2026/"
        ],
        "status": "official"
       },
@@ -26311,8 +26303,8 @@
      "end": "2026-12-05T17:00"
     },
     "imageReviewed": true,
-    "contentHash": "809f1e2255cd21c5066af3f576ea84a216025ce2bb98e6ce4d347fdccd9991bc",
-    "revision": 5,
+    "contentHash": "e5d3473977c07e0cc0d4f9649f466e08d7322e2354eb8e7ccfc2938ad994ecf0",
+    "revision": 6,
     "amended": false,
     "native": false,
     "collection": "events"
@@ -26327,12 +26319,10 @@
     {
      "text": "The following bonuses will be active during the event.",
      "sources": [
-      "official",
-      "leekduck"
+      "official"
      ],
      "urls": [
-      "https://pokemongo.com/news/gigantamax-inteleon-max-battle-day-2026/",
-      "https://leekduck.com/events/gigantamax-inteleon-max-battle-day-makeup/"
+      "https://pokemongo.com/news/gigantamax-inteleon-max-battle-day-2026/"
      ],
      "status": "official"
     },
@@ -33075,100 +33065,344 @@
   {
    "schemaVersion": 1,
    "eventId": "leekduck:froslass-super-mega-raid-day-2027",
-   "aliases": [],
+   "aliases": [
+    "official:froslass-super-mega-raid-day-2027"
+   ],
    "family": "raid-day",
-   "title": "Froslass Super Mega Raid Day - Leek Duck | Pokémon GO News and Resources",
-   "dateText": "These bonuses will be effective on Saturday, January 9, 2027, from 2:00 p.m. to 5:00 p.m. local time.",
+   "title": "Froslass Super Mega Raid Day",
+   "dateText": "",
    "completeness": "partial",
    "lifecycle": "announced",
    "attendance": "",
    "location": null,
-   "image": "https://cdn.leekduck.com/assets/img/events/froslass-super-mega-raid-day-2027.jpg",
+   "image": "https://lh3.googleusercontent.com/ixgWLGmjHePq9E1Ogoia-oEIMRn6yFRBGXECQrRODQl0PTB0yI1uhEejhE3nyWeogSVUmpICWipiwOKgADazZaIqxFHrazfmGn-TrnPDWA",
    "notes": [],
    "internalValidation": {
     "warnings": [],
-    "lifecycleDeclared": false,
-    "native": true,
+    "lifecycleDeclared": true,
+    "highlights": [
+     {
+      "type": "boosted-shiny",
+      "label": "BOOSTED SHINY · Froslass"
+     }
+    ],
+    "conflicts": [],
     "fields": {
-     "bonuses": [],
+     "bonuses": [
+      {
+       "text": "Remote Raid limit increased to 20 from Friday, January 8, at 4:00 p.m. to Saturday, January 9, 2027, at 8:00 p.m. PST.",
+       "sources": [
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/froslass-super-mega-raid-day-2027/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Receive up to six free Raid Passes from spinning Gym Photo Discs.",
+       "sources": [
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/froslass-super-mega-raid-day-2027/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Froslass caught from Super Mega Raids will have Mega Level 1 unlocked.",
+       "sources": [
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/froslass-super-mega-raid-day-2027/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Increased chance of encountering Shiny Froslass from Super Mega Raids.",
+       "sources": [
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/froslass-super-mega-raid-day-2027/"
+       ],
+       "status": "official"
+      }
+     ],
      "featured": [
       {
-       "text": "Mega Froslass Debut"
+       "text": "The following Pokémon will make its Pokémon GO debut in Super Mega Raids!",
+       "sources": [
+        "official",
+        "leekduck"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/froslass-super-mega-raid-day-2027/",
+        "https://leekduck.com/events/froslass-super-mega-raid-day-2027/"
+       ],
+       "status": "official"
       },
       {
-       "text": "Mega Froslass, an Ice- and Ghost-type Pokémon, will make its Pokémon GO debut in Super Mega Raids. If you’re lucky, you may encounter a Shiny one!"
-      },
-      {
-       "text": "Mega Froslass will appear in Super Mega Raids. After defeating it, Trainers can encounter Froslass with Mega Level 1 unlocked."
+       "text": "Mega Froslass*",
+       "sources": [
+        "official",
+        "leekduck"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/froslass-super-mega-raid-day-2027/",
+        "https://leekduck.com/events/froslass-super-mega-raid-day-2027/"
+       ],
+       "status": "official"
       }
      ],
      "raids": [
       {
-       "text": "A chilling spectral presence arrives! Mega Froslass makes its Pokémon GO debut during Froslass Super Mega Raid Day on Saturday, January 9, 2027, from 2:00 p.m. to 5:00 p.m. local time!"
+       "text": "Saturday, January 9, 2027, from 2:00 p.m. to 5:00 p.m. local time",
+       "sources": [
+        "official",
+        "leekduck"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/froslass-super-mega-raid-day-2027/",
+        "https://leekduck.com/events/froslass-super-mega-raid-day-2027/"
+       ],
+       "status": "official"
       },
       {
-       "text": "Expected event-exclusive Timed Research"
+       "text": "Super Mega Raids will take great teamwork and may only appear at certain Gyms, so we’re making it easier to find both these raids and other Trainers to help you take them on!",
+       "sources": [
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/froslass-super-mega-raid-day-2027/"
+       ],
+       "status": "official"
       },
       {
-       "text": "Timed Research will be available during the event, with rewards including one Premium Battle Pass and an encounter with Houndoom ."
+       "text": "You can visit the Map to see the locations where Super Mega Raids might appear during an event, in addition to those in progress.",
+       "sources": [
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/froslass-super-mega-raid-day-2027/"
+       ],
+       "status": "official"
       },
       {
-       "text": "The tasks and other rewards below are expected based on Clefable Super Mega Raid Day and will be confirmed when the event begins."
+       "text": "Expected event-exclusive Timed Research",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/froslass-super-mega-raid-day-2027/"
+       ],
+       "status": "single"
       },
       {
-       "text": "Complete the Timed Research tasks and claim their rewards before the research expires."
+       "text": "Timed Research will be available during the event, with rewards including one Premium Battle Pass and an encounter with Houndoom .",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/froslass-super-mega-raid-day-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "The tasks and other rewards below are expected based on Clefable Super Mega Raid Day and will be confirmed when the event begins.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/froslass-super-mega-raid-day-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Complete the Timed Research tasks and claim their rewards before the research expires.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/froslass-super-mega-raid-day-2027/"
+       ],
+       "status": "single"
       }
      ],
      "eggs": [],
-     "research": [],
-     "shiny": [
+     "research": [
       {
-       "text": "Mega Froslass, an Ice- and Ghost-type Pokémon, will make its Pokémon GO debut in Super Mega Raids. If you’re lucky, you may encounter a Shiny one!"
+       "text": "Timed Research will be available to Trainers during the event! Complete the research tasks to earn a Premium Battle Pass and an encounter with Houndoom.",
+       "sources": [
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/froslass-super-mega-raid-day-2027/"
+       ],
+       "status": "official"
       },
       {
-       "text": "Trainers will have an increased chance of encountering Shiny Froslass from Super Mega Raids."
+       "text": "Please note that Timed Research expires. The tasks associated with Timed Research must be completed and their rewards must be claimed before the Timed Research ends.",
+       "sources": [
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/froslass-super-mega-raid-day-2027/"
+       ],
+       "status": "official"
+      }
+     ],
+     "shiny": [
+      {
+       "text": "Increased chance of encountering Shiny Froslass from Super Mega Raids.",
+       "sources": [
+        "official",
+        "leekduck"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/froslass-super-mega-raid-day-2027/",
+        "https://leekduck.com/events/froslass-super-mega-raid-day-2027/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Mega Froslass, an Ice- and Ghost-type Pokémon, will make its Pokémon GO debut in Super Mega Raids. If you’re lucky, you may encounter a Shiny one!",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/froslass-super-mega-raid-day-2027/"
+       ],
+       "status": "single"
       }
      ],
      "moves": [],
      "costumes": [],
      "tickets": [
       {
-       "text": "For US$4.99 (or the equivalent pricing tier in your local currency), you can purchase a ticket that grants the following bonuses."
+       "text": "For US$4.99 (or the equivalent pricing tier in your local currency), you can purchase a ticket that grants the following bonuses.*",
+       "sources": [
+        "official",
+        "leekduck"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/froslass-super-mega-raid-day-2027/",
+        "https://leekduck.com/events/froslass-super-mega-raid-day-2027/"
+       ],
+       "status": "official"
       },
       {
-       "text": "These bonuses will be effective on Saturday, January 9, 2027, from 2:00 p.m. to 5:00 p.m. local time."
+       "text": "Receive up to 14 Raid Passes from spinning Gym Photo Discs.",
+       "sources": [
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/froslass-super-mega-raid-day-2027/"
+       ],
+       "status": "official"
       },
       {
-       "text": "Tickets can be gifted to friends at Great Friends or higher. Purchases, including gifts, are non-refundable, subject to applicable law and the Terms of Service. Tickets cannot be purchased with PokéCoins."
+       "text": "Increased chance to get Rare Candy XL from Raid Battles.",
+       "sources": [
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/froslass-super-mega-raid-day-2027/"
+       ],
+       "status": "official"
       },
       {
-       "text": "The in-game ticket will be available until Saturday, January 9, 2027, at 5:00 p.m. local time."
+       "text": "An additional 5,000 XP from Super Mega Raids.",
+       "sources": [
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/froslass-super-mega-raid-day-2027/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "These bonuses will be effective on Saturday, January 9, 2027, from 2:00 p.m. to 5:00 p.m. local time.",
+       "sources": [
+        "official",
+        "leekduck"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/froslass-super-mega-raid-day-2027/",
+        "https://leekduck.com/events/froslass-super-mega-raid-day-2027/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Check it out in the Pokémon GO Web Store soon! You never know what else you may find.",
+       "sources": [
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/froslass-super-mega-raid-day-2027/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Tickets can be gifted to friends at Great Friends or higher. Purchases, including gifts, are non-refundable, subject to applicable law and the Terms of Service. Tickets cannot be purchased with PokéCoins.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/froslass-super-mega-raid-day-2027/"
+       ],
+       "status": "single"
       }
      ],
      "dates": [
       {
-       "text": "A chilling spectral presence arrives! Mega Froslass makes its Pokémon GO debut during Froslass Super Mega Raid Day on Saturday, January 9, 2027, from 2:00 p.m. to 5:00 p.m. local time!"
+       "text": "Saturday, January 9, 2027, from 2:00 p.m. to 5:00 p.m. local time",
+       "sources": [
+        "official",
+        "leekduck"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/froslass-super-mega-raid-day-2027/",
+        "https://leekduck.com/events/froslass-super-mega-raid-day-2027/"
+       ],
+       "status": "official"
       },
       {
-       "text": "These bonuses will be effective on Saturday, January 9, 2027, from 2:00 p.m. to 5:00 p.m. local time."
+       "text": "Based on the results of the Global Challenge, Mega Froslass will receive the following bonuses from Monday, January 11, at 12:00 p.m. PST until Sunday, January 24, at 12:00 p.m. PST",
+       "sources": [
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/froslass-super-mega-raid-day-2027/"
+       ],
+       "status": "official"
       },
       {
-       "text": "Complete Raid Battles alongside Trainers worldwide to finish Global Challenge tiers. The challenge runs from Friday, January 8, at 5:00 p.m. to Saturday, January 9, 2027, at 8:00 p.m. PST ."
-      },
-      {
-       "text": "The completed tiers determine the strength of the following rewards, available from Monday, January 11, at 12:00 p.m. to Sunday, January 24, 2027, at 12:00 p.m. PST :"
+       "text": "The completed tiers determine the strength of the following rewards, available from Monday, January 11, at 12:00 p.m. to Sunday, January 24, 2027, at 12:00 p.m. PST :",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/froslass-super-mega-raid-day-2027/"
+       ],
+       "status": "single"
       }
      ]
     },
+    "info": [],
+    "detailRefs": [
+     "leekduck:froslass-super-mega-raid-day-2027"
+    ],
     "legacyDates": {
      "start": "",
      "end": ""
     },
-    "conflicts": [],
     "imageReviewed": true,
-    "contentHash": "08b8d418217503d9acdb2a55ed76deba3a8eba33581620344ef1739e459e0957",
-    "revision": 1,
+    "contentHash": "ccfdcf01a45127c262def55ca8487e3739b9186e6b336495066e85b07f4f418c",
+    "revision": 2,
     "amended": false,
+    "native": false,
     "collection": "source-details"
    },
    "schedule": {
@@ -33177,14 +33411,146 @@
     "timeBasis": "player-local"
    },
    "activities": [],
-   "bonuses": [],
-   "research": [],
+   "bonuses": [
+    {
+     "text": "Remote Raid limit increased to 20 from Friday, January 8, at 4:00 p.m. to Saturday, January 9, 2027, at 8:00 p.m. PST.",
+     "sources": [
+      "official"
+     ],
+     "urls": [
+      "https://pokemongo.com/news/froslass-super-mega-raid-day-2027/"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Receive up to six free Raid Passes from spinning Gym Photo Discs.",
+     "sources": [
+      "official"
+     ],
+     "urls": [
+      "https://pokemongo.com/news/froslass-super-mega-raid-day-2027/"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Froslass caught from Super Mega Raids will have Mega Level 1 unlocked.",
+     "sources": [
+      "official"
+     ],
+     "urls": [
+      "https://pokemongo.com/news/froslass-super-mega-raid-day-2027/"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Increased chance of encountering Shiny Froslass from Super Mega Raids.",
+     "sources": [
+      "official"
+     ],
+     "urls": [
+      "https://pokemongo.com/news/froslass-super-mega-raid-day-2027/"
+     ],
+     "status": "official"
+    }
+   ],
+   "research": [
+    {
+     "text": "Timed Research will be available to Trainers during the event! Complete the research tasks to earn a Premium Battle Pass and an encounter with Houndoom.",
+     "sources": [
+      "official"
+     ],
+     "urls": [
+      "https://pokemongo.com/news/froslass-super-mega-raid-day-2027/"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Please note that Timed Research expires. The tasks associated with Timed Research must be completed and their rewards must be claimed before the Timed Research ends.",
+     "sources": [
+      "official"
+     ],
+     "urls": [
+      "https://pokemongo.com/news/froslass-super-mega-raid-day-2027/"
+     ],
+     "status": "official"
+    }
+   ],
    "passes": [],
    "tickets": [
-    "For US$4.99 (or the equivalent pricing tier in your local currency), you can purchase a ticket that grants the following bonuses.",
-    "These bonuses will be effective on Saturday, January 9, 2027, from 2:00 p.m. to 5:00 p.m. local time.",
-    "Tickets can be gifted to friends at Great Friends or higher. Purchases, including gifts, are non-refundable, subject to applicable law and the Terms of Service. Tickets cannot be purchased with PokéCoins.",
-    "The in-game ticket will be available until Saturday, January 9, 2027, at 5:00 p.m. local time."
+    {
+     "text": "For US$4.99 (or the equivalent pricing tier in your local currency), you can purchase a ticket that grants the following bonuses.*",
+     "sources": [
+      "official",
+      "leekduck"
+     ],
+     "urls": [
+      "https://pokemongo.com/news/froslass-super-mega-raid-day-2027/",
+      "https://leekduck.com/events/froslass-super-mega-raid-day-2027/"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Receive up to 14 Raid Passes from spinning Gym Photo Discs.",
+     "sources": [
+      "official"
+     ],
+     "urls": [
+      "https://pokemongo.com/news/froslass-super-mega-raid-day-2027/"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Increased chance to get Rare Candy XL from Raid Battles.",
+     "sources": [
+      "official"
+     ],
+     "urls": [
+      "https://pokemongo.com/news/froslass-super-mega-raid-day-2027/"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "An additional 5,000 XP from Super Mega Raids.",
+     "sources": [
+      "official"
+     ],
+     "urls": [
+      "https://pokemongo.com/news/froslass-super-mega-raid-day-2027/"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "These bonuses will be effective on Saturday, January 9, 2027, from 2:00 p.m. to 5:00 p.m. local time.",
+     "sources": [
+      "official",
+      "leekduck"
+     ],
+     "urls": [
+      "https://pokemongo.com/news/froslass-super-mega-raid-day-2027/",
+      "https://leekduck.com/events/froslass-super-mega-raid-day-2027/"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Check it out in the Pokémon GO Web Store soon! You never know what else you may find.",
+     "sources": [
+      "official"
+     ],
+     "urls": [
+      "https://pokemongo.com/news/froslass-super-mega-raid-day-2027/"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Tickets can be gifted to friends at Great Friends or higher. Purchases, including gifts, are non-refundable, subject to applicable law and the Terms of Service. Tickets cannot be purchased with PokéCoins.",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/froslass-super-mega-raid-day-2027/"
+     ],
+     "status": "single"
+    }
    ],
    "sources": [
     {
@@ -33192,6 +33558,12 @@
      "name": "Leek Duck",
      "trust": "community",
      "url": "https://leekduck.com/events/froslass-super-mega-raid-day-2027/"
+    },
+    {
+     "id": "official",
+     "name": "Pokémon GO (official)",
+     "trust": "official",
+     "url": "https://pokemongo.com/news/froslass-super-mega-raid-day-2027/"
     }
    ],
    "pokemon": [],
@@ -33476,6 +33848,207 @@
      "name": "Leek Duck",
      "trust": "community",
      "url": "https://leekduck.com/events/gbl-twilight-trails_ultra-league_master-league-mega-edition_2026-go-laic-cup/"
+    }
+   ],
+   "pokemon": [],
+   "encounters": [],
+   "groups": {}
+  },
+  {
+   "schemaVersion": 1,
+   "eventId": "leekduck:gigantamax-inteleon-max-battle-day-makeup",
+   "aliases": [],
+   "family": "max-battles",
+   "title": "[Makeup] Gigantamax Inteleon Max Battle Day",
+   "dateText": "",
+   "completeness": "partial",
+   "lifecycle": "reference",
+   "attendance": "",
+   "location": null,
+   "image": "https://cdn.leekduck.com/assets/img/events/article-images/2027/2027-01-17-gigantamax-inteleon-max-battle-day-makeup/gigantamax-inteleon-max-battle-day-makeup.jpg",
+   "notes": [],
+   "internalValidation": {
+    "warnings": [],
+    "lifecycleDeclared": true,
+    "highlights": [],
+    "conflicts": [],
+    "fields": {
+     "bonuses": [
+      {
+       "text": "The following bonuses apply from 2:00 p.m. to 5:00 p.m. local time .",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/gigantamax-inteleon-max-battle-day-makeup/"
+       ],
+       "status": "single"
+      }
+     ],
+     "featured": [
+      {
+       "text": "Gigantamax Inteleon returns to six-star Max Battles at Power Spots. If you’re lucky, you may encounter a Shiny one!",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/gigantamax-inteleon-max-battle-day-makeup/"
+       ],
+       "status": "single"
+      }
+     ],
+     "raids": [
+      {
+       "text": "Gigantamax Inteleon returns on Sunday, January 17, 2027, from 2:00 p.m. to 5:00 p.m. local time . This makeup event is only available in time zones from GMT+8 through GMT+14 .",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/gigantamax-inteleon-max-battle-day-makeup/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Pokémon GO announced this makeup event after technical issues affected Trainers during the December 5 Max Battle Day .",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/gigantamax-inteleon-max-battle-day-makeup/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "The daily Remote Raid limit increases from 10 to 20 from Saturday, January 16, at 4:00 p.m. to Sunday, January 17, at 1:00 a.m. PST (GMT−8) .",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/gigantamax-inteleon-max-battle-day-makeup/"
+       ],
+       "status": "single"
+      }
+     ],
+     "eggs": [],
+     "research": [],
+     "shiny": [
+      {
+       "text": "Gigantamax Inteleon returns to six-star Max Battles at Power Spots. If you’re lucky, you may encounter a Shiny one!",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/gigantamax-inteleon-max-battle-day-makeup/"
+       ],
+       "status": "single"
+      }
+     ],
+     "moves": [],
+     "costumes": [],
+     "tickets": [
+      {
+       "text": "Trainers in affected regions who bought a ticket for the original event will automatically receive the same ticket, Timed Research, and bonuses for the makeup event. No new tickets will be available for purchase.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/gigantamax-inteleon-max-battle-day-makeup/"
+       ],
+       "status": "single"
+      }
+     ],
+     "dates": [
+      {
+       "text": "Gigantamax Inteleon returns on Sunday, January 17, 2027, from 2:00 p.m. to 5:00 p.m. local time . This makeup event is only available in time zones from GMT+8 through GMT+14 .",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/gigantamax-inteleon-max-battle-day-makeup/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "The following bonuses apply from 2:00 p.m. to 5:00 p.m. local time .",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/gigantamax-inteleon-max-battle-day-makeup/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "From midnight to 5:00 p.m. local time on January 17, collect all available Max Particles in the Nearby menu to activate these bonuses.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/gigantamax-inteleon-max-battle-day-makeup/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "The daily Remote Raid limit increases from 10 to 20 from Saturday, January 16, at 4:00 p.m. to Sunday, January 17, at 1:00 a.m. PST (GMT−8) .",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/gigantamax-inteleon-max-battle-day-makeup/"
+       ],
+       "status": "single"
+      }
+     ]
+    },
+    "info": [],
+    "detailRefs": [
+     "leekduck:gigantamax-inteleon-max-battle-day-makeup"
+    ],
+    "legacyDates": {
+     "start": "",
+     "end": ""
+    },
+    "imageReviewed": true,
+    "contentHash": "9661b95ba5a065bbc90251b3018e7c38e578e1525e8a8c8e1ba546ffab056b54",
+    "revision": 1,
+    "amended": false,
+    "native": false,
+    "collection": "source-details"
+   },
+   "schedule": null,
+   "activities": [],
+   "bonuses": [
+    {
+     "text": "The following bonuses apply from 2:00 p.m. to 5:00 p.m. local time .",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/gigantamax-inteleon-max-battle-day-makeup/"
+     ],
+     "status": "single"
+    }
+   ],
+   "research": [],
+   "passes": [],
+   "tickets": [
+    {
+     "text": "Trainers in affected regions who bought a ticket for the original event will automatically receive the same ticket, Timed Research, and bonuses for the makeup event. No new tickets will be available for purchase.",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/gigantamax-inteleon-max-battle-day-makeup/"
+     ],
+     "status": "single"
+    }
+   ],
+   "sources": [
+    {
+     "id": "leekduck",
+     "name": "Leek Duck",
+     "trust": "community",
+     "url": "https://leekduck.com/events/gigantamax-inteleon-max-battle-day-makeup/"
     }
    ],
    "pokemon": [],
@@ -34556,7 +35129,7 @@
    "lifecycle": "reference",
    "attendance": "",
    "location": null,
-   "image": null,
+   "image": "https://lh3.googleusercontent.com/NWr8Iy0Oru3Vh0DSN--snAKL3_rCS5OV15g81-kQk-W2OJeFroCvyXLW78-HHgcmSVj0wavnVqtofEw-6rQoxfyPjY43IZLg32m6g8_1PA",
    "notes": [],
    "internalValidation": {
     "warnings": [],
@@ -34564,18 +35137,239 @@
     "highlights": [],
     "conflicts": [],
     "fields": {
-     "bonuses": [],
-     "featured": [],
-     "raids": [],
-     "eggs": [],
-     "research": [],
-     "shiny": [],
-     "moves": [],
-     "costumes": [],
-     "tickets": [],
-     "dates": [
+     "bonuses": [
       {
-       "text": "Gone Fishing is scheduled for January 19–25, 2027. Times are provisional. Stay tuned for event details.",
+       "text": "Reach Major Milestones on your event GO Pass to unlock the following bonuses.",
+       "sources": [
+        "official",
+        "leekduck"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/gone-fishing-2027/",
+        "https://leekduck.com/events/gone-fishing-2027/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Rank 1: Rainy Lure Modules activated during the event will last twice as long.",
+       "sources": [
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/gone-fishing-2027/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Rank 1: GO Pass Deluxe: 2× XP for winning Raid Battles.",
+       "sources": [
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/gone-fishing-2027/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Rank 20: 2× XP for Nice Throws or better.",
+       "sources": [
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/gone-fishing-2027/"
+       ],
+       "status": "official"
+      }
+     ],
+     "featured": [
+      {
+       "text": "Wishiwashi will make its Pokémon GO debut in Party Play encounters!",
+       "sources": [
+        "official",
+        "leekduck"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/gone-fishing-2027/",
+        "https://leekduck.com/events/gone-fishing-2027/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "There’s strength in numbers! Wishiwashi can change form during Trainer Battles depending on its remaining HP.",
+       "sources": [
+        "official",
+        "leekduck"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/gone-fishing-2027/",
+        "https://leekduck.com/events/gone-fishing-2027/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "You may encounter event-themed Pokémon in the wild, including Goldeen*, Magikarp*, Remoraid*, Finneon*, and more!",
+       "sources": [
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/gone-fishing-2027/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Rainy Lure Modules will attract only the following event-themed Pokémon during the periods listed below.",
+       "sources": [
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/gone-fishing-2027/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Tuesday, January 19, at 10:00 a.m. to Monday, January 25, 2027, at 8:00 p.m. local time",
+       "sources": [
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/gone-fishing-2027/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Slowpoke* Shellder* Staryu* Magikarp* Gyarados*^ Lapras* Feraligatr* Sharpedo* Wailmer* Dewpider* Arrokuda",
+       "sources": [
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/gone-fishing-2027/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Starmie* Mantine* Wailord*^ Male Frillish* Female Frillish* Mareanie*",
+       "sources": [
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/gone-fishing-2027/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Complete Pass Tasks to rank up your GO Pass to earn the following rewards.",
+       "sources": [
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/gone-fishing-2027/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Rainy Lure Module",
+       "sources": [
+        "official",
+        "leekduck"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/gone-fishing-2027/",
+        "https://leekduck.com/events/gone-fishing-2027/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Premium Battle Pass",
+       "sources": [
+        "official",
+        "leekduck"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/gone-fishing-2027/",
+        "https://leekduck.com/events/gone-fishing-2027/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Golden Razz Berries",
+       "sources": [
+        "official",
+        "leekduck"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/gone-fishing-2027/",
+        "https://leekduck.com/events/gone-fishing-2027/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Trainers who upgrade to the GO Pass Deluxe can also earn the following rewards.",
+       "sources": [
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/gone-fishing-2027/"
+       ],
+       "status": "official"
+      }
+     ],
+     "raids": [
+      {
+       "text": "The following Pokémon will appear in raids.",
+       "sources": [
+        "official",
+        "leekduck"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/gone-fishing-2027/",
+        "https://leekduck.com/events/gone-fishing-2027/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "One-Star Raids",
+       "sources": [
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/gone-fishing-2027/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Curly Form Tatsugiri* (Europe, Middle East, Africa) Droopy Form Tatsugiri* (Americas) Stretchy Form Tatsugiri* (Asia-Pacific)",
+       "sources": [
+        "official",
+        "leekduck"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/gone-fishing-2027/",
+        "https://leekduck.com/events/gone-fishing-2027/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Three-Star Raids",
+       "sources": [
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/gone-fishing-2027/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Pyukumuku* Dondozo*",
+       "sources": [
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/gone-fishing-2027/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Tatsugiri appears in a different form in each region:",
        "sources": [
         "leekduck"
        ],
@@ -34583,6 +35377,189 @@
         "https://leekduck.com/events/gone-fishing-2027/"
        ],
        "status": "single"
+      }
+     ],
+     "eggs": [],
+     "research": [
+      {
+       "text": "Event-themed Field Research tasks will be available.",
+       "sources": [
+        "official",
+        "leekduck"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/gone-fishing-2027/",
+        "https://leekduck.com/events/gone-fishing-2027/"
+       ],
+       "status": "official"
+      }
+     ],
+     "shiny": [
+      {
+       "text": "For the first time in Pokémon GO, you’ll be able to encounter Shiny Tatsugiri—if you’re lucky!",
+       "sources": [
+        "official",
+        "leekduck"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/gone-fishing-2027/",
+        "https://leekduck.com/events/gone-fishing-2027/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Rainy Lure Modules will attract only these event-themed Pokémon during the event. If you’re very lucky, you may encounter a Shiny Gyarados or Shiny Wailord!",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/gone-fishing-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Tatsugiri (Curly)",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/gone-fishing-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Tatsugiri (Droopy)",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/gone-fishing-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Tatsugiri (Stretchy)",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/gone-fishing-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Shiny Wishiwashi and Shiny Arrokuda are not available. The other announced wild, Rainy Lure Module, and raid Pokémon have a chance to be Shiny.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/gone-fishing-2027/"
+       ],
+       "status": "single"
+      }
+     ],
+     "moves": [],
+     "costumes": [],
+     "tickets": [
+      {
+       "text": "From Tuesday, January 19, at 10:00 a.m. to Monday, January 25, 2027, at 8:00 p.m. local time, the GO Pass and GO Pass Deluxe for Gone Fishing will be available in Pokémon GO!",
+       "sources": [
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/gone-fishing-2027/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "A GO Pass is a free, limited-time progression track available during a specified period. By collecting GO Points, you can increase your rank to earn rewards.",
+       "sources": [
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/gone-fishing-2027/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "For US$4.99*, Trainers can upgrade to the GO Pass Deluxe, a paid version of the GO Pass that offers upgraded rewards and faster progression.",
+       "sources": [
+        "official",
+        "leekduck"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/gone-fishing-2027/",
+        "https://leekduck.com/events/gone-fishing-2027/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "For US$6.99*, Trainers can upgrade to the GO Pass Deluxe + 6 Ranks to also automatically earn enough GO Points to reach Rank 7.",
+       "sources": [
+        "official",
+        "leekduck"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/gone-fishing-2027/",
+        "https://leekduck.com/events/gone-fishing-2027/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Rewards unlocked in the GO Pass will expire on Wednesday, January 27, 2027, at 8:00 p.m. local time, so be sure to claim your rewards before they’re gone!",
+       "sources": [
+        "official",
+        "leekduck"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/gone-fishing-2027/",
+        "https://leekduck.com/events/gone-fishing-2027/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Availability of event tickets and the GO Pass Deluxe may vary by region.",
+       "sources": [
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/gone-fishing-2027/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "There is no daily GO Point limit for catching Pokémon, hatching Eggs, and winning raids from January 23, 2027 at 10 am through January 25 at 8 pm local time .",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/gone-fishing-2027/"
+       ],
+       "status": "single"
+      }
+     ],
+     "dates": [
+      {
+       "text": "Tuesday, January 19, at 10:00 a.m. to Monday, January 25, 2027, at 8:00 p.m. local time",
+       "sources": [
+        "official",
+        "leekduck"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/gone-fishing-2027/",
+        "https://leekduck.com/events/gone-fishing-2027/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Rewards unlocked in the GO Pass will expire on Wednesday, January 27, 2027, at 8:00 p.m. local time, so be sure to claim your rewards before they’re gone!",
+       "sources": [
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/gone-fishing-2027/"
+       ],
+       "status": "official"
       }
      ]
     },
@@ -34595,29 +35572,325 @@
      "end": ""
     },
     "imageReviewed": true,
-    "contentHash": "20124b4641a16910d73ecd5e4ba3db89d8296344717b7308f2f6aa7388c43044",
-    "revision": 2,
+    "contentHash": "faf5869728dbb7bc0ad8e354b60dec4d4af49fa361add8b8aae70bcb38d3abd4",
+    "revision": 3,
     "amended": false,
     "native": false,
     "collection": "source-details"
    },
    "schedule": null,
    "activities": [],
-   "bonuses": [],
-   "research": [],
+   "bonuses": [
+    {
+     "text": "Reach Major Milestones on your event GO Pass to unlock the following bonuses.",
+     "sources": [
+      "official",
+      "leekduck"
+     ],
+     "urls": [
+      "https://pokemongo.com/news/gone-fishing-2027/",
+      "https://leekduck.com/events/gone-fishing-2027/"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Rank 1: Rainy Lure Modules activated during the event will last twice as long.",
+     "sources": [
+      "official"
+     ],
+     "urls": [
+      "https://pokemongo.com/news/gone-fishing-2027/"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Rank 1: GO Pass Deluxe: 2× XP for winning Raid Battles.",
+     "sources": [
+      "official"
+     ],
+     "urls": [
+      "https://pokemongo.com/news/gone-fishing-2027/"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Rank 20: 2× XP for Nice Throws or better.",
+     "sources": [
+      "official"
+     ],
+     "urls": [
+      "https://pokemongo.com/news/gone-fishing-2027/"
+     ],
+     "status": "official"
+    }
+   ],
+   "research": [
+    {
+     "text": "Event-themed Field Research tasks will be available.",
+     "sources": [
+      "official",
+      "leekduck"
+     ],
+     "urls": [
+      "https://pokemongo.com/news/gone-fishing-2027/",
+      "https://leekduck.com/events/gone-fishing-2027/"
+     ],
+     "status": "official"
+    }
+   ],
    "passes": [],
-   "tickets": [],
+   "tickets": [
+    {
+     "text": "From Tuesday, January 19, at 10:00 a.m. to Monday, January 25, 2027, at 8:00 p.m. local time, the GO Pass and GO Pass Deluxe for Gone Fishing will be available in Pokémon GO!",
+     "sources": [
+      "official"
+     ],
+     "urls": [
+      "https://pokemongo.com/news/gone-fishing-2027/"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "A GO Pass is a free, limited-time progression track available during a specified period. By collecting GO Points, you can increase your rank to earn rewards.",
+     "sources": [
+      "official"
+     ],
+     "urls": [
+      "https://pokemongo.com/news/gone-fishing-2027/"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "For US$4.99*, Trainers can upgrade to the GO Pass Deluxe, a paid version of the GO Pass that offers upgraded rewards and faster progression.",
+     "sources": [
+      "official",
+      "leekduck"
+     ],
+     "urls": [
+      "https://pokemongo.com/news/gone-fishing-2027/",
+      "https://leekduck.com/events/gone-fishing-2027/"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "For US$6.99*, Trainers can upgrade to the GO Pass Deluxe + 6 Ranks to also automatically earn enough GO Points to reach Rank 7.",
+     "sources": [
+      "official",
+      "leekduck"
+     ],
+     "urls": [
+      "https://pokemongo.com/news/gone-fishing-2027/",
+      "https://leekduck.com/events/gone-fishing-2027/"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Rewards unlocked in the GO Pass will expire on Wednesday, January 27, 2027, at 8:00 p.m. local time, so be sure to claim your rewards before they’re gone!",
+     "sources": [
+      "official",
+      "leekduck"
+     ],
+     "urls": [
+      "https://pokemongo.com/news/gone-fishing-2027/",
+      "https://leekduck.com/events/gone-fishing-2027/"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Availability of event tickets and the GO Pass Deluxe may vary by region.",
+     "sources": [
+      "official"
+     ],
+     "urls": [
+      "https://pokemongo.com/news/gone-fishing-2027/"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "There is no daily GO Point limit for catching Pokémon, hatching Eggs, and winning raids from January 23, 2027 at 10 am through January 25 at 8 pm local time .",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/gone-fishing-2027/"
+     ],
+     "status": "single"
+    }
+   ],
    "sources": [
     {
      "id": "leekduck",
      "name": "Leek Duck",
      "trust": "community",
      "url": "https://leekduck.com/events/gone-fishing-2027/"
+    },
+    {
+     "id": "official",
+     "name": "Pokémon GO (official)",
+     "trust": "official",
+     "url": "https://pokemongo.com/news/gone-fishing-2027/"
     }
    ],
-   "pokemon": [],
-   "encounters": [],
-   "groups": {}
+   "pokemon": [
+    {
+     "key": "118:base:none",
+     "speciesId": "118",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Goldeen",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Goldeen"
+    },
+    {
+     "key": "129:base:none",
+     "speciesId": "129",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Magikarp",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Magikarp"
+    },
+    {
+     "key": "223:base:none",
+     "speciesId": "223",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Remoraid",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Remoraid"
+    },
+    {
+     "key": "456:base:none",
+     "speciesId": "456",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Finneon",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Finneon"
+    },
+    {
+     "key": "771:base:none",
+     "speciesId": "771",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Pyukumuku",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Pyukumuku"
+    },
+    {
+     "key": "977:base:none",
+     "speciesId": "977",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Dondozo",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Dondozo"
+    }
+   ],
+   "encounters": [
+    {
+     "identityKey": "771:base:none",
+     "method": "raid",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "977:base:none",
+     "method": "raid",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "118:base:none",
+     "method": "wild",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "129:base:none",
+     "method": "wild",
+     "activityId": "main",
+     "access": "If you're lucky"
+    },
+    {
+     "identityKey": "223:base:none",
+     "method": "wild",
+     "activityId": "main",
+     "access": "If you're lucky"
+    },
+    {
+     "identityKey": "456:base:none",
+     "method": "wild",
+     "activityId": "main",
+     "access": "If you're lucky"
+    }
+   ],
+   "groups": {
+    "raid": [
+     {
+      "identityKey": "771:base:none",
+      "method": "raid",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "977:base:none",
+      "method": "raid",
+      "activityId": "main",
+      "access": "unknown"
+     }
+    ],
+    "wild": [
+     {
+      "identityKey": "118:base:none",
+      "method": "wild",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "129:base:none",
+      "method": "wild",
+      "activityId": "main",
+      "access": "If you're lucky"
+     },
+     {
+      "identityKey": "223:base:none",
+      "method": "wild",
+      "activityId": "main",
+      "access": "If you're lucky"
+     },
+     {
+      "identityKey": "456:base:none",
+      "method": "wild",
+      "activityId": "main",
+      "access": "If you're lucky"
+     }
+    ]
+   }
   },
   {
    "schemaVersion": 1,
@@ -40860,7 +42133,7 @@
     },
     "imageReviewed": true,
     "contentHash": "c3f2ed1be937d85935fe85ef8d5cf1df343bc6204fe524aeb0219b463bd0cfdc",
-    "revision": 88,
+    "revision": 90,
     "amended": true,
     "native": false,
     "collection": "source-details"
@@ -49625,7 +50898,7 @@
     },
     "imageReviewed": true,
     "contentHash": "5ef2469d0bea8fc2039b70990141252fa3192ca3c7909b2b4a02b856cb222a87",
-    "revision": 419,
+    "revision": 421,
     "amended": true,
     "native": false,
     "collection": "source-details"
@@ -62202,160 +63475,6 @@
      "name": "Pokémon GO (official)",
      "trust": "official",
      "url": "https://pokemongo.com/news/festival-of-lights-2026/"
-    }
-   ],
-   "pokemon": [],
-   "encounters": [],
-   "groups": {}
-  },
-  {
-   "schemaVersion": 1,
-   "eventId": "official:froslass-super-mega-raid-day-2027",
-   "aliases": [],
-   "family": "raid-day",
-   "title": "A chilling spectral presence arrives for Froslass Super Mega Raid Day!",
-   "dateText": "Saturday, January 9, 2027, from 2:00 p.m. to 5:00 p.m. local time",
-   "completeness": "partial",
-   "lifecycle": "announced",
-   "attendance": "",
-   "location": null,
-   "image": "https://lh3.googleusercontent.com/ixgWLGmjHePq9E1Ogoia-oEIMRn6yFRBGXECQrRODQl0PTB0yI1uhEejhE3nyWeogSVUmpICWipiwOKgADazZaIqxFHrazfmGn-TrnPDWA",
-   "notes": [],
-   "internalValidation": {
-    "warnings": [],
-    "lifecycleDeclared": false,
-    "native": true,
-    "fields": {
-     "bonuses": [
-      {
-       "text": "Remote Raid limit increased to 20 from Friday, January 8, at 4:00 p.m. to Saturday, January 9, 2027, at 8:00 p.m. PST."
-      },
-      {
-       "text": "Receive up to six free Raid Passes from spinning Gym Photo Discs."
-      },
-      {
-       "text": "Froslass caught from Super Mega Raids will have Mega Level 1 unlocked."
-      },
-      {
-       "text": "Increased chance of encountering Shiny Froslass from Super Mega Raids."
-      }
-     ],
-     "featured": [
-      {
-       "text": "The following Pokémon will make its Pokémon GO debut in Super Mega Raids!"
-      },
-      {
-       "text": "Mega Froslass*"
-      }
-     ],
-     "raids": [
-      {
-       "text": "Saturday, January 9, 2027, from 2:00 p.m. to 5:00 p.m. local time"
-      },
-      {
-       "text": "Super Mega Raids will take great teamwork and may only appear at certain Gyms, so we’re making it easier to find both these raids and other Trainers to help you take them on!"
-      },
-      {
-       "text": "You can visit the Map to see the locations where Super Mega Raids might appear during an event, in addition to those in progress."
-      }
-     ],
-     "eggs": [],
-     "research": [
-      {
-       "text": "Timed Research will be available to Trainers during the event! Complete the research tasks to earn a Premium Battle Pass and an encounter with Houndoom."
-      },
-      {
-       "text": "Please note that Timed Research expires. The tasks associated with Timed Research must be completed and their rewards must be claimed before the Timed Research ends."
-      }
-     ],
-     "shiny": [
-      {
-       "text": "Increased chance of encountering Shiny Froslass from Super Mega Raids."
-      }
-     ],
-     "moves": [],
-     "costumes": [],
-     "tickets": [
-      {
-       "text": "For US$4.99 (or the equivalent pricing tier in your local currency), you can purchase a ticket that grants the following bonuses.*"
-      },
-      {
-       "text": "Receive up to 14 Raid Passes from spinning Gym Photo Discs."
-      },
-      {
-       "text": "Increased chance to get Rare Candy XL from Raid Battles."
-      },
-      {
-       "text": "An additional 5,000 XP from Super Mega Raids."
-      },
-      {
-       "text": "An additional 5,000 Stardust from Super Mega Raids."
-      },
-      {
-       "text": "These bonuses will be effective on Saturday, January 9, 2027, from 2:00 p.m. to 5:00 p.m. local time."
-      },
-      {
-       "text": "Check it out in the Pokémon GO Web Store soon! You never know what else you may find."
-      }
-     ],
-     "dates": [
-      {
-       "text": "Saturday, January 9, 2027, from 2:00 p.m. to 5:00 p.m. local time"
-      },
-      {
-       "text": "The challenge will be active from Friday, January 8, at 5:00 p.m. PST to Saturday, January 9, 2027, at 8:00 p.m. PST."
-      },
-      {
-       "text": "Based on the results of the Global Challenge, Mega Froslass will receive the following bonuses from Monday, January 11, at 12:00 p.m. PST until Sunday, January 24, at 12:00 p.m. PST"
-      },
-      {
-       "text": "Remote Raid limit increased to 20 from Friday, January 8, at 4:00 p.m. to Saturday, January 9, 2027, at 8:00 p.m. PST."
-      },
-      {
-       "text": "These bonuses will be effective on Saturday, January 9, 2027, from 2:00 p.m. to 5:00 p.m. local time."
-      }
-     ]
-    },
-    "legacyDates": {
-     "start": "",
-     "end": ""
-    },
-    "conflicts": [],
-    "imageReviewed": true,
-    "contentHash": "7c1d6588deeed77bb704245d96129a8935d4770d50cc4ccc2c1914a8381fa8a9",
-    "revision": 1,
-    "amended": false,
-    "collection": "source-details"
-   },
-   "schedule": {
-    "start": "2027-01-09T14:00",
-    "end": "2027-01-09T17:00",
-    "timeBasis": "player-local"
-   },
-   "activities": [],
-   "bonuses": [
-    "Remote Raid limit increased to 20 from Friday, January 8, at 4:00 p.m. to Saturday, January 9, 2027, at 8:00 p.m. PST.",
-    "Receive up to six free Raid Passes from spinning Gym Photo Discs.",
-    "Froslass caught from Super Mega Raids will have Mega Level 1 unlocked.",
-    "Increased chance of encountering Shiny Froslass from Super Mega Raids."
-   ],
-   "research": [],
-   "passes": [],
-   "tickets": [
-    "For US$4.99 (or the equivalent pricing tier in your local currency), you can purchase a ticket that grants the following bonuses.*",
-    "Receive up to 14 Raid Passes from spinning Gym Photo Discs.",
-    "Increased chance to get Rare Candy XL from Raid Battles.",
-    "An additional 5,000 XP from Super Mega Raids.",
-    "An additional 5,000 Stardust from Super Mega Raids.",
-    "These bonuses will be effective on Saturday, January 9, 2027, from 2:00 p.m. to 5:00 p.m. local time.",
-    "Check it out in the Pokémon GO Web Store soon! You never know what else you may find."
-   ],
-   "sources": [
-    {
-     "id": "official",
-     "name": "Pokémon GO (official)",
-     "trust": "official",
-     "url": "https://pokemongo.com/news/froslass-super-mega-raid-day-2027/"
     }
    ],
    "pokemon": [],
@@ -103527,7 +104646,7 @@
    "lifecycle": "announced",
    "attendance": "",
    "location": null,
-   "image": "https://cdn.leekduck.com/assets/img/events/froslass-super-mega-raid-day-2027.jpg",
+   "image": "https://lh3.googleusercontent.com/ixgWLGmjHePq9E1Ogoia-oEIMRn6yFRBGXECQrRODQl0PTB0yI1uhEejhE3nyWeogSVUmpICWipiwOKgADazZaIqxFHrazfmGn-TrnPDWA",
    "notes": [],
    "internalValidation": {
     "warnings": [],
@@ -103540,42 +104659,114 @@
     ],
     "conflicts": [],
     "fields": {
-     "bonuses": [],
+     "bonuses": [
+      {
+       "text": "Remote Raid limit increased to 20 from Friday, January 8, at 4:00 p.m. to Saturday, January 9, 2027, at 8:00 p.m. PST.",
+       "sources": [
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/froslass-super-mega-raid-day-2027/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Receive up to six free Raid Passes from spinning Gym Photo Discs.",
+       "sources": [
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/froslass-super-mega-raid-day-2027/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Froslass caught from Super Mega Raids will have Mega Level 1 unlocked.",
+       "sources": [
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/froslass-super-mega-raid-day-2027/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Increased chance of encountering Shiny Froslass from Super Mega Raids.",
+       "sources": [
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/froslass-super-mega-raid-day-2027/"
+       ],
+       "status": "official"
+      }
+     ],
      "featured": [
       {
-       "text": "Mega Froslass Debut",
+       "text": "The following Pokémon will make its Pokémon GO debut in Super Mega Raids!",
        "sources": [
+        "official",
         "leekduck"
        ],
-       "status": "single"
+       "urls": [
+        "https://pokemongo.com/news/froslass-super-mega-raid-day-2027/",
+        "https://leekduck.com/events/froslass-super-mega-raid-day-2027/"
+       ],
+       "status": "official"
       },
       {
-       "text": "Mega Froslass, an Ice- and Ghost-type Pokémon, will make its Pokémon GO debut in Super Mega Raids. If you’re lucky, you may encounter a Shiny one!",
+       "text": "Mega Froslass*",
        "sources": [
+        "official",
         "leekduck"
        ],
-       "status": "single"
-      },
-      {
-       "text": "Mega Froslass will appear in Super Mega Raids. After defeating it, Trainers can encounter Froslass with Mega Level 1 unlocked.",
-       "sources": [
-        "leekduck"
+       "urls": [
+        "https://pokemongo.com/news/froslass-super-mega-raid-day-2027/",
+        "https://leekduck.com/events/froslass-super-mega-raid-day-2027/"
        ],
-       "status": "single"
+       "status": "official"
       }
      ],
      "raids": [
       {
-       "text": "A chilling spectral presence arrives! Mega Froslass makes its Pokémon GO debut during Froslass Super Mega Raid Day on Saturday, January 9, 2027, from 2:00 p.m. to 5:00 p.m. local time!",
+       "text": "Saturday, January 9, 2027, from 2:00 p.m. to 5:00 p.m. local time",
        "sources": [
+        "official",
         "leekduck"
        ],
-       "status": "single"
+       "urls": [
+        "https://pokemongo.com/news/froslass-super-mega-raid-day-2027/",
+        "https://leekduck.com/events/froslass-super-mega-raid-day-2027/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Super Mega Raids will take great teamwork and may only appear at certain Gyms, so we’re making it easier to find both these raids and other Trainers to help you take them on!",
+       "sources": [
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/froslass-super-mega-raid-day-2027/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "You can visit the Map to see the locations where Super Mega Raids might appear during an event, in addition to those in progress.",
+       "sources": [
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/froslass-super-mega-raid-day-2027/"
+       ],
+       "status": "official"
       },
       {
        "text": "Expected event-exclusive Timed Research",
        "sources": [
         "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/froslass-super-mega-raid-day-2027/"
        ],
        "status": "single"
       },
@@ -103584,12 +104775,18 @@
        "sources": [
         "leekduck"
        ],
+       "urls": [
+        "https://leekduck.com/events/froslass-super-mega-raid-day-2027/"
+       ],
        "status": "single"
       },
       {
        "text": "The tasks and other rewards below are expected based on Clefable Super Mega Raid Day and will be confirmed when the event begins.",
        "sources": [
         "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/froslass-super-mega-raid-day-2027/"
        ],
        "status": "single"
       },
@@ -103598,23 +104795,55 @@
        "sources": [
         "leekduck"
        ],
+       "urls": [
+        "https://leekduck.com/events/froslass-super-mega-raid-day-2027/"
+       ],
        "status": "single"
       }
      ],
      "eggs": [],
-     "research": [],
+     "research": [
+      {
+       "text": "Timed Research will be available to Trainers during the event! Complete the research tasks to earn a Premium Battle Pass and an encounter with Houndoom.",
+       "sources": [
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/froslass-super-mega-raid-day-2027/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Please note that Timed Research expires. The tasks associated with Timed Research must be completed and their rewards must be claimed before the Timed Research ends.",
+       "sources": [
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/froslass-super-mega-raid-day-2027/"
+       ],
+       "status": "official"
+      }
+     ],
      "shiny": [
+      {
+       "text": "Increased chance of encountering Shiny Froslass from Super Mega Raids.",
+       "sources": [
+        "official",
+        "leekduck"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/froslass-super-mega-raid-day-2027/",
+        "https://leekduck.com/events/froslass-super-mega-raid-day-2027/"
+       ],
+       "status": "official"
+      },
       {
        "text": "Mega Froslass, an Ice- and Ghost-type Pokémon, will make its Pokémon GO debut in Super Mega Raids. If you’re lucky, you may encounter a Shiny one!",
        "sources": [
         "leekduck"
        ],
-       "status": "single"
-      },
-      {
-       "text": "Trainers will have an increased chance of encountering Shiny Froslass from Super Mega Raids.",
-       "sources": [
-        "leekduck"
+       "urls": [
+        "https://leekduck.com/events/froslass-super-mega-raid-day-2027/"
        ],
        "status": "single"
       }
@@ -103623,65 +104852,114 @@
      "costumes": [],
      "tickets": [
       {
-       "text": "For US$4.99 (or the equivalent pricing tier in your local currency), you can purchase a ticket that grants the following bonuses.",
+       "text": "For US$4.99 (or the equivalent pricing tier in your local currency), you can purchase a ticket that grants the following bonuses.*",
        "sources": [
+        "official",
         "leekduck"
        ],
-       "status": "single"
+       "urls": [
+        "https://pokemongo.com/news/froslass-super-mega-raid-day-2027/",
+        "https://leekduck.com/events/froslass-super-mega-raid-day-2027/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Receive up to 14 Raid Passes from spinning Gym Photo Discs.",
+       "sources": [
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/froslass-super-mega-raid-day-2027/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Increased chance to get Rare Candy XL from Raid Battles.",
+       "sources": [
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/froslass-super-mega-raid-day-2027/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "An additional 5,000 XP from Super Mega Raids.",
+       "sources": [
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/froslass-super-mega-raid-day-2027/"
+       ],
+       "status": "official"
       },
       {
        "text": "These bonuses will be effective on Saturday, January 9, 2027, from 2:00 p.m. to 5:00 p.m. local time.",
        "sources": [
+        "official",
         "leekduck"
        ],
-       "status": "single"
+       "urls": [
+        "https://pokemongo.com/news/froslass-super-mega-raid-day-2027/",
+        "https://leekduck.com/events/froslass-super-mega-raid-day-2027/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Check it out in the Pokémon GO Web Store soon! You never know what else you may find.",
+       "sources": [
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/froslass-super-mega-raid-day-2027/"
+       ],
+       "status": "official"
       },
       {
        "text": "Tickets can be gifted to friends at Great Friends or higher. Purchases, including gifts, are non-refundable, subject to applicable law and the Terms of Service. Tickets cannot be purchased with PokéCoins.",
        "sources": [
         "leekduck"
        ],
-       "status": "single"
-      },
-      {
-       "text": "The in-game ticket will be available until Saturday, January 9, 2027, at 5:00 p.m. local time.",
-       "sources": [
-        "leekduck"
+       "urls": [
+        "https://leekduck.com/events/froslass-super-mega-raid-day-2027/"
        ],
        "status": "single"
       }
      ],
      "dates": [
       {
-       "text": "A chilling spectral presence arrives! Mega Froslass makes its Pokémon GO debut during Froslass Super Mega Raid Day on Saturday, January 9, 2027, from 2:00 p.m. to 5:00 p.m. local time!",
+       "text": "Saturday, January 9, 2027, from 2:00 p.m. to 5:00 p.m. local time",
        "sources": [
+        "official",
         "leekduck"
        ],
-       "status": "single"
+       "urls": [
+        "https://pokemongo.com/news/froslass-super-mega-raid-day-2027/",
+        "https://leekduck.com/events/froslass-super-mega-raid-day-2027/"
+       ],
+       "status": "official"
       },
       {
-       "text": "These bonuses will be effective on Saturday, January 9, 2027, from 2:00 p.m. to 5:00 p.m. local time.",
+       "text": "Based on the results of the Global Challenge, Mega Froslass will receive the following bonuses from Monday, January 11, at 12:00 p.m. PST until Sunday, January 24, at 12:00 p.m. PST",
        "sources": [
-        "leekduck"
+        "official"
        ],
-       "status": "single"
-      },
-      {
-       "text": "Complete Raid Battles alongside Trainers worldwide to finish Global Challenge tiers. The challenge runs from Friday, January 8, at 5:00 p.m. to Saturday, January 9, 2027, at 8:00 p.m. PST .",
-       "sources": [
-        "leekduck"
+       "urls": [
+        "https://pokemongo.com/news/froslass-super-mega-raid-day-2027/"
        ],
-       "status": "single"
+       "status": "official"
       },
       {
        "text": "The completed tiers determine the strength of the following rewards, available from Monday, January 11, at 12:00 p.m. to Sunday, January 24, 2027, at 12:00 p.m. PST :",
        "sources": [
         "leekduck"
        ],
+       "urls": [
+        "https://leekduck.com/events/froslass-super-mega-raid-day-2027/"
+       ],
        "status": "single"
       }
-     ],
-     "researchTasks": []
+     ]
     },
     "info": [],
     "detailRefs": [],
@@ -103690,43 +104968,151 @@
      "end": "2027-01-09"
     },
     "imageReviewed": true,
-    "contentHash": "580999d08a9bf05381bf2b339399ec9e0fb7c9d26bd69f1f7e2d4922ba9538ce",
-    "revision": 1,
+    "contentHash": "ad5bf10351e77151ef46f1e4022fe8a2a7ab0fc791db792d9ebf87b574391fc0",
+    "revision": 2,
     "amended": false,
     "native": false,
     "collection": "world-events"
    },
    "schedule": null,
    "activities": [],
-   "bonuses": [],
-   "research": [],
+   "bonuses": [
+    {
+     "text": "Remote Raid limit increased to 20 from Friday, January 8, at 4:00 p.m. to Saturday, January 9, 2027, at 8:00 p.m. PST.",
+     "sources": [
+      "official"
+     ],
+     "urls": [
+      "https://pokemongo.com/news/froslass-super-mega-raid-day-2027/"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Receive up to six free Raid Passes from spinning Gym Photo Discs.",
+     "sources": [
+      "official"
+     ],
+     "urls": [
+      "https://pokemongo.com/news/froslass-super-mega-raid-day-2027/"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Froslass caught from Super Mega Raids will have Mega Level 1 unlocked.",
+     "sources": [
+      "official"
+     ],
+     "urls": [
+      "https://pokemongo.com/news/froslass-super-mega-raid-day-2027/"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Increased chance of encountering Shiny Froslass from Super Mega Raids.",
+     "sources": [
+      "official"
+     ],
+     "urls": [
+      "https://pokemongo.com/news/froslass-super-mega-raid-day-2027/"
+     ],
+     "status": "official"
+    }
+   ],
+   "research": [
+    {
+     "text": "Timed Research will be available to Trainers during the event! Complete the research tasks to earn a Premium Battle Pass and an encounter with Houndoom.",
+     "sources": [
+      "official"
+     ],
+     "urls": [
+      "https://pokemongo.com/news/froslass-super-mega-raid-day-2027/"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Please note that Timed Research expires. The tasks associated with Timed Research must be completed and their rewards must be claimed before the Timed Research ends.",
+     "sources": [
+      "official"
+     ],
+     "urls": [
+      "https://pokemongo.com/news/froslass-super-mega-raid-day-2027/"
+     ],
+     "status": "official"
+    }
+   ],
    "passes": [],
    "tickets": [
     {
-     "text": "For US$4.99 (or the equivalent pricing tier in your local currency), you can purchase a ticket that grants the following bonuses.",
+     "text": "For US$4.99 (or the equivalent pricing tier in your local currency), you can purchase a ticket that grants the following bonuses.*",
      "sources": [
+      "official",
       "leekduck"
      ],
-     "status": "single"
+     "urls": [
+      "https://pokemongo.com/news/froslass-super-mega-raid-day-2027/",
+      "https://leekduck.com/events/froslass-super-mega-raid-day-2027/"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Receive up to 14 Raid Passes from spinning Gym Photo Discs.",
+     "sources": [
+      "official"
+     ],
+     "urls": [
+      "https://pokemongo.com/news/froslass-super-mega-raid-day-2027/"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Increased chance to get Rare Candy XL from Raid Battles.",
+     "sources": [
+      "official"
+     ],
+     "urls": [
+      "https://pokemongo.com/news/froslass-super-mega-raid-day-2027/"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "An additional 5,000 XP from Super Mega Raids.",
+     "sources": [
+      "official"
+     ],
+     "urls": [
+      "https://pokemongo.com/news/froslass-super-mega-raid-day-2027/"
+     ],
+     "status": "official"
     },
     {
      "text": "These bonuses will be effective on Saturday, January 9, 2027, from 2:00 p.m. to 5:00 p.m. local time.",
      "sources": [
+      "official",
       "leekduck"
      ],
-     "status": "single"
+     "urls": [
+      "https://pokemongo.com/news/froslass-super-mega-raid-day-2027/",
+      "https://leekduck.com/events/froslass-super-mega-raid-day-2027/"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Check it out in the Pokémon GO Web Store soon! You never know what else you may find.",
+     "sources": [
+      "official"
+     ],
+     "urls": [
+      "https://pokemongo.com/news/froslass-super-mega-raid-day-2027/"
+     ],
+     "status": "official"
     },
     {
      "text": "Tickets can be gifted to friends at Great Friends or higher. Purchases, including gifts, are non-refundable, subject to applicable law and the Terms of Service. Tickets cannot be purchased with PokéCoins.",
      "sources": [
       "leekduck"
      ],
-     "status": "single"
-    },
-    {
-     "text": "The in-game ticket will be available until Saturday, January 9, 2027, at 5:00 p.m. local time.",
-     "sources": [
-      "leekduck"
+     "urls": [
+      "https://leekduck.com/events/froslass-super-mega-raid-day-2027/"
      ],
      "status": "single"
     }
@@ -103747,6 +105133,12 @@
     {
      "url": "https://leekduck.com/events/froslass-super-mega-raid-day-2027/",
      "name": "Event source"
+    },
+    {
+     "id": "official",
+     "name": "Pokémon GO (official)",
+     "trust": "official",
+     "url": "https://pokemongo.com/news/froslass-super-mega-raid-day-2027/"
     }
    ],
    "pokemon": [],
@@ -105922,7 +107314,7 @@
    "lifecycle": "announced",
    "attendance": "",
    "location": null,
-   "image": null,
+   "image": "https://lh3.googleusercontent.com/NWr8Iy0Oru3Vh0DSN--snAKL3_rCS5OV15g81-kQk-W2OJeFroCvyXLW78-HHgcmSVj0wavnVqtofEw-6rQoxfyPjY43IZLg32m6g8_1PA",
    "notes": [],
    "internalValidation": {
     "warnings": [],
@@ -105930,18 +107322,239 @@
     "highlights": [],
     "conflicts": [],
     "fields": {
-     "bonuses": [],
-     "featured": [],
-     "raids": [],
-     "eggs": [],
-     "research": [],
-     "shiny": [],
-     "moves": [],
-     "costumes": [],
-     "tickets": [],
-     "dates": [
+     "bonuses": [
       {
-       "text": "Gone Fishing is scheduled for January 19–25, 2027. Times are provisional. Stay tuned for event details.",
+       "text": "Reach Major Milestones on your event GO Pass to unlock the following bonuses.",
+       "sources": [
+        "official",
+        "leekduck"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/gone-fishing-2027/",
+        "https://leekduck.com/events/gone-fishing-2027/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Rank 1: Rainy Lure Modules activated during the event will last twice as long.",
+       "sources": [
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/gone-fishing-2027/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Rank 1: GO Pass Deluxe: 2× XP for winning Raid Battles.",
+       "sources": [
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/gone-fishing-2027/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Rank 20: 2× XP for Nice Throws or better.",
+       "sources": [
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/gone-fishing-2027/"
+       ],
+       "status": "official"
+      }
+     ],
+     "featured": [
+      {
+       "text": "Wishiwashi will make its Pokémon GO debut in Party Play encounters!",
+       "sources": [
+        "official",
+        "leekduck"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/gone-fishing-2027/",
+        "https://leekduck.com/events/gone-fishing-2027/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "There’s strength in numbers! Wishiwashi can change form during Trainer Battles depending on its remaining HP.",
+       "sources": [
+        "official",
+        "leekduck"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/gone-fishing-2027/",
+        "https://leekduck.com/events/gone-fishing-2027/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "You may encounter event-themed Pokémon in the wild, including Goldeen*, Magikarp*, Remoraid*, Finneon*, and more!",
+       "sources": [
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/gone-fishing-2027/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Rainy Lure Modules will attract only the following event-themed Pokémon during the periods listed below.",
+       "sources": [
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/gone-fishing-2027/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Tuesday, January 19, at 10:00 a.m. to Monday, January 25, 2027, at 8:00 p.m. local time",
+       "sources": [
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/gone-fishing-2027/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Slowpoke* Shellder* Staryu* Magikarp* Gyarados*^ Lapras* Feraligatr* Sharpedo* Wailmer* Dewpider* Arrokuda",
+       "sources": [
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/gone-fishing-2027/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Starmie* Mantine* Wailord*^ Male Frillish* Female Frillish* Mareanie*",
+       "sources": [
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/gone-fishing-2027/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Complete Pass Tasks to rank up your GO Pass to earn the following rewards.",
+       "sources": [
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/gone-fishing-2027/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Rainy Lure Module",
+       "sources": [
+        "official",
+        "leekduck"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/gone-fishing-2027/",
+        "https://leekduck.com/events/gone-fishing-2027/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Premium Battle Pass",
+       "sources": [
+        "official",
+        "leekduck"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/gone-fishing-2027/",
+        "https://leekduck.com/events/gone-fishing-2027/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Golden Razz Berries",
+       "sources": [
+        "official",
+        "leekduck"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/gone-fishing-2027/",
+        "https://leekduck.com/events/gone-fishing-2027/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Trainers who upgrade to the GO Pass Deluxe can also earn the following rewards.",
+       "sources": [
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/gone-fishing-2027/"
+       ],
+       "status": "official"
+      }
+     ],
+     "raids": [
+      {
+       "text": "The following Pokémon will appear in raids.",
+       "sources": [
+        "official",
+        "leekduck"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/gone-fishing-2027/",
+        "https://leekduck.com/events/gone-fishing-2027/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "One-Star Raids",
+       "sources": [
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/gone-fishing-2027/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Curly Form Tatsugiri* (Europe, Middle East, Africa) Droopy Form Tatsugiri* (Americas) Stretchy Form Tatsugiri* (Asia-Pacific)",
+       "sources": [
+        "official",
+        "leekduck"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/gone-fishing-2027/",
+        "https://leekduck.com/events/gone-fishing-2027/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Three-Star Raids",
+       "sources": [
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/gone-fishing-2027/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Pyukumuku* Dondozo*",
+       "sources": [
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/gone-fishing-2027/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Tatsugiri appears in a different form in each region:",
        "sources": [
         "leekduck"
        ],
@@ -105949,6 +107562,189 @@
         "https://leekduck.com/events/gone-fishing-2027/"
        ],
        "status": "single"
+      }
+     ],
+     "eggs": [],
+     "research": [
+      {
+       "text": "Event-themed Field Research tasks will be available.",
+       "sources": [
+        "official",
+        "leekduck"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/gone-fishing-2027/",
+        "https://leekduck.com/events/gone-fishing-2027/"
+       ],
+       "status": "official"
+      }
+     ],
+     "shiny": [
+      {
+       "text": "For the first time in Pokémon GO, you’ll be able to encounter Shiny Tatsugiri—if you’re lucky!",
+       "sources": [
+        "official",
+        "leekduck"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/gone-fishing-2027/",
+        "https://leekduck.com/events/gone-fishing-2027/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Rainy Lure Modules will attract only these event-themed Pokémon during the event. If you’re very lucky, you may encounter a Shiny Gyarados or Shiny Wailord!",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/gone-fishing-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Tatsugiri (Curly)",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/gone-fishing-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Tatsugiri (Droopy)",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/gone-fishing-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Tatsugiri (Stretchy)",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/gone-fishing-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Shiny Wishiwashi and Shiny Arrokuda are not available. The other announced wild, Rainy Lure Module, and raid Pokémon have a chance to be Shiny.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/gone-fishing-2027/"
+       ],
+       "status": "single"
+      }
+     ],
+     "moves": [],
+     "costumes": [],
+     "tickets": [
+      {
+       "text": "From Tuesday, January 19, at 10:00 a.m. to Monday, January 25, 2027, at 8:00 p.m. local time, the GO Pass and GO Pass Deluxe for Gone Fishing will be available in Pokémon GO!",
+       "sources": [
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/gone-fishing-2027/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "A GO Pass is a free, limited-time progression track available during a specified period. By collecting GO Points, you can increase your rank to earn rewards.",
+       "sources": [
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/gone-fishing-2027/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "For US$4.99*, Trainers can upgrade to the GO Pass Deluxe, a paid version of the GO Pass that offers upgraded rewards and faster progression.",
+       "sources": [
+        "official",
+        "leekduck"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/gone-fishing-2027/",
+        "https://leekduck.com/events/gone-fishing-2027/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "For US$6.99*, Trainers can upgrade to the GO Pass Deluxe + 6 Ranks to also automatically earn enough GO Points to reach Rank 7.",
+       "sources": [
+        "official",
+        "leekduck"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/gone-fishing-2027/",
+        "https://leekduck.com/events/gone-fishing-2027/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Rewards unlocked in the GO Pass will expire on Wednesday, January 27, 2027, at 8:00 p.m. local time, so be sure to claim your rewards before they’re gone!",
+       "sources": [
+        "official",
+        "leekduck"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/gone-fishing-2027/",
+        "https://leekduck.com/events/gone-fishing-2027/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Availability of event tickets and the GO Pass Deluxe may vary by region.",
+       "sources": [
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/gone-fishing-2027/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "There is no daily GO Point limit for catching Pokémon, hatching Eggs, and winning raids from January 23, 2027 at 10 am through January 25 at 8 pm local time .",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/gone-fishing-2027/"
+       ],
+       "status": "single"
+      }
+     ],
+     "dates": [
+      {
+       "text": "Tuesday, January 19, at 10:00 a.m. to Monday, January 25, 2027, at 8:00 p.m. local time",
+       "sources": [
+        "official",
+        "leekduck"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/gone-fishing-2027/",
+        "https://leekduck.com/events/gone-fishing-2027/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Rewards unlocked in the GO Pass will expire on Wednesday, January 27, 2027, at 8:00 p.m. local time, so be sure to claim your rewards before they’re gone!",
+       "sources": [
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/gone-fishing-2027/"
+       ],
+       "status": "official"
       }
      ]
     },
@@ -105959,18 +107755,151 @@
      "end": "2027-01-25"
     },
     "imageReviewed": true,
-    "contentHash": "b2e5faa699ea90c490bb3ad82f3fa2606cb1c8b465497830921d54a19a57a48f",
-    "revision": 1,
+    "contentHash": "c86228e08322f8626b02323995a03e629af70c53fd65cb0a9f391837c1a393ca",
+    "revision": 2,
     "amended": false,
     "native": false,
     "collection": "world-events"
    },
    "schedule": null,
    "activities": [],
-   "bonuses": [],
-   "research": [],
+   "bonuses": [
+    {
+     "text": "Reach Major Milestones on your event GO Pass to unlock the following bonuses.",
+     "sources": [
+      "official",
+      "leekduck"
+     ],
+     "urls": [
+      "https://pokemongo.com/news/gone-fishing-2027/",
+      "https://leekduck.com/events/gone-fishing-2027/"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Rank 1: Rainy Lure Modules activated during the event will last twice as long.",
+     "sources": [
+      "official"
+     ],
+     "urls": [
+      "https://pokemongo.com/news/gone-fishing-2027/"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Rank 1: GO Pass Deluxe: 2× XP for winning Raid Battles.",
+     "sources": [
+      "official"
+     ],
+     "urls": [
+      "https://pokemongo.com/news/gone-fishing-2027/"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Rank 20: 2× XP for Nice Throws or better.",
+     "sources": [
+      "official"
+     ],
+     "urls": [
+      "https://pokemongo.com/news/gone-fishing-2027/"
+     ],
+     "status": "official"
+    }
+   ],
+   "research": [
+    {
+     "text": "Event-themed Field Research tasks will be available.",
+     "sources": [
+      "official",
+      "leekduck"
+     ],
+     "urls": [
+      "https://pokemongo.com/news/gone-fishing-2027/",
+      "https://leekduck.com/events/gone-fishing-2027/"
+     ],
+     "status": "official"
+    }
+   ],
    "passes": [],
-   "tickets": [],
+   "tickets": [
+    {
+     "text": "From Tuesday, January 19, at 10:00 a.m. to Monday, January 25, 2027, at 8:00 p.m. local time, the GO Pass and GO Pass Deluxe for Gone Fishing will be available in Pokémon GO!",
+     "sources": [
+      "official"
+     ],
+     "urls": [
+      "https://pokemongo.com/news/gone-fishing-2027/"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "A GO Pass is a free, limited-time progression track available during a specified period. By collecting GO Points, you can increase your rank to earn rewards.",
+     "sources": [
+      "official"
+     ],
+     "urls": [
+      "https://pokemongo.com/news/gone-fishing-2027/"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "For US$4.99*, Trainers can upgrade to the GO Pass Deluxe, a paid version of the GO Pass that offers upgraded rewards and faster progression.",
+     "sources": [
+      "official",
+      "leekduck"
+     ],
+     "urls": [
+      "https://pokemongo.com/news/gone-fishing-2027/",
+      "https://leekduck.com/events/gone-fishing-2027/"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "For US$6.99*, Trainers can upgrade to the GO Pass Deluxe + 6 Ranks to also automatically earn enough GO Points to reach Rank 7.",
+     "sources": [
+      "official",
+      "leekduck"
+     ],
+     "urls": [
+      "https://pokemongo.com/news/gone-fishing-2027/",
+      "https://leekduck.com/events/gone-fishing-2027/"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Rewards unlocked in the GO Pass will expire on Wednesday, January 27, 2027, at 8:00 p.m. local time, so be sure to claim your rewards before they’re gone!",
+     "sources": [
+      "official",
+      "leekduck"
+     ],
+     "urls": [
+      "https://pokemongo.com/news/gone-fishing-2027/",
+      "https://leekduck.com/events/gone-fishing-2027/"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Availability of event tickets and the GO Pass Deluxe may vary by region.",
+     "sources": [
+      "official"
+     ],
+     "urls": [
+      "https://pokemongo.com/news/gone-fishing-2027/"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "There is no daily GO Point limit for catching Pokémon, hatching Eggs, and winning raids from January 23, 2027 at 10 am through January 25 at 8 pm local time .",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/gone-fishing-2027/"
+     ],
+     "status": "single"
+    }
+   ],
    "sources": [
     {
      "id": "leekduck",
@@ -105987,11 +107916,174 @@
     {
      "url": "https://leekduck.com/events/gone-fishing-2027/",
      "name": "Event source"
+    },
+    {
+     "id": "official",
+     "name": "Pokémon GO (official)",
+     "trust": "official",
+     "url": "https://pokemongo.com/news/gone-fishing-2027/"
     }
    ],
-   "pokemon": [],
-   "encounters": [],
-   "groups": {}
+   "pokemon": [
+    {
+     "key": "118:base:none",
+     "speciesId": "118",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Goldeen",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Goldeen"
+    },
+    {
+     "key": "129:base:none",
+     "speciesId": "129",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Magikarp",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Magikarp"
+    },
+    {
+     "key": "223:base:none",
+     "speciesId": "223",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Remoraid",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Remoraid"
+    },
+    {
+     "key": "456:base:none",
+     "speciesId": "456",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Finneon",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Finneon"
+    },
+    {
+     "key": "771:base:none",
+     "speciesId": "771",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Pyukumuku",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Pyukumuku"
+    },
+    {
+     "key": "977:base:none",
+     "speciesId": "977",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Dondozo",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Dondozo"
+    }
+   ],
+   "encounters": [
+    {
+     "identityKey": "771:base:none",
+     "method": "raid",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "977:base:none",
+     "method": "raid",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "118:base:none",
+     "method": "wild",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "129:base:none",
+     "method": "wild",
+     "activityId": "main",
+     "access": "If you're lucky"
+    },
+    {
+     "identityKey": "223:base:none",
+     "method": "wild",
+     "activityId": "main",
+     "access": "If you're lucky"
+    },
+    {
+     "identityKey": "456:base:none",
+     "method": "wild",
+     "activityId": "main",
+     "access": "If you're lucky"
+    }
+   ],
+   "groups": {
+    "raid": [
+     {
+      "identityKey": "771:base:none",
+      "method": "raid",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "977:base:none",
+      "method": "raid",
+      "activityId": "main",
+      "access": "unknown"
+     }
+    ],
+    "wild": [
+     {
+      "identityKey": "118:base:none",
+      "method": "wild",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "129:base:none",
+      "method": "wild",
+      "activityId": "main",
+      "access": "If you're lucky"
+     },
+     {
+      "identityKey": "223:base:none",
+      "method": "wild",
+      "activityId": "main",
+      "access": "If you're lucky"
+     },
+     {
+      "identityKey": "456:base:none",
+      "method": "wild",
+      "activityId": "main",
+      "access": "If you're lucky"
+     }
+    ]
+   }
   },
   {
    "schemaVersion": 1,
@@ -106004,7 +108096,7 @@
    "lifecycle": "announced",
    "attendance": "",
    "location": null,
-   "image": null,
+   "image": "https://cdn.leekduck.com/assets/img/events/article-images/2027/2027-01-19-gone-fishing-2027/gone-fishing-2027.jpg",
    "notes": [],
    "internalValidation": {
     "warnings": [],
@@ -115113,7 +117205,7 @@
      "end": "2027-04-11"
     },
     "contentHash": "e8a9bcdb51ead694a9b4b4c1f18e8cdc33e8f4cbc20ab56ff7432fae2298b7ea",
-    "revision": 377,
+    "revision": 379,
     "amended": true,
     "native": false,
     "collection": "world-events"

@@ -1,11 +1,11 @@
 {
- "runAt": "2026-12-18T18:27:35.156Z",
+ "runAt": "2026-12-18T22:30:02.076Z",
  "artworkCoverage": {
-  "selected": 60,
-  "missing": 91,
+  "selected": 61,
+  "missing": 90,
   "legacyUnattributed": 2,
   "bySource": {
-   "Pokémon GO (official)": 42,
+   "Pokémon GO (official)": 43,
    "Leek Duck": 18
   },
   "missingEvents": [
@@ -213,13 +213,6 @@
     ]
    },
    {
-    "id": "leekduck:gone-fishing-2027",
-    "name": "Gone Fishing",
-    "sources": [
-     "https://leekduck.com/events/gone-fishing-2027/"
-    ]
-   },
-   {
     "id": "leekduck:max-mondays-2027-01-25",
     "name": "Dynamax Trapinch during Max Monday",
     "sources": [
@@ -269,17 +262,17 @@
     ]
    },
    {
-    "id": "leekduck:shadow-palkia-in-shadow-raids-january-2027",
-    "name": "Shadow Palkia in Shadow Raids",
-    "sources": [
-     "https://leekduck.com/events/shadow-palkia-in-shadow-raids-january-2027/"
-    ]
-   },
-   {
     "id": "leekduck:pokemonspotlighthour2026-12-17",
     "name": "Bergmite Spotlight Hour - Leek Duck | Pokémon GO News and Resources",
     "sources": [
      "https://leekduck.com/events/pokemonspotlighthour2026-12-17/"
+    ]
+   },
+   {
+    "id": "leekduck:shadow-palkia-in-shadow-raids-january-2027",
+    "name": "Shadow Palkia in Shadow Raids",
+    "sources": [
+     "https://leekduck.com/events/shadow-palkia-in-shadow-raids-january-2027/"
     ]
    },
    {
@@ -652,7 +645,7 @@
  },
  "sources": {
   "official": {
-   "listed": 21,
+   "listed": 22,
    "error": ""
   },
   "leekduck": {
@@ -660,14 +653,14 @@
    "error": ""
   },
   "hub": {
-   "listed": 10,
+   "listed": 11,
    "error": ""
   }
  },
  "pagesRead": 80,
  "events": 153,
  "worldEvents": 83,
- "worldSnapshotUpdated": "2026-12-18T18:27:35.154Z",
+ "worldSnapshotUpdated": "2026-12-18T22:30:02.075Z",
  "worldIds": [
   "w-pokemon-fossil-museum-2026",
   "w-pok-mon-fossil-museum-2026",
@@ -867,11 +860,6 @@
   },
   {
    "source": "official",
-   "title": "A chilling spectral presence arrives for Froslass Super Mega Raid Day!",
-   "url": "https://pokemongo.com/news/froslass-super-mega-raid-day-2027/"
-  },
-  {
-   "source": "official",
    "title": "January 2027 Community Day: Charcadet",
    "url": "https://pokemongo.com/news/communityday-january-2027-charcadet/"
   },
@@ -907,11 +895,6 @@
   },
   {
    "source": "leekduck",
-   "title": "Froslass Super Mega Raid Day - Leek Duck | Pokémon GO News and Resources",
-   "url": "https://leekduck.com/events/froslass-super-mega-raid-day-2027/"
-  },
-  {
-   "source": "leekduck",
    "title": "GO Pass: January - Leek Duck | Pokémon GO News and Resources",
    "url": "https://leekduck.com/events/go-pass-january-2027/"
   }
@@ -942,7 +925,7 @@
    "error": ""
   },
   "es_mx": {
-   "listed": 26,
+   "listed": 27,
    "error": ""
   },
   "it": {
@@ -991,6 +974,20 @@
   "Pokemon Go in Sanriku | July 1st - 11th 2019 | Iwate Prefecture"
  ],
  "gaps": [
+  {
+   "event": "Froslass Super Mega Raid Day",
+   "field": "bonuses",
+   "missingFrom": [
+    "leekduck"
+   ]
+  },
+  {
+   "event": "Froslass Super Mega Raid Day",
+   "field": "research",
+   "missingFrom": [
+    "leekduck"
+   ]
+  },
   {
    "event": "Chingling Hatch Day",
    "field": "bonuses",
@@ -1154,14 +1151,14 @@
   "schemaVersion": 1,
   "publication": "audit-only",
   "sourceId": "leekduck",
-  "eligiblePages": 52,
-  "pagesWithFacets": 13,
+  "eligiblePages": 51,
+  "pagesWithFacets": 14,
   "duplicates": 0,
   "skippedLarge": 0,
   "counts": {
    "benefits": 1,
    "featuredMoves": 0,
-   "researchPrograms": 34,
+   "researchPrograms": 35,
    "unconfirmed": 0
   },
   "examples": [
@@ -1238,6 +1235,12 @@
     "researchProgramCount": 2
    },
    {
+    "sourceUrl": "https://leekduck.com/events/gone-fishing-2027/",
+    "benefitCount": 0,
+    "featuredMoveCount": 0,
+    "researchProgramCount": 1
+   },
+   {
     "sourceUrl": "https://leekduck.com/events/choose-your-path-daydream-destinations-2027-01-26/",
     "benefitCount": 0,
     "featuredMoveCount": 0,
@@ -1247,17 +1250,13 @@
   "errors": [],
   "canonicalLinks": {
    "publication": "staging-only",
-   "eligiblePages": 52,
+   "eligiblePages": 51,
    "linkedPages": 49,
-   "unlinkedPages": 3,
+   "unlinkedPages": 2,
    "ambiguousPages": 0,
    "duplicatePages": 0,
    "rejectedPages": 0,
    "unlinkedExamples": [
-    {
-     "sourceUrl": "https://leekduck.com/events/gigantamax-inteleon-max-battle-day-makeup",
-     "expectedAlias": "leekduck:gigantamax-inteleon-max-battle-day-makeup"
-    },
     {
      "sourceUrl": "https://leekduck.com/events/go-pass-january-2027",
      "expectedAlias": "leekduck:go-pass-january-2027"
@@ -1342,13 +1341,31 @@
      "researchPrograms": 1
     },
     {
+     "eventId": "leekduck:froslass-super-mega-raid-day-2027",
+     "sourceUrls": [
+      "https://leekduck.com/events/froslass-super-mega-raid-day-2027/"
+     ],
+     "benefits": 0,
+     "featuredMoves": 0,
+     "researchPrograms": 0
+    },
+    {
+     "eventId": "leekduck:gigantamax-inteleon-max-battle-day-makeup",
+     "sourceUrls": [
+      "https://leekduck.com/events/gigantamax-inteleon-max-battle-day-makeup/"
+     ],
+     "benefits": 0,
+     "featuredMoves": 0,
+     "researchPrograms": 0
+    },
+    {
      "eventId": "leekduck:gone-fishing-2027",
      "sourceUrls": [
       "https://leekduck.com/events/gone-fishing-2027/"
      ],
      "benefits": 0,
      "featuredMoves": 0,
-     "researchPrograms": 0
+     "researchPrograms": 1
     },
     {
      "eventId": "leekduck:ho-oh-in-5-star-raid-battles-december-2026",
@@ -1430,31 +1447,13 @@
      "benefits": 0,
      "featuredMoves": 0,
      "researchPrograms": 0
-    },
-    {
-     "eventId": "leekduck:max-mondays-2027-01-11",
-     "sourceUrls": [
-      "https://leekduck.com/events/max-mondays-2027-01-11/"
-     ],
-     "benefits": 0,
-     "featuredMoves": 0,
-     "researchPrograms": 0
-    },
-    {
-     "eventId": "leekduck:max-mondays-2027-01-18",
-     "sourceUrls": [
-      "https://leekduck.com/events/max-mondays-2027-01-18/"
-     ],
-     "benefits": 0,
-     "featuredMoves": 0,
-     "researchPrograms": 0
     }
    ],
    "normalizedCounts": {
     "events": 49,
     "benefits": 1,
     "featuredMoves": 0,
-    "researchPrograms": 34,
+    "researchPrograms": 35,
     "disputed": 0,
     "unconfirmed": 0,
     "warnings": 0
