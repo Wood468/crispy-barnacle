@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-18T17:43:08.859Z",
+ "updated": "2026-12-18T21:59:16.219Z",
  "status": [
   {
    "id": "hub",
    "state": "ok",
-   "items": 8
+   "items": 10
   },
   {
    "id": "miners-assets",
@@ -22,7 +22,7 @@
    "items": 0
   }
  ],
- "gaps": 6,
+ "gaps": 7,
  "items": [
   {
    "source": "hub",
@@ -58,6 +58,22 @@
     "Popplio",
     "Aipom",
     "Abra"
+   ]
+  },
+  {
+   "source": "hub",
+   "trust": "community",
+   "title": "Gone Fishing Event: Wishiwashi and Shiny Tatsugiri Debut!",
+   "link": "https://pokemongohub.net/post/event/gone-fishing-january-2027/",
+   "date": "2026-12-18T21:00:37.000Z",
+   "summary": "Wishiwashi makes its Pokémon GO debut in Party Play encounters during the Gone Fishing event! For the first time, you’ll also have a chance to catch Shiny Tatsugiri in one-star raids. Which of its thr",
+   "pokemon": [
+    "Wishiwashi",
+    "Tatsugiri"
+   ],
+   "notInOurData": [
+    "Wishiwashi",
+    "Tatsugiri"
    ]
   },
   {
@@ -115,6 +131,18 @@
    "notInOurData": [
     "Treecko"
    ]
+  },
+  {
+   "source": "hub",
+   "trust": "community",
+   "title": "GO Pass January 2027: Reshiram and the Lucky Trinket Return!",
+   "link": "https://pokemongohub.net/post/guide/pokemon-go-january-2027-go-pass/",
+   "date": "2026-12-18T17:55:56.000Z",
+   "summary": "You can encounter Reshiram for free in Pokémon GO’s January 2027 GO Pass, and if you’re lucky, it can be Shiny! The Lucky Trinket also returns as the final reward on the GO Pass Deluxe track. January’",
+   "pokemon": [
+    "Reshiram"
+   ],
+   "notInOurData": []
   },
   {
    "source": "hub",
