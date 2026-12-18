@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T23:58:29.472Z",
+ "updated": "2026-12-18T00:36:00.382Z",
  "jobs": [
   {
    "id": "event-importer.yml",
@@ -12,7 +12,7 @@
    "id": "source-watch.yml",
    "name": "Source feed watcher",
    "everyH": 3,
-   "lastSuccess": "2026-12-17T19:45:00.000Z",
+   "lastSuccess": "2026-12-18T00:35:39.000Z",
    "state": "fresh"
   },
   {
@@ -75,7 +75,7 @@
    "id": "worker-cron",
    "name": "Worker hourly jobs",
    "everyH": 1,
-   "lastSuccess": "2026-12-17T23:30:46.499Z",
+   "lastSuccess": "2026-12-18T00:30:47.507Z",
    "state": "fresh",
    "detail": "Discord forwarding: nothing new"
   },
