@@ -1,8 +1,8 @@
 {
- "runAt": "2026-12-18T13:27:40.351Z",
+ "runAt": "2026-12-18T17:46:00.251Z",
  "artworkCoverage": {
   "selected": 58,
-  "missing": 93,
+  "missing": 91,
   "legacyUnattributed": 2,
   "bySource": {
    "Pokémon GO (official)": 41,
@@ -647,22 +647,6 @@
     "sources": [
      "https://leekduck.com/events/giratina-origin-forme-in-5-star-raid-battles-october-2026/"
     ]
-   },
-   {
-    "id": "leekduck:go-pass-october-2026",
-    "name": "GO Pass: October",
-    "sources": [
-     "https://pokemongo.com/news/go-pass-october-2026/",
-     "https://leekduck.com/events/go-pass-october-2026/"
-    ]
-   },
-   {
-    "id": "leekduck:halloween-2026-part-2",
-    "name": "Pokémon GO Halloween 2026 Part II",
-    "sources": [
-     "https://leekduck.com/events/halloween-2026-part-2/",
-     "https://pokemongohub.net/post/event/pokemon-go-halloween-2026-part-two/"
-    ]
    }
   ]
  },
@@ -681,9 +665,9 @@
   }
  },
  "pagesRead": 80,
- "events": 153,
+ "events": 151,
  "worldEvents": 83,
- "worldSnapshotUpdated": "2026-12-18T13:27:40.350Z",
+ "worldSnapshotUpdated": "2026-12-18T17:46:00.249Z",
  "worldIds": [
   "w-pokemon-fossil-museum-2026",
   "w-pok-mon-fossil-museum-2026",
