@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T09:37:21.518Z",
+ "updated": "2026-12-18T09:51:21.774Z",
  "jobs": [
   {
    "id": "event-importer.yml",
@@ -62,7 +62,7 @@
    "name": "Discord reader",
    "everyH": 2,
    "lastSuccess": "2026-12-18T04:46:37.000Z",
-   "state": "fresh"
+   "state": "stale"
   },
   {
    "id": "data-report.yml",
