@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-19T00:42:12.902Z",
+ "updated": "2026-12-19T01:45:08.370Z",
  "jobs": [
   {
    "id": "event-importer.yml",
    "name": "Event importer",
    "everyH": 1,
-   "lastSuccess": "2026-12-18T22:30:25.000Z",
+   "lastSuccess": "2026-12-19T01:44:44.000Z",
    "state": "fresh"
   },
   {
@@ -33,7 +33,7 @@
    "id": "g47ix-infographics.yml",
    "name": "Infographic check",
    "everyH": 2,
-   "lastSuccess": "2026-12-18T20:16:52.000Z",
+   "lastSuccess": "2026-12-19T01:00:08.000Z",
    "state": "fresh"
   },
   {
@@ -75,9 +75,9 @@
    "id": "worker-cron",
    "name": "Worker hourly jobs",
    "everyH": 1,
-   "lastSuccess": "2026-12-19T00:30:46.493Z",
+   "lastSuccess": "2026-12-19T01:30:54.793Z",
    "state": "fresh",
-   "detail": "Discord forwarding: nothing new"
+   "detail": "Discord forwarding: sent 1"
   },
   {
    "id": "store-snapshot-age",
