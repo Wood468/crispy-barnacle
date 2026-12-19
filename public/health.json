@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T17:58:53.567Z",
+ "updated": "2026-12-19T18:29:10.942Z",
  "jobs": [
   {
    "id": "event-importer.yml",
@@ -33,14 +33,14 @@
    "id": "g47ix-infographics.yml",
    "name": "Infographic check",
    "everyH": 2,
-   "lastSuccess": "2026-12-19T13:46:49.000Z",
+   "lastSuccess": "2026-12-19T18:01:05.000Z",
    "state": "fresh"
   },
   {
    "id": "store-watch.yml",
    "name": "Store watcher",
    "everyH": 1,
-   "lastSuccess": "2026-12-19T14:12:09.000Z",
+   "lastSuccess": "2026-12-19T18:28:44.000Z",
    "state": "fresh"
   },
   {
@@ -83,7 +83,7 @@
    "id": "store-snapshot-age",
    "name": "Store snapshot age",
    "everyH": 24,
-   "lastSuccess": "2026-12-19T14:12:04.508Z",
+   "lastSuccess": "2026-12-19T18:28:39.482Z",
    "state": "fresh"
   },
   {
