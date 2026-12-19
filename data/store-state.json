@@ -933,12 +933,18 @@
   }
  },
  "watchStart": "2026-10-13T06:44:45.476Z",
- "updated": "2026-12-19T18:28:39.482Z",
+ "updated": "2026-12-19T22:10:16.121Z",
  "currency": "A$",
  "lastPublishedAt": "2026-12-19T18:28:39.482Z",
  "lastCompleteAt": "2026-12-19T18:28:39.482Z",
  "lastObservation": {
-  "at": "2026-12-19T18:28:39.482Z",
-  "status": "complete"
+  "at": "2026-12-19T22:10:16.121Z",
+  "status": "held",
+  "reason": "awaiting-corroboration"
+ },
+ "pendingGone": {
+  "/purchase/item/web-armored-mewtwo-raid-ticket-box": {
+   "firstAbsentAt": "2026-12-19T22:10:16.121Z"
+  }
  }
 }
