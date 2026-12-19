@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-18T21:59:16.219Z",
+ "updated": "2026-12-19T05:12:58.093Z",
  "status": [
   {
    "id": "hub",
    "state": "ok",
-   "items": 10
+   "items": 9
   },
   {
    "id": "miners-assets",
@@ -22,7 +22,7 @@
    "items": 0
   }
  ],
- "gaps": 7,
+ "gaps": 6,
  "items": [
   {
    "source": "hub",
@@ -40,24 +40,6 @@
     "Clobbopus",
     "Scraggy",
     "Machop"
-   ]
-  },
-  {
-   "source": "hub",
-   "trust": "community",
-   "title": "Pokémon GO New Year’s 2027 Event Guide",
-   "link": "https://pokemongohub.net/post/event/new-years-2027/",
-   "date": "2026-12-07T18:41:28.000Z",
-   "summary": "Pokémon GO’s New Year’s event starts on Tuesday, December 29, 2026, at 10:00 a.m. and ends on Monday, January 4, 2027, at 8:00 p.m. Both times are local. If you’re hunting Shiny Abra, Aipom, or Poppli",
-   "pokemon": [
-    "Popplio",
-    "Aipom",
-    "Abra"
-   ],
-   "notInOurData": [
-    "Popplio",
-    "Aipom",
-    "Abra"
    ]
   },
   {
