@@ -17317,7 +17317,7 @@
     },
     "imageReviewed": true,
     "contentHash": "9c1e84fa3e57a9dc254240da56abb3e0fe3ea75b86697d72cfd7a5408efad52a",
-    "revision": 412,
+    "revision": 414,
     "amended": true,
     "native": false,
     "collection": "events"
@@ -42133,7 +42133,7 @@
     },
     "imageReviewed": true,
     "contentHash": "c3f2ed1be937d85935fe85ef8d5cf1df343bc6204fe524aeb0219b463bd0cfdc",
-    "revision": 96,
+    "revision": 98,
     "amended": true,
     "native": false,
     "collection": "source-details"
@@ -50898,7 +50898,7 @@
     },
     "imageReviewed": true,
     "contentHash": "5ef2469d0bea8fc2039b70990141252fa3192ca3c7909b2b4a02b856cb222a87",
-    "revision": 427,
+    "revision": 429,
     "amended": true,
     "native": false,
     "collection": "source-details"
@@ -69598,56 +69598,7 @@
     "lifecycleDeclared": false,
     "highlights": [],
     "conflicts": [],
-    "fields": {
-     "bonuses": [],
-     "featured": [],
-     "raids": [
-      {
-       "text": "Giratina (Origin) will be in five-star raid battles from October 28, 2026 to November 3, 2026.",
-       "sources": [
-        "leekduck"
-       ],
-       "status": "single"
-      },
-      {
-       "text": "There will also be a Raid Hour featuring Giratina (Origin Forme) from 6:00 p.m. to 7:00 p.m. local time on October 28.",
-       "sources": [
-        "leekduck"
-       ],
-       "status": "single"
-      }
-     ],
-     "eggs": [],
-     "research": [],
-     "shiny": [
-      {
-       "text": "If you’re lucky, you may encounter a Shiny Giratina (Origin Forme).",
-       "sources": [
-        "leekduck"
-       ],
-       "status": "single"
-      }
-     ],
-     "moves": [],
-     "costumes": [],
-     "tickets": [],
-     "dates": [
-      {
-       "text": "Giratina (Origin) will be in five-star raid battles from October 28, 2026 to November 3, 2026.",
-       "sources": [
-        "leekduck"
-       ],
-       "status": "single"
-      },
-      {
-       "text": "There will also be a Raid Hour featuring Giratina (Origin Forme) from 6:00 p.m. to 7:00 p.m. local time on October 28.",
-       "sources": [
-        "leekduck"
-       ],
-       "status": "single"
-      }
-     ]
-    },
+    "fields": {},
     "info": [],
     "detailRefs": [],
     "legacyDates": {
@@ -117328,7 +117279,7 @@
      "end": "2027-04-11"
     },
     "contentHash": "e8a9bcdb51ead694a9b4b4c1f18e8cdc33e8f4cbc20ab56ff7432fae2298b7ea",
-    "revision": 385,
+    "revision": 387,
     "amended": true,
     "native": false,
     "collection": "world-events"

@@ -1,8 +1,8 @@
 {
- "runAt": "2026-12-19T07:01:42.661Z",
+ "runAt": "2026-12-19T12:11:10.065Z",
  "artworkCoverage": {
   "selected": 62,
-  "missing": 90,
+  "missing": 88,
   "legacyUnattributed": 2,
   "bySource": {
    "Pokémon GO (official)": 44,
@@ -262,17 +262,17 @@
     ]
    },
    {
-    "id": "leekduck:pokemonspotlighthour2026-12-17",
-    "name": "Bergmite Spotlight Hour - Leek Duck | Pokémon GO News and Resources",
-    "sources": [
-     "https://leekduck.com/events/pokemonspotlighthour2026-12-17/"
-    ]
-   },
-   {
     "id": "leekduck:shadow-palkia-in-shadow-raids-january-2027",
     "name": "Shadow Palkia in Shadow Raids",
     "sources": [
      "https://leekduck.com/events/shadow-palkia-in-shadow-raids-january-2027/"
+    ]
+   },
+   {
+    "id": "leekduck:pokemonspotlighthour2026-12-17",
+    "name": "Bergmite Spotlight Hour - Leek Duck | Pokémon GO News and Resources",
+    "sources": [
+     "https://leekduck.com/events/pokemonspotlighthour2026-12-17/"
     ]
    },
    {
@@ -626,20 +626,6 @@
     "sources": [
      "https://leekduck.com/events/raidhour20261104/"
     ]
-   },
-   {
-    "id": "leekduck:shadow-landorus-incarnate-forme-in-shadow-raids-october-2026",
-    "name": "Shadow Landorus (Incarnate Forme) in Shadow Raids",
-    "sources": [
-     "https://leekduck.com/events/shadow-landorus-incarnate-forme-in-shadow-raids-october-2026/"
-    ]
-   },
-   {
-    "id": "leekduck:giratina-origin-forme-in-5-star-raid-battles-october-2026",
-    "name": "Giratina (Origin Forme) in 5-star Raid Battles",
-    "sources": [
-     "https://leekduck.com/events/giratina-origin-forme-in-5-star-raid-battles-october-2026/"
-    ]
    }
   ]
  },
@@ -649,7 +635,7 @@
    "error": ""
   },
   "leekduck": {
-   "listed": 66,
+   "listed": 65,
    "error": ""
   },
   "hub": {
@@ -658,9 +644,9 @@
   }
  },
  "pagesRead": 80,
- "events": 154,
+ "events": 152,
  "worldEvents": 85,
- "worldSnapshotUpdated": "2026-12-19T07:01:42.660Z",
+ "worldSnapshotUpdated": "2026-12-19T12:11:10.064Z",
  "worldIds": [
   "w-pokemon-fossil-museum-2026",
   "w-pok-mon-fossil-museum-2026",
@@ -889,11 +875,6 @@
    "source": "official",
    "title": "Notice Regarding Gameplay in Osaka During Pokémon GO Wild Area: Global",
    "url": "https://pokemongo.com/news/gowildarea-global-2026-osaka-gameplay-update/"
-  },
-  {
-   "source": "leekduck",
-   "title": "Bergmite Spotlight Hour - Leek Duck | Pokémon GO News and Resources",
-   "url": "https://leekduck.com/events/pokemonspotlighthour2026-12-17/"
   },
   {
    "source": "leekduck",
@@ -1253,8 +1234,8 @@
   "canonicalLinks": {
    "publication": "staging-only",
    "eligiblePages": 51,
-   "linkedPages": 49,
-   "unlinkedPages": 2,
+   "linkedPages": 50,
+   "unlinkedPages": 1,
    "ambiguousPages": 0,
    "duplicatePages": 0,
    "rejectedPages": 0,
@@ -1262,10 +1243,6 @@
     {
      "sourceUrl": "https://leekduck.com/events/go-pass-january-2027",
      "expectedAlias": "leekduck:go-pass-january-2027"
-    },
-    {
-     "sourceUrl": "https://leekduck.com/events/pokemonspotlighthour2026-12-17",
-     "expectedAlias": "leekduck:pokemonspotlighthour2026-12-17"
     }
    ],
    "ambiguousExamples": [],
@@ -1452,7 +1429,7 @@
     }
    ],
    "normalizedCounts": {
-    "events": 49,
+    "events": 50,
     "benefits": 1,
     "featuredMoves": 0,
     "researchPrograms": 35,
