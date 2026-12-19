@@ -1,15 +1,11 @@
 {
- "alerted": [
-  "g47ix-infographics.yml"
- ],
- "alertAt": {
-  "g47ix-infographics.yml": "2026-12-19T13:23:53.973Z"
- },
+ "alerted": [],
+ "alertAt": {},
  "unmatched": [],
  "aiAlertAt": {},
  "criticalIncident": null,
  "healthDigest": null,
- "parityProblemSince": "2026-12-19T13:39:49.601Z",
+ "parityProblemSince": null,
  "recoveryDispatchAt": {
   "source-watch.yml": "2026-12-16T01:13:08.620Z",
   "event-importer.yml": "2026-12-19T12:08:53.113Z",
