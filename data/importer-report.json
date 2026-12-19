@@ -1,12 +1,12 @@
 {
- "runAt": "2026-12-19T17:58:07.499Z",
+ "runAt": "2026-12-19T21:44:50.935Z",
  "artworkCoverage": {
-  "selected": 62,
+  "selected": 61,
   "missing": 88,
   "legacyUnattributed": 2,
   "bySource": {
    "Pokémon GO (official)": 44,
-   "Leek Duck": 18
+   "Leek Duck": 17
   },
   "missingEvents": [
    {
@@ -644,9 +644,9 @@
   }
  },
  "pagesRead": 80,
- "events": 152,
+ "events": 151,
  "worldEvents": 85,
- "worldSnapshotUpdated": "2026-12-19T17:58:07.498Z",
+ "worldSnapshotUpdated": "2026-12-19T21:44:50.934Z",
  "worldIds": [
   "w-pokemon-fossil-museum-2026",
   "w-pok-mon-fossil-museum-2026",
@@ -843,11 +843,6 @@
   },
   {
    "source": "official",
-   "title": "Reshiram and the Lucky Trinket ring in the new year on the GO Pass: January!",
-   "url": "https://pokemongo.com/news/go-pass-january-2027/"
-  },
-  {
-   "source": "official",
    "title": "Gigantamax Inteleon returns in a special Max Battle event.",
    "url": "https://pokemongo.com/news/gmax-inteleon-returns/"
   },
@@ -875,11 +870,6 @@
    "source": "official",
    "title": "Notice Regarding Gameplay in Osaka During Pokémon GO Wild Area: Global",
    "url": "https://pokemongo.com/news/gowildarea-global-2026-osaka-gameplay-update/"
-  },
-  {
-   "source": "leekduck",
-   "title": "GO Pass: January - Leek Duck | Pokémon GO News and Resources",
-   "url": "https://leekduck.com/events/go-pass-january-2027/"
   }
  ],
  "intl": {
@@ -1234,17 +1224,12 @@
   "canonicalLinks": {
    "publication": "staging-only",
    "eligiblePages": 51,
-   "linkedPages": 50,
-   "unlinkedPages": 1,
+   "linkedPages": 51,
+   "unlinkedPages": 0,
    "ambiguousPages": 0,
    "duplicatePages": 0,
    "rejectedPages": 0,
-   "unlinkedExamples": [
-    {
-     "sourceUrl": "https://leekduck.com/events/go-pass-january-2027",
-     "expectedAlias": "leekduck:go-pass-january-2027"
-    }
-   ],
+   "unlinkedExamples": [],
    "ambiguousExamples": [],
    "linkedExamples": [
     {
@@ -1338,6 +1323,15 @@
      "researchPrograms": 0
     },
     {
+     "eventId": "leekduck:go-pass-january-2027",
+     "sourceUrls": [
+      "https://leekduck.com/events/go-pass-january-2027/"
+     ],
+     "benefits": 0,
+     "featuredMoves": 0,
+     "researchPrograms": 0
+    },
+    {
      "eventId": "leekduck:gone-fishing-2027",
      "sourceUrls": [
       "https://leekduck.com/events/gone-fishing-2027/"
@@ -1417,19 +1411,10 @@
      "benefits": 0,
      "featuredMoves": 0,
      "researchPrograms": 0
-    },
-    {
-     "eventId": "leekduck:max-mondays-2027-01-04",
-     "sourceUrls": [
-      "https://leekduck.com/events/max-mondays-2027-01-04/"
-     ],
-     "benefits": 0,
-     "featuredMoves": 0,
-     "researchPrograms": 0
     }
    ],
    "normalizedCounts": {
-    "events": 50,
+    "events": 51,
     "benefits": 1,
     "featuredMoves": 0,
     "researchPrograms": 35,
