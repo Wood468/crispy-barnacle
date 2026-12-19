@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T22:48:53.630Z",
+ "updated": "2026-12-19T00:42:12.902Z",
  "jobs": [
   {
    "id": "event-importer.yml",
@@ -47,7 +47,7 @@
    "id": "nudge.yml",
    "name": "Daily nudge",
    "everyH": 24,
-   "lastSuccess": "2026-12-17T23:42:50.000Z",
+   "lastSuccess": "2026-12-18T23:46:22.000Z",
    "state": "fresh"
   },
   {
@@ -61,7 +61,7 @@
    "id": "discord_sync.yml",
    "name": "Discord reader",
    "everyH": 2,
-   "lastSuccess": "2026-12-18T18:42:31.000Z",
+   "lastSuccess": "2026-12-18T23:27:50.000Z",
    "state": "fresh"
   },
   {
@@ -75,7 +75,7 @@
    "id": "worker-cron",
    "name": "Worker hourly jobs",
    "everyH": 1,
-   "lastSuccess": "2026-12-18T22:30:47.149Z",
+   "lastSuccess": "2026-12-19T00:30:46.493Z",
    "state": "fresh",
    "detail": "Discord forwarding: nothing new"
   },
