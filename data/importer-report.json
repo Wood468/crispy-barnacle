@@ -1,11 +1,11 @@
 {
- "runAt": "2026-12-18T22:30:02.076Z",
+ "runAt": "2026-12-19T01:44:22.281Z",
  "artworkCoverage": {
-  "selected": 61,
+  "selected": 62,
   "missing": 90,
   "legacyUnattributed": 2,
   "bySource": {
-   "Pokémon GO (official)": 43,
+   "Pokémon GO (official)": 44,
    "Leek Duck": 18
   },
   "missingEvents": [
@@ -653,14 +653,14 @@
    "error": ""
   },
   "hub": {
-   "listed": 11,
+   "listed": 12,
    "error": ""
   }
  },
  "pagesRead": 80,
- "events": 153,
- "worldEvents": 83,
- "worldSnapshotUpdated": "2026-12-18T22:30:02.075Z",
+ "events": 154,
+ "worldEvents": 85,
+ "worldSnapshotUpdated": "2026-12-19T01:44:22.280Z",
  "worldIds": [
   "w-pokemon-fossil-museum-2026",
   "w-pok-mon-fossil-museum-2026",
@@ -741,8 +741,10 @@
   "w-pok-xciting-bangkok",
   "w-raid-day-february",
   "w-save-the-date-pok-mon-go-tour-2027",
+  "w-type-null-and-silvally",
   "w-pokemon-go-tour-2027-los-angeles",
   "w-pok-mon-30th-anniversary-mall-exploration-sm-davao",
+  "w-type-null-and-silvally-arrive-in-pok-mon-go-during",
   "w-pokemon-go-tour-2027-global",
   "w-pok-mon-30th-anniversary-mall-exploration-sm-cdo-d"
  ],
@@ -850,6 +852,11 @@
   },
   {
    "source": "official",
+   "title": "Type: Null and Silvally arrive in Pokémon GO during Pokémon GO Tour: Alola!",
+   "url": "https://pokemongo.com/news/type-null-and-silvally/"
+  },
+  {
+   "source": "official",
    "title": "Reshiram and the Lucky Trinket ring in the new year on the GO Pass: January!",
    "url": "https://pokemongo.com/news/go-pass-january-2027/"
   },
@@ -882,11 +889,6 @@
    "source": "official",
    "title": "Notice Regarding Gameplay in Osaka During Pokémon GO Wild Area: Global",
    "url": "https://pokemongo.com/news/gowildarea-global-2026-osaka-gameplay-update/"
-  },
-  {
-   "source": "official",
-   "title": "Save the dates for next Season’s Community Days!",
-   "url": "https://pokemongo.com/news/save-the-date-s25/"
   },
   {
    "source": "leekduck",

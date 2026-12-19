@@ -8827,8 +8827,8 @@
      "end": "2026-12-21T20:00"
     },
     "imageReviewed": true,
-    "contentHash": "82f319e64c6844a3466b22c999df3e7be8462d7023377b6101a974bd034cb573",
-    "revision": 5,
+    "contentHash": "923b39c545b2ebd631512dda4e3b55072acd3597968c4942235be88048152798",
+    "revision": 6,
     "amended": false,
     "native": false,
     "collection": "events"
@@ -8866,7 +8866,7 @@
       "start": "2026-12-15T10:00",
       "end": "2026-12-21T20:00"
      },
-     "checkedAt": "2026-12-18"
+     "checkedAt": "2026-12-19"
     },
     {
      "task": "Explore 1 km",
@@ -8897,7 +8897,7 @@
       "start": "2026-12-15T10:00",
       "end": "2026-12-21T20:00"
      },
-     "checkedAt": "2026-12-18"
+     "checkedAt": "2026-12-19"
     },
     {
      "task": "Make 5 Nice Throws",
@@ -8928,7 +8928,7 @@
       "start": "2026-12-15T10:00",
       "end": "2026-12-21T20:00"
      },
-     "checkedAt": "2026-12-18"
+     "checkedAt": "2026-12-19"
     },
     {
      "text": "Make 5 Nice Throws REWARD ×1 Rare Candy ×1",
@@ -17317,7 +17317,7 @@
     },
     "imageReviewed": true,
     "contentHash": "9c1e84fa3e57a9dc254240da56abb3e0fe3ea75b86697d72cfd7a5408efad52a",
-    "revision": 406,
+    "revision": 408,
     "amended": true,
     "native": false,
     "collection": "events"
@@ -36375,8 +36375,8 @@
      "end": ""
     },
     "imageReviewed": true,
-    "contentHash": "f214e7e62d352a44e7095f8f024c57a52423e3d9c2faa666759ad5c3eaa01672",
-    "revision": 6,
+    "contentHash": "aa94043bb7932af4174215009056b036c0d27fa38641374cd9356efe2f0da1bd",
+    "revision": 7,
     "amended": false,
     "native": false,
     "collection": "source-details"
@@ -36471,7 +36471,7 @@
       "start": "2027-01-16T14:00:00.000",
       "end": "2027-01-16T17:00:00.000"
      },
-     "checkedAt": "2026-12-18"
+     "checkedAt": "2026-12-19"
     },
     {
      "task": "Catch 5 Pokémon while in a Party",
@@ -36504,7 +36504,7 @@
       "start": "2027-01-16T14:00:00.000",
       "end": "2027-01-16T17:00:00.000"
      },
-     "checkedAt": "2026-12-18"
+     "checkedAt": "2026-12-19"
     },
     {
      "task": "Catch 50 Pokémon",
@@ -36537,7 +36537,7 @@
       "start": "2027-01-16T14:00:00.000",
       "end": "2027-01-16T17:00:00.000"
      },
-     "checkedAt": "2026-12-18"
+     "checkedAt": "2026-12-19"
     },
     {
      "text": "Check in at a Community Ambassador meetup to unlock Timed Research that rewards Charcadet encounters with a Special Background and premium items. Find a nearby meetup on the Pokémon GO event map .",
@@ -36796,8 +36796,8 @@
      "end": ""
     },
     "imageReviewed": true,
-    "contentHash": "81e24a4c61ab5a586b7894510bbef045ee57cebbe026606144dadfa0ccd161b4",
-    "revision": 6,
+    "contentHash": "defbc7e797807000684b400076590b229db54590e6ade4016fe37a0b2366ab70",
+    "revision": 7,
     "amended": false,
     "native": false,
     "collection": "source-details"
@@ -36882,7 +36882,7 @@
       "start": "2027-01-02T14:00:00.000",
       "end": "2027-01-02T17:00:00.000"
      },
-     "checkedAt": "2026-12-18"
+     "checkedAt": "2026-12-19"
     },
     {
      "task": "Catch 5 Pokémon while in a Party",
@@ -36915,7 +36915,7 @@
       "start": "2027-01-02T14:00:00.000",
       "end": "2027-01-02T17:00:00.000"
      },
-     "checkedAt": "2026-12-18"
+     "checkedAt": "2026-12-19"
     },
     {
      "task": "Catch 50 Pokémon",
@@ -36948,7 +36948,7 @@
       "start": "2027-01-02T14:00:00.000",
       "end": "2027-01-02T17:00:00.000"
      },
-     "checkedAt": "2026-12-18"
+     "checkedAt": "2026-12-19"
     },
     {
      "text": "Event-themed Field Research can reward Stardust, Great Balls, Treecko encounters, and more. Some Treecko encounters may feature a Special Background.",
@@ -42133,7 +42133,7 @@
     },
     "imageReviewed": true,
     "contentHash": "c3f2ed1be937d85935fe85ef8d5cf1df343bc6204fe524aeb0219b463bd0cfdc",
-    "revision": 90,
+    "revision": 92,
     "amended": true,
     "native": false,
     "collection": "source-details"
@@ -50898,7 +50898,7 @@
     },
     "imageReviewed": true,
     "contentHash": "5ef2469d0bea8fc2039b70990141252fa3192ca3c7909b2b4a02b856cb222a87",
-    "revision": 421,
+    "revision": 423,
     "amended": true,
     "native": false,
     "collection": "source-details"
@@ -66399,6 +66399,129 @@
      "name": "Pokémon GO (official)",
      "trust": "official",
      "url": "https://pokemongo.com/news/save-the-date-s25/"
+    }
+   ],
+   "pokemon": [],
+   "encounters": [],
+   "groups": {}
+  },
+  {
+   "schemaVersion": 1,
+   "eventId": "official:type-null-and-silvally",
+   "aliases": [],
+   "family": "go-tour",
+   "title": "Type: Null and Silvally arrive in Pokémon GO during Pokémon GO Tour: Alola!",
+   "dateText": "",
+   "completeness": "partial",
+   "lifecycle": "reference",
+   "attendance": "",
+   "location": null,
+   "image": "https://lh3.googleusercontent.com/NCL1kW8htN12kfIOm8fpyJZVWEaScVG1eYlWZa9JIjGvZ2M1a51980HGsodYGV6B3jy7BW-wzrqBnYy4b4WTrnDJ7ZFvqxEqgtZkXCjK3fQ",
+   "notes": [],
+   "internalValidation": {
+    "warnings": [],
+    "lifecycleDeclared": true,
+    "highlights": [],
+    "conflicts": [],
+    "fields": {
+     "bonuses": [],
+     "featured": [
+      {
+       "text": "Type: Null* and Silvally**, the Synthetic Pokémon, will make their Pokémon GO debuts!",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Type: Null will first appear in five-star raids during Pokémon GO Tour: Alola.",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      }
+     ],
+     "raids": [],
+     "eggs": [],
+     "research": [],
+     "shiny": [],
+     "moves": [
+      {
+       "text": "Adventure Effects are powerful Pokémon attacks that can be activated outside of battle to grant temporary bonus effects to help you on your Pokémon GO adventure.",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Silvally’s Multi-Attack will have a new Adventure Effect, which will change based on Silvally’s current type.",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Plus, Multi-Attack’s Adventure Effect will strengthen your Pokémon’s attacks in raids against Ultra Beasts and Necrozma!",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Multi-Attack cannot be active at the same time as another Adventure Effect.",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "^Trainers can use Stardust to activate or extend Multi-Attack’s Adventure Effect when Silvally is a Normal-type Pokémon.",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      }
+     ],
+     "costumes": [],
+     "tickets": [],
+     "dates": [
+      {
+       "text": "During Pokémon GO Tour: Alola – Global, taking place on February 27 and 28, 2027, all Trainers will have access to Special Research featuring an encounter with Type: Null.",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      }
+     ],
+     "researchTasks": []
+    },
+    "info": [],
+    "detailRefs": [
+     "official:type-null-and-silvally"
+    ],
+    "legacyDates": {
+     "start": "",
+     "end": ""
+    },
+    "imageReviewed": true,
+    "contentHash": "e45edafa96bd399e078dd9fe66bf7cf19aeb6b49f83df519e69a817a4bafe1d4",
+    "revision": 1,
+    "amended": false,
+    "native": false,
+    "collection": "source-details"
+   },
+   "schedule": null,
+   "activities": [],
+   "bonuses": [],
+   "research": [],
+   "passes": [],
+   "tickets": [],
+   "sources": [
+    {
+     "id": "official",
+     "name": "Pokémon GO (official)",
+     "trust": "official",
+     "url": "https://pokemongo.com/news/type-null-and-silvally/"
     }
    ],
    "pokemon": [],
@@ -108668,8 +108791,8 @@
      "end": "2027-01-16"
     },
     "imageReviewed": true,
-    "contentHash": "1404a318895bd5fca3ade31a845f8b31c5e30827be2178bfc32ea27f175ba507",
-    "revision": 8,
+    "contentHash": "265372d893cf4505b42446743e43bf79652e712b4604a2b8e4b811e02256f9c6",
+    "revision": 9,
     "amended": false,
     "native": false,
     "collection": "world-events"
@@ -108760,7 +108883,7 @@
       "start": "2027-01-16T14:00:00.000",
       "end": "2027-01-16T17:00:00.000"
      },
-     "checkedAt": "2026-12-18"
+     "checkedAt": "2026-12-19"
     },
     {
      "task": "Catch 5 Pokémon while in a Party",
@@ -108793,7 +108916,7 @@
       "start": "2027-01-16T14:00:00.000",
       "end": "2027-01-16T17:00:00.000"
      },
-     "checkedAt": "2026-12-18"
+     "checkedAt": "2026-12-19"
     },
     {
      "task": "Catch 50 Pokémon",
@@ -108826,7 +108949,7 @@
       "start": "2027-01-16T14:00:00.000",
       "end": "2027-01-16T17:00:00.000"
      },
-     "checkedAt": "2026-12-18"
+     "checkedAt": "2026-12-19"
     },
     {
      "text": "Check in at a Community Ambassador meetup to unlock Timed Research that rewards Charcadet encounters with a Special Background and premium items. Find a nearby meetup on the Pokémon GO event map .",
@@ -109093,8 +109216,8 @@
      "end": "2027-01-02"
     },
     "imageReviewed": true,
-    "contentHash": "2060a430c1679a6bafe2363636dc161a1510b4c4aa285e84125920b1d915cca9",
-    "revision": 8,
+    "contentHash": "fc7cb83df576b69734117751fbe2f86f407152016bbe7461bf1ee1eb9acd1f9f",
+    "revision": 9,
     "amended": false,
     "native": false,
     "collection": "world-events"
@@ -109175,7 +109298,7 @@
       "start": "2027-01-02T14:00:00.000",
       "end": "2027-01-02T17:00:00.000"
      },
-     "checkedAt": "2026-12-18"
+     "checkedAt": "2026-12-19"
     },
     {
      "task": "Catch 5 Pokémon while in a Party",
@@ -109208,7 +109331,7 @@
       "start": "2027-01-02T14:00:00.000",
       "end": "2027-01-02T17:00:00.000"
      },
-     "checkedAt": "2026-12-18"
+     "checkedAt": "2026-12-19"
     },
     {
      "task": "Catch 50 Pokémon",
@@ -109241,7 +109364,7 @@
       "start": "2027-01-02T14:00:00.000",
       "end": "2027-01-02T17:00:00.000"
      },
-     "checkedAt": "2026-12-18"
+     "checkedAt": "2026-12-19"
     },
     {
      "text": "Event-themed Field Research can reward Stardust, Great Balls, Treecko encounters, and more. Some Treecko encounters may feature a Special Background.",
@@ -117205,7 +117328,7 @@
      "end": "2027-04-11"
     },
     "contentHash": "e8a9bcdb51ead694a9b4b4c1f18e8cdc33e8f4cbc20ab56ff7432fae2298b7ea",
-    "revision": 379,
+    "revision": 381,
     "amended": true,
     "native": false,
     "collection": "world-events"
@@ -119356,6 +119479,188 @@
      "name": "Pokémon GO (official)",
      "trust": "official",
      "url": "https://pokemongo.com/news/gowildarea-2026-timed-research/"
+    }
+   ],
+   "pokemon": [],
+   "encounters": [],
+   "groups": {}
+  },
+  {
+   "schemaVersion": 1,
+   "eventId": "w-type-null-and-silvally",
+   "aliases": [],
+   "family": "other",
+   "title": "Type Null And Silvally",
+   "dateText": "",
+   "completeness": "partial",
+   "lifecycle": "announced",
+   "attendance": "in-person",
+   "location": "South Korea",
+   "image": null,
+   "notes": [],
+   "internalValidation": {
+    "warnings": [],
+    "lifecycleDeclared": false,
+    "highlights": [],
+    "conflicts": [],
+    "fields": {},
+    "info": [],
+    "detailRefs": [],
+    "legacyDates": {
+     "start": "2027-02-19",
+     "end": "2027-02-21"
+    },
+    "contentHash": "dbb8d93ca184e7f277c18e7c1cc5a288ba0e185862c29a836fe4119a24a8a1fe",
+    "revision": 1,
+    "amended": false,
+    "native": false,
+    "collection": "world-events"
+   },
+   "schedule": null,
+   "activities": [],
+   "bonuses": [],
+   "research": [],
+   "passes": [],
+   "tickets": [],
+   "sources": [
+    {
+     "id": "official",
+     "name": "Pokémon GO (official)",
+     "url": "https://pokemongo.com/ko/news/type-null-and-silvally/"
+    },
+    {
+     "url": "https://pokemongo.com/ko/news/type-null-and-silvally/",
+     "name": "Event source"
+    }
+   ],
+   "pokemon": [],
+   "encounters": [],
+   "groups": {}
+  },
+  {
+   "schemaVersion": 1,
+   "eventId": "w-type-null-and-silvally-arrive-in-pok-mon-go-during",
+   "aliases": [],
+   "family": "go-tour",
+   "title": "Type: Null and Silvally arrive in Pokémon GO during Pokémon GO Tour: Alola",
+   "dateText": "",
+   "completeness": "partial",
+   "lifecycle": "announced",
+   "attendance": "in-person",
+   "location": "Kaohsiung, Taiwan",
+   "image": "https://lh3.googleusercontent.com/NCL1kW8htN12kfIOm8fpyJZVWEaScVG1eYlWZa9JIjGvZ2M1a51980HGsodYGV6B3jy7BW-wzrqBnYy4b4WTrnDJ7ZFvqxEqgtZkXCjK3fQ",
+   "notes": [],
+   "internalValidation": {
+    "warnings": [],
+    "lifecycleDeclared": false,
+    "highlights": [],
+    "conflicts": [],
+    "fields": {
+     "bonuses": [],
+     "featured": [
+      {
+       "text": "Type: Null* and Silvally**, the Synthetic Pokémon, will make their Pokémon GO debuts!",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Type: Null will first appear in five-star raids during Pokémon GO Tour: Alola.",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      }
+     ],
+     "raids": [],
+     "eggs": [],
+     "research": [],
+     "shiny": [],
+     "moves": [
+      {
+       "text": "Adventure Effects are powerful Pokémon attacks that can be activated outside of battle to grant temporary bonus effects to help you on your Pokémon GO adventure.",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Silvally’s Multi-Attack will have a new Adventure Effect, which will change based on Silvally’s current type.",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Plus, Multi-Attack’s Adventure Effect will strengthen your Pokémon’s attacks in raids against Ultra Beasts and Necrozma!",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Multi-Attack cannot be active at the same time as another Adventure Effect.",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "^Trainers can use Stardust to activate or extend Multi-Attack’s Adventure Effect when Silvally is a Normal-type Pokémon.",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      }
+     ],
+     "costumes": [],
+     "tickets": [],
+     "dates": [
+      {
+       "text": "During Pokémon GO Tour: Alola – Global, taking place on February 27 and 28, 2027, all Trainers will have access to Special Research featuring an encounter with Type: Null.",
+       "sources": [
+        "official"
+       ],
+       "status": "official"
+      }
+     ],
+     "researchTasks": []
+    },
+    "info": [],
+    "detailRefs": [],
+    "legacyDates": {
+     "start": "2027-02-27",
+     "end": "2027-02-28"
+    },
+    "imageReviewed": true,
+    "contentHash": "1b48206be7856a112708c5f97d4be163fde23c62646a69264f1fe6bde1455d64",
+    "revision": 1,
+    "amended": false,
+    "native": false,
+    "collection": "world-events"
+   },
+   "schedule": null,
+   "activities": [],
+   "bonuses": [],
+   "research": [],
+   "passes": [],
+   "tickets": [],
+   "sources": [
+    {
+     "id": "official",
+     "name": "Pokémon GO (official)",
+     "url": "https://pokemongo.com/news/type-null-and-silvally/"
+    },
+    {
+     "id": "official",
+     "name": "Pokémon GO (official)",
+     "trust": "official",
+     "url": "https://pokemongo.com/news/type-null-and-silvally/"
+    },
+    {
+     "url": "https://pokemongo.com/news/type-null-and-silvally/",
+     "name": "Event source"
     }
    ],
    "pokemon": [],
@@ -134003,7 +134308,7 @@
   },
   {
    "collection": "world-events",
-   "records": 81
+   "records": 83
   },
   {
    "collection": "regional-events",

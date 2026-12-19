@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-18T22:30:04.925Z",
- "worldSnapshotUpdated": "2026-12-18T22:30:02.075Z",
+ "updated": "2026-12-19T01:44:24.298Z",
+ "worldSnapshotUpdated": "2026-12-19T01:44:22.280Z",
  "applied": true,
  "joinedThisRun": [
   {
@@ -151,6 +151,25 @@
     "list": "world"
    },
    "why": "dates fit and 2 shared words"
+  },
+  {
+   "a": {
+    "id": "w-type-null-and-silvally-arrive-in-pok-mon-go-during",
+    "name": "Type: Null and Silvally arrive in Pokémon GO during Pokémon GO Tour: Alola",
+    "place": "Kaohsiung, Taiwan",
+    "start": "2027-02-27",
+    "end": "2027-02-28",
+    "list": "world"
+   },
+   "b": {
+    "id": "w-pokemon-go-tour-2027-global",
+    "name": "Pokémon GO Tour 2027: Global",
+    "place": "Worldwide",
+    "start": "2027-02-27",
+    "end": "2027-02-28",
+    "list": "world"
+   },
+   "why": "dates fit and 1 shared word"
   }
  ],
  "odd": []
