@@ -1,36 +1,11 @@
 {
- "updated": "2026-12-19T17:05:36.774Z",
- "claims": 16,
- "official": 16,
+ "updated": "2026-12-20T05:00:24.414Z",
+ "claims": 11,
+ "official": 11,
  "communityOnly": 0,
  "unsourced": 0,
  "score": 100,
  "issues": [
-  {
-   "event": "clone",
-   "issue": "costume pikachu|clone is described as shiny-capable but has no shiny picture",
-   "level": "info"
-  },
-  {
-   "event": "clone",
-   "issue": "costume venusaur|clone is described as shiny-capable but has no shiny picture",
-   "level": "info"
-  },
-  {
-   "event": "clone",
-   "issue": "costume charizard|clone is described as shiny-capable but has no shiny picture",
-   "level": "info"
-  },
-  {
-   "event": "clone",
-   "issue": "costume blastoise|clone is described as shiny-capable but has no shiny picture",
-   "level": "info"
-  },
-  {
-   "event": "clone",
-   "issue": "costume mewtwo|armored still has no picture; event starts 2026-12-19",
-   "level": "warn"
-  },
   {
    "event": "winter26",
    "issue": "costume tangela|holiday attire still has no picture; event starts 2026-12-22",
