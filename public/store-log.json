@@ -1,6 +1,6 @@
 {
  "watchStart": "2026-10-13T06:44:45.476Z",
- "updated": "2026-12-19T18:28:39.482Z",
+ "updated": "2026-12-20T00:59:26.877Z",
  "items": [
   {
    "name": "GO Pass Deluxe: December + 10 Ranks",
@@ -12,7 +12,7 @@
    "href": "/purchase/item/web-event-pass-plusrank-december-26",
    "endsAt": null,
    "firstSeen": "2026-12-01T02:05:34.761Z",
-   "lastSeen": "2026-12-19T18:28:39.482Z",
+   "lastSeen": "2026-12-20T00:59:26.877Z",
    "goneAt": null
   },
   {
@@ -25,7 +25,7 @@
    "href": "/purchase/item/web-event-pass-plusrank-december-26-ultra",
    "endsAt": null,
    "firstSeen": "2026-12-01T02:05:34.761Z",
-   "lastSeen": "2026-12-19T18:28:39.482Z",
+   "lastSeen": "2026-12-20T00:59:26.877Z",
    "goneAt": null
   },
   {
@@ -38,7 +38,20 @@
    "href": "/purchase/item/web-event-pass-base-december-26",
    "endsAt": null,
    "firstSeen": "2026-12-01T02:05:34.761Z",
-   "lastSeen": "2026-12-19T18:28:39.482Z",
+   "lastSeen": "2026-12-20T00:59:26.877Z",
+   "goneAt": null
+  },
+  {
+   "name": "Pokémon GO Tour 2027 Ultra Ticket Box",
+   "image": "https://assets.pgo.webstore.nianticlabs.com/pgo/image_variants/v1/sku_assets/bundle1.sprite.b-a1f81b732c06/w256.webp",
+   "imageStatus": "unverified-remote",
+   "price": "A$22.99",
+   "section": "LIMITED_TIME",
+   "slug": "web-gotour-27-ticket-box",
+   "href": "/purchase/item/web-gotour-27-ticket-box",
+   "endsAt": null,
+   "firstSeen": "2026-12-03T05:42:05.394Z",
+   "lastSeen": "2026-12-20T00:59:26.877Z",
    "goneAt": null
   },
   {
@@ -52,20 +65,7 @@
    "endsAt": "2026-12-19T23:12:04.508Z",
    "firstSeen": "2026-12-14T14:07:11.549Z",
    "lastSeen": "2026-12-19T18:28:39.482Z",
-   "goneAt": null
-  },
-  {
-   "name": "Pokémon GO Tour 2027 Ultra Ticket Box",
-   "image": "https://assets.pgo.webstore.nianticlabs.com/pgo/image_variants/v1/sku_assets/bundle1.sprite.b-a1f81b732c06/w256.webp",
-   "imageStatus": "unverified-remote",
-   "price": "A$22.99",
-   "section": "LIMITED_TIME",
-   "slug": "web-gotour-27-ticket-box",
-   "href": "/purchase/item/web-gotour-27-ticket-box",
-   "endsAt": null,
-   "firstSeen": "2026-12-03T05:42:05.394Z",
-   "lastSeen": "2026-12-19T18:28:39.482Z",
-   "goneAt": null
+   "goneAt": "2026-12-20T00:59:26.877Z"
   },
   {
    "name": "GO Pass Deluxe: Collaboration Celebration Event Ultra Box",
