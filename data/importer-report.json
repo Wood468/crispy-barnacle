@@ -1,8 +1,8 @@
 {
- "runAt": "2026-12-20T00:06:24.531Z",
+ "runAt": "2026-12-20T05:02:52.419Z",
  "artworkCoverage": {
   "selected": 61,
-  "missing": 88,
+  "missing": 87,
   "legacyUnattributed": 2,
   "bySource": {
    "Pokémon GO (official)": 44,
@@ -619,13 +619,6 @@
     "sources": [
      "https://pokemongo.com/news/fall-marathon-buddy-trek-2026/"
     ]
-   },
-   {
-    "id": "leekduck:raidhour20261104",
-    "name": "Giratina (Altered Forme) Raid Hour",
-    "sources": [
-     "https://leekduck.com/events/raidhour20261104/"
-    ]
    }
   ]
  },
@@ -644,9 +637,9 @@
   }
  },
  "pagesRead": 80,
- "events": 151,
+ "events": 150,
  "worldEvents": 85,
- "worldSnapshotUpdated": "2026-12-20T00:06:24.530Z",
+ "worldSnapshotUpdated": "2026-12-20T05:02:52.418Z",
  "worldIds": [
   "w-pokemon-fossil-museum-2026",
   "w-pok-mon-fossil-museum-2026",
