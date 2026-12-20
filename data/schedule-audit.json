@@ -1,7 +1,7 @@
 {
- "checked": "2026-12-20T20:21:01.672Z",
- "worldSnapshotUpdated": "2026-12-20T20:20:55.784Z",
- "publishedWorldUpdated": "2026-12-20T20:20:55.784Z",
+ "checked": "2026-12-20T23:56:47.738Z",
+ "worldSnapshotUpdated": "2026-12-20T23:56:41.562Z",
+ "publishedWorldUpdated": "2026-12-20T23:56:41.562Z",
  "compared": 76,
  "problems": [
   {
@@ -61,7 +61,7 @@
  "worldConflicts": [
   {
    "id": "w-gigantamax-inteleon-returns-in-a-special-max-battl",
-   "name": "Gigantamax Inteleon returns in a special Max Battle event",
+   "name": "[Makeup] Gigantamax Inteleon Max Battle Day",
    "slug": "gigantamax-inteleon-max-battle-day-makeup",
    "from": [
     "2027-01-17",

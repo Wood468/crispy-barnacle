@@ -31,7 +31,7 @@
   ]
  },
  "counts": {
-  "entries": 99,
+  "entries": 103,
   "visuallyConfirmed": 8
  },
  "entries": {
@@ -272,6 +272,26 @@
    "rights": "Rights-sensitive: Niantic / The Pokémon Company / Nintendo / Game Freak IP, published by PokeMiners for educational use. Served only through the existing same-origin edge proxy GET /api/art (30-day edge cache); no binary is committed to this repository or redistributed. Owner may revoke by changing status.",
    "queueId": "pikachu-moon-crown"
   },
+  "25|normal|costume|party-top-hat|regular": {
+   "status": "approved",
+   "url": "/img/ext/025-newyear2023-a4ae47b3.png",
+   "source": "legacy",
+   "review": "legacy-live-not-reviewed",
+   "rights": "Existing repository policy; not re-reviewed by the manifest pipeline.",
+   "sha256": "6c602d9fe3a8280d4c24f3e7c3f18c89aeb7dd801dcb5524ef2ae90f1329316b",
+   "bytes": 9861,
+   "label": "party top hat"
+  },
+  "25|normal|costume|party-top-hat|shiny": {
+   "status": "approved",
+   "url": "/img/ext/025-newyear2023-3bb2edfb.png",
+   "source": "legacy",
+   "review": "legacy-live-not-reviewed",
+   "rights": "Existing repository policy; not re-reviewed by the manifest pipeline.",
+   "sha256": "85b8fa8558d81b37c6d2e2f95abd423faf8bb2d40591aaae8b334f4244151d97",
+   "bytes": 9628,
+   "label": "party top hat"
+  },
   "25|normal|costume|sun-crown|regular": {
    "status": "approved",
    "url": "/api/art?n=Pikachu&c=GOFEST_2024_STIARA",
@@ -347,6 +367,26 @@
    "sha256": "e1bcc93d5cc386a1cf7723bf5644d59694748c7a1c5ef6f58e3b4541301ef15a",
    "bytes": 9765,
    "label": "halloween mischief"
+  },
+  "39|normal|costume|ribbon|regular": {
+   "status": "approved",
+   "url": "/img/ext/039-ribbon-337e82ac.png",
+   "source": "legacy",
+   "review": "legacy-live-not-reviewed",
+   "rights": "Existing repository policy; not re-reviewed by the manifest pipeline.",
+   "sha256": "d9ebd175b412bc0c58656b5adef6c48fbedd8d4534b93ee32d1897e394bf398c",
+   "bytes": 16071,
+   "label": "ribbon"
+  },
+  "39|normal|costume|ribbon|shiny": {
+   "status": "approved",
+   "url": "/img/ext/039-ribbon-12b58cd5.png",
+   "source": "legacy",
+   "review": "legacy-live-not-reviewed",
+   "rights": "Existing repository policy; not re-reviewed by the manifest pipeline.",
+   "sha256": "e8a749351a76b2ddcf99adfd9870e7fef5851e45b36f0354113730cb0a223067",
+   "bytes": 16442,
+   "label": "ribbon"
   },
   "3|normal|costume|clone|regular": {
    "status": "approved",

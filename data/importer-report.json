@@ -1,8 +1,8 @@
 {
- "runAt": "2026-12-20T20:20:55.786Z",
+ "runAt": "2026-12-20T23:56:41.563Z",
  "artworkCoverage": {
   "selected": 61,
-  "missing": 86,
+  "missing": 85,
   "legacyUnattributed": 2,
   "bySource": {
    "Pokémon GO (official)": 44,
@@ -45,7 +45,7 @@
     ]
    },
    {
-    "id": "leekduck:holiday-gift-timed-research",
+    "id": "holidaygift",
     "name": "Holiday Gift Timed Research",
     "sources": [
      "https://leekduck.com/events/holiday-gift-timed-research/"
@@ -91,13 +91,6 @@
     "name": "Earn XP Every Day",
     "sources": [
      "https://leekduck.com/events/earn-xp-every-day/"
-    ]
-   },
-   {
-    "id": "leekduck:new-years-2027",
-    "name": "New Year's 2027",
-    "sources": [
-     "https://leekduck.com/events/new-years-2027/"
     ]
    },
    {
@@ -630,9 +623,9 @@
   }
  },
  "pagesRead": 80,
- "events": 149,
- "worldEvents": 85,
- "worldSnapshotUpdated": "2026-12-20T20:20:55.784Z",
+ "events": 148,
+ "worldEvents": 83,
+ "worldSnapshotUpdated": "2026-12-20T23:56:41.562Z",
  "worldIds": [
   "w-pokemon-fossil-museum-2026",
   "w-pok-mon-fossil-museum-2026",
@@ -690,7 +683,6 @@
   "w-ko-fossil-museum",
   "w-unwrap-festive-encounters-during-pok-mon-go-s-wint",
   "w-pokemon-observatory-nagasaki",
-  "w-holiday-gift-timed-research",
   "w-a-ringing-good-time-awaits-on-chingling-hatch-day",
   "w-celebrate-the-start-of-2027-with-pok-mon-go-s-new-",
   "w-january-communitydayclassic2027",
@@ -707,7 +699,6 @@
   "w-pok-mon-run-30-hong-kong",
   "w-max-battle-day-january",
   "w-super-mega-raid-day-january",
-  "w-super-mega-raid-day-january-30",
   "w-pok-mon-30th-anniversary-mall-exploration-sm-seasi",
   "w-february-communityday2027",
   "w-pok-xciting-bangkok",
@@ -844,11 +835,6 @@
   },
   {
    "source": "official",
-   "title": "Celebrate the start of 2027 with Pokémon GO’s New Year’s event!",
-   "url": "https://pokemongo.com/news/new-years-2027/"
-  },
-  {
-   "source": "official",
    "title": "A refreshed ticketing experience is here—just in time for Pokémon GO Tour: Alola!",
    "url": "https://pokemongo.com/news/live-events-ticketing-improvements-2026/"
   },
@@ -943,6 +929,13 @@
   {
    "event": "Froslass Super Mega Raid Day",
    "field": "research",
+   "missingFrom": [
+    "leekduck"
+   ]
+  },
+  {
+   "event": "New Year's 2027",
+   "field": "bonuses",
    "missingFrom": [
     "leekduck"
    ]
@@ -1266,6 +1259,15 @@
      "researchPrograms": 3
     },
     {
+     "eventId": "holidaygift",
+     "sourceUrls": [
+      "https://leekduck.com/events/holiday-gift-timed-research/"
+     ],
+     "benefits": 0,
+     "featuredMoves": 0,
+     "researchPrograms": 1
+    },
+    {
      "eventId": "leekduck:choose-your-path-daydream-destinations-2027-01-12",
      "sourceUrls": [
       "https://leekduck.com/events/choose-your-path-daydream-destinations-2027-01-12/"
@@ -1327,15 +1329,6 @@
      "benefits": 0,
      "featuredMoves": 0,
      "researchPrograms": 0
-    },
-    {
-     "eventId": "leekduck:holiday-gift-timed-research",
-     "sourceUrls": [
-      "https://leekduck.com/events/holiday-gift-timed-research/"
-     ],
-     "benefits": 0,
-     "featuredMoves": 0,
-     "researchPrograms": 1
     },
     {
      "eventId": "leekduck:january-communityday2027",

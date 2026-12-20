@@ -1,8 +1,19 @@
 {
- "updated": "2026-12-20T20:25:24.265Z",
- "worldSnapshotUpdated": "2026-12-20T20:20:55.784Z",
+ "updated": "2026-12-20T23:56:43.344Z",
+ "worldSnapshotUpdated": "2026-12-20T23:56:41.562Z",
  "applied": true,
- "joinedThisRun": [],
+ "joinedThisRun": [
+  {
+   "kept": "w-pokemon-fossil-museum-2026",
+   "dropped": "w-pok-mon-fossil-museum-2026",
+   "why": "same event"
+  },
+  {
+   "kept": "w-pok-mon-jet-red-collaboration",
+   "dropped": "w-pokemon-jet-red-collaboration-event",
+   "why": "same event"
+  }
+ ],
  "same": [],
  "crossList": [
   {
@@ -42,25 +53,6 @@
     "list": "world"
    },
    "why": "same dates, 2 shared words (100%)"
-  },
-  {
-   "keep": {
-    "id": "holidaygift",
-    "name": "Holiday Gift Timed Research",
-    "place": "",
-    "start": "2026-12-25",
-    "end": "2026-12-28",
-    "list": "curated"
-   },
-   "dupe": {
-    "id": "w-holiday-gift-timed-research",
-    "name": "Holiday Gift Timed Research",
-    "place": "",
-    "start": "2026-12-25",
-    "end": "2026-12-28",
-    "list": "world"
-   },
-   "why": "same dates, 4 shared words (100%)"
   },
   {
    "keep": {

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T20:20:55.784Z",
+ "updated": "2026-12-20T23:56:41.562Z",
  "events": [
   {
    "id": "w-pokemon-fossil-museum-2026",
@@ -1022,7 +1022,7 @@
   },
   {
    "id": "w-earn-xp-every-day",
-   "name": "Earn Xp Every Day",
+   "name": "Earn XP Every Day",
    "place": "",
    "area": "Worldwide",
    "scope": "global",
@@ -1096,26 +1096,6 @@
    ],
    "status": "single",
    "seen": "2026-12-20"
-  },
-  {
-   "id": "w-holiday-gift-timed-research",
-   "name": "Holiday Gift Timed Research",
-   "place": "",
-   "area": "Worldwide",
-   "scope": "global",
-   "start": "2026-12-25",
-   "end": "2026-12-28",
-   "datesKnown": true,
-   "sources": [
-    {
-     "id": "leekduck",
-     "name": "Leek Duck",
-     "url": "https://leekduck.com/events/holiday-gift-timed-research/",
-     "auto": true
-    }
-   ],
-   "status": "single",
-   "seen": "2026-12-16"
   },
   {
    "id": "w-a-ringing-good-time-awaits-on-chingling-hatch-day",
@@ -1314,7 +1294,7 @@
   },
   {
    "id": "w-gigantamax-inteleon-returns-in-a-special-max-battl",
-   "name": "Gigantamax Inteleon returns in a special Max Battle event",
+   "name": "[Makeup] Gigantamax Inteleon Max Battle Day",
    "place": "",
    "area": "Worldwide",
    "scope": "global",
@@ -1432,7 +1412,7 @@
      "auto": true
     }
    ],
-   "status": "single",
+   "status": "corroborated",
    "seen": "2026-12-10"
   },
   {
@@ -1591,7 +1571,7 @@
   },
   {
    "id": "w-type-null-and-silvally-arrive-in-pok-mon-go-during",
-   "name": "Type: Null and Silvally arrive in Pokémon GO during Pokémon GO Tour: Alola",
+   "name": "Type: Null and Silvally debut (GO Tour: Alola)",
    "place": "Kaohsiung, Taiwan",
    "area": "Asia",
    "scope": "regional",
