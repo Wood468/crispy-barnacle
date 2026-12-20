@@ -1,5 +1,5 @@
 {
- "runAt": "2026-12-20T11:14:41.515Z",
+ "runAt": "2026-12-20T16:23:06.821Z",
  "artworkCoverage": {
   "selected": 61,
   "missing": 87,
@@ -639,7 +639,7 @@
  "pagesRead": 80,
  "events": 150,
  "worldEvents": 85,
- "worldSnapshotUpdated": "2026-12-20T11:14:41.514Z",
+ "worldSnapshotUpdated": "2026-12-20T16:23:06.820Z",
  "worldIds": [
   "w-pokemon-fossil-museum-2026",
   "w-pok-mon-fossil-museum-2026",
@@ -1118,16 +1118,22 @@
   "publication": "audit-only",
   "sourceId": "leekduck",
   "eligiblePages": 51,
-  "pagesWithFacets": 14,
+  "pagesWithFacets": 15,
   "duplicates": 0,
   "skippedLarge": 0,
   "counts": {
-   "benefits": 1,
+   "benefits": 8,
    "featuredMoves": 0,
-   "researchPrograms": 35,
+   "researchPrograms": 37,
    "unconfirmed": 0
   },
   "examples": [
+   {
+    "sourceUrl": "https://leekduck.com/events/pokemon-go-tour-alola-global-2027/",
+    "benefitCount": 7,
+    "featuredMoveCount": 0,
+    "researchProgramCount": 2
+   },
    {
     "sourceUrl": "https://leekduck.com/events/choose-your-path-daydream-destinations-2026-12-15/",
     "benefitCount": 0,
@@ -1217,12 +1223,17 @@
   "canonicalLinks": {
    "publication": "staging-only",
    "eligiblePages": 51,
-   "linkedPages": 51,
-   "unlinkedPages": 0,
+   "linkedPages": 50,
+   "unlinkedPages": 1,
    "ambiguousPages": 0,
    "duplicatePages": 0,
    "rejectedPages": 0,
-   "unlinkedExamples": [],
+   "unlinkedExamples": [
+    {
+     "sourceUrl": "https://leekduck.com/events/clone-special-raid-day-2026",
+     "expectedAlias": "leekduck:clone-special-raid-day-2026"
+    }
+   ],
    "ambiguousExamples": [],
    "linkedExamples": [
     {
@@ -1280,15 +1291,6 @@
      "researchPrograms": 2
     },
     {
-     "eventId": "leekduck:clone-special-raid-day-2026",
-     "sourceUrls": [
-      "https://leekduck.com/events/clone-special-raid-day-2026/"
-     ],
-     "benefits": 0,
-     "featuredMoves": 0,
-     "researchPrograms": 0
-    },
-    {
      "eventId": "leekduck:earn-xp-every-day",
      "sourceUrls": [
       "https://leekduck.com/events/earn-xp-every-day/"
@@ -1310,15 +1312,6 @@
      "eventId": "leekduck:gigantamax-inteleon-max-battle-day-makeup",
      "sourceUrls": [
       "https://leekduck.com/events/gigantamax-inteleon-max-battle-day-makeup/"
-     ],
-     "benefits": 0,
-     "featuredMoves": 0,
-     "researchPrograms": 0
-    },
-    {
-     "eventId": "leekduck:go-pass-january-2027",
-     "sourceUrls": [
-      "https://leekduck.com/events/go-pass-january-2027/"
      ],
      "benefits": 0,
      "featuredMoves": 0,
@@ -1404,13 +1397,31 @@
      "benefits": 0,
      "featuredMoves": 0,
      "researchPrograms": 0
+    },
+    {
+     "eventId": "leekduck:max-mondays-2027-01-04",
+     "sourceUrls": [
+      "https://leekduck.com/events/max-mondays-2027-01-04/"
+     ],
+     "benefits": 0,
+     "featuredMoves": 0,
+     "researchPrograms": 0
+    },
+    {
+     "eventId": "leekduck:max-mondays-2027-01-11",
+     "sourceUrls": [
+      "https://leekduck.com/events/max-mondays-2027-01-11/"
+     ],
+     "benefits": 0,
+     "featuredMoves": 0,
+     "researchPrograms": 0
     }
    ],
    "normalizedCounts": {
-    "events": 51,
-    "benefits": 1,
+    "events": 50,
+    "benefits": 8,
     "featuredMoves": 0,
-    "researchPrograms": 35,
+    "researchPrograms": 37,
     "disputed": 0,
     "unconfirmed": 0,
     "warnings": 0
