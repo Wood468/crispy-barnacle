@@ -1,6 +1,12 @@
 {
- "alerted": [],
- "alertAt": {},
+ "alerted": [
+  "g47ix-infographics.yml",
+  "discord_sync.yml"
+ ],
+ "alertAt": {
+  "g47ix-infographics.yml": "2026-12-20T13:21:04.333Z",
+  "discord_sync.yml": "2026-12-20T13:21:04.839Z"
+ },
  "unmatched": [],
  "aiAlertAt": {},
  "criticalIncident": null,
