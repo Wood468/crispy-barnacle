@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T21:37:38.299Z",
+ "updated": "2026-12-20T22:25:39.829Z",
  "jobs": [
   {
    "id": "event-importer.yml",
@@ -40,7 +40,7 @@
    "id": "store-watch.yml",
    "name": "Store watcher",
    "everyH": 1,
-   "lastSuccess": "2026-12-20T18:23:46.000Z",
+   "lastSuccess": "2026-12-20T22:24:55.000Z",
    "state": "fresh"
   },
   {
@@ -83,7 +83,7 @@
    "id": "store-snapshot-age",
    "name": "Store snapshot age",
    "everyH": 24,
-   "lastSuccess": "2026-12-20T18:23:40.788Z",
+   "lastSuccess": "2026-12-20T22:24:50.228Z",
    "state": "fresh"
   },
   {
@@ -97,7 +97,7 @@
    "id": "ai-heartbeat-shiny",
    "name": "AI shiny and costume check",
    "everyH": 96,
-   "lastSuccess": "2026-12-16T22:11:00.000Z",
+   "lastSuccess": "2026-12-20T22:04:00.000Z",
    "state": "fresh"
   }
  ]
