@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-20T06:37:14.592Z",
+ "updated": "2026-12-20T11:15:27.687Z",
  "jobs": [
   {
    "id": "event-importer.yml",
    "name": "Event importer",
    "everyH": 1,
-   "lastSuccess": "2026-12-20T05:44:21.000Z",
+   "lastSuccess": "2026-12-20T11:15:00.000Z",
    "state": "fresh"
   },
   {
@@ -26,22 +26,22 @@
    "id": "low-raids.yml",
    "name": "1–3 star raid rotation",
    "everyH": 84,
-   "lastSuccess": "2026-12-19T08:13:53.000Z",
+   "lastSuccess": "2026-12-20T08:29:56.000Z",
    "state": "fresh"
   },
   {
    "id": "g47ix-infographics.yml",
    "name": "Infographic check",
    "everyH": 2,
-   "lastSuccess": "2026-12-20T00:21:21.000Z",
-   "state": "stale"
+   "lastSuccess": "2026-12-20T07:27:49.000Z",
+   "state": "fresh"
   },
   {
    "id": "store-watch.yml",
    "name": "Store watcher",
    "everyH": 1,
    "lastSuccess": "2026-12-20T06:21:00.000Z",
-   "state": "fresh"
+   "state": "stale"
   },
   {
    "id": "nudge.yml",
@@ -61,8 +61,8 @@
    "id": "discord_sync.yml",
    "name": "Discord reader",
    "everyH": 2,
-   "lastSuccess": "2026-12-20T00:37:10.000Z",
-   "state": "stale"
+   "lastSuccess": "2026-12-20T07:47:35.000Z",
+   "state": "fresh"
   },
   {
    "id": "data-report.yml",
@@ -75,7 +75,7 @@
    "id": "worker-cron",
    "name": "Worker hourly jobs",
    "everyH": 1,
-   "lastSuccess": "2026-12-20T06:30:47.078Z",
+   "lastSuccess": "2026-12-20T10:30:47.017Z",
    "state": "fresh",
    "detail": "Discord forwarding: nothing new"
   },
