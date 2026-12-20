@@ -3405,8 +3405,25 @@ with sync_playwright() as p:
         check('dash.js is found by the preload before app.js injects it (one request, started from the head)',
               fl_counts.get('/dash.js?v=' + re.search(r"ds\.src='/dash\.js\?v=([\w-]+)'", APP_JS).group(1)) == 1 and '<link rel="preload" href="/dash.js?v=' in INDEX_HTML)
         # B. an event sheet opened straight after load has its details (event-details.json is no longer fetched at startup, only on idle or when a sheet needs it)
-        fl_pg.evaluate("GODASH.events().find(e=>e.id==='cur:trek').name='Amended title fixture';GODETAIL.open('cur:trek')")
-        fl_ok = settle(fl_pg, "document.getElementById('evd-t') && document.getElementById('evd').textContent.includes('Increased chance to encounter Shiny Electrike.')", 8000)
+        # The event and sentence are chosen from the published data (ended events' detail records are pruned by the importer), so this check never depends on one named event.
+        fl_details = json.loads((ROOT / 'public' / 'event-details.json').read_text()).get('events', {})
+        fl_cands = []
+        for ce in json.loads((ROOT / 'public' / 'data.json').read_text()).get('events', []):
+            rec = fl_details.get(ce['id'])
+            if not rec: continue
+            for rows in (rec.get('fields') or {}).values():
+                for row in rows or []:
+                    t = (row.get('text') or '').strip()
+                    if 40 <= len(t) <= 140 and "'" not in t and '"' not in t and '\\' not in t and '\n' not in t:
+                        fl_cands.append((ce['id'], t)); break
+                else: continue
+                break
+        fl_id, fl_sentence = '', ''
+        for cid, t in fl_cands:
+            if fl_pg.evaluate("!!GODASH.events().find(e=>e.id==='cur:" + cid + "')"):
+                fl_id, fl_sentence = cid, t; break
+        fl_pg.evaluate("GODASH.events().find(e=>e.id==='cur:" + fl_id + "').name='Amended title fixture';GODETAIL.open('cur:" + fl_id + "')")
+        fl_ok = bool(fl_id) and settle(fl_pg, "document.getElementById('evd-t') && document.getElementById('evd').textContent.includes('" + fl_sentence + "')", 8000)
         fl_txt = fl_pg.evaluate("(document.getElementById('evd')||{}).textContent||''")
         check('event sheet opened right after load shows the sourced details from event-details.json', fl_ok and len(fl_txt) > 100, fl_txt[:80])
         fl_pg.context.close()
