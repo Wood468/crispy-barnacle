@@ -1,40 +1,9 @@
 {
- "updated": "2026-12-20T20:20:57.984Z",
+ "updated": "2026-12-20T20:25:24.265Z",
  "worldSnapshotUpdated": "2026-12-20T20:20:55.784Z",
  "applied": true,
- "joinedThisRun": [
-  {
-   "kept": "w-pokemon-fossil-museum-2026",
-   "dropped": "w-pok-mon-fossil-museum-2026",
-   "why": "same event"
-  },
-  {
-   "kept": "w-pok-mon-jet-red-collaboration",
-   "dropped": "w-pokemon-jet-red-collaboration-event",
-   "why": "same event"
-  }
- ],
- "same": [
-  {
-   "keep": {
-    "id": "w-super-mega-raid-day-january",
-    "name": "Super Mega Raid Day January",
-    "place": "",
-    "start": "2027-01-30",
-    "end": "2027-01-30",
-    "list": "world"
-   },
-   "dupe": {
-    "id": "w-super-mega-raid-day-january-30",
-    "name": "Super Mega Raid Day January 30",
-    "place": "",
-    "start": "2027-01-30",
-    "end": "2027-01-30",
-    "list": "world"
-   },
-   "why": "same dates, 5 shared words (100%)"
-  }
- ],
+ "joinedThisRun": [],
+ "same": [],
  "crossList": [
   {
    "keep": {
@@ -76,6 +45,25 @@
   },
   {
    "keep": {
+    "id": "holidaygift",
+    "name": "Holiday Gift Timed Research",
+    "place": "",
+    "start": "2026-12-25",
+    "end": "2026-12-28",
+    "list": "curated"
+   },
+   "dupe": {
+    "id": "w-holiday-gift-timed-research",
+    "name": "Holiday Gift Timed Research",
+    "place": "",
+    "start": "2026-12-25",
+    "end": "2026-12-28",
+    "list": "world"
+   },
+   "why": "same dates, 4 shared words (100%)"
+  },
+  {
+   "keep": {
     "id": "hatchdec",
     "name": "Chingling Hatch Day",
     "place": "",
@@ -92,85 +80,27 @@
     "list": "world"
    },
    "why": "same dates, 3 shared words (100%)"
-  }
- ],
- "maybe": [
+  },
   {
-   "a": {
-    "id": "duolingo26",
-    "name": "Duolingo Timed Research",
+   "keep": {
+    "id": "newyears27",
+    "name": "New Year's 2027",
     "place": "",
-    "start": "2026-11-17",
-    "end": "2026-12-31",
+    "start": "2026-12-29",
+    "end": "2027-01-04",
     "list": "curated"
    },
-   "b": {
-    "id": "w-holiday-gift-timed-research",
-    "name": "Holiday Gift Timed Research",
+   "dupe": {
+    "id": "w-celebrate-the-start-of-2027-with-pok-mon-go-s-new-",
+    "name": "New Year's 2027",
     "place": "",
-    "start": "2026-12-25",
-    "end": "2026-12-28",
+    "start": "2026-12-29",
+    "end": "2027-01-04",
     "list": "world"
    },
-   "why": "dates fit and 2 shared words"
-  },
-  {
-   "a": {
-    "id": "winter26",
-    "name": "Winter Holiday",
-    "place": "",
-    "start": "2026-12-22",
-    "end": "2026-12-28",
-    "list": "curated"
-   },
-   "b": {
-    "id": "w-holiday-gift-timed-research",
-    "name": "Holiday Gift Timed Research",
-    "place": "",
-    "start": "2026-12-25",
-    "end": "2026-12-28",
-    "list": "world"
-   },
-   "why": "dates fit and 1 shared word"
-  },
-  {
-   "a": {
-    "id": "w-gigantamax-inteleon-returns-in-a-special-max-battl",
-    "name": "Gigantamax Inteleon returns in a special Max Battle event",
-    "place": "",
-    "start": "2027-01-17",
-    "end": "2028-01-16",
-    "list": "world"
-   },
-   "b": {
-    "id": "w-max-battle-day-january",
-    "name": "Max Battle Day January",
-    "place": "",
-    "start": "2027-01-23",
-    "end": "2027-01-23",
-    "list": "world"
-   },
-   "why": "dates fit and 2 shared words"
-  },
-  {
-   "a": {
-    "id": "w-type-null-and-silvally-arrive-in-pok-mon-go-during",
-    "name": "Type: Null and Silvally arrive in Pokémon GO during Pokémon GO Tour: Alola",
-    "place": "Kaohsiung, Taiwan",
-    "start": "2027-02-27",
-    "end": "2027-02-28",
-    "list": "world"
-   },
-   "b": {
-    "id": "w-pokemon-go-tour-2027-global",
-    "name": "Pokémon GO Tour 2027: Global",
-    "place": "Worldwide",
-    "start": "2027-02-27",
-    "end": "2027-02-28",
-    "list": "world"
-   },
-   "why": "dates fit and 1 shared word"
+   "why": "same dates, short matching titles"
   }
  ],
+ "maybe": [],
  "odd": []
 }

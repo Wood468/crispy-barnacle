@@ -1424,21 +1424,7 @@
      "name": "Leek Duck",
      "url": "https://leekduck.com/events/super-mega-raid-day-january-2027/",
      "auto": true
-    }
-   ],
-   "status": "single",
-   "seen": "2026-12-10"
-  },
-  {
-   "id": "w-super-mega-raid-day-january-30",
-   "name": "Super Mega Raid Day January 30",
-   "place": "",
-   "area": "Worldwide",
-   "scope": "global",
-   "start": "2027-01-30",
-   "end": "2027-01-30",
-   "datesKnown": true,
-   "sources": [
+    },
     {
      "id": "leekduck",
      "name": "Leek Duck",

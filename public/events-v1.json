@@ -5270,6 +5270,21 @@
   },
   {
    "name": "Pikachu",
+   "label": "Party top hat",
+   "costumeId": "partytophat"
+  },
+  {
+   "name": "Jigglypuff",
+   "label": "Ribbon",
+   "costumeId": "ribbon"
+  },
+  {
+   "name": "Hoothoot",
+   "label": "New Year's outfit",
+   "costumeId": "newyearsoutfit"
+  },
+  {
+   "name": "Pikachu",
    "label": "astronaut",
    "costumeId": "astronaut"
   },
@@ -17317,7 +17332,7 @@
     },
     "imageReviewed": true,
     "contentHash": "9c1e84fa3e57a9dc254240da56abb3e0fe3ea75b86697d72cfd7a5408efad52a",
-    "revision": 432,
+    "revision": 434,
     "amended": true,
     "native": false,
     "collection": "events"
@@ -24633,6 +24648,161 @@
      {
       "identityKey": "433:base:none",
       "method": "egg",
+      "activityId": "main",
+      "access": "unknown"
+     }
+    ]
+   }
+  },
+  {
+   "schemaVersion": 1,
+   "eventId": "holidaygift",
+   "aliases": [
+    "w-holiday-gift-timed-research-leek-duck-pok-mon-go-n"
+   ],
+   "family": "other",
+   "title": "Holiday Gift Timed Research",
+   "dateText": "",
+   "completeness": "partial",
+   "lifecycle": "announced",
+   "attendance": "",
+   "location": null,
+   "image": null,
+   "notes": [
+    "Log in to Pokémon GO on Fri Dec 25, 2026 to receive the free Holiday Gift Timed Research (announced in the in-game news).",
+    "Rewards: a Lucky Egg, Rare Candy, a Premium Battle Pass and a Rolycoly encounter. Complete it and claim rewards by Mon Dec 28, 8 pm local time."
+   ],
+   "internalValidation": {
+    "warnings": [],
+    "lifecycleDeclared": false,
+    "highlights": [],
+    "conflicts": [],
+    "fields": {
+     "bonuses": [],
+     "featured": [],
+     "raids": [],
+     "eggs": [],
+     "research": [
+      {
+       "text": "Log in to Pokémon GO on Friday, December 25, 2026 , to receive the Holiday Gift Timed Research announced in the in-game news.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/holiday-gift-timed-research/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Complete the research and claim your rewards by Monday, December 28, 2026, at 8:00 p.m. local time .",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/holiday-gift-timed-research/"
+       ],
+       "status": "single"
+      }
+     ],
+     "shiny": [],
+     "moves": [],
+     "costumes": [],
+     "tickets": [],
+     "dates": [
+      {
+       "text": "Log in to Pokémon GO on Friday, December 25, 2026 , to receive the Holiday Gift Timed Research announced in the in-game news.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/holiday-gift-timed-research/"
+       ],
+       "status": "single"
+      }
+     ]
+    },
+    "info": [],
+    "detailRefs": [
+     "leekduck:holiday-gift-timed-research"
+    ],
+    "legacyDates": {
+     "start": "2026-12-25T00:00",
+     "end": "2026-12-28T20:00"
+    },
+    "imageReviewed": true,
+    "contentHash": "cc512aade1d2dfd37cbe4319008e706bd7cf71c0c3a7346283d90c307bd5b0b7",
+    "revision": 1,
+    "amended": false,
+    "native": false,
+    "collection": "events"
+   },
+   "schedule": null,
+   "activities": [],
+   "bonuses": [],
+   "research": [
+    {
+     "text": "Log in to Pokémon GO on Friday, December 25, 2026 , to receive the Holiday Gift Timed Research announced in the in-game news.",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/holiday-gift-timed-research/"
+     ],
+     "status": "single"
+    },
+    {
+     "text": "Complete the research and claim your rewards by Monday, December 28, 2026, at 8:00 p.m. local time .",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/holiday-gift-timed-research/"
+     ],
+     "status": "single"
+    }
+   ],
+   "passes": [],
+   "tickets": [],
+   "sources": [
+    {
+     "id": "leekduck",
+     "name": "Leek Duck",
+     "trust": "community",
+     "url": "https://leekduck.com/events/holiday-gift-timed-research/"
+    },
+    {
+     "url": "https://leekduck.com/events/holiday-gift-timed-research/",
+     "name": "Leek Duck"
+    }
+   ],
+   "pokemon": [
+    {
+     "key": "837:base:none",
+     "speciesId": "837",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Rolycoly",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Rolycoly"
+    }
+   ],
+   "encounters": [
+    {
+     "identityKey": "837:base:none",
+     "method": "other",
+     "activityId": "main",
+     "access": "unknown"
+    }
+   ],
+   "groups": {
+    "other": [
+     {
+      "identityKey": "837:base:none",
+      "method": "other",
       "activityId": "main",
       "access": "unknown"
      }
@@ -51246,7 +51416,7 @@
     },
     "imageReviewed": true,
     "contentHash": "5ef2469d0bea8fc2039b70990141252fa3192ca3c7909b2b4a02b856cb222a87",
-    "revision": 447,
+    "revision": 449,
     "amended": true,
     "native": false,
     "collection": "source-details"
@@ -60676,6 +60846,78 @@
   },
   {
    "schemaVersion": 1,
+   "eventId": "max:2027-01-04",
+   "aliases": [],
+   "family": "max-battles",
+   "title": "Max Battles",
+   "dateText": "",
+   "completeness": "partial",
+   "lifecycle": "announced",
+   "attendance": "",
+   "location": null,
+   "image": null,
+   "notes": [],
+   "internalValidation": {
+    "warnings": [],
+    "lifecycleDeclared": false,
+    "highlights": [],
+    "conflicts": [],
+    "fields": {},
+    "info": [],
+    "detailRefs": [],
+    "legacyDates": {
+     "start": "2027-01-04",
+     "end": "2027-01-10"
+    },
+    "contentHash": "a04b6d0d5236c7ae93ab0e9350cc712fdbd3b7b14622c32f7d8caf3908f65f72",
+    "revision": 1,
+    "amended": false,
+    "native": false,
+    "collection": "maxBattles"
+   },
+   "schedule": null,
+   "activities": [],
+   "bonuses": [],
+   "research": [],
+   "passes": [],
+   "tickets": [],
+   "sources": [],
+   "pokemon": [
+    {
+     "key": "524:base:none",
+     "speciesId": "524",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Roggenrola",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Roggenrola"
+    }
+   ],
+   "encounters": [
+    {
+     "identityKey": "524:base:none",
+     "method": "max",
+     "activityId": "main",
+     "access": "unknown"
+    }
+   ],
+   "groups": {
+    "max": [
+     {
+      "identityKey": "524:base:none",
+      "method": "max",
+      "activityId": "main",
+      "access": "unknown"
+     }
+    ]
+   }
+  },
+  {
+   "schemaVersion": 1,
    "eventId": "minior",
    "aliases": [
     "leekduck:minior-showers-orionids-2026"
@@ -62004,6 +62246,853 @@
      },
      {
       "identityKey": "774:base:none",
+      "method": "other",
+      "activityId": "main",
+      "access": "unknown"
+     }
+    ]
+   }
+  },
+  {
+   "schemaVersion": 1,
+   "eventId": "newyears27",
+   "aliases": [
+    "w-new-year-s-2027",
+    "w-new-years"
+   ],
+   "family": "other",
+   "title": "New Year's 2027",
+   "dateText": "",
+   "completeness": "partial",
+   "lifecycle": "announced",
+   "attendance": "",
+   "location": null,
+   "image": "https://lh3.googleusercontent.com/lrsq_PTmEK_r1yH9-VGIE6V844HtNyec7udZCW7NtHK57TiPZH-edyIO52md6FNDWxwsylzuvgdi21ueTNiG9Ms6cn4Ci5an_aCwspiKhw",
+   "notes": [
+    "Official event: Tue Dec 29, 10 am to Mon Jan 4, 2027, 8 pm local time. Increased chance to encounter Shiny Abra, Aipom and Popplio from Field Research and Timed Research; no numerical odds announced.",
+    "Branching Timed Research, pick one path: Throw Curveballs (Abra, Galarian Mr. Mime and more), Spin PokéStops (Aipom, Gardevoir and more) or Use Berries to catch Pokémon (Mamoswine, Popplio and more). Also XP, Stardust, Rare Candy and Rare Candy XL. Finish and claim by the event's end.",
+    "Field Research: 2,027 Stardust or encounters with Abra, Aipom or Popplio. One-star raids: Pikachu (party top hat), Jigglypuff (ribbon) and Hoothoot (New Year's outfit), all can be Shiny.",
+    "2 km Eggs: Pichu, Cleffa, Igglybuff, Togepi, Tyrogue, Smoochum, Elekid, Magby, Azurill, Wynaut, Budew, Chingling, Bonsly, Happiny, Munchlax, Riolu, Mantyke and Toxel; all can be Shiny.",
+    "The guaranteed Lucky Pokémon limit from trades rises from 45 to 55 from Tue Dec 29, 10 am PST. Pokémon stored since 2021 or earlier are guaranteed Lucky when traded, until the limit is reached. Fireworks decor during the event. Two free avatar items in the shop: New Year's 2027 Suit Top and Jacket Top."
+   ],
+   "internalValidation": {
+    "warnings": [],
+    "lifecycleDeclared": false,
+    "highlights": [
+     {
+      "type": "boosted-shiny",
+      "label": "BOOSTED SHINY · Abra"
+     },
+     {
+      "type": "boosted-shiny",
+      "label": "BOOSTED SHINY · Aipom"
+     },
+     {
+      "type": "boosted-shiny",
+      "label": "BOOSTED SHINY · Popplio"
+     }
+    ],
+    "conflicts": [],
+    "fields": {
+     "bonuses": [],
+     "featured": [],
+     "raids": [
+      {
+       "text": "The following Pokémon will appear in raids.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/new-years-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Party Top Hat Pikachu",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/new-years-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Ribbon Jigglypuff",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/new-years-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "New Years Hat Hoothoot",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/new-years-2027/"
+       ],
+       "status": "single"
+      }
+     ],
+     "eggs": [
+      {
+       "text": "The following Pokémon will hatch from 2 km Eggs.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/new-years-2027/"
+       ],
+       "status": "single"
+      }
+     ],
+     "research": [
+      {
+       "text": "Choose one of three paths. Your choice determines some of the tasks and which Pokémon you can encounter as rewards. Rewards also include XP, Stardust, Rare Candy, and Rare Candy XL.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/new-years-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Event-themed Field Research tasks will be available. Complete them to earn 2,027 Stardust or encounters with Abra, Aipom, and Popplio. Task details have not been announced yet.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/new-years-2027/"
+       ],
+       "status": "single"
+      }
+     ],
+     "shiny": [
+      {
+       "text": "There will be an increased chance to encounter Shiny Abra, Shiny Aipom, and Shiny Popplio from Field Research and Timed Research during the event!",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/new-years-2027/"
+       ],
+       "status": "single"
+      }
+     ],
+     "moves": [],
+     "costumes": [
+      {
+       "text": "Party Top Hat Pikachu",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/new-years-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "New Years Hat Hoothoot",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/new-years-2027/"
+       ],
+       "status": "single"
+      }
+     ],
+     "tickets": [],
+     "dates": [
+      {
+       "text": "The event runs from December 29, 2026 at 10 am to January 4, 2027 at 8 pm local time .",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/new-years-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Starting Tuesday, December 29, 2026, at 10:00 a.m. PST , the number of guaranteed Lucky Pokémon a Trainer can receive from trades increases from 45 to 55 .",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/new-years-2027/"
+       ],
+       "status": "single"
+      }
+     ]
+    },
+    "info": [],
+    "detailRefs": [
+     "leekduck:new-years-2027",
+     "official:new-years-2027"
+    ],
+    "legacyDates": {
+     "start": "2026-12-29T10:00",
+     "end": "2027-01-04T20:00"
+    },
+    "imageReviewed": true,
+    "contentHash": "150439744d03245498e532405471fe1b329f1aa406d023578d8876152c9cda76",
+    "revision": 2,
+    "amended": true,
+    "native": false,
+    "collection": "events"
+   },
+   "schedule": null,
+   "activities": [],
+   "bonuses": [
+    "Lucky trade limit 45 to 55 from Dec 29, 10 am PST",
+    "Boosted shiny Abra, Aipom and Popplio (research)"
+   ],
+   "research": [
+    {
+     "text": "Choose one of three paths. Your choice determines some of the tasks and which Pokémon you can encounter as rewards. Rewards also include XP, Stardust, Rare Candy, and Rare Candy XL.",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/new-years-2027/"
+     ],
+     "status": "single"
+    },
+    {
+     "text": "Event-themed Field Research tasks will be available. Complete them to earn 2,027 Stardust or encounters with Abra, Aipom, and Popplio. Task details have not been announced yet.",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/new-years-2027/"
+     ],
+     "status": "single"
+    }
+   ],
+   "passes": [],
+   "tickets": [],
+   "sources": [
+    {
+     "id": "leekduck",
+     "name": "Leek Duck",
+     "trust": "community",
+     "url": "https://leekduck.com/events/new-years-2027/"
+    },
+    {
+     "url": "https://pokemongo.com/news/new-years-2027",
+     "name": "Official Pokémon GO announcement"
+    }
+   ],
+   "pokemon": [
+    {
+     "key": "163:base:newyearsoutfit",
+     "speciesId": "163",
+     "formId": null,
+     "costumeId": "newyearsoutfit",
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Hoothoot",
+     "label": "New Year's outfit",
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Hoothoot (New Year's outfit)"
+    },
+    {
+     "key": "172:base:none",
+     "speciesId": "172",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Pichu",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Pichu"
+    },
+    {
+     "key": "173:base:none",
+     "speciesId": "173",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Cleffa",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Cleffa"
+    },
+    {
+     "key": "174:base:none",
+     "speciesId": "174",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Igglybuff",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Igglybuff"
+    },
+    {
+     "key": "175:base:none",
+     "speciesId": "175",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Togepi",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Togepi"
+    },
+    {
+     "key": "190:base:none",
+     "speciesId": "190",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Aipom",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Aipom"
+    },
+    {
+     "key": "236:base:none",
+     "speciesId": "236",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Tyrogue",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Tyrogue"
+    },
+    {
+     "key": "238:base:none",
+     "speciesId": "238",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Smoochum",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Smoochum"
+    },
+    {
+     "key": "239:base:none",
+     "speciesId": "239",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Elekid",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Elekid"
+    },
+    {
+     "key": "240:base:none",
+     "speciesId": "240",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Magby",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Magby"
+    },
+    {
+     "key": "25:base:partytophat",
+     "speciesId": "25",
+     "formId": null,
+     "costumeId": "partytophat",
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Pikachu",
+     "label": "Party top hat",
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Pikachu (Party top hat)"
+    },
+    {
+     "key": "298:base:none",
+     "speciesId": "298",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Azurill",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Azurill"
+    },
+    {
+     "key": "360:base:none",
+     "speciesId": "360",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Wynaut",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Wynaut"
+    },
+    {
+     "key": "39:base:ribbon",
+     "speciesId": "39",
+     "formId": null,
+     "costumeId": "ribbon",
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Jigglypuff",
+     "label": "Ribbon",
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Jigglypuff (Ribbon)"
+    },
+    {
+     "key": "406:base:none",
+     "speciesId": "406",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Budew",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Budew"
+    },
+    {
+     "key": "433:base:none",
+     "speciesId": "433",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Chingling",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Chingling"
+    },
+    {
+     "key": "438:base:none",
+     "speciesId": "438",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Bonsly",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Bonsly"
+    },
+    {
+     "key": "440:base:none",
+     "speciesId": "440",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Happiny",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Happiny"
+    },
+    {
+     "key": "446:base:none",
+     "speciesId": "446",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Munchlax",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Munchlax"
+    },
+    {
+     "key": "447:base:none",
+     "speciesId": "447",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Riolu",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Riolu"
+    },
+    {
+     "key": "458:base:none",
+     "speciesId": "458",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Mantyke",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Mantyke"
+    },
+    {
+     "key": "63:base:none",
+     "speciesId": "63",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Abra",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Abra"
+    },
+    {
+     "key": "728:base:none",
+     "speciesId": "728",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Popplio",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Popplio"
+    },
+    {
+     "key": "848:base:none",
+     "speciesId": "848",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Toxel",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Toxel"
+    }
+   ],
+   "encounters": [
+    {
+     "identityKey": "172:base:none",
+     "method": "egg",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "173:base:none",
+     "method": "egg",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "174:base:none",
+     "method": "egg",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "175:base:none",
+     "method": "egg",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "236:base:none",
+     "method": "egg",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "238:base:none",
+     "method": "egg",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "239:base:none",
+     "method": "egg",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "240:base:none",
+     "method": "egg",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "298:base:none",
+     "method": "egg",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "360:base:none",
+     "method": "egg",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "406:base:none",
+     "method": "egg",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "433:base:none",
+     "method": "egg",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "438:base:none",
+     "method": "egg",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "440:base:none",
+     "method": "egg",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "446:base:none",
+     "method": "egg",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "447:base:none",
+     "method": "egg",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "458:base:none",
+     "method": "egg",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "848:base:none",
+     "method": "egg",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "163:base:newyearsoutfit",
+     "method": "other",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "190:base:none",
+     "method": "other",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "25:base:partytophat",
+     "method": "other",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "39:base:ribbon",
+     "method": "other",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "63:base:none",
+     "method": "other",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "728:base:none",
+     "method": "other",
+     "activityId": "main",
+     "access": "unknown"
+    }
+   ],
+   "groups": {
+    "egg": [
+     {
+      "identityKey": "172:base:none",
+      "method": "egg",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "173:base:none",
+      "method": "egg",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "174:base:none",
+      "method": "egg",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "175:base:none",
+      "method": "egg",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "236:base:none",
+      "method": "egg",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "238:base:none",
+      "method": "egg",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "239:base:none",
+      "method": "egg",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "240:base:none",
+      "method": "egg",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "298:base:none",
+      "method": "egg",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "360:base:none",
+      "method": "egg",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "406:base:none",
+      "method": "egg",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "433:base:none",
+      "method": "egg",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "438:base:none",
+      "method": "egg",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "440:base:none",
+      "method": "egg",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "446:base:none",
+      "method": "egg",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "447:base:none",
+      "method": "egg",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "458:base:none",
+      "method": "egg",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "848:base:none",
+      "method": "egg",
+      "activityId": "main",
+      "access": "unknown"
+     }
+    ],
+    "other": [
+     {
+      "identityKey": "163:base:newyearsoutfit",
+      "method": "other",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "190:base:none",
+      "method": "other",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "25:base:partytophat",
+      "method": "other",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "39:base:ribbon",
+      "method": "other",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "63:base:none",
+      "method": "other",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "728:base:none",
       "method": "other",
       "activityId": "main",
       "access": "unknown"
@@ -108375,115 +109464,6 @@
   },
   {
    "schemaVersion": 1,
-   "eventId": "w-holiday-gift-timed-research-leek-duck-pok-mon-go-n",
-   "aliases": [],
-   "family": "other",
-   "title": "Holiday Gift Timed Research - Leek Duck | Pokémon GO News and Resources",
-   "dateText": "",
-   "completeness": "partial",
-   "lifecycle": "announced",
-   "attendance": "",
-   "location": null,
-   "image": null,
-   "notes": [],
-   "internalValidation": {
-    "warnings": [],
-    "lifecycleDeclared": false,
-    "highlights": [],
-    "conflicts": [],
-    "fields": {
-     "bonuses": [],
-     "featured": [],
-     "raids": [],
-     "eggs": [],
-     "research": [
-      {
-       "text": "Log in to Pokémon GO on Friday, December 25, 2026 , to receive the Holiday Gift Timed Research announced in the in-game news.",
-       "sources": [
-        "leekduck"
-       ],
-       "status": "single"
-      },
-      {
-       "text": "Complete the research and claim your rewards by Monday, December 28, 2026, at 8:00 p.m. local time .",
-       "sources": [
-        "leekduck"
-       ],
-       "status": "single"
-      }
-     ],
-     "shiny": [],
-     "moves": [],
-     "costumes": [],
-     "tickets": [],
-     "dates": [
-      {
-       "text": "Log in to Pokémon GO on Friday, December 25, 2026 , to receive the Holiday Gift Timed Research announced in the in-game news.",
-       "sources": [
-        "leekduck"
-       ],
-       "status": "single"
-      }
-     ],
-     "researchTasks": []
-    },
-    "info": [],
-    "detailRefs": [],
-    "legacyDates": {
-     "start": "2026-12-25",
-     "end": "2026-12-28"
-    },
-    "imageReviewed": true,
-    "contentHash": "dc4c750d11e91168dbed58523eedf46e5a58ac58b5cf057e969cbf49114d4206",
-    "revision": 1,
-    "amended": false,
-    "native": false,
-    "collection": "world-events"
-   },
-   "schedule": null,
-   "activities": [],
-   "bonuses": [],
-   "research": [
-    {
-     "text": "Log in to Pokémon GO on Friday, December 25, 2026 , to receive the Holiday Gift Timed Research announced in the in-game news.",
-     "sources": [
-      "leekduck"
-     ],
-     "status": "single"
-    },
-    {
-     "text": "Complete the research and claim your rewards by Monday, December 28, 2026, at 8:00 p.m. local time .",
-     "sources": [
-      "leekduck"
-     ],
-     "status": "single"
-    }
-   ],
-   "passes": [],
-   "tickets": [],
-   "sources": [
-    {
-     "id": "leekduck",
-     "name": "Leek Duck",
-     "url": "https://leekduck.com/events/holiday-gift-timed-research/"
-    },
-    {
-     "id": "leekduck",
-     "name": "Leek Duck",
-     "trust": "community",
-     "url": "https://leekduck.com/events/holiday-gift-timed-research/"
-    },
-    {
-     "url": "https://leekduck.com/events/holiday-gift-timed-research/",
-     "name": "Event source"
-    }
-   ],
-   "pokemon": [],
-   "encounters": [],
-   "groups": {}
-  },
-  {
-   "schemaVersion": 1,
    "eventId": "w-january-communityday2027",
    "aliases": [],
    "family": "community-day",
@@ -111362,167 +112342,6 @@
      "name": "Leek Duck",
      "trust": "community",
      "url": "https://leekduck.com/events/minior-showers-geminids-2026/"
-    }
-   ],
-   "pokemon": [],
-   "encounters": [],
-   "groups": {}
-  },
-  {
-   "schemaVersion": 1,
-   "eventId": "w-new-year-s-2027",
-   "aliases": [],
-   "family": "other",
-   "title": "New Year's 2027",
-   "dateText": "",
-   "completeness": "partial",
-   "lifecycle": "announced",
-   "attendance": "",
-   "location": null,
-   "image": "https://lh3.googleusercontent.com/lrsq_PTmEK_r1yH9-VGIE6V844HtNyec7udZCW7NtHK57TiPZH-edyIO52md6FNDWxwsylzuvgdi21ueTNiG9Ms6cn4Ci5an_aCwspiKhw",
-   "notes": [],
-   "internalValidation": {
-    "warnings": [],
-    "lifecycleDeclared": false,
-    "highlights": [],
-    "conflicts": [],
-    "fields": {
-     "bonuses": [],
-     "featured": [],
-     "raids": [],
-     "eggs": [],
-     "research": [],
-     "shiny": [],
-     "moves": [],
-     "costumes": [],
-     "tickets": [],
-     "dates": [
-      {
-       "text": "The New Year’s 2027 event will take place from December 29 to January 4, 2027. Stay tuned for more details.",
-       "sources": [
-        "leekduck"
-       ],
-       "status": "single"
-      }
-     ],
-     "researchTasks": []
-    },
-    "info": [],
-    "detailRefs": [],
-    "legacyDates": {
-     "start": "2026-12-29",
-     "end": "2027-01-04"
-    },
-    "imageReviewed": true,
-    "contentHash": "c56c6cb794b1226c0a78cdc01d11cb1b2883775790f71b4787f72b9136bded82",
-    "revision": 1,
-    "amended": false,
-    "native": false,
-    "collection": "world-events"
-   },
-   "schedule": null,
-   "activities": [],
-   "bonuses": [],
-   "research": [],
-   "passes": [],
-   "tickets": [],
-   "sources": [
-    {
-     "id": "leekduck",
-     "name": "Leek Duck",
-     "url": "https://leekduck.com/events/new-years-2027/"
-    },
-    {
-     "id": "leekduck",
-     "name": "Leek Duck",
-     "trust": "community",
-     "url": "https://leekduck.com/events/new-years-2027/"
-    },
-    {
-     "url": "https://leekduck.com/events/new-years-2027/",
-     "name": "Event source"
-    }
-   ],
-   "pokemon": [],
-   "encounters": [],
-   "groups": {}
-  },
-  {
-   "schemaVersion": 1,
-   "eventId": "w-new-years",
-   "aliases": [],
-   "family": "other",
-   "title": "New Year's 2027",
-   "dateText": "",
-   "completeness": "partial",
-   "lifecycle": "announced",
-   "attendance": "",
-   "location": null,
-   "image": "https://lh3.googleusercontent.com/lrsq_PTmEK_r1yH9-VGIE6V844HtNyec7udZCW7NtHK57TiPZH-edyIO52md6FNDWxwsylzuvgdi21ueTNiG9Ms6cn4Ci5an_aCwspiKhw",
-   "notes": [],
-   "internalValidation": {
-    "warnings": [],
-    "lifecycleDeclared": false,
-    "highlights": [],
-    "conflicts": [],
-    "fields": {
-     "bonuses": [],
-     "featured": [],
-     "raids": [],
-     "eggs": [],
-     "research": [],
-     "shiny": [],
-     "moves": [],
-     "costumes": [],
-     "tickets": [],
-     "dates": [
-      {
-       "text": "The New Year’s 2027 event will take place from December 29 to January 4, 2027. Stay tuned for more details.",
-       "sources": [
-        "leekduck"
-       ],
-       "urls": [
-        "https://leekduck.com/events/new-years-2027/"
-       ],
-       "status": "single"
-      }
-     ]
-    },
-    "info": [],
-    "detailRefs": [],
-    "legacyDates": {
-     "start": "2026-12-29",
-     "end": "2027-01-04"
-    },
-    "imageReviewed": true,
-    "contentHash": "1cae68ee24f3fb7cb0a65246637fb56bc2d6ae367d042122037da4811ff822e6",
-    "revision": 2,
-    "amended": false,
-    "native": false,
-    "collection": "world-events"
-   },
-   "schedule": null,
-   "activities": [],
-   "bonuses": [],
-   "research": [],
-   "passes": [],
-   "tickets": [],
-   "sources": [
-    {
-     "id": "leekduck",
-     "name": "Leek Duck",
-     "url": "https://leekduck.com/events/new-years-2027/",
-     "auto": true
-    },
-    {
-     "id": "leekduck",
-     "name": "Leek Duck",
-     "trust": "community",
-     "url": "https://leekduck.com/events/new-years-2027/"
-    },
-    {
-     "url": "https://leekduck.com/events/new-years-2027/",
-     "name": "Event source"
     }
    ],
    "pokemon": [],
@@ -117229,7 +118048,7 @@
     },
     "contentHash": "e8a9bcdb51ead694a9b4b4c1f18e8cdc33e8f4cbc20ab56ff7432fae2298b7ea",
     "revision": 405,
-    "amended": true,
+    "amended": false,
     "native": false,
     "collection": "world-events"
    },
@@ -119130,6 +119949,12 @@
     {
      "url": "https://leekduck.com/events/super-mega-raid-day-january-2027/",
      "name": "Event source"
+    },
+    {
+     "id": "leekduck",
+     "name": "Leek Duck",
+     "url": "https://leekduck.com/events/super-mega-raid-day-january-30-2027/",
+     "auto": true
     }
    ],
    "pokemon": [],
@@ -125286,7 +126111,8 @@
     "Wild: Delibird (holiday ribbon), Vanillite, Cryogonal, and Tangela and Paldean Wooper in holiday attire. One-star raids: Dedenne and Wooloo in holiday attire, and Rolycoly. Three-star raids: Sudowoodo, Tangrowth, Charjabug and Clodsire in holiday attire.",
     "Field Research: Swinub, Delibird (holiday ribbon), Cetoddle and more; some tasks give Glalie Mega Energy. Delibird (holiday ribbon), Vanillite, Cryogonal, Swinub, Cetoddle and the raid Pokémon can be Shiny.",
     "GO Pass Rank 1: half Egg hatch distance (Deluxe: 2x Gift Stardust). Rank 20: 1.5x Raid XP (Deluxe: one extra free Raid Pass a day). More tasks from Fri Dec 25, 10 am. No daily GO Point limit Sat Dec 26, 12 am to Mon Dec 28, 8 pm.",
-    "Deluxe US$4.99, Deluxe + 6 Ranks US$6.99. Claim rewards by Wed Dec 30, 8 pm. Mega Glalie can reach Super Max Mega Level and gains Ice Beam+. All times are local."
+    "Deluxe US$4.99, Deluxe + 6 Ranks US$6.99. Claim rewards by Wed Dec 30, 8 pm. Mega Glalie can reach Super Max Mega Level and gains Ice Beam+. All times are local.",
+    "Avatar items in the shop that stay available after the event: Tangrowth Sweater and Stunfisk Cardigan. Web Store gifts with GO Pass Deluxe: 10 Ultra Balls, five Max Revives, one Premium Battle Pass and five Max Potions (two Premium Battle Passes with Deluxe + 6 Ranks). Log in on Fri Dec 25 for the Holiday Gift Timed Research."
    ],
    "internalValidation": {
     "warnings": [],
@@ -125816,8 +126642,8 @@
      "end": "2026-12-28T20:00"
     },
     "imageReviewed": true,
-    "contentHash": "d92e44f070f35adc5f3e85a209260766a27ddf49b1e353fcd14940440f8774d8",
-    "revision": 2,
+    "contentHash": "d646cf62ea8a8d9895ce4f10a90909322428a6b2a105f0917016cf286807d5e1",
+    "revision": 3,
     "amended": false,
     "native": false,
     "collection": "events"
@@ -134196,7 +135022,7 @@
  "coverage": [
   {
    "collection": "events",
-   "records": 32
+   "records": 34
   },
   {
    "collection": "worldEvents",
@@ -134208,7 +135034,7 @@
   },
   {
    "collection": "world-events",
-   "records": 83
+   "records": 82
   },
   {
    "collection": "regional-events",
@@ -134232,7 +135058,7 @@
   },
   {
    "collection": "maxBattles",
-   "records": 12
+   "records": 13
   }
  ],
  "excluded": [

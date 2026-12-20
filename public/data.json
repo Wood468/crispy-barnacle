@@ -1,5 +1,5 @@
 {
-  "asOf": "14 Dec 2026",
+  "asOf": "21 Dec 2026",
   "events": [
     {
       "id": "space",
@@ -1240,7 +1240,8 @@
         "Wild: Delibird (holiday ribbon), Vanillite, Cryogonal, and Tangela and Paldean Wooper in holiday attire. One-star raids: Dedenne and Wooloo in holiday attire, and Rolycoly. Three-star raids: Sudowoodo, Tangrowth, Charjabug and Clodsire in holiday attire.",
         "Field Research: Swinub, Delibird (holiday ribbon), Cetoddle and more; some tasks give Glalie Mega Energy. Delibird (holiday ribbon), Vanillite, Cryogonal, Swinub, Cetoddle and the raid Pokémon can be Shiny.",
         "GO Pass Rank 1: half Egg hatch distance (Deluxe: 2x Gift Stardust). Rank 20: 1.5x Raid XP (Deluxe: one extra free Raid Pass a day). More tasks from Fri Dec 25, 10 am. No daily GO Point limit Sat Dec 26, 12 am to Mon Dec 28, 8 pm.",
-        "Deluxe US$4.99, Deluxe + 6 Ranks US$6.99. Claim rewards by Wed Dec 30, 8 pm. Mega Glalie can reach Super Max Mega Level and gains Ice Beam+. All times are local."
+        "Deluxe US$4.99, Deluxe + 6 Ranks US$6.99. Claim rewards by Wed Dec 30, 8 pm. Mega Glalie can reach Super Max Mega Level and gains Ice Beam+. All times are local.",
+        "Avatar items in the shop that stay available after the event: Tangrowth Sweater and Stunfisk Cardigan. Web Store gifts with GO Pass Deluxe: 10 Ultra Balls, five Max Revives, one Premium Battle Pass and five Max Potions (two Premium Battle Passes with Deluxe + 6 Ranks). Log in on Fri Dec 25 for the Holiday Gift Timed Research."
       ],
       "art": [
         {
@@ -1397,6 +1398,27 @@
       "source": "Official Pokémon GO announcement"
     },
     {
+      "id": "holidaygift",
+      "detailIds": [
+        "leekduck:holiday-gift-timed-research"
+      ],
+      "t": "Holiday Gift Timed Research",
+      "s": "2026-12-25T00:00",
+      "e": "2026-12-28T20:00",
+      "tags": [
+        "Event"
+      ],
+      "p": [
+        "Log in to Pokémon GO on Fri Dec 25, 2026 to receive the free Holiday Gift Timed Research (announced in the in-game news).",
+        "Rewards: a Lucky Egg, Rare Candy, a Premium Battle Pass and a Rolycoly encounter. Complete it and claim rewards by Mon Dec 28, 8 pm local time."
+      ],
+      "art": [
+        "Rolycoly"
+      ],
+      "sourceUrl": "https://leekduck.com/events/holiday-gift-timed-research/",
+      "source": "Leek Duck"
+    },
+    {
       "id": "hatchdec",
       "detailIds": [
         "leekduck:hatch-day-december-2026",
@@ -1440,6 +1462,69 @@
           "label": "BOOSTED SHINY · Chingling"
         }
       ]
+    },
+    {
+      "id": "newyears27",
+      "detailIds": [
+        "leekduck:new-years-2027",
+        "official:new-years-2027"
+      ],
+      "t": "New Year's 2027",
+      "s": "2026-12-29T10:00",
+      "e": "2027-01-04T20:00",
+      "tags": [
+        "Event",
+        "Shiny",
+        "Costume"
+      ],
+      "highlights": [
+        {
+          "type": "boosted-shiny",
+          "label": "BOOSTED SHINY · Abra"
+        },
+        {
+          "type": "boosted-shiny",
+          "label": "BOOSTED SHINY · Aipom"
+        },
+        {
+          "type": "boosted-shiny",
+          "label": "BOOSTED SHINY · Popplio"
+        }
+      ],
+      "p": [
+        "Official event: Tue Dec 29, 10 am to Mon Jan 4, 2027, 8 pm local time. Increased chance to encounter Shiny Abra, Aipom and Popplio from Field Research and Timed Research; no numerical odds announced.",
+        "Branching Timed Research, pick one path: Throw Curveballs (Abra, Galarian Mr. Mime and more), Spin PokéStops (Aipom, Gardevoir and more) or Use Berries to catch Pokémon (Mamoswine, Popplio and more). Also XP, Stardust, Rare Candy and Rare Candy XL. Finish and claim by the event's end.",
+        "Field Research: 2,027 Stardust or encounters with Abra, Aipom or Popplio. One-star raids: Pikachu (party top hat), Jigglypuff (ribbon) and Hoothoot (New Year's outfit), all can be Shiny.",
+        "2 km Eggs: Pichu, Cleffa, Igglybuff, Togepi, Tyrogue, Smoochum, Elekid, Magby, Azurill, Wynaut, Budew, Chingling, Bonsly, Happiny, Munchlax, Riolu, Mantyke and Toxel; all can be Shiny.",
+        "The guaranteed Lucky Pokémon limit from trades rises from 45 to 55 from Tue Dec 29, 10 am PST. Pokémon stored since 2021 or earlier are guaranteed Lucky when traded, until the limit is reached. Fireworks decor during the event. Two free avatar items in the shop: New Year's 2027 Suit Top and Jacket Top."
+      ],
+      "art": [
+        {
+          "n": "Pikachu",
+          "costume": 1,
+          "label": "Party top hat"
+        },
+        {
+          "n": "Jigglypuff",
+          "costume": 1,
+          "label": "Ribbon"
+        },
+        {
+          "n": "Hoothoot",
+          "costume": 1,
+          "label": "New Year's outfit"
+        },
+        "Abra",
+        "Aipom",
+        "Popplio",
+        "Pichu"
+      ],
+      "bonuses": [
+        "Lucky trade limit 45 to 55 from Dec 29, 10 am PST",
+        "Boosted shiny Abra, Aipom and Popplio (research)"
+      ],
+      "sourceUrl": "https://pokemongo.com/news/new-years-2027",
+      "source": "Official Pokémon GO announcement"
     }
   ],
   "spotlight": [
@@ -2091,6 +2176,11 @@
       "2026-12-28",
       "2027-01-03",
       "Magikarp"
+    ],
+    [
+      "2027-01-04",
+      "2027-01-10",
+      "Roggenrola"
     ]
   ],
   "best": {
