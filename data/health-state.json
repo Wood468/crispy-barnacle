@@ -1,10 +1,6 @@
 {
- "alerted": [
-  "store-watch.yml"
- ],
- "alertAt": {
-  "store-watch.yml": "2026-12-20T17:25:00.638Z"
- },
+ "alerted": [],
+ "alertAt": {},
  "unmatched": [],
  "aiAlertAt": {},
  "criticalIncident": null,
