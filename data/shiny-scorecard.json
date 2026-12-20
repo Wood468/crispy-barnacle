@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-20T12:17:10.825Z",
- "claims": 11,
- "official": 11,
+ "updated": "2026-12-20T21:37:04.488Z",
+ "claims": 17,
+ "official": 17,
  "communityOnly": 0,
  "unsourced": 0,
  "score": 100,
@@ -44,6 +44,21 @@
   {
    "event": "winter26",
    "issue": "costume charjabug|holiday attire still has no picture; event starts 2026-12-22",
+   "level": "warn"
+  },
+  {
+   "event": "newyears27",
+   "issue": "costume pikachu|party top hat has no picture and is not tracked as missing",
+   "level": "warn"
+  },
+  {
+   "event": "newyears27",
+   "issue": "costume jigglypuff|ribbon has no picture and is not tracked as missing",
+   "level": "warn"
+  },
+  {
+   "event": "newyears27",
+   "issue": "costume hoothoot|new year's outfit has no picture and is not tracked as missing",
    "level": "warn"
   }
  ]
