@@ -1,8 +1,8 @@
 {
- "runAt": "2026-12-20T16:23:06.821Z",
+ "runAt": "2026-12-20T20:20:55.786Z",
  "artworkCoverage": {
   "selected": 61,
-  "missing": 87,
+  "missing": 86,
   "legacyUnattributed": 2,
   "bySource": {
    "Pokémon GO (official)": 44,
@@ -612,13 +612,6 @@
     "sources": [
      "https://pokemongohub.net/post/guide/go-pass-november-2026/"
     ]
-   },
-   {
-    "id": "trek",
-    "name": "Fall Marathon: Buddy Trek",
-    "sources": [
-     "https://pokemongo.com/news/fall-marathon-buddy-trek-2026/"
-    ]
    }
   ]
  },
@@ -637,9 +630,9 @@
   }
  },
  "pagesRead": 80,
- "events": 150,
+ "events": 149,
  "worldEvents": 85,
- "worldSnapshotUpdated": "2026-12-20T16:23:06.820Z",
+ "worldSnapshotUpdated": "2026-12-20T20:20:55.784Z",
  "worldIds": [
   "w-pokemon-fossil-museum-2026",
   "w-pok-mon-fossil-museum-2026",

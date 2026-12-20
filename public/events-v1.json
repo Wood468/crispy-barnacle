@@ -17317,7 +17317,7 @@
     },
     "imageReviewed": true,
     "contentHash": "9c1e84fa3e57a9dc254240da56abb3e0fe3ea75b86697d72cfd7a5408efad52a",
-    "revision": 430,
+    "revision": 432,
     "amended": true,
     "native": false,
     "collection": "events"
@@ -42481,7 +42481,7 @@
     },
     "imageReviewed": true,
     "contentHash": "c3f2ed1be937d85935fe85ef8d5cf1df343bc6204fe524aeb0219b463bd0cfdc",
-    "revision": 114,
+    "revision": 116,
     "amended": true,
     "native": false,
     "collection": "source-details"
@@ -51246,7 +51246,7 @@
     },
     "imageReviewed": true,
     "contentHash": "5ef2469d0bea8fc2039b70990141252fa3192ca3c7909b2b4a02b856cb222a87",
-    "revision": 445,
+    "revision": 447,
     "amended": true,
     "native": false,
     "collection": "source-details"
@@ -90215,223 +90215,15 @@
     "lifecycleDeclared": false,
     "highlights": [],
     "conflicts": [],
-    "fields": {
-     "bonuses": [
-      {
-       "text": "Increased chance to encounter Shiny Electrike.",
-       "sources": [
-        "official"
-       ],
-       "status": "official"
-      },
-      {
-       "text": "Reach Major Milestones on your event GO Pass to unlock the following bonuses.",
-       "sources": [
-        "official"
-       ],
-       "status": "official"
-      },
-      {
-       "text": "Rank 10: Incense (excluding Daily Adventure Incense) activated during the event will last for two hours.",
-       "sources": [
-        "official"
-       ],
-       "status": "official"
-      },
-      {
-       "text": "Rank 20: Earn 5× Mega Energy by exploring with Electrike or Manectric as your buddy after Mega Evolving Manectric at least once.",
-       "sources": [
-        "official"
-       ],
-       "status": "official"
-      }
-     ],
-     "featured": [
-      {
-       "text": "For the first time in Pokémon GO, you’ll be able to encounter Bramblin—if you’re lucky! You may encounter Bramblin when you complete GO Pass tasks or use Incense.",
-       "sources": [
-        "official"
-       ],
-       "status": "official"
-      },
-      {
-       "text": "Starting with the Fall Marathon: Buddy Trek event, you’ll be able to increase Mega Manectric’s Mega Level all the way up to Super Max Level for the first time in Pokémon GO! Learn more here .",
-       "sources": [
-        "official"
-       ],
-       "status": "official"
-      },
-      {
-       "text": "Manectric will now be able to use an additional Charged Attack, Discharge+, when it’s Mega Evolved.",
-       "sources": [
-        "official"
-       ],
-       "status": "official"
-      },
-      {
-       "text": "You may encounter event-themed Pokémon in the wild, including Ponyta*, Doduo*, Electrike*, Blitzle*, and more! You might even encounter Skarmory*!",
-       "sources": [
-        "official"
-       ],
-       "status": "official"
-      },
-      {
-       "text": "The following Pokémon will be attracted to Incense (excluding Daily Adventure Incense) during the event on the following days.",
-       "sources": [
-        "official"
-       ],
-       "status": "official"
-      },
-      {
-       "text": "October 13 at 10:00 a.m. to October 16, 2026, at 10:00 a.m. local time",
-       "sources": [
-        "official"
-       ],
-       "status": "official"
-      },
-      {
-       "text": "Galarian Ponyta*",
-       "sources": [
-        "official"
-       ],
-       "status": "official"
-      }
-     ],
-     "raids": [],
-     "eggs": [],
-     "research": [
-      {
-       "text": "Event-themed Field Research tasks will be available.",
-       "sources": [
-        "official"
-       ],
-       "status": "official"
-      },
-      {
-       "text": "There will be a free Timed Research opportunity available.",
-       "sources": [
-        "official"
-       ],
-       "status": "official"
-      },
-      {
-       "text": "Timed Research rewards include the following.",
-       "sources": [
-        "official"
-       ],
-       "status": "official"
-      },
-      {
-       "text": "An encounter with Pikachu wearing a marathon visor",
-       "sources": [
-        "official"
-       ],
-       "status": "official"
-      }
-     ],
-     "shiny": [
-      {
-       "text": "Increased chance to encounter Shiny Electrike.",
-       "sources": [
-        "official"
-       ],
-       "status": "official"
-      }
-     ],
-     "moves": [
-      {
-       "text": "Trainer Battles : 50 power",
-       "sources": [
-        "official"
-       ],
-       "status": "official"
-      },
-      {
-       "text": "Raid Battles : 150 power",
-       "sources": [
-        "official"
-       ],
-       "status": "official"
-      }
-     ],
-     "costumes": [
-      {
-       "text": "An encounter with Pikachu wearing a marathon visor",
-       "sources": [
-        "official"
-       ],
-       "status": "official"
-      }
-     ],
-     "tickets": [
-      {
-       "text": "From Tuesday, October 13, at 10:00 a.m. to Monday, October 19, 2026, at 8:00 p.m. local time, the GO Pass and GO Pass Deluxe for Fall Marathon: Buddy Trek will be available in Pokémon GO!",
-       "sources": [
-        "official"
-       ],
-       "status": "official"
-      },
-      {
-       "text": "A GO Pass is a free, limited-time progression track available during a specified period. By collecting GO Points, you can increase your rank to earn rewards.",
-       "sources": [
-        "official"
-       ],
-       "status": "official"
-      },
-      {
-       "text": "For US$4.99*, Trainers can upgrade to the GO Pass Deluxe, a paid version of the GO Pass that offers upgraded rewards and faster progression.",
-       "sources": [
-        "official"
-       ],
-       "status": "official"
-      },
-      {
-       "text": "For US$6.99*, Trainers can upgrade to the GO Pass Deluxe + 6 Ranks to also automatically earn enough GO Points to reach Rank 7.",
-       "sources": [
-        "official"
-       ],
-       "status": "official"
-      },
-      {
-       "text": "Rewards unlocked in the GO Pass will expire on Wednesday, October 21, 2026, at 8:00 p.m. local time, so be sure to claim your rewards before they’re gone!",
-       "sources": [
-        "official"
-       ],
-       "status": "official"
-      },
-      {
-       "text": "Availability of event tickets and the GO Pass Deluxe may vary by region.",
-       "sources": [
-        "official"
-       ],
-       "status": "official"
-      }
-     ],
-     "dates": [
-      {
-       "text": "Tuesday, October 13, at 10:00 a.m. to Monday, October 19, 2026, at 8:00 p.m. local time",
-       "sources": [
-        "official"
-       ],
-       "status": "official"
-      },
-      {
-       "text": "Rewards unlocked in the GO Pass will expire on Wednesday, October 21, 2026, at 8:00 p.m. local time, so be sure to claim your rewards before they’re gone!",
-       "sources": [
-        "official"
-       ],
-       "status": "official"
-      }
-     ]
-    },
+    "fields": {},
     "info": [],
     "detailRefs": [],
     "legacyDates": {
      "start": "2026-10-13T10:00",
      "end": "2026-10-19T20:00"
     },
-    "contentHash": "4f611225e534c4f23344b0f80299d27450a9e3b6939a692d46d740578112c00e",
-    "revision": 4,
+    "contentHash": "fd7a9b05ac35ee7c0756697388576bea17e6a53743e52cb7ea26c59815188157",
+    "revision": 5,
     "amended": false,
     "native": false,
     "collection": "events"
@@ -90440,35 +90232,7 @@
    "activities": [],
    "bonuses": [
     "Boosted shiny Electrike odds",
-    "Incense: boosted shiny Hisuian Growlithe from Oct 16",
-    {
-     "text": "Increased chance to encounter Shiny Electrike.",
-     "sources": [
-      "official"
-     ],
-     "status": "official"
-    },
-    {
-     "text": "Reach Major Milestones on your event GO Pass to unlock the following bonuses.",
-     "sources": [
-      "official"
-     ],
-     "status": "official"
-    },
-    {
-     "text": "Rank 10: Incense (excluding Daily Adventure Incense) activated during the event will last for two hours.",
-     "sources": [
-      "official"
-     ],
-     "status": "official"
-    },
-    {
-     "text": "Rank 20: Earn 5× Mega Energy by exploring with Electrike or Manectric as your buddy after Mega Evolving Manectric at least once.",
-     "sources": [
-      "official"
-     ],
-     "status": "official"
-    }
+    "Incense: boosted shiny Hisuian Growlithe from Oct 16"
    ],
    "research": [
     {
@@ -117464,7 +117228,7 @@
      "end": "2027-04-11"
     },
     "contentHash": "e8a9bcdb51ead694a9b4b4c1f18e8cdc33e8f4cbc20ab56ff7432fae2298b7ea",
-    "revision": 403,
+    "revision": 405,
     "amended": true,
     "native": false,
     "collection": "world-events"
