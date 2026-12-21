@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T16:19:58.337Z",
+ "updated": "2026-12-21T23:18:27.541Z",
  "events": [
   {
    "id": "w-pokemon-fossil-museum-2026",
@@ -1367,6 +1367,25 @@
     }
    ],
    "status": "official",
+   "seen": "2026-12-21"
+  },
+  {
+   "id": "w-gigantamax-toxtricity-max-battle-day-leek-duck-pok",
+   "name": "Gigantamax Toxtricity Max Battle Day - Leek Duck | Pokémon GO News and Resources",
+   "place": "",
+   "area": "Worldwide",
+   "scope": "global",
+   "start": "2027-01-23",
+   "end": "2027-01-23",
+   "datesKnown": true,
+   "sources": [
+    {
+     "id": "leekduck",
+     "name": "Leek Duck",
+     "url": "https://leekduck.com/events/gigantamax-toxtricity-max-battle-day-2027/"
+    }
+   ],
+   "status": "single",
    "seen": "2026-12-21"
   },
   {

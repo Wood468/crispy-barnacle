@@ -7890,12 +7890,10 @@
       {
        "text": "Saturday, December 19, 2026, all day",
        "sources": [
-        "official",
-        "leekduck"
+        "official"
        ],
        "urls": [
-        "https://pokemongo.com/news/clone-special-raid-day-2026/",
-        "https://leekduck.com/events/clone-special-raid-day-2026/"
+        "https://pokemongo.com/news/clone-special-raid-day-2026/"
        ],
        "status": "official"
       },
@@ -7952,12 +7950,10 @@
       {
        "text": "Five-Star Raids",
        "sources": [
-        "official",
-        "leekduck"
+        "official"
        ],
        "urls": [
-        "https://pokemongo.com/news/clone-special-raid-day-2026/",
-        "https://leekduck.com/events/clone-special-raid-day-2026/"
+        "https://pokemongo.com/news/clone-special-raid-day-2026/"
        ],
        "status": "official"
       },
@@ -7988,12 +7984,10 @@
       {
        "text": "Shiny Armored Mewtwo and Shiny Clone Pokémon will not be available at this time.",
        "sources": [
-        "official",
-        "leekduck"
+        "official"
        ],
        "urls": [
-        "https://pokemongo.com/news/clone-special-raid-day-2026/",
-        "https://leekduck.com/events/clone-special-raid-day-2026/"
+        "https://pokemongo.com/news/clone-special-raid-day-2026/"
        ],
        "status": "official"
       }
@@ -8147,12 +8141,10 @@
       {
        "text": "The following Pokémon will appear in raids on Saturday, December 19, 2026, from approximately 6:00 a.m. to 9:00 p.m. local time, except from 2:00 p.m. to 5:00 p.m. local time.",
        "sources": [
-        "official",
-        "leekduck"
+        "official"
        ],
        "urls": [
-        "https://pokemongo.com/news/clone-special-raid-day-2026/",
-        "https://leekduck.com/events/clone-special-raid-day-2026/"
+        "https://pokemongo.com/news/clone-special-raid-day-2026/"
        ],
        "status": "official"
       },
@@ -17342,7 +17334,7 @@
     },
     "imageReviewed": true,
     "contentHash": "9c1e84fa3e57a9dc254240da56abb3e0fe3ea75b86697d72cfd7a5408efad52a",
-    "revision": 442,
+    "revision": 444,
     "amended": true,
     "native": false,
     "collection": "events"
@@ -34239,6 +34231,295 @@
   },
   {
    "schemaVersion": 1,
+   "eventId": "leekduck:gigantamax-toxtricity-max-battle-day-2027",
+   "aliases": [],
+   "family": "max-battles",
+   "title": "Gigantamax Toxtricity Max Battle Day - Leek Duck | Pokémon GO News and Resources",
+   "dateText": "",
+   "completeness": "partial",
+   "lifecycle": "reference",
+   "attendance": "",
+   "location": null,
+   "image": "https://cdn.leekduck.com/assets/img/events/article-images/2027/2027-01-23-gigantamax-toxtricity-max-battle-day-2027/gigantamax-toxtricity-max-battle-day.jpg",
+   "notes": [],
+   "internalValidation": {
+    "warnings": [],
+    "lifecycleDeclared": true,
+    "highlights": [],
+    "conflicts": [],
+    "fields": {
+     "bonuses": [
+      {
+       "text": "The following bonuses will be active during the event.",
+       "sources": [
+        "leekduck"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "The following bonuses will be active on January 23, 2027, from 12:00 a.m. to 5:00 p.m. local time.",
+       "sources": [
+        "leekduck"
+       ],
+       "status": "single"
+      }
+     ],
+     "featured": [
+      {
+       "text": "The following Pokémon will appear in six-star Max Battles!",
+       "sources": [
+        "leekduck"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Gigantamax Toxtricity",
+       "sources": [
+        "leekduck"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "You won’t know whether you’ve encountered Toxtricity’s Amped Form or Low Key Form until after you’ve defeated Gigantamax Toxtricity. If you’re lucky, you might even encounter a Shiny one!",
+       "sources": [
+        "leekduck"
+       ],
+       "status": "single"
+      }
+     ],
+     "raids": [
+      {
+       "text": "The Gigantamax Toxtricity Max Battle Day event will take place on January 23, 2027 from 2 pm to 5 pm local time.",
+       "sources": [
+        "leekduck"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Max Battles appear at Power Spots and require teamwork. Use the Pokémon GO Map to find active battles and locations where battles may appear during the event.",
+       "sources": [
+        "leekduck"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "You can also check nearby events for community meetups hosted by Community Ambassadors, or find your community to coordinate with other Trainers.",
+       "sources": [
+        "leekduck"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Premium Timed Research",
+       "sources": [
+        "leekduck"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "For US$4.99 (or the equivalent pricing tier in your local currency), you’ll be able to access event-exclusive Timed Research, which rewards 1 Max Mushroom, 25,000 XP, 6,400 Max Particles, and 2× XP from Max Battles.",
+       "sources": [
+        "leekduck"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Note : The Timed Research here is based on previous events and is not yet confirmed.",
+       "sources": [
+        "leekduck"
+       ],
+       "status": "single"
+      }
+     ],
+     "eggs": [],
+     "research": [],
+     "shiny": [
+      {
+       "text": "You won’t know whether you’ve encountered Toxtricity’s Amped Form or Low Key Form until after you’ve defeated Gigantamax Toxtricity. If you’re lucky, you might even encounter a Shiny one!",
+       "sources": [
+        "leekduck"
+       ],
+       "status": "single"
+      }
+     ],
+     "moves": [],
+     "costumes": [],
+     "tickets": [
+      {
+       "text": "For US$4.99 (or the equivalent pricing tier in your local currency), you’ll be able to access event-exclusive Timed Research.",
+       "sources": [
+        "leekduck"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Timed Research rewards include the following.",
+       "sources": [
+        "leekduck"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "1 Max Mushroom",
+       "sources": [
+        "leekduck"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "6,400 Max Particles",
+       "sources": [
+        "leekduck"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "You’ll also receive the following bonus.",
+       "sources": [
+        "leekduck"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "This Timed Research will be effective on Saturday, January 23, 2027, from 2:00 p.m. to 5:00 p.m. local time.",
+       "sources": [
+        "leekduck"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "For US$4.99 (or the equivalent pricing tier in your local currency), you’ll be able to access event-exclusive Timed Research, which rewards 1 Max Mushroom, 25,000 XP, 6,400 Max Particles, and 2× XP from Max Battles.",
+       "sources": [
+        "leekduck"
+       ],
+       "status": "single"
+      }
+     ],
+     "dates": [
+      {
+       "text": "The Gigantamax Toxtricity Max Battle Day event will take place on January 23, 2027 from 2 pm to 5 pm local time.",
+       "sources": [
+        "leekduck"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "The following bonuses will be active on January 23, 2027, from 12:00 a.m. to 5:00 p.m. local time.",
+       "sources": [
+        "leekduck"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "This Timed Research will be effective on Saturday, January 23, 2027, from 2:00 p.m. to 5:00 p.m. local time.",
+       "sources": [
+        "leekduck"
+       ],
+       "status": "single"
+      }
+     ],
+     "researchTasks": []
+    },
+    "info": [],
+    "detailRefs": [
+     "leekduck:gigantamax-toxtricity-max-battle-day-2027"
+    ],
+    "legacyDates": {
+     "start": "",
+     "end": ""
+    },
+    "imageReviewed": true,
+    "contentHash": "82479c66e9cdb4e0d561d6cc1245eb892a7f2185d01cd521035600dda815f731",
+    "revision": 1,
+    "amended": false,
+    "native": false,
+    "collection": "source-details"
+   },
+   "schedule": null,
+   "activities": [],
+   "bonuses": [
+    {
+     "text": "The following bonuses will be active during the event.",
+     "sources": [
+      "leekduck"
+     ],
+     "status": "single"
+    },
+    {
+     "text": "The following bonuses will be active on January 23, 2027, from 12:00 a.m. to 5:00 p.m. local time.",
+     "sources": [
+      "leekduck"
+     ],
+     "status": "single"
+    }
+   ],
+   "research": [],
+   "passes": [],
+   "tickets": [
+    {
+     "text": "For US$4.99 (or the equivalent pricing tier in your local currency), you’ll be able to access event-exclusive Timed Research.",
+     "sources": [
+      "leekduck"
+     ],
+     "status": "single"
+    },
+    {
+     "text": "Timed Research rewards include the following.",
+     "sources": [
+      "leekduck"
+     ],
+     "status": "single"
+    },
+    {
+     "text": "1 Max Mushroom",
+     "sources": [
+      "leekduck"
+     ],
+     "status": "single"
+    },
+    {
+     "text": "6,400 Max Particles",
+     "sources": [
+      "leekduck"
+     ],
+     "status": "single"
+    },
+    {
+     "text": "You’ll also receive the following bonus.",
+     "sources": [
+      "leekduck"
+     ],
+     "status": "single"
+    },
+    {
+     "text": "This Timed Research will be effective on Saturday, January 23, 2027, from 2:00 p.m. to 5:00 p.m. local time.",
+     "sources": [
+      "leekduck"
+     ],
+     "status": "single"
+    },
+    {
+     "text": "For US$4.99 (or the equivalent pricing tier in your local currency), you’ll be able to access event-exclusive Timed Research, which rewards 1 Max Mushroom, 25,000 XP, 6,400 Max Particles, and 2× XP from Max Battles.",
+     "sources": [
+      "leekduck"
+     ],
+     "status": "single"
+    }
+   ],
+   "sources": [
+    {
+     "id": "leekduck",
+     "name": "Leek Duck",
+     "trust": "community",
+     "url": "https://leekduck.com/events/gigantamax-toxtricity-max-battle-day-2027/"
+    }
+   ],
+   "pokemon": [],
+   "encounters": [],
+   "groups": {}
+  },
+  {
+   "schemaVersion": 1,
    "eventId": "leekduck:giratina-altered-forme-in-5-star-raid-battles-november-2026",
    "aliases": [],
    "family": "other",
@@ -34502,110 +34783,132 @@
       {
        "text": "Reach Major Milestones on your GO Pass to unlock the following bonuses.",
        "sources": [
-        "official"
+        "official",
+        "leekduck"
        ],
        "urls": [
-        "https://pokemongo.com/news/go-pass-january-2027/"
+        "https://pokemongo.com/news/go-pass-january-2027/",
+        "https://leekduck.com/events/go-pass-january-2027/"
        ],
        "status": "official"
       },
       {
        "text": "Rank 1: Increased XP for increasing Friendship levels.",
        "sources": [
-        "official"
+        "official",
+        "leekduck"
        ],
        "urls": [
-        "https://pokemongo.com/news/go-pass-january-2027/"
+        "https://pokemongo.com/news/go-pass-january-2027/",
+        "https://leekduck.com/events/go-pass-january-2027/"
        ],
        "status": "official"
       },
       {
        "text": "Rank 1: 2× Friendship bonus damage in raids.",
        "sources": [
-        "official"
+        "official",
+        "leekduck"
        ],
        "urls": [
-        "https://pokemongo.com/news/go-pass-january-2027/"
+        "https://pokemongo.com/news/go-pass-january-2027/",
+        "https://leekduck.com/events/go-pass-january-2027/"
        ],
        "status": "official"
       },
       {
        "text": "Rank 25: Open up to 40 Gifts per day.",
        "sources": [
-        "official"
+        "official",
+        "leekduck"
        ],
        "urls": [
-        "https://pokemongo.com/news/go-pass-january-2027/"
+        "https://pokemongo.com/news/go-pass-january-2027/",
+        "https://leekduck.com/events/go-pass-january-2027/"
        ],
        "status": "official"
       },
       {
        "text": "Rank 25: Receive up to 125 Gifts per day from spinning PokéStop and Gym Photo Discs.",
        "sources": [
-        "official"
+        "official",
+        "leekduck"
        ],
        "urls": [
-        "https://pokemongo.com/news/go-pass-january-2027/"
+        "https://pokemongo.com/news/go-pass-january-2027/",
+        "https://leekduck.com/events/go-pass-january-2027/"
        ],
        "status": "official"
       },
       {
        "text": "Rank 25: Hold 10 more Gifts in your Item Bag.",
        "sources": [
-        "official"
+        "official",
+        "leekduck"
        ],
        "urls": [
-        "https://pokemongo.com/news/go-pass-january-2027/"
+        "https://pokemongo.com/news/go-pass-january-2027/",
+        "https://leekduck.com/events/go-pass-january-2027/"
        ],
        "status": "official"
       },
       {
        "text": "Rank 50: 2× Daily Adventure Incense duration.",
        "sources": [
-        "official"
+        "official",
+        "leekduck"
        ],
        "urls": [
-        "https://pokemongo.com/news/go-pass-january-2027/"
+        "https://pokemongo.com/news/go-pass-january-2027/",
+        "https://leekduck.com/events/go-pass-january-2027/"
        ],
        "status": "official"
       },
       {
        "text": "Rank 75: Increased XP and Stardust from hatching Eggs.",
        "sources": [
-        "official"
+        "official",
+        "leekduck"
        ],
        "urls": [
-        "https://pokemongo.com/news/go-pass-january-2027/"
+        "https://pokemongo.com/news/go-pass-january-2027/",
+        "https://leekduck.com/events/go-pass-january-2027/"
        ],
        "status": "official"
       },
       {
        "text": "Rank 25 Deluxe: Open up to 50 Gifts per day.",
        "sources": [
-        "official"
+        "official",
+        "leekduck"
        ],
        "urls": [
-        "https://pokemongo.com/news/go-pass-january-2027/"
+        "https://pokemongo.com/news/go-pass-january-2027/",
+        "https://leekduck.com/events/go-pass-january-2027/"
        ],
        "status": "official"
       },
       {
        "text": "Rank 25 Deluxe: Receive up to 150 Gifts per day from spinning PokéStop and Gym Photo Discs.",
        "sources": [
-        "official"
+        "official",
+        "leekduck"
        ],
        "urls": [
-        "https://pokemongo.com/news/go-pass-january-2027/"
+        "https://pokemongo.com/news/go-pass-january-2027/",
+        "https://leekduck.com/events/go-pass-january-2027/"
        ],
        "status": "official"
       },
       {
        "text": "Rank 25 Deluxe: Hold up to 20 more Gifts in your Item Bag.",
        "sources": [
-        "official"
+        "official",
+        "leekduck"
        ],
        "urls": [
-        "https://pokemongo.com/news/go-pass-january-2027/"
+        "https://pokemongo.com/news/go-pass-january-2027/",
+        "https://leekduck.com/events/go-pass-january-2027/"
        ],
        "status": "official"
       }
@@ -34614,60 +34917,72 @@
       {
        "text": "Complete Pass Tasks to rank up your GO Pass to earn the following rewards.",
        "sources": [
-        "official"
+        "official",
+        "leekduck"
        ],
        "urls": [
-        "https://pokemongo.com/news/go-pass-january-2027/"
+        "https://pokemongo.com/news/go-pass-january-2027/",
+        "https://leekduck.com/events/go-pass-january-2027/"
        ],
        "status": "official"
       },
       {
        "text": "Encounter with Reshiram*",
        "sources": [
-        "official"
+        "official",
+        "leekduck"
        ],
        "urls": [
-        "https://pokemongo.com/news/go-pass-january-2027/"
+        "https://pokemongo.com/news/go-pass-january-2027/",
+        "https://leekduck.com/events/go-pass-january-2027/"
        ],
        "status": "official"
       },
       {
        "text": "Premium Battle Pass",
        "sources": [
-        "official"
+        "official",
+        "leekduck"
        ],
        "urls": [
-        "https://pokemongo.com/news/go-pass-january-2027/"
+        "https://pokemongo.com/news/go-pass-january-2027/",
+        "https://leekduck.com/events/go-pass-january-2027/"
        ],
        "status": "official"
       },
       {
        "text": "Trainers who upgrade to the GO Pass Deluxe can also earn the following rewards.",
        "sources": [
-        "official"
+        "official",
+        "leekduck"
        ],
        "urls": [
-        "https://pokemongo.com/news/go-pass-january-2027/"
+        "https://pokemongo.com/news/go-pass-january-2027/",
+        "https://leekduck.com/events/go-pass-january-2027/"
        ],
        "status": "official"
       },
       {
        "text": "A Lucky Trinket",
        "sources": [
-        "official"
+        "official",
+        "leekduck"
        ],
        "urls": [
-        "https://pokemongo.com/news/go-pass-january-2027/"
+        "https://pokemongo.com/news/go-pass-january-2027/",
+        "https://leekduck.com/events/go-pass-january-2027/"
        ],
        "status": "official"
       },
       {
        "text": "Additional encounters with even more Pokémon!",
        "sources": [
-        "official"
+        "official",
+        "leekduck"
        ],
        "urls": [
-        "https://pokemongo.com/news/go-pass-january-2027/"
+        "https://pokemongo.com/news/go-pass-january-2027/",
+        "https://leekduck.com/events/go-pass-january-2027/"
        ],
        "status": "official"
       }
@@ -34682,50 +34997,60 @@
       {
        "text": "From Tuesday, January 5, at 10:00 a.m. to Tuesday, February 2, 2027, at 10:00 a.m. local time, the GO Pass and GO Pass Deluxe for January will be available in Pokémon GO!",
        "sources": [
-        "official"
+        "official",
+        "leekduck"
        ],
        "urls": [
-        "https://pokemongo.com/news/go-pass-january-2027/"
+        "https://pokemongo.com/news/go-pass-january-2027/",
+        "https://leekduck.com/events/go-pass-january-2027/"
        ],
        "status": "official"
       },
       {
        "text": "Additionally, from Saturday, January 30, at 12:00 a.m. to Sunday, January 31, at 11:59 p.m. local time , there’s no daily limit for how many GO Points you can earn!",
        "sources": [
-        "official"
+        "official",
+        "leekduck"
        ],
        "urls": [
-        "https://pokemongo.com/news/go-pass-january-2027/"
+        "https://pokemongo.com/news/go-pass-january-2027/",
+        "https://leekduck.com/events/go-pass-january-2027/"
        ],
        "status": "official"
       },
       {
        "text": "For US$7.99*, Trainers can upgrade to the GO Pass Deluxe, a paid version of the GO Pass that offers upgraded rewards and faster progression.",
        "sources": [
-        "official"
+        "official",
+        "leekduck"
        ],
        "urls": [
-        "https://pokemongo.com/news/go-pass-january-2027/"
+        "https://pokemongo.com/news/go-pass-january-2027/",
+        "https://leekduck.com/events/go-pass-january-2027/"
        ],
        "status": "official"
       },
       {
        "text": "For US$9.99*, Trainers can upgrade to the GO Pass Deluxe + 10 Ranks to also automatically earn enough GO Points to reach Rank 11.",
        "sources": [
-        "official"
+        "official",
+        "leekduck"
        ],
        "urls": [
-        "https://pokemongo.com/news/go-pass-january-2027/"
+        "https://pokemongo.com/news/go-pass-january-2027/",
+        "https://leekduck.com/events/go-pass-january-2027/"
        ],
        "status": "official"
       },
       {
        "text": "Rewards unlocked in the GO Pass will expire on Thursday, February 4, at 10:00 a.m. local time, so be sure to claim your rewards before they’re gone!",
        "sources": [
-        "official"
+        "official",
+        "leekduck"
        ],
        "urls": [
-        "https://pokemongo.com/news/go-pass-january-2027/"
+        "https://pokemongo.com/news/go-pass-january-2027/",
+        "https://leekduck.com/events/go-pass-january-2027/"
        ],
        "status": "official"
       },
@@ -34738,36 +35063,52 @@
         "https://pokemongo.com/news/go-pass-january-2027/"
        ],
        "status": "official"
+      },
+      {
+       "text": "Reshiram and the Lucky Trinket ring in the new year on GO Pass: January!",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/go-pass-january-2027/"
+       ],
+       "status": "single"
       }
      ],
      "dates": [
       {
        "text": "From Tuesday, January 5, at 10:00 a.m. to Tuesday, February 2, 2027, at 10:00 a.m. local time, the GO Pass and GO Pass Deluxe for January will be available in Pokémon GO!",
        "sources": [
-        "official"
+        "official",
+        "leekduck"
        ],
        "urls": [
-        "https://pokemongo.com/news/go-pass-january-2027/"
+        "https://pokemongo.com/news/go-pass-january-2027/",
+        "https://leekduck.com/events/go-pass-january-2027/"
        ],
        "status": "official"
       },
       {
        "text": "Additionally, from Saturday, January 30, at 12:00 a.m. to Sunday, January 31, at 11:59 p.m. local time , there’s no daily limit for how many GO Points you can earn!",
        "sources": [
-        "official"
+        "official",
+        "leekduck"
        ],
        "urls": [
-        "https://pokemongo.com/news/go-pass-january-2027/"
+        "https://pokemongo.com/news/go-pass-january-2027/",
+        "https://leekduck.com/events/go-pass-january-2027/"
        ],
        "status": "official"
       },
       {
        "text": "Rewards unlocked in the GO Pass will expire on Thursday, February 4, at 10:00 a.m. local time, so be sure to claim your rewards before they’re gone!",
        "sources": [
-        "official"
+        "official",
+        "leekduck"
        ],
        "urls": [
-        "https://pokemongo.com/news/go-pass-january-2027/"
+        "https://pokemongo.com/news/go-pass-january-2027/",
+        "https://leekduck.com/events/go-pass-january-2027/"
        ],
        "status": "official"
       }
@@ -34782,8 +35123,8 @@
      "end": ""
     },
     "imageReviewed": true,
-    "contentHash": "7e5e13ac3ab816a816b40662ef4aa75fa39312528c61534d90ae000eed049128",
-    "revision": 3,
+    "contentHash": "249a00bdaabb5b02410cc0a0b0d742a1198ae187f6e15590f75bdf9a699dce90",
+    "revision": 4,
     "amended": false,
     "native": false,
     "collection": "source-details"
@@ -34798,110 +35139,132 @@
     {
      "text": "Reach Major Milestones on your GO Pass to unlock the following bonuses.",
      "sources": [
-      "official"
+      "official",
+      "leekduck"
      ],
      "urls": [
-      "https://pokemongo.com/news/go-pass-january-2027/"
+      "https://pokemongo.com/news/go-pass-january-2027/",
+      "https://leekduck.com/events/go-pass-january-2027/"
      ],
      "status": "official"
     },
     {
      "text": "Rank 1: Increased XP for increasing Friendship levels.",
      "sources": [
-      "official"
+      "official",
+      "leekduck"
      ],
      "urls": [
-      "https://pokemongo.com/news/go-pass-january-2027/"
+      "https://pokemongo.com/news/go-pass-january-2027/",
+      "https://leekduck.com/events/go-pass-january-2027/"
      ],
      "status": "official"
     },
     {
      "text": "Rank 1: 2× Friendship bonus damage in raids.",
      "sources": [
-      "official"
+      "official",
+      "leekduck"
      ],
      "urls": [
-      "https://pokemongo.com/news/go-pass-january-2027/"
+      "https://pokemongo.com/news/go-pass-january-2027/",
+      "https://leekduck.com/events/go-pass-january-2027/"
      ],
      "status": "official"
     },
     {
      "text": "Rank 25: Open up to 40 Gifts per day.",
      "sources": [
-      "official"
+      "official",
+      "leekduck"
      ],
      "urls": [
-      "https://pokemongo.com/news/go-pass-january-2027/"
+      "https://pokemongo.com/news/go-pass-january-2027/",
+      "https://leekduck.com/events/go-pass-january-2027/"
      ],
      "status": "official"
     },
     {
      "text": "Rank 25: Receive up to 125 Gifts per day from spinning PokéStop and Gym Photo Discs.",
      "sources": [
-      "official"
+      "official",
+      "leekduck"
      ],
      "urls": [
-      "https://pokemongo.com/news/go-pass-january-2027/"
+      "https://pokemongo.com/news/go-pass-january-2027/",
+      "https://leekduck.com/events/go-pass-january-2027/"
      ],
      "status": "official"
     },
     {
      "text": "Rank 25: Hold 10 more Gifts in your Item Bag.",
      "sources": [
-      "official"
+      "official",
+      "leekduck"
      ],
      "urls": [
-      "https://pokemongo.com/news/go-pass-january-2027/"
+      "https://pokemongo.com/news/go-pass-january-2027/",
+      "https://leekduck.com/events/go-pass-january-2027/"
      ],
      "status": "official"
     },
     {
      "text": "Rank 50: 2× Daily Adventure Incense duration.",
      "sources": [
-      "official"
+      "official",
+      "leekduck"
      ],
      "urls": [
-      "https://pokemongo.com/news/go-pass-january-2027/"
+      "https://pokemongo.com/news/go-pass-january-2027/",
+      "https://leekduck.com/events/go-pass-january-2027/"
      ],
      "status": "official"
     },
     {
      "text": "Rank 75: Increased XP and Stardust from hatching Eggs.",
      "sources": [
-      "official"
+      "official",
+      "leekduck"
      ],
      "urls": [
-      "https://pokemongo.com/news/go-pass-january-2027/"
+      "https://pokemongo.com/news/go-pass-january-2027/",
+      "https://leekduck.com/events/go-pass-january-2027/"
      ],
      "status": "official"
     },
     {
      "text": "Rank 25 Deluxe: Open up to 50 Gifts per day.",
      "sources": [
-      "official"
+      "official",
+      "leekduck"
      ],
      "urls": [
-      "https://pokemongo.com/news/go-pass-january-2027/"
+      "https://pokemongo.com/news/go-pass-january-2027/",
+      "https://leekduck.com/events/go-pass-january-2027/"
      ],
      "status": "official"
     },
     {
      "text": "Rank 25 Deluxe: Receive up to 150 Gifts per day from spinning PokéStop and Gym Photo Discs.",
      "sources": [
-      "official"
+      "official",
+      "leekduck"
      ],
      "urls": [
-      "https://pokemongo.com/news/go-pass-january-2027/"
+      "https://pokemongo.com/news/go-pass-january-2027/",
+      "https://leekduck.com/events/go-pass-january-2027/"
      ],
      "status": "official"
     },
     {
      "text": "Rank 25 Deluxe: Hold up to 20 more Gifts in your Item Bag.",
      "sources": [
-      "official"
+      "official",
+      "leekduck"
      ],
      "urls": [
-      "https://pokemongo.com/news/go-pass-january-2027/"
+      "https://pokemongo.com/news/go-pass-january-2027/",
+      "https://leekduck.com/events/go-pass-january-2027/"
      ],
      "status": "official"
     }
@@ -34912,50 +35275,60 @@
     {
      "text": "From Tuesday, January 5, at 10:00 a.m. to Tuesday, February 2, 2027, at 10:00 a.m. local time, the GO Pass and GO Pass Deluxe for January will be available in Pokémon GO!",
      "sources": [
-      "official"
+      "official",
+      "leekduck"
      ],
      "urls": [
-      "https://pokemongo.com/news/go-pass-january-2027/"
+      "https://pokemongo.com/news/go-pass-january-2027/",
+      "https://leekduck.com/events/go-pass-january-2027/"
      ],
      "status": "official"
     },
     {
      "text": "Additionally, from Saturday, January 30, at 12:00 a.m. to Sunday, January 31, at 11:59 p.m. local time , there’s no daily limit for how many GO Points you can earn!",
      "sources": [
-      "official"
+      "official",
+      "leekduck"
      ],
      "urls": [
-      "https://pokemongo.com/news/go-pass-january-2027/"
+      "https://pokemongo.com/news/go-pass-january-2027/",
+      "https://leekduck.com/events/go-pass-january-2027/"
      ],
      "status": "official"
     },
     {
      "text": "For US$7.99*, Trainers can upgrade to the GO Pass Deluxe, a paid version of the GO Pass that offers upgraded rewards and faster progression.",
      "sources": [
-      "official"
+      "official",
+      "leekduck"
      ],
      "urls": [
-      "https://pokemongo.com/news/go-pass-january-2027/"
+      "https://pokemongo.com/news/go-pass-january-2027/",
+      "https://leekduck.com/events/go-pass-january-2027/"
      ],
      "status": "official"
     },
     {
      "text": "For US$9.99*, Trainers can upgrade to the GO Pass Deluxe + 10 Ranks to also automatically earn enough GO Points to reach Rank 11.",
      "sources": [
-      "official"
+      "official",
+      "leekduck"
      ],
      "urls": [
-      "https://pokemongo.com/news/go-pass-january-2027/"
+      "https://pokemongo.com/news/go-pass-january-2027/",
+      "https://leekduck.com/events/go-pass-january-2027/"
      ],
      "status": "official"
     },
     {
      "text": "Rewards unlocked in the GO Pass will expire on Thursday, February 4, at 10:00 a.m. local time, so be sure to claim your rewards before they’re gone!",
      "sources": [
-      "official"
+      "official",
+      "leekduck"
      ],
      "urls": [
-      "https://pokemongo.com/news/go-pass-january-2027/"
+      "https://pokemongo.com/news/go-pass-january-2027/",
+      "https://leekduck.com/events/go-pass-january-2027/"
      ],
      "status": "official"
     },
@@ -34968,6 +35341,16 @@
       "https://pokemongo.com/news/go-pass-january-2027/"
      ],
      "status": "official"
+    },
+    {
+     "text": "Reshiram and the Lucky Trinket ring in the new year on GO Pass: January!",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/go-pass-january-2027/"
+     ],
+     "status": "single"
     }
    ],
    "sources": [
@@ -50634,7 +51017,7 @@
     },
     "imageReviewed": true,
     "contentHash": "5ef2469d0bea8fc2039b70990141252fa3192ca3c7909b2b4a02b856cb222a87",
-    "revision": 457,
+    "revision": 459,
     "amended": true,
     "native": false,
     "collection": "source-details"
@@ -82783,44 +83166,44 @@
        "status": "official"
       },
       {
-       "text": "Rank 1: 1/2 Egg Hatch Distance when Eggs are placed in an Incubator during the event.",
+       "text": "Rank 1: Major Milestone Bonus: 1/2 Hatch Distance",
        "sources": [
-        "official"
+        "leekduck"
        ],
        "urls": [
-        "https://pokemongo.com/news/winter-holiday-2026/"
+        "https://leekduck.com/events/winter-holiday-2026/"
        ],
-       "status": "official"
+       "status": "single"
       },
       {
-       "text": "Rank 1: GO Pass Deluxe: 2× Stardust from opening Gifts.",
+       "text": "Rank 1 Deluxe: Major Milestone Bonus: 2× Stardust from opening Gifts",
        "sources": [
-        "official"
+        "leekduck"
        ],
        "urls": [
-        "https://pokemongo.com/news/winter-holiday-2026/"
+        "https://leekduck.com/events/winter-holiday-2026/"
        ],
-       "status": "official"
+       "status": "single"
       },
       {
-       "text": "Rank 20: 1.5× XP from Raid Battles.",
+       "text": "Rank 20: Major Milestone Bonus: Additional 50% XP awarded for successful raids",
        "sources": [
-        "official"
+        "leekduck"
        ],
        "urls": [
-        "https://pokemongo.com/news/winter-holiday-2026/"
+        "https://leekduck.com/events/winter-holiday-2026/"
        ],
-       "status": "official"
+       "status": "single"
       },
       {
-       "text": "Rank 20: GO Pass Deluxe: One additional free Raid Pass per day from spinning Gym Photo Discs.",
+       "text": "Rank 20 Deluxe: Major Milestone Bonus: Receive up to 2 Raid Passes by spinning Photo Discs at Gyms",
        "sources": [
-        "official"
+        "leekduck"
        ],
        "urls": [
-        "https://pokemongo.com/news/winter-holiday-2026/"
+        "https://leekduck.com/events/winter-holiday-2026/"
        ],
-       "status": "official"
+       "status": "single"
       }
      ],
      "featured": [
@@ -82879,48 +83262,40 @@
       {
        "text": "Encounters with event-themed Pokémon",
        "sources": [
-        "official",
-        "leekduck"
+        "official"
        ],
        "urls": [
-        "https://pokemongo.com/news/winter-holiday-2026/",
-        "https://leekduck.com/events/winter-holiday-2026/"
+        "https://pokemongo.com/news/winter-holiday-2026/"
        ],
        "status": "official"
       },
       {
        "text": "Premium Battle Pass",
        "sources": [
-        "official",
-        "leekduck"
+        "official"
        ],
        "urls": [
-        "https://pokemongo.com/news/winter-holiday-2026/",
-        "https://leekduck.com/events/winter-holiday-2026/"
+        "https://pokemongo.com/news/winter-holiday-2026/"
        ],
        "status": "official"
       },
       {
        "text": "Golden Razz Berries",
        "sources": [
-        "official",
-        "leekduck"
+        "official"
        ],
        "urls": [
-        "https://pokemongo.com/news/winter-holiday-2026/",
-        "https://leekduck.com/events/winter-holiday-2026/"
+        "https://pokemongo.com/news/winter-holiday-2026/"
        ],
        "status": "official"
       },
       {
        "text": "Glalie Mega Energy",
        "sources": [
-        "official",
-        "leekduck"
+        "official"
        ],
        "urls": [
-        "https://pokemongo.com/news/winter-holiday-2026/",
-        "https://leekduck.com/events/winter-holiday-2026/"
+        "https://pokemongo.com/news/winter-holiday-2026/"
        ],
        "status": "official"
       },
@@ -82971,12 +83346,10 @@
       {
        "text": "One-Star Raids Dedenne wearing holiday attire* Wooloo wearing holiday attire* Rolycoly*",
        "sources": [
-        "official",
-        "leekduck"
+        "official"
        ],
        "urls": [
-        "https://pokemongo.com/news/winter-holiday-2026/",
-        "https://leekduck.com/events/winter-holiday-2026/"
+        "https://pokemongo.com/news/winter-holiday-2026/"
        ],
        "status": "official"
       },
@@ -82991,37 +83364,7 @@
        "status": "official"
       },
       {
-       "text": "Winter Attire Sudowoodo",
-       "sources": [
-        "leekduck"
-       ],
-       "urls": [
-        "https://leekduck.com/events/winter-holiday-2026/"
-       ],
-       "status": "single"
-      },
-      {
-       "text": "Winter Attire Tangrowth",
-       "sources": [
-        "leekduck"
-       ],
-       "urls": [
-        "https://leekduck.com/events/winter-holiday-2026/"
-       ],
-       "status": "single"
-      },
-      {
-       "text": "Winter Attire Charjabug",
-       "sources": [
-        "leekduck"
-       ],
-       "urls": [
-        "https://leekduck.com/events/winter-holiday-2026/"
-       ],
-       "status": "single"
-      },
-      {
-       "text": "Winter Attire Clodsire",
+       "text": "Mega Glalie is in Mega Raids from December 23 at 6:00 a.m. to December 29 at 10:00 p.m. local time.",
        "sources": [
         "leekduck"
        ],
@@ -83036,14 +83379,72 @@
       {
        "text": "Event-themed Field Research tasks will be available.",
        "sources": [
-        "official",
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/winter-holiday-2026/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "These are the Winter Holiday Field Research tasks reported so far. The “Send 5 Gifts to friends” task can reward an encounter with either regular Delibird or Delibird wearing a holiday ribbon.",
+       "sources": [
         "leekduck"
        ],
        "urls": [
-        "https://pokemongo.com/news/winter-holiday-2026/",
         "https://leekduck.com/events/winter-holiday-2026/"
        ],
-       "status": "official"
+       "status": "single"
+      },
+      {
+       "text": "Catch 10 Ice‑type Pokémon POSSIBLE REWARDS Swinub Max CP 317 Min CP 288 Galarian Darumaka Max CP 618 Min CP 576 Cubchoo Max CP 458 Min CP 422",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Spin 10 PokéStops or Gyms POSSIBLE REWARDS Alolan Sandshrew Max CP 554 Min CP 516 Alolan Vulpix Max CP 378 Min CP 347 Cetoddle Max CP 557 Min CP 516",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Send 5 Gifts to friends POSSIBLE REWARDS Delibird Max CP 469 Min CP 433 Holiday Delibird Max CP 469 Min CP 433",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Power up Pokémon 15 times REWARD ×25 Glalie Mega Energy ×25",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Win a raid POSSIBLE REWARDS Galarian Mr. Mime Max CP 886 Min CP 838 Lapras Max CP 1131 Min CP 1076 Sneasel Max CP 879 Min CP 831",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
       }
      ],
      "shiny": [
@@ -83136,17 +83537,35 @@
       {
        "text": "Complete Field Research tasks to earn encounters with event-themed Pokémon, including Swinub*, Delibird wearing a holiday ribbon*, Cetoddle*, and more! Some Field Research tasks will also award Glalie Mega Energy.",
        "sources": [
-        "official",
-        "leekduck"
+        "official"
        ],
        "urls": [
-        "https://pokemongo.com/news/winter-holiday-2026/",
-        "https://leekduck.com/events/winter-holiday-2026/"
+        "https://pokemongo.com/news/winter-holiday-2026/"
        ],
        "status": "official"
       },
       {
        "text": "These Pokémon debut wearing holiday attire:",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "These are the Winter Holiday Field Research tasks reported so far. The “Send 5 Gifts to friends” task can reward an encounter with either regular Delibird or Delibird wearing a holiday ribbon.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Ranks 31–59 award 50 Stardust per rank on the free track and an additional 100 Stardust per rank on Deluxe. At Rank 60, each track awards an encounter with Delibird wearing a holiday ribbon .",
        "sources": [
         "leekduck"
        ],
@@ -83180,12 +83599,10 @@
       {
        "text": "Additionally, from Saturday, December 26, at 12:00 a.m. to Monday, December 28, 2026, at 8:00 p.m. local time, there’s no daily limit for how many GO Points you can earn!",
        "sources": [
-        "official",
-        "leekduck"
+        "official"
        ],
        "urls": [
-        "https://pokemongo.com/news/winter-holiday-2026/",
-        "https://leekduck.com/events/winter-holiday-2026/"
+        "https://pokemongo.com/news/winter-holiday-2026/"
        ],
        "status": "official"
       },
@@ -83234,6 +83651,366 @@
         "https://pokemongo.com/news/winter-holiday-2026/"
        ],
        "status": "official"
+      },
+      {
+       "text": "Ranks 31–59 award 50 Stardust per rank on the free track and an additional 100 Stardust per rank on Deluxe. At Rank 60, each track awards an encounter with Delibird wearing a holiday ribbon .",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Earn up to 500 extra GO Points per day by winning raids, hatching Eggs, and catching Pokémon. The daily limit lifts on December 26 at 12 am local time and stays off through the end of the event.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Encounter costumed Pokémon and earn Glalie Mega Energy!",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Win a raid 100 PTS",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Hatch an Egg 40 PTS",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 2: Free: XP ×2500 | Deluxe: Stardust ×3000",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 3: Free: Poké Ball ×10 | Deluxe: Poké Ball ×30",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 4: Free: Rare Candy ×1 | Deluxe: Rare Candy XL ×1",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 5: Free: Rolycoly | Deluxe: Rolycoly",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 6: Free: Golden Razz Berry ×1 | Deluxe: Premium Battle Pass ×1",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 7: Free: XP ×2500 | Deluxe: Stardust ×5000",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 8: Free: Great Ball ×10 | Deluxe: Great Ball ×20",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 9: Free: Snorunt | Deluxe: Glalie",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 10: Free: Holiday Spheal | Deluxe: Holiday Spheal",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 11: Free: XP ×5000 | Deluxe: Premium Battle Pass ×1",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 12: Free: Ultra Ball ×10 | Deluxe: Ultra Ball ×20",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 13: Free: Rare Candy ×1 | Deluxe: Rare Candy XL ×1",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 14: Free: Rolycoly | Deluxe: Rolycoly",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 15: Free: Premium Battle Pass ×1 | Deluxe: Holiday Headband",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 16: Free: XP ×5000 | Deluxe: Stardust ×8000",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 17: Free: Ultra Ball ×10 | Deluxe: Ultra Ball ×20",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 18: Free: Holiday Wooloo | Deluxe: Holiday Wooloo",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 19: Free: Holiday Attire Dedenne | Deluxe: Holiday Attire Dedenne",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 21: Free: XP ×7500 | Deluxe: Premium Battle Pass ×1",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 22: Free: Ultra Ball ×10 | Deluxe: Ultra Ball ×20",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 23: Free: Winter Attire Paldean Wooper | Deluxe: Winter Attire Paldean Wooper",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 24: Free: Winter Attire Tangela | Deluxe: Winter Attire Tangela",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 25: Free: Rolycoly | Deluxe: Rolycoly",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 26: Free: XP ×7500 | Deluxe: Stardust ×10000",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 27: Free: Rare Candy ×1 | Deluxe: Rare Candy XL ×1",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 28: Free: Golden Razz Berry ×1 | Deluxe: Glalie Mega Energy ×1000",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 29: Free: Holiday Stantler | Deluxe: Holiday Delibird",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 30: Free: Glalie Mega Energy ×1000 | Deluxe: Glacial Lure Module ×1",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 31: Free: Stardust ×50 | Deluxe: Stardust ×100",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 59: Free: Stardust ×50 | Deluxe: Stardust ×100",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 60: Free: Holiday Delibird | Deluxe: Holiday Delibird",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
       }
      ],
      "dates": [
@@ -83260,6 +84037,16 @@
        "status": "official"
       },
       {
+       "text": "Mega Glalie is in Mega Raids from December 23 at 6:00 a.m. to December 29 at 10:00 p.m. local time.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
        "text": "Log in on Friday, December 25 to receive the Holiday Gift Timed Research .",
        "sources": [
         "leekduck"
@@ -83278,8 +84065,8 @@
      "end": "2026-12-28T20:00"
     },
     "imageReviewed": true,
-    "contentHash": "4e856bfa58c8bc6c5c2cce5d2b5fec79abd7fda9a72fcd05d00f5a5a0979bf0c",
-    "revision": 2,
+    "contentHash": "dc53a2bb584573f144ff2c89477160c7a11f11a9d4e33d1ab0505890a88ad00f",
+    "revision": 3,
     "amended": false,
     "native": false,
     "collection": "season"
@@ -83314,61 +84101,804 @@
      "status": "official"
     },
     {
-     "text": "Rank 1: 1/2 Egg Hatch Distance when Eggs are placed in an Incubator during the event.",
+     "text": "Rank 1: Major Milestone Bonus: 1/2 Hatch Distance",
      "sources": [
-      "official"
+      "leekduck"
      ],
      "urls": [
-      "https://pokemongo.com/news/winter-holiday-2026/"
+      "https://leekduck.com/events/winter-holiday-2026/"
      ],
-     "status": "official"
+     "status": "single"
     },
     {
-     "text": "Rank 1: GO Pass Deluxe: 2× Stardust from opening Gifts.",
+     "text": "Rank 1 Deluxe: Major Milestone Bonus: 2× Stardust from opening Gifts",
      "sources": [
-      "official"
+      "leekduck"
      ],
      "urls": [
-      "https://pokemongo.com/news/winter-holiday-2026/"
+      "https://leekduck.com/events/winter-holiday-2026/"
      ],
-     "status": "official"
+     "status": "single"
     },
     {
-     "text": "Rank 20: 1.5× XP from Raid Battles.",
+     "text": "Rank 20: Major Milestone Bonus: Additional 50% XP awarded for successful raids",
      "sources": [
-      "official"
+      "leekduck"
      ],
      "urls": [
-      "https://pokemongo.com/news/winter-holiday-2026/"
+      "https://leekduck.com/events/winter-holiday-2026/"
      ],
-     "status": "official"
+     "status": "single"
     },
     {
-     "text": "Rank 20: GO Pass Deluxe: One additional free Raid Pass per day from spinning Gym Photo Discs.",
+     "text": "Rank 20 Deluxe: Major Milestone Bonus: Receive up to 2 Raid Passes by spinning Photo Discs at Gyms",
      "sources": [
-      "official"
+      "leekduck"
      ],
      "urls": [
-      "https://pokemongo.com/news/winter-holiday-2026/"
+      "https://leekduck.com/events/winter-holiday-2026/"
      ],
-     "status": "official"
+     "status": "single"
     }
    ],
    "research": [
     {
+     "task": "Catch 10 Ice‑type Pokémon",
+     "category": "field",
+     "rewards": [
+      {
+       "type": "encounter",
+       "quantity": 1,
+       "name": "Swinub",
+       "cpMin": 288,
+       "cpMax": 317
+      },
+      {
+       "type": "encounter",
+       "quantity": 1,
+       "name": "Galarian Darumaka",
+       "cpMin": 576,
+       "cpMax": 618
+      },
+      {
+       "type": "encounter",
+       "quantity": 1,
+       "name": "Cubchoo",
+       "cpMin": 422,
+       "cpMax": 458
+      }
+     ],
+     "occurrence": 1,
+     "sources": [
+      "leekduck"
+     ],
+     "sourceRefs": [
+      {
+       "id": "leekduck",
+       "name": "Leek Duck",
+       "trust": "community",
+       "url": "https://leekduck.com/events/winter-holiday-2026/"
+      }
+     ],
+     "status": "single",
+     "eventId": "winter26",
+     "eventName": "Winter Holiday",
+     "eventWindow": {
+      "start": "2026-12-22T10:00",
+      "end": "2026-12-28T20:00"
+     },
+     "checkedAt": "2026-12-21"
+    },
+    {
+     "task": "Power up Pokémon 15 times",
+     "category": "field",
+     "rewards": [
+      {
+       "type": "item",
+       "name": "Glalie Mega Energy",
+       "quantity": 25
+      }
+     ],
+     "occurrence": 1,
+     "sources": [
+      "leekduck"
+     ],
+     "sourceRefs": [
+      {
+       "id": "leekduck",
+       "name": "Leek Duck",
+       "trust": "community",
+       "url": "https://leekduck.com/events/winter-holiday-2026/"
+      }
+     ],
+     "status": "single",
+     "eventId": "winter26",
+     "eventName": "Winter Holiday",
+     "eventWindow": {
+      "start": "2026-12-22T10:00",
+      "end": "2026-12-28T20:00"
+     },
+     "checkedAt": "2026-12-21"
+    },
+    {
+     "task": "Send 5 Gifts to friends",
+     "category": "field",
+     "rewards": [
+      {
+       "type": "encounter",
+       "quantity": 1,
+       "name": "Delibird",
+       "cpMin": 433,
+       "cpMax": 469
+      },
+      {
+       "type": "encounter",
+       "name": "Holiday Delibird",
+       "quantity": 1,
+       "cpMin": 433,
+       "cpMax": 469
+      }
+     ],
+     "occurrence": 1,
+     "sources": [
+      "leekduck"
+     ],
+     "sourceRefs": [
+      {
+       "id": "leekduck",
+       "name": "Leek Duck",
+       "trust": "community",
+       "url": "https://leekduck.com/events/winter-holiday-2026/"
+      }
+     ],
+     "status": "single",
+     "eventId": "winter26",
+     "eventName": "Winter Holiday",
+     "eventWindow": {
+      "start": "2026-12-22T10:00",
+      "end": "2026-12-28T20:00"
+     },
+     "checkedAt": "2026-12-21"
+    },
+    {
+     "task": "Spin 10 PokéStops or Gyms",
+     "category": "field",
+     "rewards": [
+      {
+       "type": "encounter",
+       "quantity": 1,
+       "name": "Alolan Sandshrew",
+       "cpMin": 516,
+       "cpMax": 554
+      },
+      {
+       "type": "encounter",
+       "quantity": 1,
+       "name": "Alolan Vulpix",
+       "cpMin": 347,
+       "cpMax": 378
+      },
+      {
+       "type": "encounter",
+       "quantity": 1,
+       "name": "Cetoddle",
+       "cpMin": 516,
+       "cpMax": 557
+      }
+     ],
+     "occurrence": 1,
+     "sources": [
+      "leekduck"
+     ],
+     "sourceRefs": [
+      {
+       "id": "leekduck",
+       "name": "Leek Duck",
+       "trust": "community",
+       "url": "https://leekduck.com/events/winter-holiday-2026/"
+      }
+     ],
+     "status": "single",
+     "eventId": "winter26",
+     "eventName": "Winter Holiday",
+     "eventWindow": {
+      "start": "2026-12-22T10:00",
+      "end": "2026-12-28T20:00"
+     },
+     "checkedAt": "2026-12-21"
+    },
+    {
+     "task": "Win a raid",
+     "category": "field",
+     "rewards": [
+      {
+       "type": "encounter",
+       "quantity": 1,
+       "name": "Galarian Mr. Mime",
+       "cpMin": 838,
+       "cpMax": 886
+      },
+      {
+       "type": "encounter",
+       "quantity": 1,
+       "name": "Lapras",
+       "cpMin": 1076,
+       "cpMax": 1131
+      },
+      {
+       "type": "encounter",
+       "quantity": 1,
+       "name": "Sneasel",
+       "cpMin": 831,
+       "cpMax": 879
+      }
+     ],
+     "occurrence": 1,
+     "sources": [
+      "leekduck"
+     ],
+     "sourceRefs": [
+      {
+       "id": "leekduck",
+       "name": "Leek Duck",
+       "trust": "community",
+       "url": "https://leekduck.com/events/winter-holiday-2026/"
+      }
+     ],
+     "status": "single",
+     "eventId": "winter26",
+     "eventName": "Winter Holiday",
+     "eventWindow": {
+      "start": "2026-12-22T10:00",
+      "end": "2026-12-28T20:00"
+     },
+     "checkedAt": "2026-12-21"
+    },
+    {
      "text": "Event-themed Field Research tasks will be available.",
      "sources": [
-      "official",
+      "official"
+     ],
+     "urls": [
+      "https://pokemongo.com/news/winter-holiday-2026/"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "These are the Winter Holiday Field Research tasks reported so far. The “Send 5 Gifts to friends” task can reward an encounter with either regular Delibird or Delibird wearing a holiday ribbon.",
+     "sources": [
       "leekduck"
      ],
      "urls": [
-      "https://pokemongo.com/news/winter-holiday-2026/",
       "https://leekduck.com/events/winter-holiday-2026/"
      ],
-     "status": "official"
+     "status": "single"
+    },
+    {
+     "text": "Catch 10 Ice‑type Pokémon POSSIBLE REWARDS Swinub Max CP 317 Min CP 288 Galarian Darumaka Max CP 618 Min CP 576 Cubchoo Max CP 458 Min CP 422",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/winter-holiday-2026/"
+     ],
+     "status": "single"
+    },
+    {
+     "text": "Spin 10 PokéStops or Gyms POSSIBLE REWARDS Alolan Sandshrew Max CP 554 Min CP 516 Alolan Vulpix Max CP 378 Min CP 347 Cetoddle Max CP 557 Min CP 516",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/winter-holiday-2026/"
+     ],
+     "status": "single"
+    },
+    {
+     "text": "Send 5 Gifts to friends POSSIBLE REWARDS Delibird Max CP 469 Min CP 433 Holiday Delibird Max CP 469 Min CP 433",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/winter-holiday-2026/"
+     ],
+     "status": "single"
+    },
+    {
+     "text": "Power up Pokémon 15 times REWARD ×25 Glalie Mega Energy ×25",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/winter-holiday-2026/"
+     ],
+     "status": "single"
+    },
+    {
+     "text": "Win a raid POSSIBLE REWARDS Galarian Mr. Mime Max CP 886 Min CP 838 Lapras Max CP 1131 Min CP 1076 Sneasel Max CP 879 Min CP 831",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/winter-holiday-2026/"
+     ],
+     "status": "single"
     }
    ],
-   "passes": [],
+   "passes": [
+    {
+     "title": "GO Pass rewards",
+     "stages": [
+      {
+       "rank": 2,
+       "free": [
+        {
+         "type": "item",
+         "name": "XP",
+         "quantity": 2500
+        }
+       ],
+       "deluxe": [
+        {
+         "type": "item",
+         "name": "Stardust",
+         "quantity": 3000
+        }
+       ]
+      },
+      {
+       "rank": 3,
+       "free": [
+        {
+         "type": "item",
+         "name": "Poké Ball",
+         "quantity": 10
+        }
+       ],
+       "deluxe": [
+        {
+         "type": "item",
+         "name": "Poké Ball",
+         "quantity": 30
+        }
+       ]
+      },
+      {
+       "rank": 4,
+       "free": [
+        {
+         "type": "item",
+         "name": "Rare Candy",
+         "quantity": 1
+        }
+       ],
+       "deluxe": [
+        {
+         "type": "item",
+         "name": "Rare Candy XL",
+         "quantity": 1
+        }
+       ]
+      },
+      {
+       "rank": 5,
+       "free": [
+        {
+         "type": "encounter",
+         "name": "Rolycoly",
+         "quantity": 1
+        }
+       ],
+       "deluxe": [
+        {
+         "type": "encounter",
+         "name": "Rolycoly",
+         "quantity": 1
+        }
+       ]
+      },
+      {
+       "rank": 6,
+       "free": [
+        {
+         "type": "item",
+         "name": "Golden Razz Berry",
+         "quantity": 1
+        }
+       ],
+       "deluxe": [
+        {
+         "type": "item",
+         "name": "Premium Battle Pass",
+         "quantity": 1
+        }
+       ]
+      },
+      {
+       "rank": 7,
+       "free": [
+        {
+         "type": "item",
+         "name": "XP",
+         "quantity": 2500
+        }
+       ],
+       "deluxe": [
+        {
+         "type": "item",
+         "name": "Stardust",
+         "quantity": 5000
+        }
+       ]
+      },
+      {
+       "rank": 8,
+       "free": [
+        {
+         "type": "item",
+         "name": "Great Ball",
+         "quantity": 10
+        }
+       ],
+       "deluxe": [
+        {
+         "type": "item",
+         "name": "Great Ball",
+         "quantity": 20
+        }
+       ]
+      },
+      {
+       "rank": 9,
+       "free": [
+        {
+         "type": "encounter",
+         "name": "Snorunt",
+         "quantity": 1
+        }
+       ],
+       "deluxe": [
+        {
+         "type": "encounter",
+         "name": "Glalie",
+         "quantity": 1
+        }
+       ]
+      },
+      {
+       "rank": 10,
+       "free": [
+        "Holiday Spheal"
+       ],
+       "deluxe": [
+        "Holiday Spheal"
+       ]
+      },
+      {
+       "rank": 11,
+       "free": [
+        {
+         "type": "item",
+         "name": "XP",
+         "quantity": 5000
+        }
+       ],
+       "deluxe": [
+        {
+         "type": "item",
+         "name": "Premium Battle Pass",
+         "quantity": 1
+        }
+       ]
+      },
+      {
+       "rank": 12,
+       "free": [
+        {
+         "type": "item",
+         "name": "Ultra Ball",
+         "quantity": 10
+        }
+       ],
+       "deluxe": [
+        {
+         "type": "item",
+         "name": "Ultra Ball",
+         "quantity": 20
+        }
+       ]
+      },
+      {
+       "rank": 13,
+       "free": [
+        {
+         "type": "item",
+         "name": "Rare Candy",
+         "quantity": 1
+        }
+       ],
+       "deluxe": [
+        {
+         "type": "item",
+         "name": "Rare Candy XL",
+         "quantity": 1
+        }
+       ]
+      },
+      {
+       "rank": 14,
+       "free": [
+        {
+         "type": "encounter",
+         "name": "Rolycoly",
+         "quantity": 1
+        }
+       ],
+       "deluxe": [
+        {
+         "type": "encounter",
+         "name": "Rolycoly",
+         "quantity": 1
+        }
+       ]
+      },
+      {
+       "rank": 15,
+       "free": [
+        {
+         "type": "item",
+         "name": "Premium Battle Pass",
+         "quantity": 1
+        }
+       ],
+       "deluxe": [
+        "Holiday Headband"
+       ]
+      },
+      {
+       "rank": 16,
+       "free": [
+        {
+         "type": "item",
+         "name": "XP",
+         "quantity": 5000
+        }
+       ],
+       "deluxe": [
+        {
+         "type": "item",
+         "name": "Stardust",
+         "quantity": 8000
+        }
+       ]
+      },
+      {
+       "rank": 17,
+       "free": [
+        {
+         "type": "item",
+         "name": "Ultra Ball",
+         "quantity": 10
+        }
+       ],
+       "deluxe": [
+        {
+         "type": "item",
+         "name": "Ultra Ball",
+         "quantity": 20
+        }
+       ]
+      },
+      {
+       "rank": 18,
+       "free": [
+        "Holiday Wooloo"
+       ],
+       "deluxe": [
+        "Holiday Wooloo"
+       ]
+      },
+      {
+       "rank": 19,
+       "free": [
+        "Holiday Attire Dedenne"
+       ],
+       "deluxe": [
+        "Holiday Attire Dedenne"
+       ]
+      },
+      {
+       "rank": 21,
+       "free": [
+        {
+         "type": "item",
+         "name": "XP",
+         "quantity": 7500
+        }
+       ],
+       "deluxe": [
+        {
+         "type": "item",
+         "name": "Premium Battle Pass",
+         "quantity": 1
+        }
+       ]
+      },
+      {
+       "rank": 22,
+       "free": [
+        {
+         "type": "item",
+         "name": "Ultra Ball",
+         "quantity": 10
+        }
+       ],
+       "deluxe": [
+        {
+         "type": "item",
+         "name": "Ultra Ball",
+         "quantity": 20
+        }
+       ]
+      },
+      {
+       "rank": 23,
+       "free": [
+        "Winter Attire Paldean Wooper"
+       ],
+       "deluxe": [
+        "Winter Attire Paldean Wooper"
+       ]
+      },
+      {
+       "rank": 24,
+       "free": [
+        "Winter Attire Tangela"
+       ],
+       "deluxe": [
+        "Winter Attire Tangela"
+       ]
+      },
+      {
+       "rank": 25,
+       "free": [
+        {
+         "type": "encounter",
+         "name": "Rolycoly",
+         "quantity": 1
+        }
+       ],
+       "deluxe": [
+        {
+         "type": "encounter",
+         "name": "Rolycoly",
+         "quantity": 1
+        }
+       ]
+      },
+      {
+       "rank": 26,
+       "free": [
+        {
+         "type": "item",
+         "name": "XP",
+         "quantity": 7500
+        }
+       ],
+       "deluxe": [
+        {
+         "type": "item",
+         "name": "Stardust",
+         "quantity": 10000
+        }
+       ]
+      },
+      {
+       "rank": 27,
+       "free": [
+        {
+         "type": "item",
+         "name": "Rare Candy",
+         "quantity": 1
+        }
+       ],
+       "deluxe": [
+        {
+         "type": "item",
+         "name": "Rare Candy XL",
+         "quantity": 1
+        }
+       ]
+      },
+      {
+       "rank": 28,
+       "free": [
+        {
+         "type": "item",
+         "name": "Golden Razz Berry",
+         "quantity": 1
+        }
+       ],
+       "deluxe": [
+        {
+         "type": "item",
+         "name": "Glalie Mega Energy",
+         "quantity": 1000
+        }
+       ]
+      },
+      {
+       "rank": 29,
+       "free": [
+        "Holiday Stantler"
+       ],
+       "deluxe": [
+        "Holiday Delibird"
+       ]
+      },
+      {
+       "rank": 30,
+       "free": [
+        {
+         "type": "item",
+         "name": "Glalie Mega Energy",
+         "quantity": 1000
+        }
+       ],
+       "deluxe": [
+        {
+         "type": "item",
+         "name": "Glacial Lure Module",
+         "quantity": 1
+        }
+       ]
+      },
+      {
+       "rank": 31,
+       "free": [
+        {
+         "type": "item",
+         "name": "Stardust",
+         "quantity": 50
+        }
+       ],
+       "deluxe": [
+        {
+         "type": "item",
+         "name": "Stardust",
+         "quantity": 100
+        }
+       ]
+      },
+      {
+       "rank": 59,
+       "free": [
+        {
+         "type": "item",
+         "name": "Stardust",
+         "quantity": 50
+        }
+       ],
+       "deluxe": [
+        {
+         "type": "item",
+         "name": "Stardust",
+         "quantity": 100
+        }
+       ]
+      },
+      {
+       "rank": 60,
+       "free": [
+        "Holiday Delibird"
+       ],
+       "deluxe": [
+        "Holiday Delibird"
+       ]
+      }
+     ]
+    }
+   ],
    "tickets": [
     {
      "text": "From Tuesday, December 22, at 10:00 a.m. to Monday, December 28, 2026, at 8:00 p.m. local time, the GO Pass and GO Pass Deluxe for Winter Holiday will be available in Pokémon GO!",
@@ -83393,12 +84923,10 @@
     {
      "text": "Additionally, from Saturday, December 26, at 12:00 a.m. to Monday, December 28, 2026, at 8:00 p.m. local time, there’s no daily limit for how many GO Points you can earn!",
      "sources": [
-      "official",
-      "leekduck"
+      "official"
      ],
      "urls": [
-      "https://pokemongo.com/news/winter-holiday-2026/",
-      "https://leekduck.com/events/winter-holiday-2026/"
+      "https://pokemongo.com/news/winter-holiday-2026/"
      ],
      "status": "official"
     },
@@ -83447,6 +84975,56 @@
       "https://pokemongo.com/news/winter-holiday-2026/"
      ],
      "status": "official"
+    },
+    {
+     "text": "Ranks 31–59 award 50 Stardust per rank on the free track and an additional 100 Stardust per rank on Deluxe. At Rank 60, each track awards an encounter with Delibird wearing a holiday ribbon .",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/winter-holiday-2026/"
+     ],
+     "status": "single"
+    },
+    {
+     "text": "Earn up to 500 extra GO Points per day by winning raids, hatching Eggs, and catching Pokémon. The daily limit lifts on December 26 at 12 am local time and stays off through the end of the event.",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/winter-holiday-2026/"
+     ],
+     "status": "single"
+    },
+    {
+     "text": "Encounter costumed Pokémon and earn Glalie Mega Energy!",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/winter-holiday-2026/"
+     ],
+     "status": "single"
+    },
+    {
+     "text": "Win a raid 100 PTS",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/winter-holiday-2026/"
+     ],
+     "status": "single"
+    },
+    {
+     "text": "Hatch an Egg 40 PTS",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/winter-holiday-2026/"
+     ],
+     "status": "single"
     }
    ],
    "sources": [
@@ -83482,6 +85060,45 @@
      "collectionName": "Sudowoodo (holiday attire)"
     },
     {
+     "key": "361:base:none",
+     "speciesId": "361",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Snorunt",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Snorunt"
+    },
+    {
+     "key": "362:mega:none",
+     "speciesId": "362",
+     "formId": "mega",
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Mega Glalie",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Mega Glalie"
+    },
+    {
+     "key": "459:base:none",
+     "speciesId": "459",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Snover",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Snover"
+    },
+    {
      "key": "465:base:holidayattire",
      "speciesId": "465",
      "formId": null,
@@ -83493,6 +85110,19 @@
      "debut": null,
      "boostedShiny": null,
      "collectionName": "Tangrowth (holiday attire)"
+    },
+    {
+     "key": "554:galar:none",
+     "speciesId": "554",
+     "formId": "galar",
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Galarian Darumaka",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Galarian Darumaka"
     },
     {
      "key": "582:base:none",
@@ -83532,6 +85162,19 @@
      "debut": null,
      "boostedShiny": null,
      "collectionName": "Dedenne (holiday attire)"
+    },
+    {
+     "key": "712:base:none",
+     "speciesId": "712",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Bergmite",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Bergmite"
     },
     {
      "key": "737:base:holidayattire",
@@ -83594,6 +85237,12 @@
      "access": "unknown"
     },
     {
+     "identityKey": "362:mega:none",
+     "method": "raid",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
      "identityKey": "465:base:holidayattire",
      "method": "raid",
      "activityId": "main",
@@ -83630,6 +85279,24 @@
      "access": "unknown"
     },
     {
+     "identityKey": "361:base:none",
+     "method": "wild",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "459:base:none",
+     "method": "wild",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "554:galar:none",
+     "method": "wild",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
      "identityKey": "582:base:none",
      "method": "wild",
      "activityId": "main",
@@ -83640,12 +85307,24 @@
      "method": "wild",
      "activityId": "main",
      "access": "If you're lucky"
+    },
+    {
+     "identityKey": "712:base:none",
+     "method": "wild",
+     "activityId": "main",
+     "access": "unknown"
     }
    ],
    "groups": {
     "raid": [
      {
       "identityKey": "185:base:holidayattire",
+      "method": "raid",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "362:mega:none",
       "method": "raid",
       "activityId": "main",
       "access": "unknown"
@@ -83689,6 +85368,24 @@
     ],
     "wild": [
      {
+      "identityKey": "361:base:none",
+      "method": "wild",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "459:base:none",
+      "method": "wild",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "554:galar:none",
+      "method": "wild",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
       "identityKey": "582:base:none",
       "method": "wild",
       "activityId": "main",
@@ -83699,6 +85396,12 @@
       "method": "wild",
       "activityId": "main",
       "access": "If you're lucky"
+     },
+     {
+      "identityKey": "712:base:none",
+      "method": "wild",
+      "activityId": "main",
+      "access": "unknown"
      }
     ]
    }
@@ -105389,6 +107092,302 @@
   },
   {
    "schemaVersion": 1,
+   "eventId": "w-gigantamax-toxtricity-max-battle-day-leek-duck-pok",
+   "aliases": [],
+   "family": "max-battles",
+   "title": "Gigantamax Toxtricity Max Battle Day - Leek Duck | Pokémon GO News and Resources",
+   "dateText": "",
+   "completeness": "partial",
+   "lifecycle": "announced",
+   "attendance": "",
+   "location": null,
+   "image": "https://cdn.leekduck.com/assets/img/events/article-images/2027/2027-01-23-gigantamax-toxtricity-max-battle-day-2027/gigantamax-toxtricity-max-battle-day.jpg",
+   "notes": [],
+   "internalValidation": {
+    "warnings": [],
+    "lifecycleDeclared": false,
+    "highlights": [],
+    "conflicts": [],
+    "fields": {
+     "bonuses": [
+      {
+       "text": "The following bonuses will be active during the event.",
+       "sources": [
+        "leekduck"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "The following bonuses will be active on January 23, 2027, from 12:00 a.m. to 5:00 p.m. local time.",
+       "sources": [
+        "leekduck"
+       ],
+       "status": "single"
+      }
+     ],
+     "featured": [
+      {
+       "text": "The following Pokémon will appear in six-star Max Battles!",
+       "sources": [
+        "leekduck"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Gigantamax Toxtricity",
+       "sources": [
+        "leekduck"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "You won’t know whether you’ve encountered Toxtricity’s Amped Form or Low Key Form until after you’ve defeated Gigantamax Toxtricity. If you’re lucky, you might even encounter a Shiny one!",
+       "sources": [
+        "leekduck"
+       ],
+       "status": "single"
+      }
+     ],
+     "raids": [
+      {
+       "text": "The Gigantamax Toxtricity Max Battle Day event will take place on January 23, 2027 from 2 pm to 5 pm local time.",
+       "sources": [
+        "leekduck"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Max Battles appear at Power Spots and require teamwork. Use the Pokémon GO Map to find active battles and locations where battles may appear during the event.",
+       "sources": [
+        "leekduck"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "You can also check nearby events for community meetups hosted by Community Ambassadors, or find your community to coordinate with other Trainers.",
+       "sources": [
+        "leekduck"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Premium Timed Research",
+       "sources": [
+        "leekduck"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "For US$4.99 (or the equivalent pricing tier in your local currency), you’ll be able to access event-exclusive Timed Research, which rewards 1 Max Mushroom, 25,000 XP, 6,400 Max Particles, and 2× XP from Max Battles.",
+       "sources": [
+        "leekduck"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Note : The Timed Research here is based on previous events and is not yet confirmed.",
+       "sources": [
+        "leekduck"
+       ],
+       "status": "single"
+      }
+     ],
+     "eggs": [],
+     "research": [],
+     "shiny": [
+      {
+       "text": "You won’t know whether you’ve encountered Toxtricity’s Amped Form or Low Key Form until after you’ve defeated Gigantamax Toxtricity. If you’re lucky, you might even encounter a Shiny one!",
+       "sources": [
+        "leekduck"
+       ],
+       "status": "single"
+      }
+     ],
+     "moves": [],
+     "costumes": [],
+     "tickets": [
+      {
+       "text": "For US$4.99 (or the equivalent pricing tier in your local currency), you’ll be able to access event-exclusive Timed Research.",
+       "sources": [
+        "leekduck"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Timed Research rewards include the following.",
+       "sources": [
+        "leekduck"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "1 Max Mushroom",
+       "sources": [
+        "leekduck"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "6,400 Max Particles",
+       "sources": [
+        "leekduck"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "You’ll also receive the following bonus.",
+       "sources": [
+        "leekduck"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "This Timed Research will be effective on Saturday, January 23, 2027, from 2:00 p.m. to 5:00 p.m. local time.",
+       "sources": [
+        "leekduck"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "For US$4.99 (or the equivalent pricing tier in your local currency), you’ll be able to access event-exclusive Timed Research, which rewards 1 Max Mushroom, 25,000 XP, 6,400 Max Particles, and 2× XP from Max Battles.",
+       "sources": [
+        "leekduck"
+       ],
+       "status": "single"
+      }
+     ],
+     "dates": [
+      {
+       "text": "The Gigantamax Toxtricity Max Battle Day event will take place on January 23, 2027 from 2 pm to 5 pm local time.",
+       "sources": [
+        "leekduck"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "The following bonuses will be active on January 23, 2027, from 12:00 a.m. to 5:00 p.m. local time.",
+       "sources": [
+        "leekduck"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "This Timed Research will be effective on Saturday, January 23, 2027, from 2:00 p.m. to 5:00 p.m. local time.",
+       "sources": [
+        "leekduck"
+       ],
+       "status": "single"
+      }
+     ],
+     "researchTasks": []
+    },
+    "info": [],
+    "detailRefs": [],
+    "legacyDates": {
+     "start": "2027-01-23",
+     "end": "2027-01-23"
+    },
+    "imageReviewed": true,
+    "contentHash": "4efc3a439072d297946b2f0b5306001419e1b39d76ea7264fbd846ffe91a26dd",
+    "revision": 1,
+    "amended": false,
+    "native": false,
+    "collection": "world-events"
+   },
+   "schedule": null,
+   "activities": [],
+   "bonuses": [
+    {
+     "text": "The following bonuses will be active during the event.",
+     "sources": [
+      "leekduck"
+     ],
+     "status": "single"
+    },
+    {
+     "text": "The following bonuses will be active on January 23, 2027, from 12:00 a.m. to 5:00 p.m. local time.",
+     "sources": [
+      "leekduck"
+     ],
+     "status": "single"
+    }
+   ],
+   "research": [],
+   "passes": [],
+   "tickets": [
+    {
+     "text": "For US$4.99 (or the equivalent pricing tier in your local currency), you’ll be able to access event-exclusive Timed Research.",
+     "sources": [
+      "leekduck"
+     ],
+     "status": "single"
+    },
+    {
+     "text": "Timed Research rewards include the following.",
+     "sources": [
+      "leekduck"
+     ],
+     "status": "single"
+    },
+    {
+     "text": "1 Max Mushroom",
+     "sources": [
+      "leekduck"
+     ],
+     "status": "single"
+    },
+    {
+     "text": "6,400 Max Particles",
+     "sources": [
+      "leekduck"
+     ],
+     "status": "single"
+    },
+    {
+     "text": "You’ll also receive the following bonus.",
+     "sources": [
+      "leekduck"
+     ],
+     "status": "single"
+    },
+    {
+     "text": "This Timed Research will be effective on Saturday, January 23, 2027, from 2:00 p.m. to 5:00 p.m. local time.",
+     "sources": [
+      "leekduck"
+     ],
+     "status": "single"
+    },
+    {
+     "text": "For US$4.99 (or the equivalent pricing tier in your local currency), you’ll be able to access event-exclusive Timed Research, which rewards 1 Max Mushroom, 25,000 XP, 6,400 Max Particles, and 2× XP from Max Battles.",
+     "sources": [
+      "leekduck"
+     ],
+     "status": "single"
+    }
+   ],
+   "sources": [
+    {
+     "id": "leekduck",
+     "name": "Leek Duck",
+     "url": "https://leekduck.com/events/gigantamax-toxtricity-max-battle-day-2027/"
+    },
+    {
+     "id": "leekduck",
+     "name": "Leek Duck",
+     "trust": "community",
+     "url": "https://leekduck.com/events/gigantamax-toxtricity-max-battle-day-2027/"
+    },
+    {
+     "url": "https://leekduck.com/events/gigantamax-toxtricity-max-battle-day-2027/",
+     "name": "Event source"
+    }
+   ],
+   "pokemon": [],
+   "encounters": [],
+   "groups": {}
+  },
+  {
+   "schemaVersion": 1,
    "eventId": "w-giratina-altered-forme-in-5-star-raid-battles",
    "aliases": [],
    "family": "other",
@@ -116724,7 +118723,7 @@
      "end": "2027-04-11"
     },
     "contentHash": "e8a9bcdb51ead694a9b4b4c1f18e8cdc33e8f4cbc20ab56ff7432fae2298b7ea",
-    "revision": 413,
+    "revision": 415,
     "amended": true,
     "native": false,
     "collection": "world-events"
@@ -119112,44 +121111,44 @@
        "status": "official"
       },
       {
-       "text": "Rank 1: 1/2 Egg Hatch Distance when Eggs are placed in an Incubator during the event.",
+       "text": "Rank 1: Major Milestone Bonus: 1/2 Hatch Distance",
        "sources": [
-        "official"
+        "leekduck"
        ],
        "urls": [
-        "https://pokemongo.com/news/winter-holiday-2026/"
+        "https://leekduck.com/events/winter-holiday-2026/"
        ],
-       "status": "official"
+       "status": "single"
       },
       {
-       "text": "Rank 1: GO Pass Deluxe: 2× Stardust from opening Gifts.",
+       "text": "Rank 1 Deluxe: Major Milestone Bonus: 2× Stardust from opening Gifts",
        "sources": [
-        "official"
+        "leekduck"
        ],
        "urls": [
-        "https://pokemongo.com/news/winter-holiday-2026/"
+        "https://leekduck.com/events/winter-holiday-2026/"
        ],
-       "status": "official"
+       "status": "single"
       },
       {
-       "text": "Rank 20: 1.5× XP from Raid Battles.",
+       "text": "Rank 20: Major Milestone Bonus: Additional 50% XP awarded for successful raids",
        "sources": [
-        "official"
+        "leekduck"
        ],
        "urls": [
-        "https://pokemongo.com/news/winter-holiday-2026/"
+        "https://leekduck.com/events/winter-holiday-2026/"
        ],
-       "status": "official"
+       "status": "single"
       },
       {
-       "text": "Rank 20: GO Pass Deluxe: One additional free Raid Pass per day from spinning Gym Photo Discs.",
+       "text": "Rank 20 Deluxe: Major Milestone Bonus: Receive up to 2 Raid Passes by spinning Photo Discs at Gyms",
        "sources": [
-        "official"
+        "leekduck"
        ],
        "urls": [
-        "https://pokemongo.com/news/winter-holiday-2026/"
+        "https://leekduck.com/events/winter-holiday-2026/"
        ],
-       "status": "official"
+       "status": "single"
       }
      ],
      "featured": [
@@ -119208,48 +121207,40 @@
       {
        "text": "Encounters with event-themed Pokémon",
        "sources": [
-        "official",
-        "leekduck"
+        "official"
        ],
        "urls": [
-        "https://pokemongo.com/news/winter-holiday-2026/",
-        "https://leekduck.com/events/winter-holiday-2026/"
+        "https://pokemongo.com/news/winter-holiday-2026/"
        ],
        "status": "official"
       },
       {
        "text": "Premium Battle Pass",
        "sources": [
-        "official",
-        "leekduck"
+        "official"
        ],
        "urls": [
-        "https://pokemongo.com/news/winter-holiday-2026/",
-        "https://leekduck.com/events/winter-holiday-2026/"
+        "https://pokemongo.com/news/winter-holiday-2026/"
        ],
        "status": "official"
       },
       {
        "text": "Golden Razz Berries",
        "sources": [
-        "official",
-        "leekduck"
+        "official"
        ],
        "urls": [
-        "https://pokemongo.com/news/winter-holiday-2026/",
-        "https://leekduck.com/events/winter-holiday-2026/"
+        "https://pokemongo.com/news/winter-holiday-2026/"
        ],
        "status": "official"
       },
       {
        "text": "Glalie Mega Energy",
        "sources": [
-        "official",
-        "leekduck"
+        "official"
        ],
        "urls": [
-        "https://pokemongo.com/news/winter-holiday-2026/",
-        "https://leekduck.com/events/winter-holiday-2026/"
+        "https://pokemongo.com/news/winter-holiday-2026/"
        ],
        "status": "official"
       },
@@ -119300,12 +121291,10 @@
       {
        "text": "One-Star Raids Dedenne wearing holiday attire* Wooloo wearing holiday attire* Rolycoly*",
        "sources": [
-        "official",
-        "leekduck"
+        "official"
        ],
        "urls": [
-        "https://pokemongo.com/news/winter-holiday-2026/",
-        "https://leekduck.com/events/winter-holiday-2026/"
+        "https://pokemongo.com/news/winter-holiday-2026/"
        ],
        "status": "official"
       },
@@ -119320,37 +121309,7 @@
        "status": "official"
       },
       {
-       "text": "Winter Attire Sudowoodo",
-       "sources": [
-        "leekduck"
-       ],
-       "urls": [
-        "https://leekduck.com/events/winter-holiday-2026/"
-       ],
-       "status": "single"
-      },
-      {
-       "text": "Winter Attire Tangrowth",
-       "sources": [
-        "leekduck"
-       ],
-       "urls": [
-        "https://leekduck.com/events/winter-holiday-2026/"
-       ],
-       "status": "single"
-      },
-      {
-       "text": "Winter Attire Charjabug",
-       "sources": [
-        "leekduck"
-       ],
-       "urls": [
-        "https://leekduck.com/events/winter-holiday-2026/"
-       ],
-       "status": "single"
-      },
-      {
-       "text": "Winter Attire Clodsire",
+       "text": "Mega Glalie is in Mega Raids from December 23 at 6:00 a.m. to December 29 at 10:00 p.m. local time.",
        "sources": [
         "leekduck"
        ],
@@ -119365,14 +121324,72 @@
       {
        "text": "Event-themed Field Research tasks will be available.",
        "sources": [
-        "official",
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/winter-holiday-2026/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "These are the Winter Holiday Field Research tasks reported so far. The “Send 5 Gifts to friends” task can reward an encounter with either regular Delibird or Delibird wearing a holiday ribbon.",
+       "sources": [
         "leekduck"
        ],
        "urls": [
-        "https://pokemongo.com/news/winter-holiday-2026/",
         "https://leekduck.com/events/winter-holiday-2026/"
        ],
-       "status": "official"
+       "status": "single"
+      },
+      {
+       "text": "Catch 10 Ice‑type Pokémon POSSIBLE REWARDS Swinub Max CP 317 Min CP 288 Galarian Darumaka Max CP 618 Min CP 576 Cubchoo Max CP 458 Min CP 422",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Spin 10 PokéStops or Gyms POSSIBLE REWARDS Alolan Sandshrew Max CP 554 Min CP 516 Alolan Vulpix Max CP 378 Min CP 347 Cetoddle Max CP 557 Min CP 516",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Send 5 Gifts to friends POSSIBLE REWARDS Delibird Max CP 469 Min CP 433 Holiday Delibird Max CP 469 Min CP 433",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Power up Pokémon 15 times REWARD ×25 Glalie Mega Energy ×25",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Win a raid POSSIBLE REWARDS Galarian Mr. Mime Max CP 886 Min CP 838 Lapras Max CP 1131 Min CP 1076 Sneasel Max CP 879 Min CP 831",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
       }
      ],
      "shiny": [
@@ -119465,17 +121482,35 @@
       {
        "text": "Complete Field Research tasks to earn encounters with event-themed Pokémon, including Swinub*, Delibird wearing a holiday ribbon*, Cetoddle*, and more! Some Field Research tasks will also award Glalie Mega Energy.",
        "sources": [
-        "official",
-        "leekduck"
+        "official"
        ],
        "urls": [
-        "https://pokemongo.com/news/winter-holiday-2026/",
-        "https://leekduck.com/events/winter-holiday-2026/"
+        "https://pokemongo.com/news/winter-holiday-2026/"
        ],
        "status": "official"
       },
       {
        "text": "These Pokémon debut wearing holiday attire:",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "These are the Winter Holiday Field Research tasks reported so far. The “Send 5 Gifts to friends” task can reward an encounter with either regular Delibird or Delibird wearing a holiday ribbon.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Ranks 31–59 award 50 Stardust per rank on the free track and an additional 100 Stardust per rank on Deluxe. At Rank 60, each track awards an encounter with Delibird wearing a holiday ribbon .",
        "sources": [
         "leekduck"
        ],
@@ -119509,12 +121544,10 @@
       {
        "text": "Additionally, from Saturday, December 26, at 12:00 a.m. to Monday, December 28, 2026, at 8:00 p.m. local time, there’s no daily limit for how many GO Points you can earn!",
        "sources": [
-        "official",
-        "leekduck"
+        "official"
        ],
        "urls": [
-        "https://pokemongo.com/news/winter-holiday-2026/",
-        "https://leekduck.com/events/winter-holiday-2026/"
+        "https://pokemongo.com/news/winter-holiday-2026/"
        ],
        "status": "official"
       },
@@ -119563,6 +121596,366 @@
         "https://pokemongo.com/news/winter-holiday-2026/"
        ],
        "status": "official"
+      },
+      {
+       "text": "Ranks 31–59 award 50 Stardust per rank on the free track and an additional 100 Stardust per rank on Deluxe. At Rank 60, each track awards an encounter with Delibird wearing a holiday ribbon .",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Earn up to 500 extra GO Points per day by winning raids, hatching Eggs, and catching Pokémon. The daily limit lifts on December 26 at 12 am local time and stays off through the end of the event.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Encounter costumed Pokémon and earn Glalie Mega Energy!",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Win a raid 100 PTS",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Hatch an Egg 40 PTS",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 2: Free: XP ×2500 | Deluxe: Stardust ×3000",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 3: Free: Poké Ball ×10 | Deluxe: Poké Ball ×30",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 4: Free: Rare Candy ×1 | Deluxe: Rare Candy XL ×1",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 5: Free: Rolycoly | Deluxe: Rolycoly",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 6: Free: Golden Razz Berry ×1 | Deluxe: Premium Battle Pass ×1",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 7: Free: XP ×2500 | Deluxe: Stardust ×5000",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 8: Free: Great Ball ×10 | Deluxe: Great Ball ×20",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 9: Free: Snorunt | Deluxe: Glalie",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 10: Free: Holiday Spheal | Deluxe: Holiday Spheal",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 11: Free: XP ×5000 | Deluxe: Premium Battle Pass ×1",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 12: Free: Ultra Ball ×10 | Deluxe: Ultra Ball ×20",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 13: Free: Rare Candy ×1 | Deluxe: Rare Candy XL ×1",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 14: Free: Rolycoly | Deluxe: Rolycoly",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 15: Free: Premium Battle Pass ×1 | Deluxe: Holiday Headband",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 16: Free: XP ×5000 | Deluxe: Stardust ×8000",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 17: Free: Ultra Ball ×10 | Deluxe: Ultra Ball ×20",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 18: Free: Holiday Wooloo | Deluxe: Holiday Wooloo",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 19: Free: Holiday Attire Dedenne | Deluxe: Holiday Attire Dedenne",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 21: Free: XP ×7500 | Deluxe: Premium Battle Pass ×1",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 22: Free: Ultra Ball ×10 | Deluxe: Ultra Ball ×20",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 23: Free: Winter Attire Paldean Wooper | Deluxe: Winter Attire Paldean Wooper",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 24: Free: Winter Attire Tangela | Deluxe: Winter Attire Tangela",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 25: Free: Rolycoly | Deluxe: Rolycoly",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 26: Free: XP ×7500 | Deluxe: Stardust ×10000",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 27: Free: Rare Candy ×1 | Deluxe: Rare Candy XL ×1",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 28: Free: Golden Razz Berry ×1 | Deluxe: Glalie Mega Energy ×1000",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 29: Free: Holiday Stantler | Deluxe: Holiday Delibird",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 30: Free: Glalie Mega Energy ×1000 | Deluxe: Glacial Lure Module ×1",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 31: Free: Stardust ×50 | Deluxe: Stardust ×100",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 59: Free: Stardust ×50 | Deluxe: Stardust ×100",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 60: Free: Holiday Delibird | Deluxe: Holiday Delibird",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
       }
      ],
      "dates": [
@@ -119589,6 +121982,16 @@
        "status": "official"
       },
       {
+       "text": "Mega Glalie is in Mega Raids from December 23 at 6:00 a.m. to December 29 at 10:00 p.m. local time.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
        "text": "Log in on Friday, December 25 to receive the Holiday Gift Timed Research .",
        "sources": [
         "leekduck"
@@ -119607,8 +122010,8 @@
      "end": "2026-12-28"
     },
     "imageReviewed": true,
-    "contentHash": "c3043b137254a9d5f2cdeac05778a3e79ca167115a18d616b3ffcc9876f66667",
-    "revision": 6,
+    "contentHash": "5117d2e324f39b8fd96da6a7852b5ec85a2254eb37436ea7b1f4fc6c41b0e611",
+    "revision": 7,
     "amended": false,
     "native": false,
     "collection": "world-events"
@@ -119639,61 +122042,804 @@
      "status": "official"
     },
     {
-     "text": "Rank 1: 1/2 Egg Hatch Distance when Eggs are placed in an Incubator during the event.",
+     "text": "Rank 1: Major Milestone Bonus: 1/2 Hatch Distance",
      "sources": [
-      "official"
+      "leekduck"
      ],
      "urls": [
-      "https://pokemongo.com/news/winter-holiday-2026/"
+      "https://leekduck.com/events/winter-holiday-2026/"
      ],
-     "status": "official"
+     "status": "single"
     },
     {
-     "text": "Rank 1: GO Pass Deluxe: 2× Stardust from opening Gifts.",
+     "text": "Rank 1 Deluxe: Major Milestone Bonus: 2× Stardust from opening Gifts",
      "sources": [
-      "official"
+      "leekduck"
      ],
      "urls": [
-      "https://pokemongo.com/news/winter-holiday-2026/"
+      "https://leekduck.com/events/winter-holiday-2026/"
      ],
-     "status": "official"
+     "status": "single"
     },
     {
-     "text": "Rank 20: 1.5× XP from Raid Battles.",
+     "text": "Rank 20: Major Milestone Bonus: Additional 50% XP awarded for successful raids",
      "sources": [
-      "official"
+      "leekduck"
      ],
      "urls": [
-      "https://pokemongo.com/news/winter-holiday-2026/"
+      "https://leekduck.com/events/winter-holiday-2026/"
      ],
-     "status": "official"
+     "status": "single"
     },
     {
-     "text": "Rank 20: GO Pass Deluxe: One additional free Raid Pass per day from spinning Gym Photo Discs.",
+     "text": "Rank 20 Deluxe: Major Milestone Bonus: Receive up to 2 Raid Passes by spinning Photo Discs at Gyms",
      "sources": [
-      "official"
+      "leekduck"
      ],
      "urls": [
-      "https://pokemongo.com/news/winter-holiday-2026/"
+      "https://leekduck.com/events/winter-holiday-2026/"
      ],
-     "status": "official"
+     "status": "single"
     }
    ],
    "research": [
     {
+     "task": "Catch 10 Ice‑type Pokémon",
+     "category": "field",
+     "rewards": [
+      {
+       "type": "encounter",
+       "quantity": 1,
+       "name": "Swinub",
+       "cpMin": 288,
+       "cpMax": 317
+      },
+      {
+       "type": "encounter",
+       "quantity": 1,
+       "name": "Galarian Darumaka",
+       "cpMin": 576,
+       "cpMax": 618
+      },
+      {
+       "type": "encounter",
+       "quantity": 1,
+       "name": "Cubchoo",
+       "cpMin": 422,
+       "cpMax": 458
+      }
+     ],
+     "occurrence": 1,
+     "sources": [
+      "leekduck"
+     ],
+     "sourceRefs": [
+      {
+       "id": "leekduck",
+       "name": "Leek Duck",
+       "trust": "community",
+       "url": "https://leekduck.com/events/winter-holiday-2026/"
+      }
+     ],
+     "status": "single",
+     "eventId": "winter26",
+     "eventName": "Winter Holiday",
+     "eventWindow": {
+      "start": "2026-12-22T10:00",
+      "end": "2026-12-28T20:00"
+     },
+     "checkedAt": "2026-12-21"
+    },
+    {
+     "task": "Power up Pokémon 15 times",
+     "category": "field",
+     "rewards": [
+      {
+       "type": "item",
+       "name": "Glalie Mega Energy",
+       "quantity": 25
+      }
+     ],
+     "occurrence": 1,
+     "sources": [
+      "leekduck"
+     ],
+     "sourceRefs": [
+      {
+       "id": "leekduck",
+       "name": "Leek Duck",
+       "trust": "community",
+       "url": "https://leekduck.com/events/winter-holiday-2026/"
+      }
+     ],
+     "status": "single",
+     "eventId": "winter26",
+     "eventName": "Winter Holiday",
+     "eventWindow": {
+      "start": "2026-12-22T10:00",
+      "end": "2026-12-28T20:00"
+     },
+     "checkedAt": "2026-12-21"
+    },
+    {
+     "task": "Send 5 Gifts to friends",
+     "category": "field",
+     "rewards": [
+      {
+       "type": "encounter",
+       "quantity": 1,
+       "name": "Delibird",
+       "cpMin": 433,
+       "cpMax": 469
+      },
+      {
+       "type": "encounter",
+       "name": "Holiday Delibird",
+       "quantity": 1,
+       "cpMin": 433,
+       "cpMax": 469
+      }
+     ],
+     "occurrence": 1,
+     "sources": [
+      "leekduck"
+     ],
+     "sourceRefs": [
+      {
+       "id": "leekduck",
+       "name": "Leek Duck",
+       "trust": "community",
+       "url": "https://leekduck.com/events/winter-holiday-2026/"
+      }
+     ],
+     "status": "single",
+     "eventId": "winter26",
+     "eventName": "Winter Holiday",
+     "eventWindow": {
+      "start": "2026-12-22T10:00",
+      "end": "2026-12-28T20:00"
+     },
+     "checkedAt": "2026-12-21"
+    },
+    {
+     "task": "Spin 10 PokéStops or Gyms",
+     "category": "field",
+     "rewards": [
+      {
+       "type": "encounter",
+       "quantity": 1,
+       "name": "Alolan Sandshrew",
+       "cpMin": 516,
+       "cpMax": 554
+      },
+      {
+       "type": "encounter",
+       "quantity": 1,
+       "name": "Alolan Vulpix",
+       "cpMin": 347,
+       "cpMax": 378
+      },
+      {
+       "type": "encounter",
+       "quantity": 1,
+       "name": "Cetoddle",
+       "cpMin": 516,
+       "cpMax": 557
+      }
+     ],
+     "occurrence": 1,
+     "sources": [
+      "leekduck"
+     ],
+     "sourceRefs": [
+      {
+       "id": "leekduck",
+       "name": "Leek Duck",
+       "trust": "community",
+       "url": "https://leekduck.com/events/winter-holiday-2026/"
+      }
+     ],
+     "status": "single",
+     "eventId": "winter26",
+     "eventName": "Winter Holiday",
+     "eventWindow": {
+      "start": "2026-12-22T10:00",
+      "end": "2026-12-28T20:00"
+     },
+     "checkedAt": "2026-12-21"
+    },
+    {
+     "task": "Win a raid",
+     "category": "field",
+     "rewards": [
+      {
+       "type": "encounter",
+       "quantity": 1,
+       "name": "Galarian Mr. Mime",
+       "cpMin": 838,
+       "cpMax": 886
+      },
+      {
+       "type": "encounter",
+       "quantity": 1,
+       "name": "Lapras",
+       "cpMin": 1076,
+       "cpMax": 1131
+      },
+      {
+       "type": "encounter",
+       "quantity": 1,
+       "name": "Sneasel",
+       "cpMin": 831,
+       "cpMax": 879
+      }
+     ],
+     "occurrence": 1,
+     "sources": [
+      "leekduck"
+     ],
+     "sourceRefs": [
+      {
+       "id": "leekduck",
+       "name": "Leek Duck",
+       "trust": "community",
+       "url": "https://leekduck.com/events/winter-holiday-2026/"
+      }
+     ],
+     "status": "single",
+     "eventId": "winter26",
+     "eventName": "Winter Holiday",
+     "eventWindow": {
+      "start": "2026-12-22T10:00",
+      "end": "2026-12-28T20:00"
+     },
+     "checkedAt": "2026-12-21"
+    },
+    {
      "text": "Event-themed Field Research tasks will be available.",
      "sources": [
-      "official",
+      "official"
+     ],
+     "urls": [
+      "https://pokemongo.com/news/winter-holiday-2026/"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "These are the Winter Holiday Field Research tasks reported so far. The “Send 5 Gifts to friends” task can reward an encounter with either regular Delibird or Delibird wearing a holiday ribbon.",
+     "sources": [
       "leekduck"
      ],
      "urls": [
-      "https://pokemongo.com/news/winter-holiday-2026/",
       "https://leekduck.com/events/winter-holiday-2026/"
      ],
-     "status": "official"
+     "status": "single"
+    },
+    {
+     "text": "Catch 10 Ice‑type Pokémon POSSIBLE REWARDS Swinub Max CP 317 Min CP 288 Galarian Darumaka Max CP 618 Min CP 576 Cubchoo Max CP 458 Min CP 422",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/winter-holiday-2026/"
+     ],
+     "status": "single"
+    },
+    {
+     "text": "Spin 10 PokéStops or Gyms POSSIBLE REWARDS Alolan Sandshrew Max CP 554 Min CP 516 Alolan Vulpix Max CP 378 Min CP 347 Cetoddle Max CP 557 Min CP 516",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/winter-holiday-2026/"
+     ],
+     "status": "single"
+    },
+    {
+     "text": "Send 5 Gifts to friends POSSIBLE REWARDS Delibird Max CP 469 Min CP 433 Holiday Delibird Max CP 469 Min CP 433",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/winter-holiday-2026/"
+     ],
+     "status": "single"
+    },
+    {
+     "text": "Power up Pokémon 15 times REWARD ×25 Glalie Mega Energy ×25",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/winter-holiday-2026/"
+     ],
+     "status": "single"
+    },
+    {
+     "text": "Win a raid POSSIBLE REWARDS Galarian Mr. Mime Max CP 886 Min CP 838 Lapras Max CP 1131 Min CP 1076 Sneasel Max CP 879 Min CP 831",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/winter-holiday-2026/"
+     ],
+     "status": "single"
     }
    ],
-   "passes": [],
+   "passes": [
+    {
+     "title": "GO Pass rewards",
+     "stages": [
+      {
+       "rank": 2,
+       "free": [
+        {
+         "type": "item",
+         "name": "XP",
+         "quantity": 2500
+        }
+       ],
+       "deluxe": [
+        {
+         "type": "item",
+         "name": "Stardust",
+         "quantity": 3000
+        }
+       ]
+      },
+      {
+       "rank": 3,
+       "free": [
+        {
+         "type": "item",
+         "name": "Poké Ball",
+         "quantity": 10
+        }
+       ],
+       "deluxe": [
+        {
+         "type": "item",
+         "name": "Poké Ball",
+         "quantity": 30
+        }
+       ]
+      },
+      {
+       "rank": 4,
+       "free": [
+        {
+         "type": "item",
+         "name": "Rare Candy",
+         "quantity": 1
+        }
+       ],
+       "deluxe": [
+        {
+         "type": "item",
+         "name": "Rare Candy XL",
+         "quantity": 1
+        }
+       ]
+      },
+      {
+       "rank": 5,
+       "free": [
+        {
+         "type": "encounter",
+         "name": "Rolycoly",
+         "quantity": 1
+        }
+       ],
+       "deluxe": [
+        {
+         "type": "encounter",
+         "name": "Rolycoly",
+         "quantity": 1
+        }
+       ]
+      },
+      {
+       "rank": 6,
+       "free": [
+        {
+         "type": "item",
+         "name": "Golden Razz Berry",
+         "quantity": 1
+        }
+       ],
+       "deluxe": [
+        {
+         "type": "item",
+         "name": "Premium Battle Pass",
+         "quantity": 1
+        }
+       ]
+      },
+      {
+       "rank": 7,
+       "free": [
+        {
+         "type": "item",
+         "name": "XP",
+         "quantity": 2500
+        }
+       ],
+       "deluxe": [
+        {
+         "type": "item",
+         "name": "Stardust",
+         "quantity": 5000
+        }
+       ]
+      },
+      {
+       "rank": 8,
+       "free": [
+        {
+         "type": "item",
+         "name": "Great Ball",
+         "quantity": 10
+        }
+       ],
+       "deluxe": [
+        {
+         "type": "item",
+         "name": "Great Ball",
+         "quantity": 20
+        }
+       ]
+      },
+      {
+       "rank": 9,
+       "free": [
+        {
+         "type": "encounter",
+         "name": "Snorunt",
+         "quantity": 1
+        }
+       ],
+       "deluxe": [
+        {
+         "type": "encounter",
+         "name": "Glalie",
+         "quantity": 1
+        }
+       ]
+      },
+      {
+       "rank": 10,
+       "free": [
+        "Holiday Spheal"
+       ],
+       "deluxe": [
+        "Holiday Spheal"
+       ]
+      },
+      {
+       "rank": 11,
+       "free": [
+        {
+         "type": "item",
+         "name": "XP",
+         "quantity": 5000
+        }
+       ],
+       "deluxe": [
+        {
+         "type": "item",
+         "name": "Premium Battle Pass",
+         "quantity": 1
+        }
+       ]
+      },
+      {
+       "rank": 12,
+       "free": [
+        {
+         "type": "item",
+         "name": "Ultra Ball",
+         "quantity": 10
+        }
+       ],
+       "deluxe": [
+        {
+         "type": "item",
+         "name": "Ultra Ball",
+         "quantity": 20
+        }
+       ]
+      },
+      {
+       "rank": 13,
+       "free": [
+        {
+         "type": "item",
+         "name": "Rare Candy",
+         "quantity": 1
+        }
+       ],
+       "deluxe": [
+        {
+         "type": "item",
+         "name": "Rare Candy XL",
+         "quantity": 1
+        }
+       ]
+      },
+      {
+       "rank": 14,
+       "free": [
+        {
+         "type": "encounter",
+         "name": "Rolycoly",
+         "quantity": 1
+        }
+       ],
+       "deluxe": [
+        {
+         "type": "encounter",
+         "name": "Rolycoly",
+         "quantity": 1
+        }
+       ]
+      },
+      {
+       "rank": 15,
+       "free": [
+        {
+         "type": "item",
+         "name": "Premium Battle Pass",
+         "quantity": 1
+        }
+       ],
+       "deluxe": [
+        "Holiday Headband"
+       ]
+      },
+      {
+       "rank": 16,
+       "free": [
+        {
+         "type": "item",
+         "name": "XP",
+         "quantity": 5000
+        }
+       ],
+       "deluxe": [
+        {
+         "type": "item",
+         "name": "Stardust",
+         "quantity": 8000
+        }
+       ]
+      },
+      {
+       "rank": 17,
+       "free": [
+        {
+         "type": "item",
+         "name": "Ultra Ball",
+         "quantity": 10
+        }
+       ],
+       "deluxe": [
+        {
+         "type": "item",
+         "name": "Ultra Ball",
+         "quantity": 20
+        }
+       ]
+      },
+      {
+       "rank": 18,
+       "free": [
+        "Holiday Wooloo"
+       ],
+       "deluxe": [
+        "Holiday Wooloo"
+       ]
+      },
+      {
+       "rank": 19,
+       "free": [
+        "Holiday Attire Dedenne"
+       ],
+       "deluxe": [
+        "Holiday Attire Dedenne"
+       ]
+      },
+      {
+       "rank": 21,
+       "free": [
+        {
+         "type": "item",
+         "name": "XP",
+         "quantity": 7500
+        }
+       ],
+       "deluxe": [
+        {
+         "type": "item",
+         "name": "Premium Battle Pass",
+         "quantity": 1
+        }
+       ]
+      },
+      {
+       "rank": 22,
+       "free": [
+        {
+         "type": "item",
+         "name": "Ultra Ball",
+         "quantity": 10
+        }
+       ],
+       "deluxe": [
+        {
+         "type": "item",
+         "name": "Ultra Ball",
+         "quantity": 20
+        }
+       ]
+      },
+      {
+       "rank": 23,
+       "free": [
+        "Winter Attire Paldean Wooper"
+       ],
+       "deluxe": [
+        "Winter Attire Paldean Wooper"
+       ]
+      },
+      {
+       "rank": 24,
+       "free": [
+        "Winter Attire Tangela"
+       ],
+       "deluxe": [
+        "Winter Attire Tangela"
+       ]
+      },
+      {
+       "rank": 25,
+       "free": [
+        {
+         "type": "encounter",
+         "name": "Rolycoly",
+         "quantity": 1
+        }
+       ],
+       "deluxe": [
+        {
+         "type": "encounter",
+         "name": "Rolycoly",
+         "quantity": 1
+        }
+       ]
+      },
+      {
+       "rank": 26,
+       "free": [
+        {
+         "type": "item",
+         "name": "XP",
+         "quantity": 7500
+        }
+       ],
+       "deluxe": [
+        {
+         "type": "item",
+         "name": "Stardust",
+         "quantity": 10000
+        }
+       ]
+      },
+      {
+       "rank": 27,
+       "free": [
+        {
+         "type": "item",
+         "name": "Rare Candy",
+         "quantity": 1
+        }
+       ],
+       "deluxe": [
+        {
+         "type": "item",
+         "name": "Rare Candy XL",
+         "quantity": 1
+        }
+       ]
+      },
+      {
+       "rank": 28,
+       "free": [
+        {
+         "type": "item",
+         "name": "Golden Razz Berry",
+         "quantity": 1
+        }
+       ],
+       "deluxe": [
+        {
+         "type": "item",
+         "name": "Glalie Mega Energy",
+         "quantity": 1000
+        }
+       ]
+      },
+      {
+       "rank": 29,
+       "free": [
+        "Holiday Stantler"
+       ],
+       "deluxe": [
+        "Holiday Delibird"
+       ]
+      },
+      {
+       "rank": 30,
+       "free": [
+        {
+         "type": "item",
+         "name": "Glalie Mega Energy",
+         "quantity": 1000
+        }
+       ],
+       "deluxe": [
+        {
+         "type": "item",
+         "name": "Glacial Lure Module",
+         "quantity": 1
+        }
+       ]
+      },
+      {
+       "rank": 31,
+       "free": [
+        {
+         "type": "item",
+         "name": "Stardust",
+         "quantity": 50
+        }
+       ],
+       "deluxe": [
+        {
+         "type": "item",
+         "name": "Stardust",
+         "quantity": 100
+        }
+       ]
+      },
+      {
+       "rank": 59,
+       "free": [
+        {
+         "type": "item",
+         "name": "Stardust",
+         "quantity": 50
+        }
+       ],
+       "deluxe": [
+        {
+         "type": "item",
+         "name": "Stardust",
+         "quantity": 100
+        }
+       ]
+      },
+      {
+       "rank": 60,
+       "free": [
+        "Holiday Delibird"
+       ],
+       "deluxe": [
+        "Holiday Delibird"
+       ]
+      }
+     ]
+    }
+   ],
    "tickets": [
     {
      "text": "From Tuesday, December 22, at 10:00 a.m. to Monday, December 28, 2026, at 8:00 p.m. local time, the GO Pass and GO Pass Deluxe for Winter Holiday will be available in Pokémon GO!",
@@ -119718,12 +122864,10 @@
     {
      "text": "Additionally, from Saturday, December 26, at 12:00 a.m. to Monday, December 28, 2026, at 8:00 p.m. local time, there’s no daily limit for how many GO Points you can earn!",
      "sources": [
-      "official",
-      "leekduck"
+      "official"
      ],
      "urls": [
-      "https://pokemongo.com/news/winter-holiday-2026/",
-      "https://leekduck.com/events/winter-holiday-2026/"
+      "https://pokemongo.com/news/winter-holiday-2026/"
      ],
      "status": "official"
     },
@@ -119772,6 +122916,56 @@
       "https://pokemongo.com/news/winter-holiday-2026/"
      ],
      "status": "official"
+    },
+    {
+     "text": "Ranks 31–59 award 50 Stardust per rank on the free track and an additional 100 Stardust per rank on Deluxe. At Rank 60, each track awards an encounter with Delibird wearing a holiday ribbon .",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/winter-holiday-2026/"
+     ],
+     "status": "single"
+    },
+    {
+     "text": "Earn up to 500 extra GO Points per day by winning raids, hatching Eggs, and catching Pokémon. The daily limit lifts on December 26 at 12 am local time and stays off through the end of the event.",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/winter-holiday-2026/"
+     ],
+     "status": "single"
+    },
+    {
+     "text": "Encounter costumed Pokémon and earn Glalie Mega Energy!",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/winter-holiday-2026/"
+     ],
+     "status": "single"
+    },
+    {
+     "text": "Win a raid 100 PTS",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/winter-holiday-2026/"
+     ],
+     "status": "single"
+    },
+    {
+     "text": "Hatch an Egg 40 PTS",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/winter-holiday-2026/"
+     ],
+     "status": "single"
     }
    ],
    "sources": [
@@ -119818,6 +123012,45 @@
      "collectionName": "Sudowoodo (holiday attire)"
     },
     {
+     "key": "361:base:none",
+     "speciesId": "361",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Snorunt",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Snorunt"
+    },
+    {
+     "key": "362:mega:none",
+     "speciesId": "362",
+     "formId": "mega",
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Mega Glalie",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Mega Glalie"
+    },
+    {
+     "key": "459:base:none",
+     "speciesId": "459",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Snover",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Snover"
+    },
+    {
      "key": "465:base:holidayattire",
      "speciesId": "465",
      "formId": null,
@@ -119829,6 +123062,19 @@
      "debut": null,
      "boostedShiny": null,
      "collectionName": "Tangrowth (holiday attire)"
+    },
+    {
+     "key": "554:galar:none",
+     "speciesId": "554",
+     "formId": "galar",
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Galarian Darumaka",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Galarian Darumaka"
     },
     {
      "key": "582:base:none",
@@ -119868,6 +123114,19 @@
      "debut": null,
      "boostedShiny": null,
      "collectionName": "Dedenne (holiday attire)"
+    },
+    {
+     "key": "712:base:none",
+     "speciesId": "712",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Bergmite",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Bergmite"
     },
     {
      "key": "737:base:holidayattire",
@@ -119930,6 +123189,12 @@
      "access": "unknown"
     },
     {
+     "identityKey": "362:mega:none",
+     "method": "raid",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
      "identityKey": "465:base:holidayattire",
      "method": "raid",
      "activityId": "main",
@@ -119966,6 +123231,24 @@
      "access": "unknown"
     },
     {
+     "identityKey": "361:base:none",
+     "method": "wild",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "459:base:none",
+     "method": "wild",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "554:galar:none",
+     "method": "wild",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
      "identityKey": "582:base:none",
      "method": "wild",
      "activityId": "main",
@@ -119985,6 +123268,12 @@
     },
     {
      "identityKey": "615:base:none",
+     "method": "wild",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "712:base:none",
      "method": "wild",
      "activityId": "main",
      "access": "unknown"
@@ -119994,6 +123283,12 @@
     "raid": [
      {
       "identityKey": "185:base:holidayattire",
+      "method": "raid",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "362:mega:none",
       "method": "raid",
       "activityId": "main",
       "access": "unknown"
@@ -120037,6 +123332,24 @@
     ],
     "wild": [
      {
+      "identityKey": "361:base:none",
+      "method": "wild",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "459:base:none",
+      "method": "wild",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "554:galar:none",
+      "method": "wild",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
       "identityKey": "582:base:none",
       "method": "wild",
       "activityId": "main",
@@ -120056,6 +123369,12 @@
      },
      {
       "identityKey": "615:base:none",
+      "method": "wild",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "712:base:none",
       "method": "wild",
       "activityId": "main",
       "access": "unknown"
@@ -124821,44 +128140,44 @@
        "status": "official"
       },
       {
-       "text": "Rank 1: 1/2 Egg Hatch Distance when Eggs are placed in an Incubator during the event.",
+       "text": "Rank 1: Major Milestone Bonus: 1/2 Hatch Distance",
        "sources": [
-        "official"
+        "leekduck"
        ],
        "urls": [
-        "https://pokemongo.com/news/winter-holiday-2026/"
+        "https://leekduck.com/events/winter-holiday-2026/"
        ],
-       "status": "official"
+       "status": "single"
       },
       {
-       "text": "Rank 1: GO Pass Deluxe: 2× Stardust from opening Gifts.",
+       "text": "Rank 1 Deluxe: Major Milestone Bonus: 2× Stardust from opening Gifts",
        "sources": [
-        "official"
+        "leekduck"
        ],
        "urls": [
-        "https://pokemongo.com/news/winter-holiday-2026/"
+        "https://leekduck.com/events/winter-holiday-2026/"
        ],
-       "status": "official"
+       "status": "single"
       },
       {
-       "text": "Rank 20: 1.5× XP from Raid Battles.",
+       "text": "Rank 20: Major Milestone Bonus: Additional 50% XP awarded for successful raids",
        "sources": [
-        "official"
+        "leekduck"
        ],
        "urls": [
-        "https://pokemongo.com/news/winter-holiday-2026/"
+        "https://leekduck.com/events/winter-holiday-2026/"
        ],
-       "status": "official"
+       "status": "single"
       },
       {
-       "text": "Rank 20: GO Pass Deluxe: One additional free Raid Pass per day from spinning Gym Photo Discs.",
+       "text": "Rank 20 Deluxe: Major Milestone Bonus: Receive up to 2 Raid Passes by spinning Photo Discs at Gyms",
        "sources": [
-        "official"
+        "leekduck"
        ],
        "urls": [
-        "https://pokemongo.com/news/winter-holiday-2026/"
+        "https://leekduck.com/events/winter-holiday-2026/"
        ],
-       "status": "official"
+       "status": "single"
       }
      ],
      "featured": [
@@ -124917,48 +128236,40 @@
       {
        "text": "Encounters with event-themed Pokémon",
        "sources": [
-        "official",
-        "leekduck"
+        "official"
        ],
        "urls": [
-        "https://pokemongo.com/news/winter-holiday-2026/",
-        "https://leekduck.com/events/winter-holiday-2026/"
+        "https://pokemongo.com/news/winter-holiday-2026/"
        ],
        "status": "official"
       },
       {
        "text": "Premium Battle Pass",
        "sources": [
-        "official",
-        "leekduck"
+        "official"
        ],
        "urls": [
-        "https://pokemongo.com/news/winter-holiday-2026/",
-        "https://leekduck.com/events/winter-holiday-2026/"
+        "https://pokemongo.com/news/winter-holiday-2026/"
        ],
        "status": "official"
       },
       {
        "text": "Golden Razz Berries",
        "sources": [
-        "official",
-        "leekduck"
+        "official"
        ],
        "urls": [
-        "https://pokemongo.com/news/winter-holiday-2026/",
-        "https://leekduck.com/events/winter-holiday-2026/"
+        "https://pokemongo.com/news/winter-holiday-2026/"
        ],
        "status": "official"
       },
       {
        "text": "Glalie Mega Energy",
        "sources": [
-        "official",
-        "leekduck"
+        "official"
        ],
        "urls": [
-        "https://pokemongo.com/news/winter-holiday-2026/",
-        "https://leekduck.com/events/winter-holiday-2026/"
+        "https://pokemongo.com/news/winter-holiday-2026/"
        ],
        "status": "official"
       },
@@ -125009,12 +128320,10 @@
       {
        "text": "One-Star Raids Dedenne wearing holiday attire* Wooloo wearing holiday attire* Rolycoly*",
        "sources": [
-        "official",
-        "leekduck"
+        "official"
        ],
        "urls": [
-        "https://pokemongo.com/news/winter-holiday-2026/",
-        "https://leekduck.com/events/winter-holiday-2026/"
+        "https://pokemongo.com/news/winter-holiday-2026/"
        ],
        "status": "official"
       },
@@ -125029,37 +128338,7 @@
        "status": "official"
       },
       {
-       "text": "Winter Attire Sudowoodo",
-       "sources": [
-        "leekduck"
-       ],
-       "urls": [
-        "https://leekduck.com/events/winter-holiday-2026/"
-       ],
-       "status": "single"
-      },
-      {
-       "text": "Winter Attire Tangrowth",
-       "sources": [
-        "leekduck"
-       ],
-       "urls": [
-        "https://leekduck.com/events/winter-holiday-2026/"
-       ],
-       "status": "single"
-      },
-      {
-       "text": "Winter Attire Charjabug",
-       "sources": [
-        "leekduck"
-       ],
-       "urls": [
-        "https://leekduck.com/events/winter-holiday-2026/"
-       ],
-       "status": "single"
-      },
-      {
-       "text": "Winter Attire Clodsire",
+       "text": "Mega Glalie is in Mega Raids from December 23 at 6:00 a.m. to December 29 at 10:00 p.m. local time.",
        "sources": [
         "leekduck"
        ],
@@ -125074,14 +128353,72 @@
       {
        "text": "Event-themed Field Research tasks will be available.",
        "sources": [
-        "official",
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/winter-holiday-2026/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "These are the Winter Holiday Field Research tasks reported so far. The “Send 5 Gifts to friends” task can reward an encounter with either regular Delibird or Delibird wearing a holiday ribbon.",
+       "sources": [
         "leekduck"
        ],
        "urls": [
-        "https://pokemongo.com/news/winter-holiday-2026/",
         "https://leekduck.com/events/winter-holiday-2026/"
        ],
-       "status": "official"
+       "status": "single"
+      },
+      {
+       "text": "Catch 10 Ice‑type Pokémon POSSIBLE REWARDS Swinub Max CP 317 Min CP 288 Galarian Darumaka Max CP 618 Min CP 576 Cubchoo Max CP 458 Min CP 422",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Spin 10 PokéStops or Gyms POSSIBLE REWARDS Alolan Sandshrew Max CP 554 Min CP 516 Alolan Vulpix Max CP 378 Min CP 347 Cetoddle Max CP 557 Min CP 516",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Send 5 Gifts to friends POSSIBLE REWARDS Delibird Max CP 469 Min CP 433 Holiday Delibird Max CP 469 Min CP 433",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Power up Pokémon 15 times REWARD ×25 Glalie Mega Energy ×25",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Win a raid POSSIBLE REWARDS Galarian Mr. Mime Max CP 886 Min CP 838 Lapras Max CP 1131 Min CP 1076 Sneasel Max CP 879 Min CP 831",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
       }
      ],
      "shiny": [
@@ -125174,17 +128511,35 @@
       {
        "text": "Complete Field Research tasks to earn encounters with event-themed Pokémon, including Swinub*, Delibird wearing a holiday ribbon*, Cetoddle*, and more! Some Field Research tasks will also award Glalie Mega Energy.",
        "sources": [
-        "official",
-        "leekduck"
+        "official"
        ],
        "urls": [
-        "https://pokemongo.com/news/winter-holiday-2026/",
-        "https://leekduck.com/events/winter-holiday-2026/"
+        "https://pokemongo.com/news/winter-holiday-2026/"
        ],
        "status": "official"
       },
       {
        "text": "These Pokémon debut wearing holiday attire:",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "These are the Winter Holiday Field Research tasks reported so far. The “Send 5 Gifts to friends” task can reward an encounter with either regular Delibird or Delibird wearing a holiday ribbon.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Ranks 31–59 award 50 Stardust per rank on the free track and an additional 100 Stardust per rank on Deluxe. At Rank 60, each track awards an encounter with Delibird wearing a holiday ribbon .",
        "sources": [
         "leekduck"
        ],
@@ -125218,12 +128573,10 @@
       {
        "text": "Additionally, from Saturday, December 26, at 12:00 a.m. to Monday, December 28, 2026, at 8:00 p.m. local time, there’s no daily limit for how many GO Points you can earn!",
        "sources": [
-        "official",
-        "leekduck"
+        "official"
        ],
        "urls": [
-        "https://pokemongo.com/news/winter-holiday-2026/",
-        "https://leekduck.com/events/winter-holiday-2026/"
+        "https://pokemongo.com/news/winter-holiday-2026/"
        ],
        "status": "official"
       },
@@ -125272,6 +128625,366 @@
         "https://pokemongo.com/news/winter-holiday-2026/"
        ],
        "status": "official"
+      },
+      {
+       "text": "Ranks 31–59 award 50 Stardust per rank on the free track and an additional 100 Stardust per rank on Deluxe. At Rank 60, each track awards an encounter with Delibird wearing a holiday ribbon .",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Earn up to 500 extra GO Points per day by winning raids, hatching Eggs, and catching Pokémon. The daily limit lifts on December 26 at 12 am local time and stays off through the end of the event.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Encounter costumed Pokémon and earn Glalie Mega Energy!",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Win a raid 100 PTS",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Hatch an Egg 40 PTS",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 2: Free: XP ×2500 | Deluxe: Stardust ×3000",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 3: Free: Poké Ball ×10 | Deluxe: Poké Ball ×30",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 4: Free: Rare Candy ×1 | Deluxe: Rare Candy XL ×1",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 5: Free: Rolycoly | Deluxe: Rolycoly",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 6: Free: Golden Razz Berry ×1 | Deluxe: Premium Battle Pass ×1",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 7: Free: XP ×2500 | Deluxe: Stardust ×5000",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 8: Free: Great Ball ×10 | Deluxe: Great Ball ×20",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 9: Free: Snorunt | Deluxe: Glalie",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 10: Free: Holiday Spheal | Deluxe: Holiday Spheal",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 11: Free: XP ×5000 | Deluxe: Premium Battle Pass ×1",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 12: Free: Ultra Ball ×10 | Deluxe: Ultra Ball ×20",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 13: Free: Rare Candy ×1 | Deluxe: Rare Candy XL ×1",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 14: Free: Rolycoly | Deluxe: Rolycoly",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 15: Free: Premium Battle Pass ×1 | Deluxe: Holiday Headband",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 16: Free: XP ×5000 | Deluxe: Stardust ×8000",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 17: Free: Ultra Ball ×10 | Deluxe: Ultra Ball ×20",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 18: Free: Holiday Wooloo | Deluxe: Holiday Wooloo",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 19: Free: Holiday Attire Dedenne | Deluxe: Holiday Attire Dedenne",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 21: Free: XP ×7500 | Deluxe: Premium Battle Pass ×1",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 22: Free: Ultra Ball ×10 | Deluxe: Ultra Ball ×20",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 23: Free: Winter Attire Paldean Wooper | Deluxe: Winter Attire Paldean Wooper",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 24: Free: Winter Attire Tangela | Deluxe: Winter Attire Tangela",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 25: Free: Rolycoly | Deluxe: Rolycoly",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 26: Free: XP ×7500 | Deluxe: Stardust ×10000",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 27: Free: Rare Candy ×1 | Deluxe: Rare Candy XL ×1",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 28: Free: Golden Razz Berry ×1 | Deluxe: Glalie Mega Energy ×1000",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 29: Free: Holiday Stantler | Deluxe: Holiday Delibird",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 30: Free: Glalie Mega Energy ×1000 | Deluxe: Glacial Lure Module ×1",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 31: Free: Stardust ×50 | Deluxe: Stardust ×100",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 59: Free: Stardust ×50 | Deluxe: Stardust ×100",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 60: Free: Holiday Delibird | Deluxe: Holiday Delibird",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
       }
      ],
      "dates": [
@@ -125298,6 +129011,16 @@
        "status": "official"
       },
       {
+       "text": "Mega Glalie is in Mega Raids from December 23 at 6:00 a.m. to December 29 at 10:00 p.m. local time.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-holiday-2026/"
+       ],
+       "status": "single"
+      },
+      {
        "text": "Log in on Friday, December 25 to receive the Holiday Gift Timed Research .",
        "sources": [
         "leekduck"
@@ -125319,8 +129042,8 @@
      "end": "2026-12-28T20:00"
     },
     "imageReviewed": true,
-    "contentHash": "d646cf62ea8a8d9895ce4f10a90909322428a6b2a105f0917016cf286807d5e1",
-    "revision": 3,
+    "contentHash": "84f39161687a6b8903b5f647020c212ef214cde7cc758f106ea8acceaa0f120a",
+    "revision": 4,
     "amended": false,
     "native": false,
     "collection": "events"
@@ -125356,61 +129079,804 @@
      "status": "official"
     },
     {
-     "text": "Rank 1: 1/2 Egg Hatch Distance when Eggs are placed in an Incubator during the event.",
+     "text": "Rank 1: Major Milestone Bonus: 1/2 Hatch Distance",
      "sources": [
-      "official"
+      "leekduck"
      ],
      "urls": [
-      "https://pokemongo.com/news/winter-holiday-2026/"
+      "https://leekduck.com/events/winter-holiday-2026/"
      ],
-     "status": "official"
+     "status": "single"
     },
     {
-     "text": "Rank 1: GO Pass Deluxe: 2× Stardust from opening Gifts.",
+     "text": "Rank 1 Deluxe: Major Milestone Bonus: 2× Stardust from opening Gifts",
      "sources": [
-      "official"
+      "leekduck"
      ],
      "urls": [
-      "https://pokemongo.com/news/winter-holiday-2026/"
+      "https://leekduck.com/events/winter-holiday-2026/"
      ],
-     "status": "official"
+     "status": "single"
     },
     {
-     "text": "Rank 20: 1.5× XP from Raid Battles.",
+     "text": "Rank 20: Major Milestone Bonus: Additional 50% XP awarded for successful raids",
      "sources": [
-      "official"
+      "leekduck"
      ],
      "urls": [
-      "https://pokemongo.com/news/winter-holiday-2026/"
+      "https://leekduck.com/events/winter-holiday-2026/"
      ],
-     "status": "official"
+     "status": "single"
     },
     {
-     "text": "Rank 20: GO Pass Deluxe: One additional free Raid Pass per day from spinning Gym Photo Discs.",
+     "text": "Rank 20 Deluxe: Major Milestone Bonus: Receive up to 2 Raid Passes by spinning Photo Discs at Gyms",
      "sources": [
-      "official"
+      "leekduck"
      ],
      "urls": [
-      "https://pokemongo.com/news/winter-holiday-2026/"
+      "https://leekduck.com/events/winter-holiday-2026/"
      ],
-     "status": "official"
+     "status": "single"
     }
    ],
    "research": [
     {
+     "task": "Catch 10 Ice‑type Pokémon",
+     "category": "field",
+     "rewards": [
+      {
+       "type": "encounter",
+       "quantity": 1,
+       "name": "Swinub",
+       "cpMin": 288,
+       "cpMax": 317
+      },
+      {
+       "type": "encounter",
+       "quantity": 1,
+       "name": "Galarian Darumaka",
+       "cpMin": 576,
+       "cpMax": 618
+      },
+      {
+       "type": "encounter",
+       "quantity": 1,
+       "name": "Cubchoo",
+       "cpMin": 422,
+       "cpMax": 458
+      }
+     ],
+     "occurrence": 1,
+     "sources": [
+      "leekduck"
+     ],
+     "sourceRefs": [
+      {
+       "id": "leekduck",
+       "name": "Leek Duck",
+       "trust": "community",
+       "url": "https://leekduck.com/events/winter-holiday-2026/"
+      }
+     ],
+     "status": "single",
+     "eventId": "winter26",
+     "eventName": "Winter Holiday",
+     "eventWindow": {
+      "start": "2026-12-22T10:00",
+      "end": "2026-12-28T20:00"
+     },
+     "checkedAt": "2026-12-21"
+    },
+    {
+     "task": "Power up Pokémon 15 times",
+     "category": "field",
+     "rewards": [
+      {
+       "type": "item",
+       "name": "Glalie Mega Energy",
+       "quantity": 25
+      }
+     ],
+     "occurrence": 1,
+     "sources": [
+      "leekduck"
+     ],
+     "sourceRefs": [
+      {
+       "id": "leekduck",
+       "name": "Leek Duck",
+       "trust": "community",
+       "url": "https://leekduck.com/events/winter-holiday-2026/"
+      }
+     ],
+     "status": "single",
+     "eventId": "winter26",
+     "eventName": "Winter Holiday",
+     "eventWindow": {
+      "start": "2026-12-22T10:00",
+      "end": "2026-12-28T20:00"
+     },
+     "checkedAt": "2026-12-21"
+    },
+    {
+     "task": "Send 5 Gifts to friends",
+     "category": "field",
+     "rewards": [
+      {
+       "type": "encounter",
+       "quantity": 1,
+       "name": "Delibird",
+       "cpMin": 433,
+       "cpMax": 469
+      },
+      {
+       "type": "encounter",
+       "name": "Holiday Delibird",
+       "quantity": 1,
+       "cpMin": 433,
+       "cpMax": 469
+      }
+     ],
+     "occurrence": 1,
+     "sources": [
+      "leekduck"
+     ],
+     "sourceRefs": [
+      {
+       "id": "leekduck",
+       "name": "Leek Duck",
+       "trust": "community",
+       "url": "https://leekduck.com/events/winter-holiday-2026/"
+      }
+     ],
+     "status": "single",
+     "eventId": "winter26",
+     "eventName": "Winter Holiday",
+     "eventWindow": {
+      "start": "2026-12-22T10:00",
+      "end": "2026-12-28T20:00"
+     },
+     "checkedAt": "2026-12-21"
+    },
+    {
+     "task": "Spin 10 PokéStops or Gyms",
+     "category": "field",
+     "rewards": [
+      {
+       "type": "encounter",
+       "quantity": 1,
+       "name": "Alolan Sandshrew",
+       "cpMin": 516,
+       "cpMax": 554
+      },
+      {
+       "type": "encounter",
+       "quantity": 1,
+       "name": "Alolan Vulpix",
+       "cpMin": 347,
+       "cpMax": 378
+      },
+      {
+       "type": "encounter",
+       "quantity": 1,
+       "name": "Cetoddle",
+       "cpMin": 516,
+       "cpMax": 557
+      }
+     ],
+     "occurrence": 1,
+     "sources": [
+      "leekduck"
+     ],
+     "sourceRefs": [
+      {
+       "id": "leekduck",
+       "name": "Leek Duck",
+       "trust": "community",
+       "url": "https://leekduck.com/events/winter-holiday-2026/"
+      }
+     ],
+     "status": "single",
+     "eventId": "winter26",
+     "eventName": "Winter Holiday",
+     "eventWindow": {
+      "start": "2026-12-22T10:00",
+      "end": "2026-12-28T20:00"
+     },
+     "checkedAt": "2026-12-21"
+    },
+    {
+     "task": "Win a raid",
+     "category": "field",
+     "rewards": [
+      {
+       "type": "encounter",
+       "quantity": 1,
+       "name": "Galarian Mr. Mime",
+       "cpMin": 838,
+       "cpMax": 886
+      },
+      {
+       "type": "encounter",
+       "quantity": 1,
+       "name": "Lapras",
+       "cpMin": 1076,
+       "cpMax": 1131
+      },
+      {
+       "type": "encounter",
+       "quantity": 1,
+       "name": "Sneasel",
+       "cpMin": 831,
+       "cpMax": 879
+      }
+     ],
+     "occurrence": 1,
+     "sources": [
+      "leekduck"
+     ],
+     "sourceRefs": [
+      {
+       "id": "leekduck",
+       "name": "Leek Duck",
+       "trust": "community",
+       "url": "https://leekduck.com/events/winter-holiday-2026/"
+      }
+     ],
+     "status": "single",
+     "eventId": "winter26",
+     "eventName": "Winter Holiday",
+     "eventWindow": {
+      "start": "2026-12-22T10:00",
+      "end": "2026-12-28T20:00"
+     },
+     "checkedAt": "2026-12-21"
+    },
+    {
      "text": "Event-themed Field Research tasks will be available.",
      "sources": [
-      "official",
+      "official"
+     ],
+     "urls": [
+      "https://pokemongo.com/news/winter-holiday-2026/"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "These are the Winter Holiday Field Research tasks reported so far. The “Send 5 Gifts to friends” task can reward an encounter with either regular Delibird or Delibird wearing a holiday ribbon.",
+     "sources": [
       "leekduck"
      ],
      "urls": [
-      "https://pokemongo.com/news/winter-holiday-2026/",
       "https://leekduck.com/events/winter-holiday-2026/"
      ],
-     "status": "official"
+     "status": "single"
+    },
+    {
+     "text": "Catch 10 Ice‑type Pokémon POSSIBLE REWARDS Swinub Max CP 317 Min CP 288 Galarian Darumaka Max CP 618 Min CP 576 Cubchoo Max CP 458 Min CP 422",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/winter-holiday-2026/"
+     ],
+     "status": "single"
+    },
+    {
+     "text": "Spin 10 PokéStops or Gyms POSSIBLE REWARDS Alolan Sandshrew Max CP 554 Min CP 516 Alolan Vulpix Max CP 378 Min CP 347 Cetoddle Max CP 557 Min CP 516",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/winter-holiday-2026/"
+     ],
+     "status": "single"
+    },
+    {
+     "text": "Send 5 Gifts to friends POSSIBLE REWARDS Delibird Max CP 469 Min CP 433 Holiday Delibird Max CP 469 Min CP 433",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/winter-holiday-2026/"
+     ],
+     "status": "single"
+    },
+    {
+     "text": "Power up Pokémon 15 times REWARD ×25 Glalie Mega Energy ×25",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/winter-holiday-2026/"
+     ],
+     "status": "single"
+    },
+    {
+     "text": "Win a raid POSSIBLE REWARDS Galarian Mr. Mime Max CP 886 Min CP 838 Lapras Max CP 1131 Min CP 1076 Sneasel Max CP 879 Min CP 831",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/winter-holiday-2026/"
+     ],
+     "status": "single"
     }
    ],
-   "passes": [],
+   "passes": [
+    {
+     "title": "GO Pass rewards",
+     "stages": [
+      {
+       "rank": 2,
+       "free": [
+        {
+         "type": "item",
+         "name": "XP",
+         "quantity": 2500
+        }
+       ],
+       "deluxe": [
+        {
+         "type": "item",
+         "name": "Stardust",
+         "quantity": 3000
+        }
+       ]
+      },
+      {
+       "rank": 3,
+       "free": [
+        {
+         "type": "item",
+         "name": "Poké Ball",
+         "quantity": 10
+        }
+       ],
+       "deluxe": [
+        {
+         "type": "item",
+         "name": "Poké Ball",
+         "quantity": 30
+        }
+       ]
+      },
+      {
+       "rank": 4,
+       "free": [
+        {
+         "type": "item",
+         "name": "Rare Candy",
+         "quantity": 1
+        }
+       ],
+       "deluxe": [
+        {
+         "type": "item",
+         "name": "Rare Candy XL",
+         "quantity": 1
+        }
+       ]
+      },
+      {
+       "rank": 5,
+       "free": [
+        {
+         "type": "encounter",
+         "name": "Rolycoly",
+         "quantity": 1
+        }
+       ],
+       "deluxe": [
+        {
+         "type": "encounter",
+         "name": "Rolycoly",
+         "quantity": 1
+        }
+       ]
+      },
+      {
+       "rank": 6,
+       "free": [
+        {
+         "type": "item",
+         "name": "Golden Razz Berry",
+         "quantity": 1
+        }
+       ],
+       "deluxe": [
+        {
+         "type": "item",
+         "name": "Premium Battle Pass",
+         "quantity": 1
+        }
+       ]
+      },
+      {
+       "rank": 7,
+       "free": [
+        {
+         "type": "item",
+         "name": "XP",
+         "quantity": 2500
+        }
+       ],
+       "deluxe": [
+        {
+         "type": "item",
+         "name": "Stardust",
+         "quantity": 5000
+        }
+       ]
+      },
+      {
+       "rank": 8,
+       "free": [
+        {
+         "type": "item",
+         "name": "Great Ball",
+         "quantity": 10
+        }
+       ],
+       "deluxe": [
+        {
+         "type": "item",
+         "name": "Great Ball",
+         "quantity": 20
+        }
+       ]
+      },
+      {
+       "rank": 9,
+       "free": [
+        {
+         "type": "encounter",
+         "name": "Snorunt",
+         "quantity": 1
+        }
+       ],
+       "deluxe": [
+        {
+         "type": "encounter",
+         "name": "Glalie",
+         "quantity": 1
+        }
+       ]
+      },
+      {
+       "rank": 10,
+       "free": [
+        "Holiday Spheal"
+       ],
+       "deluxe": [
+        "Holiday Spheal"
+       ]
+      },
+      {
+       "rank": 11,
+       "free": [
+        {
+         "type": "item",
+         "name": "XP",
+         "quantity": 5000
+        }
+       ],
+       "deluxe": [
+        {
+         "type": "item",
+         "name": "Premium Battle Pass",
+         "quantity": 1
+        }
+       ]
+      },
+      {
+       "rank": 12,
+       "free": [
+        {
+         "type": "item",
+         "name": "Ultra Ball",
+         "quantity": 10
+        }
+       ],
+       "deluxe": [
+        {
+         "type": "item",
+         "name": "Ultra Ball",
+         "quantity": 20
+        }
+       ]
+      },
+      {
+       "rank": 13,
+       "free": [
+        {
+         "type": "item",
+         "name": "Rare Candy",
+         "quantity": 1
+        }
+       ],
+       "deluxe": [
+        {
+         "type": "item",
+         "name": "Rare Candy XL",
+         "quantity": 1
+        }
+       ]
+      },
+      {
+       "rank": 14,
+       "free": [
+        {
+         "type": "encounter",
+         "name": "Rolycoly",
+         "quantity": 1
+        }
+       ],
+       "deluxe": [
+        {
+         "type": "encounter",
+         "name": "Rolycoly",
+         "quantity": 1
+        }
+       ]
+      },
+      {
+       "rank": 15,
+       "free": [
+        {
+         "type": "item",
+         "name": "Premium Battle Pass",
+         "quantity": 1
+        }
+       ],
+       "deluxe": [
+        "Holiday Headband"
+       ]
+      },
+      {
+       "rank": 16,
+       "free": [
+        {
+         "type": "item",
+         "name": "XP",
+         "quantity": 5000
+        }
+       ],
+       "deluxe": [
+        {
+         "type": "item",
+         "name": "Stardust",
+         "quantity": 8000
+        }
+       ]
+      },
+      {
+       "rank": 17,
+       "free": [
+        {
+         "type": "item",
+         "name": "Ultra Ball",
+         "quantity": 10
+        }
+       ],
+       "deluxe": [
+        {
+         "type": "item",
+         "name": "Ultra Ball",
+         "quantity": 20
+        }
+       ]
+      },
+      {
+       "rank": 18,
+       "free": [
+        "Holiday Wooloo"
+       ],
+       "deluxe": [
+        "Holiday Wooloo"
+       ]
+      },
+      {
+       "rank": 19,
+       "free": [
+        "Holiday Attire Dedenne"
+       ],
+       "deluxe": [
+        "Holiday Attire Dedenne"
+       ]
+      },
+      {
+       "rank": 21,
+       "free": [
+        {
+         "type": "item",
+         "name": "XP",
+         "quantity": 7500
+        }
+       ],
+       "deluxe": [
+        {
+         "type": "item",
+         "name": "Premium Battle Pass",
+         "quantity": 1
+        }
+       ]
+      },
+      {
+       "rank": 22,
+       "free": [
+        {
+         "type": "item",
+         "name": "Ultra Ball",
+         "quantity": 10
+        }
+       ],
+       "deluxe": [
+        {
+         "type": "item",
+         "name": "Ultra Ball",
+         "quantity": 20
+        }
+       ]
+      },
+      {
+       "rank": 23,
+       "free": [
+        "Winter Attire Paldean Wooper"
+       ],
+       "deluxe": [
+        "Winter Attire Paldean Wooper"
+       ]
+      },
+      {
+       "rank": 24,
+       "free": [
+        "Winter Attire Tangela"
+       ],
+       "deluxe": [
+        "Winter Attire Tangela"
+       ]
+      },
+      {
+       "rank": 25,
+       "free": [
+        {
+         "type": "encounter",
+         "name": "Rolycoly",
+         "quantity": 1
+        }
+       ],
+       "deluxe": [
+        {
+         "type": "encounter",
+         "name": "Rolycoly",
+         "quantity": 1
+        }
+       ]
+      },
+      {
+       "rank": 26,
+       "free": [
+        {
+         "type": "item",
+         "name": "XP",
+         "quantity": 7500
+        }
+       ],
+       "deluxe": [
+        {
+         "type": "item",
+         "name": "Stardust",
+         "quantity": 10000
+        }
+       ]
+      },
+      {
+       "rank": 27,
+       "free": [
+        {
+         "type": "item",
+         "name": "Rare Candy",
+         "quantity": 1
+        }
+       ],
+       "deluxe": [
+        {
+         "type": "item",
+         "name": "Rare Candy XL",
+         "quantity": 1
+        }
+       ]
+      },
+      {
+       "rank": 28,
+       "free": [
+        {
+         "type": "item",
+         "name": "Golden Razz Berry",
+         "quantity": 1
+        }
+       ],
+       "deluxe": [
+        {
+         "type": "item",
+         "name": "Glalie Mega Energy",
+         "quantity": 1000
+        }
+       ]
+      },
+      {
+       "rank": 29,
+       "free": [
+        "Holiday Stantler"
+       ],
+       "deluxe": [
+        "Holiday Delibird"
+       ]
+      },
+      {
+       "rank": 30,
+       "free": [
+        {
+         "type": "item",
+         "name": "Glalie Mega Energy",
+         "quantity": 1000
+        }
+       ],
+       "deluxe": [
+        {
+         "type": "item",
+         "name": "Glacial Lure Module",
+         "quantity": 1
+        }
+       ]
+      },
+      {
+       "rank": 31,
+       "free": [
+        {
+         "type": "item",
+         "name": "Stardust",
+         "quantity": 50
+        }
+       ],
+       "deluxe": [
+        {
+         "type": "item",
+         "name": "Stardust",
+         "quantity": 100
+        }
+       ]
+      },
+      {
+       "rank": 59,
+       "free": [
+        {
+         "type": "item",
+         "name": "Stardust",
+         "quantity": 50
+        }
+       ],
+       "deluxe": [
+        {
+         "type": "item",
+         "name": "Stardust",
+         "quantity": 100
+        }
+       ]
+      },
+      {
+       "rank": 60,
+       "free": [
+        "Holiday Delibird"
+       ],
+       "deluxe": [
+        "Holiday Delibird"
+       ]
+      }
+     ]
+    }
+   ],
    "tickets": [
     {
      "text": "From Tuesday, December 22, at 10:00 a.m. to Monday, December 28, 2026, at 8:00 p.m. local time, the GO Pass and GO Pass Deluxe for Winter Holiday will be available in Pokémon GO!",
@@ -125435,12 +129901,10 @@
     {
      "text": "Additionally, from Saturday, December 26, at 12:00 a.m. to Monday, December 28, 2026, at 8:00 p.m. local time, there’s no daily limit for how many GO Points you can earn!",
      "sources": [
-      "official",
-      "leekduck"
+      "official"
      ],
      "urls": [
-      "https://pokemongo.com/news/winter-holiday-2026/",
-      "https://leekduck.com/events/winter-holiday-2026/"
+      "https://pokemongo.com/news/winter-holiday-2026/"
      ],
      "status": "official"
     },
@@ -125489,6 +129953,56 @@
       "https://pokemongo.com/news/winter-holiday-2026/"
      ],
      "status": "official"
+    },
+    {
+     "text": "Ranks 31–59 award 50 Stardust per rank on the free track and an additional 100 Stardust per rank on Deluxe. At Rank 60, each track awards an encounter with Delibird wearing a holiday ribbon .",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/winter-holiday-2026/"
+     ],
+     "status": "single"
+    },
+    {
+     "text": "Earn up to 500 extra GO Points per day by winning raids, hatching Eggs, and catching Pokémon. The daily limit lifts on December 26 at 12 am local time and stays off through the end of the event.",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/winter-holiday-2026/"
+     ],
+     "status": "single"
+    },
+    {
+     "text": "Encounter costumed Pokémon and earn Glalie Mega Energy!",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/winter-holiday-2026/"
+     ],
+     "status": "single"
+    },
+    {
+     "text": "Win a raid 100 PTS",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/winter-holiday-2026/"
+     ],
+     "status": "single"
+    },
+    {
+     "text": "Hatch an Egg 40 PTS",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/winter-holiday-2026/"
+     ],
+     "status": "single"
     }
    ],
    "sources": [
@@ -125581,6 +130095,45 @@
      "collectionName": "Delibird (holiday ribbon)"
     },
     {
+     "key": "361:base:none",
+     "speciesId": "361",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Snorunt",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Snorunt"
+    },
+    {
+     "key": "362:mega:none",
+     "speciesId": "362",
+     "formId": "mega",
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Mega Glalie",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Mega Glalie"
+    },
+    {
+     "key": "459:base:none",
+     "speciesId": "459",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Snover",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Snover"
+    },
+    {
      "key": "465:base:holidayattire",
      "speciesId": "465",
      "formId": null,
@@ -125592,6 +130145,19 @@
      "debut": null,
      "boostedShiny": null,
      "collectionName": "Tangrowth (holiday attire)"
+    },
+    {
+     "key": "554:galar:none",
+     "speciesId": "554",
+     "formId": "galar",
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Galarian Darumaka",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Galarian Darumaka"
     },
     {
      "key": "582:base:none",
@@ -125631,6 +130197,19 @@
      "debut": null,
      "boostedShiny": null,
      "collectionName": "Dedenne (holiday attire)"
+    },
+    {
+     "key": "712:base:none",
+     "speciesId": "712",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Bergmite",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Bergmite"
     },
     {
      "key": "737:base:holidayattire",
@@ -125701,6 +130280,12 @@
    "encounters": [
     {
      "identityKey": "185:base:holidayattire",
+     "method": "raid",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "362:mega:none",
      "method": "raid",
      "activityId": "main",
      "access": "unknown"
@@ -125778,6 +130363,24 @@
      "access": "unknown"
     },
     {
+     "identityKey": "361:base:none",
+     "method": "wild",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "459:base:none",
+     "method": "wild",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "554:galar:none",
+     "method": "wild",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
      "identityKey": "582:base:none",
      "method": "wild",
      "activityId": "main",
@@ -125797,6 +130400,12 @@
     },
     {
      "identityKey": "615:base:none",
+     "method": "wild",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "712:base:none",
      "method": "wild",
      "activityId": "main",
      "access": "unknown"
@@ -125806,6 +130415,12 @@
     "raid": [
      {
       "identityKey": "185:base:holidayattire",
+      "method": "raid",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "362:mega:none",
       "method": "raid",
       "activityId": "main",
       "access": "unknown"
@@ -125887,6 +130502,24 @@
       "access": "unknown"
      },
      {
+      "identityKey": "361:base:none",
+      "method": "wild",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "459:base:none",
+      "method": "wild",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "554:galar:none",
+      "method": "wild",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
       "identityKey": "582:base:none",
       "method": "wild",
       "activityId": "main",
@@ -125906,6 +130539,12 @@
      },
      {
       "identityKey": "615:base:none",
+      "method": "wild",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "712:base:none",
       "method": "wild",
       "activityId": "main",
       "access": "unknown"
@@ -133711,7 +138350,7 @@
   },
   {
    "collection": "world-events",
-   "records": 81
+   "records": 82
   },
   {
    "collection": "regional-events",

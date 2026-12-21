@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-21T16:20:01.124Z",
- "worldSnapshotUpdated": "2026-12-21T16:19:58.337Z",
+ "updated": "2026-12-21T23:18:29.144Z",
+ "worldSnapshotUpdated": "2026-12-21T23:18:27.541Z",
  "applied": true,
  "joinedThisRun": [
   {
@@ -14,7 +14,27 @@
    "why": "same event"
   }
  ],
- "same": [],
+ "same": [
+  {
+   "keep": {
+    "id": "w-gigantamax-toxtricity-max-battle-day-leek-duck-pok",
+    "name": "Gigantamax Toxtricity Max Battle Day - Leek Duck | Pokémon GO News and Resources",
+    "place": "",
+    "start": "2027-01-23",
+    "end": "2027-01-23",
+    "list": "world"
+   },
+   "dupe": {
+    "id": "w-max-battle-day-january",
+    "name": "Max Battle Day January",
+    "place": "",
+    "start": "2027-01-23",
+    "end": "2027-01-23",
+    "list": "world"
+   },
+   "why": "same dates, 3 shared words (75%)"
+  }
+ ],
  "crossList": [
   {
    "keep": {
@@ -93,6 +113,26 @@
    "why": "same dates, short matching titles"
   }
  ],
- "maybe": [],
+ "maybe": [
+  {
+   "a": {
+    "id": "w-gigantamax-inteleon-returns-in-a-special-max-battl",
+    "name": "[Makeup] Gigantamax Inteleon Max Battle Day",
+    "place": "",
+    "start": "2027-01-17",
+    "end": "2028-01-16",
+    "list": "world"
+   },
+   "b": {
+    "id": "w-gigantamax-toxtricity-max-battle-day-leek-duck-pok",
+    "name": "Gigantamax Toxtricity Max Battle Day - Leek Duck | Pokémon GO News and Resources",
+    "place": "",
+    "start": "2027-01-23",
+    "end": "2027-01-23",
+    "list": "world"
+   },
+   "why": "dates fit and 4 shared words"
+  }
+ ],
  "odd": []
 }

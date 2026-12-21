@@ -1,12 +1,12 @@
 {
- "runAt": "2026-12-21T16:19:58.338Z",
+ "runAt": "2026-12-21T23:18:27.542Z",
  "artworkCoverage": {
-  "selected": 61,
+  "selected": 62,
   "missing": 85,
   "legacyUnattributed": 2,
   "bySource": {
    "Pokémon GO (official)": 44,
-   "Leek Duck": 17
+   "Leek Duck": 18
   },
   "missingEvents": [
    {
@@ -199,13 +199,6 @@
     ]
    },
    {
-    "id": "leekduck:max-battle-day-january-2027",
-    "name": "Max Battle Day",
-    "sources": [
-     "https://leekduck.com/events/max-battle-day-january-2027/"
-    ]
-   },
-   {
     "id": "leekduck:max-mondays-2027-01-25",
     "name": "Dynamax Trapinch during Max Monday",
     "sources": [
@@ -252,6 +245,13 @@
     "name": "Choose Your Path: Daydream Destinations (January 26, 2027)",
     "sources": [
      "https://leekduck.com/events/choose-your-path-daydream-destinations-2027-01-26/"
+    ]
+   },
+   {
+    "id": "leekduck:max-battle-day-january-2027",
+    "name": "Max Battle Day",
+    "sources": [
+     "https://leekduck.com/events/max-battle-day-january-2027/"
     ]
    },
    {
@@ -614,18 +614,18 @@
    "error": ""
   },
   "leekduck": {
-   "listed": 65,
+   "listed": 64,
    "error": ""
   },
   "hub": {
-   "listed": 12,
+   "listed": 15,
    "error": ""
   }
  },
  "pagesRead": 80,
- "events": 148,
- "worldEvents": 83,
- "worldSnapshotUpdated": "2026-12-21T16:19:58.337Z",
+ "events": 149,
+ "worldEvents": 84,
+ "worldSnapshotUpdated": "2026-12-21T23:18:27.541Z",
  "worldIds": [
   "w-pokemon-fossil-museum-2026",
   "w-pok-mon-fossil-museum-2026",
@@ -697,6 +697,7 @@
   "w-gone-fishing",
   "w-pok-xciting-manila",
   "w-pok-mon-run-30-hong-kong",
+  "w-gigantamax-toxtricity-max-battle-day-leek-duck-pok",
   "w-max-battle-day-january",
   "w-super-mega-raid-day-january",
   "w-pok-mon-30th-anniversary-mall-exploration-sm-seasi",
@@ -842,6 +843,11 @@
    "source": "official",
    "title": "Notice Regarding Gameplay in Osaka During Pokémon GO Wild Area: Global",
    "url": "https://pokemongo.com/news/gowildarea-global-2026-osaka-gameplay-update/"
+  },
+  {
+   "source": "leekduck",
+   "title": "Gigantamax Toxtricity Max Battle Day - Leek Duck | Pokémon GO News and Resources",
+   "url": "https://leekduck.com/events/gigantamax-toxtricity-max-battle-day-2027/"
   }
  ],
  "intl": {
@@ -956,20 +962,6 @@
   },
   {
    "event": "Winter Holiday",
-   "field": "moves",
-   "missingFrom": [
-    "leekduck"
-   ]
-  },
-  {
-   "event": "Clone Special Raid Day",
-   "field": "bonuses",
-   "missingFrom": [
-    "leekduck"
-   ]
-  },
-  {
-   "event": "Clone Special Raid Day",
    "field": "moves",
    "missingFrom": [
     "leekduck"
@@ -1209,17 +1201,12 @@
   "canonicalLinks": {
    "publication": "staging-only",
    "eligiblePages": 51,
-   "linkedPages": 50,
-   "unlinkedPages": 1,
+   "linkedPages": 51,
+   "unlinkedPages": 0,
    "ambiguousPages": 0,
    "duplicatePages": 0,
    "rejectedPages": 0,
-   "unlinkedExamples": [
-    {
-     "sourceUrl": "https://leekduck.com/events/clone-special-raid-day-2026",
-     "expectedAlias": "leekduck:clone-special-raid-day-2026"
-    }
-   ],
+   "unlinkedExamples": [],
    "ambiguousExamples": [],
    "linkedExamples": [
     {
@@ -1313,6 +1300,15 @@
      "researchPrograms": 0
     },
     {
+     "eventId": "leekduck:go-pass-january-2027",
+     "sourceUrls": [
+      "https://leekduck.com/events/go-pass-january-2027/"
+     ],
+     "benefits": 0,
+     "featuredMoves": 0,
+     "researchPrograms": 0
+    },
+    {
      "eventId": "leekduck:gone-fishing-2027",
      "sourceUrls": [
       "https://leekduck.com/events/gone-fishing-2027/"
@@ -1358,15 +1354,6 @@
      "researchPrograms": 0
     },
     {
-     "eventId": "leekduck:max-battle-day-january-2027",
-     "sourceUrls": [
-      "https://leekduck.com/events/max-battle-day-january-2027/"
-     ],
-     "benefits": 0,
-     "featuredMoves": 0,
-     "researchPrograms": 0
-    },
-    {
      "eventId": "leekduck:max-mondays-2026-12-21",
      "sourceUrls": [
       "https://leekduck.com/events/max-mondays-2026-12-21/"
@@ -1404,7 +1391,7 @@
     }
    ],
    "normalizedCounts": {
-    "events": 50,
+    "events": 51,
     "benefits": 8,
     "featuredMoves": 0,
     "researchPrograms": 37,
