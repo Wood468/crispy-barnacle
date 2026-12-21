@@ -1346,6 +1346,54 @@
       "source": "Pokémon GO Web Store (explicit A$ snapshot)",
       "url": "https://store.pokemongo.com/purchase/item/web-armored-mewtwo-raid-ticket-box",
       "observed": "2026-12-14"
+    },
+    {
+      "product": "store-auto-web-event-pass-base-winter-holiday-26",
+      "label": "GO Pass Deluxe: Winter Holiday",
+      "group": "Tickets",
+      "currency": "AUD",
+      "amount": 7.99,
+      "region": "AU",
+      "verified": true,
+      "source": "Pokémon GO Web Store (explicit A$ snapshot)",
+      "url": "https://store.pokemongo.com/purchase/item/web-event-pass-base-winter-holiday-26",
+      "observed": "2026-12-21"
+    },
+    {
+      "product": "store-auto-web-event-pass-plusrank-winter-holiday-26",
+      "label": "GO Pass Deluxe: Winter Holiday + 6 Ranks",
+      "group": "Tickets",
+      "currency": "AUD",
+      "amount": 10.99,
+      "region": "AU",
+      "verified": true,
+      "source": "Pokémon GO Web Store (explicit A$ snapshot)",
+      "url": "https://store.pokemongo.com/purchase/item/web-event-pass-plusrank-winter-holiday-26",
+      "observed": "2026-12-21"
+    },
+    {
+      "product": "store-auto-web-chingling-hatch-day-ticket-box",
+      "label": "Chingling Hatch Day Premium Timed Research Ultra Ticket Box",
+      "group": "Tickets",
+      "currency": "AUD",
+      "amount": 2.99,
+      "region": "AU",
+      "verified": true,
+      "source": "Pokémon GO Web Store (explicit A$ snapshot)",
+      "url": "https://store.pokemongo.com/purchase/item/web-chingling-hatch-day-ticket-box",
+      "observed": "2026-12-21"
+    },
+    {
+      "product": "store-auto-web-event-pass-plusrank-winter-holiday-26-ultra",
+      "label": "GO Pass Deluxe: Winter Holiday Ultra Box",
+      "group": "Tickets",
+      "currency": "AUD",
+      "amount": 13.99,
+      "region": "AU",
+      "verified": true,
+      "source": "Pokémon GO Web Store (explicit A$ snapshot)",
+      "url": "https://store.pokemongo.com/purchase/item/web-event-pass-plusrank-winter-holiday-26-ultra",
+      "observed": "2026-12-21"
     }
   ],
   "tiers_au": {

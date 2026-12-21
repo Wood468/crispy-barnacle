@@ -1,6 +1,6 @@
 {
  "watchStart": "2026-10-13T06:44:45.476Z",
- "updated": "2026-12-21T15:23:27.642Z",
+ "updated": "2026-12-21T18:58:24.200Z",
  "items": [
   {
    "name": "GO Pass Deluxe: December + 10 Ranks",
@@ -12,7 +12,20 @@
    "href": "/purchase/item/web-event-pass-plusrank-december-26",
    "endsAt": null,
    "firstSeen": "2026-12-01T02:05:34.761Z",
-   "lastSeen": "2026-12-21T15:23:27.642Z",
+   "lastSeen": "2026-12-21T18:58:24.200Z",
+   "goneAt": null
+  },
+  {
+   "name": "GO Pass Deluxe: Winter Holiday",
+   "image": "https://assets.pgo.webstore.nianticlabs.com/pgo/image_variants/v1/sku_assets/bundle.general1.small.1-7b84574d59ea/w256.webp",
+   "imageStatus": "unverified-remote",
+   "price": "A$7.99",
+   "section": "LIMITED_TIME",
+   "slug": "web-event-pass-base-winter-holiday-26",
+   "href": "/purchase/item/web-event-pass-base-winter-holiday-26",
+   "endsAt": null,
+   "firstSeen": "2026-12-21T18:58:24.200Z",
+   "lastSeen": "2026-12-21T18:58:24.200Z",
    "goneAt": null
   },
   {
@@ -25,7 +38,7 @@
    "href": "/purchase/item/web-event-pass-plusrank-december-26-ultra",
    "endsAt": null,
    "firstSeen": "2026-12-01T02:05:34.761Z",
-   "lastSeen": "2026-12-21T15:23:27.642Z",
+   "lastSeen": "2026-12-21T18:58:24.200Z",
    "goneAt": null
   },
   {
@@ -38,7 +51,46 @@
    "href": "/purchase/item/web-event-pass-base-december-26",
    "endsAt": null,
    "firstSeen": "2026-12-01T02:05:34.761Z",
-   "lastSeen": "2026-12-21T15:23:27.642Z",
+   "lastSeen": "2026-12-21T18:58:24.200Z",
+   "goneAt": null
+  },
+  {
+   "name": "GO Pass Deluxe: Winter Holiday + 6 Ranks",
+   "image": "https://assets.pgo.webstore.nianticlabs.com/pgo/image_variants/v1/sku_assets/bundle.general1.medium.1-5dc088785422/w256.webp",
+   "imageStatus": "unverified-remote",
+   "price": "A$10.99",
+   "section": "LIMITED_TIME",
+   "slug": "web-event-pass-plusrank-winter-holiday-26",
+   "href": "/purchase/item/web-event-pass-plusrank-winter-holiday-26",
+   "endsAt": null,
+   "firstSeen": "2026-12-21T18:58:24.200Z",
+   "lastSeen": "2026-12-21T18:58:24.200Z",
+   "goneAt": null
+  },
+  {
+   "name": "Chingling Hatch Day Premium Timed Research Ultra Ticket Box",
+   "image": "https://assets.pgo.webstore.nianticlabs.com/pgo/image_variants/v1/sku_assets/ultra-hatch-box-0723-39af50aec453/w256.webp",
+   "imageStatus": "unverified-remote",
+   "price": "A$2.99",
+   "section": "LIMITED_TIME",
+   "slug": "web-chingling-hatch-day-ticket-box",
+   "href": "/purchase/item/web-chingling-hatch-day-ticket-box",
+   "endsAt": "2026-12-27T18:58:24.200Z",
+   "firstSeen": "2026-12-21T18:58:24.200Z",
+   "lastSeen": "2026-12-21T18:58:24.200Z",
+   "goneAt": null
+  },
+  {
+   "name": "GO Pass Deluxe: Winter Holiday Ultra Box",
+   "image": "https://assets.pgo.webstore.nianticlabs.com/pgo/image_variants/v1/sku_assets/bundle.general1.large.1-39af50aec453/w256.webp",
+   "imageStatus": "unverified-remote",
+   "price": "A$13.99",
+   "section": "LIMITED_TIME",
+   "slug": "web-event-pass-plusrank-winter-holiday-26-ultra",
+   "href": "/purchase/item/web-event-pass-plusrank-winter-holiday-26-ultra",
+   "endsAt": null,
+   "firstSeen": "2026-12-21T18:58:24.200Z",
+   "lastSeen": "2026-12-21T18:58:24.200Z",
    "goneAt": null
   },
   {
@@ -51,7 +103,7 @@
    "href": "/purchase/item/web-gotour-27-ticket-box",
    "endsAt": null,
    "firstSeen": "2026-12-03T05:42:05.394Z",
-   "lastSeen": "2026-12-21T15:23:27.642Z",
+   "lastSeen": "2026-12-21T18:58:24.200Z",
    "goneAt": null
   },
   {
