@@ -1,21 +1,15 @@
 {
- "alerted": [],
- "alertAt": {},
+ "alerted": [
+  "g47ix-infographics.yml"
+ ],
+ "alertAt": {
+  "g47ix-infographics.yml": "2026-12-21T18:58:57.725Z"
+ },
  "unmatched": [],
  "aiAlertAt": {},
- "criticalIncident": {
-  "key": "event-importer",
-  "firstSeen": "2026-12-21T05:42:08.177Z",
-  "lastBadAt": "2026-12-21T15:23:03.205Z",
-  "firstAckAt": null,
-  "lastAckAt": null,
-  "lastAttemptAt": null,
-  "escalated": false,
-  "recovering": false,
-  "reason": "importer-failed"
- },
+ "criticalIncident": null,
  "healthDigest": null,
- "parityProblemSince": "2026-12-21T16:21:06.847Z",
+ "parityProblemSince": null,
  "recoveryDispatchAt": {
   "source-watch.yml": "2026-12-16T01:13:08.620Z",
   "event-importer.yml": "2026-12-21T15:22:58.349Z",
