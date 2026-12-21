@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-21T05:41:15.699Z",
+ "updated": "2026-12-21T23:19:23.875Z",
  "status": [
   {
    "id": "hub",
    "state": "ok",
-   "items": 10
+   "items": 9
   },
   {
    "id": "miners-assets",
@@ -117,6 +117,20 @@
   {
    "source": "hub",
    "trust": "community",
+   "title": "Pokémon GO Winter Holiday 2026 Event Guide",
+   "link": "https://pokemongohub.net/post/event/pokemon-go-winter-holiday-2026/",
+   "date": "2026-12-21T21:30:50.000Z",
+   "summary": "Shiny Rolycoly makes its Pokémon GO debut in one-star raids and GO Pass encounters during Winter Holiday 2026, which runs from Tuesday, December 22, at 10:00 a.m. to Monday, December 28, at 8:00 p.m. ",
+   "pokemon": [
+    "Rolycoly",
+    "Tangela",
+    "Wooper"
+   ],
+   "notInOurData": []
+  },
+  {
+   "source": "hub",
+   "trust": "community",
    "title": "This Week in Pokémon GO: December 21–27, 2026",
    "link": "https://pokemongohub.net/post/event/this-week-in-pokemon-go-december-21-27-2026/",
    "date": "2026-12-20T11:01:16.000Z",
@@ -136,33 +150,6 @@
    "summary": "You can encounter Reshiram for free in Pokémon GO’s January 2027 GO Pass, and if you’re lucky, it can be Shiny! The Lucky Trinket also returns as the final reward on the GO Pass Deluxe track. January’",
    "pokemon": [
     "Reshiram"
-   ],
-   "notInOurData": []
-  },
-  {
-   "source": "hub",
-   "trust": "community",
-   "title": "Starly Spotlight Hour (December 2026): Last Minute Guide",
-   "link": "https://pokemongohub.net/post/tips-and-tricks/starly-spotlight-hour-december-2026-last-minute-guide/",
-   "date": "2026-12-09T13:46:45.000Z",
-   "summary": "Starly Spotlight Hour takes place on December 10th, 2026, from 6:00 to 7:00 pm local time, with a bonus of 2x stardust for catching Pokémon. This Spotlight Hour is the second December 2026 Pokémon spo",
-   "pokemon": [
-    "Starly"
-   ],
-   "notInOurData": []
-  },
-  {
-   "source": "hub",
-   "trust": "community",
-   "title": "8 Legendary Bosses Take Over Pokémon GO’s Five-Star Raids",
-   "link": "https://pokemongohub.net/post/news/pokemon-go-legendary-raids-december-9-15-2026/",
-   "date": "2026-12-09T08:35:59.000Z",
-   "summary": "Trainers, eight Legendary Pokémon are featured in Pokémon GO’s five-star raid rotation from December 9 to 15, 2026. The lineup includes Latias, Latios, Heatran, Cobalion, Terrakion, Virizion, Regielek",
-   "pokemon": [
-    "Terrakion",
-    "Regieleki",
-    "Cobalion",
-    "Virizion"
    ],
    "notInOurData": []
   }
