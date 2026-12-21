@@ -1,12 +1,6 @@
 {
- "alerted": [
-  "event-importer.yml",
-  "store-watch.yml"
- ],
- "alertAt": {
-  "event-importer.yml": "2026-12-21T05:42:07.638Z",
-  "store-watch.yml": "2026-12-21T15:23:02.667Z"
- },
+ "alerted": [],
+ "alertAt": {},
  "unmatched": [],
  "aiAlertAt": {},
  "criticalIncident": {
@@ -21,7 +15,7 @@
   "reason": "importer-failed"
  },
  "healthDigest": null,
- "parityProblemSince": null,
+ "parityProblemSince": "2026-12-21T16:21:06.847Z",
  "recoveryDispatchAt": {
   "source-watch.yml": "2026-12-16T01:13:08.620Z",
   "event-importer.yml": "2026-12-21T15:22:58.349Z",
