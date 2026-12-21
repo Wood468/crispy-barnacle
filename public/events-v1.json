@@ -8852,8 +8852,8 @@
      "end": "2026-12-21T20:00"
     },
     "imageReviewed": true,
-    "contentHash": "7ab55c6e390bbab48070e5c509693d4dbc2777481fdd8d9700255bc50ff1fcc6",
-    "revision": 7,
+    "contentHash": "22dc474f031ccccf5f069f5cf365e471fc4edfb53f3d888bd1e4182b0a63ba4e",
+    "revision": 8,
     "amended": false,
     "native": false,
     "collection": "events"
@@ -8891,7 +8891,7 @@
       "start": "2026-12-15T10:00",
       "end": "2026-12-21T20:00"
      },
-     "checkedAt": "2026-12-20"
+     "checkedAt": "2026-12-21"
     },
     {
      "task": "Explore 1 km",
@@ -8922,7 +8922,7 @@
       "start": "2026-12-15T10:00",
       "end": "2026-12-21T20:00"
      },
-     "checkedAt": "2026-12-20"
+     "checkedAt": "2026-12-21"
     },
     {
      "task": "Make 5 Nice Throws",
@@ -8953,7 +8953,7 @@
       "start": "2026-12-15T10:00",
       "end": "2026-12-21T20:00"
      },
-     "checkedAt": "2026-12-20"
+     "checkedAt": "2026-12-21"
     },
     {
      "text": "Make 5 Nice Throws REWARD ×1 Rare Candy ×1",
@@ -17342,7 +17342,7 @@
     },
     "imageReviewed": true,
     "contentHash": "9c1e84fa3e57a9dc254240da56abb3e0fe3ea75b86697d72cfd7a5408efad52a",
-    "revision": 436,
+    "revision": 438,
     "amended": true,
     "native": false,
     "collection": "events"
@@ -36789,8 +36789,8 @@
      "end": ""
     },
     "imageReviewed": true,
-    "contentHash": "978a7863997e0ed0e0af84bfe27b7dfcd16988d029a2a8f9aa2ad27f2c70d652",
-    "revision": 8,
+    "contentHash": "152d7b41a5801b636412fb2e1eea17a582d6050454c0c95a8fe547a73d81715f",
+    "revision": 9,
     "amended": false,
     "native": false,
     "collection": "source-details"
@@ -36885,7 +36885,7 @@
       "start": "2027-01-16T14:00:00.000",
       "end": "2027-01-16T17:00:00.000"
      },
-     "checkedAt": "2026-12-20"
+     "checkedAt": "2026-12-21"
     },
     {
      "task": "Catch 5 Pokémon while in a Party",
@@ -36918,7 +36918,7 @@
       "start": "2027-01-16T14:00:00.000",
       "end": "2027-01-16T17:00:00.000"
      },
-     "checkedAt": "2026-12-20"
+     "checkedAt": "2026-12-21"
     },
     {
      "task": "Catch 50 Pokémon",
@@ -36951,7 +36951,7 @@
       "start": "2027-01-16T14:00:00.000",
       "end": "2027-01-16T17:00:00.000"
      },
-     "checkedAt": "2026-12-20"
+     "checkedAt": "2026-12-21"
     },
     {
      "text": "Check in at a Community Ambassador meetup to unlock Timed Research that rewards Charcadet encounters with a Special Background and premium items. Find a nearby meetup on the Pokémon GO event map .",
@@ -37210,8 +37210,8 @@
      "end": ""
     },
     "imageReviewed": true,
-    "contentHash": "afcb501313d22fe01c58dcb376f3250203a0a99b0b1df97c2350a1de283d0351",
-    "revision": 8,
+    "contentHash": "e414b19675f19f91fd574a5b1aa89460384112445bf0b9212bc8a79856c41eb5",
+    "revision": 9,
     "amended": false,
     "native": false,
     "collection": "source-details"
@@ -37296,7 +37296,7 @@
       "start": "2027-01-02T14:00:00.000",
       "end": "2027-01-02T17:00:00.000"
      },
-     "checkedAt": "2026-12-20"
+     "checkedAt": "2026-12-21"
     },
     {
      "task": "Catch 5 Pokémon while in a Party",
@@ -37329,7 +37329,7 @@
       "start": "2027-01-02T14:00:00.000",
       "end": "2027-01-02T17:00:00.000"
      },
-     "checkedAt": "2026-12-20"
+     "checkedAt": "2026-12-21"
     },
     {
      "task": "Catch 50 Pokémon",
@@ -37362,7 +37362,7 @@
       "start": "2027-01-02T14:00:00.000",
       "end": "2027-01-02T17:00:00.000"
      },
-     "checkedAt": "2026-12-20"
+     "checkedAt": "2026-12-21"
     },
     {
      "text": "Event-themed Field Research can reward Stardust, Great Balls, Treecko encounters, and more. Some Treecko encounters may feature a Special Background.",
@@ -50634,7 +50634,7 @@
     },
     "imageReviewed": true,
     "contentHash": "5ef2469d0bea8fc2039b70990141252fa3192ca3c7909b2b4a02b856cb222a87",
-    "revision": 451,
+    "revision": 453,
     "amended": true,
     "native": false,
     "collection": "source-details"
@@ -61705,8 +61705,8 @@
      "end": "2027-01-04T20:00"
     },
     "imageReviewed": true,
-    "contentHash": "bde0c60e7be77fda48faa44aa8e6455f5caeabd338851a554c2d4634c49099cd",
-    "revision": 3,
+    "contentHash": "0351e905c3ed029b17ba2f38a50e1d353220d2e8beb47738abb5904029e1a824",
+    "revision": 4,
     "amended": false,
     "native": false,
     "collection": "events"
@@ -61962,10 +61962,10 @@
      "shiny": "unknown",
      "assetKey": null,
      "name": "Pikachu",
-     "label": "Party top hat",
+     "label": "party top hat",
      "debut": null,
      "boostedShiny": null,
-     "collectionName": "Pikachu (Party top hat)"
+     "collectionName": "Pikachu (party top hat)"
     },
     {
      "key": "298:base:none",
@@ -62001,10 +62001,10 @@
      "shiny": "unknown",
      "assetKey": null,
      "name": "Jigglypuff",
-     "label": "Ribbon",
+     "label": "ribbon",
      "debut": null,
      "boostedShiny": null,
-     "collectionName": "Jigglypuff (Ribbon)"
+     "collectionName": "Jigglypuff (ribbon)"
     },
     {
      "key": "406:base:none",
@@ -96715,8 +96715,8 @@
      "end": "2027-01-04"
     },
     "imageReviewed": true,
-    "contentHash": "a61731b6c2cf7e550dc7a3b093bba8497887d46d09f50a11b43c5fc67774c89c",
-    "revision": 4,
+    "contentHash": "b9810117bba11f6efb3eef3129d9cd64a4b9e8adef2a7d72aa1d5abf64eb6172",
+    "revision": 5,
     "amended": false,
     "native": false,
     "collection": "world-events"
@@ -96955,10 +96955,10 @@
      "shiny": "unknown",
      "assetKey": null,
      "name": "Pikachu",
-     "label": "Party top hat",
+     "label": "party top hat",
      "debut": null,
      "boostedShiny": null,
-     "collectionName": "Pikachu (Party top hat)"
+     "collectionName": "Pikachu (party top hat)"
     },
     {
      "key": "298:base:none",
@@ -96994,10 +96994,10 @@
      "shiny": "unknown",
      "assetKey": null,
      "name": "Jigglypuff",
-     "label": "Ribbon",
+     "label": "ribbon",
      "debut": null,
      "boostedShiny": null,
-     "collectionName": "Jigglypuff (Ribbon)"
+     "collectionName": "Jigglypuff (ribbon)"
     },
     {
      "key": "406:base:none",
@@ -108348,8 +108348,8 @@
      "end": "2027-01-16"
     },
     "imageReviewed": true,
-    "contentHash": "f22e8c0f0a94f0b92c5628d6171dfa9161f8cea7986bdcb0409084eaeb079330",
-    "revision": 10,
+    "contentHash": "9f37c8ea3b3be48faa29d5da171e769e7a5b44b0d3512afaaffa8ea4937cb6e1",
+    "revision": 11,
     "amended": false,
     "native": false,
     "collection": "world-events"
@@ -108440,7 +108440,7 @@
       "start": "2027-01-16T14:00:00.000",
       "end": "2027-01-16T17:00:00.000"
      },
-     "checkedAt": "2026-12-20"
+     "checkedAt": "2026-12-21"
     },
     {
      "task": "Catch 5 Pokémon while in a Party",
@@ -108473,7 +108473,7 @@
       "start": "2027-01-16T14:00:00.000",
       "end": "2027-01-16T17:00:00.000"
      },
-     "checkedAt": "2026-12-20"
+     "checkedAt": "2026-12-21"
     },
     {
      "task": "Catch 50 Pokémon",
@@ -108506,7 +108506,7 @@
       "start": "2027-01-16T14:00:00.000",
       "end": "2027-01-16T17:00:00.000"
      },
-     "checkedAt": "2026-12-20"
+     "checkedAt": "2026-12-21"
     },
     {
      "text": "Check in at a Community Ambassador meetup to unlock Timed Research that rewards Charcadet encounters with a Special Background and premium items. Find a nearby meetup on the Pokémon GO event map .",
@@ -108773,8 +108773,8 @@
      "end": "2027-01-02"
     },
     "imageReviewed": true,
-    "contentHash": "f1f5f3eb2a61208154552796f03db8984f6c001b8c12303305d52069705bb472",
-    "revision": 10,
+    "contentHash": "67486da4e3f2ebdfd4e2a00a8e90b4b29c3d5d00aacd30c15b7f74584094d486",
+    "revision": 11,
     "amended": false,
     "native": false,
     "collection": "world-events"
@@ -108855,7 +108855,7 @@
       "start": "2027-01-02T14:00:00.000",
       "end": "2027-01-02T17:00:00.000"
      },
-     "checkedAt": "2026-12-20"
+     "checkedAt": "2026-12-21"
     },
     {
      "task": "Catch 5 Pokémon while in a Party",
@@ -108888,7 +108888,7 @@
       "start": "2027-01-02T14:00:00.000",
       "end": "2027-01-02T17:00:00.000"
      },
-     "checkedAt": "2026-12-20"
+     "checkedAt": "2026-12-21"
     },
     {
      "task": "Catch 50 Pokémon",
@@ -108921,7 +108921,7 @@
       "start": "2027-01-02T14:00:00.000",
       "end": "2027-01-02T17:00:00.000"
      },
-     "checkedAt": "2026-12-20"
+     "checkedAt": "2026-12-21"
     },
     {
      "text": "Event-themed Field Research can reward Stardust, Great Balls, Treecko encounters, and more. Some Treecko encounters may feature a Special Background.",
@@ -116724,7 +116724,7 @@
      "end": "2027-04-11"
     },
     "contentHash": "e8a9bcdb51ead694a9b4b4c1f18e8cdc33e8f4cbc20ab56ff7432fae2298b7ea",
-    "revision": 407,
+    "revision": 409,
     "amended": true,
     "native": false,
     "collection": "world-events"
