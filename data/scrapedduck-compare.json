@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T23:19:24.098Z",
+ "updated": "2026-12-22T00:36:18.774Z",
  "state": "ok",
  "scrapedDuckEvents": 75,
  "missingHere": [
@@ -201,6 +201,11 @@
    "id": "w-pok-mon-run-30-hong-kong",
    "name": "Pokémon RUN 30: Hong Kong",
    "start": "2027-01-23"
+  },
+  {
+   "id": "w-pok-mon-30th-anniversary-mall-exploration-sm-seasi",
+   "name": "Pokémon 30th Anniversary Mall Exploration: SM Seaside Cebu",
+   "start": "2027-02-05"
   }
  ],
  "shinyDisagree": [
