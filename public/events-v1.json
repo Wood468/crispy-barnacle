@@ -17334,7 +17334,7 @@
     },
     "imageReviewed": true,
     "contentHash": "9c1e84fa3e57a9dc254240da56abb3e0fe3ea75b86697d72cfd7a5408efad52a",
-    "revision": 448,
+    "revision": 450,
     "amended": true,
     "native": false,
     "collection": "events"
@@ -39527,82 +39527,42 @@
    "eventId": "leekduck:max-mondays-2026-12-21",
    "aliases": [],
    "family": "max-battles",
-   "title": "Dynamax Alolan Sandshrew during Max Monday",
-   "dateText": "",
+   "title": "Dynamax Alolan Sandshrew during Max Monday - Leek Duck | Pokémon GO News and Resources",
+   "dateText": "These Dynamax Pokémon may appear in Max Battles throughout Daydream Destinations. Max Battles will be available from 6:00 a.m. to 9:00 p.m. local time on Mondays.",
    "completeness": "partial",
-   "lifecycle": "reference",
+   "lifecycle": "announced",
    "attendance": "",
    "location": null,
    "image": null,
    "notes": [],
    "internalValidation": {
     "warnings": [],
-    "lifecycleDeclared": true,
-    "highlights": [],
-    "conflicts": [],
+    "lifecycleDeclared": false,
+    "native": true,
     "fields": {
      "bonuses": [],
      "featured": [],
      "raids": [
       {
-       "text": "Dynamax Alolan Sandshrew may appear in Max Battles from December 21, 2026 through December 27, 2026 .",
-       "sources": [
-        "leekduck"
-       ],
-       "urls": [
-        "https://leekduck.com/events/max-mondays-2026-12-21/"
-       ],
-       "status": "single"
+       "text": "Dynamax Alolan Sandshrew may appear in Max Battles from December 21, 2026 through December 27, 2026 ."
       },
       {
-       "text": "These Dynamax Pokémon may appear in Max Battles throughout Daydream Destinations. Max Battles will be available from 6:00 a.m. to 9:00 p.m. local time on Mondays.",
-       "sources": [
-        "leekduck"
-       ],
-       "urls": [
-        "https://leekduck.com/events/max-mondays-2026-12-21/"
-       ],
-       "status": "single"
+       "text": "These Dynamax Pokémon may appear in Max Battles throughout Daydream Destinations. Max Battles will be available from 6:00 a.m. to 9:00 p.m. local time on Mondays."
       },
       {
-       "text": "Power Spots will refresh more frequently.",
-       "sources": [
-        "leekduck"
-       ],
-       "urls": [
-        "https://leekduck.com/events/max-mondays-2026-12-21/"
-       ],
-       "status": "single"
+       "text": "Power Spots will refresh more frequently."
       },
       {
-       "text": "Additional Power Spots will be active on Mondays compared to the rest of the week.",
-       "sources": [
-        "leekduck"
-       ],
-       "urls": [
-        "https://leekduck.com/events/max-mondays-2026-12-21/"
-       ],
-       "status": "single"
+       "text": "Additional Power Spots will be active on Mondays compared to the rest of the week."
       },
       {
-       "text": "Max Battles will rotate to feature different Dynamax Pokémon.",
-       "sources": [
-        "leekduck"
-       ],
-       "urls": [
-        "https://leekduck.com/events/max-mondays-2026-12-21/"
-       ],
-       "status": "single"
+       "text": "Max Battles will rotate to feature different Dynamax Pokémon."
       },
       {
-       "text": "On December 21, 2026 , the featured Dynamax Pokémon is Alolan Sandshrew .",
-       "sources": [
-        "leekduck"
-       ],
-       "urls": [
-        "https://leekduck.com/events/max-mondays-2026-12-21/"
-       ],
-       "status": "single"
+       "text": "On December 21, 2026 , the featured Dynamax Pokémon is Alolan Sandshrew ."
+      },
+      {
+       "text": "Alolan Sandshrew"
       }
      ],
      "eggs": [],
@@ -39613,33 +39573,26 @@
      "tickets": [],
      "dates": [
       {
-       "text": "These Dynamax Pokémon may appear in Max Battles throughout Daydream Destinations. Max Battles will be available from 6:00 a.m. to 9:00 p.m. local time on Mondays.",
-       "sources": [
-        "leekduck"
-       ],
-       "urls": [
-        "https://leekduck.com/events/max-mondays-2026-12-21/"
-       ],
-       "status": "single"
+       "text": "These Dynamax Pokémon may appear in Max Battles throughout Daydream Destinations. Max Battles will be available from 6:00 a.m. to 9:00 p.m. local time on Mondays."
       }
      ]
     },
-    "info": [],
-    "detailRefs": [
-     "leekduck:max-mondays-2026-12-21"
-    ],
     "legacyDates": {
      "start": "",
      "end": ""
     },
+    "conflicts": [],
     "imageReviewed": true,
-    "contentHash": "e82e0a5e4cd252ad28aef805e5813072314fd53af898fc64aae0102b64d7b2df",
-    "revision": 1,
+    "contentHash": "81980a2cee6557b89843bea3a52c953eef686ded87535a85cb1c701907e7b88d",
+    "revision": 2,
     "amended": false,
-    "native": false,
     "collection": "source-details"
    },
-   "schedule": null,
+   "schedule": {
+    "start": "2026-12-21T06:00",
+    "end": "2026-12-21T21:00",
+    "timeBasis": "player-local"
+   },
    "activities": [],
    "bonuses": [],
    "research": [],
@@ -51017,7 +50970,7 @@
     },
     "imageReviewed": true,
     "contentHash": "5ef2469d0bea8fc2039b70990141252fa3192ca3c7909b2b4a02b856cb222a87",
-    "revision": 463,
+    "revision": 465,
     "amended": true,
     "native": false,
     "collection": "source-details"
@@ -118723,7 +118676,7 @@
      "end": "2027-04-11"
     },
     "contentHash": "e8a9bcdb51ead694a9b4b4c1f18e8cdc33e8f4cbc20ab56ff7432fae2298b7ea",
-    "revision": 419,
+    "revision": 421,
     "amended": true,
     "native": false,
     "collection": "world-events"

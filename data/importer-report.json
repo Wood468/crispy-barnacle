@@ -1,5 +1,5 @@
 {
- "runAt": "2026-12-22T08:58:13.129Z",
+ "runAt": "2026-12-22T12:10:58.333Z",
  "artworkCoverage": {
   "selected": 62,
   "missing": 85,
@@ -9,13 +9,6 @@
    "Leek Duck": 18
   },
   "missingEvents": [
-   {
-    "id": "leekduck:max-mondays-2026-12-21",
-    "name": "Dynamax Alolan Sandshrew during Max Monday",
-    "sources": [
-     "https://leekduck.com/events/max-mondays-2026-12-21/"
-    ]
-   },
    {
     "id": "leekduck:ho-oh-in-5-star-raid-battles-december-2026",
     "name": "Ho-Oh in 5-star Raid Battles",
@@ -245,6 +238,13 @@
     "name": "Choose Your Path: Daydream Destinations (January 26, 2027)",
     "sources": [
      "https://leekduck.com/events/choose-your-path-daydream-destinations-2027-01-26/"
+    ]
+   },
+   {
+    "id": "leekduck:max-mondays-2026-12-21",
+    "name": "Dynamax Alolan Sandshrew during Max Monday - Leek Duck | Pokémon GO News and Resources",
+    "sources": [
+     "https://leekduck.com/events/max-mondays-2026-12-21/"
     ]
    },
    {
@@ -625,7 +625,7 @@
  "pagesRead": 80,
  "events": 148,
  "worldEvents": 84,
- "worldSnapshotUpdated": "2026-12-22T08:58:13.128Z",
+ "worldSnapshotUpdated": "2026-12-22T12:10:58.333Z",
  "worldIds": [
   "w-pokemon-fossil-museum-2026",
   "w-pok-mon-fossil-museum-2026",
@@ -843,6 +843,11 @@
    "source": "official",
    "title": "Notice Regarding Gameplay in Osaka During Pokémon GO Wild Area: Global",
    "url": "https://pokemongo.com/news/gowildarea-global-2026-osaka-gameplay-update/"
+  },
+  {
+   "source": "leekduck",
+   "title": "Dynamax Alolan Sandshrew during Max Monday - Leek Duck | Pokémon GO News and Resources",
+   "url": "https://leekduck.com/events/max-mondays-2026-12-21/"
   },
   {
    "source": "leekduck",
@@ -1201,12 +1206,17 @@
   "canonicalLinks": {
    "publication": "staging-only",
    "eligiblePages": 51,
-   "linkedPages": 51,
-   "unlinkedPages": 0,
+   "linkedPages": 50,
+   "unlinkedPages": 1,
    "ambiguousPages": 0,
    "duplicatePages": 0,
    "rejectedPages": 0,
-   "unlinkedExamples": [],
+   "unlinkedExamples": [
+    {
+     "sourceUrl": "https://leekduck.com/events/max-mondays-2026-12-21",
+     "expectedAlias": "leekduck:max-mondays-2026-12-21"
+    }
+   ],
    "ambiguousExamples": [],
    "linkedExamples": [
     {
@@ -1354,15 +1364,6 @@
      "researchPrograms": 0
     },
     {
-     "eventId": "leekduck:max-mondays-2026-12-21",
-     "sourceUrls": [
-      "https://leekduck.com/events/max-mondays-2026-12-21/"
-     ],
-     "benefits": 0,
-     "featuredMoves": 0,
-     "researchPrograms": 0
-    },
-    {
      "eventId": "leekduck:max-mondays-2026-12-28",
      "sourceUrls": [
       "https://leekduck.com/events/max-mondays-2026-12-28/"
@@ -1388,10 +1389,19 @@
      "benefits": 0,
      "featuredMoves": 0,
      "researchPrograms": 0
+    },
+    {
+     "eventId": "leekduck:max-mondays-2027-01-18",
+     "sourceUrls": [
+      "https://leekduck.com/events/max-mondays-2027-01-18/"
+     ],
+     "benefits": 0,
+     "featuredMoves": 0,
+     "researchPrograms": 0
     }
    ],
    "normalizedCounts": {
-    "events": 51,
+    "events": 50,
     "benefits": 8,
     "featuredMoves": 0,
     "researchPrograms": 37,
