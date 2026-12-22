@@ -1,17 +1,11 @@
 {
- "alerted": [
-  "source-watch.yml",
-  "store-watch.yml"
- ],
- "alertAt": {
-  "source-watch.yml": "2026-12-21T23:19:11.240Z",
-  "store-watch.yml": "2026-12-21T23:19:11.798Z"
- },
+ "alerted": [],
+ "alertAt": {},
  "unmatched": [],
  "aiAlertAt": {},
  "criticalIncident": null,
  "healthDigest": null,
- "parityProblemSince": "2026-12-21T23:19:12.302Z",
+ "parityProblemSince": null,
  "recoveryDispatchAt": {
   "source-watch.yml": "2026-12-21T23:19:08.507Z",
   "event-importer.yml": "2026-12-21T15:22:58.349Z",
