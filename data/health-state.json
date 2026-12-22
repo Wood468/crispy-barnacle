@@ -1,9 +1,9 @@
 {
  "alerted": [
-  "g47ix-infographics.yml"
+  "discord_sync.yml"
  ],
  "alertAt": {
-  "g47ix-infographics.yml": "2026-12-22T08:56:08.976Z"
+  "discord_sync.yml": "2026-12-22T12:12:02.565Z"
  },
  "unmatched": [],
  "aiAlertAt": {},
