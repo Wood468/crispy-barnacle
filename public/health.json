@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T01:27:04.945Z",
+ "updated": "2026-12-22T01:37:46.461Z",
  "jobs": [
   {
    "id": "event-importer.yml",
@@ -75,9 +75,9 @@
    "id": "worker-cron",
    "name": "Worker hourly jobs",
    "everyH": 1,
-   "lastSuccess": "2026-12-22T00:30:53.213Z",
+   "lastSuccess": "2026-12-22T01:30:47.377Z",
    "state": "fresh",
-   "detail": "Discord forwarding: sent 1"
+   "detail": "Discord forwarding: nothing new"
   },
   {
    "id": "store-snapshot-age",
