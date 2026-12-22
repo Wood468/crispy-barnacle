@@ -1,9 +1,9 @@
 {
- "runAt": "2026-12-21T23:18:27.542Z",
+ "runAt": "2026-12-22T04:20:07.596Z",
  "artworkCoverage": {
   "selected": 62,
   "missing": 85,
-  "legacyUnattributed": 2,
+  "legacyUnattributed": 1,
   "bySource": {
    "Pokémon GO (official)": 44,
    "Leek Duck": 18
@@ -623,9 +623,9 @@
   }
  },
  "pagesRead": 80,
- "events": 149,
+ "events": 148,
  "worldEvents": 84,
- "worldSnapshotUpdated": "2026-12-21T23:18:27.541Z",
+ "worldSnapshotUpdated": "2026-12-22T04:20:07.594Z",
  "worldIds": [
   "w-pokemon-fossil-museum-2026",
   "w-pok-mon-fossil-museum-2026",
