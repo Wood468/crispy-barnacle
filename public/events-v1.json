@@ -8844,8 +8844,8 @@
      "end": "2026-12-21T20:00"
     },
     "imageReviewed": true,
-    "contentHash": "e05ad72d13fbaa2945b1a58f82edf13ba3b9c2f0f488b01cab6e73fea3ad7c31",
-    "revision": 9,
+    "contentHash": "76d723650e6589d27f1c84afee8af36b6c972f3fa65e34df47e53a23932731e4",
+    "revision": 10,
     "amended": false,
     "native": false,
     "collection": "events"
@@ -8883,7 +8883,7 @@
       "start": "2026-12-15T10:00",
       "end": "2026-12-21T20:00"
      },
-     "checkedAt": "2026-12-22"
+     "checkedAt": "2026-12-23"
     },
     {
      "task": "Explore 1 km",
@@ -8914,7 +8914,7 @@
       "start": "2026-12-15T10:00",
       "end": "2026-12-21T20:00"
      },
-     "checkedAt": "2026-12-22"
+     "checkedAt": "2026-12-23"
     },
     {
      "task": "Make 5 Nice Throws",
@@ -8945,7 +8945,7 @@
       "start": "2026-12-15T10:00",
       "end": "2026-12-21T20:00"
      },
-     "checkedAt": "2026-12-22"
+     "checkedAt": "2026-12-23"
     },
     {
      "text": "Make 5 Nice Throws REWARD ×1 Rare Candy ×1",
@@ -17334,7 +17334,7 @@
     },
     "imageReviewed": true,
     "contentHash": "9c1e84fa3e57a9dc254240da56abb3e0fe3ea75b86697d72cfd7a5408efad52a",
-    "revision": 454,
+    "revision": 456,
     "amended": true,
     "native": false,
     "collection": "events"
@@ -20846,35 +20846,178 @@
     "fields": {
      "bonuses": [
       {
-       "text": "Rank 1: One additional Candy for trading Pokémon Trainers level 31 and above receive one guaranteed Candy XL when trading Pokémon",
+       "text": "Reach Major Milestones on your GO Pass to unlock the following bonuses.",
        "sources": [
-        "hub"
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/go-pass-november-2026/"
        ],
        "status": "single"
       },
       {
-       "text": "Rank 25: Open up to 40 Gifts per day Receive up to 125 Gifts per day from spinning PokéStops and Gym Photo Discs Hold 10 more Gifts in your Item Bag",
+       "text": "Rank 1: One additional Candy for trading Pokémon",
        "sources": [
-        "hub"
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/go-pass-november-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 1: Trainers level 31 and above will receive one guaranteed Candy XL when trading Pokémon",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/go-pass-november-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 25: Open up to 40 Gifts per day",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/go-pass-november-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 25: Receive up to 125 Gifts per day from spinning PokéStop and Gym Photo Discs",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/go-pass-november-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 25: Hold 10 more Gifts in your Item Bag",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/go-pass-november-2026/"
        ],
        "status": "single"
       },
       {
        "text": "Rank 50: 2× Daily Adventure Incense duration",
        "sources": [
-        "hub"
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/go-pass-november-2026/"
        ],
        "status": "single"
       },
       {
-       "text": "Rank 75: Increased Stardust from hatching Eggs Increased XP from hatching Eggs",
+       "text": "Rank 75: Increased XP and Stardust from hatching Eggs",
        "sources": [
-        "hub"
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/go-pass-november-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 25 Deluxe: Open up to 50 Gifts per day",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/go-pass-november-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 25 Deluxe: Receive up to 150 Gifts per day from spinning PokéStop and Gym Photo Discs",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/go-pass-november-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 25 Deluxe: Hold up to 20 more Gifts in your Item Bag",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/go-pass-november-2026/"
        ],
        "status": "single"
       }
      ],
-     "featured": [],
+     "featured": [
+      {
+       "text": "Complete Pass Tasks to rank up your GO Pass to earn the following rewards.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/go-pass-november-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Encounter with Groudon*",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/go-pass-november-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Trainers who upgrade to the GO Pass Deluxe can also earn the following rewards.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/go-pass-november-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "1,000 additional PokéCoins for a total of 1,400 PokéCoins",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/go-pass-november-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "One Super Incubator",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/go-pass-november-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Additional encounters with even more Pokémon!",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/go-pass-november-2026/"
+       ],
+       "status": "single"
+      }
+     ],
      "raids": [],
      "eggs": [],
      "research": [],
@@ -20883,95 +21026,1084 @@
      "costumes": [],
      "tickets": [
       {
-       "text": "GO Pass: November will be automatically distributed on Tuesday, November 3, at 10:00 a.m. local time",
+       "text": "Earn PokéCoins and encounter Groudon in GO Pass: November!",
        "sources": [
-        "hub"
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/go-pass-november-2026/"
        ],
        "status": "single"
       },
       {
-       "text": "Earn GO Points and rank up until Tuesday, December 1, at 10:00 a.m. local time",
+       "text": "The GO Pass and GO Pass Deluxe for November will be available from November 3, 2026 at 10:00 am to December 1, 2026 at 10:00 am local time.",
        "sources": [
-        "hub"
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/go-pass-november-2026/"
        ],
        "status": "single"
       },
       {
-       "text": "There is no daily GO Points earning limit from Saturday, November 28, at 12:00 a.m. to Sunday, November 29, at 11:59 p.m. local time",
+       "text": "Additionally, from Saturday, November 28, at 12:00 a.m. to Sunday, November 29, at 11:59 p.m. local time, there’s no daily limit for how many GO Points you can earn!",
        "sources": [
-        "hub"
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/go-pass-november-2026/"
        ],
        "status": "single"
       },
       {
-       "text": "Tier | Bonuses",
+       "text": "For US$7.99*, Trainers can upgrade to the GO Pass Deluxe, a paid version of the GO Pass that offers upgraded rewards and faster progression.",
        "sources": [
-        "hub"
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/go-pass-november-2026/"
        ],
        "status": "single"
       },
       {
-       "text": "In addition to all free GO Pass rewards, Trainers with GO Pass Deluxe can earn:",
+       "text": "For US$9.99*, Trainers can upgrade to the GO Pass Deluxe + 10 Ranks to also automatically earn enough GO Points to reach Rank 11.",
        "sources": [
-        "hub"
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/go-pass-november-2026/"
        ],
        "status": "single"
       },
       {
-       "text": "1,000 additional PokéCoins , for a total of 1,400 PokéCoins",
+       "text": "Rewards unlocked in the GO Pass will expire on Thursday, December 3, at 10:00 a.m. local time, so be sure to claim your rewards before they’re gone!",
        "sources": [
-        "hub"
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/go-pass-november-2026/"
        ],
        "status": "single"
       },
       {
-       "text": "One Super Incubator",
+       "text": "Earn points to increase your rank and unlock rewards. You can earn points by completing Pass Tasks. Any rewards you earn for completing a Pass Task will be awarded as soon as you finish the task.",
        "sources": [
-        "hub"
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/go-pass-november-2026/"
        ],
        "status": "single"
       },
       {
-       "text": "Additional Pokémon encounters",
+       "text": "Rank 2: Free: XP ×10000 | Deluxe: Stardust ×10000",
        "sources": [
-        "hub"
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/go-pass-november-2026/"
        ],
        "status": "single"
       },
       {
-       "text": "Purchasing through the Pokémon GO Web Store also provides the following gifts with purchase:",
+       "text": "Rank 3: Free: Dynamax Rookidee | Deluxe: Rookidee Candy ×5",
        "sources": [
-        "hub"
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/go-pass-november-2026/"
        ],
        "status": "single"
       },
       {
-       "text": "GO Pass Deluxe: November: 10 Ultra Balls, five Max Revives, one Premium Battle Pass, and five Max Potions.",
+       "text": "Rank 4: Free: Rookidee Candy ×5 | Deluxe: Rookidee Candy XL ×3",
        "sources": [
-        "hub"
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/go-pass-november-2026/"
        ],
        "status": "single"
       },
       {
-       "text": "Open up to 50 Gifts per day",
+       "text": "Rank 5: Free: XP ×500 | Deluxe: XP ×1500",
        "sources": [
-        "hub"
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/go-pass-november-2026/"
        ],
        "status": "single"
       },
       {
-       "text": "Receive up to 150 Gifts per day from spinning PokéStops and Gym Photo Discs",
+       "text": "Rank 6: Free: Stardust ×500 | Deluxe: Stardust ×1500",
        "sources": [
-        "hub"
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/go-pass-november-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 7: Free: Sandygast | Deluxe: Sandygast Candy ×5",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/go-pass-november-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 8: Free: Sandygast Candy ×5 | Deluxe: Sandygast Candy XL ×3",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/go-pass-november-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 9: Free: Impidimp Candy ×5 | Deluxe: Impidimp",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/go-pass-november-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 10: Free: PokéCoin ×10 | Deluxe: PokéCoin ×20",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/go-pass-november-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 11: Free: Poké Ball ×5 | Deluxe: Poké Ball ×25",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/go-pass-november-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 12: Free: Klink | Deluxe: Klink Candy ×5",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/go-pass-november-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 13: Free: Klink Candy ×5 | Deluxe: Klink Candy XL ×3",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/go-pass-november-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 14: Free: Razz Berry ×10 | Deluxe: Golden Razz Berry ×3",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/go-pass-november-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 15: Free: XP ×750 | Deluxe: XP ×2250",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/go-pass-november-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 16: Free: Stardust ×750 | Deluxe: Stardust ×2250",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/go-pass-november-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 17: Free: Nickit Candy ×5 | Deluxe: Nickit",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/go-pass-november-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 18: Free: Nickit Candy ×5 | Deluxe: Nickit Candy XL ×3",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/go-pass-november-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 19: Free: Max Particle ×100 | Deluxe: Max Particle ×400",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/go-pass-november-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 20: Free: PokéCoin ×20 | Deluxe: PokéCoin ×40",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/go-pass-november-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 21: Free: Mysterious Component ×2 | Deluxe: Mysterious Component ×2",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/go-pass-november-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 22: Free: Phanpy | Deluxe: Phanpy Candy ×5",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/go-pass-november-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 23: Free: Phanpy Candy ×5 | Deluxe: Phanpy Candy XL ×3",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/go-pass-november-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 24: Free: Absol Candy ×5 | Deluxe: Absol",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/go-pass-november-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 26: Free: Great Ball ×5 | Deluxe: Great Ball ×25",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/go-pass-november-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 27: Free: Falinks Candy ×5 | Deluxe: Dynamax Falinks",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/go-pass-november-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 28: Free: Falinks Candy ×5 | Deluxe: Falinks Candy XL ×3",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/go-pass-november-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 29: Free: Nanab Berry ×10 | Deluxe: Silver Pinap Berry ×3",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/go-pass-november-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 30: Free: PokéCoin ×30 | Deluxe: PokéCoin ×60",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/go-pass-november-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 31: Free: Poffin ×1 | Deluxe: Poffin ×1",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/go-pass-november-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 32: Free: Tinkatink | Deluxe: Tinkatink Candy ×5",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/go-pass-november-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 33: Free: Tinkatink Candy ×5 | Deluxe: Tinkatink Candy XL ×3",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/go-pass-november-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 34: Free: XP ×1000 | Deluxe: XP ×3000",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/go-pass-november-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 35: Free: Great Ball ×10 | Deluxe: Great Ball ×40",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/go-pass-november-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 36: Free: Stardust ×1000 | Deluxe: Stardust ×3000",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/go-pass-november-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 37: Free: Miltank | Deluxe: Miltank Candy ×5",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/go-pass-november-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 38: Free: Miltank Candy ×5 | Deluxe: Miltank Candy XL ×3",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/go-pass-november-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 39: Free: Dhelmise Candy ×5 | Deluxe: Dhelmise",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/go-pass-november-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 40: Free: PokéCoin ×40 | Deluxe: PokéCoin ×80",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/go-pass-november-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 41: Free: Mysterious Component ×2 | Deluxe: Mysterious Component ×2",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/go-pass-november-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 42: Free: Tadbulb | Deluxe: Tadbulb Candy ×5",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/go-pass-november-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 43: Free: Tadbulb Candy ×5 | Deluxe: Tadbulb Candy XL ×3",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/go-pass-november-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 44: Free: XP ×1500 | Deluxe: XP ×4500",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/go-pass-november-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 45: Free: Great Ball ×10 | Deluxe: Great Ball ×40",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/go-pass-november-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 46: Free: Stardust ×1500 | Deluxe: Stardust ×4500",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/go-pass-november-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 47: Free: Greavard | Deluxe: Greavard Candy ×5",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/go-pass-november-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 48: Free: Greavard Candy ×5 | Deluxe: Greavard Candy XL ×3",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/go-pass-november-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 49: Free: Max Particle ×100 | Deluxe: Max Particle ×400",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/go-pass-november-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 51: Free: Great Ball ×15 | Deluxe: Great Ball ×50",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/go-pass-november-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 52: Free: Swablu | Deluxe: Swablu Candy ×5",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/go-pass-november-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 53: Free: Swablu Candy ×5 | Deluxe: Swablu Candy XL ×3",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/go-pass-november-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 54: Free: Duraludon Candy ×5 | Deluxe: Duraludon",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/go-pass-november-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 55: Free: Lucky Egg ×1 | Deluxe: Rare Candy ×3",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/go-pass-november-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 56: Free: Mysterious Component ×2 | Deluxe: Mysterious Component ×2",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/go-pass-november-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 57: Free: Vigoroth | Deluxe: Slakoth Candy ×5",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/go-pass-november-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 58: Free: Slakoth Candy ×5 | Deluxe: Slakoth Candy XL ×3",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/go-pass-november-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 59: Free: Fast TM ×1 | Deluxe: Fast TM ×2",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/go-pass-november-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 60: Free: PokéCoin ×60 | Deluxe: PokéCoin ×120",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/go-pass-november-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 61: Free: Charged TM ×1 | Deluxe: Charged TM ×2",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/go-pass-november-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 62: Free: Slugma Candy ×5 | Deluxe: Magcargo",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/go-pass-november-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 63: Free: Slugma Candy ×5 | Deluxe: Slugma Candy XL ×3",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/go-pass-november-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 64: Free: XP ×2000 | Deluxe: XP ×6000",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/go-pass-november-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 65: Free: Great Ball ×15 | Deluxe: Great Ball ×50",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/go-pass-november-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 66: Free: Stardust ×2000 | Deluxe: Stardust ×6000",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/go-pass-november-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 67: Free: Dragonair | Deluxe: Dratini Candy ×5",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/go-pass-november-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 68: Free: Dratini Candy ×5 | Deluxe: Dratini Candy XL ×3",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/go-pass-november-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 69: Free: Poltchageist Candy ×5 | Deluxe: Poltchageist",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/go-pass-november-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 70: Free: PokéCoin ×70 | Deluxe: PokéCoin ×140",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/go-pass-november-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 71: Free: Silver Pinap Berry ×1 | Deluxe: Silver Pinap Berry ×3",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/go-pass-november-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 72: Free: Alolan Sandshrew | Deluxe: Sandshrew Candy ×5",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/go-pass-november-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 73: Free: Sandshrew Candy ×5 | Deluxe: Sandshrew Candy XL ×3",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/go-pass-november-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 74: Free: Max Particle ×100 | Deluxe: Max Particle ×400",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/go-pass-november-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 76: Free: Ultra Ball ×10 | Deluxe: Ultra Ball ×40",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/go-pass-november-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 77: Free: Dynamax Combee | Deluxe: Combee Candy ×5",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/go-pass-november-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 78: Free: Combee Candy ×5 | Deluxe: Combee Candy XL ×3",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/go-pass-november-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 79: Free: XP ×2500 | Deluxe: Stardust ×7500",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/go-pass-november-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 80: Free: PokéCoin ×80 | Deluxe: PokéCoin ×160",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/go-pass-november-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 81: Free: Stardust ×2500 | Deluxe: Stardust ×7500",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/go-pass-november-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 82: Free: Fidough Candy ×5 | Deluxe: Fidough",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/go-pass-november-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 83: Free: Fidough Candy ×5 | Deluxe: Fidough Candy XL ×3",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/go-pass-november-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 84: Free: Flittle Candy ×5 | Deluxe: Flittle",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/go-pass-november-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 85: Free: Ultra Ball ×15 | Deluxe: Ultra Ball ×50",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/go-pass-november-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 86: Free: Max Particle ×200 | Deluxe: Max Particle ×800",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/go-pass-november-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 87: Free: Alolan Dugtrio | Deluxe: Diglett Candy ×5",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/go-pass-november-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 88: Free: Diglett Candy ×5 | Deluxe: Diglett Candy XL ×3",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/go-pass-november-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 89: Free: Rare Candy ×3 | Deluxe: Rare Candy ×5",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/go-pass-november-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 90: Free: PokéCoin ×90 | Deluxe: PokéCoin ×180",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/go-pass-november-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 91: Free: Rare Candy XL ×1 | Deluxe: Rare Candy XL ×3",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/go-pass-november-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 92: Free: Gible | Deluxe: Gible Candy ×5",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/go-pass-november-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 93: Free: Gible Candy ×5 | Deluxe: Gible Candy XL ×3",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/go-pass-november-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 94: Free: Turtonator Candy ×5 | Deluxe: Turtonator",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/go-pass-november-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 95: Free: Rare Candy ×5 | Deluxe: Rare Candy XL ×2",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/go-pass-november-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 96: Free: Rare Candy ×5 | Deluxe: Rare Candy XL ×2",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/go-pass-november-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 97: Free: Groudon Candy ×3 | Deluxe: Groudon Candy ×10",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/go-pass-november-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 98: Free: Stardust ×5000 | Deluxe: Groudon Candy XL ×3",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/go-pass-november-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 99: Free: XP ×5000 | Deluxe: Super Incubator ×1",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/go-pass-november-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 100: Free: Groudon (Level 20) | Deluxe: PokéCoin ×200",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/go-pass-november-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 101: Free: Stardust ×50 | Deluxe: Stardust ×100",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/go-pass-november-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 200: Free: Stardust ×50 | Deluxe: Stardust ×100",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/go-pass-november-2026/"
        ],
        "status": "single"
       }
      ],
      "dates": [
       {
-       "text": "There is no daily GO Points earning limit from Saturday, November 28, at 12:00 a.m. to Sunday, November 29, at 11:59 p.m. local time",
+       "text": "The GO Pass and GO Pass Deluxe for November will be available from November 3, 2026 at 10:00 am to December 1, 2026 at 10:00 am local time.",
        "sources": [
-        "hub"
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/go-pass-november-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Additionally, from Saturday, November 28, at 12:00 a.m. to Sunday, November 29, at 11:59 p.m. local time, there’s no daily limit for how many GO Points you can earn!",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/go-pass-november-2026/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rewards unlocked in the GO Pass will expire on Thursday, December 3, at 10:00 a.m. local time, so be sure to claim your rewards before they’re gone!",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/go-pass-november-2026/"
        ],
        "status": "single"
       }
@@ -20986,8 +22118,8 @@
      "end": "2026-12-01T10:00"
     },
     "imageReviewed": true,
-    "contentHash": "691d236365523c83e0c799dce574410d43cfb2b936bb48a0bb801d6d75344884",
-    "revision": 7,
+    "contentHash": "a1d74f263e6d865d69911d51651a559e28e1db8d0ea99cb712d0dfaffa191fe7",
+    "revision": 8,
     "amended": false,
     "native": false,
     "collection": "events"
@@ -21000,30 +22132,112 @@
    "activities": [],
    "bonuses": [
     {
-     "text": "Rank 1: One additional Candy for trading Pokémon Trainers level 31 and above receive one guaranteed Candy XL when trading Pokémon",
+     "text": "Reach Major Milestones on your GO Pass to unlock the following bonuses.",
      "sources": [
-      "hub"
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/go-pass-november-2026/"
      ],
      "status": "single"
     },
     {
-     "text": "Rank 25: Open up to 40 Gifts per day Receive up to 125 Gifts per day from spinning PokéStops and Gym Photo Discs Hold 10 more Gifts in your Item Bag",
+     "text": "Rank 1: One additional Candy for trading Pokémon",
      "sources": [
-      "hub"
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/go-pass-november-2026/"
+     ],
+     "status": "single"
+    },
+    {
+     "text": "Rank 1: Trainers level 31 and above will receive one guaranteed Candy XL when trading Pokémon",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/go-pass-november-2026/"
+     ],
+     "status": "single"
+    },
+    {
+     "text": "Rank 25: Open up to 40 Gifts per day",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/go-pass-november-2026/"
+     ],
+     "status": "single"
+    },
+    {
+     "text": "Rank 25: Receive up to 125 Gifts per day from spinning PokéStop and Gym Photo Discs",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/go-pass-november-2026/"
+     ],
+     "status": "single"
+    },
+    {
+     "text": "Rank 25: Hold 10 more Gifts in your Item Bag",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/go-pass-november-2026/"
      ],
      "status": "single"
     },
     {
      "text": "Rank 50: 2× Daily Adventure Incense duration",
      "sources": [
-      "hub"
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/go-pass-november-2026/"
      ],
      "status": "single"
     },
     {
-     "text": "Rank 75: Increased Stardust from hatching Eggs Increased XP from hatching Eggs",
+     "text": "Rank 75: Increased XP and Stardust from hatching Eggs",
      "sources": [
-      "hub"
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/go-pass-november-2026/"
+     ],
+     "status": "single"
+    },
+    {
+     "text": "Rank 25 Deluxe: Open up to 50 Gifts per day",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/go-pass-november-2026/"
+     ],
+     "status": "single"
+    },
+    {
+     "text": "Rank 25 Deluxe: Receive up to 150 Gifts per day from spinning PokéStop and Gym Photo Discs",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/go-pass-november-2026/"
+     ],
+     "status": "single"
+    },
+    {
+     "text": "Rank 25 Deluxe: Hold up to 20 more Gifts in your Item Bag",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/go-pass-november-2026/"
      ],
      "status": "single"
     }
@@ -22705,86 +23919,72 @@
    ],
    "tickets": [
     {
-     "text": "GO Pass: November will be automatically distributed on Tuesday, November 3, at 10:00 a.m. local time",
+     "text": "Earn PokéCoins and encounter Groudon in GO Pass: November!",
      "sources": [
-      "hub"
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/go-pass-november-2026/"
      ],
      "status": "single"
     },
     {
-     "text": "Earn GO Points and rank up until Tuesday, December 1, at 10:00 a.m. local time",
+     "text": "The GO Pass and GO Pass Deluxe for November will be available from November 3, 2026 at 10:00 am to December 1, 2026 at 10:00 am local time.",
      "sources": [
-      "hub"
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/go-pass-november-2026/"
      ],
      "status": "single"
     },
     {
-     "text": "There is no daily GO Points earning limit from Saturday, November 28, at 12:00 a.m. to Sunday, November 29, at 11:59 p.m. local time",
+     "text": "Additionally, from Saturday, November 28, at 12:00 a.m. to Sunday, November 29, at 11:59 p.m. local time, there’s no daily limit for how many GO Points you can earn!",
      "sources": [
-      "hub"
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/go-pass-november-2026/"
      ],
      "status": "single"
     },
     {
-     "text": "Tier | Bonuses",
+     "text": "For US$7.99*, Trainers can upgrade to the GO Pass Deluxe, a paid version of the GO Pass that offers upgraded rewards and faster progression.",
      "sources": [
-      "hub"
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/go-pass-november-2026/"
      ],
      "status": "single"
     },
     {
-     "text": "In addition to all free GO Pass rewards, Trainers with GO Pass Deluxe can earn:",
+     "text": "For US$9.99*, Trainers can upgrade to the GO Pass Deluxe + 10 Ranks to also automatically earn enough GO Points to reach Rank 11.",
      "sources": [
-      "hub"
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/go-pass-november-2026/"
      ],
      "status": "single"
     },
     {
-     "text": "1,000 additional PokéCoins , for a total of 1,400 PokéCoins",
+     "text": "Rewards unlocked in the GO Pass will expire on Thursday, December 3, at 10:00 a.m. local time, so be sure to claim your rewards before they’re gone!",
      "sources": [
-      "hub"
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/go-pass-november-2026/"
      ],
      "status": "single"
     },
     {
-     "text": "One Super Incubator",
+     "text": "Earn points to increase your rank and unlock rewards. You can earn points by completing Pass Tasks. Any rewards you earn for completing a Pass Task will be awarded as soon as you finish the task.",
      "sources": [
-      "hub"
+      "leekduck"
      ],
-     "status": "single"
-    },
-    {
-     "text": "Additional Pokémon encounters",
-     "sources": [
-      "hub"
-     ],
-     "status": "single"
-    },
-    {
-     "text": "Purchasing through the Pokémon GO Web Store also provides the following gifts with purchase:",
-     "sources": [
-      "hub"
-     ],
-     "status": "single"
-    },
-    {
-     "text": "GO Pass Deluxe: November: 10 Ultra Balls, five Max Revives, one Premium Battle Pass, and five Max Potions.",
-     "sources": [
-      "hub"
-     ],
-     "status": "single"
-    },
-    {
-     "text": "Open up to 50 Gifts per day",
-     "sources": [
-      "hub"
-     ],
-     "status": "single"
-    },
-    {
-     "text": "Receive up to 150 Gifts per day from spinning PokéStops and Gym Photo Discs",
-     "sources": [
-      "hub"
+     "urls": [
+      "https://leekduck.com/events/go-pass-november-2026/"
      ],
      "status": "single"
     }
@@ -34234,7 +35434,7 @@
    "eventId": "leekduck:gigantamax-toxtricity-max-battle-day-2027",
    "aliases": [],
    "family": "max-battles",
-   "title": "Gigantamax Toxtricity Max Battle Day - Leek Duck | Pokémon GO News and Resources",
+   "title": "Gigantamax Toxtricity Max Battle Day",
    "dateText": "",
    "completeness": "partial",
    "lifecycle": "reference",
@@ -34254,12 +35454,8 @@
        "sources": [
         "leekduck"
        ],
-       "status": "single"
-      },
-      {
-       "text": "The following bonuses will be active on January 23, 2027, from 12:00 a.m. to 5:00 p.m. local time.",
-       "sources": [
-        "leekduck"
+       "urls": [
+        "https://leekduck.com/events/gigantamax-toxtricity-max-battle-day-2027/"
        ],
        "status": "single"
       }
@@ -34270,6 +35466,9 @@
        "sources": [
         "leekduck"
        ],
+       "urls": [
+        "https://leekduck.com/events/gigantamax-toxtricity-max-battle-day-2027/"
+       ],
        "status": "single"
       },
       {
@@ -34277,12 +35476,8 @@
        "sources": [
         "leekduck"
        ],
-       "status": "single"
-      },
-      {
-       "text": "You won’t know whether you’ve encountered Toxtricity’s Amped Form or Low Key Form until after you’ve defeated Gigantamax Toxtricity. If you’re lucky, you might even encounter a Shiny one!",
-       "sources": [
-        "leekduck"
+       "urls": [
+        "https://leekduck.com/events/gigantamax-toxtricity-max-battle-day-2027/"
        ],
        "status": "single"
       }
@@ -34293,12 +35488,18 @@
        "sources": [
         "leekduck"
        ],
+       "urls": [
+        "https://leekduck.com/events/gigantamax-toxtricity-max-battle-day-2027/"
+       ],
        "status": "single"
       },
       {
        "text": "Max Battles appear at Power Spots and require teamwork. Use the Pokémon GO Map to find active battles and locations where battles may appear during the event.",
        "sources": [
         "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/gigantamax-toxtricity-max-battle-day-2027/"
        ],
        "status": "single"
       },
@@ -34307,12 +35508,18 @@
        "sources": [
         "leekduck"
        ],
+       "urls": [
+        "https://leekduck.com/events/gigantamax-toxtricity-max-battle-day-2027/"
+       ],
        "status": "single"
       },
       {
        "text": "Premium Timed Research",
        "sources": [
         "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/gigantamax-toxtricity-max-battle-day-2027/"
        ],
        "status": "single"
       },
@@ -34321,12 +35528,18 @@
        "sources": [
         "leekduck"
        ],
+       "urls": [
+        "https://leekduck.com/events/gigantamax-toxtricity-max-battle-day-2027/"
+       ],
        "status": "single"
       },
       {
        "text": "Note : The Timed Research here is based on previous events and is not yet confirmed.",
        "sources": [
         "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/gigantamax-toxtricity-max-battle-day-2027/"
        ],
        "status": "single"
       }
@@ -34339,6 +35552,9 @@
        "sources": [
         "leekduck"
        ],
+       "urls": [
+        "https://leekduck.com/events/gigantamax-toxtricity-max-battle-day-2027/"
+       ],
        "status": "single"
       }
      ],
@@ -34350,12 +35566,18 @@
        "sources": [
         "leekduck"
        ],
+       "urls": [
+        "https://leekduck.com/events/gigantamax-toxtricity-max-battle-day-2027/"
+       ],
        "status": "single"
       },
       {
        "text": "Timed Research rewards include the following.",
        "sources": [
         "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/gigantamax-toxtricity-max-battle-day-2027/"
        ],
        "status": "single"
       },
@@ -34364,12 +35586,18 @@
        "sources": [
         "leekduck"
        ],
+       "urls": [
+        "https://leekduck.com/events/gigantamax-toxtricity-max-battle-day-2027/"
+       ],
        "status": "single"
       },
       {
        "text": "6,400 Max Particles",
        "sources": [
         "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/gigantamax-toxtricity-max-battle-day-2027/"
        ],
        "status": "single"
       },
@@ -34378,6 +35606,9 @@
        "sources": [
         "leekduck"
        ],
+       "urls": [
+        "https://leekduck.com/events/gigantamax-toxtricity-max-battle-day-2027/"
+       ],
        "status": "single"
       },
       {
@@ -34385,12 +35616,8 @@
        "sources": [
         "leekduck"
        ],
-       "status": "single"
-      },
-      {
-       "text": "For US$4.99 (or the equivalent pricing tier in your local currency), you’ll be able to access event-exclusive Timed Research, which rewards 1 Max Mushroom, 25,000 XP, 6,400 Max Particles, and 2× XP from Max Battles.",
-       "sources": [
-        "leekduck"
+       "urls": [
+        "https://leekduck.com/events/gigantamax-toxtricity-max-battle-day-2027/"
        ],
        "status": "single"
       }
@@ -34401,12 +35628,18 @@
        "sources": [
         "leekduck"
        ],
+       "urls": [
+        "https://leekduck.com/events/gigantamax-toxtricity-max-battle-day-2027/"
+       ],
        "status": "single"
       },
       {
        "text": "The following bonuses will be active on January 23, 2027, from 12:00 a.m. to 5:00 p.m. local time.",
        "sources": [
         "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/gigantamax-toxtricity-max-battle-day-2027/"
        ],
        "status": "single"
       },
@@ -34415,10 +35648,12 @@
        "sources": [
         "leekduck"
        ],
+       "urls": [
+        "https://leekduck.com/events/gigantamax-toxtricity-max-battle-day-2027/"
+       ],
        "status": "single"
       }
-     ],
-     "researchTasks": []
+     ]
     },
     "info": [],
     "detailRefs": [
@@ -34429,8 +35664,8 @@
      "end": ""
     },
     "imageReviewed": true,
-    "contentHash": "82479c66e9cdb4e0d561d6cc1245eb892a7f2185d01cd521035600dda815f731",
-    "revision": 1,
+    "contentHash": "22e7f0c23e06a13813c6551a7981400d399603bc201fa84df0261f50572a24e4",
+    "revision": 2,
     "amended": false,
     "native": false,
     "collection": "source-details"
@@ -34443,12 +35678,8 @@
      "sources": [
       "leekduck"
      ],
-     "status": "single"
-    },
-    {
-     "text": "The following bonuses will be active on January 23, 2027, from 12:00 a.m. to 5:00 p.m. local time.",
-     "sources": [
-      "leekduck"
+     "urls": [
+      "https://leekduck.com/events/gigantamax-toxtricity-max-battle-day-2027/"
      ],
      "status": "single"
     }
@@ -34461,12 +35692,18 @@
      "sources": [
       "leekduck"
      ],
+     "urls": [
+      "https://leekduck.com/events/gigantamax-toxtricity-max-battle-day-2027/"
+     ],
      "status": "single"
     },
     {
      "text": "Timed Research rewards include the following.",
      "sources": [
       "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/gigantamax-toxtricity-max-battle-day-2027/"
      ],
      "status": "single"
     },
@@ -34475,12 +35712,18 @@
      "sources": [
       "leekduck"
      ],
+     "urls": [
+      "https://leekduck.com/events/gigantamax-toxtricity-max-battle-day-2027/"
+     ],
      "status": "single"
     },
     {
      "text": "6,400 Max Particles",
      "sources": [
       "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/gigantamax-toxtricity-max-battle-day-2027/"
      ],
      "status": "single"
     },
@@ -34489,6 +35732,9 @@
      "sources": [
       "leekduck"
      ],
+     "urls": [
+      "https://leekduck.com/events/gigantamax-toxtricity-max-battle-day-2027/"
+     ],
      "status": "single"
     },
     {
@@ -34496,12 +35742,8 @@
      "sources": [
       "leekduck"
      ],
-     "status": "single"
-    },
-    {
-     "text": "For US$4.99 (or the equivalent pricing tier in your local currency), you’ll be able to access event-exclusive Timed Research, which rewards 1 Max Mushroom, 25,000 XP, 6,400 Max Particles, and 2× XP from Max Battles.",
-     "sources": [
-      "leekduck"
+     "urls": [
+      "https://leekduck.com/events/gigantamax-toxtricity-max-battle-day-2027/"
      ],
      "status": "single"
     }
@@ -34514,9 +35756,39 @@
      "url": "https://leekduck.com/events/gigantamax-toxtricity-max-battle-day-2027/"
     }
    ],
-   "pokemon": [],
-   "encounters": [],
-   "groups": {}
+   "pokemon": [
+    {
+     "key": "849:gmax:none",
+     "speciesId": "849",
+     "formId": "gmax",
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Gigantamax Toxtricity",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Gigantamax Toxtricity"
+    }
+   ],
+   "encounters": [
+    {
+     "identityKey": "849:gmax:none",
+     "method": "max",
+     "activityId": "main",
+     "access": "unknown"
+    }
+   ],
+   "groups": {
+    "max": [
+     {
+      "identityKey": "849:gmax:none",
+      "method": "max",
+      "activityId": "main",
+      "access": "unknown"
+     }
+    ]
+   }
   },
   {
    "schemaVersion": 1,
@@ -37172,8 +38444,8 @@
      "end": ""
     },
     "imageReviewed": true,
-    "contentHash": "6d82b04f42e918084e23fd87a535b06648e104ddfbb99603e4dca13b2398bd1f",
-    "revision": 10,
+    "contentHash": "257c01c08565d79ec85102eaf0a4d5b5701ca5df4440bf2a75deb4717272a6da",
+    "revision": 11,
     "amended": false,
     "native": false,
     "collection": "source-details"
@@ -37268,7 +38540,7 @@
       "start": "2027-01-16T14:00:00.000",
       "end": "2027-01-16T17:00:00.000"
      },
-     "checkedAt": "2026-12-22"
+     "checkedAt": "2026-12-23"
     },
     {
      "task": "Catch 5 Pokémon while in a Party",
@@ -37301,7 +38573,7 @@
       "start": "2027-01-16T14:00:00.000",
       "end": "2027-01-16T17:00:00.000"
      },
-     "checkedAt": "2026-12-22"
+     "checkedAt": "2026-12-23"
     },
     {
      "task": "Catch 50 Pokémon",
@@ -37334,7 +38606,7 @@
       "start": "2027-01-16T14:00:00.000",
       "end": "2027-01-16T17:00:00.000"
      },
-     "checkedAt": "2026-12-22"
+     "checkedAt": "2026-12-23"
     },
     {
      "text": "Check in at a Community Ambassador meetup to unlock Timed Research that rewards Charcadet encounters with a Special Background and premium items. Find a nearby meetup on the Pokémon GO event map .",
@@ -37593,8 +38865,8 @@
      "end": ""
     },
     "imageReviewed": true,
-    "contentHash": "5974c5be586395962c6b3ad8238e3777839c5dc8eb9409ab4f24f8fcdc1662b3",
-    "revision": 10,
+    "contentHash": "1e292cc6bcf9a38e4c56c029ccbece5d2e92f68510d6a2934676fe0645c054e7",
+    "revision": 11,
     "amended": false,
     "native": false,
     "collection": "source-details"
@@ -37679,7 +38951,7 @@
       "start": "2027-01-02T14:00:00.000",
       "end": "2027-01-02T17:00:00.000"
      },
-     "checkedAt": "2026-12-22"
+     "checkedAt": "2026-12-23"
     },
     {
      "task": "Catch 5 Pokémon while in a Party",
@@ -37712,7 +38984,7 @@
       "start": "2027-01-02T14:00:00.000",
       "end": "2027-01-02T17:00:00.000"
      },
-     "checkedAt": "2026-12-22"
+     "checkedAt": "2026-12-23"
     },
     {
      "task": "Catch 50 Pokémon",
@@ -37745,7 +39017,7 @@
       "start": "2027-01-02T14:00:00.000",
       "end": "2027-01-02T17:00:00.000"
      },
-     "checkedAt": "2026-12-22"
+     "checkedAt": "2026-12-23"
     },
     {
      "text": "Event-themed Field Research can reward Stardust, Great Balls, Treecko encounters, and more. Some Treecko encounters may feature a Special Background.",
@@ -50970,7 +52242,7 @@
     },
     "imageReviewed": true,
     "contentHash": "5ef2469d0bea8fc2039b70990141252fa3192ca3c7909b2b4a02b856cb222a87",
-    "revision": 469,
+    "revision": 471,
     "amended": true,
     "native": false,
     "collection": "source-details"
@@ -84018,8 +85290,8 @@
      "end": "2026-12-28T20:00"
     },
     "imageReviewed": true,
-    "contentHash": "ec21f3c48b54d732cbcd822fd2de33d3c8dcbe380cad010250bd6e70b0d26cee",
-    "revision": 4,
+    "contentHash": "6ae7ed44bdfc003ede34ec56c6f0a1c9fff63586d6db74180c149d67eaf28050",
+    "revision": 5,
     "amended": false,
     "native": false,
     "collection": "season"
@@ -84140,7 +85412,7 @@
       "start": "2026-12-22T10:00",
       "end": "2026-12-28T20:00"
      },
-     "checkedAt": "2026-12-22"
+     "checkedAt": "2026-12-23"
     },
     {
      "task": "Power up Pokémon 15 times",
@@ -84171,7 +85443,7 @@
       "start": "2026-12-22T10:00",
       "end": "2026-12-28T20:00"
      },
-     "checkedAt": "2026-12-22"
+     "checkedAt": "2026-12-23"
     },
     {
      "task": "Send 5 Gifts to friends",
@@ -84211,7 +85483,7 @@
       "start": "2026-12-22T10:00",
       "end": "2026-12-28T20:00"
      },
-     "checkedAt": "2026-12-22"
+     "checkedAt": "2026-12-23"
     },
     {
      "task": "Spin 10 PokéStops or Gyms",
@@ -84258,7 +85530,7 @@
       "start": "2026-12-22T10:00",
       "end": "2026-12-28T20:00"
      },
-     "checkedAt": "2026-12-22"
+     "checkedAt": "2026-12-23"
     },
     {
      "task": "Win a raid",
@@ -84305,7 +85577,7 @@
       "start": "2026-12-22T10:00",
       "end": "2026-12-28T20:00"
      },
-     "checkedAt": "2026-12-22"
+     "checkedAt": "2026-12-23"
     },
     {
      "text": "Event-themed Field Research tasks will be available.",
@@ -110300,8 +111572,8 @@
      "end": "2027-01-16"
     },
     "imageReviewed": true,
-    "contentHash": "b6d7e3c9af07e459d15bc1fd19f6b1b535a7cbfa924c943036e86c61db16625a",
-    "revision": 12,
+    "contentHash": "c1de038aed4e10c6bcb9fd425e823220fa05d6daf544f2b37a21774513bbaae5",
+    "revision": 13,
     "amended": false,
     "native": false,
     "collection": "world-events"
@@ -110392,7 +111664,7 @@
       "start": "2027-01-16T14:00:00.000",
       "end": "2027-01-16T17:00:00.000"
      },
-     "checkedAt": "2026-12-22"
+     "checkedAt": "2026-12-23"
     },
     {
      "task": "Catch 5 Pokémon while in a Party",
@@ -110425,7 +111697,7 @@
       "start": "2027-01-16T14:00:00.000",
       "end": "2027-01-16T17:00:00.000"
      },
-     "checkedAt": "2026-12-22"
+     "checkedAt": "2026-12-23"
     },
     {
      "task": "Catch 50 Pokémon",
@@ -110458,7 +111730,7 @@
       "start": "2027-01-16T14:00:00.000",
       "end": "2027-01-16T17:00:00.000"
      },
-     "checkedAt": "2026-12-22"
+     "checkedAt": "2026-12-23"
     },
     {
      "text": "Check in at a Community Ambassador meetup to unlock Timed Research that rewards Charcadet encounters with a Special Background and premium items. Find a nearby meetup on the Pokémon GO event map .",
@@ -110725,8 +111997,8 @@
      "end": "2027-01-02"
     },
     "imageReviewed": true,
-    "contentHash": "19eb43cf785eb82235ac3b730e5e104c3f84e0b55b06abbc6036c84380b42518",
-    "revision": 12,
+    "contentHash": "91a9e15164c2cf9560c669b619e88ef2ee20701692e8f66a89ac8015804d2ccb",
+    "revision": 13,
     "amended": false,
     "native": false,
     "collection": "world-events"
@@ -110807,7 +112079,7 @@
       "start": "2027-01-02T14:00:00.000",
       "end": "2027-01-02T17:00:00.000"
      },
-     "checkedAt": "2026-12-22"
+     "checkedAt": "2026-12-23"
     },
     {
      "task": "Catch 5 Pokémon while in a Party",
@@ -110840,7 +112112,7 @@
       "start": "2027-01-02T14:00:00.000",
       "end": "2027-01-02T17:00:00.000"
      },
-     "checkedAt": "2026-12-22"
+     "checkedAt": "2026-12-23"
     },
     {
      "task": "Catch 50 Pokémon",
@@ -110873,7 +112145,7 @@
       "start": "2027-01-02T14:00:00.000",
       "end": "2027-01-02T17:00:00.000"
      },
-     "checkedAt": "2026-12-22"
+     "checkedAt": "2026-12-23"
     },
     {
      "text": "Event-themed Field Research can reward Stardust, Great Balls, Treecko encounters, and more. Some Treecko encounters may feature a Special Background.",
@@ -118676,7 +119948,7 @@
      "end": "2027-04-11"
     },
     "contentHash": "e8a9bcdb51ead694a9b4b4c1f18e8cdc33e8f4cbc20ab56ff7432fae2298b7ea",
-    "revision": 425,
+    "revision": 427,
     "amended": true,
     "native": false,
     "collection": "world-events"
@@ -121963,8 +123235,8 @@
      "end": "2026-12-28"
     },
     "imageReviewed": true,
-    "contentHash": "86b8db0b697126b52b2448efd30a873c3b50d1859a54d04a3dbbc6106d1a740d",
-    "revision": 8,
+    "contentHash": "cec38255b7ace535b30da04017a0728d7c255caa90a87e16a88984b1eaf3f502",
+    "revision": 9,
     "amended": false,
     "native": false,
     "collection": "world-events"
@@ -122081,7 +123353,7 @@
       "start": "2026-12-22T10:00",
       "end": "2026-12-28T20:00"
      },
-     "checkedAt": "2026-12-22"
+     "checkedAt": "2026-12-23"
     },
     {
      "task": "Power up Pokémon 15 times",
@@ -122112,7 +123384,7 @@
       "start": "2026-12-22T10:00",
       "end": "2026-12-28T20:00"
      },
-     "checkedAt": "2026-12-22"
+     "checkedAt": "2026-12-23"
     },
     {
      "task": "Send 5 Gifts to friends",
@@ -122152,7 +123424,7 @@
       "start": "2026-12-22T10:00",
       "end": "2026-12-28T20:00"
      },
-     "checkedAt": "2026-12-22"
+     "checkedAt": "2026-12-23"
     },
     {
      "task": "Spin 10 PokéStops or Gyms",
@@ -122199,7 +123471,7 @@
       "start": "2026-12-22T10:00",
       "end": "2026-12-28T20:00"
      },
-     "checkedAt": "2026-12-22"
+     "checkedAt": "2026-12-23"
     },
     {
      "task": "Win a raid",
@@ -122246,7 +123518,7 @@
       "start": "2026-12-22T10:00",
       "end": "2026-12-28T20:00"
      },
-     "checkedAt": "2026-12-22"
+     "checkedAt": "2026-12-23"
     },
     {
      "text": "Event-themed Field Research tasks will be available.",
@@ -128995,8 +130267,8 @@
      "end": "2026-12-28T20:00"
     },
     "imageReviewed": true,
-    "contentHash": "340623d7250b5ede895482c459f4590f6c8192661514ea78e3f744289faead57",
-    "revision": 5,
+    "contentHash": "d0980b21bb41cc7ddba67331236f8561957e905e2d02b033dc44f80c049011f8",
+    "revision": 6,
     "amended": false,
     "native": false,
     "collection": "events"
@@ -129118,7 +130390,7 @@
       "start": "2026-12-22T10:00",
       "end": "2026-12-28T20:00"
      },
-     "checkedAt": "2026-12-22"
+     "checkedAt": "2026-12-23"
     },
     {
      "task": "Power up Pokémon 15 times",
@@ -129149,7 +130421,7 @@
       "start": "2026-12-22T10:00",
       "end": "2026-12-28T20:00"
      },
-     "checkedAt": "2026-12-22"
+     "checkedAt": "2026-12-23"
     },
     {
      "task": "Send 5 Gifts to friends",
@@ -129189,7 +130461,7 @@
       "start": "2026-12-22T10:00",
       "end": "2026-12-28T20:00"
      },
-     "checkedAt": "2026-12-22"
+     "checkedAt": "2026-12-23"
     },
     {
      "task": "Spin 10 PokéStops or Gyms",
@@ -129236,7 +130508,7 @@
       "start": "2026-12-22T10:00",
       "end": "2026-12-28T20:00"
      },
-     "checkedAt": "2026-12-22"
+     "checkedAt": "2026-12-23"
     },
     {
      "task": "Win a raid",
@@ -129283,7 +130555,7 @@
       "start": "2026-12-22T10:00",
       "end": "2026-12-28T20:00"
      },
-     "checkedAt": "2026-12-22"
+     "checkedAt": "2026-12-23"
     },
     {
      "text": "Event-themed Field Research tasks will be available.",
@@ -138303,7 +139575,7 @@
   },
   {
    "collection": "world-events",
-   "records": 82
+   "records": 81
   },
   {
    "collection": "regional-events",

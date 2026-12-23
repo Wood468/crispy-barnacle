@@ -1,9 +1,9 @@
 {
- "runAt": "2026-12-22T19:41:23.417Z",
+ "runAt": "2026-12-23T00:00:00.998Z",
  "artworkCoverage": {
   "selected": 62,
-  "missing": 85,
-  "legacyUnattributed": 1,
+  "missing": 84,
+  "legacyUnattributed": 0,
   "bySource": {
    "Pokémon GO (official)": 44,
    "Leek Duck": 18
@@ -598,13 +598,6 @@
     "sources": [
      "https://leekduck.com/events/gbl-twilight-trails_great-league-mega-edition_ultra-league-mega-edition_master-league-mega-edition-split-3/"
     ]
-   },
-   {
-    "id": "leekduck:go-pass-november-2026",
-    "name": "GO Pass: November",
-    "sources": [
-     "https://pokemongohub.net/post/guide/go-pass-november-2026/"
-    ]
    }
   ]
  },
@@ -623,9 +616,9 @@
   }
  },
  "pagesRead": 80,
- "events": 148,
- "worldEvents": 84,
- "worldSnapshotUpdated": "2026-12-22T19:41:23.416Z",
+ "events": 146,
+ "worldEvents": 83,
+ "worldSnapshotUpdated": "2026-12-23T00:00:00.996Z",
  "worldIds": [
   "w-pokemon-fossil-museum-2026",
   "w-pok-mon-fossil-museum-2026",
@@ -697,7 +690,6 @@
   "w-gone-fishing",
   "w-pok-xciting-manila",
   "w-pok-mon-run-30-hong-kong",
-  "w-gigantamax-toxtricity-max-battle-day-leek-duck-pok",
   "w-max-battle-day-january",
   "w-super-mega-raid-day-january",
   "w-pok-mon-30th-anniversary-mall-exploration-sm-seasi",
@@ -848,11 +840,6 @@
    "source": "leekduck",
    "title": "Dynamax Alolan Sandshrew during Max Monday - Leek Duck | Pokémon GO News and Resources",
    "url": "https://leekduck.com/events/max-mondays-2026-12-21/"
-  },
-  {
-   "source": "leekduck",
-   "title": "Gigantamax Toxtricity Max Battle Day - Leek Duck | Pokémon GO News and Resources",
-   "url": "https://leekduck.com/events/gigantamax-toxtricity-max-battle-day-2027/"
   }
  ],
  "intl": {
@@ -1310,6 +1297,15 @@
      "researchPrograms": 0
     },
     {
+     "eventId": "leekduck:gigantamax-toxtricity-max-battle-day-2027",
+     "sourceUrls": [
+      "https://leekduck.com/events/gigantamax-toxtricity-max-battle-day-2027/"
+     ],
+     "benefits": 0,
+     "featuredMoves": 0,
+     "researchPrograms": 0
+    },
+    {
      "eventId": "leekduck:go-pass-january-2027",
      "sourceUrls": [
       "https://leekduck.com/events/go-pass-january-2027/"
@@ -1385,15 +1381,6 @@
      "eventId": "leekduck:max-mondays-2027-01-11",
      "sourceUrls": [
       "https://leekduck.com/events/max-mondays-2027-01-11/"
-     ],
-     "benefits": 0,
-     "featuredMoves": 0,
-     "researchPrograms": 0
-    },
-    {
-     "eventId": "leekduck:max-mondays-2027-01-18",
-     "sourceUrls": [
-      "https://leekduck.com/events/max-mondays-2027-01-18/"
      ],
      "benefits": 0,
      "featuredMoves": 0,
