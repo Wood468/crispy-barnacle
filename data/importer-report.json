@@ -1,5 +1,5 @@
 {
- "runAt": "2026-12-23T00:00:00.998Z",
+ "runAt": "2026-12-23T06:37:20.688Z",
  "artworkCoverage": {
   "selected": 62,
   "missing": 84,
@@ -618,7 +618,7 @@
  "pagesRead": 80,
  "events": 146,
  "worldEvents": 83,
- "worldSnapshotUpdated": "2026-12-23T00:00:00.996Z",
+ "worldSnapshotUpdated": "2026-12-23T06:37:20.686Z",
  "worldIds": [
   "w-pokemon-fossil-museum-2026",
   "w-pok-mon-fossil-museum-2026",
@@ -808,6 +808,11 @@
   },
   {
    "source": "official",
+   "title": "Get ready, Manila—PokéXciting! kicks off 2027 at SM Mall of Asia!",
+   "url": "https://pokemongo.com/news/event-manila-30th-anniversary-2027/"
+  },
+  {
+   "source": "official",
    "title": "Type: Null and Silvally arrive in Pokémon GO during Pokémon GO Tour: Alola!",
    "url": "https://pokemongo.com/news/type-null-and-silvally/"
   },
@@ -830,11 +835,6 @@
    "source": "official",
    "title": "A refreshed ticketing experience is here—just in time for Pokémon GO Tour: Alola!",
    "url": "https://pokemongo.com/news/live-events-ticketing-improvements-2026/"
-  },
-  {
-   "source": "official",
-   "title": "Notice Regarding Gameplay in Osaka During Pokémon GO Wild Area: Global",
-   "url": "https://pokemongo.com/news/gowildarea-global-2026-osaka-gameplay-update/"
   },
   {
    "source": "leekduck",

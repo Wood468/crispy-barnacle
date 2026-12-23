@@ -17334,7 +17334,7 @@
     },
     "imageReviewed": true,
     "contentHash": "9c1e84fa3e57a9dc254240da56abb3e0fe3ea75b86697d72cfd7a5408efad52a",
-    "revision": 456,
+    "revision": 458,
     "amended": true,
     "native": false,
     "collection": "events"
@@ -52242,7 +52242,7 @@
     },
     "imageReviewed": true,
     "contentHash": "5ef2469d0bea8fc2039b70990141252fa3192ca3c7909b2b4a02b856cb222a87",
-    "revision": 471,
+    "revision": 473,
     "amended": true,
     "native": false,
     "collection": "source-details"
@@ -119879,7 +119879,7 @@
    "lifecycle": "announced",
    "attendance": "in-person",
    "location": "Manila, Philippines (SM Mall of Asia surroundings)",
-   "image": null,
+   "image": "https://lh3.googleusercontent.com/JeRu4g5duzaVNIBOkkkNArX1ciAZ1n4QaB699nrXh4wuKXgs8UV16dsizwt0Ci9q15ksRq9150vamFJK2ulbT7Gt552-2UdFy86eLUA4Ag",
    "notes": [],
    "internalValidation": {
     "warnings": [],
@@ -119893,7 +119893,7 @@
      "start": "2027-01-23",
      "end": "2027-01-24"
     },
-    "contentHash": "1c7f6b40eae6fc8d4722e3dd690edf9a59b1e0b26ecb503540fd6d78879e681b",
+    "contentHash": "9d0e05c9183d703d8b0de7f91f17d1857b70eae56dafa9330565ecd4bc739b17",
     "revision": 1,
     "amended": false,
     "native": false,
@@ -119914,6 +119914,11 @@
     {
      "url": "https://pokemongo.com/news/event-apac-30th-anniversary-2026/",
      "name": "Event source"
+    },
+    {
+     "id": "official",
+     "name": "Pokémon GO (official)",
+     "url": "https://pokemongo.com/news/event-manila-30th-anniversary-2027/"
     }
    ],
    "pokemon": [],
@@ -119948,7 +119953,7 @@
      "end": "2027-04-11"
     },
     "contentHash": "e8a9bcdb51ead694a9b4b4c1f18e8cdc33e8f4cbc20ab56ff7432fae2298b7ea",
-    "revision": 427,
+    "revision": 429,
     "amended": true,
     "native": false,
     "collection": "world-events"
