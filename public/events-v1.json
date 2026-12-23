@@ -17334,7 +17334,7 @@
     },
     "imageReviewed": true,
     "contentHash": "9c1e84fa3e57a9dc254240da56abb3e0fe3ea75b86697d72cfd7a5408efad52a",
-    "revision": 458,
+    "revision": 460,
     "amended": true,
     "native": false,
     "collection": "events"
@@ -38082,7 +38082,7 @@
    "eventId": "leekduck:ho-oh-in-5-star-raid-battles-december-2026",
    "aliases": [],
    "family": "other",
-   "title": "Ho-Oh in 5-star Raid Battles",
+   "title": "Ho-Oh in 5-star Raid Battles - Leek Duck | Pokémon GO News and Resources",
    "dateText": "",
    "completeness": "partial",
    "lifecycle": "reference",
@@ -38104,18 +38104,12 @@
        "sources": [
         "leekduck"
        ],
-       "urls": [
-        "https://leekduck.com/events/ho-oh-in-5-star-raid-battles-december-2026/"
-       ],
        "status": "single"
       },
       {
        "text": "Raid bosses change at 6:00 a.m. local time.",
        "sources": [
         "leekduck"
-       ],
-       "urls": [
-        "https://leekduck.com/events/ho-oh-in-5-star-raid-battles-december-2026/"
        ],
        "status": "single"
       },
@@ -38124,8 +38118,12 @@
        "sources": [
         "leekduck"
        ],
-       "urls": [
-        "https://leekduck.com/events/ho-oh-in-5-star-raid-battles-december-2026/"
+       "status": "single"
+      },
+      {
+       "text": "Ho-Oh will be in five-star raid battles.",
+       "sources": [
+        "leekduck"
        ],
        "status": "single"
       }
@@ -38137,9 +38135,6 @@
        "text": "If you’re lucky, you may encounter a Shiny Ho-Oh.",
        "sources": [
         "leekduck"
-       ],
-       "urls": [
-        "https://leekduck.com/events/ho-oh-in-5-star-raid-battles-december-2026/"
        ],
        "status": "single"
       }
@@ -38153,9 +38148,6 @@
        "sources": [
         "leekduck"
        ],
-       "urls": [
-        "https://leekduck.com/events/ho-oh-in-5-star-raid-battles-december-2026/"
-       ],
        "status": "single"
       },
       {
@@ -38163,12 +38155,10 @@
        "sources": [
         "leekduck"
        ],
-       "urls": [
-        "https://leekduck.com/events/ho-oh-in-5-star-raid-battles-december-2026/"
-       ],
        "status": "single"
       }
-     ]
+     ],
+     "researchTasks": []
     },
     "info": [],
     "detailRefs": [
@@ -38179,8 +38169,8 @@
      "end": ""
     },
     "imageReviewed": true,
-    "contentHash": "cdc08f056608141a7f798757b91a8591e5330e089b2564396ba9286a4ed625e0",
-    "revision": 1,
+    "contentHash": "7525e6a1489357ee4d848e8b0786441a27279134aa54b531a5946f18c3905fe7",
+    "revision": 2,
     "amended": false,
     "native": false,
     "collection": "source-details"
@@ -43091,7 +43081,7 @@
    "eventId": "leekduck:mega-skarmory-in-mega-raids-december-2026",
    "aliases": [],
    "family": "other",
-   "title": "Mega Skarmory in Mega Raids",
+   "title": "Mega Skarmory in Mega Raids - Leek Duck | Pokémon GO News and Resources",
    "dateText": "",
    "completeness": "partial",
    "lifecycle": "reference",
@@ -43113,9 +43103,6 @@
        "sources": [
         "leekduck"
        ],
-       "urls": [
-        "https://leekduck.com/events/mega-skarmory-in-mega-raids-december-2026/"
-       ],
        "status": "single"
       },
       {
@@ -43123,18 +43110,12 @@
        "sources": [
         "leekduck"
        ],
-       "urls": [
-        "https://leekduck.com/events/mega-skarmory-in-mega-raids-december-2026/"
-       ],
        "status": "single"
       },
       {
        "text": "Mega Skarmory will be in Mega Raids.",
        "sources": [
         "leekduck"
-       ],
-       "urls": [
-        "https://leekduck.com/events/mega-skarmory-in-mega-raids-december-2026/"
        ],
        "status": "single"
       }
@@ -43146,9 +43127,6 @@
        "text": "If you’re lucky, you may encounter Shiny Skarmory.",
        "sources": [
         "leekduck"
-       ],
-       "urls": [
-        "https://leekduck.com/events/mega-skarmory-in-mega-raids-december-2026/"
        ],
        "status": "single"
       }
@@ -43162,12 +43140,10 @@
        "sources": [
         "leekduck"
        ],
-       "urls": [
-        "https://leekduck.com/events/mega-skarmory-in-mega-raids-december-2026/"
-       ],
        "status": "single"
       }
-     ]
+     ],
+     "researchTasks": []
     },
     "info": [],
     "detailRefs": [
@@ -43178,8 +43154,8 @@
      "end": ""
     },
     "imageReviewed": true,
-    "contentHash": "2be825f0302a0bc47a594c7b92929e7acf5ee45f3ff82f2fef6fcbee304c6550",
-    "revision": 1,
+    "contentHash": "90fbdf0fecaeee5adeee8281d106a2e35328f69a93341eeebd1be362f35a7dc0",
+    "revision": 2,
     "amended": false,
     "native": false,
     "collection": "source-details"
@@ -43357,6 +43333,131 @@
     "raid": [
      {
       "identityKey": "80:mega:none",
+      "method": "raid",
+      "activityId": "main",
+      "access": "unknown"
+     }
+    ]
+   }
+  },
+  {
+   "schemaVersion": 1,
+   "eventId": "leekduck:mega-steelix-in-mega-raids-january-2027",
+   "aliases": [],
+   "family": "other",
+   "title": "Mega Steelix in Mega Raids",
+   "dateText": "",
+   "completeness": "partial",
+   "lifecycle": "reference",
+   "attendance": "",
+   "location": null,
+   "image": null,
+   "notes": [],
+   "internalValidation": {
+    "warnings": [],
+    "lifecycleDeclared": true,
+    "highlights": [],
+    "conflicts": [],
+    "fields": {
+     "bonuses": [],
+     "featured": [],
+     "raids": [
+      {
+       "text": "Mega Steelix will appear in Mega Raids from January 27, 2027 through February 2, 2027.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/mega-steelix-in-mega-raids-january-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Raid bosses change at 6:00 a.m. local time.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/mega-steelix-in-mega-raids-january-2027/"
+       ],
+       "status": "single"
+      }
+     ],
+     "eggs": [],
+     "research": [],
+     "shiny": [
+      {
+       "text": "If you’re lucky, you may encounter Shiny Steelix.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/mega-steelix-in-mega-raids-january-2027/"
+       ],
+       "status": "single"
+      }
+     ],
+     "moves": [],
+     "costumes": [],
+     "tickets": [],
+     "dates": []
+    },
+    "info": [],
+    "detailRefs": [
+     "leekduck:mega-steelix-in-mega-raids-january-2027"
+    ],
+    "legacyDates": {
+     "start": "",
+     "end": ""
+    },
+    "imageReviewed": true,
+    "contentHash": "40261aca6fce109c1ddb4fd8b5d1163e64575cc704fff83752d360e1179af80a",
+    "revision": 1,
+    "amended": false,
+    "native": false,
+    "collection": "source-details"
+   },
+   "schedule": null,
+   "activities": [],
+   "bonuses": [],
+   "research": [],
+   "passes": [],
+   "tickets": [],
+   "sources": [
+    {
+     "id": "leekduck",
+     "name": "Leek Duck",
+     "trust": "community",
+     "url": "https://leekduck.com/events/mega-steelix-in-mega-raids-january-2027/"
+    }
+   ],
+   "pokemon": [
+    {
+     "key": "208:mega:none",
+     "speciesId": "208",
+     "formId": "mega",
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Mega Steelix",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Mega Steelix"
+    }
+   ],
+   "encounters": [
+    {
+     "identityKey": "208:mega:none",
+     "method": "raid",
+     "activityId": "main",
+     "access": "unknown"
+    }
+   ],
+   "groups": {
+    "raid": [
+     {
+      "identityKey": "208:mega:none",
       "method": "raid",
       "activityId": "main",
       "access": "unknown"
@@ -52242,7 +52343,7 @@
     },
     "imageReviewed": true,
     "contentHash": "5ef2469d0bea8fc2039b70990141252fa3192ca3c7909b2b4a02b856cb222a87",
-    "revision": 473,
+    "revision": 475,
     "amended": true,
     "native": false,
     "collection": "source-details"
@@ -75826,18 +75927,12 @@
        "sources": [
         "leekduck"
        ],
-       "urls": [
-        "https://leekduck.com/events/ho-oh-in-5-star-raid-battles-december-2026/"
-       ],
        "status": "single"
       },
       {
        "text": "Raid bosses change at 6:00 a.m. local time.",
        "sources": [
         "leekduck"
-       ],
-       "urls": [
-        "https://leekduck.com/events/ho-oh-in-5-star-raid-battles-december-2026/"
        ],
        "status": "single"
       },
@@ -75846,8 +75941,12 @@
        "sources": [
         "leekduck"
        ],
-       "urls": [
-        "https://leekduck.com/events/ho-oh-in-5-star-raid-battles-december-2026/"
+       "status": "single"
+      },
+      {
+       "text": "Ho-Oh will be in five-star raid battles.",
+       "sources": [
+        "leekduck"
        ],
        "status": "single"
       }
@@ -75859,9 +75958,6 @@
        "text": "If you’re lucky, you may encounter a Shiny Ho-Oh.",
        "sources": [
         "leekduck"
-       ],
-       "urls": [
-        "https://leekduck.com/events/ho-oh-in-5-star-raid-battles-december-2026/"
        ],
        "status": "single"
       }
@@ -75875,9 +75971,6 @@
        "sources": [
         "leekduck"
        ],
-       "urls": [
-        "https://leekduck.com/events/ho-oh-in-5-star-raid-battles-december-2026/"
-       ],
        "status": "single"
       },
       {
@@ -75885,12 +75978,10 @@
        "sources": [
         "leekduck"
        ],
-       "urls": [
-        "https://leekduck.com/events/ho-oh-in-5-star-raid-battles-december-2026/"
-       ],
        "status": "single"
       }
-     ]
+     ],
+     "researchTasks": []
     },
     "info": [],
     "detailRefs": [],
@@ -111365,6 +111456,159 @@
   },
   {
    "schemaVersion": 1,
+   "eventId": "w-ho-oh-in-5-star-raid-battles-leek-duck-pok-mon-go-",
+   "aliases": [],
+   "family": "other",
+   "title": "Ho-Oh in 5-star Raid Battles - Leek Duck | Pokémon GO News and Resources",
+   "dateText": "",
+   "completeness": "partial",
+   "lifecycle": "announced",
+   "attendance": "",
+   "location": null,
+   "image": null,
+   "notes": [],
+   "internalValidation": {
+    "warnings": [],
+    "lifecycleDeclared": false,
+    "highlights": [],
+    "conflicts": [],
+    "fields": {
+     "bonuses": [],
+     "featured": [],
+     "raids": [
+      {
+       "text": "Ho-Oh will be in five-star raid battles from December 16, 2026 to December 22, 2026.",
+       "sources": [
+        "leekduck"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Raid bosses change at 6:00 a.m. local time.",
+       "sources": [
+        "leekduck"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "There will also be a Raid Hour featuring Ho-Oh from 6:00 p.m. to 7:00 p.m. local time on December 16.",
+       "sources": [
+        "leekduck"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Ho-Oh will be in five-star raid battles.",
+       "sources": [
+        "leekduck"
+       ],
+       "status": "single"
+      }
+     ],
+     "eggs": [],
+     "research": [],
+     "shiny": [
+      {
+       "text": "If you’re lucky, you may encounter a Shiny Ho-Oh.",
+       "sources": [
+        "leekduck"
+       ],
+       "status": "single"
+      }
+     ],
+     "moves": [],
+     "costumes": [],
+     "tickets": [],
+     "dates": [
+      {
+       "text": "Ho-Oh will be in five-star raid battles from December 16, 2026 to December 22, 2026.",
+       "sources": [
+        "leekduck"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "There will also be a Raid Hour featuring Ho-Oh from 6:00 p.m. to 7:00 p.m. local time on December 16.",
+       "sources": [
+        "leekduck"
+       ],
+       "status": "single"
+      }
+     ],
+     "researchTasks": []
+    },
+    "info": [],
+    "detailRefs": [],
+    "legacyDates": {
+     "start": "2026-12-16",
+     "end": "2026-12-22"
+    },
+    "imageReviewed": true,
+    "contentHash": "1223f534e0e6adde605391be5f1c358f10457aec6c6083ad55310c4d2d37c6ec",
+    "revision": 1,
+    "amended": false,
+    "native": false,
+    "collection": "world-events"
+   },
+   "schedule": null,
+   "activities": [],
+   "bonuses": [],
+   "research": [],
+   "passes": [],
+   "tickets": [],
+   "sources": [
+    {
+     "id": "leekduck",
+     "name": "Leek Duck",
+     "url": "https://leekduck.com/events/ho-oh-in-5-star-raid-battles-december-2026/"
+    },
+    {
+     "id": "leekduck",
+     "name": "Leek Duck",
+     "trust": "community",
+     "url": "https://leekduck.com/events/ho-oh-in-5-star-raid-battles-december-2026/"
+    },
+    {
+     "url": "https://leekduck.com/events/ho-oh-in-5-star-raid-battles-december-2026/",
+     "name": "Event source"
+    }
+   ],
+   "pokemon": [
+    {
+     "key": "250:base:none",
+     "speciesId": "250",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Ho-Oh",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Ho-Oh"
+    }
+   ],
+   "encounters": [
+    {
+     "identityKey": "250:base:none",
+     "method": "raid",
+     "activityId": "main",
+     "access": "unknown"
+    }
+   ],
+   "groups": {
+    "raid": [
+     {
+      "identityKey": "250:base:none",
+      "method": "raid",
+      "activityId": "main",
+      "access": "unknown"
+     }
+    ]
+   }
+  },
+  {
+   "schemaVersion": 1,
    "eventId": "w-january-communityday2027",
    "aliases": [],
    "family": "community-day",
@@ -113844,6 +114088,145 @@
     "raid": [
      {
       "identityKey": "302:mega:none",
+      "method": "raid",
+      "activityId": "main",
+      "access": "unknown"
+     }
+    ]
+   }
+  },
+  {
+   "schemaVersion": 1,
+   "eventId": "w-mega-skarmory-in-mega-raids-leek-duck-pok-mon-go-n",
+   "aliases": [],
+   "family": "other",
+   "title": "Mega Skarmory in Mega Raids - Leek Duck | Pokémon GO News and Resources",
+   "dateText": "",
+   "completeness": "partial",
+   "lifecycle": "announced",
+   "attendance": "",
+   "location": null,
+   "image": null,
+   "notes": [],
+   "internalValidation": {
+    "warnings": [],
+    "lifecycleDeclared": false,
+    "highlights": [],
+    "conflicts": [],
+    "fields": {
+     "bonuses": [],
+     "featured": [],
+     "raids": [
+      {
+       "text": "Mega Skarmory will be in Mega Raids from December 16, 2026 at 6 am to December 22, 2026 at 10 pm local time.",
+       "sources": [
+        "leekduck"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Raid bosses change at 6:00 a.m. local time.",
+       "sources": [
+        "leekduck"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Mega Skarmory will be in Mega Raids.",
+       "sources": [
+        "leekduck"
+       ],
+       "status": "single"
+      }
+     ],
+     "eggs": [],
+     "research": [],
+     "shiny": [
+      {
+       "text": "If you’re lucky, you may encounter Shiny Skarmory.",
+       "sources": [
+        "leekduck"
+       ],
+       "status": "single"
+      }
+     ],
+     "moves": [],
+     "costumes": [],
+     "tickets": [],
+     "dates": [
+      {
+       "text": "Mega Skarmory will be in Mega Raids from December 16, 2026 at 6 am to December 22, 2026 at 10 pm local time.",
+       "sources": [
+        "leekduck"
+       ],
+       "status": "single"
+      }
+     ],
+     "researchTasks": []
+    },
+    "info": [],
+    "detailRefs": [],
+    "legacyDates": {
+     "start": "2026-12-16",
+     "end": "2026-12-22"
+    },
+    "imageReviewed": true,
+    "contentHash": "0de65a2e6ff2ef0d8b714a0cb8e209b00c2cdf6c53ce7837f034fa77f0e95f23",
+    "revision": 1,
+    "amended": false,
+    "native": false,
+    "collection": "world-events"
+   },
+   "schedule": null,
+   "activities": [],
+   "bonuses": [],
+   "research": [],
+   "passes": [],
+   "tickets": [],
+   "sources": [
+    {
+     "id": "leekduck",
+     "name": "Leek Duck",
+     "url": "https://leekduck.com/events/mega-skarmory-in-mega-raids-december-2026/"
+    },
+    {
+     "id": "leekduck",
+     "name": "Leek Duck",
+     "trust": "community",
+     "url": "https://leekduck.com/events/mega-skarmory-in-mega-raids-december-2026/"
+    },
+    {
+     "url": "https://leekduck.com/events/mega-skarmory-in-mega-raids-december-2026/",
+     "name": "Event source"
+    }
+   ],
+   "pokemon": [
+    {
+     "key": "227:mega:none",
+     "speciesId": "227",
+     "formId": "mega",
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Mega Skarmory",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Mega Skarmory"
+    }
+   ],
+   "encounters": [
+    {
+     "identityKey": "227:mega:none",
+     "method": "raid",
+     "activityId": "main",
+     "access": "unknown"
+    }
+   ],
+   "groups": {
+    "raid": [
+     {
+      "identityKey": "227:mega:none",
       "method": "raid",
       "activityId": "main",
       "access": "unknown"
@@ -119953,7 +120336,7 @@
      "end": "2027-04-11"
     },
     "contentHash": "e8a9bcdb51ead694a9b4b4c1f18e8cdc33e8f4cbc20ab56ff7432fae2298b7ea",
-    "revision": 429,
+    "revision": 431,
     "amended": true,
     "native": false,
     "collection": "world-events"
@@ -139580,7 +139963,7 @@
   },
   {
    "collection": "world-events",
-   "records": 81
+   "records": 83
   },
   {
    "collection": "regional-events",
