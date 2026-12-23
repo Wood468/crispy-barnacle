@@ -1,17 +1,15 @@
 {
  "alerted": [
-  "g47ix-infographics.yml",
-  "store-watch.yml"
+  "discord_sync.yml"
  ],
  "alertAt": {
-  "g47ix-infographics.yml": "2026-12-23T14:27:13.886Z",
-  "store-watch.yml": "2026-12-23T14:27:14.389Z"
+  "discord_sync.yml": "2026-12-23T17:18:49.323Z"
  },
  "unmatched": [],
  "aiAlertAt": {},
  "criticalIncident": null,
  "healthDigest": null,
- "parityProblemSince": "2026-12-23T14:27:14.936Z",
+ "parityProblemSince": null,
  "recoveryDispatchAt": {
   "source-watch.yml": "2026-12-22T08:56:04.121Z",
   "event-importer.yml": "2026-12-22T16:48:10.456Z",
