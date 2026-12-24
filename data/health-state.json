@@ -5,7 +5,7 @@
  "aiAlertAt": {},
  "criticalIncident": null,
  "healthDigest": null,
- "parityProblemSince": "2026-12-24T00:58:03.574Z",
+ "parityProblemSince": null,
  "recoveryDispatchAt": {
   "source-watch.yml": "2026-12-23T17:58:24.598Z",
   "event-importer.yml": "2026-12-23T19:00:20.474Z",

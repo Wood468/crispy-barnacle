@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T00:58:04.140Z",
+ "updated": "2026-12-24T01:29:26.860Z",
  "jobs": [
   {
    "id": "event-importer.yml",
@@ -12,7 +12,7 @@
    "id": "source-watch.yml",
    "name": "Source feed watcher",
    "everyH": 3,
-   "lastSuccess": "2026-12-23T18:59:41.000Z",
+   "lastSuccess": "2026-12-24T01:28:59.000Z",
    "state": "fresh"
   },
   {
