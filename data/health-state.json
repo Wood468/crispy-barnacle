@@ -1,14 +1,20 @@
 {
- "alerted": [],
- "alertAt": {},
+ "alerted": [
+  "store-watch.yml",
+  "discord_sync.yml"
+ ],
+ "alertAt": {
+  "store-watch.yml": "2026-12-24T07:57:21.737Z",
+  "discord_sync.yml": "2026-12-24T07:57:22.529Z"
+ },
  "unmatched": [],
  "aiAlertAt": {},
  "criticalIncident": null,
  "healthDigest": null,
- "parityProblemSince": null,
+ "parityProblemSince": "2026-12-24T07:57:22.966Z",
  "recoveryDispatchAt": {
   "source-watch.yml": "2026-12-23T17:58:24.598Z",
   "event-importer.yml": "2026-12-23T19:00:20.474Z",
-  "store-watch.yml": "2026-12-23T14:27:11.584Z"
+  "store-watch.yml": "2026-12-24T07:57:18.175Z"
  }
 }
