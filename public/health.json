@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T18:45:08.045Z",
+ "updated": "2026-12-24T18:45:53.191Z",
  "jobs": [
   {
    "id": "event-importer.yml",
@@ -83,7 +83,7 @@
    "id": "store-snapshot-age",
    "name": "Store snapshot age",
    "everyH": 24,
-   "lastSuccess": "2026-12-24T16:00:06.633Z",
+   "lastSuccess": "2026-12-24T18:44:51.443Z",
    "state": "fresh"
   },
   {
