@@ -17334,7 +17334,7 @@
     },
     "imageReviewed": true,
     "contentHash": "9c1e84fa3e57a9dc254240da56abb3e0fe3ea75b86697d72cfd7a5408efad52a",
-    "revision": 468,
+    "revision": 470,
     "amended": true,
     "native": false,
     "collection": "events"
@@ -52343,7 +52343,7 @@
     },
     "imageReviewed": true,
     "contentHash": "5ef2469d0bea8fc2039b70990141252fa3192ca3c7909b2b4a02b856cb222a87",
-    "revision": 483,
+    "revision": 485,
     "amended": true,
     "native": false,
     "collection": "source-details"
@@ -56862,6 +56862,152 @@
     "raid": [
      {
       "identityKey": "895:base:none",
+      "method": "raid",
+      "activityId": "main",
+      "access": "unknown"
+     }
+    ]
+   }
+  },
+  {
+   "schemaVersion": 1,
+   "eventId": "leekduck:reshiram-in-5-star-raid-battles-january-2027",
+   "aliases": [],
+   "family": "other",
+   "title": "Reshiram in 5-star Raid Battles",
+   "dateText": "",
+   "completeness": "partial",
+   "lifecycle": "reference",
+   "attendance": "",
+   "location": null,
+   "image": null,
+   "notes": [],
+   "internalValidation": {
+    "warnings": [],
+    "lifecycleDeclared": true,
+    "highlights": [],
+    "conflicts": [],
+    "fields": {
+     "bonuses": [],
+     "featured": [],
+     "raids": [
+      {
+       "text": "Reshiram will appear in five-star raid battles from January 27, 2027 through February 2, 2027.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/reshiram-in-5-star-raid-battles-january-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Raid bosses change at 6:00 a.m. local time.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/reshiram-in-5-star-raid-battles-january-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Reshiram Raid Hour will take place on January 27 from 6:00 p.m. to 7:00 p.m. local time.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/reshiram-in-5-star-raid-battles-january-2027/"
+       ],
+       "status": "single"
+      }
+     ],
+     "eggs": [],
+     "research": [],
+     "shiny": [
+      {
+       "text": "If you’re lucky, you may encounter Shiny Reshiram.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/reshiram-in-5-star-raid-battles-january-2027/"
+       ],
+       "status": "single"
+      }
+     ],
+     "moves": [],
+     "costumes": [],
+     "tickets": [],
+     "dates": [
+      {
+       "text": "Reshiram Raid Hour will take place on January 27 from 6:00 p.m. to 7:00 p.m. local time.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/reshiram-in-5-star-raid-battles-january-2027/"
+       ],
+       "status": "single"
+      }
+     ]
+    },
+    "info": [],
+    "detailRefs": [
+     "leekduck:reshiram-in-5-star-raid-battles-january-2027"
+    ],
+    "legacyDates": {
+     "start": "",
+     "end": ""
+    },
+    "imageReviewed": true,
+    "contentHash": "3d6d6f0f5cfc16cf5a429e04d8be790be18e17e6fde3b7ee54fca62910771382",
+    "revision": 1,
+    "amended": false,
+    "native": false,
+    "collection": "source-details"
+   },
+   "schedule": null,
+   "activities": [],
+   "bonuses": [],
+   "research": [],
+   "passes": [],
+   "tickets": [],
+   "sources": [
+    {
+     "id": "leekduck",
+     "name": "Leek Duck",
+     "trust": "community",
+     "url": "https://leekduck.com/events/reshiram-in-5-star-raid-battles-january-2027/"
+    }
+   ],
+   "pokemon": [
+    {
+     "key": "643:base:none",
+     "speciesId": "643",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Reshiram",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Reshiram"
+    }
+   ],
+   "encounters": [
+    {
+     "identityKey": "643:base:none",
+     "method": "raid",
+     "activityId": "main",
+     "access": "unknown"
+    }
+   ],
+   "groups": {
+    "raid": [
+     {
+      "identityKey": "643:base:none",
       "method": "raid",
       "activityId": "main",
       "access": "unknown"
@@ -76537,144 +76683,7 @@
     "lifecycleDeclared": false,
     "highlights": [],
     "conflicts": [],
-    "fields": {
-     "bonuses": [
-      {
-       "text": "2× Candy from hatching Eggs*",
-       "sources": [
-        "official"
-       ],
-       "status": "official"
-      },
-      {
-       "text": "1/2 Egg Hatch Distance*",
-       "sources": [
-        "official"
-       ],
-       "status": "official"
-      },
-      {
-       "text": "Increased chance of hatching Shiny Sandile",
-       "sources": [
-        "official"
-       ],
-       "status": "official"
-      },
-      {
-       "text": "Increased chance of receiving 2 km Eggs from spinning PokéStops",
-       "sources": [
-        "official"
-       ],
-       "status": "official"
-      }
-     ],
-     "featured": [
-      {
-       "text": "Sandile will hatch much more frequently from 2 km Eggs. You’ll also have an increased chance of hatching Shiny Sandile!",
-       "sources": [
-        "official"
-       ],
-       "status": "official"
-      }
-     ],
-     "raids": [],
-     "eggs": [
-      {
-       "text": "Saturday, October 17, 2026, from 11:00 a.m. to 5:00 p.m. local time",
-       "sources": [
-        "official"
-       ],
-       "status": "official"
-      }
-     ],
-     "research": [
-      {
-       "text": "Event-exclusive Timed Research awarding an Incubator and XP will be available at no cost!",
-       "sources": [
-        "official"
-       ],
-       "status": "official"
-      },
-      {
-       "text": "Please note that Timed Research expires. The tasks associated with Timed Research must be completed and their rewards must be claimed before Saturday, October 17, 2026, at 5:00 p.m. local time.",
-       "sources": [
-        "official"
-       ],
-       "status": "official"
-      },
-      {
-       "text": "For US$1.99 (or the equivalent pricing tier in your local currency), you’ll be able to access event-exclusive Timed Research. Purchasing this ticket will also grant the following bonus during Sandile Hatch Day.",
-       "sources": [
-        "official"
-       ],
-       "status": "official"
-      },
-      {
-       "text": "1/4 Egg Hatch Distance*",
-       "sources": [
-        "official"
-       ],
-       "status": "official"
-      },
-      {
-       "text": "This paid Timed Research will challenge you to earn Stardust and explore 1 km to earn the following items.",
-       "sources": [
-        "official"
-       ],
-       "status": "official"
-      },
-      {
-       "text": "One Star Piece",
-       "sources": [
-        "official"
-       ],
-       "status": "official"
-      },
-      {
-       "text": "Two Super Incubators",
-       "sources": [
-        "official"
-       ],
-       "status": "official"
-      },
-      {
-       "text": "Availability of event tickets may vary by region.",
-       "sources": [
-        "official"
-       ],
-       "status": "official"
-      }
-     ],
-     "shiny": [
-      {
-       "text": "Sandile will hatch much more frequently from 2 km Eggs. You’ll also have an increased chance of hatching Shiny Sandile!",
-       "sources": [
-        "official"
-       ],
-       "status": "official"
-      }
-     ],
-     "moves": [],
-     "costumes": [],
-     "tickets": [
-      {
-       "text": "For US$1.99 (or the equivalent pricing tier in your local currency), you’ll be able to access event-exclusive Timed Research. Purchasing this ticket will also grant the following bonus during Sandile Hatch Day.",
-       "sources": [
-        "official"
-       ],
-       "status": "official"
-      }
-     ],
-     "dates": [
-      {
-       "text": "Saturday, October 17, 2026, from 11:00 a.m. to 5:00 p.m. local time",
-       "sources": [
-        "official"
-       ],
-       "status": "official"
-      }
-     ]
-    },
+    "fields": {},
     "info": [],
     "detailRefs": [],
     "legacyDates": {
@@ -76682,8 +76691,8 @@
      "end": "2026-10-17T17:00"
     },
     "imageReviewed": true,
-    "contentHash": "6691cee32c1bfe3780141bbfa6d71d5901bd50f5996ab2ec9e4ae9910f95feef",
-    "revision": 5,
+    "contentHash": "3e426320111f9486b7859b8b964f1a549dc42c6aefa9a7b0ff541a9192542316",
+    "revision": 6,
     "amended": false,
     "native": false,
     "collection": "events"
@@ -76694,35 +76703,7 @@
     "More Sandile from 2 km eggs",
     "2x Hatch Candy",
     "Half egg hatch distance",
-    "Boosted shiny odds",
-    {
-     "text": "2× Candy from hatching Eggs*",
-     "sources": [
-      "official"
-     ],
-     "status": "official"
-    },
-    {
-     "text": "1/2 Egg Hatch Distance*",
-     "sources": [
-      "official"
-     ],
-     "status": "official"
-    },
-    {
-     "text": "Increased chance of hatching Shiny Sandile",
-     "sources": [
-      "official"
-     ],
-     "status": "official"
-    },
-    {
-     "text": "Increased chance of receiving 2 km Eggs from spinning PokéStops",
-     "sources": [
-      "official"
-     ],
-     "status": "official"
-    }
+    "Boosted shiny odds"
    ],
    "research": [
     {
@@ -120321,7 +120302,7 @@
      "end": "2027-04-11"
     },
     "contentHash": "e8a9bcdb51ead694a9b4b4c1f18e8cdc33e8f4cbc20ab56ff7432fae2298b7ea",
-    "revision": 439,
+    "revision": 441,
     "amended": true,
     "native": false,
     "collection": "world-events"
@@ -139948,7 +139929,7 @@
   },
   {
    "collection": "world-events",
-   "records": 83
+   "records": 81
   },
   {
    "collection": "regional-events",
