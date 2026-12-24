@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T10:24:10.699Z",
+ "updated": "2026-12-24T18:44:32.828Z",
  "status": [
   {
    "id": "hub",
@@ -22,7 +22,7 @@
    "items": 0
   }
  ],
- "gaps": 6,
+ "gaps": 5,
  "items": [
   {
    "source": "hub",
@@ -103,16 +103,16 @@
   {
    "source": "hub",
    "trust": "community",
-   "title": "Treecko Community Day Classic (January 2027)",
-   "link": "https://pokemongohub.net/post/event/treecko-community-day-classic-january-2027/",
-   "date": "2026-12-14T09:22:07.000Z",
-   "summary": "Pokémon GO January 2027 Community Day Classic features Treecko, the Wood Gecko Pokémon! It returns with its exclusive move, Frenzy Plant, for Sceptile. Join the event on Saturday, January 2, 2027, fro",
+   "title": "Pokémon GO Holiday Gift Timed Research Tasks and Rewards",
+   "link": "https://pokemongohub.net/post/news/pokemon-go-holiday-gift-timed-research-2026/",
+   "date": "2026-12-24T18:05:11.000Z",
+   "summary": "Trainers, log in to Pokémon GO on Friday, December 25, 2026 to receive a free Holiday Gift Timed Research featuring Delibird wearing a holiday ribbon, Sudowoodo wearing holiday attire, and Rolycoly! A",
    "pokemon": [
-    "Treecko"
+    "Sudowoodo",
+    "Delibird",
+    "Rolycoly"
    ],
-   "notInOurData": [
-    "Treecko"
-   ]
+   "notInOurData": []
   },
   {
    "source": "hub",
