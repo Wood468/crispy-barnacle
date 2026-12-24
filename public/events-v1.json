@@ -17334,7 +17334,7 @@
     },
     "imageReviewed": true,
     "contentHash": "9c1e84fa3e57a9dc254240da56abb3e0fe3ea75b86697d72cfd7a5408efad52a",
-    "revision": 470,
+    "revision": 472,
     "amended": true,
     "native": false,
     "collection": "events"
@@ -25898,7 +25898,7 @@
        "status": "single"
       },
       {
-       "text": "Complete the research and claim your rewards by Monday, December 28, 2026, at 8:00 p.m. local time .",
+       "text": "All five tasks are already complete. Claim the five rewards to unlock an encounter with Rolycoly. Claim all rewards by Monday, December 28, 2026, at 8:00 p.m. local time .",
        "sources": [
         "leekduck"
        ],
@@ -25934,8 +25934,8 @@
      "end": "2026-12-28T20:00"
     },
     "imageReviewed": true,
-    "contentHash": "b14455009790d4ccc81ee3d732eab57d34cf932cc09ceebe69398f03de60ae14",
-    "revision": 1,
+    "contentHash": "43af5f062f47edfd93f8455442c2b43c782dd5892faa4a2061c4ff9087142615",
+    "revision": 2,
     "amended": false,
     "native": false,
     "collection": "events"
@@ -25955,7 +25955,7 @@
      "status": "single"
     },
     {
-     "text": "Complete the research and claim your rewards by Monday, December 28, 2026, at 8:00 p.m. local time .",
+     "text": "All five tasks are already complete. Claim the five rewards to unlock an encounter with Rolycoly. Claim all rewards by Monday, December 28, 2026, at 8:00 p.m. local time .",
      "sources": [
       "leekduck"
      ],
@@ -52343,7 +52343,7 @@
     },
     "imageReviewed": true,
     "contentHash": "5ef2469d0bea8fc2039b70990141252fa3192ca3c7909b2b4a02b856cb222a87",
-    "revision": 485,
+    "revision": 487,
     "amended": true,
     "native": false,
     "collection": "source-details"
@@ -85329,7 +85329,7 @@
        "status": "single"
       },
       {
-       "text": "Log in on Friday, December 25 to receive the Holiday Gift Timed Research .",
+       "text": "Log in on Friday, December 25 to receive the Holiday Gift Timed Research . All five tasks are already complete. Claim your rewards by Monday, December 28, at 8:00 p.m. local time .",
        "sources": [
         "leekduck"
        ],
@@ -120302,7 +120302,7 @@
      "end": "2027-04-11"
     },
     "contentHash": "e8a9bcdb51ead694a9b4b4c1f18e8cdc33e8f4cbc20ab56ff7432fae2298b7ea",
-    "revision": 441,
+    "revision": 443,
     "amended": true,
     "native": false,
     "collection": "world-events"
@@ -123571,7 +123571,7 @@
        "status": "single"
       },
       {
-       "text": "Log in on Friday, December 25 to receive the Holiday Gift Timed Research .",
+       "text": "Log in on Friday, December 25 to receive the Holiday Gift Timed Research . All five tasks are already complete. Claim your rewards by Monday, December 28, at 8:00 p.m. local time .",
        "sources": [
         "leekduck"
        ],
@@ -130600,7 +130600,7 @@
        "status": "single"
       },
       {
-       "text": "Log in on Friday, December 25 to receive the Holiday Gift Timed Research .",
+       "text": "Log in on Friday, December 25 to receive the Holiday Gift Timed Research . All five tasks are already complete. Claim your rewards by Monday, December 28, at 8:00 p.m. local time .",
        "sources": [
         "leekduck"
        ],
