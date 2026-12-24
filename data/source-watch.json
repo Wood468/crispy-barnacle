@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-23T17:58:42.637Z",
+ "updated": "2026-12-24T01:28:52.962Z",
  "status": [
   {
    "id": "hub",
    "state": "ok",
-   "items": 10
+   "items": 11
   },
   {
    "id": "miners-assets",
@@ -113,6 +113,18 @@
    "notInOurData": [
     "Treecko"
    ]
+  },
+  {
+   "source": "hub",
+   "trust": "community",
+   "title": "Is Ice Beam+ Mega Glalie Worth it for Pokémon GO PvE",
+   "link": "https://pokemongohub.net/post/meta/is-ice-beam-mega-glalie-worth-it-for-pokemon-go-pve/",
+   "date": "2026-12-23T21:32:24.000Z",
+   "summary": "Hello Trainers! Pokémon GO&#8217;s annual Winter Holiday 2026 Event has started. The headline for raiders, along with the various costume Pokémon, is Mega Glalie. Trainers can now raise its Mega Level",
+   "pokemon": [
+    "Glalie"
+   ],
+   "notInOurData": []
   },
   {
    "source": "hub",
