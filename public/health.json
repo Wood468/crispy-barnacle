@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T19:51:34.109Z",
+ "updated": "2026-12-25T20:40:03.554Z",
  "jobs": [
   {
    "id": "event-importer.yml",
@@ -75,7 +75,7 @@
    "id": "worker-cron",
    "name": "Worker hourly jobs",
    "everyH": 1,
-   "lastSuccess": "2026-12-25T19:30:46.564Z",
+   "lastSuccess": "2026-12-25T20:30:47.811Z",
    "state": "fresh",
    "detail": "Discord forwarding: nothing new"
   },
