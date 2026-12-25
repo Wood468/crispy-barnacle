@@ -1,8 +1,8 @@
 {
- "runAt": "2026-12-24T21:38:54.373Z",
+ "runAt": "2026-12-25T06:04:15.195Z",
  "artworkCoverage": {
   "selected": 61,
-  "missing": 85,
+  "missing": 84,
   "legacyUnattributed": 0,
   "bySource": {
    "Pokémon GO (official)": 43,
@@ -598,13 +598,6 @@
     "sources": [
      "https://leekduck.com/events/shadow-tornadus-incarnate-forme-in-shadow-raids-november-4-2026/"
     ]
-   },
-   {
-    "id": "hub:pokemon-go-wild-area-mexico-city-additional-details-maps-in-person-activities-notable-trainers-etc",
-    "name": "Pokémon GO Wild Area: Mexico City - Additional Details, Maps, In-Person Activities, Notable Trainers etc",
-    "sources": [
-     "https://pokemongohub.net/post/event/pokemon-go-wild-area-mexico-city-additional-details-maps-in-person-activities-notable-trainers-etc/"
-    ]
    }
   ]
  },
@@ -623,9 +616,9 @@
   }
  },
  "pagesRead": 80,
- "events": 146,
+ "events": 145,
  "worldEvents": 83,
- "worldSnapshotUpdated": "2026-12-24T21:38:54.372Z",
+ "worldSnapshotUpdated": "2026-12-25T06:04:15.194Z",
  "worldIds": [
   "w-pokemon-fossil-museum-2026",
   "w-pok-mon-fossil-museum-2026",
