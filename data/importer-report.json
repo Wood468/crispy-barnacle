@@ -1,5 +1,5 @@
 {
- "runAt": "2026-12-25T16:54:29.040Z",
+ "runAt": "2026-12-25T22:14:04.452Z",
  "artworkCoverage": {
   "selected": 61,
   "missing": 81,
@@ -241,10 +241,10 @@
     ]
    },
    {
-    "id": "leekduck:raidhour20261223",
-    "name": "Lugia Raid Hour - Leek Duck | Pokémon GO News and Resources",
+    "id": "leekduck:raid-day-february-2027",
+    "name": "Raid Day",
     "sources": [
-     "https://leekduck.com/events/raidhour20261223/"
+     "https://leekduck.com/events/raid-day-february-2027/"
     ]
    },
    {
@@ -252,6 +252,13 @@
     "name": "Delibird Spotlight Hour - Leek Duck | Pokémon GO News and Resources",
     "sources": [
      "https://leekduck.com/events/pokemonspotlighthour2026-12-24/"
+    ]
+   },
+   {
+    "id": "leekduck:raidhour20261223",
+    "name": "Lugia Raid Hour - Leek Duck | Pokémon GO News and Resources",
+    "sources": [
+     "https://leekduck.com/events/raidhour20261223/"
     ]
    },
    {
@@ -336,13 +343,6 @@
     "name": "Get ready for Pokémon GO Wild Area 2026: Global Community meetups in the Asia-Pacific region!",
     "sources": [
      "https://pokemongo.com/news/community-meetups-go-wild-area-2026-details-asia-pacific/"
-    ]
-   },
-   {
-    "id": "leekduck:raid-day-february-2027",
-    "name": "Raid Day",
-    "sources": [
-     "https://leekduck.com/events/raid-day-february-2027/"
     ]
    },
    {
@@ -586,7 +586,7 @@
    "error": ""
   },
   "leekduck": {
-   "listed": 60,
+   "listed": 59,
    "error": ""
   },
   "hub": {
@@ -597,7 +597,7 @@
  "pagesRead": 80,
  "events": 142,
  "worldEvents": 83,
- "worldSnapshotUpdated": "2026-12-25T16:54:29.037Z",
+ "worldSnapshotUpdated": "2026-12-25T22:14:04.451Z",
  "worldIds": [
   "w-pokemon-fossil-museum-2026",
   "w-pok-mon-fossil-museum-2026",
@@ -832,11 +832,6 @@
    "source": "official",
    "title": "A refreshed ticketing experience is here—just in time for Pokémon GO Tour: Alola!",
    "url": "https://pokemongo.com/news/live-events-ticketing-improvements-2026/"
-  },
-  {
-   "source": "leekduck",
-   "title": "Lugia Raid Hour - Leek Duck | Pokémon GO News and Resources",
-   "url": "https://leekduck.com/events/raidhour20261223/"
   },
   {
    "source": "leekduck",
@@ -1168,8 +1163,8 @@
   "canonicalLinks": {
    "publication": "staging-only",
    "eligiblePages": 51,
-   "linkedPages": 49,
-   "unlinkedPages": 2,
+   "linkedPages": 50,
+   "unlinkedPages": 1,
    "ambiguousPages": 0,
    "duplicatePages": 0,
    "rejectedPages": 0,
@@ -1177,10 +1172,6 @@
     {
      "sourceUrl": "https://leekduck.com/events/pokemonspotlighthour2026-12-24",
      "expectedAlias": "leekduck:pokemonspotlighthour2026-12-24"
-    },
-    {
-     "sourceUrl": "https://leekduck.com/events/raidhour20261223",
-     "expectedAlias": "leekduck:raidhour20261223"
     }
    ],
    "ambiguousExamples": [],
@@ -1367,7 +1358,7 @@
     }
    ],
    "normalizedCounts": {
-    "events": 49,
+    "events": 50,
     "benefits": 8,
     "featuredMoves": 0,
     "researchPrograms": 29,
