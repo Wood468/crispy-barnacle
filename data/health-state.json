@@ -1,23 +1,9 @@
 {
- "alerted": [
-  "event-importer.yml"
- ],
- "alertAt": {
-  "event-importer.yml": "2026-12-25T13:49:09.185Z"
- },
+ "alerted": [],
+ "alertAt": {},
  "unmatched": [],
  "aiAlertAt": {},
- "criticalIncident": {
-  "key": "event-importer",
-  "firstSeen": "2026-12-25T13:49:11.080Z",
-  "firstAckAt": null,
-  "lastAckAt": null,
-  "lastAttemptAt": null,
-  "escalated": false,
-  "lastBadAt": "2026-12-25T13:49:11.080Z",
-  "recovering": false,
-  "reason": "importer-stale"
- },
+ "criticalIncident": null,
  "healthDigest": null,
  "parityProblemSince": null,
  "recoveryDispatchAt": {
