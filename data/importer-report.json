@@ -1,8 +1,8 @@
 {
- "runAt": "2026-12-25T09:34:23.147Z",
+ "runAt": "2026-12-25T13:51:07.364Z",
  "artworkCoverage": {
   "selected": 61,
-  "missing": 84,
+  "missing": 81,
   "legacyUnattributed": 0,
   "bySource": {
    "Pokémon GO (official)": 43,
@@ -577,27 +577,6 @@
     "sources": [
      "https://leekduck.com/events/pokemon-night-out-london-2026/"
     ]
-   },
-   {
-    "id": "leekduck:mega-sableye-in-mega-raids-october-2026",
-    "name": "Mega Sableye in Mega Raids",
-    "sources": [
-     "https://leekduck.com/events/mega-sableye-in-mega-raids-october-2026/"
-    ]
-   },
-   {
-    "id": "leekduck:giratina-altered-forme-in-5-star-raid-battles-november-2026",
-    "name": "Giratina (Altered Forme) in 5-star Raid Battles",
-    "sources": [
-     "https://leekduck.com/events/giratina-altered-forme-in-5-star-raid-battles-november-2026/"
-    ]
-   },
-   {
-    "id": "leekduck:shadow-tornadus-incarnate-forme-in-shadow-raids-november-4-2026",
-    "name": "Shadow Tornadus (Incarnate Forme) in Shadow Raids",
-    "sources": [
-     "https://leekduck.com/events/shadow-tornadus-incarnate-forme-in-shadow-raids-november-4-2026/"
-    ]
    }
   ]
  },
@@ -616,9 +595,9 @@
   }
  },
  "pagesRead": 80,
- "events": 145,
+ "events": 142,
  "worldEvents": 83,
- "worldSnapshotUpdated": "2026-12-25T09:34:23.145Z",
+ "worldSnapshotUpdated": "2026-12-25T13:51:07.363Z",
  "worldIds": [
   "w-pokemon-fossil-museum-2026",
   "w-pok-mon-fossil-museum-2026",
