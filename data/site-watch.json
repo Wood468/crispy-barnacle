@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T01:20:13.607Z",
+ "updated": "2026-12-25T09:35:14.120Z",
  "recorded": [
   "pokemon-us",
   "pokemon-uk",
@@ -24,8 +24,8 @@
   },
   {
    "id": "pokemon-tw",
-   "state": "ok",
-   "links": 0
+   "state": "error",
+   "note": "HTTP 503"
   }
  ],
  "seen": {
