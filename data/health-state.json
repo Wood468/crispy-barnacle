@@ -1,12 +1,6 @@
 {
- "alerted": [
-  "store-watch.yml",
-  "discord_sync.yml"
- ],
- "alertAt": {
-  "store-watch.yml": "2026-12-25T18:44:07.608Z",
-  "discord_sync.yml": "2026-12-25T18:44:08.301Z"
- },
+ "alerted": [],
+ "alertAt": {},
  "unmatched": [],
  "aiAlertAt": {},
  "criticalIncident": null,
