@@ -17334,7 +17334,7 @@
     },
     "imageReviewed": true,
     "contentHash": "9c1e84fa3e57a9dc254240da56abb3e0fe3ea75b86697d72cfd7a5408efad52a",
-    "revision": 474,
+    "revision": 476,
     "amended": true,
     "native": false,
     "collection": "events"
@@ -52343,7 +52343,7 @@
     },
     "imageReviewed": true,
     "contentHash": "5ef2469d0bea8fc2039b70990141252fa3192ca3c7909b2b4a02b856cb222a87",
-    "revision": 489,
+    "revision": 491,
     "amended": true,
     "native": false,
     "collection": "source-details"
@@ -54565,31 +54565,23 @@
    "eventId": "leekduck:pokemonspotlighthour2026-12-24",
    "aliases": [],
    "family": "spotlight-hour",
-   "title": "Delibird Spotlight Hour",
+   "title": "Delibird Spotlight Hour - Leek Duck | Pokémon GO News and Resources",
    "dateText": "",
    "completeness": "partial",
-   "lifecycle": "reference",
+   "lifecycle": "announced",
    "attendance": "",
    "location": null,
    "image": null,
    "notes": [],
    "internalValidation": {
     "warnings": [],
-    "lifecycleDeclared": true,
-    "highlights": [],
-    "conflicts": [],
+    "lifecycleDeclared": false,
+    "native": true,
     "fields": {
      "bonuses": [],
      "featured": [
       {
-       "text": "The following Pokémon will appear more frequently in the wild.",
-       "sources": [
-        "leekduck"
-       ],
-       "urls": [
-        "https://leekduck.com/events/pokemonspotlighthour2026-12-24/"
-       ],
-       "status": "single"
+       "text": "The following Pokémon will appear more frequently in the wild."
       }
      ],
      "raids": [],
@@ -54601,22 +54593,22 @@
      "tickets": [],
      "dates": []
     },
-    "info": [],
-    "detailRefs": [
-     "leekduck:pokemonspotlighthour2026-12-24"
-    ],
     "legacyDates": {
      "start": "",
      "end": ""
     },
+    "conflicts": [],
     "imageReviewed": true,
-    "contentHash": "c86556cdb15ce718fc9f542981666837b2aaca1ecd7004f96c91b7eacbe07006",
-    "revision": 1,
+    "contentHash": "ee7a3db4ae45e36be38b01e6ca7a694bd2ae3a12d3283a1e9519399363a8cf49",
+    "revision": 2,
     "amended": false,
-    "native": false,
     "collection": "source-details"
    },
-   "schedule": null,
+   "schedule": {
+    "start": "2026-12-24T00:00",
+    "end": "2026-12-24T23:59",
+    "timeBasis": "player-local"
+   },
    "activities": [],
    "bonuses": [],
    "research": [],
@@ -120302,7 +120294,7 @@
      "end": "2027-04-11"
     },
     "contentHash": "e8a9bcdb51ead694a9b4b4c1f18e8cdc33e8f4cbc20ab56ff7432fae2298b7ea",
-    "revision": 445,
+    "revision": 447,
     "amended": true,
     "native": false,
     "collection": "world-events"

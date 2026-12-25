@@ -1,5 +1,5 @@
 {
- "runAt": "2026-12-25T06:04:15.195Z",
+ "runAt": "2026-12-25T09:34:23.147Z",
  "artworkCoverage": {
   "selected": 61,
   "missing": 84,
@@ -9,13 +9,6 @@
    "Leek Duck": 18
   },
   "missingEvents": [
-   {
-    "id": "leekduck:pokemonspotlighthour2026-12-24",
-    "name": "Delibird Spotlight Hour",
-    "sources": [
-     "https://leekduck.com/events/pokemonspotlighthour2026-12-24/"
-    ]
-   },
    {
     "id": "holidaygift",
     "name": "Holiday Gift Timed Research",
@@ -252,6 +245,13 @@
     "name": "Lugia Raid Hour - Leek Duck | Pokémon GO News and Resources",
     "sources": [
      "https://leekduck.com/events/raidhour20261223/"
+    ]
+   },
+   {
+    "id": "leekduck:pokemonspotlighthour2026-12-24",
+    "name": "Delibird Spotlight Hour - Leek Duck | Pokémon GO News and Resources",
+    "sources": [
+     "https://leekduck.com/events/pokemonspotlighthour2026-12-24/"
     ]
    },
    {
@@ -618,7 +618,7 @@
  "pagesRead": 80,
  "events": 145,
  "worldEvents": 83,
- "worldSnapshotUpdated": "2026-12-25T06:04:15.194Z",
+ "worldSnapshotUpdated": "2026-12-25T09:34:23.145Z",
  "worldIds": [
   "w-pokemon-fossil-museum-2026",
   "w-pok-mon-fossil-museum-2026",
@@ -858,6 +858,11 @@
    "source": "leekduck",
    "title": "Lugia Raid Hour - Leek Duck | Pokémon GO News and Resources",
    "url": "https://leekduck.com/events/raidhour20261223/"
+  },
+  {
+   "source": "leekduck",
+   "title": "Delibird Spotlight Hour - Leek Duck | Pokémon GO News and Resources",
+   "url": "https://leekduck.com/events/pokemonspotlighthour2026-12-24/"
   }
  ],
  "intl": {
@@ -1184,12 +1189,16 @@
   "canonicalLinks": {
    "publication": "staging-only",
    "eligiblePages": 51,
-   "linkedPages": 50,
-   "unlinkedPages": 1,
+   "linkedPages": 49,
+   "unlinkedPages": 2,
    "ambiguousPages": 0,
    "duplicatePages": 0,
    "rejectedPages": 0,
    "unlinkedExamples": [
+    {
+     "sourceUrl": "https://leekduck.com/events/pokemonspotlighthour2026-12-24",
+     "expectedAlias": "leekduck:pokemonspotlighthour2026-12-24"
+    },
     {
      "sourceUrl": "https://leekduck.com/events/raidhour20261223",
      "expectedAlias": "leekduck:raidhour20261223"
@@ -1379,7 +1388,7 @@
     }
    ],
    "normalizedCounts": {
-    "events": 50,
+    "events": 49,
     "benefits": 8,
     "featuredMoves": 0,
     "researchPrograms": 29,
