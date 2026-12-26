@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T01:11:31.115Z",
+ "updated": "2026-12-26T09:10:09.304Z",
  "status": [
   {
    "id": "hub",
@@ -22,7 +22,7 @@
    "items": 0
   }
  ],
- "gaps": 5,
+ "gaps": 4,
  "items": [
   {
    "source": "hub",
@@ -89,16 +89,14 @@
   {
    "source": "hub",
    "trust": "community",
-   "title": "Charcadet Community Day (January 2027)",
-   "link": "https://pokemongohub.net/post/event/charcadet-community-day-january-2027/",
-   "date": "2026-12-15T18:02:46.000Z",
-   "summary": "The January 2027 Community Day features Charcadet, the Fire Child Pokémon! Join the event on Saturday, January 16, 2027, from 2:00 p.m. to 5:00 p.m. local time to enjoy 3x Stardust, increased Charcade",
+   "title": "Pokémon GO Chingling Hatch Day (December 2026)",
+   "link": "https://pokemongohub.net/post/event/pokemon-go-chingling-hatch-day-december-2026/",
+   "date": "2026-12-26T07:00:52.000Z",
+   "summary": "Chingling Hatch Day takes place in Pokémon GO on Saturday, December 26, 2026, from 11:00 a.m. to 5:00 p.m. local time. Chingling will hatch more frequently from 2 km Eggs collected during the event, w",
    "pokemon": [
-    "Charcadet"
+    "Chingling"
    ],
-   "notInOurData": [
-    "Charcadet"
-   ]
+   "notInOurData": []
   },
   {
    "source": "hub",
