@@ -994,12 +994,18 @@
   }
  },
  "watchStart": "2026-10-13T06:44:45.476Z",
- "updated": "2026-12-26T13:04:54.265Z",
+ "updated": "2026-12-26T17:41:48.389Z",
  "currency": "A$",
  "lastPublishedAt": "2026-12-26T13:04:54.265Z",
  "lastCompleteAt": "2026-12-26T13:04:54.265Z",
  "lastObservation": {
-  "at": "2026-12-26T13:04:54.265Z",
-  "status": "complete"
+  "at": "2026-12-26T17:41:48.389Z",
+  "status": "held",
+  "reason": "awaiting-corroboration"
+ },
+ "pendingGone": {
+  "/purchase/item/web-chingling-hatch-day-ticket-box": {
+   "firstAbsentAt": "2026-12-26T17:41:48.389Z"
+  }
  }
 }
