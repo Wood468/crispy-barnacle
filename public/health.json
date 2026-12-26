@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T21:51:58.203Z",
+ "updated": "2026-12-26T23:47:13.447Z",
  "jobs": [
   {
    "id": "event-importer.yml",
@@ -61,7 +61,7 @@
    "id": "discord_sync.yml",
    "name": "Discord reader",
    "everyH": 2,
-   "lastSuccess": "2026-12-26T18:42:34.000Z",
+   "lastSuccess": "2026-12-26T23:28:59.000Z",
    "state": "fresh"
   },
   {
@@ -75,7 +75,7 @@
    "id": "worker-cron",
    "name": "Worker hourly jobs",
    "everyH": 1,
-   "lastSuccess": "2026-12-26T21:30:47.729Z",
+   "lastSuccess": "2026-12-26T23:30:47.007Z",
    "state": "fresh",
    "detail": "Discord forwarding: nothing new"
   },
