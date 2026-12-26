@@ -9,7 +9,7 @@
  },
  "criticalIncident": null,
  "healthDigest": null,
- "parityProblemSince": "2026-12-26T02:42:01.416Z",
+ "parityProblemSince": null,
  "recoveryDispatchAt": {
   "source-watch.yml": "2026-12-25T09:35:00.124Z",
   "event-importer.yml": "2026-12-25T13:49:06.555Z",
