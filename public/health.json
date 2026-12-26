@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T20:32:19.472Z",
+ "updated": "2026-12-26T21:50:41.879Z",
  "jobs": [
   {
    "id": "event-importer.yml",
@@ -12,14 +12,14 @@
    "id": "source-watch.yml",
    "name": "Source feed watcher",
    "everyH": 3,
-   "lastSuccess": "2026-12-26T17:40:50.000Z",
+   "lastSuccess": "2026-12-26T21:50:14.000Z",
    "state": "fresh"
   },
   {
    "id": "location-discovery.yml",
    "name": "Community location discovery",
    "everyH": 6,
-   "lastSuccess": "2026-12-26T12:54:34.000Z",
+   "lastSuccess": "2026-12-26T21:43:51.000Z",
    "state": "fresh"
   },
   {
@@ -33,7 +33,7 @@
    "id": "g47ix-infographics.yml",
    "name": "Infographic check",
    "everyH": 2,
-   "lastSuccess": "2026-12-26T17:12:39.000Z",
+   "lastSuccess": "2026-12-26T21:16:49.000Z",
    "state": "fresh"
   },
   {
@@ -75,7 +75,7 @@
    "id": "worker-cron",
    "name": "Worker hourly jobs",
    "everyH": 1,
-   "lastSuccess": "2026-12-26T20:30:46.994Z",
+   "lastSuccess": "2026-12-26T21:30:47.729Z",
    "state": "fresh",
    "detail": "Discord forwarding: nothing new"
   },
