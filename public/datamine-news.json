@@ -1,12 +1,12 @@
 {
- "updated": "2026-11-03T19:27:14.709Z",
+ "updated": "2026-12-26T01:43:18.428Z",
  "seeded": true,
  "channels": [
   {
    "src": "events",
    "name": "dm-events",
    "state": "ok",
-   "count": 13
+   "count": 50
   },
   {
    "src": "reports",
@@ -18,10 +18,910 @@
    "src": "gamedata",
    "name": "dm-gamedata",
    "state": "ok",
-   "count": 37
+   "count": 50
   }
  ],
  "items": [
+  {
+   "id": "1585633674617946142",
+   "src": "events",
+   "title": "Holiday Gift Timed Research",
+   "text": "Holiday Gift Timed Research",
+   "link": "",
+   "image": "",
+   "date": "2026-12-24T12:22:07.678Z"
+  },
+  {
+   "id": "1585633673800188005",
+   "src": "events",
+   "title": "Delibird wearing a Christmas bow",
+   "text": "Delibird wearing a Christmas bow\nSudowoodo wearing Christmas decorations\nLucky Egg\nRare Candy\nPremium Battle Pass\n----------\nRolycoly",
+   "link": "",
+   "image": "",
+   "date": "2026-12-24T12:22:07.483Z"
+  },
+  {
+   "id": "1585464960245432414",
+   "src": "gamedata",
+   "title": "Remember Last-Used Berry, 100% search filter, Inteleon · sora10pls...",
+   "text": "New texts: https://github.com/sora10pls/holoholo-text/commit/e5813dbbb07827b826e06425806ad04dcc30391f#diff-a71fd0182b32e8d4b2786e4fd8a33ff746eab69aff0df3c734371b8e24f155ea\n\n@subscriber @miner",
+   "link": "https://github.com/sora10pls/holoholo-text/commit/e5813dbbb07827b826e06425806ad04dcc30391f",
+   "image": "https://opengraph.githubassets.com/e71d35fbe62faedc52eaaf2fc64c3fe364123ae82b488ca2c66ec327ea1711b0/sora10pls/holoholo-text/commit/e5813dbbb07827b826e06425806ad04dcc30391f",
+   "date": "2026-12-24T01:11:43.037Z"
+  },
+  {
+   "id": "1585413425759133844",
+   "src": "gamedata",
+   "title": "Mimikyu, Morpeko, Cramorant, and Minior are now banned from the following cups:",
+   "text": "Mimikyu, Morpeko, Cramorant, and Minior are now banned from the following cups:\n\n Fighting Cup\n Holiday Cup\n Jungle Cup\n Great League: Mega Edition\n Ultra League: Mega Edition\n Master League: Mega Edition\n\n@subscriber @miner @dead-m",
+   "link": "",
+   "image": "",
+   "date": "2026-12-23T21:46:56.258Z"
+  },
+  {
+   "id": "1585134172987727954",
+   "src": "gamedata",
+   "title": "Settings for Preview Cup were removed.",
+   "text": "Settings for Preview Cup were removed.",
+   "link": "",
+   "image": "",
+   "date": "2026-12-23T03:17:17.209Z"
+  },
+  {
+   "id": "1585108017219637300",
+   "src": "gamedata",
+   "title": "Settings for Competitors Cup, the last way to play with the old Trainer Battles system, were removed.",
+   "text": "Settings for Competitors Cup, the last way to play with the old Trainer Battles system, were removed.\n\no7",
+   "link": "",
+   "image": "",
+   "date": "2026-12-23T01:33:21.188Z"
+  },
+  {
+   "id": "1585011599368912908",
+   "src": "gamedata",
+   "title": "Chaning Silvally's form back to Normal-type no longer costs 3000 Stardust.",
+   "text": "Chaning Silvally's form back to Normal-type no longer costs 3000 Stardust.\n\n@subscriber @miner",
+   "link": "",
+   "image": "",
+   "date": "2026-12-22T19:10:13.381Z"
+  },
+  {
+   "id": "1585011594847588435",
+   "src": "gamedata",
+   "title": "Minor spelling mistake",
+   "text": "Minor spelling mistake",
+   "link": "",
+   "image": "",
+   "date": "2026-12-22T19:10:12.303Z"
+  },
+  {
+   "id": "1585002450262298665",
+   "src": "gamedata",
+   "title": "The Tandemaus encounters for Weekly Challenges now explicitly have their Shiny probability listed as 1.5625% (1/64).",
+   "text": "The Tandemaus encounters for Weekly Challenges now explicitly have their Shiny probability listed as 1.5625% (1/64).\n\n@subscriber @miner",
+   "link": "",
+   "image": "",
+   "date": "2026-12-22T18:33:52.064Z"
+  },
+  {
+   "id": "1584727754027302964",
+   "src": "gamedata",
+   "title": "Assets for female Tangrowth wearing holiday attire were added.",
+   "text": "Assets for female Tangrowth wearing holiday attire were added.\n\nThe following Pokémon received general updates: Chandelure (Mega), Wishiwashi (School Form).\n\n@subscriber @miner",
+   "link": "",
+   "image": "",
+   "date": "2026-12-22T00:22:19.378Z"
+  },
+  {
+   "id": "1584677919320576034",
+   "src": "events",
+   "title": "Catch 10 Ice-type Pokémon - Swinub, Galarian Darumaka, Cubchoo",
+   "text": "Catch 10 Ice-type Pokémon - Swinub, Galarian Darumaka, Cubchoo\nSpin 10 PokéStops or Gyms - Alolan Sandshrew, Alolan Vulpix, Cetoddle\nPower up Pokémon 15 times - Glalie Mega Resource x 25\nSend 5 Gifts to friends - Delibird, Holiday Ribbon Delibird\nWin a raid - Galarian Mr. Mime, Lapras, Sneasel <- New Added",
+   "link": "",
+   "image": "",
+   "date": "2026-12-21T21:04:17.858Z"
+  },
+  {
+   "id": "1584663092959117562",
+   "src": "gamedata",
+   "title": "At the start of the Winter Holiday event, Mega Glalie's Mega Level can be increased to Super Max Level, and stats for th",
+   "text": "At the start of the Winter Holiday event, Mega Glalie's Mega Level can be increased to Super Max Level, and stats for the move Ice Beam+, Mega Glalie's additional Charged Attack, are added.\n\nTrainer Battles (PvP):\nType: Ice\nPower: 80.0\nEnergy: -50\nGyms and Raids (PvE):\nType: Ice\nPower: 170.0\nDuration: 3500 ms (3.50 s)\nStart: 1500 ms (1.50 s)\nEnd: 3000 ms (3.00 s)\nEnergy: -100\n\n@subscriber @miner",
+   "link": "",
+   "image": "",
+   "date": "2026-12-21T20:05:22.978Z"
+  },
+  {
+   "id": "1584663054027722875",
+   "src": "events",
+   "title": "[Original Message Deleted]",
+   "text": "[Original Message Deleted]",
+   "link": "",
+   "image": "",
+   "date": "2026-12-21T20:05:13.696Z"
+  },
+  {
+   "id": "1584662574157402164",
+   "src": "events",
+   "title": "New image",
+   "text": "",
+   "link": "",
+   "image": "",
+   "date": "2026-12-21T20:03:19.286Z"
+  },
+  {
+   "id": "1584662374273515564",
+   "src": "events",
+   "title": "New image",
+   "text": "",
+   "link": "",
+   "image": "",
+   "date": "2026-12-21T20:02:31.630Z"
+  },
+  {
+   "id": "1584634154446884941",
+   "src": "gamedata",
+   "title": "Silvally received a moveset update.",
+   "text": "Silvally received a moveset update.\n\n Fast Attacks: Shadow Claw, Bite, Air Slash, Snarl, Ice Fang, Thunder Fang, Fire Fang, Take Down, Metal Sound\n Charged Attacks: Flamethrower, Surf, Ice Beam, Thunderbolt, Psychic Fangs, Poison Fang, Rock Slide, Dragon Claw, Iron Head, X-Scissor, Shadow Ball, Tri Attack, Crunch, Aerial Ace, Multi-Attack (type matching its current form)\n\n@subscriber @miner",
+   "link": "",
+   "image": "",
+   "date": "2026-12-21T18:10:23.499Z"
+  },
+  {
+   "id": "1583674712184193104",
+   "src": "gamedata",
+   "title": "A couple hours ago (I wasn't looking!), form change settings were added for Silvally. Changing forms will require 3000 M",
+   "text": "A couple hours ago (I wasn't looking!), form change settings were added for Silvally. Changing forms will require 3000 Memory Shards of your desired type (or 3000 Stardust if you are changing back to Normal-type), and upon changing form, Multi-Attack will change to also become that type.\n\n@subscriber @miner",
+   "link": "",
+   "image": "",
+   "date": "2026-12-19T02:37:54.638Z"
+  },
+  {
+   "id": "1583664077358633144",
+   "src": "gamedata",
+   "title": "Gone Fishing, Froslass, Holiday · sora10pls/holoholo-text@4d41729",
+   "text": "New texts: https://github.com/sora10pls/holoholo-text/commit/4d4172989bad45e7034356474526018300852725#diff-a71fd0182b32e8d4b2786e4fd8a33ff746eab69aff0df3c734371b8e24f155ea\n\n@subscriber @miner",
+   "link": "https://github.com/sora10pls/holoholo-text/commit/4d4172989bad45e7034356474526018300852725",
+   "image": "https://opengraph.githubassets.com/38a11fbe26c3d241d0d5d96894379ba3250e476fa8415f38c80d03ef35439897/sora10pls/holoholo-text/commit/4d4172989bad45e7034356474526018300852725",
+   "date": "2026-12-19T01:55:39.098Z"
+  },
+  {
+   "id": "1583646446274613292",
+   "src": "gamedata",
+   "title": "Settings were added for Multi-Attack's Adventure Effect.",
+   "text": "Settings were added for Multi-Attack's Adventure Effect.\n\nWhen Normal-type, it costs 5 Type: Null Candy and 5000 Stardust to activate.\nWhen any other type, it costs 5 Type: Null Candy and 50 Memory Shards of that type to activate.\n\nA catch rate multiplier is applied to the corresponding type while active, and it lasts for 10 minutes. It is allowed to be used in the lobbies for raids, Max Battles, and Unity Raids.\n\n@subscriber @miner",
+   "link": "",
+   "image": "",
+   "date": "2026-12-19T00:45:35.520Z"
+  },
+  {
+   "id": "1583608706048725124",
+   "src": "gamedata",
+   "title": "Form change visual effects were added for Wishiwashi switching between Solo Form and School Form.",
+   "text": "Form change visual effects were added for Wishiwashi switching between Solo Form and School Form.\n\n@subscriber @miner",
+   "link": "",
+   "image": "",
+   "date": "2026-12-18T22:15:37.549Z"
+  },
+  {
+   "id": "1583562849077436600",
+   "src": "gamedata",
+   "title": "COMBATVNEXTUSENONBLOCKINGPARAMFORCINEMATICS and IGNOREDISPLAYIBFCSTATMODIFIERFEATUREGATE were rolled out. As a reminder,",
+   "text": "COMBATVNEXTUSENONBLOCKINGPARAMFORCINEMATICS and IGNOREDISPLAYIBFCSTATMODIFIERFEATUREGATE were rolled out. As a reminder, ibfc is an acronym for \"in-battle form change\" used in Trainer Battles.\n\n@subscriber @miner @dead-m",
+   "link": "",
+   "image": "",
+   "date": "2026-12-18T19:13:24.395Z"
+  },
+  {
+   "id": "1583558532073128017",
+   "src": "gamedata",
+   "title": "Avatar items for New Year's 2027 and the Indianapolis Colts, as well as a fishing pose, were added.",
+   "text": "Avatar items for New Year's 2027 and the Indianapolis Colts, as well as a fishing pose, were added.\n\n@subscriber @miner",
+   "link": "",
+   "image": "",
+   "date": "2026-12-18T18:56:15.141Z"
+  },
+  {
+   "id": "1583490669660610590",
+   "src": "gamedata",
+   "title": "Happy June 15th! Assets for Mega Froslass and Wishiwashi were added.",
+   "text": "Happy June 15th! Assets for Mega Froslass and Wishiwashi were added.\n\nThe following Pokémon received Dynamax configurations: Slowpoke, Slowbro, Slowking, Mareanie, Toxapex.\n\nThe following Pokémon received general updates: Venonat, Meditite, Medicham, Lucario, Scraggy, Scrafty, Virizion, Goomy, Goodra, Rowlet, Pyukumuku, Togedemaru, Necrozma (Dusk Mane), Necrozma (Dawn Wings), Cramorant, Kleavor, Kingambit.\n\n@subscriber @miner",
+   "link": "",
+   "image": "",
+   "date": "2026-12-18T14:26:35.481Z"
+  },
+  {
+   "id": "1583298949089857699",
+   "src": "events",
+   "title": "Catch 8 Rock-type Pokémon - Excavator Pikachu",
+   "text": "Catch 8 Rock-type Pokémon - Excavator Pikachu\nUse 5 Berries to help catch Pokémon - Excavator Pikachu\nTake snapshots of 5 different wild Pokémon - Excavator Pikachu",
+   "link": "",
+   "image": "",
+   "date": "2026-12-18T01:44:45.735Z"
+  },
+  {
+   "id": "1583281637024735367",
+   "src": "events",
+   "title": "Mega Evolve a Pokémon - Tyrunt",
+   "text": "Mega Evolve a Pokémon - Tyrunt\nCatch 7 different species of Pokémon - Amaura\n----------------\n[Stage]\nExcavator Pikachu\n> Shiny Rate: 1.56% (1/64)\nStardust x 3000\nLure Module x 1",
+   "link": "",
+   "image": "",
+   "date": "2026-12-18T00:35:58.217Z"
+  },
+  {
+   "id": "1583280350048555119",
+   "src": "events",
+   "title": "New image",
+   "text": "",
+   "link": "",
+   "image": "",
+   "date": "2026-12-18T00:30:51.378Z"
+  },
+  {
+   "id": "1583278091046883449",
+   "src": "events",
+   "title": "Pokémon Fossil Museum (1/2)",
+   "text": "Pokémon Fossil Museum (1/2)\nCatch 20 Rock-type Pokémon - Omanyte\nSpin 5 different PokéStops or Gyms - Kabuto\n----------------\n[Stage]\nAerodactyl\n> Shiny Rate: 1.56% (1/64)\nAerodactyl Mega Resource x 100\nIncense x 1\nNext stage: TRFOSSILMUSEUMGWANGJU1HEADER",
+   "link": "",
+   "image": "",
+   "date": "2026-12-18T00:21:52.790Z"
+  },
+  {
+   "id": "1583277426320998462",
+   "src": "events",
+   "title": "New image",
+   "text": "",
+   "link": "",
+   "image": "",
+   "date": "2026-12-18T00:19:14.307Z"
+  },
+  {
+   "id": "1583098063340314746",
+   "src": "gamedata",
+   "title": "Community Days, Winter Marathon, Wishiwashi form change · sora10pl...",
+   "text": "New texts: https://github.com/sora10pls/holoholo-text/commit/dc8099022a1b5fdfcb7974665cdd8a463d509967#diff-a71fd0182b32e8d4b2786e4fd8a33ff746eab69aff0df3c734371b8e24f155ea\n\n@subscriber @miner",
+   "link": "https://github.com/sora10pls/holoholo-text/commit/dc8099022a1b5fdfcb7974665cdd8a463d509967",
+   "image": "https://opengraph.githubassets.com/540ac2a61ba3d6292d43bfa70f4fe9e83627ba8576d2b0521639c7b32684e528/sora10pls/holoholo-text/commit/dc8099022a1b5fdfcb7974665cdd8a463d509967",
+   "date": "2026-12-17T12:26:30.840Z"
+  },
+  {
+   "id": "1582931783639506968",
+   "src": "gamedata",
+   "title": "Trainer Battles (PvP):",
+   "text": "Trainer Battles (PvP):\nType: Fire\nPower: 60.0\nEnergy: -40\n Increases the user's Defense by 1 stage\nGyms and Raids (PvE):\nType: Fire\nPower: 75.0\nDuration: 2700 ms (2.70 s) → 2000 ms (2.00 s)\nStart: 1800 ms (1.80 s)\nEnd: 2400 ms (2.40 s)\nEnergy: -33\n\nStats for the move Bitter Blade have been updated.\n\n@subscriber @miner",
+   "link": "",
+   "image": "",
+   "date": "2026-12-17T01:25:46.670Z"
+  },
+  {
+   "id": "1582850786822717602",
+   "src": "gamedata",
+   "title": "Armor Cannon",
+   "text": "Armor Cannon\nTrainer Battles (PvP):\nType: Fire\nPower: 90.0\nEnergy: -40\nSecondary Effect Chance: 100.0%\n Decreases the user's Defense by 2 stages\nGyms and Raids (PvE):\nType: Fire\nPower: 160.0\nDuration: 1500 ms (1.50 s)\nStart: 1500 ms (1.50 s)\nEnd: 1500 ms (1.50 s)\nEnergy: -100\nBitter Blade\nTrainer Battles (PvP):\nType: Fire\nPower: 60.0\nEnergy: -40\nSecondary Effect Chance: 100.0%\n Increases the user's Defense by 1 stage\nGyms and Raids (PvE):\nType: Fire\nPower: 75.0\nDuration: 2700 ms (2.70 s)\nStart: 1800 ms (1.80 s)\nEnd: 2400 ms (2.40 s)\nEnergy: -33\n\nStats for the moves Armor Cannon and Bitter Blade have been added to the game master.\n\n@subscriber @miner",
+   "link": "",
+   "image": "",
+   "date": "2026-12-16T20:03:55.524Z"
+  },
+  {
+   "id": "1582497146383372300",
+   "src": "gamedata",
+   "title": "Mega Froslass's stats have been fixed, and no longer match Mega Clefable's:",
+   "text": "Mega Froslass's stats have been fixed, and no longer match Mega Clefable's:\n HP: 172\n Attack: 289\n Defense: 194\n\n@subscriber @miner",
+   "link": "",
+   "image": "",
+   "date": "2026-12-15T20:38:41.073Z"
+  },
+  {
+   "id": "1582497146261741632",
+   "src": "gamedata",
+   "title": "Settings were added for the Froslass Super Mega Raid Day event ticket, running January 9, 2027 from 2:00pm to 5:00pm.",
+   "text": "Settings were added for the Froslass Super Mega Raid Day event ticket, running January 9, 2027 from 2:00pm to 5:00pm.\n\n@subscriber @miner",
+   "link": "",
+   "image": "",
+   "date": "2026-12-15T20:38:41.044Z"
+  },
+  {
+   "id": "1582488033696157781",
+   "src": "gamedata",
+   "title": "Trainer Battles (PvP):",
+   "text": "Trainer Battles (PvP):\nType: Ice\nPower: 50.0\nEnergy: -35\nGyms and Raids (PvE):\nType: Ice\nPower: 125.0\nDuration: 1500 ms (1.50 s)\nStart: 1250 ms (1.25 s)\nEnd: 1500 ms (1.50 s)\nEnergy: -100\n\nStats for the move Weather Ball+, Mega Froslass's additional Charged Attack, have been added to the game master.\n\nIn addition to that, stats were added for Mega Froslass:\n HP: 216\n Attack: 253\n Defense: 205\n\nInitial Mega Evolution cost is 300 Mega Energy, 60 subsequent. Walking with a female Snorunt, female Glalie, or any Froslass after having Mega Evolved a Froslass will give you 15 Froslass Mega Energy, while all Snorunt and Glalie, regardless of their gender, as well as Froslass, will continue to give y",
+   "link": "",
+   "image": "",
+   "date": "2026-12-15T20:02:28.439Z"
+  },
+  {
+   "id": "1582484899154104331",
+   "src": "gamedata",
+   "title": "SOFTSFIDAALERTUPDATEFEATUREGATE was rolled out. As a reminder, soft sfida is the internal name for Explorer Gadget.",
+   "text": "SOFTSFIDAALERTUPDATEFEATUREGATE was rolled out. As a reminder, soft sfida is the internal name for Explorer Gadget.",
+   "link": "",
+   "image": "",
+   "date": "2026-12-15T19:50:01.106Z"
+  },
+  {
+   "id": "1582483676065693697",
+   "src": "gamedata",
+   "title": "Settings were added for Pass Points for GO Pass: January, which expire on February 4, 2027 at 10:00am.",
+   "text": "Settings were added for Pass Points for GO Pass: January, which expire on February 4, 2027 at 10:00am.\n\n@subscriber @miner",
+   "link": "",
+   "image": "",
+   "date": "2026-12-15T19:45:09.499Z"
+  },
+  {
+   "id": "1582466133850718221",
+   "src": "gamedata",
+   "title": "DISABLESHADOWFUSEFEATUREGATESR was rolled out. Guess we know who's next for Giovanni?",
+   "text": "DISABLESHADOWFUSEFEATUREGATESR was rolled out. Guess we know who's next for Giovanni?\n\n@subscriber @miner",
+   "link": "",
+   "image": "",
+   "date": "2026-12-15T18:35:27.109Z"
+  },
+  {
+   "id": "1582444525513871392",
+   "src": "events",
+   "title": "Raid Boss Rotation Update",
+   "text": "Raid Boss Rotation Update\nTime Ranges\n December 16, 2026 at 6:00 a.m. – December 22, 2026 at 10:00 a.m.\nPokémon\n One-Star Raids: Hisuian Growlithe, Bronzor, Helioptile, Dedenne\n Three-Star Raids: Alolan Golem, Magneton, Alolan Marowak\n Five-Star Raids: Ho-Oh\n Mega Raids: Mega Skarmory\nEvolution Criteria\n Urshifu (Single Strike Style): 0 Dark-type Pokémon\n Urshifu (Rapid Strike Style): 0 Water-type Pokémon\n Kingambit: 3 Dark- or Steel-type Pokémon\nNew Rising Star Medal Candidates\n Alolan Golem",
+   "link": "",
+   "image": "",
+   "date": "2026-12-15T17:09:35.280Z"
+  },
+  {
+   "id": "1582142385402413246",
+   "src": "gamedata",
+   "title": "HEALTHCONNECTFEATUREGATE was rolled out.",
+   "text": "HEALTHCONNECTFEATUREGATE was rolled out.",
+   "link": "",
+   "image": "",
+   "date": "2026-12-14T21:08:59.464Z"
+  },
+  {
+   "id": "1582134762070478871",
+   "src": "gamedata",
+   "title": "New icons for the top-down map view have been added for both Super Mega Raids and Unity Raids.",
+   "text": "New icons for the top-down map view have been added for both Super Mega Raids and Unity Raids.\n\n@subscriber @miner",
+   "link": "",
+   "image": "",
+   "date": "2026-12-14T20:38:41.920Z"
+  },
+  {
+   "id": "1582134521548120109",
+   "src": "gamedata",
+   "title": "The previously reported Silvally form change animation has been removed, and the placeholder Ultra Burst resource icon h",
+   "text": "The previously reported Silvally form change animation has been removed, and the placeholder Ultra Burst resource icon has also been removed.\n\n@subscriber @miner",
+   "link": "",
+   "image": "",
+   "date": "2026-12-14T20:37:44.575Z"
+  },
+  {
+   "id": "1582133693437313036",
+   "src": "gamedata",
+   "title": "The Pokédex now supports 18 form buttons for every form of Silvally.",
+   "text": "The Pokédex now supports 18 form buttons for every form of Silvally.\n\n@subscriber @miner",
+   "link": "",
+   "image": "",
+   "date": "2026-12-14T20:34:27.138Z"
+  },
+  {
+   "id": "1582133562214195433",
+   "src": "gamedata",
+   "title": "To clarify: the Ultra Necrozma entry is referencing move ID 596, which is Ultra Necrozma's additional Charged Attack.",
+   "text": "To clarify: the Ultra Necrozma entry is referencing move ID 596, which is Ultra Necrozma's additional Charged Attack.",
+   "link": "",
+   "image": "",
+   "date": "2026-12-14T20:33:55.852Z"
+  },
+  {
+   "id": "1582133429116342322",
+   "src": "gamedata",
+   "title": "The custom attack animation override table has been extended with 19 new entries.",
+   "text": "The custom attack animation override table has been extended with 19 new entries.\n\n@subscriber @miner",
+   "link": "",
+   "image": "",
+   "date": "2026-12-14T20:33:24.119Z"
+  },
+  {
+   "id": "1582133389031374848",
+   "src": "gamedata",
+   "title": "Visual effects were added for Ceruledge's signature move, Bitter Blade, and one of Necrozma's signature moves, Photon Ge",
+   "text": "Visual effects were added for Ceruledge's signature move, Bitter Blade, and one of Necrozma's signature moves, Photon Geyser.\n\n@subscriber @miner",
+   "link": "",
+   "image": "",
+   "date": "2026-12-14T20:33:14.562Z"
+  },
+  {
+   "id": "1582128183506108472",
+   "src": "gamedata",
+   "title": "Reshiram, Zekrom, Landorus, and Mimikyu are no longer banned from Fighting Cup, Holiday Cup, and Mountain Cup. If they d",
+   "text": "Reshiram, Zekrom, Landorus, and Mimikyu are no longer banned from Fighting Cup, Holiday Cup, and Mountain Cup. If they do not meet type requirements, however, they are still banned (e.g. Mimikyu in Fighting Cup), their species is just no longer explicitly banned.\n\n@subscriber @miner",
+   "link": "",
+   "image": "",
+   "date": "2026-12-14T20:12:33.468Z"
+  },
+  {
+   "id": "1582114337814872104",
+   "src": "gamedata",
+   "title": "In-battle form change settings were added for Wishiwashi. It also received general camera, encounter, and model scaling",
+   "text": "In-battle form change settings were added for Wishiwashi. It also received general camera, encounter, and model scaling updates.\n\nMICHELINNEWWEATHERBOOSTRINGFEATUREGATE and MICHELINWEATHERBOOSTQUESTTUTORIALFEATUREGATE were enabled, and CONSOLIDATE was re-enabled for the quick appraisal button, allowing you to view stats with a single tap instead of two. \n\n@subscriber @miner",
+   "link": "",
+   "image": "",
+   "date": "2026-12-14T19:17:32.398Z"
+  },
+  {
+   "id": "1582081759435292752",
+   "src": "events",
+   "title": "Raid Boss Rotation Update",
+   "text": "Raid Boss Rotation Update\nTime Ranges\n December 15, 2026 at 6:00 a.m. – December 15, 2026 at 8:00 p.m.\nPokémon\n One-Star Raids: Sableye, Meditite, Timburr, Yamask\n Three-Star Raids: Wobbuffet, Chimecho, Hisuian Braviary\n Five-Star Raids: Latias, Latios, Heatran, Cobalion, Terrakion, Virizion, Regieleki, Regidrago\n Mega Raids: Mega Gengar\nEvolution Criteria\n Urshifu (Single Strike Style): 1 Dark-type Pokémon\n Urshifu (Rapid Strike Style): 0 Water-type Pokémon\n Kingambit: 3 Dark- or Steel-type Pokémon",
+   "link": "",
+   "image": "",
+   "date": "2026-12-14T17:08:05.107Z"
+  },
+  {
+   "id": "1581764859014553720",
+   "src": "gamedata",
+   "title": "Moonblast+'s power in Gyms and Raids (PvE) has been reduced back down to 160, and Mega Clefable at Super Max Level now g",
+   "text": "Moonblast+'s power in Gyms and Raids (PvE) has been reduced back down to 160, and Mega Clefable at Super Max Level now gain only 2 levels instead of 10 levels.\n\n@subscriber @miner",
+   "link": "",
+   "image": "",
+   "date": "2026-12-13T20:08:50.159Z"
+  },
+  {
+   "id": "1581200037239853131",
+   "src": "events",
+   "title": "Note: Catch 3 Pokémon has the same chance-based Special Background mechanic as other encounters, rather than a guarantee",
+   "text": "Note: Catch 3 Pokémon has the same chance-based Special Background mechanic as other encounters, rather than a guaranteed one.",
+   "link": "",
+   "image": "",
+   "date": "2026-12-12T06:44:26.154Z"
+  },
+  {
+   "id": "1581199411759943681",
+   "src": "events",
+   "title": "[Original Message Deleted]",
+   "text": "[Original Message Deleted]",
+   "link": "",
+   "image": "",
+   "date": "2026-12-12T06:41:57.028Z"
+  },
+  {
+   "id": "1581101894334554194",
+   "src": "gamedata",
+   "title": "The following changes were made",
+   "text": "The following changes were made \n\n3 hour incense and half hatch distance for community day \n\nBisharp evolution requirement \nchanged from 15 to 1 steel or dark raid\n\n@subscriber @miner",
+   "link": "",
+   "image": "",
+   "date": "2026-12-12T00:14:27.062Z"
+  },
+  {
+   "id": "1581067579856781455",
+   "src": "events",
+   "title": "Catch 3 Pokémon - Alolan Vulpix, Deino, Frigibax, Gible, Grookey, Lechonk, Nickit, Pawniard, Piplup, Scorbunny, Sobble,",
+   "text": "Catch 3 Pokémon - Alolan Vulpix, Deino, Frigibax, Gible, Grookey, Lechonk, Nickit, Pawniard, Piplup, Scorbunny, Sobble, Tinkatink, Vulpix, Zorua\n> Shiny Rate: 4.00% (1/25)\n\nCatch 50 Pokémon - Alolan Vulpix with a Location Card, Deino with a Location Card, Frigibax with a Location Card, Gible with a Location Card, Grookey with a Location Card, Lechonk with a Location Card, Nickit with a Location Card, Pawniard with a Location Card, Piplup with a Location Card, Scorbunny with a Location Card, Sobble with a Location Card, Tinkatink with a Location Card, Vulpix with a Location Card, Zorua with a Location Card\n> with a Special Background LCSPECIALBACKGROUND2026COMMUNITYDAY\n> Shiny Rate: 4.00% (1/",
+   "link": "",
+   "image": "",
+   "date": "2026-12-11T21:58:05.853Z"
+  },
+  {
+   "id": "1581060051471438030",
+   "src": "events",
+   "title": "December Community Day (1/4)",
+   "text": "December Community Day (1/4)\n- Catch 15 Pokémon → Grookey\n- Make 10 Nice Throws → Vulpix\n- Catch 30 Pokémon → Alolan Vulpix\n- Make 20 Nice Throws → Scorbunny\nStage: Piplup、Incense ×2、Stardust ×2026\n\nDecember Community Day (2/4)\n- Catch 15 Pokémon → Tinkatink\n- Make 10 Nice Throws → Lechonk\n- Catch 30 Pokémon → Frigibax\n- Make 20 Nice Throws → Sobble\nStage: Deino、Star Piece ×2、2026 XP\n\nDecember Community Day (3/4)\n- Catch 15 Pokémon → Nickit\n- Make 10 Nice Throws → Zorua\n- Catch 30 Pokémon → Pawniard\nStage: Gible、Lucky Egg ×2、Stardust ×2026\n\nDecember Community Day (4/4)\n- Rocket Radar ×1\n- Silver Pinap Berry ×3\n- Poffin ×1\n- Egg Incubator ×2\n- Rare Candy ×3\nStage: Elite Charged TM ×1、Elite Fa",
+   "link": "",
+   "image": "",
+   "date": "2026-12-11T21:28:10.946Z"
+  },
+  {
+   "id": "1581058595389317255",
+   "src": "events",
+   "title": "New image",
+   "text": "",
+   "link": "",
+   "image": "",
+   "date": "2026-12-11T21:22:23.789Z"
+  },
+  {
+   "id": "1581055885168353373",
+   "src": "events",
+   "title": "New image",
+   "text": "",
+   "link": "",
+   "image": "",
+   "date": "2026-12-11T21:11:37.622Z"
+  },
+  {
+   "id": "1581052851948486786",
+   "src": "events",
+   "title": "New image",
+   "text": "",
+   "link": "",
+   "image": "",
+   "date": "2026-12-11T20:59:34.446Z"
+  },
+  {
+   "id": "1581052851432726592",
+   "src": "events",
+   "title": "New image",
+   "text": "",
+   "link": "",
+   "image": "",
+   "date": "2026-12-11T20:59:34.323Z"
+  },
+  {
+   "id": "1580703019287187661",
+   "src": "gamedata",
+   "title": "BUDDYFEEDFULLNESSCOOLDOWNFEATUREGATECR was disabled.",
+   "text": "BUDDYFEEDFULLNESSCOOLDOWNFEATUREGATECR was disabled.\n\n@subscriber @miner",
+   "link": "",
+   "image": "",
+   "date": "2026-12-10T21:49:27.840Z"
+  },
+  {
+   "id": "1580662032363950236",
+   "src": "gamedata",
+   "title": "A bunch more feature gates were rolled out.",
+   "text": "A bunch more feature gates were rolled out.\n\nARPHOTOEMPTYGROUNDCAPTUREFEATUREGATECR\nAUTOMATICDEVICESAFEZONEFEATUREGATECR\nBABYBUDDYCARRYPOSEFEATUREGATECR\nBUDDYFEEDFULLNESSCOOLDOWNFEATUREGATECR\nCOMBATRANKBADGECURRENTSEASONCHECKFEATUREGATECR\nCOMBATVNEXTHIDECHARGEMOVEICONSONFORMCHANGEFEATUREGATECR\nCOMBATVNEXTPRESERVEPENDINGACTIONSONFORCESWAPFEATUREGATECR\nCOMBATVNEXTRELOADNAMEPLATEONCPCHANGEFEATUREGATECR\nCOMPASSCLICKABLEFIXFEATUREGATECR\nEGADSTORAGEUPGRADECHECKMARKFEATUREGATECR\nFIXEVENTMAPBLACKFLASHFEATUREGATECR\nFRIENDPAGEBBUIFEATUREGATECR\nINCIDENTVICTORYMARKCOMPLETEFEATUREGATECR\nMASKEDGPUPANELSTYLEFEATUREGATECR\nMAXBATTLEINVITEBOSSSPRITEFIXFEATUREGATECR\nPOKEDEXGENDERFORMCAPTUREFIXFEATUREGATECR\nPOK",
+   "link": "",
+   "image": "",
+   "date": "2026-12-10T19:06:35.796Z"
+  },
+  {
+   "id": "1580656449904836809",
+   "src": "gamedata",
+   "title": "Settings were added for the 17 varieties of Memory Shards. They ignore item bag space, hidden in the item bag menu, and",
+   "text": "Settings were added for the 17 varieties of Memory Shards. They ignore item bag space, hidden in the item bag menu, and have item caps of 50,000 each.\n\n@subscriber @miner",
+   "link": "",
+   "image": "",
+   "date": "2026-12-10T18:44:24.834Z"
+  },
+  {
+   "id": "1580394474155282542",
+   "src": "gamedata",
+   "title": "\"at no cost\" my ass · sora10pls/holoholo-text@4482e64",
+   "text": "New texts: https://github.com/sora10pls/holoholo-text/commit/4482e64659e6dbcfe12a48d3a66e889817f37cc2#diff-a71fd0182b32e8d4b2786e4fd8a33ff746eab69aff0df3c734371b8e24f155ea\n\n@subscriber @miner",
+   "link": "https://github.com/sora10pls/holoholo-text/commit/4482e64659e6dbcfe12a48d3a66e889817f37cc2",
+   "image": "https://opengraph.githubassets.com/3f0d8fbe7c56bdcd2c9d720a2ea9c60fa0ac31a735ffc1a2a2703d780b2430bb/sora10pls/holoholo-text/commit/4482e64659e6dbcfe12a48d3a66e889817f37cc2",
+   "date": "2026-12-10T01:23:24.948Z"
+  },
+  {
+   "id": "1580328085591429133",
+   "src": "gamedata",
+   "title": "A whole bunch of avatar item 3D assets were updated.",
+   "text": "A whole bunch of avatar item 3D assets were updated.",
+   "link": "",
+   "image": "",
+   "date": "2026-12-09T20:59:36.681Z"
+  },
+  {
+   "id": "1580036199655940159",
+   "src": "gamedata",
+   "title": "Chingling Hatch Day, Winter Holiday, New Year's · sora10pls/holoho...",
+   "text": "New texts: https://github.com/sora10pls/holoholo-text/commit/e3e855c49f3d5d22270c39a9856ce45e54d598af#diff-a71fd0182b32e8d4b2786e4fd8a33ff746eab69aff0df3c734371b8e24f155ea\n\n@subscriber @miner",
+   "link": "https://github.com/sora10pls/holoholo-text/commit/e3e855c49f3d5d22270c39a9856ce45e54d598af",
+   "image": "https://opengraph.githubassets.com/48e310c36c9ecaa1ef3e790dbabe61dc4737f7b56c06fb255e1c57f96071252b/sora10pls/holoholo-text/commit/e3e855c49f3d5d22270c39a9856ce45e54d598af",
+   "date": "2026-12-09T01:39:45.651Z"
+  },
+  {
+   "id": "1579684013684162611",
+   "src": "events",
+   "title": "Win a raid - Rare Candy x 2",
+   "text": "Win a raid - Rare Candy x 2",
+   "link": "",
+   "image": "",
+   "date": "2026-12-08T02:20:17.972Z"
+  },
+  {
+   "id": "1579674209209159742",
+   "src": "events",
+   "title": "Evolve a Pokémon - Rare Candy x 2",
+   "text": "Evolve a Pokémon - Rare Candy x 2",
+   "link": "",
+   "image": "",
+   "date": "2026-12-08T01:41:20.403Z"
+  },
+  {
+   "id": "1579661261514473605",
+   "src": "gamedata",
+   "title": "MEMORYCLEANUPFEATUREGATE, and its sub-features MEMORYCLEANUPMAP, MEMORYCLEANUPQUESTS, and MEMORYCLEANUPENCOUNTER, were r",
+   "text": "MEMORYCLEANUPFEATUREGATE, and its sub-features MEMORYCLEANUPMAP, MEMORYCLEANUPQUESTS, and MEMORYCLEANUPENCOUNTER, were rolled out.",
+   "link": "",
+   "image": "",
+   "date": "2026-12-08T00:49:53.432Z"
+  },
+  {
+   "id": "1579591929191202927",
+   "src": "events",
+   "title": "Evolve 3 Pokémon - Rare Candy x 5",
+   "text": "Evolve 3 Pokémon - Rare Candy x 5\nPower up Pokémon 10 times - Rare Candy x 2\n\nWIP",
+   "link": "",
+   "image": "",
+   "date": "2026-12-07T20:14:23.318Z"
+  },
+  {
+   "id": "1579589047918133471",
+   "src": "events",
+   "title": "New image",
+   "text": "",
+   "link": "",
+   "image": "",
+   "date": "2026-12-07T20:02:56.369Z"
+  },
+  {
+   "id": "1579588587286954155",
+   "src": "events",
+   "title": "Grass Cat and Grass Matt",
+   "text": "Grass Cat and Grass Matt\n\nPrepare for trouble, and make it double",
+   "link": "",
+   "image": "",
+   "date": "2026-12-07T20:01:06.546Z"
+  },
+  {
+   "id": "1579546829496913921",
+   "src": "events",
+   "title": "Raid Boss Rotation Update",
+   "text": "Raid Boss Rotation Update\nTime Ranges\n December 8, 2026 at 6:00 a.m. – December 8, 2026 at 10:00 a.m.\nPokémon\n One-Star Raids: Alolan Diglett, Shellder, Tangela, Shinx\n Three-Star Raids: Alolan Exeggutor, Rhydon, Hippowdon\n Five-Star Raids: Regidrago\n Mega Raids: Mega Slowbro\nEvolution Criteria\n Urshifu (Single Strike Style): 0 Dark-type Pokémon\n Urshifu (Rapid Strike Style): 2 Water-type Pokémon\n Kingambit: 1 Dark- or Steel-type Pokémon",
+   "link": "",
+   "image": "",
+   "date": "2026-12-07T17:15:10.713Z"
+  },
+  {
+   "id": "1578997014769967136",
+   "src": "gamedata",
+   "title": "The Remote Raid Pass Limit is back down to 10.",
+   "text": "The Remote Raid Pass Limit is back down to 10.\n\n@subscriber @miner",
+   "link": "",
+   "image": "",
+   "date": "2026-12-06T04:50:24.667Z"
+  },
+  {
+   "id": "1578585663182209155",
+   "src": "gamedata",
+   "title": "Summer Splash · sora10pls/holoholo-text@455c3f7",
+   "text": "New texts: https://github.com/sora10pls/holoholo-text/commit/455c3f770fb148281a3c9ad0be70b806e15145ca#diff-a71fd0182b32e8d4b2786e4fd8a33ff746eab69aff0df3c734371b8e24f155ea\n\n@subscriber @miner",
+   "link": "https://github.com/sora10pls/holoholo-text/commit/455c3f770fb148281a3c9ad0be70b806e15145ca",
+   "image": "https://opengraph.githubassets.com/a828f9585ff9d240d2cbaccb3dc50e6ba9acd3cd99e6bec53fec6eb9763f6b64/sora10pls/holoholo-text/commit/455c3f770fb148281a3c9ad0be70b806e15145ca",
+   "date": "2026-12-05T01:35:50.806Z"
+  },
+  {
+   "id": "1578533465727701024",
+   "src": "gamedata",
+   "title": "With the release of 0.441.0, we now have confirmation that move ID 617 is Armor Cannon, which means that it is becoming",
+   "text": "With the release of 0.441.0, we now have confirmation that move ID 617 is Armor Cannon, which means that it is becoming increasingly likely that the custom attack animation override table added an entry for Ceruledge using Bitter Blade. Figured I would throw an addendum out there now.\n\nOriginal report here: https://discord.com/channels/612598598768656384/627584909174767627/1575273531330007222\n\n@subscriber @miner",
+   "link": "https://discord.com/channels/612598598768656384/627584909174767627/1575273531330007222",
+   "image": "",
+   "date": "2026-12-04T22:08:25.963Z"
+  },
+  {
+   "id": "1578188046895947787",
+   "src": "gamedata",
+   "title": "The Winter Holiday 2026 avatar items were pushed.",
+   "text": "The Winter Holiday 2026 avatar items were pushed.\n\n@subscriber @miner",
+   "link": "",
+   "image": "",
+   "date": "2026-12-03T23:15:51.696Z"
+  },
+  {
+   "id": "1578181388249735310",
+   "src": "gamedata",
+   "title": "The previously reported yet unannounced Tangrowth and Clodsire stickers were pushed.",
+   "text": "The previously reported yet unannounced Tangrowth and Clodsire stickers were pushed.\n\n@subscriber @miner",
+   "link": "",
+   "image": "",
+   "date": "2026-12-03T22:49:24.151Z"
+  },
+  {
+   "id": "1578132487178035365",
+   "src": "gamedata",
+   "title": "Three new medals were added, one of which would make Professor Kukui very proud:",
+   "text": "Three new medals were added, one of which would make Professor Kukui very proud:\n\nBADGEGOTOUR2027GLOBALMOONVERSION\nBADGEGOTOUR2027GLOBALSUNVERSION\nBADGEGOTOUR2027ISLANDCHALLENGECHAMPION\n\n@subscriber @miner",
+   "link": "",
+   "image": "",
+   "date": "2026-12-03T19:35:05.227Z"
+  },
+  {
+   "id": "1577440756702912607",
+   "src": "events",
+   "title": "Shadow Raid Boss Rotation Update",
+   "text": "Shadow Raid Boss Rotation Update\nTime Ranges\n December 2, 2026 at 6:00 a.m. – January 5, 2027 at 8:00 p.m.\nPokémon\n One-Star Shadow Raids: Shadow Dratini, Shadow Cacnea, Shadow Inkay\n Three-Star Shadow Raids: Shadow Onix, Shadow Lapras, Shadow Stantler\n Five-Star Shadow Raids: Shadow Dialga\nEvolution Criteria\n Urshifu (Single Strike Style): 1 Dark-type Pokémon\n Urshifu (Rapid Strike Style): 1 Water-type Pokémon\n Kingambit: 2 Dark- or Steel-type Pokémon",
+   "link": "",
+   "image": "",
+   "date": "2026-12-01T21:46:23.830Z"
+  },
+  {
+   "id": "1577439567055683784",
+   "src": "events",
+   "title": "Daydream Destinations – GO Battle League Timed Research (1/6)",
+   "text": "Daydream Destinations – GO Battle League Timed Research (1/6)\nCatch 10 Pokémon - Azumarill\nCatch 10 Pokémon - Stunfisk\nCatch 10 Pokémon - Ninetales\nCatch 20 Pokémon - Forretress\nCatch 20 Pokémon - Mantine\nCatch 20 Pokémon - Seaking\n\n[Stage]\nStardust x 10,000\nFast TM x 5\nCharged TM x 5\n\nAll encounters come at Lv. 15 and have an IV floor of 0.",
+   "link": "",
+   "image": "",
+   "date": "2026-12-01T21:41:40.196Z"
+  },
+  {
+   "id": "1577165435315429398",
+   "src": "events",
+   "title": "Spin 5 PokéStops - Bidoof, Blipbug, Dewpider, Ducklett, Dunsparce, Galarian Zigzagoon, Hippopotas, Nacli, Sandshrew, Skw",
+   "text": "Spin 5 PokéStops - Bidoof, Blipbug, Dewpider, Ducklett, Dunsparce, Galarian Zigzagoon, Hippopotas, Nacli, Sandshrew, Skwovet, Sneasel, Snorunt, Tarountula, Trubbish, Yamper\nExplore 2 km - Barboach, Drowzee, Growlithe, Herdier, Hisuian Voltorb, Houndour, Lickitung, Natu, Poliwag, Voltorb\nCatch 7 different species of Pokémon - Clauncher, Cutiefly, Darumaka, Dedenne, Liepard, Lombre, Marill, Psyduck, Seaking, Smoliv, Stunky, Teddiursa\nHatch an Egg - Alolan Exeggutor, Ariados, Audino, Combee, Cranidos, Espurr, Fidough, Ledian, Shieldon\nWin a raid - Flareon, Gabite, Jolteon, Lapras, Magneton, Metang, Piloswine, Sealeo, Snorlax, Tranquill, Vaporeon, Vibrava\nWin a Max Battle - Stardust x 1000\nDefea",
+   "link": "",
+   "image": "",
+   "date": "2026-12-01T03:32:22.096Z"
+  },
+  {
+   "id": "1577079128845324471",
+   "src": "events",
+   "title": "Catch 10 Water-type Pokémon - Psyduck, Shellder, Tentacool",
+   "text": "Catch 10 Water-type Pokémon - Psyduck, Shellder, Tentacool\nPower up Water-type Pokémon 10 times - Slowbro Mega Resource x 25\nWin a raid - Cloyster, Shellder, Starmie, Staryu\nCatch 20 Grass- or Water-type Pokémon - Breloom, Slowbro",
+   "link": "",
+   "image": "",
+   "date": "2026-11-30T21:49:25.030Z"
+  },
+  {
+   "id": "1577053666072989759",
+   "src": "events",
+   "title": "[Original Message Deleted]",
+   "text": "[Original Message Deleted]",
+   "link": "",
+   "image": "",
+   "date": "2026-11-30T20:08:14.232Z"
+  },
+  {
+   "id": "1577053599748325489",
+   "src": "events",
+   "title": "[Original Message Deleted]",
+   "text": "[Original Message Deleted]",
+   "link": "",
+   "image": "",
+   "date": "2026-11-30T20:07:58.419Z"
+  },
+  {
+   "id": "1577053139075338320",
+   "src": "events",
+   "title": "[Original Message Deleted]",
+   "text": "[Original Message Deleted]",
+   "link": "",
+   "image": "",
+   "date": "2026-11-30T20:06:08.586Z"
+  },
+  {
+   "id": "1577007313397489696",
+   "src": "events",
+   "title": "Raid Boss Rotation Update",
+   "text": "Raid Boss Rotation Update\nTime Ranges\n December 1, 2026 at 6:00 a.m. – December 1, 2026 at 10:00 a.m.\nPokémon\n One-Star Raids: Staryu, Munna, Gothita, Komala\n Three-Star Raids: Clefable, Drampa, Wyrdeer\n Five-Star Raids: Deoxys (Normal Forme), Deoxys (Attack Forme), Deoxys (Defense Forme), Deoxys (Speed Forme)\n Mega Raids: Mega Metagross\nEvolution Criteria\n Urshifu (Single Strike Style): 0 Dark-type Pokémon\n Urshifu (Rapid Strike Style): 1 Water-type Pokémon\n Kingambit: 1 Dark- or Steel-type Pokémon\nNew Rising Star Medal Candidates\n Komala",
+   "link": "",
+   "image": "",
+   "date": "2026-11-30T17:04:02.893Z"
+  },
+  {
+   "id": "1575299043607847005",
+   "src": "events",
+   "title": "Catch 10 Pokémon - Electrike, Flamigo, Flower Crown Cottonee, Greavard",
+   "text": "Catch 10 Pokémon - Electrike, Flamigo, Flower Crown Cottonee, Greavard\nExplore 1 km - Elgyem, Staryu\nMega Evolve a Pokémon - Beedrill Mega Resource x 25, Houndoom Mega Resource x 25, Manectric Mega Resource x 25, Sableye Mega Resource x 25\nSpin a PokéStop you haven't visited before - Rare Candy XL x 1, Stardust x 10000\nUse an Incense - Bramblin\nWin a raid - Mischief Hat Drifblim, Spooky Festival Hat Gengar",
+   "link": "",
+   "image": "",
+   "date": "2026-11-25T23:55:59.637Z"
+  },
+  {
+   "id": "1574836825921691670",
+   "src": "events",
+   "title": "Raid Boss Rotation Update",
+   "text": "Raid Boss Rotation Update\nTime Ranges\n November 25, 2026 at 6:00 a.m. – November 30, 2026 at 8:00 p.m.\nPokémon\n One-Star Raids: Pikachu wearing a sun crown, Pikachu wearing a moon crown\n Three-Star Raids: Espeon wearing a sun scarf, Umbreon wearing a moon scarf\n Five-Star Raids: Deoxys (Normal Forme), Deoxys (Attack Forme), Deoxys (Defense Forme), Deoxys (Speed Forme)\n Mega Raids: Mega Beedrill, Mega Houndoom, Mega Sableye, Mega Manectric\nEvolution Criteria\n Urshifu (Single Strike Style): 3 Dark-type Pokémon\n Urshifu (Rapid Strike Style): 0 Water-type Pokémon\n Kingambit: 3 Dark- or Steel-type Pokémon\n\nNote: Mega Metagross is currently absent from Mega Raids, despite being listed as available",
+   "link": "",
+   "image": "",
+   "date": "2026-11-24T17:19:18.353Z"
+  },
+  {
+   "id": "1574551996680114207",
+   "src": "events",
+   "title": "Catch 10 Pokémon - Electrike, Flamigo, Flower Crown Cottonee, Greavard",
+   "text": "Catch 10 Pokémon - Electrike, Flamigo, Flower Crown Cottonee, Greavard\nExplore 1 km - Elgyem, Staryu\nHatch an Egg - Maschiff\nMega Evolve a Pokémon - Beedrill Mega Resource x 25, Houndoom Mega Resource x 25, Manectric Mega Resource x 25, Sableye Mega Resource x 25\nSpin a PokéStop you haven't visited before - Rare Candy XL x 1, Stardust x 10000\nUse a Lure Module at a PokéStop - Applin\n\nFinal",
+   "link": "",
+   "image": "",
+   "date": "2026-11-23T22:27:29.770Z"
+  },
+  {
+   "id": "1574545669291647119",
+   "src": "events",
+   "title": "Raid Boss Rotation Update",
+   "text": "Raid Boss Rotation Update\nTime Ranges\n November 24, 2026 at 10:00 a.m. – November 24, 2026 at 8:00 p.m.\nPokémon\n One-Star Raids: Pikachu wearing a sun crown, Pikachu wearing a moon crown\n Three-Star Raids: Espeon wearing a sun scarf, Umbreon wearing a moon scarf\n Five-Star Raids: Cresselia, Darkrai\n Mega Raids: Mega Beedrill, Mega Houndoom, Mega Sableye, Mega Manectric\nEvolution Criteria\n Urshifu (Single Strike Style): 4 Dark-type Pokémon\n Urshifu (Rapid Strike Style): 0 Water-type Pokémon\n Kingambit: 4 Dark- or Steel-type Pokémon\n\nEDIT (): Mega Banette was announced to be in Mega Raids until the end of day on November 24, but left the rotation at the beginning of the Twilight Wishes event. ",
+   "link": "",
+   "image": "",
+   "date": "2026-11-23T22:02:21.203Z"
+  },
+  {
+   "id": "1574519725617188957",
+   "src": "events",
+   "title": "[Original Message Deleted]",
+   "text": "[Original Message Deleted]",
+   "link": "",
+   "image": "",
+   "date": "2026-11-23T20:19:15.749Z"
+  },
+  {
+   "id": "1574516392785346600",
+   "src": "events",
+   "title": "New image",
+   "text": "",
+   "link": "",
+   "image": "",
+   "date": "2026-11-23T20:06:01.140Z"
+  },
+  {
+   "id": "1573513363521019926",
+   "src": "events",
+   "title": "Catch 3 Pawniard - Great Ball x 5, Pawniard, Pinap Berry x 2, Stardust x 500, Ultra Ball x 2",
+   "text": "Catch 3 Pawniard - Great Ball x 5, Pawniard, Pinap Berry x 2, Stardust x 500, Ultra Ball x 2\nCatch 50 Pokémon - Pawniard with a Location Card\nCatch 5 Pokémon while in a party - Pawniard with a Location Card",
+   "link": "",
+   "image": "",
+   "date": "2026-11-21T01:40:20.328Z"
+  },
+  {
+   "id": "1571642227883773986",
+   "src": "events",
+   "title": "Win a Max Battle - Eternatus Candy x 10",
+   "text": "Win a Max Battle - Eternatus Candy x 10\nUnlock a Max Move - Eternatus Candy x 25\nMake an Excellent Throw - Eternatus Candy x 25",
+   "link": "",
+   "image": "",
+   "date": "2026-11-15T21:45:06.828Z"
+  },
+  {
+   "id": "1571642099227566174",
+   "src": "events",
+   "title": "Catch 8 Pokémon - Bulbasaur, Charmander, Grookey, Scorbunny, Sobble, Squirtle",
+   "text": "Catch 8 Pokémon - Bulbasaur, Charmander, Grookey, Scorbunny, Sobble, Squirtle\nPower up Pokémon 8 times - Feebas, Magikarp, Pinap Berry x 3\nExplore 1 km - Eevee, Stardust x 2000\nWin a Max Battle - Drampa, Duraludon, Eternatus Candy x 10, Stardust x 2000\nUnlock a Max Move - Eternatus Candy x 25, Stardust x 5000\nMake an Excellent Throw - Eternatus Candy x 25, Golden Razz Berry x 1, Silver Pinap Berry x 1\n\nThe text in italics indicates new rewards.",
+   "link": "",
+   "image": "",
+   "date": "2026-11-15T21:44:36.154Z"
+  },
+  {
+   "id": "1571619445380612217",
+   "src": "events",
+   "title": "New image",
+   "text": "",
+   "link": "",
+   "image": "",
+   "date": "2026-11-15T20:14:35.056Z"
+  },
+  {
+   "id": "1571619412694536332",
+   "src": "events",
+   "title": "[Original Message Deleted]",
+   "text": "[Original Message Deleted]",
+   "link": "",
+   "image": "",
+   "date": "2026-11-15T20:14:27.263Z"
+  },
+  {
+   "id": "1571571122473017515",
+   "src": "events",
+   "title": "Raid Boss Rotation Update",
+   "text": "Raid Boss Rotation Update\nTime Ranges\n November 16, 2026 at 6:00 a.m. – November 24, 2026 at 10:00 a.m.\nPokémon\n One-Star Raids: Alolan Meowth, Misdreavus, Galarian Yamask, Sandygast\n Three-Star Raids: Alolan Marowak, Liepard, Golurk\n Five-Star Raids: Cresselia, Darkrai\n Mega Raids: Mega Banette\nEvolution Criteria\n Urshifu (Single Strike Style): 3 Dark-type Pokémon\n Urshifu (Rapid Strike Style): 0 Water-type Pokémon\n Kingambit: 3 Dark- or Steel-type Pokémon",
+   "link": "",
+   "image": "",
+   "date": "2026-11-15T17:02:33.977Z"
+  },
+  {
+   "id": "1570932390006624390",
+   "src": "events",
+   "title": "Catch 10 Dragon-type Pokémon - Charmander, Skrelp, Swablu, Trapinch",
+   "text": "Catch 10 Dragon-type Pokémon - Charmander, Skrelp, Swablu, Trapinch\nCatch 4 different species of Dragon-type Pokémon - Duraludon, Turtonator\nCatch 2 mighty Pokémon - Alolan Exeggutor, Haxorus, Kingdra, Noivern\nUse a Dragon-type Charged Attack in a battle - Frigibax, Goomy, Jangmo-o\nMake an Excellent Throw - Golden Razz Berry x 1, Silver Pinap Berry x 1\nHatch an Egg - Axew, Noibat, Tyrunt\nPower up Dragon-type Pokémon 5 times - Deino, Dratini, Gible\nSpin 5 PokéStops or Gyms - Great Ball x 3, Poké Ball x 5, Stardust x 500, Ultra Ball x 2\nWin 2 raids - Flygon, Goodra\n\nSteel Hour\nCatch 2 mighty Pokémon - Aggron, Ferrothorn, Magnezone, Scizor\nCatch 10 Steel-type Pokémon - Ferroseed, Magnemite, Pip",
+   "link": "",
+   "image": "",
+   "date": "2026-11-13T22:44:28.290Z"
+  },
+  {
+   "id": "1570915600644182159",
+   "src": "events",
+   "title": "New image",
+   "text": "",
+   "link": "",
+   "image": "",
+   "date": "2026-11-13T21:37:45.394Z"
+  },
+  {
+   "id": "1570909650721710114",
+   "src": "events",
+   "title": "New image",
+   "text": "",
+   "link": "",
+   "image": "",
+   "date": "2026-11-13T21:14:06.822Z"
+  },
   {
    "id": "1567251110664732718",
    "src": "gamedata",
@@ -345,132 +1245,6 @@
    "link": "",
    "image": "",
    "date": "2026-10-27T17:35:25.760Z"
-  },
-  {
-   "id": "1564443233323327602",
-   "src": "gamedata",
-   "title": "Here are the next four Weekly Challenges as currently configured in the game master.",
-   "text": "Here are the next four Weekly Challenges as currently configured in the game master.\n\n - : Hatch 20 Eggs\n - : Catch 500 Pokémon\n - : Spin 150 PokéStops or Gyms\n - : Complete 25 Field Research tasks\n\nEach of them reward the following for completing them:\n 6000 Stardust\n 7 Friendship Points\n 20,000 XP\n An encounter with Tandemaus\n 250 Link Charges\n\n@subscriber @miner",
-   "link": "",
-   "image": "",
-   "date": "2026-10-27T00:58:52.774Z"
-  },
-  {
-   "id": "1564399608673603730",
-   "src": "events",
-   "title": "Raid Boss Rotation Update",
-   "text": "Raid Boss Rotation Update\nTime Ranges\n October 27, 2026 at 10:00 a.m. – October 27, 2026 at 8:00 p.m.\nPokémon\n One-Star Raids: Pikachu wearing a hat and capelet, Sinistea wearing a bow\n Three-Star Raids: Alolan Raichu, Alolan Ninetales, Alolan Muk\n Five-Star Raids: Palkia\n Mega Raids: Mega Charizard X, Mega Charizard Y\nEvolution Criteria\n Urshifu (Single Strike Style): 1 Dark-type Pokémon\n Urshifu (Rapid Strike Style): 1 Water-type Pokémon\n Kingambit: 1 Dark- or Steel-type Pokémon",
-   "link": "",
-   "image": "",
-   "date": "2026-10-26T22:05:31.847Z"
-  },
-  {
-   "id": "1564393402592665746",
-   "src": "events",
-   "title": "New image",
-   "text": "",
-   "link": "",
-   "image": "",
-   "date": "2026-10-26T21:40:52.202Z"
-  },
-  {
-   "id": "1564380768271204565",
-   "src": "events",
-   "title": "Win 3 raids - Pikachu",
-   "text": "Win 3 raids - Pikachu\nCatch 13 Ghost-type Pokémon - Headband Noibat, Top Hat Zubat\nWin a raid -Top Hat Zubat, Sinistea\nMake 6 Nice Throws - Small Size Pumpkaboo, Average Size Pumpkaboo, Large Size Pumpkaboo, Super Size Pumpkaboo, Duskull, Misdreavus\nCatch 13 Ghost-type Pokémon - Halloween Mischief Hat Piplup, Headband Noibat, Top Hat Zubat",
-   "link": "",
-   "image": "",
-   "date": "2026-10-26T20:50:39.945Z"
-  },
-  {
-   "id": "1564372374445498390",
-   "src": "events",
-   "title": "New image",
-   "text": "",
-   "link": "",
-   "image": "",
-   "date": "2026-10-26T20:17:18.701Z"
-  },
-  {
-   "id": "1564370210209661041",
-   "src": "events",
-   "title": "New image",
-   "text": "",
-   "link": "",
-   "image": "",
-   "date": "2026-10-26T20:08:42.707Z"
-  },
-  {
-   "id": "1564332618621657100",
-   "src": "gamedata",
-   "title": "AVATARSUBCATEGORYHEADERFORCEREBUILDOPTIMIZATIONFEATUREGATE was rolled out.",
-   "text": "AVATARSUBCATEGORYHEADERFORCEREBUILDOPTIMIZATIONFEATUREGATE was rolled out.",
-   "link": "",
-   "image": "",
-   "date": "2026-10-26T17:39:20.174Z"
-  },
-  {
-   "id": "1564067135523790968",
-   "src": "gamedata",
-   "title": "The fact that he didn't let me report on this one is crazy",
-   "text": "The fact that he didn't let me report on this one is crazy",
-   "link": "",
-   "image": "",
-   "date": "2026-10-26T00:04:24.071Z"
-  },
-  {
-   "id": "1564065789684744293",
-   "src": "gamedata",
-   "title": "Dynamax configurations were updated for Meltan and Melmetal",
-   "text": "Dynamax configurations were updated for Meltan and Melmetal \n\nminor camera and radius settings changed",
-   "link": "",
-   "image": "",
-   "date": "2026-10-25T23:59:03.198Z"
-  },
-  {
-   "id": "1563750251695710241",
-   "src": "gamedata",
-   "title": "Remote raid limit is back to 10",
-   "text": "Remote raid limit is back to 10",
-   "link": "",
-   "image": "",
-   "date": "2026-10-25T03:05:13.079Z"
-  },
-  {
-   "id": "1563361610536325165",
-   "src": "gamedata",
-   "title": "Día de Muertos · sora10pls/holoholo-text@26c4687",
-   "text": "New texts: https://github.com/sora10pls/holoholo-text/commit/26c4687ae4f607c9e9decaadca33b401d733e636#diff-a71fd0182b32e8d4b2786e4fd8a33ff746eab69aff0df3c734371b8e24f155ea\n\n@subscriber @miner",
-   "link": "https://github.com/sora10pls/holoholo-text/commit/26c4687ae4f607c9e9decaadca33b401d733e636",
-   "image": "https://opengraph.githubassets.com/3284b99740bb89797a737af1c20ce93c7e5ca9138b7b2f195bfa22b992776bfb/sora10pls/holoholo-text/commit/26c4687ae4f607c9e9decaadca33b401d733e636",
-   "date": "2026-10-24T01:20:53.806Z"
-  },
-  {
-   "id": "1563342580702257207",
-   "src": "gamedata",
-   "title": "Extended settings were for the following forms of Pikachu were renamed to better match existing naming conventions:",
-   "text": "Extended settings were for the following forms of Pikachu were renamed to better match existing naming conventions:\n PokéXciting! Pikachu (Turqoise)\n PokéXciting! Pikachu (Red)\n PokéXciting! Pikachu (Blue)\n PokéXciting! Pikachu (Pink)\n Astronaut Pikachu\n Pikachu wearing a hat and capelet\n\nThanks @JabJabLuszko!",
-   "link": "",
-   "image": "",
-   "date": "2026-10-24T00:05:16.740Z"
-  },
-  {
-   "id": "1563319387405029481",
-   "src": "gamedata",
-   "title": "More Location Backgrounds were updated for the same reasons as before. You get the drill.",
-   "text": "More Location Backgrounds were updated for the same reasons as before. You get the drill.",
-   "link": "",
-   "image": "",
-   "date": "2026-10-23T22:33:07.027Z"
-  },
-  {
-   "id": "1563165766747168798",
-   "src": "gamedata",
-   "title": "Pawniard, GO Pass: November, Profile Background · sora10pls/holoho...",
-   "text": "New texts: https://github.com/sora10pls/holoholo-text/commit/fcbc13b64409f731da6652f76cf7b9cb2d5d8a5c#diff-a71fd0182b32e8d4b2786e4fd8a33ff746eab69aff0df3c734371b8e24f155ea\n\n@subscriber @miner",
-   "link": "https://github.com/sora10pls/holoholo-text/commit/fcbc13b64409f731da6652f76cf7b9cb2d5d8a5c",
-   "image": "",
-   "date": "2026-10-23T12:22:41.008Z"
   }
  ]
 }
