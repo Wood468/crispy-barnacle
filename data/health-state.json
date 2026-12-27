@@ -1,18 +1,15 @@
 {
  "alerted": [
-  "low-raids.yml",
-  "ai-heartbeat-shiny"
+  "low-raids.yml"
  ],
  "alertAt": {
   "low-raids.yml": "2026-12-27T16:12:11.023Z"
  },
  "unmatched": [],
- "aiAlertAt": {
-  "ai-heartbeat-shiny": "2026-12-26T23:47:12.211Z"
- },
+ "aiAlertAt": {},
  "criticalIncident": null,
  "healthDigest": null,
- "parityProblemSince": "2026-12-27T20:58:12.743Z",
+ "parityProblemSince": null,
  "recoveryDispatchAt": {
   "source-watch.yml": "2026-12-26T09:09:53.005Z",
   "event-importer.yml": "2026-12-27T18:57:29.376Z",
