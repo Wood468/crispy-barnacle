@@ -10,19 +10,9 @@
  "aiAlertAt": {
   "ai-heartbeat-shiny": "2026-12-26T23:47:12.211Z"
  },
- "criticalIncident": {
-  "key": "event-importer",
-  "firstSeen": "2026-12-27T18:57:31.970Z",
-  "lastBadAt": "2026-12-27T18:57:31.970Z",
-  "firstAckAt": null,
-  "lastAckAt": null,
-  "lastAttemptAt": null,
-  "escalated": false,
-  "recovering": false,
-  "reason": "importer-stale"
- },
+ "criticalIncident": null,
  "healthDigest": null,
- "parityProblemSince": "2026-12-27T19:14:26.365Z",
+ "parityProblemSince": null,
  "recoveryDispatchAt": {
   "source-watch.yml": "2026-12-26T09:09:53.005Z",
   "event-importer.yml": "2026-12-27T18:57:29.376Z",
