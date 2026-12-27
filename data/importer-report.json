@@ -1,5 +1,5 @@
 {
- "runAt": "2026-12-27T13:20:20.460Z",
+ "runAt": "2026-12-27T14:03:17.004Z",
  "artworkCoverage": {
   "selected": 61,
   "missing": 81,
@@ -586,7 +586,7 @@
    "error": ""
   },
   "leekduck": {
-   "listed": 59,
+   "listed": 58,
    "error": ""
   },
   "hub": {
@@ -597,7 +597,7 @@
  "pagesRead": 80,
  "events": 142,
  "worldEvents": 83,
- "worldSnapshotUpdated": "2026-12-27T13:20:20.459Z",
+ "worldSnapshotUpdated": "2026-12-27T14:03:17.002Z",
  "worldIds": [
   "w-pokemon-fossil-museum-2026",
   "w-pok-mon-fossil-museum-2026",
@@ -832,11 +832,6 @@
    "source": "official",
    "title": "A refreshed ticketing experience is here—just in time for Pokémon GO Tour: Alola!",
    "url": "https://pokemongo.com/news/live-events-ticketing-improvements-2026/"
-  },
-  {
-   "source": "leekduck",
-   "title": "Delibird Spotlight Hour - Leek Duck | Pokémon GO News and Resources",
-   "url": "https://leekduck.com/events/pokemonspotlighthour2026-12-24/"
   }
  ],
  "intl": {
@@ -1064,13 +1059,13 @@
   "publication": "audit-only",
   "sourceId": "leekduck",
   "eligiblePages": 51,
-  "pagesWithFacets": 14,
+  "pagesWithFacets": 15,
   "duplicates": 0,
   "skippedLarge": 0,
   "counts": {
-   "benefits": 8,
+   "benefits": 25,
    "featuredMoves": 0,
-   "researchPrograms": 29,
+   "researchPrograms": 32,
    "unconfirmed": 0
   },
   "examples": [
@@ -1157,23 +1152,24 @@
     "benefitCount": 0,
     "featuredMoveCount": 0,
     "researchProgramCount": 2
+   },
+   {
+    "sourceUrl": "https://leekduck.com/events/pokemon-go-tour-alola-kaohsiung-2027/",
+    "benefitCount": 17,
+    "featuredMoveCount": 0,
+    "researchProgramCount": 3
    }
   ],
   "errors": [],
   "canonicalLinks": {
    "publication": "staging-only",
    "eligiblePages": 51,
-   "linkedPages": 50,
-   "unlinkedPages": 1,
+   "linkedPages": 51,
+   "unlinkedPages": 0,
    "ambiguousPages": 0,
    "duplicatePages": 0,
    "rejectedPages": 0,
-   "unlinkedExamples": [
-    {
-     "sourceUrl": "https://leekduck.com/events/pokemonspotlighthour2026-12-24",
-     "expectedAlias": "leekduck:pokemonspotlighthour2026-12-24"
-    }
-   ],
+   "unlinkedExamples": [],
    "ambiguousExamples": [],
    "linkedExamples": [
     {
@@ -1358,10 +1354,10 @@
     }
    ],
    "normalizedCounts": {
-    "events": 50,
-    "benefits": 8,
+    "events": 51,
+    "benefits": 25,
     "featuredMoves": 0,
-    "researchPrograms": 29,
+    "researchPrograms": 32,
     "disputed": 0,
     "unconfirmed": 0,
     "warnings": 0
