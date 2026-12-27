@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-26T20:31:27.904Z",
- "worldSnapshotUpdated": "2026-12-26T20:31:26.060Z",
+ "updated": "2026-12-27T00:09:35.793Z",
+ "worldSnapshotUpdated": "2026-12-27T00:09:33.680Z",
  "applied": true,
  "joinedThisRun": [
   {
@@ -53,25 +53,6 @@
     "list": "world"
    },
    "why": "same dates, 2 shared words (100%)"
-  },
-  {
-   "keep": {
-    "id": "hatchdec",
-    "name": "Chingling Hatch Day",
-    "place": "",
-    "start": "2026-12-26",
-    "end": "2026-12-26",
-    "list": "curated"
-   },
-   "dupe": {
-    "id": "w-a-ringing-good-time-awaits-on-chingling-hatch-day",
-    "name": "Chingling Hatch Day",
-    "place": "",
-    "start": "2026-12-26",
-    "end": "2026-12-26",
-    "list": "world"
-   },
-   "why": "same dates, 3 shared words (100%)"
   },
   {
    "keep": {
