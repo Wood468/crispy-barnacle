@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-26T21:50:10.262Z",
+ "updated": "2026-12-27T05:45:34.763Z",
  "status": [
   {
    "id": "hub",
    "state": "ok",
-   "items": 11
+   "items": 12
   },
   {
    "id": "miners-assets",
@@ -18,12 +18,32 @@
   },
   {
    "id": "youtube-pogo",
-   "state": "ok",
-   "items": 0
+   "state": "error",
+   "note": "HTTP 503"
   }
  ],
- "gaps": 3,
+ "gaps": 4,
  "items": [
+  {
+   "source": "hub",
+   "trust": "community",
+   "title": "This Week in Pokémon GO: 28 December &#8211; 3 January, 2027",
+   "link": "https://pokemongohub.net/post/news/this-week-in-pokemon-go-28-december-3-january-2027/",
+   "date": "2026-12-27T05:44:47.000Z",
+   "summary": "Happy new year, Trainers! Bring in the New Year with increased odds of encountering Shiny Abra, Shiny Aipom, and Shiny Popplio. Flashback to Treecko Community Day Classic&#160;for the first weekend ev",
+   "pokemon": [
+    "Thundurus",
+    "Tornadus",
+    "Landorus",
+    "Treecko"
+   ],
+   "notInOurData": [
+    "Thundurus",
+    "Tornadus",
+    "Landorus",
+    "Treecko"
+   ]
+  },
   {
    "source": "hub",
    "trust": "community",
