@@ -1,13 +1,25 @@
 {
  "alerted": [
+  "event-importer.yml",
   "low-raids.yml"
  ],
  "alertAt": {
-  "low-raids.yml": "2026-12-27T16:12:11.023Z"
+  "low-raids.yml": "2026-12-27T16:12:11.023Z",
+  "event-importer.yml": "2026-12-27T23:20:33.418Z"
  },
  "unmatched": [],
  "aiAlertAt": {},
- "criticalIncident": null,
+ "criticalIncident": {
+  "key": "event-importer",
+  "firstSeen": "2026-12-27T23:20:33.721Z",
+  "firstAckAt": null,
+  "lastAckAt": null,
+  "lastAttemptAt": null,
+  "escalated": false,
+  "lastBadAt": "2026-12-27T23:20:33.721Z",
+  "recovering": false,
+  "reason": "importer-failed"
+ },
  "healthDigest": null,
  "parityProblemSince": null,
  "recoveryDispatchAt": {
