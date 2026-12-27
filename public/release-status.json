@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-14",
+  "updated": "2026-12-28",
   "source": "Curated from announced Pokémon GO releases; absence from this list does not guarantee availability.",
   "unreleased": [
     {
@@ -60,6 +60,11 @@
       "name": "Minior (Blue Core)",
       "type": "form",
       "available": "2026-12-11"
+    },
+    {
+      "name": "Mega Froslass",
+      "type": "form",
+      "available": "2027-01-09"
     }
   ]
 }
