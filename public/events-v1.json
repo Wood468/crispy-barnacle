@@ -17334,7 +17334,7 @@
     },
     "imageReviewed": true,
     "contentHash": "9c1e84fa3e57a9dc254240da56abb3e0fe3ea75b86697d72cfd7a5408efad52a",
-    "revision": 508,
+    "revision": 509,
     "amended": true,
     "native": false,
     "collection": "events"
@@ -20812,6 +20812,661 @@
     "other": [
      {
       "identityKey": "646:base:none",
+      "method": "other",
+      "activityId": "main",
+      "access": "unknown"
+     }
+    ]
+   }
+  },
+  {
+   "schemaVersion": 1,
+   "eventId": "gopassjan",
+   "aliases": [
+    "season:pass-january"
+   ],
+   "family": "go-pass",
+   "title": "GO Pass: January",
+   "dateText": "",
+   "completeness": "partial",
+   "lifecycle": "announced",
+   "attendance": "",
+   "location": null,
+   "image": "https://lh3.googleusercontent.com/L0vnH7TDl-wSp7pOgIrIULKhTlZgaqc3F1zHcpglggLUv7ZZJ8PFFVXsM7d3YpTLd7SS20a93ctOJWrjFaSc0RAU2CEbNMP8QOqM1wDxwzKA",
+   "notes": [
+    "Free GO Pass from Tue Jan 5, 10 am to Tue Feb 2, 10 am local time. Free rewards include a Reshiram encounter (can be Shiny), Rare Candy XL, a Premium Battle Pass and a Lucky Egg.",
+    "GO Pass Deluxe (US$7.99) adds a Lucky Trinket as the final reward and more encounters; Deluxe + 10 Ranks is US$9.99.",
+    "No daily GO Point limit from Sat Jan 30, 12 am to Sun Jan 31, 11:59 pm. Claim rewards by Thu Feb 4, 10 am. The Lucky Trinket expires Sun Feb 7, 11:59 pm regardless of claim time. All times are local."
+   ],
+   "internalValidation": {
+    "warnings": [],
+    "lifecycleDeclared": false,
+    "highlights": [],
+    "conflicts": [],
+    "fields": {
+     "bonuses": [
+      {
+       "text": "Reach Major Milestones on your GO Pass to unlock the following bonuses.",
+       "sources": [
+        "official",
+        "leekduck"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/go-pass-january-2027/",
+        "https://leekduck.com/events/go-pass-january-2027/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Rank 1: Increased XP for increasing Friendship levels.",
+       "sources": [
+        "official",
+        "leekduck"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/go-pass-january-2027/",
+        "https://leekduck.com/events/go-pass-january-2027/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Rank 1: 2× Friendship bonus damage in raids.",
+       "sources": [
+        "official",
+        "leekduck"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/go-pass-january-2027/",
+        "https://leekduck.com/events/go-pass-january-2027/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Rank 25: Open up to 40 Gifts per day.",
+       "sources": [
+        "official",
+        "leekduck"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/go-pass-january-2027/",
+        "https://leekduck.com/events/go-pass-january-2027/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Rank 25: Receive up to 125 Gifts per day from spinning PokéStop and Gym Photo Discs.",
+       "sources": [
+        "official",
+        "leekduck"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/go-pass-january-2027/",
+        "https://leekduck.com/events/go-pass-january-2027/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Rank 25: Hold 10 more Gifts in your Item Bag.",
+       "sources": [
+        "official",
+        "leekduck"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/go-pass-january-2027/",
+        "https://leekduck.com/events/go-pass-january-2027/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Rank 50: 2× Daily Adventure Incense duration.",
+       "sources": [
+        "official",
+        "leekduck"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/go-pass-january-2027/",
+        "https://leekduck.com/events/go-pass-january-2027/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Rank 75: Increased XP and Stardust from hatching Eggs.",
+       "sources": [
+        "official",
+        "leekduck"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/go-pass-january-2027/",
+        "https://leekduck.com/events/go-pass-january-2027/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Rank 25 Deluxe: Open up to 50 Gifts per day.",
+       "sources": [
+        "official",
+        "leekduck"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/go-pass-january-2027/",
+        "https://leekduck.com/events/go-pass-january-2027/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Rank 25 Deluxe: Receive up to 150 Gifts per day from spinning PokéStop and Gym Photo Discs.",
+       "sources": [
+        "official",
+        "leekduck"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/go-pass-january-2027/",
+        "https://leekduck.com/events/go-pass-january-2027/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Rank 25 Deluxe: Hold up to 20 more Gifts in your Item Bag.",
+       "sources": [
+        "official",
+        "leekduck"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/go-pass-january-2027/",
+        "https://leekduck.com/events/go-pass-january-2027/"
+       ],
+       "status": "official"
+      }
+     ],
+     "featured": [
+      {
+       "text": "Complete Pass Tasks to rank up your GO Pass to earn the following rewards.",
+       "sources": [
+        "official",
+        "leekduck"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/go-pass-january-2027/",
+        "https://leekduck.com/events/go-pass-january-2027/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Encounter with Reshiram*",
+       "sources": [
+        "official",
+        "leekduck"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/go-pass-january-2027/",
+        "https://leekduck.com/events/go-pass-january-2027/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Premium Battle Pass",
+       "sources": [
+        "official",
+        "leekduck"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/go-pass-january-2027/",
+        "https://leekduck.com/events/go-pass-january-2027/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Trainers who upgrade to the GO Pass Deluxe can also earn the following rewards.",
+       "sources": [
+        "official",
+        "leekduck"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/go-pass-january-2027/",
+        "https://leekduck.com/events/go-pass-january-2027/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "A Lucky Trinket",
+       "sources": [
+        "official",
+        "leekduck"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/go-pass-january-2027/",
+        "https://leekduck.com/events/go-pass-january-2027/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Additional encounters with even more Pokémon!",
+       "sources": [
+        "official",
+        "leekduck"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/go-pass-january-2027/",
+        "https://leekduck.com/events/go-pass-january-2027/"
+       ],
+       "status": "official"
+      }
+     ],
+     "raids": [],
+     "eggs": [],
+     "research": [],
+     "shiny": [],
+     "moves": [],
+     "costumes": [],
+     "tickets": [
+      {
+       "text": "From Tuesday, January 5, at 10:00 a.m. to Tuesday, February 2, 2027, at 10:00 a.m. local time, the GO Pass and GO Pass Deluxe for January will be available in Pokémon GO!",
+       "sources": [
+        "official",
+        "leekduck"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/go-pass-january-2027/",
+        "https://leekduck.com/events/go-pass-january-2027/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Additionally, from Saturday, January 30, at 12:00 a.m. to Sunday, January 31, at 11:59 p.m. local time , there’s no daily limit for how many GO Points you can earn!",
+       "sources": [
+        "official",
+        "leekduck"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/go-pass-january-2027/",
+        "https://leekduck.com/events/go-pass-january-2027/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "For US$7.99*, Trainers can upgrade to the GO Pass Deluxe, a paid version of the GO Pass that offers upgraded rewards and faster progression.",
+       "sources": [
+        "official",
+        "leekduck"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/go-pass-january-2027/",
+        "https://leekduck.com/events/go-pass-january-2027/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "For US$9.99*, Trainers can upgrade to the GO Pass Deluxe + 10 Ranks to also automatically earn enough GO Points to reach Rank 11.",
+       "sources": [
+        "official",
+        "leekduck"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/go-pass-january-2027/",
+        "https://leekduck.com/events/go-pass-january-2027/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Rewards unlocked in the GO Pass will expire on Thursday, February 4, at 10:00 a.m. local time, so be sure to claim your rewards before they’re gone!",
+       "sources": [
+        "official",
+        "leekduck"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/go-pass-january-2027/",
+        "https://leekduck.com/events/go-pass-january-2027/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "^Please note, you may have different Pass Task and activity rewards than other Trainers.",
+       "sources": [
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/go-pass-january-2027/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Reshiram and the Lucky Trinket ring in the new year on GO Pass: January!",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/go-pass-january-2027/"
+       ],
+       "status": "single"
+      }
+     ],
+     "dates": [
+      {
+       "text": "From Tuesday, January 5, at 10:00 a.m. to Tuesday, February 2, 2027, at 10:00 a.m. local time, the GO Pass and GO Pass Deluxe for January will be available in Pokémon GO!",
+       "sources": [
+        "official",
+        "leekduck"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/go-pass-january-2027/",
+        "https://leekduck.com/events/go-pass-january-2027/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Additionally, from Saturday, January 30, at 12:00 a.m. to Sunday, January 31, at 11:59 p.m. local time , there’s no daily limit for how many GO Points you can earn!",
+       "sources": [
+        "official",
+        "leekduck"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/go-pass-january-2027/",
+        "https://leekduck.com/events/go-pass-january-2027/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Rewards unlocked in the GO Pass will expire on Thursday, February 4, at 10:00 a.m. local time, so be sure to claim your rewards before they’re gone!",
+       "sources": [
+        "official",
+        "leekduck"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/go-pass-january-2027/",
+        "https://leekduck.com/events/go-pass-january-2027/"
+       ],
+       "status": "official"
+      }
+     ]
+    },
+    "info": [],
+    "detailRefs": [
+     "leekduck:go-pass-january-2027"
+    ],
+    "legacyDates": {
+     "start": "2027-01-05T10:00",
+     "end": "2027-02-02T10:00"
+    },
+    "imageReviewed": true,
+    "contentHash": "dbf3ccd56a2f2aa66bb10e486ed2a29e7e07ff64adea2eb766c79fa07f5ee0b7",
+    "revision": 1,
+    "amended": false,
+    "native": false,
+    "collection": "events"
+   },
+   "schedule": {
+    "start": "2027-01-05T10:00",
+    "end": "2027-02-02T10:00",
+    "timeBasis": "player-local"
+   },
+   "activities": [],
+   "bonuses": [
+    {
+     "text": "Reach Major Milestones on your GO Pass to unlock the following bonuses.",
+     "sources": [
+      "official",
+      "leekduck"
+     ],
+     "urls": [
+      "https://pokemongo.com/news/go-pass-january-2027/",
+      "https://leekduck.com/events/go-pass-january-2027/"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Rank 1: Increased XP for increasing Friendship levels.",
+     "sources": [
+      "official",
+      "leekduck"
+     ],
+     "urls": [
+      "https://pokemongo.com/news/go-pass-january-2027/",
+      "https://leekduck.com/events/go-pass-january-2027/"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Rank 1: 2× Friendship bonus damage in raids.",
+     "sources": [
+      "official",
+      "leekduck"
+     ],
+     "urls": [
+      "https://pokemongo.com/news/go-pass-january-2027/",
+      "https://leekduck.com/events/go-pass-january-2027/"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Rank 25: Open up to 40 Gifts per day.",
+     "sources": [
+      "official",
+      "leekduck"
+     ],
+     "urls": [
+      "https://pokemongo.com/news/go-pass-january-2027/",
+      "https://leekduck.com/events/go-pass-january-2027/"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Rank 25: Receive up to 125 Gifts per day from spinning PokéStop and Gym Photo Discs.",
+     "sources": [
+      "official",
+      "leekduck"
+     ],
+     "urls": [
+      "https://pokemongo.com/news/go-pass-january-2027/",
+      "https://leekduck.com/events/go-pass-january-2027/"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Rank 25: Hold 10 more Gifts in your Item Bag.",
+     "sources": [
+      "official",
+      "leekduck"
+     ],
+     "urls": [
+      "https://pokemongo.com/news/go-pass-january-2027/",
+      "https://leekduck.com/events/go-pass-january-2027/"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Rank 50: 2× Daily Adventure Incense duration.",
+     "sources": [
+      "official",
+      "leekduck"
+     ],
+     "urls": [
+      "https://pokemongo.com/news/go-pass-january-2027/",
+      "https://leekduck.com/events/go-pass-january-2027/"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Rank 75: Increased XP and Stardust from hatching Eggs.",
+     "sources": [
+      "official",
+      "leekduck"
+     ],
+     "urls": [
+      "https://pokemongo.com/news/go-pass-january-2027/",
+      "https://leekduck.com/events/go-pass-january-2027/"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Rank 25 Deluxe: Open up to 50 Gifts per day.",
+     "sources": [
+      "official",
+      "leekduck"
+     ],
+     "urls": [
+      "https://pokemongo.com/news/go-pass-january-2027/",
+      "https://leekduck.com/events/go-pass-january-2027/"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Rank 25 Deluxe: Receive up to 150 Gifts per day from spinning PokéStop and Gym Photo Discs.",
+     "sources": [
+      "official",
+      "leekduck"
+     ],
+     "urls": [
+      "https://pokemongo.com/news/go-pass-january-2027/",
+      "https://leekduck.com/events/go-pass-january-2027/"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Rank 25 Deluxe: Hold up to 20 more Gifts in your Item Bag.",
+     "sources": [
+      "official",
+      "leekduck"
+     ],
+     "urls": [
+      "https://pokemongo.com/news/go-pass-january-2027/",
+      "https://leekduck.com/events/go-pass-january-2027/"
+     ],
+     "status": "official"
+    }
+   ],
+   "research": [],
+   "passes": [],
+   "tickets": [
+    {
+     "text": "From Tuesday, January 5, at 10:00 a.m. to Tuesday, February 2, 2027, at 10:00 a.m. local time, the GO Pass and GO Pass Deluxe for January will be available in Pokémon GO!",
+     "sources": [
+      "official",
+      "leekduck"
+     ],
+     "urls": [
+      "https://pokemongo.com/news/go-pass-january-2027/",
+      "https://leekduck.com/events/go-pass-january-2027/"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Additionally, from Saturday, January 30, at 12:00 a.m. to Sunday, January 31, at 11:59 p.m. local time , there’s no daily limit for how many GO Points you can earn!",
+     "sources": [
+      "official",
+      "leekduck"
+     ],
+     "urls": [
+      "https://pokemongo.com/news/go-pass-january-2027/",
+      "https://leekduck.com/events/go-pass-january-2027/"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "For US$7.99*, Trainers can upgrade to the GO Pass Deluxe, a paid version of the GO Pass that offers upgraded rewards and faster progression.",
+     "sources": [
+      "official",
+      "leekduck"
+     ],
+     "urls": [
+      "https://pokemongo.com/news/go-pass-january-2027/",
+      "https://leekduck.com/events/go-pass-january-2027/"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "For US$9.99*, Trainers can upgrade to the GO Pass Deluxe + 10 Ranks to also automatically earn enough GO Points to reach Rank 11.",
+     "sources": [
+      "official",
+      "leekduck"
+     ],
+     "urls": [
+      "https://pokemongo.com/news/go-pass-january-2027/",
+      "https://leekduck.com/events/go-pass-january-2027/"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Rewards unlocked in the GO Pass will expire on Thursday, February 4, at 10:00 a.m. local time, so be sure to claim your rewards before they’re gone!",
+     "sources": [
+      "official",
+      "leekduck"
+     ],
+     "urls": [
+      "https://pokemongo.com/news/go-pass-january-2027/",
+      "https://leekduck.com/events/go-pass-january-2027/"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "^Please note, you may have different Pass Task and activity rewards than other Trainers.",
+     "sources": [
+      "official"
+     ],
+     "urls": [
+      "https://pokemongo.com/news/go-pass-january-2027/"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Reshiram and the Lucky Trinket ring in the new year on GO Pass: January!",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/go-pass-january-2027/"
+     ],
+     "status": "single"
+    }
+   ],
+   "sources": [
+    {
+     "id": "official",
+     "name": "Pokémon GO (official)",
+     "trust": "official",
+     "url": "https://pokemongo.com/news/go-pass-january-2027/"
+    },
+    {
+     "id": "leekduck",
+     "name": "Leek Duck",
+     "trust": "community",
+     "url": "https://leekduck.com/events/go-pass-january-2027/"
+    },
+    {
+     "url": "https://pokemongo.com/news/go-pass-january-2027",
+     "name": "Official Pokémon GO announcement"
+    },
+    {
+     "url": "https://leekduck.com/events/go-pass-january-2027/",
+     "name": "Event source"
+    }
+   ],
+   "pokemon": [
+    {
+     "key": "643:base:none",
+     "speciesId": "643",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Reshiram",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Reshiram"
+    }
+   ],
+   "encounters": [
+    {
+     "identityKey": "643:base:none",
+     "method": "other",
+     "activityId": "main",
+     "access": "unknown"
+    }
+   ],
+   "groups": {
+    "other": [
+     {
+      "identityKey": "643:base:none",
       "method": "other",
       "activityId": "main",
       "access": "unknown"
@@ -52343,7 +52998,7 @@
     },
     "imageReviewed": true,
     "contentHash": "5ef2469d0bea8fc2039b70990141252fa3192ca3c7909b2b4a02b856cb222a87",
-    "revision": 523,
+    "revision": 524,
     "amended": true,
     "native": false,
     "collection": "source-details"
@@ -61968,6 +62623,78 @@
   },
   {
    "schemaVersion": 1,
+   "eventId": "max:2027-01-11",
+   "aliases": [],
+   "family": "max-battles",
+   "title": "Max Battles",
+   "dateText": "",
+   "completeness": "partial",
+   "lifecycle": "announced",
+   "attendance": "",
+   "location": null,
+   "image": null,
+   "notes": [],
+   "internalValidation": {
+    "warnings": [],
+    "lifecycleDeclared": false,
+    "highlights": [],
+    "conflicts": [],
+    "fields": {},
+    "info": [],
+    "detailRefs": [],
+    "legacyDates": {
+     "start": "2027-01-11",
+     "end": "2027-01-17"
+    },
+    "contentHash": "5a852dd55a0cb598326a9138c4fb1f14e9358ea13a8be4fdd714d8d70f6518a3",
+    "revision": 1,
+    "amended": false,
+    "native": false,
+    "collection": "maxBattles"
+   },
+   "schedule": null,
+   "activities": [],
+   "bonuses": [],
+   "research": [],
+   "passes": [],
+   "tickets": [],
+   "sources": [],
+   "pokemon": [
+    {
+     "key": "79:base:none",
+     "speciesId": "79",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Slowpoke",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Slowpoke"
+    }
+   ],
+   "encounters": [
+    {
+     "identityKey": "79:base:none",
+     "method": "max",
+     "activityId": "main",
+     "access": "unknown"
+    }
+   ],
+   "groups": {
+    "max": [
+     {
+      "identityKey": "79:base:none",
+      "method": "max",
+      "activityId": "main",
+      "access": "unknown"
+     }
+    ]
+   }
+  },
+  {
+   "schemaVersion": 1,
    "eventId": "minior",
    "aliases": [
     "leekduck:minior-showers-orionids-2026"
@@ -70798,6 +71525,82 @@
   },
   {
    "schemaVersion": 1,
+   "eventId": "rh:2027-01-06",
+   "aliases": [],
+   "family": "raid-hour",
+   "title": "Mega Latios Raid Hour",
+   "dateText": "",
+   "completeness": "partial",
+   "lifecycle": "announced",
+   "attendance": "",
+   "location": null,
+   "image": null,
+   "notes": [],
+   "internalValidation": {
+    "warnings": [],
+    "lifecycleDeclared": false,
+    "highlights": [],
+    "conflicts": [],
+    "fields": {},
+    "info": [],
+    "detailRefs": [],
+    "legacyDates": {
+     "start": "2027-01-06T18:00",
+     "end": "2027-01-06T19:00"
+    },
+    "contentHash": "468e98ff8afbfcbda9a24032794628dd16d444075a68b938e8eadfef00b1ad20",
+    "revision": 1,
+    "amended": false,
+    "native": false,
+    "collection": "raidHour"
+   },
+   "schedule": {
+    "start": "2027-01-06T18:00",
+    "end": "2027-01-06T19:00",
+    "timeBasis": "player-local"
+   },
+   "activities": [],
+   "bonuses": [],
+   "research": [],
+   "passes": [],
+   "tickets": [],
+   "sources": [],
+   "pokemon": [
+    {
+     "key": "381:mega:none",
+     "speciesId": "381",
+     "formId": "mega",
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Mega Latios",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Mega Latios"
+    }
+   ],
+   "encounters": [
+    {
+     "identityKey": "381:mega:none",
+     "method": "raid",
+     "activityId": "main",
+     "access": "unknown"
+    }
+   ],
+   "groups": {
+    "raid": [
+     {
+      "identityKey": "381:mega:none",
+      "method": "raid",
+      "activityId": "main",
+      "access": "unknown"
+     }
+    ]
+   }
+  },
+  {
+   "schemaVersion": 1,
    "eventId": "rotation:2026-09-30T10:00",
    "aliases": [],
    "family": "other",
@@ -76569,6 +77372,82 @@
      },
      {
       "identityKey": "870:mega:none",
+      "method": "raid",
+      "activityId": "main",
+      "access": "unknown"
+     }
+    ]
+   }
+  },
+  {
+   "schemaVersion": 1,
+   "eventId": "rotation:2027-01-06T06:00",
+   "aliases": [],
+   "family": "other",
+   "title": "Raid rotation",
+   "dateText": "",
+   "completeness": "partial",
+   "lifecycle": "announced",
+   "attendance": "",
+   "location": null,
+   "image": null,
+   "notes": [],
+   "internalValidation": {
+    "warnings": [],
+    "lifecycleDeclared": false,
+    "highlights": [],
+    "conflicts": [],
+    "fields": {},
+    "info": [],
+    "detailRefs": [],
+    "legacyDates": {
+     "start": "2027-01-06T06:00",
+     "end": "2027-01-12T22:00"
+    },
+    "contentHash": "86b2bff3f8afb1fc344bb2d170d76dd8dae604706553917d3570c05c05cf2b4a",
+    "revision": 1,
+    "amended": false,
+    "native": false,
+    "collection": "rotation"
+   },
+   "schedule": {
+    "start": "2027-01-06T06:00",
+    "end": "2027-01-12T22:00",
+    "timeBasis": "player-local"
+   },
+   "activities": [],
+   "bonuses": [],
+   "research": [],
+   "passes": [],
+   "tickets": [],
+   "sources": [],
+   "pokemon": [
+    {
+     "key": "381:mega:none",
+     "speciesId": "381",
+     "formId": "mega",
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Mega Latios",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Mega Latios"
+    }
+   ],
+   "encounters": [
+    {
+     "identityKey": "381:mega:none",
+     "method": "raid",
+     "activityId": "main",
+     "access": "unknown"
+    }
+   ],
+   "groups": {
+    "raid": [
+     {
+      "identityKey": "381:mega:none",
       "method": "raid",
       "activityId": "main",
       "access": "unknown"
@@ -86604,6 +87483,605 @@
   },
   {
    "schemaVersion": 1,
+   "eventId": "season:pass-winter-marathon",
+   "aliases": [],
+   "family": "go-pass",
+   "title": "GO Pass: Winter Marathon",
+   "dateText": "",
+   "completeness": "partial",
+   "lifecycle": "announced",
+   "attendance": "",
+   "location": null,
+   "image": "https://cdn.leekduck.com/assets/img/events/article-images/2027/2027-01-05-winter-marathon-warming-up-2027/winter-marathon-warming-up-2027.jpg",
+   "notes": [
+    "The free GO Pass: Winter Marathon runs 5 to 11 January 2027; it is separate from the monthly GO Pass.",
+    "GO Pass Deluxe is US$4.99, or US$6.99 with 6 Ranks. Prices may vary by region.",
+    "No daily GO Point limit from 9 January, 10:00 am, to 11 January, 8:00 pm local time.",
+    "Claim unlocked rewards by 13 January, 8:00 pm local time."
+   ],
+   "internalValidation": {
+    "warnings": [],
+    "lifecycleDeclared": false,
+    "highlights": [],
+    "conflicts": [],
+    "fields": {
+     "bonuses": [
+      {
+       "text": "Reach the following ranks on the Winter Marathon GO Pass to unlock the corresponding bonuses.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-marathon-warming-up-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 10: 2× XP for spinning PokéStops with the free GO Pass",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-marathon-warming-up-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 10: 3× XP for spinning PokéStops with GO Pass Deluxe",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-marathon-warming-up-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 20: ½ Egg Hatch Distance for Eggs incubated during the event with the free GO Pass",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-marathon-warming-up-2027/"
+       ],
+       "status": "single"
+      }
+     ],
+     "featured": [
+      {
+       "text": "Look for these Pokémon and other event-themed encounters in the wild.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-marathon-warming-up-2027/"
+       ],
+       "status": "single"
+      }
+     ],
+     "raids": [],
+     "eggs": [
+      {
+       "text": "The following Pokémon will hatch from event 5 km Eggs.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-marathon-warming-up-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Galarian Farfetch'd",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-marathon-warming-up-2027/"
+       ],
+       "status": "single"
+      }
+     ],
+     "research": [
+      {
+       "text": "Complete event Field Research tasks to earn encounters with these Pokémon.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-marathon-warming-up-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "From Friday, January 8, at 10:00 a.m. through Monday, January 11, at 8:00 p.m. local time , additional Field Research will reward Medicham Mega Energy, Lopunny Mega Energy, or encounters with Clobbopus.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-marathon-warming-up-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Timed Research rewards include 12,600 XP , 12,600 Stardust , 20 Rare Candy , 10 Rare Candy XL , and an encounter with Pikachu wearing a marathon visor.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-marathon-warming-up-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Marathon Visor Pikachu",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-marathon-warming-up-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Finish the tasks and claim the rewards before Monday, January 11, at 8:00 p.m. local time .",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-marathon-warming-up-2027/"
+       ],
+       "status": "single"
+      }
+     ],
+     "shiny": [
+      {
+       "text": "Shiny Clobbopus makes its Pokémon GO debut.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-marathon-warming-up-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Shiny Clobbopus debuts in 5 km Eggs and Field Research, with GO Pass encounters also expected.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-marathon-warming-up-2027/"
+       ],
+       "status": "single"
+      }
+     ],
+     "moves": [],
+     "costumes": [
+      {
+       "text": "Hatch event-themed 5 km Eggs, unlock bonuses through the Winter Marathon GO Pass, and complete free Timed Research to encounter Pikachu wearing a marathon visor.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-marathon-warming-up-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Timed Research rewards include 12,600 XP , 12,600 Stardust , 20 Rare Candy , 10 Rare Candy XL , and an encounter with Pikachu wearing a marathon visor.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-marathon-warming-up-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Marathon Visor Pikachu",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-marathon-warming-up-2027/"
+       ],
+       "status": "single"
+      }
+     ],
+     "tickets": [
+      {
+       "text": "Clobbopus is expected to be among the GO Pass encounters.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-marathon-warming-up-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Deluxe includes rewards from both tracks. If you upgrade during the event, you can claim Deluxe rewards for ranks you have already reached.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-marathon-warming-up-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Claim your unlocked GO Pass rewards before Wednesday, January 13, 2027, at 8:00 p.m. local time .",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-marathon-warming-up-2027/"
+       ],
+       "status": "single"
+      }
+     ],
+     "dates": [
+      {
+       "text": "Winter Marathon: Warming Up runs from Tuesday, January 5, at 10:00 a.m. to Monday, January 11, 2027, at 8:00 p.m. local time .",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-marathon-warming-up-2027/"
+       ],
+       "status": "single"
+      }
+     ]
+    },
+    "info": [],
+    "detailRefs": [
+     "leekduck:winter-marathon-warming-up-2027"
+    ],
+    "legacyDates": {
+     "start": "2027-01-05T10:00",
+     "end": "2027-01-11T20:00"
+    },
+    "imageReviewed": true,
+    "contentHash": "0f2e15f749edb56947f267b0bb66471b648ef1509ebc8bbaaf3a1eab66f340f8",
+    "revision": 1,
+    "amended": false,
+    "native": false,
+    "collection": "season"
+   },
+   "schedule": {
+    "start": "2027-01-05T10:00",
+    "end": "2027-01-11T20:00",
+    "timeBasis": "player-local"
+   },
+   "activities": [],
+   "bonuses": [
+    {
+     "text": "Reach the following ranks on the Winter Marathon GO Pass to unlock the corresponding bonuses.",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/winter-marathon-warming-up-2027/"
+     ],
+     "status": "single"
+    },
+    {
+     "text": "Rank 10: 2× XP for spinning PokéStops with the free GO Pass",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/winter-marathon-warming-up-2027/"
+     ],
+     "status": "single"
+    },
+    {
+     "text": "Rank 10: 3× XP for spinning PokéStops with GO Pass Deluxe",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/winter-marathon-warming-up-2027/"
+     ],
+     "status": "single"
+    },
+    {
+     "text": "Rank 20: ½ Egg Hatch Distance for Eggs incubated during the event with the free GO Pass",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/winter-marathon-warming-up-2027/"
+     ],
+     "status": "single"
+    }
+   ],
+   "research": [
+    {
+     "text": "Complete event Field Research tasks to earn encounters with these Pokémon.",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/winter-marathon-warming-up-2027/"
+     ],
+     "status": "single"
+    },
+    {
+     "text": "From Friday, January 8, at 10:00 a.m. through Monday, January 11, at 8:00 p.m. local time , additional Field Research will reward Medicham Mega Energy, Lopunny Mega Energy, or encounters with Clobbopus.",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/winter-marathon-warming-up-2027/"
+     ],
+     "status": "single"
+    },
+    {
+     "text": "Timed Research rewards include 12,600 XP , 12,600 Stardust , 20 Rare Candy , 10 Rare Candy XL , and an encounter with Pikachu wearing a marathon visor.",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/winter-marathon-warming-up-2027/"
+     ],
+     "status": "single"
+    },
+    {
+     "text": "Marathon Visor Pikachu",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/winter-marathon-warming-up-2027/"
+     ],
+     "status": "single"
+    },
+    {
+     "text": "Finish the tasks and claim the rewards before Monday, January 11, at 8:00 p.m. local time .",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/winter-marathon-warming-up-2027/"
+     ],
+     "status": "single"
+    }
+   ],
+   "passes": [],
+   "tickets": [
+    {
+     "text": "Clobbopus is expected to be among the GO Pass encounters.",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/winter-marathon-warming-up-2027/"
+     ],
+     "status": "single"
+    },
+    {
+     "text": "Deluxe includes rewards from both tracks. If you upgrade during the event, you can claim Deluxe rewards for ranks you have already reached.",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/winter-marathon-warming-up-2027/"
+     ],
+     "status": "single"
+    },
+    {
+     "text": "Claim your unlocked GO Pass rewards before Wednesday, January 13, 2027, at 8:00 p.m. local time .",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/winter-marathon-warming-up-2027/"
+     ],
+     "status": "single"
+    }
+   ],
+   "sources": [
+    {
+     "id": "leekduck",
+     "name": "Leek Duck",
+     "trust": "community",
+     "url": "https://leekduck.com/events/winter-marathon-warming-up-2027/"
+    },
+    {
+     "url": "https://pokemongo.com/news/winter-marathon-warming-up-2027",
+     "name": "Event source"
+    }
+   ],
+   "pokemon": [
+    {
+     "key": "236:base:none",
+     "speciesId": "236",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Tyrogue",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Tyrogue"
+    },
+    {
+     "key": "296:base:none",
+     "speciesId": "296",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Makuhita",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Makuhita"
+    },
+    {
+     "key": "447:base:none",
+     "speciesId": "447",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Riolu",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Riolu"
+    },
+    {
+     "key": "559:base:none",
+     "speciesId": "559",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Scraggy",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Scraggy"
+    },
+    {
+     "key": "56:base:none",
+     "speciesId": "56",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Mankey",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Mankey"
+    },
+    {
+     "key": "66:base:none",
+     "speciesId": "66",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Machop",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Machop"
+    },
+    {
+     "key": "852:base:none",
+     "speciesId": "852",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Clobbopus",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Clobbopus"
+    }
+   ],
+   "encounters": [
+    {
+     "identityKey": "236:base:none",
+     "method": "egg",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "447:base:none",
+     "method": "egg",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "852:base:none",
+     "method": "egg",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "296:base:none",
+     "method": "wild",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "559:base:none",
+     "method": "wild",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "56:base:none",
+     "method": "wild",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "66:base:none",
+     "method": "wild",
+     "activityId": "main",
+     "access": "unknown"
+    }
+   ],
+   "groups": {
+    "egg": [
+     {
+      "identityKey": "236:base:none",
+      "method": "egg",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "447:base:none",
+      "method": "egg",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "852:base:none",
+      "method": "egg",
+      "activityId": "main",
+      "access": "unknown"
+     }
+    ],
+    "wild": [
+     {
+      "identityKey": "296:base:none",
+      "method": "wild",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "559:base:none",
+      "method": "wild",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "56:base:none",
+      "method": "wild",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "66:base:none",
+      "method": "wild",
+      "activityId": "main",
+      "access": "unknown"
+     }
+    ]
+   }
+  },
+  {
+   "schemaVersion": 1,
    "eventId": "sendai",
    "aliases": [
     "in-person:wild-area:GO Wild Area: Sendai, Japan",
@@ -90543,6 +92021,572 @@
   },
   {
    "schemaVersion": 1,
+   "eventId": "smr3",
+   "aliases": [],
+   "family": "raid-day",
+   "title": "Froslass Super Mega Raid Day",
+   "dateText": "",
+   "completeness": "partial",
+   "lifecycle": "announced",
+   "attendance": "",
+   "location": null,
+   "image": "https://lh3.googleusercontent.com/ixgWLGmjHePq9E1Ogoia-oEIMRn6yFRBGXECQrRODQl0PTB0yI1uhEejhE3nyWeogSVUmpICWipiwOKgADazZaIqxFHrazfmGn-TrnPDWA",
+   "notes": [
+    "Sat Jan 9, 2 pm to 5 pm local time. Mega Froslass debuts in Super Mega Raids, and you might encounter a Shiny one. Froslass caught from Super Mega Raids has Mega Level 1 unlocked, with an increased chance of Shiny Froslass.",
+    "Mega Froslass can reach the new Super Max Level and learns Weather Ball+ while Mega Evolved (50 power in Trainer Battles, 125 in raids).",
+    "Up to 6 free Raid Passes from Gym Photo Discs. Remote Raid limit is 20 from Fri Jan 8, 4 pm to Sat Jan 9, 8 pm (Pacific time). Global Challenge: Fri Jan 8, 5 pm to Sat Jan 9, 8 pm (Pacific time).",
+    "Optional ticket (US$4.99): up to 14 Raid Passes from Photo Discs, a higher chance of Rare Candy XL from raids, and an extra 5,000 XP and 5,000 Stardust from Super Mega Raids. Sold in the in-game shop until Jan 9, 5 pm local time. Free Timed Research: a Premium Battle Pass and a Houndoom encounter."
+   ],
+   "internalValidation": {
+    "warnings": [],
+    "lifecycleDeclared": false,
+    "highlights": [
+     {
+      "type": "boosted-shiny",
+      "label": "BOOSTED SHINY · Froslass"
+     }
+    ],
+    "conflicts": [],
+    "fields": {
+     "bonuses": [
+      {
+       "text": "Remote Raid limit increased to 20 from Friday, January 8, at 4:00 p.m. to Saturday, January 9, 2027, at 8:00 p.m. PST.",
+       "sources": [
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/froslass-super-mega-raid-day-2027/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Receive up to six free Raid Passes from spinning Gym Photo Discs.",
+       "sources": [
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/froslass-super-mega-raid-day-2027/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Froslass caught from Super Mega Raids will have Mega Level 1 unlocked.",
+       "sources": [
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/froslass-super-mega-raid-day-2027/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Increased chance of encountering Shiny Froslass from Super Mega Raids.",
+       "sources": [
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/froslass-super-mega-raid-day-2027/"
+       ],
+       "status": "official"
+      }
+     ],
+     "featured": [
+      {
+       "text": "The following Pokémon will make its Pokémon GO debut in Super Mega Raids!",
+       "sources": [
+        "official",
+        "leekduck"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/froslass-super-mega-raid-day-2027/",
+        "https://leekduck.com/events/froslass-super-mega-raid-day-2027/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Mega Froslass*",
+       "sources": [
+        "official",
+        "leekduck"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/froslass-super-mega-raid-day-2027/",
+        "https://leekduck.com/events/froslass-super-mega-raid-day-2027/"
+       ],
+       "status": "official"
+      }
+     ],
+     "raids": [
+      {
+       "text": "Saturday, January 9, 2027, from 2:00 p.m. to 5:00 p.m. local time",
+       "sources": [
+        "official",
+        "leekduck"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/froslass-super-mega-raid-day-2027/",
+        "https://leekduck.com/events/froslass-super-mega-raid-day-2027/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Super Mega Raids will take great teamwork and may only appear at certain Gyms, so we’re making it easier to find both these raids and other Trainers to help you take them on!",
+       "sources": [
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/froslass-super-mega-raid-day-2027/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "You can visit the Map to see the locations where Super Mega Raids might appear during an event, in addition to those in progress.",
+       "sources": [
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/froslass-super-mega-raid-day-2027/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Expected event-exclusive Timed Research",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/froslass-super-mega-raid-day-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Timed Research will be available during the event, with rewards including one Premium Battle Pass and an encounter with Houndoom .",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/froslass-super-mega-raid-day-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "The tasks and other rewards below are expected based on Clefable Super Mega Raid Day and will be confirmed when the event begins.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/froslass-super-mega-raid-day-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Complete the Timed Research tasks and claim their rewards before the research expires.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/froslass-super-mega-raid-day-2027/"
+       ],
+       "status": "single"
+      }
+     ],
+     "eggs": [],
+     "research": [
+      {
+       "text": "Timed Research will be available to Trainers during the event! Complete the research tasks to earn a Premium Battle Pass and an encounter with Houndoom.",
+       "sources": [
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/froslass-super-mega-raid-day-2027/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Please note that Timed Research expires. The tasks associated with Timed Research must be completed and their rewards must be claimed before the Timed Research ends.",
+       "sources": [
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/froslass-super-mega-raid-day-2027/"
+       ],
+       "status": "official"
+      }
+     ],
+     "shiny": [
+      {
+       "text": "Increased chance of encountering Shiny Froslass from Super Mega Raids.",
+       "sources": [
+        "official",
+        "leekduck"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/froslass-super-mega-raid-day-2027/",
+        "https://leekduck.com/events/froslass-super-mega-raid-day-2027/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Mega Froslass, an Ice- and Ghost-type Pokémon, will make its Pokémon GO debut in Super Mega Raids. If you’re lucky, you may encounter a Shiny one!",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/froslass-super-mega-raid-day-2027/"
+       ],
+       "status": "single"
+      }
+     ],
+     "moves": [],
+     "costumes": [],
+     "tickets": [
+      {
+       "text": "For US$4.99 (or the equivalent pricing tier in your local currency), you can purchase a ticket that grants the following bonuses.*",
+       "sources": [
+        "official",
+        "leekduck"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/froslass-super-mega-raid-day-2027/",
+        "https://leekduck.com/events/froslass-super-mega-raid-day-2027/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Receive up to 14 Raid Passes from spinning Gym Photo Discs.",
+       "sources": [
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/froslass-super-mega-raid-day-2027/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Increased chance to get Rare Candy XL from Raid Battles.",
+       "sources": [
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/froslass-super-mega-raid-day-2027/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "An additional 5,000 XP from Super Mega Raids.",
+       "sources": [
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/froslass-super-mega-raid-day-2027/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "These bonuses will be effective on Saturday, January 9, 2027, from 2:00 p.m. to 5:00 p.m. local time.",
+       "sources": [
+        "official",
+        "leekduck"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/froslass-super-mega-raid-day-2027/",
+        "https://leekduck.com/events/froslass-super-mega-raid-day-2027/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Check it out in the Pokémon GO Web Store soon! You never know what else you may find.",
+       "sources": [
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/froslass-super-mega-raid-day-2027/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Tickets can be gifted to friends at Great Friends or higher. Purchases, including gifts, are non-refundable, subject to applicable law and the Terms of Service. Tickets cannot be purchased with PokéCoins.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/froslass-super-mega-raid-day-2027/"
+       ],
+       "status": "single"
+      }
+     ],
+     "dates": [
+      {
+       "text": "Saturday, January 9, 2027, from 2:00 p.m. to 5:00 p.m. local time",
+       "sources": [
+        "official",
+        "leekduck"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/froslass-super-mega-raid-day-2027/",
+        "https://leekduck.com/events/froslass-super-mega-raid-day-2027/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Based on the results of the Global Challenge, Mega Froslass will receive the following bonuses from Monday, January 11, at 12:00 p.m. PST until Sunday, January 24, at 12:00 p.m. PST",
+       "sources": [
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/froslass-super-mega-raid-day-2027/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "The completed tiers determine the strength of the following rewards, available from Monday, January 11, at 12:00 p.m. to Sunday, January 24, 2027, at 12:00 p.m. PST :",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/froslass-super-mega-raid-day-2027/"
+       ],
+       "status": "single"
+      }
+     ]
+    },
+    "info": [],
+    "detailRefs": [
+     "leekduck:froslass-super-mega-raid-day-2027"
+    ],
+    "legacyDates": {
+     "start": "2027-01-09T14:00",
+     "end": "2027-01-09T17:00"
+    },
+    "imageReviewed": true,
+    "contentHash": "8ccbd71629290d75fa8bb5a0ed7d78fd50985335c1b877581873cc7ce82e720a",
+    "revision": 1,
+    "amended": false,
+    "native": false,
+    "collection": "events"
+   },
+   "schedule": null,
+   "activities": [],
+   "bonuses": [
+    {
+     "text": "Remote Raid limit increased to 20 from Friday, January 8, at 4:00 p.m. to Saturday, January 9, 2027, at 8:00 p.m. PST.",
+     "sources": [
+      "official"
+     ],
+     "urls": [
+      "https://pokemongo.com/news/froslass-super-mega-raid-day-2027/"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Receive up to six free Raid Passes from spinning Gym Photo Discs.",
+     "sources": [
+      "official"
+     ],
+     "urls": [
+      "https://pokemongo.com/news/froslass-super-mega-raid-day-2027/"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Froslass caught from Super Mega Raids will have Mega Level 1 unlocked.",
+     "sources": [
+      "official"
+     ],
+     "urls": [
+      "https://pokemongo.com/news/froslass-super-mega-raid-day-2027/"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Increased chance of encountering Shiny Froslass from Super Mega Raids.",
+     "sources": [
+      "official"
+     ],
+     "urls": [
+      "https://pokemongo.com/news/froslass-super-mega-raid-day-2027/"
+     ],
+     "status": "official"
+    }
+   ],
+   "research": [
+    {
+     "text": "Timed Research will be available to Trainers during the event! Complete the research tasks to earn a Premium Battle Pass and an encounter with Houndoom.",
+     "sources": [
+      "official"
+     ],
+     "urls": [
+      "https://pokemongo.com/news/froslass-super-mega-raid-day-2027/"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Please note that Timed Research expires. The tasks associated with Timed Research must be completed and their rewards must be claimed before the Timed Research ends.",
+     "sources": [
+      "official"
+     ],
+     "urls": [
+      "https://pokemongo.com/news/froslass-super-mega-raid-day-2027/"
+     ],
+     "status": "official"
+    }
+   ],
+   "passes": [],
+   "tickets": [
+    {
+     "text": "For US$4.99 (or the equivalent pricing tier in your local currency), you can purchase a ticket that grants the following bonuses.*",
+     "sources": [
+      "official",
+      "leekduck"
+     ],
+     "urls": [
+      "https://pokemongo.com/news/froslass-super-mega-raid-day-2027/",
+      "https://leekduck.com/events/froslass-super-mega-raid-day-2027/"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Receive up to 14 Raid Passes from spinning Gym Photo Discs.",
+     "sources": [
+      "official"
+     ],
+     "urls": [
+      "https://pokemongo.com/news/froslass-super-mega-raid-day-2027/"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Increased chance to get Rare Candy XL from Raid Battles.",
+     "sources": [
+      "official"
+     ],
+     "urls": [
+      "https://pokemongo.com/news/froslass-super-mega-raid-day-2027/"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "An additional 5,000 XP from Super Mega Raids.",
+     "sources": [
+      "official"
+     ],
+     "urls": [
+      "https://pokemongo.com/news/froslass-super-mega-raid-day-2027/"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "These bonuses will be effective on Saturday, January 9, 2027, from 2:00 p.m. to 5:00 p.m. local time.",
+     "sources": [
+      "official",
+      "leekduck"
+     ],
+     "urls": [
+      "https://pokemongo.com/news/froslass-super-mega-raid-day-2027/",
+      "https://leekduck.com/events/froslass-super-mega-raid-day-2027/"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Check it out in the Pokémon GO Web Store soon! You never know what else you may find.",
+     "sources": [
+      "official"
+     ],
+     "urls": [
+      "https://pokemongo.com/news/froslass-super-mega-raid-day-2027/"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Tickets can be gifted to friends at Great Friends or higher. Purchases, including gifts, are non-refundable, subject to applicable law and the Terms of Service. Tickets cannot be purchased with PokéCoins.",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/froslass-super-mega-raid-day-2027/"
+     ],
+     "status": "single"
+    }
+   ],
+   "sources": [
+    {
+     "id": "official",
+     "name": "Pokémon GO (official)",
+     "trust": "official",
+     "url": "https://pokemongo.com/news/froslass-super-mega-raid-day-2027/"
+    },
+    {
+     "id": "leekduck",
+     "name": "Leek Duck",
+     "trust": "community",
+     "url": "https://leekduck.com/events/froslass-super-mega-raid-day-2027/"
+    },
+    {
+     "url": "https://pokemongo.com/news/froslass-super-mega-raid-day-2027",
+     "name": "Official Pokémon GO announcement"
+    }
+   ],
+   "pokemon": [
+    {
+     "key": "478:base:none",
+     "speciesId": "478",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Froslass",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Froslass"
+    },
+    {
+     "key": "478:mega:none",
+     "speciesId": "478",
+     "formId": "mega",
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Mega Froslass",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Mega Froslass"
+    }
+   ],
+   "encounters": [
+    {
+     "identityKey": "478:base:none",
+     "method": "other",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "478:mega:none",
+     "method": "other",
+     "activityId": "main",
+     "access": "unknown"
+    }
+   ],
+   "groups": {
+    "other": [
+     {
+      "identityKey": "478:base:none",
+      "method": "other",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "478:mega:none",
+      "method": "other",
+      "activityId": "main",
+      "access": "unknown"
+     }
+    ]
+   }
+  },
+  {
+   "schemaVersion": 1,
    "eventId": "sp:2026-10-08",
    "aliases": [],
    "family": "spotlight-hour",
@@ -91662,6 +93706,84 @@
   },
   {
    "schemaVersion": 1,
+   "eventId": "sp:2027-01-07",
+   "aliases": [],
+   "family": "spotlight-hour",
+   "title": "Machop Spotlight Hour",
+   "dateText": "",
+   "completeness": "partial",
+   "lifecycle": "announced",
+   "attendance": "",
+   "location": null,
+   "image": null,
+   "notes": [],
+   "internalValidation": {
+    "warnings": [],
+    "lifecycleDeclared": false,
+    "highlights": [],
+    "conflicts": [],
+    "fields": {},
+    "info": [],
+    "detailRefs": [],
+    "legacyDates": {
+     "start": "2027-01-07T18:00",
+     "end": "2027-01-07T19:00"
+    },
+    "contentHash": "17cbae32222d880b69eae0ce5de5e590a70d9c29ae934e9b30c2c215d585a216",
+    "revision": 1,
+    "amended": false,
+    "native": false,
+    "collection": "spotlight"
+   },
+   "schedule": {
+    "start": "2027-01-07T18:00",
+    "end": "2027-01-07T19:00",
+    "timeBasis": "player-local"
+   },
+   "activities": [],
+   "bonuses": [
+    "2x transfer Candy"
+   ],
+   "research": [],
+   "passes": [],
+   "tickets": [],
+   "sources": [],
+   "pokemon": [
+    {
+     "key": "66:base:none",
+     "speciesId": "66",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Machop",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Machop"
+    }
+   ],
+   "encounters": [
+    {
+     "identityKey": "66:base:none",
+     "method": "wild",
+     "activityId": "main",
+     "access": "unknown"
+    }
+   ],
+   "groups": {
+    "wild": [
+     {
+      "identityKey": "66:base:none",
+      "method": "wild",
+      "activityId": "main",
+      "access": "unknown"
+     }
+    ]
+   }
+  },
+  {
+   "schemaVersion": 1,
    "eventId": "space",
    "aliases": [],
    "family": "other",
@@ -92667,6 +94789,517 @@
       "identityKey": "7:base:partyhat",
       "method": "research",
       "activityId": "main",
+      "access": "unknown"
+     }
+    ]
+   }
+  },
+  {
+   "schemaVersion": 1,
+   "eventId": "tcdc27",
+   "aliases": [],
+   "family": "community-day",
+   "title": "Treecko Community Day Classic",
+   "dateText": "",
+   "completeness": "partial",
+   "lifecycle": "announced",
+   "attendance": "",
+   "location": null,
+   "image": "https://cdn.leekduck.com/assets/img/events/article-images/2027/2027-01-02-january-communitydayclassic2027/treecko-community-day-classic.jpg",
+   "notes": [
+    "Sat Jan 2, 2 pm to 5 pm local time. Treecko appears more often in the wild; you might encounter a Shiny one or one with a Special Background.",
+    "Evolve Grovyle into Sceptile before 9 pm local time to get a Sceptile that knows the Charged Attack Frenzy Plant (100 power in Trainer Battles, Gyms and raids).",
+    "3x catch XP and 3-hour Incense (Daily Adventure Incense excluded). Lure Modules last 1 hour; from 2 pm to 9 pm local time Treecko has a very high chance of appearing at PokéStops with a regular Lure Module, and Treecko attracted that way still has an increased chance to be Shiny.",
+    "Special Research (US$1.99): 3 Treecko encounters with a Special Background, more Treecko encounters, 1 Premium Battle Pass and 1 Rare Candy XL. Web Store Ultra Ticket Box (US$1.99): the event ticket and 5 Ultra Balls."
+   ],
+   "internalValidation": {
+    "warnings": [],
+    "lifecycleDeclared": false,
+    "highlights": [
+     {
+      "type": "boosted-shiny",
+      "label": "BOOSTED SHINY · Treecko"
+     }
+    ],
+    "conflicts": [],
+    "fields": {
+     "bonuses": [
+      {
+       "text": "Take a few snapshots during Community Day Classic for a surprise!",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/january-communitydayclassic2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Catch 3 Treecko POSSIBLE REWARDS Treecko Max CP 451 Min CP 417 ×5 Great Ball ×5 ×2 Ultra Ball ×2 +2 ×2 Pinap Berry ×2 ×500 Stardust ×500",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/january-communitydayclassic2027/"
+       ],
+       "status": "single"
+      }
+     ],
+     "featured": [
+      {
+       "text": "Treecko will appear more frequently in the wild. If you’re lucky, you might encounter a Shiny Treecko or one with a Special Background!",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/january-communitydayclassic2027/"
+       ],
+       "status": "single"
+      }
+     ],
+     "raids": [],
+     "eggs": [],
+     "research": [
+      {
+       "text": "Event-themed Field Research can reward Stardust, Great Balls, Treecko encounters, and more. Some Treecko encounters may feature a Special Background.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/january-communitydayclassic2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Catch 3 Treecko POSSIBLE REWARDS Treecko Max CP 451 Min CP 417 ×5 Great Ball ×5 ×2 Ultra Ball ×2 +2 ×2 Pinap Berry ×2 ×500 Stardust ×500",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/january-communitydayclassic2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Catch 5 Pokémon while in a Party REWARD Treecko Max CP 451 Min CP 417",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/january-communitydayclassic2027/"
+       ],
+       "status": "single"
+      }
+     ],
+     "shiny": [
+      {
+       "text": "Treecko will appear more frequently in the wild. If you’re lucky, you might encounter a Shiny Treecko or one with a Special Background!",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/january-communitydayclassic2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "You’ll have an increased chance of encountering Shiny Treecko during Community Day Classic. Shiny Treecko can evolve into Shiny Grovyle and Shiny Sceptile.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/january-communitydayclassic2027/"
+       ],
+       "status": "single"
+      }
+     ],
+     "moves": [
+      {
+       "text": "Evolve Grovyle (Treecko’s Evolution) during the event or up to four hours afterward to get a Sceptile that knows the Charged Attack Frenzy Plant. The evolution window ends at 9:00 p.m. local time .",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/january-communitydayclassic2027/"
+       ],
+       "status": "single"
+      }
+     ],
+     "costumes": [],
+     "tickets": [
+      {
+       "text": "The Pokémon GO Web Store will offer an Ultra Ticket Box with a Special Research ticket and five Ultra Balls for US$1.99 (or the equivalent in your local currency).",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/january-communitydayclassic2027/"
+       ],
+       "status": "single"
+      }
+     ],
+     "dates": [
+      {
+       "text": "The event takes place on Saturday, January 2, 2027, from 2:00 p.m. to 5:00 p.m. local time .",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/january-communitydayclassic2027/"
+       ],
+       "status": "single"
+      }
+     ]
+    },
+    "info": [],
+    "detailRefs": [
+     "leekduck:january-communitydayclassic2027",
+     "official:communitydayclassic-treecko-jan-2027"
+    ],
+    "legacyDates": {
+     "start": "2027-01-02T14:00",
+     "end": "2027-01-02T17:00"
+    },
+    "imageReviewed": true,
+    "contentHash": "8aaa18ce57f16480ac2843ef7fa203ffd76baf88f24371609251bece1fa7949d",
+    "revision": 1,
+    "amended": false,
+    "native": false,
+    "collection": "events"
+   },
+   "schedule": null,
+   "activities": [
+    {
+     "id": "tcdc27-wild-20270102",
+     "kind": "community-day",
+     "presentation": "schedule",
+     "title": "Treecko appears more often in the wild",
+     "schedule": {
+      "start": "2027-01-02T14:00",
+      "end": "2027-01-02T17:00",
+      "timeBasis": "player-local"
+     },
+     "encounterMethod": "wild",
+     "pokemonRefs": [
+      "252:base:none"
+     ],
+     "sourceUrl": "https://pokemongo.com/news/communitydayclassic-treecko-jan-2027"
+    },
+    {
+     "id": "tcdc27-lure-20270102",
+     "kind": "day",
+     "presentation": "schedule",
+     "title": "Treecko at Lure Modules",
+     "schedule": {
+      "start": "2027-01-02T14:00",
+      "end": "2027-01-02T21:00",
+      "timeBasis": "player-local"
+     },
+     "encounterMethod": "lure",
+     "pokemonRefs": [
+      "252:base:none"
+     ],
+     "sourceUrl": "https://pokemongo.com/news/communitydayclassic-treecko-jan-2027"
+    }
+   ],
+   "bonuses": [
+    "3x catch XP",
+    "3-hour Incense",
+    "1-hour Lure Modules",
+    "Treecko very likely at Lure Modules 2 pm to 9 pm",
+    "Evolve Grovyle by 9 pm for Sceptile with Frenzy Plant",
+    {
+     "text": "Take a few snapshots during Community Day Classic for a surprise!",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/january-communitydayclassic2027/"
+     ],
+     "status": "single"
+    },
+    {
+     "text": "Catch 3 Treecko POSSIBLE REWARDS Treecko Max CP 451 Min CP 417 ×5 Great Ball ×5 ×2 Ultra Ball ×2 +2 ×2 Pinap Berry ×2 ×500 Stardust ×500",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/january-communitydayclassic2027/"
+     ],
+     "status": "single"
+    }
+   ],
+   "research": [
+    {
+     "task": "Catch 3 Treecko",
+     "category": "field",
+     "rewards": [
+      {
+       "type": "encounter",
+       "quantity": 1,
+       "name": "Treecko",
+       "cpMin": 417,
+       "cpMax": 451
+      },
+      {
+       "type": "item",
+       "name": "Great Ball",
+       "quantity": 5
+      },
+      {
+       "type": "item",
+       "name": "Ultra Ball",
+       "quantity": 2
+      },
+      {
+       "type": "item",
+       "name": "Pinap Berry",
+       "quantity": 2
+      },
+      {
+       "type": "item",
+       "name": "Stardust",
+       "quantity": 500
+      }
+     ],
+     "occurrence": 1,
+     "sources": [
+      "leekduck"
+     ],
+     "sourceRefs": [
+      {
+       "id": "leekduck",
+       "name": "Leek Duck",
+       "trust": "community",
+       "url": "https://leekduck.com/events/january-communitydayclassic2027/"
+      }
+     ],
+     "status": "single",
+     "eventId": "leekduck:january-communitydayclassic2027",
+     "eventName": "Treecko Community Day Classic",
+     "eventWindow": {
+      "start": "2027-01-02T14:00:00.000",
+      "end": "2027-01-02T17:00:00.000"
+     },
+     "checkedAt": "2026-12-27"
+    },
+    {
+     "task": "Catch 5 Pokémon while in a Party",
+     "category": "research",
+     "rewards": [
+      {
+       "type": "encounter",
+       "quantity": 1,
+       "name": "Treecko",
+       "cpMin": 417,
+       "cpMax": 451
+      }
+     ],
+     "occurrence": 1,
+     "sources": [
+      "leekduck"
+     ],
+     "sourceRefs": [
+      {
+       "id": "leekduck",
+       "name": "Leek Duck",
+       "trust": "community",
+       "url": "https://leekduck.com/events/january-communitydayclassic2027/"
+      }
+     ],
+     "status": "single",
+     "eventId": "leekduck:january-communitydayclassic2027",
+     "eventName": "Treecko Community Day Classic",
+     "eventWindow": {
+      "start": "2027-01-02T14:00:00.000",
+      "end": "2027-01-02T17:00:00.000"
+     },
+     "checkedAt": "2026-12-27"
+    },
+    {
+     "task": "Catch 50 Pokémon",
+     "category": "research",
+     "rewards": [
+      {
+       "type": "encounter",
+       "quantity": 1,
+       "name": "Treecko",
+       "cpMin": 417,
+       "cpMax": 451
+      }
+     ],
+     "occurrence": 1,
+     "sources": [
+      "leekduck"
+     ],
+     "sourceRefs": [
+      {
+       "id": "leekduck",
+       "name": "Leek Duck",
+       "trust": "community",
+       "url": "https://leekduck.com/events/january-communitydayclassic2027/"
+      }
+     ],
+     "status": "single",
+     "eventId": "leekduck:january-communitydayclassic2027",
+     "eventName": "Treecko Community Day Classic",
+     "eventWindow": {
+      "start": "2027-01-02T14:00:00.000",
+      "end": "2027-01-02T17:00:00.000"
+     },
+     "checkedAt": "2026-12-27"
+    },
+    {
+     "text": "Event-themed Field Research can reward Stardust, Great Balls, Treecko encounters, and more. Some Treecko encounters may feature a Special Background.",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/january-communitydayclassic2027/"
+     ],
+     "status": "single"
+    },
+    {
+     "text": "Catch 3 Treecko POSSIBLE REWARDS Treecko Max CP 451 Min CP 417 ×5 Great Ball ×5 ×2 Ultra Ball ×2 +2 ×2 Pinap Berry ×2 ×500 Stardust ×500",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/january-communitydayclassic2027/"
+     ],
+     "status": "single"
+    },
+    {
+     "text": "Catch 5 Pokémon while in a Party REWARD Treecko Max CP 451 Min CP 417",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/january-communitydayclassic2027/"
+     ],
+     "status": "single"
+    }
+   ],
+   "passes": [],
+   "tickets": [
+    {
+     "text": "The Pokémon GO Web Store will offer an Ultra Ticket Box with a Special Research ticket and five Ultra Balls for US$1.99 (or the equivalent in your local currency).",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/january-communitydayclassic2027/"
+     ],
+     "status": "single"
+    }
+   ],
+   "sources": [
+    {
+     "id": "leekduck",
+     "name": "Leek Duck",
+     "trust": "community",
+     "url": "https://leekduck.com/events/january-communitydayclassic2027/"
+    },
+    {
+     "url": "https://pokemongo.com/news/communitydayclassic-treecko-jan-2027",
+     "name": "Official Pokémon GO announcement"
+    }
+   ],
+   "pokemon": [
+    {
+     "key": "252:base:none",
+     "speciesId": "252",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Treecko",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Treecko"
+    },
+    {
+     "key": "253:base:none",
+     "speciesId": "253",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Grovyle",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Grovyle"
+    },
+    {
+     "key": "254:base:none",
+     "speciesId": "254",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Sceptile",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Sceptile"
+    }
+   ],
+   "encounters": [
+    {
+     "identityKey": "252:base:none",
+     "method": "lure",
+     "activityId": "tcdc27-lure-20270102",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "253:base:none",
+     "method": "other",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "254:base:none",
+     "method": "other",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "252:base:none",
+     "method": "wild",
+     "activityId": "tcdc27-wild-20270102",
+     "access": "unknown"
+    }
+   ],
+   "groups": {
+    "lure": [
+     {
+      "identityKey": "252:base:none",
+      "method": "lure",
+      "activityId": "tcdc27-lure-20270102",
+      "access": "unknown"
+     }
+    ],
+    "other": [
+     {
+      "identityKey": "253:base:none",
+      "method": "other",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "254:base:none",
+      "method": "other",
+      "activityId": "main",
+      "access": "unknown"
+     }
+    ],
+    "wild": [
+     {
+      "identityKey": "252:base:none",
+      "method": "wild",
+      "activityId": "tcdc27-wild-20270102",
       "access": "unknown"
      }
     ]
@@ -120200,7 +122833,7 @@
    "completeness": "partial",
    "lifecycle": "announced",
    "attendance": "in-person",
-   "location": "Chicago, USA",
+   "location": "Chicago, USA (Field Museum)",
    "image": null,
    "notes": [],
    "internalValidation": {
@@ -120215,8 +122848,8 @@
      "start": "2026-05-22",
      "end": "2027-04-11"
     },
-    "contentHash": "e8a9bcdb51ead694a9b4b4c1f18e8cdc33e8f4cbc20ab56ff7432fae2298b7ea",
-    "revision": 479,
+    "contentHash": "4b6078b31bec958d6b553e547d28e770362b736d3d15570b7391ba83609caead",
+    "revision": 480,
     "amended": true,
     "native": false,
     "collection": "world-events"
@@ -120235,6 +122868,67 @@
     },
     {
      "url": "https://www.serebii.net/pokemongo/reallifeevents.shtml",
+     "name": "Event source"
+    },
+    {
+     "id": "official",
+     "name": "Pokémon GO (official)",
+     "url": "https://pokemongo.com/news/pgo-pokemon-fossil-musuem-chicago-2026"
+    },
+    {
+     "url": "https://pokemongo.com/news/pgo-pokemon-fossil-musuem-chicago-2026",
+     "name": "Event source"
+    }
+   ],
+   "pokemon": [],
+   "encounters": [],
+   "groups": {}
+  },
+  {
+   "schemaVersion": 1,
+   "eventId": "w-pokemon-fossil-museum-denver",
+   "aliases": [],
+   "family": "other",
+   "title": "Pokémon Fossil Museum: Denver",
+   "dateText": "",
+   "completeness": "partial",
+   "lifecycle": "announced",
+   "attendance": "in-person",
+   "location": "Denver, USA (Denver Museum of Nature & Science)",
+   "image": null,
+   "notes": [],
+   "internalValidation": {
+    "warnings": [],
+    "lifecycleDeclared": false,
+    "highlights": [],
+    "conflicts": [],
+    "fields": {},
+    "info": [],
+    "detailRefs": [],
+    "legacyDates": {
+     "start": "2027-05-28",
+     "end": ""
+    },
+    "contentHash": "c7f91861b684f082a69d21e5fd972fa9b8dbd37a898eb8b9f5e575bc1f372a1c",
+    "revision": 1,
+    "amended": false,
+    "native": false,
+    "collection": "world-events"
+   },
+   "schedule": null,
+   "activities": [],
+   "bonuses": [],
+   "research": [],
+   "passes": [],
+   "tickets": [],
+   "sources": [
+    {
+     "id": "news",
+     "name": "Denverite",
+     "url": "https://denverite.com/2026/10/06/pokemon-fossil-denver-museum-nature-science/"
+    },
+    {
+     "url": "https://denverite.com/2026/10/06/pokemon-fossil-denver-museum-nature-science/",
      "name": "Event source"
     }
    ],
@@ -120311,7 +123005,7 @@
    "completeness": "partial",
    "lifecycle": "announced",
    "attendance": "in-person",
-   "location": "Los Angeles, USA",
+   "location": "Los Angeles, USA (Rose Bowl Stadium)",
    "image": "https://lh3.googleusercontent.com/ZD_ZnJIVRb8a2RWD8L9wF4UR3f0fBAT2ZKk9lLB58yOlXhKOrghIstmijArGABhFlVacGQU56R514Pl0NsA9tTqEpGxbIo4D4oipystojQ",
    "notes": [],
    "internalValidation": {
@@ -120327,9 +123021,9 @@
      "end": "2027-02-21"
     },
     "imageReviewed": true,
-    "contentHash": "1b57d76e7a763ca19196bbf55f0a95f4b9b73dc43beb4ab1c44e0c2fbc776d62",
-    "revision": 3,
-    "amended": false,
+    "contentHash": "d318272bdfeca274e6f028b5d291391e3447b488ba45303b27ea2f202ea42f64",
+    "revision": 4,
+    "amended": true,
     "native": false,
     "collection": "world-events"
    },
@@ -120359,6 +123053,11 @@
      "label": "G47IX",
      "trust": "community",
      "observed": "2026-10-23"
+    },
+    {
+     "id": "official",
+     "name": "Pokémon GO (official)",
+     "url": "https://pokemongo.com/gotour/losangeles/tickets"
     }
    ],
    "pokemon": [],
@@ -120963,6 +123662,63 @@
   },
   {
    "schemaVersion": 1,
+   "eventId": "w-pokemon-observatory-tottori",
+   "aliases": [],
+   "family": "other",
+   "title": "Pokémon Astronomical Observatory: Tottori",
+   "dateText": "",
+   "completeness": "partial",
+   "lifecycle": "announced",
+   "attendance": "in-person",
+   "location": "Tottori, Japan (Tottori Prefectural Museum)",
+   "image": null,
+   "notes": [],
+   "internalValidation": {
+    "warnings": [],
+    "lifecycleDeclared": false,
+    "highlights": [],
+    "conflicts": [],
+    "fields": {},
+    "info": [],
+    "detailRefs": [],
+    "legacyDates": {
+     "start": "2027-04-02",
+     "end": "2027-05-23"
+    },
+    "contentHash": "6f03281f98ead411c4b423c80aead985d3a981444b3512258c7d7b889a86b225",
+    "revision": 1,
+    "amended": false,
+    "native": false,
+    "collection": "world-events"
+   },
+   "schedule": null,
+   "activities": [],
+   "bonuses": [],
+   "research": [],
+   "passes": [],
+   "tickets": [],
+   "sources": [
+    {
+     "id": "organiser",
+     "name": "Tottori Prefecture",
+     "url": "https://www.pref.tottori.lg.jp/330279.htm"
+    },
+    {
+     "id": "serebii",
+     "name": "Serebii",
+     "url": "https://serebii.net/museums/pokemonastronomicalobservatory"
+    },
+    {
+     "url": "https://www.pref.tottori.lg.jp/330279.htm",
+     "name": "Event source"
+    }
+   ],
+   "pokemon": [],
+   "encounters": [],
+   "groups": {}
+  },
+  {
+   "schemaVersion": 1,
    "eventId": "w-pokemon-regional-championships-2022-europe",
    "aliases": [],
    "family": "other",
@@ -121515,7 +124271,7 @@
    "completeness": "partial",
    "lifecycle": "announced",
    "attendance": "in-person",
-   "location": "Kaohsiung, Taiwan",
+   "location": "Kaohsiung, Taiwan (Love River Bay, Pier-2 Art Center)",
    "image": "https://lh3.googleusercontent.com/ZD_ZnJIVRb8a2RWD8L9wF4UR3f0fBAT2ZKk9lLB58yOlXhKOrghIstmijArGABhFlVacGQU56R514Pl0NsA9tTqEpGxbIo4D4oipystojQ",
    "notes": [],
    "internalValidation": {
@@ -121531,9 +124287,9 @@
      "end": "2027-02-21"
     },
     "imageReviewed": true,
-    "contentHash": "3034f273097e5cf28c397a94a9e153993884819a5142d608037f8adc042049c3",
-    "revision": 3,
-    "amended": false,
+    "contentHash": "3cfbf45217fca05b4361eb57ac1e7d1649f19136c019ecb1371554c24497209e",
+    "revision": 4,
+    "amended": true,
     "native": false,
     "collection": "world-events"
    },
@@ -121563,6 +124319,11 @@
      "label": "G47IX",
      "trust": "community",
      "observed": "2026-10-19"
+    },
+    {
+     "id": "official",
+     "name": "Pokémon GO (official)",
+     "url": "https://pokemongo.com/gotour/kaohsiung/tickets"
     }
    ],
    "pokemon": [],
@@ -125468,85 +128229,6 @@
      }
     ]
    }
-  },
-  {
-   "schemaVersion": 1,
-   "eventId": "w-winter-marathon-warming-up-leek-duck-pok-mon-go-ne",
-   "aliases": [],
-   "family": "other",
-   "title": "Winter Marathon: Warming Up - Leek Duck | Pokémon GO News and Resources",
-   "dateText": "",
-   "completeness": "partial",
-   "lifecycle": "announced",
-   "attendance": "",
-   "location": null,
-   "image": "https://cdn.leekduck.com/assets/img/events/article-images/2027/2027-01-05-winter-marathon-warming-up-2027/winter-marathon-warming-up-2027.jpg",
-   "notes": [],
-   "internalValidation": {
-    "warnings": [],
-    "lifecycleDeclared": false,
-    "highlights": [],
-    "conflicts": [],
-    "fields": {
-     "bonuses": [],
-     "featured": [],
-     "raids": [],
-     "eggs": [],
-     "research": [],
-     "shiny": [],
-     "moves": [],
-     "costumes": [],
-     "tickets": [],
-     "dates": [
-      {
-       "text": "Winter Marathon: Warming Up is scheduled for January 5–11, 2027. Times are provisional. Stay tuned for event details.",
-       "sources": [
-        "leekduck"
-       ],
-       "status": "single"
-      }
-     ],
-     "researchTasks": []
-    },
-    "info": [],
-    "detailRefs": [],
-    "legacyDates": {
-     "start": "2027-01-05",
-     "end": "2027-01-11"
-    },
-    "imageReviewed": true,
-    "contentHash": "be5a53ddddbdd58c0100abfadf1260aa4fbbe30daae492798f7b3c5dd4d20858",
-    "revision": 1,
-    "amended": false,
-    "native": false,
-    "collection": "world-events"
-   },
-   "schedule": null,
-   "activities": [],
-   "bonuses": [],
-   "research": [],
-   "passes": [],
-   "tickets": [],
-   "sources": [
-    {
-     "id": "leekduck",
-     "name": "Leek Duck",
-     "url": "https://leekduck.com/events/winter-marathon-warming-up-2027/"
-    },
-    {
-     "id": "leekduck",
-     "name": "Leek Duck",
-     "trust": "community",
-     "url": "https://leekduck.com/events/winter-marathon-warming-up-2027/"
-    },
-    {
-     "url": "https://leekduck.com/events/winter-marathon-warming-up-2027/",
-     "name": "Event source"
-    }
-   ],
-   "pokemon": [],
-   "encounters": [],
-   "groups": {}
   },
   {
    "schemaVersion": 1,
@@ -132040,6 +134722,883 @@
       "identityKey": "712:base:none",
       "method": "wild",
       "activityId": "main",
+      "access": "unknown"
+     }
+    ]
+   }
+  },
+  {
+   "schemaVersion": 1,
+   "eventId": "winter27",
+   "aliases": [
+    "w-winter-marathon-warming-up-leek-duck-pok-mon-go-ne"
+   ],
+   "family": "other",
+   "title": "Winter Marathon: Warming Up",
+   "dateText": "",
+   "completeness": "partial",
+   "lifecycle": "announced",
+   "attendance": "",
+   "location": null,
+   "image": "https://cdn.leekduck.com/assets/img/events/article-images/2027/2027-01-05-winter-marathon-warming-up-2027/winter-marathon-warming-up-2027.jpg",
+   "notes": [
+    "Tue Jan 5, 10 am to Mon Jan 11, 2027, 8 pm local time. Shiny Clobbopus debuts, and there is an increased chance of Shiny Machop and Shiny Scraggy.",
+    "Wild: Mankey, Machop, Makuhita and Scraggy, and more. 5 km Eggs: Galarian Farfetch'd, Tyrogue, Riolu and Clobbopus.",
+    "Field Research from the start: encounters with Mankey, Machop, Scraggy, Crabrawler, Clobbopus and Flamigo. From Fri Jan 8, 10 am to Mon Jan 11, 8 pm: extra Field Research with Medicham Mega Energy, Lopunny Mega Energy or Clobbopus encounters.",
+    "Free Timed Research: 12,600 XP, 12,600 Stardust, 20 Rare Candy, 10 Rare Candy XL and a Pikachu wearing a marathon visor (can be Shiny). Finish and claim before Jan 11, 8 pm local time.",
+    "GO Pass: Winter Marathon is free from Jan 5, 10 am to Jan 11, 8 pm local time. Deluxe US$4.99, Deluxe + 6 Ranks US$6.99. No daily GO Point limit from Sat Jan 9, 10 am to Jan 11, 8 pm. Rank 10: 2x XP for spinning PokéStops (Deluxe 3x). Rank 20: half Egg hatch distance (Deluxe 1/4). Claim rewards by Wed Jan 13, 8 pm local time."
+   ],
+   "internalValidation": {
+    "warnings": [],
+    "lifecycleDeclared": false,
+    "highlights": [],
+    "conflicts": [],
+    "fields": {
+     "bonuses": [
+      {
+       "text": "Reach the following ranks on the Winter Marathon GO Pass to unlock the corresponding bonuses.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-marathon-warming-up-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 10: 2× XP for spinning PokéStops with the free GO Pass",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-marathon-warming-up-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 10: 3× XP for spinning PokéStops with GO Pass Deluxe",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-marathon-warming-up-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Rank 20: ½ Egg Hatch Distance for Eggs incubated during the event with the free GO Pass",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-marathon-warming-up-2027/"
+       ],
+       "status": "single"
+      }
+     ],
+     "featured": [
+      {
+       "text": "Look for these Pokémon and other event-themed encounters in the wild.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-marathon-warming-up-2027/"
+       ],
+       "status": "single"
+      }
+     ],
+     "raids": [],
+     "eggs": [
+      {
+       "text": "The following Pokémon will hatch from event 5 km Eggs.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-marathon-warming-up-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Galarian Farfetch'd",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-marathon-warming-up-2027/"
+       ],
+       "status": "single"
+      }
+     ],
+     "research": [
+      {
+       "text": "Complete event Field Research tasks to earn encounters with these Pokémon.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-marathon-warming-up-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "From Friday, January 8, at 10:00 a.m. through Monday, January 11, at 8:00 p.m. local time , additional Field Research will reward Medicham Mega Energy, Lopunny Mega Energy, or encounters with Clobbopus.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-marathon-warming-up-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Timed Research rewards include 12,600 XP , 12,600 Stardust , 20 Rare Candy , 10 Rare Candy XL , and an encounter with Pikachu wearing a marathon visor.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-marathon-warming-up-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Marathon Visor Pikachu",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-marathon-warming-up-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Finish the tasks and claim the rewards before Monday, January 11, at 8:00 p.m. local time .",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-marathon-warming-up-2027/"
+       ],
+       "status": "single"
+      }
+     ],
+     "shiny": [
+      {
+       "text": "Shiny Clobbopus makes its Pokémon GO debut.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-marathon-warming-up-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Shiny Clobbopus debuts in 5 km Eggs and Field Research, with GO Pass encounters also expected.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-marathon-warming-up-2027/"
+       ],
+       "status": "single"
+      }
+     ],
+     "moves": [],
+     "costumes": [
+      {
+       "text": "Hatch event-themed 5 km Eggs, unlock bonuses through the Winter Marathon GO Pass, and complete free Timed Research to encounter Pikachu wearing a marathon visor.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-marathon-warming-up-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Timed Research rewards include 12,600 XP , 12,600 Stardust , 20 Rare Candy , 10 Rare Candy XL , and an encounter with Pikachu wearing a marathon visor.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-marathon-warming-up-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Marathon Visor Pikachu",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-marathon-warming-up-2027/"
+       ],
+       "status": "single"
+      }
+     ],
+     "tickets": [
+      {
+       "text": "Clobbopus is expected to be among the GO Pass encounters.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-marathon-warming-up-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Deluxe includes rewards from both tracks. If you upgrade during the event, you can claim Deluxe rewards for ranks you have already reached.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-marathon-warming-up-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Claim your unlocked GO Pass rewards before Wednesday, January 13, 2027, at 8:00 p.m. local time .",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-marathon-warming-up-2027/"
+       ],
+       "status": "single"
+      }
+     ],
+     "dates": [
+      {
+       "text": "Winter Marathon: Warming Up runs from Tuesday, January 5, at 10:00 a.m. to Monday, January 11, 2027, at 8:00 p.m. local time .",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/winter-marathon-warming-up-2027/"
+       ],
+       "status": "single"
+      }
+     ]
+    },
+    "info": [],
+    "detailRefs": [
+     "leekduck:winter-marathon-warming-up-2027"
+    ],
+    "legacyDates": {
+     "start": "2027-01-05T10:00",
+     "end": "2027-01-11T20:00"
+    },
+    "imageReviewed": true,
+    "contentHash": "9f179902fcd6c8fa53362c4dbddb0e441ff866e7ad180648aa8bfad349a699c6",
+    "revision": 1,
+    "amended": false,
+    "native": false,
+    "collection": "events"
+   },
+   "schedule": null,
+   "activities": [
+    {
+     "id": "winter27-wild-20270105",
+     "kind": "day",
+     "presentation": "schedule",
+     "title": "Wild encounters",
+     "schedule": {
+      "start": "2027-01-05T10:00",
+      "end": "2027-01-11T20:00",
+      "timeBasis": "player-local"
+     },
+     "encounterMethod": "wild",
+     "pokemonRefs": [
+      "56:base:none",
+      "66:base:none",
+      "296:base:none",
+      "559:base:none"
+     ],
+     "sourceUrl": "https://pokemongo.com/news/winter-marathon-warming-up-2027"
+    },
+    {
+     "id": "winter27-eggs-20270105",
+     "kind": "day",
+     "presentation": "schedule",
+     "title": "5 km Eggs",
+     "schedule": {
+      "start": "2027-01-05T10:00",
+      "end": "2027-01-11T20:00",
+      "timeBasis": "player-local"
+     },
+     "encounterMethod": "egg",
+     "pokemonRefs": [
+      "83:galar:none",
+      "236:base:none",
+      "447:base:none",
+      "852:base:none"
+     ],
+     "sourceUrl": "https://pokemongo.com/news/winter-marathon-warming-up-2027"
+    },
+    {
+     "id": "winter27-research-20270105",
+     "kind": "research",
+     "presentation": "schedule",
+     "title": "Field Research encounters",
+     "schedule": {
+      "start": "2027-01-05T10:00",
+      "end": "2027-01-11T20:00",
+      "timeBasis": "player-local"
+     },
+     "encounterMethod": "research",
+     "pokemonRefs": [
+      "56:base:none",
+      "66:base:none",
+      "559:base:none",
+      "739:base:none",
+      "852:base:none",
+      "973:base:none"
+     ],
+     "sourceUrl": "https://pokemongo.com/news/winter-marathon-warming-up-2027"
+    },
+    {
+     "id": "winter27-research-phase2-20270108",
+     "kind": "research",
+     "presentation": "schedule",
+     "title": "Field Research, second phase: Mega Energy and Clobbopus",
+     "schedule": {
+      "start": "2027-01-08T10:00",
+      "end": "2027-01-11T20:00",
+      "timeBasis": "player-local"
+     },
+     "encounterMethod": "research",
+     "pokemonRefs": [
+      "852:base:none"
+     ],
+     "sourceUrl": "https://pokemongo.com/news/winter-marathon-warming-up-2027"
+    }
+   ],
+   "bonuses": [
+    "GO Pass Rank 10: 2x XP for spinning PokéStops (Deluxe 3x)",
+    "GO Pass Rank 20: half Egg hatch distance (Deluxe 1/4)",
+    "Boosted shiny Machop and Scraggy",
+    {
+     "text": "Reach the following ranks on the Winter Marathon GO Pass to unlock the corresponding bonuses.",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/winter-marathon-warming-up-2027/"
+     ],
+     "status": "single"
+    },
+    {
+     "text": "Rank 10: 2× XP for spinning PokéStops with the free GO Pass",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/winter-marathon-warming-up-2027/"
+     ],
+     "status": "single"
+    },
+    {
+     "text": "Rank 10: 3× XP for spinning PokéStops with GO Pass Deluxe",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/winter-marathon-warming-up-2027/"
+     ],
+     "status": "single"
+    },
+    {
+     "text": "Rank 20: ½ Egg Hatch Distance for Eggs incubated during the event with the free GO Pass",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/winter-marathon-warming-up-2027/"
+     ],
+     "status": "single"
+    }
+   ],
+   "research": [
+    {
+     "text": "Complete event Field Research tasks to earn encounters with these Pokémon.",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/winter-marathon-warming-up-2027/"
+     ],
+     "status": "single"
+    },
+    {
+     "text": "From Friday, January 8, at 10:00 a.m. through Monday, January 11, at 8:00 p.m. local time , additional Field Research will reward Medicham Mega Energy, Lopunny Mega Energy, or encounters with Clobbopus.",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/winter-marathon-warming-up-2027/"
+     ],
+     "status": "single"
+    },
+    {
+     "text": "Timed Research rewards include 12,600 XP , 12,600 Stardust , 20 Rare Candy , 10 Rare Candy XL , and an encounter with Pikachu wearing a marathon visor.",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/winter-marathon-warming-up-2027/"
+     ],
+     "status": "single"
+    },
+    {
+     "text": "Marathon Visor Pikachu",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/winter-marathon-warming-up-2027/"
+     ],
+     "status": "single"
+    },
+    {
+     "text": "Finish the tasks and claim the rewards before Monday, January 11, at 8:00 p.m. local time .",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/winter-marathon-warming-up-2027/"
+     ],
+     "status": "single"
+    }
+   ],
+   "passes": [],
+   "tickets": [
+    {
+     "text": "Clobbopus is expected to be among the GO Pass encounters.",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/winter-marathon-warming-up-2027/"
+     ],
+     "status": "single"
+    },
+    {
+     "text": "Deluxe includes rewards from both tracks. If you upgrade during the event, you can claim Deluxe rewards for ranks you have already reached.",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/winter-marathon-warming-up-2027/"
+     ],
+     "status": "single"
+    },
+    {
+     "text": "Claim your unlocked GO Pass rewards before Wednesday, January 13, 2027, at 8:00 p.m. local time .",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/winter-marathon-warming-up-2027/"
+     ],
+     "status": "single"
+    }
+   ],
+   "sources": [
+    {
+     "id": "leekduck",
+     "name": "Leek Duck",
+     "trust": "community",
+     "url": "https://leekduck.com/events/winter-marathon-warming-up-2027/"
+    },
+    {
+     "url": "https://pokemongo.com/news/winter-marathon-warming-up-2027",
+     "name": "Official Pokémon GO announcement"
+    }
+   ],
+   "pokemon": [
+    {
+     "key": "236:base:none",
+     "speciesId": "236",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Tyrogue",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Tyrogue"
+    },
+    {
+     "key": "25:base:marathonvisor",
+     "speciesId": "25",
+     "formId": null,
+     "costumeId": "marathonvisor",
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Pikachu",
+     "label": "marathon visor",
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Pikachu (marathon visor)"
+    },
+    {
+     "key": "296:base:none",
+     "speciesId": "296",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Makuhita",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Makuhita"
+    },
+    {
+     "key": "447:base:none",
+     "speciesId": "447",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Riolu",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Riolu"
+    },
+    {
+     "key": "559:base:none",
+     "speciesId": "559",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Scraggy",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Scraggy"
+    },
+    {
+     "key": "56:base:none",
+     "speciesId": "56",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Mankey",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Mankey"
+    },
+    {
+     "key": "66:base:none",
+     "speciesId": "66",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Machop",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Machop"
+    },
+    {
+     "key": "739:base:none",
+     "speciesId": "739",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Crabrawler",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Crabrawler"
+    },
+    {
+     "key": "83:galar:none",
+     "speciesId": "83",
+     "formId": "galar",
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Galarian Farfetch'd",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Galarian Farfetch'd"
+    },
+    {
+     "key": "852:base:none",
+     "speciesId": "852",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Clobbopus",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Clobbopus"
+    },
+    {
+     "key": "973:base:none",
+     "speciesId": "973",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Flamigo",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Flamigo"
+    }
+   ],
+   "encounters": [
+    {
+     "identityKey": "236:base:none",
+     "method": "egg",
+     "activityId": "winter27-eggs-20270105",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "447:base:none",
+     "method": "egg",
+     "activityId": "winter27-eggs-20270105",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "83:galar:none",
+     "method": "egg",
+     "activityId": "winter27-eggs-20270105",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "852:base:none",
+     "method": "egg",
+     "activityId": "winter27-eggs-20270105",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "25:base:marathonvisor",
+     "method": "other",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "739:base:none",
+     "method": "other",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "83:galar:none",
+     "method": "other",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "973:base:none",
+     "method": "other",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "559:base:none",
+     "method": "research",
+     "activityId": "winter27-research-20270105",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "56:base:none",
+     "method": "research",
+     "activityId": "winter27-research-20270105",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "66:base:none",
+     "method": "research",
+     "activityId": "winter27-research-20270105",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "739:base:none",
+     "method": "research",
+     "activityId": "winter27-research-20270105",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "852:base:none",
+     "method": "research",
+     "activityId": "winter27-research-20270105",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "973:base:none",
+     "method": "research",
+     "activityId": "winter27-research-20270105",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "852:base:none",
+     "method": "research",
+     "activityId": "winter27-research-phase2-20270108",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "296:base:none",
+     "method": "wild",
+     "activityId": "winter27-wild-20270105",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "559:base:none",
+     "method": "wild",
+     "activityId": "winter27-wild-20270105",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "56:base:none",
+     "method": "wild",
+     "activityId": "winter27-wild-20270105",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "66:base:none",
+     "method": "wild",
+     "activityId": "winter27-wild-20270105",
+     "access": "unknown"
+    }
+   ],
+   "groups": {
+    "egg": [
+     {
+      "identityKey": "236:base:none",
+      "method": "egg",
+      "activityId": "winter27-eggs-20270105",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "447:base:none",
+      "method": "egg",
+      "activityId": "winter27-eggs-20270105",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "83:galar:none",
+      "method": "egg",
+      "activityId": "winter27-eggs-20270105",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "852:base:none",
+      "method": "egg",
+      "activityId": "winter27-eggs-20270105",
+      "access": "unknown"
+     }
+    ],
+    "other": [
+     {
+      "identityKey": "25:base:marathonvisor",
+      "method": "other",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "739:base:none",
+      "method": "other",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "83:galar:none",
+      "method": "other",
+      "activityId": "main",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "973:base:none",
+      "method": "other",
+      "activityId": "main",
+      "access": "unknown"
+     }
+    ],
+    "research": [
+     {
+      "identityKey": "559:base:none",
+      "method": "research",
+      "activityId": "winter27-research-20270105",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "56:base:none",
+      "method": "research",
+      "activityId": "winter27-research-20270105",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "66:base:none",
+      "method": "research",
+      "activityId": "winter27-research-20270105",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "739:base:none",
+      "method": "research",
+      "activityId": "winter27-research-20270105",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "852:base:none",
+      "method": "research",
+      "activityId": "winter27-research-20270105",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "973:base:none",
+      "method": "research",
+      "activityId": "winter27-research-20270105",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "852:base:none",
+      "method": "research",
+      "activityId": "winter27-research-phase2-20270108",
+      "access": "unknown"
+     }
+    ],
+    "wild": [
+     {
+      "identityKey": "296:base:none",
+      "method": "wild",
+      "activityId": "winter27-wild-20270105",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "559:base:none",
+      "method": "wild",
+      "activityId": "winter27-wild-20270105",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "56:base:none",
+      "method": "wild",
+      "activityId": "winter27-wild-20270105",
+      "access": "unknown"
+     },
+     {
+      "identityKey": "66:base:none",
+      "method": "wild",
+      "activityId": "winter27-wild-20270105",
       "access": "unknown"
      }
     ]
@@ -139831,7 +143390,7 @@
  "coverage": [
   {
    "collection": "events",
-   "records": 34
+   "records": 38
   },
   {
    "collection": "worldEvents",
@@ -139843,7 +143402,7 @@
   },
   {
    "collection": "world-events",
-   "records": 81
+   "records": 83
   },
   {
    "collection": "regional-events",
@@ -139851,23 +143410,23 @@
   },
   {
    "collection": "season",
-   "records": 8
+   "records": 10
   },
   {
    "collection": "spotlight",
-   "records": 12
+   "records": 13
   },
   {
    "collection": "raidHour",
-   "records": 13
-  },
-  {
-   "collection": "rotation",
    "records": 14
   },
   {
+   "collection": "rotation",
+   "records": 15
+  },
+  {
    "collection": "maxBattles",
-   "records": 13
+   "records": 14
   }
  ],
  "excluded": [

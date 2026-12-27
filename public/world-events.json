@@ -4,7 +4,7 @@
   {
    "id": "w-pokemon-fossil-museum-2026",
    "name": "Pokémon Fossil Museum: Chicago",
-   "place": "Chicago, USA",
+   "place": "Chicago, USA (Field Museum)",
    "area": "Americas",
    "scope": "regional",
    "start": "2026-05-22",
@@ -12,12 +12,17 @@
    "datesKnown": true,
    "sources": [
     {
+     "id": "official",
+     "name": "Pokémon GO (official)",
+     "url": "https://pokemongo.com/news/pgo-pokemon-fossil-musuem-chicago-2026"
+    },
+    {
      "id": "serebii",
      "name": "Serebii",
      "url": "https://www.serebii.net/pokemongo/reallifeevents.shtml"
     }
    ],
-   "status": "single",
+   "status": "official",
    "seen": "2026-12-27"
   },
   {
@@ -1501,7 +1506,7 @@
   {
    "id": "w-save-the-date-pok-mon-go-tour-2027",
    "name": "Pokémon GO Tour 2027: Kaohsiung",
-   "place": "Kaohsiung, Taiwan",
+   "place": "Kaohsiung, Taiwan (Love River Bay, Pier-2 Art Center)",
    "area": "Asia",
    "scope": "regional",
    "start": "2027-02-19",
@@ -1512,6 +1517,11 @@
      "id": "official",
      "name": "Pokémon GO (official)",
      "url": "https://pokemongo.com/news/save-the-date-go-tour-2027/"
+    },
+    {
+     "id": "official",
+     "name": "Pokémon GO (official)",
+     "url": "https://pokemongo.com/gotour/kaohsiung/tickets"
     }
    ],
    "status": "official",
@@ -1539,7 +1549,7 @@
   {
    "id": "w-pokemon-go-tour-2027-los-angeles",
    "name": "Pokémon GO Tour 2027: Los Angeles",
-   "place": "Los Angeles, USA",
+   "place": "Los Angeles, USA (Rose Bowl Stadium)",
    "area": "Americas",
    "scope": "regional",
    "start": "2027-02-19",
@@ -1550,6 +1560,11 @@
      "id": "official",
      "name": "Pokémon GO (official)",
      "url": "https://pokemongo.com/news/save-the-date-go-tour-2027/"
+    },
+    {
+     "id": "official",
+     "name": "Pokémon GO (official)",
+     "url": "https://pokemongo.com/gotour/losangeles/tickets"
     }
    ],
    "status": "official",
@@ -1630,6 +1645,50 @@
    ],
    "status": "official",
    "seen": "2026-12-27"
+  },
+  {
+   "id": "w-pokemon-observatory-tottori",
+   "name": "Pokémon Astronomical Observatory: Tottori",
+   "place": "Tottori, Japan (Tottori Prefectural Museum)",
+   "area": "Asia",
+   "scope": "regional",
+   "start": "2027-04-02",
+   "end": "2027-05-23",
+   "datesKnown": true,
+   "sources": [
+    {
+     "id": "organiser",
+     "name": "Tottori Prefecture",
+     "url": "https://www.pref.tottori.lg.jp/330279.htm"
+    },
+    {
+     "id": "serebii",
+     "name": "Serebii",
+     "url": "https://serebii.net/museums/pokemonastronomicalobservatory"
+    }
+   ],
+   "status": "corroborated",
+   "seen": "2026-12-28"
+  },
+  {
+   "id": "w-pokemon-fossil-museum-denver",
+   "name": "Pokémon Fossil Museum: Denver",
+   "place": "Denver, USA (Denver Museum of Nature & Science)",
+   "area": "Americas",
+   "scope": "regional",
+   "start": "2027-05-28",
+   "end": "",
+   "datesKnown": true,
+   "ongoing": true,
+   "sources": [
+    {
+     "id": "news",
+     "name": "Denverite",
+     "url": "https://denverite.com/2026/10/06/pokemon-fossil-denver-museum-nature-science/"
+    }
+   ],
+   "status": "single",
+   "seen": "2026-12-28"
   }
  ]
 }

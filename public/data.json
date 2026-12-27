@@ -1,5 +1,5 @@
 {
-  "asOf": "21 Dec 2026",
+  "asOf": "28 Dec 2026",
   "events": [
     {
       "id": "space",
@@ -1525,6 +1525,275 @@
       ],
       "sourceUrl": "https://pokemongo.com/news/new-years-2027",
       "source": "Official Pokémon GO announcement"
+    },
+    {
+      "id": "tcdc27",
+      "detailIds": [
+        "leekduck:january-communitydayclassic2027",
+        "official:communitydayclassic-treecko-jan-2027"
+      ],
+      "t": "Treecko Community Day Classic",
+      "s": "2027-01-02T14:00",
+      "e": "2027-01-02T17:00",
+      "tags": [
+        "Community Day",
+        "Shiny",
+        "Background"
+      ],
+      "p": [
+        "Sat Jan 2, 2 pm to 5 pm local time. Treecko appears more often in the wild; you might encounter a Shiny one or one with a Special Background.",
+        "Evolve Grovyle into Sceptile before 9 pm local time to get a Sceptile that knows the Charged Attack Frenzy Plant (100 power in Trainer Battles, Gyms and raids).",
+        "3x catch XP and 3-hour Incense (Daily Adventure Incense excluded). Lure Modules last 1 hour; from 2 pm to 9 pm local time Treecko has a very high chance of appearing at PokéStops with a regular Lure Module, and Treecko attracted that way still has an increased chance to be Shiny.",
+        "Special Research (US$1.99): 3 Treecko encounters with a Special Background, more Treecko encounters, 1 Premium Battle Pass and 1 Rare Candy XL. Web Store Ultra Ticket Box (US$1.99): the event ticket and 5 Ultra Balls."
+      ],
+      "art": [
+        "Treecko",
+        {
+          "n": "Treecko",
+          "shiny": 1
+        },
+        "Grovyle",
+        "Sceptile"
+      ],
+      "bonuses": [
+        "3x catch XP",
+        "3-hour Incense",
+        "1-hour Lure Modules",
+        "Treecko very likely at Lure Modules 2 pm to 9 pm",
+        "Evolve Grovyle by 9 pm for Sceptile with Frenzy Plant"
+      ],
+      "activities": [
+        {
+          "id": "tcdc27-wild-20270102",
+          "kind": "community-day",
+          "presentation": "schedule",
+          "title": "Treecko appears more often in the wild",
+          "schedule": {
+            "start": "2027-01-02T14:00",
+            "end": "2027-01-02T17:00",
+            "timeBasis": "player-local"
+          },
+          "encounterMethod": "wild",
+          "pokemonRefs": [
+            "252:base:none"
+          ],
+          "sourceUrl": "https://pokemongo.com/news/communitydayclassic-treecko-jan-2027"
+        },
+        {
+          "id": "tcdc27-lure-20270102",
+          "kind": "day",
+          "presentation": "schedule",
+          "title": "Treecko at Lure Modules",
+          "schedule": {
+            "start": "2027-01-02T14:00",
+            "end": "2027-01-02T21:00",
+            "timeBasis": "player-local"
+          },
+          "encounterMethod": "lure",
+          "pokemonRefs": [
+            "252:base:none"
+          ],
+          "sourceUrl": "https://pokemongo.com/news/communitydayclassic-treecko-jan-2027"
+        }
+      ],
+      "sourceUrl": "https://pokemongo.com/news/communitydayclassic-treecko-jan-2027",
+      "source": "Official Pokémon GO announcement"
+    },
+    {
+      "id": "gopassjan",
+      "detailIds": [
+        "leekduck:go-pass-january-2027"
+      ],
+      "t": "GO Pass: January",
+      "s": "2027-01-05T10:00",
+      "e": "2027-02-02T10:00",
+      "tags": [
+        "Event"
+      ],
+      "p": [
+        "Free GO Pass from Tue Jan 5, 10 am to Tue Feb 2, 10 am local time. Free rewards include a Reshiram encounter (can be Shiny), Rare Candy XL, a Premium Battle Pass and a Lucky Egg.",
+        "GO Pass Deluxe (US$7.99) adds a Lucky Trinket as the final reward and more encounters; Deluxe + 10 Ranks is US$9.99.",
+        "No daily GO Point limit from Sat Jan 30, 12 am to Sun Jan 31, 11:59 pm. Claim rewards by Thu Feb 4, 10 am. The Lucky Trinket expires Sun Feb 7, 11:59 pm regardless of claim time. All times are local."
+      ],
+      "art": [
+        "Reshiram"
+      ],
+      "sourceUrl": "https://pokemongo.com/news/go-pass-january-2027",
+      "source": "Official Pokémon GO announcement"
+    },
+    {
+      "id": "winter27",
+      "detailIds": [
+        "leekduck:winter-marathon-warming-up-2027"
+      ],
+      "t": "Winter Marathon: Warming Up",
+      "s": "2027-01-05T10:00",
+      "e": "2027-01-11T20:00",
+      "tags": [
+        "Event",
+        "Debut",
+        "Shiny"
+      ],
+      "highlights": [
+        {
+          "type": "debut",
+          "label": "DEBUT · Shiny Clobbopus"
+        },
+        {
+          "type": "boosted-shiny",
+          "label": "BOOSTED SHINY · Machop"
+        },
+        {
+          "type": "boosted-shiny",
+          "label": "BOOSTED SHINY · Scraggy"
+        }
+      ],
+      "p": [
+        "Tue Jan 5, 10 am to Mon Jan 11, 2027, 8 pm local time. Shiny Clobbopus debuts, and there is an increased chance of Shiny Machop and Shiny Scraggy.",
+        "Wild: Mankey, Machop, Makuhita and Scraggy, and more. 5 km Eggs: Galarian Farfetch'd, Tyrogue, Riolu and Clobbopus.",
+        "Field Research from the start: encounters with Mankey, Machop, Scraggy, Crabrawler, Clobbopus and Flamigo. From Fri Jan 8, 10 am to Mon Jan 11, 8 pm: extra Field Research with Medicham Mega Energy, Lopunny Mega Energy or Clobbopus encounters.",
+        "Free Timed Research: 12,600 XP, 12,600 Stardust, 20 Rare Candy, 10 Rare Candy XL and a Pikachu wearing a marathon visor (can be Shiny). Finish and claim before Jan 11, 8 pm local time.",
+        "GO Pass: Winter Marathon is free from Jan 5, 10 am to Jan 11, 8 pm local time. Deluxe US$4.99, Deluxe + 6 Ranks US$6.99. No daily GO Point limit from Sat Jan 9, 10 am to Jan 11, 8 pm. Rank 10: 2x XP for spinning PokéStops (Deluxe 3x). Rank 20: half Egg hatch distance (Deluxe 1/4). Claim rewards by Wed Jan 13, 8 pm local time."
+      ],
+      "art": [
+        {
+          "n": "Clobbopus",
+          "shiny": 1,
+          "label": "Shiny debut"
+        },
+        "Machop",
+        "Scraggy",
+        "Galarian Farfetch'd",
+        {
+          "n": "Pikachu",
+          "costume": 1,
+          "label": "Marathon visor"
+        },
+        "Mankey",
+        "Makuhita",
+        "Tyrogue",
+        "Riolu",
+        "Crabrawler",
+        "Flamigo"
+      ],
+      "bonuses": [
+        "GO Pass Rank 10: 2x XP for spinning PokéStops (Deluxe 3x)",
+        "GO Pass Rank 20: half Egg hatch distance (Deluxe 1/4)",
+        "Boosted shiny Machop and Scraggy"
+      ],
+      "activities": [
+        {
+          "id": "winter27-wild-20270105",
+          "kind": "day",
+          "presentation": "schedule",
+          "title": "Wild encounters",
+          "schedule": {
+            "start": "2027-01-05T10:00",
+            "end": "2027-01-11T20:00",
+            "timeBasis": "player-local"
+          },
+          "encounterMethod": "wild",
+          "pokemonRefs": [
+            "56:base:none",
+            "66:base:none",
+            "296:base:none",
+            "559:base:none"
+          ],
+          "sourceUrl": "https://pokemongo.com/news/winter-marathon-warming-up-2027"
+        },
+        {
+          "id": "winter27-eggs-20270105",
+          "kind": "day",
+          "presentation": "schedule",
+          "title": "5 km Eggs",
+          "schedule": {
+            "start": "2027-01-05T10:00",
+            "end": "2027-01-11T20:00",
+            "timeBasis": "player-local"
+          },
+          "encounterMethod": "egg",
+          "pokemonRefs": [
+            "83:galar:none",
+            "236:base:none",
+            "447:base:none",
+            "852:base:none"
+          ],
+          "sourceUrl": "https://pokemongo.com/news/winter-marathon-warming-up-2027"
+        },
+        {
+          "id": "winter27-research-20270105",
+          "kind": "research",
+          "presentation": "schedule",
+          "title": "Field Research encounters",
+          "schedule": {
+            "start": "2027-01-05T10:00",
+            "end": "2027-01-11T20:00",
+            "timeBasis": "player-local"
+          },
+          "encounterMethod": "research",
+          "pokemonRefs": [
+            "56:base:none",
+            "66:base:none",
+            "559:base:none",
+            "739:base:none",
+            "852:base:none",
+            "973:base:none"
+          ],
+          "sourceUrl": "https://pokemongo.com/news/winter-marathon-warming-up-2027"
+        },
+        {
+          "id": "winter27-research-phase2-20270108",
+          "kind": "research",
+          "presentation": "schedule",
+          "title": "Field Research, second phase: Mega Energy and Clobbopus",
+          "schedule": {
+            "start": "2027-01-08T10:00",
+            "end": "2027-01-11T20:00",
+            "timeBasis": "player-local"
+          },
+          "encounterMethod": "research",
+          "pokemonRefs": [
+            "852:base:none"
+          ],
+          "sourceUrl": "https://pokemongo.com/news/winter-marathon-warming-up-2027"
+        }
+      ],
+      "sourceUrl": "https://pokemongo.com/news/winter-marathon-warming-up-2027",
+      "source": "Official Pokémon GO announcement"
+    },
+    {
+      "id": "smr3",
+      "detailIds": [
+        "leekduck:froslass-super-mega-raid-day-2027"
+      ],
+      "t": "Froslass Super Mega Raid Day",
+      "s": "2027-01-09T14:00",
+      "e": "2027-01-09T17:00",
+      "tags": [
+        "Raids"
+      ],
+      "highlights": [
+        {
+          "type": "debut",
+          "label": "DEBUT · Mega Froslass"
+        },
+        {
+          "type": "boosted-shiny",
+          "label": "BOOSTED SHINY · Froslass"
+        }
+      ],
+      "p": [
+        "Sat Jan 9, 2 pm to 5 pm local time. Mega Froslass debuts in Super Mega Raids, and you might encounter a Shiny one. Froslass caught from Super Mega Raids has Mega Level 1 unlocked, with an increased chance of Shiny Froslass.",
+        "Mega Froslass can reach the new Super Max Level and learns Weather Ball+ while Mega Evolved (50 power in Trainer Battles, 125 in raids).",
+        "Up to 6 free Raid Passes from Gym Photo Discs. Remote Raid limit is 20 from Fri Jan 8, 4 pm to Sat Jan 9, 8 pm (Pacific time). Global Challenge: Fri Jan 8, 5 pm to Sat Jan 9, 8 pm (Pacific time).",
+        "Optional ticket (US$4.99): up to 14 Raid Passes from Photo Discs, a higher chance of Rare Candy XL from raids, and an extra 5,000 XP and 5,000 Stardust from Super Mega Raids. Sold in the in-game shop until Jan 9, 5 pm local time. Free Timed Research: a Premium Battle Pass and a Houndoom encounter."
+      ],
+      "art": [
+        "Froslass",
+        "Mega Froslass"
+      ],
+      "sourceUrl": "https://pokemongo.com/news/froslass-super-mega-raid-day-2027",
+      "source": "Official Pokémon GO announcement"
     }
   ],
   "spotlight": [
@@ -1587,6 +1856,11 @@
       "d": "2026-12-31",
       "n": "Plusle and Minun",
       "b": "2x catch Candy"
+    },
+    {
+      "d": "2027-01-07",
+      "n": "Machop",
+      "b": "2x transfer Candy"
     }
   ],
   "raidHour": [
@@ -1641,6 +1915,10 @@
     {
       "d": "2026-12-30",
       "n": "Tornadus (Therian) and Thundurus (Therian) and Landorus (Therian)"
+    },
+    {
+      "d": "2027-01-06",
+      "n": "Mega Latios"
     }
   ],
   "week": [
@@ -2052,6 +2330,15 @@
       "sourceUrl": "https://leekduck.com/events/tornadus-thundurus-landorus-therian-formes-in-5-star-raid-battles-december-2026/",
       "megaSourceUrl": "https://leekduck.com/events/mega-falinks-in-mega-raids-december-2026/",
       "shadowSourceUrl": "https://leekduck.com/events/shadow-dialga-in-shadow-raids-december-2026/"
+    },
+    {
+      "s": "2027-01-06T06:00",
+      "e": "2027-01-12T22:00",
+      "mega": "Mega Latios",
+      "shadow": "Shadow Palkia, to Feb 2",
+      "rh": "Mega Latios, Wed Jan 6",
+      "megaSourceUrl": "https://leekduck.com/events/mega-latios-in-mega-raids-january-2027/",
+      "shadowSourceUrl": "https://leekduck.com/events/shadow-palkia-in-shadow-raids-january-2027/"
     }
   ],
   "maxRosters": [
@@ -2181,6 +2468,11 @@
       "2027-01-04",
       "2027-01-10",
       "Roggenrola"
+    ],
+    [
+      "2027-01-11",
+      "2027-01-17",
+      "Slowpoke"
     ]
   ],
   "best": {
@@ -2318,7 +2610,8 @@
     "Mega Gengar": "Mega raid Dec 9 to 15",
     "Mega Skarmory": "Mega raid Dec 16 to 22",
     "Mega Glalie": "Mega raid Dec 23 to 29",
-    "Mega Falinks": "Mega raid Dec 30 to Jan 5"
+    "Mega Falinks": "Mega raid Dec 30 to Jan 5",
+    "Mega Latios": "Mega raid Jan 6 to 12"
   },
   "inPerson": [
     {
