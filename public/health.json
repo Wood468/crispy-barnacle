@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T06:40:16.340Z",
+ "updated": "2026-12-27T08:50:59.970Z",
  "jobs": [
   {
    "id": "event-importer.yml",
@@ -33,14 +33,14 @@
    "id": "g47ix-infographics.yml",
    "name": "Infographic check",
    "everyH": 2,
-   "lastSuccess": "2026-12-27T01:09:09.000Z",
-   "state": "stale"
+   "lastSuccess": "2026-12-27T08:01:33.000Z",
+   "state": "fresh"
   },
   {
    "id": "store-watch.yml",
    "name": "Store watcher",
    "everyH": 1,
-   "lastSuccess": "2026-12-27T05:46:46.000Z",
+   "lastSuccess": "2026-12-27T08:50:34.000Z",
    "state": "fresh"
   },
   {
@@ -75,7 +75,7 @@
    "id": "worker-cron",
    "name": "Worker hourly jobs",
    "everyH": 1,
-   "lastSuccess": "2026-12-27T06:30:47.665Z",
+   "lastSuccess": "2026-12-27T08:30:46.724Z",
    "state": "fresh",
    "detail": "Discord forwarding: nothing new"
   },
@@ -83,7 +83,7 @@
    "id": "store-snapshot-age",
    "name": "Store snapshot age",
    "everyH": 24,
-   "lastSuccess": "2026-12-27T05:46:42.252Z",
+   "lastSuccess": "2026-12-27T08:50:29.530Z",
    "state": "fresh"
   },
   {

@@ -1,18 +1,15 @@
 {
  "alerted": [
-  "g47ix-infographics.yml",
   "ai-heartbeat-shiny"
  ],
- "alertAt": {
-  "g47ix-infographics.yml": "2026-12-27T06:40:15.933Z"
- },
+ "alertAt": {},
  "unmatched": [],
  "aiAlertAt": {
   "ai-heartbeat-shiny": "2026-12-26T23:47:12.211Z"
  },
  "criticalIncident": null,
  "healthDigest": null,
- "parityProblemSince": "2026-12-27T06:40:16.294Z",
+ "parityProblemSince": null,
  "recoveryDispatchAt": {
   "source-watch.yml": "2026-12-26T09:09:53.005Z",
   "event-importer.yml": "2026-12-27T05:46:02.270Z",
