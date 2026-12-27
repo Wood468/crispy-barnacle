@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T02:58:50.052Z",
+  "updated": "2026-12-27T20:57:36.218Z",
   "note": "Limited-time moves from events. Never part of a Pokémon's normal moveset; the app shows them only while the window is open. Written by scripts/event-moves.mjs.",
   "moves": [
     {
@@ -338,6 +338,34 @@
           "name": "Pokémon GO (official)",
           "trust": "official",
           "url": "https://pokemongo.com/news/clone-special-raid-day-2026/"
+        }
+      ]
+    },
+    {
+      "id": "tcdc27:grovyle:sceptile:frenzy-plant",
+      "eventId": "tcdc27",
+      "eventName": "Treecko Community Day Classic",
+      "pokemon": "Grovyle",
+      "evolutionTarget": "Sceptile",
+      "move": "Frenzy Plant",
+      "moveKind": "charged",
+      "acquisition": "EVOLVE",
+      "windowStart": "2027-01-02T14:00",
+      "windowEnd": "2027-01-02T17:00",
+      "evolveProject": true,
+      "text": "Evolve Grovyle into Sceptile before 9 pm local time to get a Sceptile that knows the Charged Attack Frenzy Plant (100 power in Trainer Battles, Gyms and raids).",
+      "sources": [
+        {
+          "id": "official",
+          "name": "Pokémon GO (official)",
+          "trust": "official",
+          "url": "https://pokemongo.com/news/communitydayclassic-treecko-jan-2027/"
+        },
+        {
+          "id": "leekduck",
+          "name": "Leek Duck",
+          "trust": "community",
+          "url": "https://leekduck.com/events/january-communitydayclassic2027/"
         }
       ]
     }

@@ -1,8 +1,14 @@
 {
- "updated": "2026-12-27T20:31:26.226Z",
- "worldSnapshotUpdated": "2026-12-27T19:13:44.693Z",
+ "updated": "2026-12-27T20:57:32.381Z",
+ "worldSnapshotUpdated": "2026-12-27T20:57:29.682Z",
  "applied": true,
- "joinedThisRun": [],
+ "joinedThisRun": [
+  {
+   "kept": "w-pok-mon-jet-red-collaboration",
+   "dropped": "w-pokemon-jet-red-collaboration-event",
+   "why": "same event"
+  }
+ ],
  "same": [],
  "crossList": [
   {
@@ -61,63 +67,6 @@
     "list": "world"
    },
    "why": "same dates, short matching titles"
-  },
-  {
-   "keep": {
-    "id": "tcdc27",
-    "name": "Treecko Community Day Classic",
-    "place": "",
-    "start": "2027-01-02",
-    "end": "2027-01-02",
-    "list": "curated"
-   },
-   "dupe": {
-    "id": "w-january-communitydayclassic2027",
-    "name": "January Community Day Classic",
-    "place": "",
-    "start": "2027-01-02",
-    "end": "2027-01-02",
-    "list": "world"
-   },
-   "why": "same dates, 3 shared words (75%)"
-  },
-  {
-   "keep": {
-    "id": "winter27",
-    "name": "Winter Marathon: Warming Up",
-    "place": "",
-    "start": "2027-01-05",
-    "end": "2027-01-11",
-    "list": "curated"
-   },
-   "dupe": {
-    "id": "w-winter-marathon-warming-up",
-    "name": "Winter Marathon Warming Up",
-    "place": "",
-    "start": "2027-01-05",
-    "end": "2027-01-11",
-    "list": "world"
-   },
-   "why": "same dates, 4 shared words (100%)"
-  },
-  {
-   "keep": {
-    "id": "smr3",
-    "name": "Froslass Super Mega Raid Day",
-    "place": "",
-    "start": "2027-01-09",
-    "end": "2027-01-09",
-    "list": "curated"
-   },
-   "dupe": {
-    "id": "w-froslass-super-mega-raid-day",
-    "name": "Froslass Super Mega Raid Day",
-    "place": "",
-    "start": "2027-01-09",
-    "end": "2027-01-09",
-    "list": "world"
-   },
-   "why": "same dates, 5 shared words (100%)"
   }
  ],
  "maybe": [],

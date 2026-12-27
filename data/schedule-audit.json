@@ -1,7 +1,7 @@
 {
- "checked": "2026-12-27T19:13:49.262Z",
- "worldSnapshotUpdated": "2026-12-27T19:13:44.693Z",
- "publishedWorldUpdated": "2026-12-27T19:13:44.693Z",
+ "checked": "2026-12-27T20:57:37.832Z",
+ "worldSnapshotUpdated": "2026-12-27T20:57:29.682Z",
+ "publishedWorldUpdated": "2026-12-27T20:57:37.830Z",
  "compared": 68,
  "problems": [
   {
@@ -90,5 +90,26 @@
    "reason": "official_source_present"
   }
  ],
- "added": []
+ "added": [
+  {
+   "id": "w-january-communitydayclassic2027",
+   "name": "January Communitydayclassic2027",
+   "place": "",
+   "area": "Worldwide",
+   "scope": "global",
+   "start": "2027-01-02",
+   "end": "2027-01-02",
+   "datesKnown": true,
+   "sources": [
+    {
+     "id": "leekduck",
+     "name": "Leek Duck",
+     "url": "https://leekduck.com/events/january-communitydayclassic2027/",
+     "auto": true
+    }
+   ],
+   "status": "single",
+   "seen": "2026-12-27"
+  }
+ ]
 }

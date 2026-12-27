@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-27T19:13:44.693Z",
+ "updated": "2026-12-27T20:57:37.830Z",
  "events": [
   {
-   "id": "w-pokemon-fossil-museum-2026",
-   "name": "Pokémon Fossil Museum: Chicago",
-   "place": "Chicago, USA (Field Museum)",
+   "id": "w-celebrate-with-pok-mon-go-at-the-pok-mon-fossil-mu",
+   "name": "With Pokémon GO at the Pokémon Fossil Museum in Chicago",
+   "place": "Chicago, USA",
    "area": "Americas",
    "scope": "regional",
    "start": "2026-05-22",
@@ -14,7 +14,7 @@
     {
      "id": "official",
      "name": "Pokémon GO (official)",
-     "url": "https://pokemongo.com/news/pgo-pokemon-fossil-musuem-chicago-2026"
+     "url": "https://pokemongo.com/news/pgo-pokemon-fossil-musuem-chicago-2026/"
     },
     {
      "id": "serebii",
@@ -1141,46 +1141,6 @@
    "seen": "2026-12-20"
   },
   {
-   "id": "w-january-communitydayclassic2027",
-   "name": "January Community Day Classic",
-   "place": "",
-   "area": "Worldwide",
-   "scope": "global",
-   "start": "2027-01-02",
-   "end": "2027-01-02",
-   "datesKnown": true,
-   "sources": [
-    {
-     "id": "leekduck",
-     "name": "Leek Duck",
-     "url": "https://leekduck.com/events/january-communitydayclassic2027/",
-     "auto": true
-    }
-   ],
-   "status": "single",
-   "seen": "2026-12-10"
-  },
-  {
-   "id": "w-winter-marathon-warming-up",
-   "name": "Winter Marathon Warming Up",
-   "place": "",
-   "area": "Worldwide",
-   "scope": "global",
-   "start": "2027-01-05",
-   "end": "2027-01-11",
-   "datesKnown": true,
-   "sources": [
-    {
-     "id": "leekduck",
-     "name": "Leek Duck",
-     "url": "https://leekduck.com/events/winter-marathon-warming-up-2027/",
-     "auto": true
-    }
-   ],
-   "status": "single",
-   "seen": "2026-12-16"
-  },
-  {
    "id": "w-pok-mon-run-30-thailand",
    "name": "Pokémon RUN 30: Bangkok",
    "place": "Bangkok, Thailand (outdoor plaza in front of Central World)",
@@ -1217,26 +1177,6 @@
    ],
    "status": "official",
    "seen": "2026-12-27"
-  },
-  {
-   "id": "w-froslass-super-mega-raid-day",
-   "name": "Froslass Super Mega Raid Day",
-   "place": "",
-   "area": "Worldwide",
-   "scope": "global",
-   "start": "2027-01-09",
-   "end": "2027-01-09",
-   "datesKnown": true,
-   "sources": [
-    {
-     "id": "leekduck",
-     "name": "Leek Duck",
-     "url": "https://leekduck.com/events/froslass-super-mega-raid-day-2027/",
-     "auto": true
-    }
-   ],
-   "status": "single",
-   "seen": "2026-12-17"
   },
   {
    "id": "w-choose-your-path-daydream-destinations",
@@ -1506,7 +1446,7 @@
   {
    "id": "w-save-the-date-pok-mon-go-tour-2027",
    "name": "Pokémon GO Tour 2027: Kaohsiung",
-   "place": "Kaohsiung, Taiwan (Love River Bay, Pier-2 Art Center)",
+   "place": "Kaohsiung, Taiwan",
    "area": "Asia",
    "scope": "regional",
    "start": "2027-02-19",
@@ -1517,11 +1457,6 @@
      "id": "official",
      "name": "Pokémon GO (official)",
      "url": "https://pokemongo.com/news/save-the-date-go-tour-2027/"
-    },
-    {
-     "id": "official",
-     "name": "Pokémon GO (official)",
-     "url": "https://pokemongo.com/gotour/kaohsiung/tickets"
     }
    ],
    "status": "official",
@@ -1647,48 +1582,24 @@
    "seen": "2026-12-27"
   },
   {
-   "id": "w-pokemon-observatory-tottori",
-   "name": "Pokémon Astronomical Observatory: Tottori",
-   "place": "Tottori, Japan (Tottori Prefectural Museum)",
-   "area": "Asia",
-   "scope": "regional",
-   "start": "2027-04-02",
-   "end": "2027-05-23",
+   "id": "w-january-communitydayclassic2027",
+   "name": "January Communitydayclassic2027",
+   "place": "",
+   "area": "Worldwide",
+   "scope": "global",
+   "start": "2027-01-02",
+   "end": "2027-01-02",
    "datesKnown": true,
    "sources": [
     {
-     "id": "organiser",
-     "name": "Tottori Prefecture",
-     "url": "https://www.pref.tottori.lg.jp/330279.htm"
-    },
-    {
-     "id": "serebii",
-     "name": "Serebii",
-     "url": "https://serebii.net/museums/pokemonastronomicalobservatory"
-    }
-   ],
-   "status": "corroborated",
-   "seen": "2026-12-28"
-  },
-  {
-   "id": "w-pokemon-fossil-museum-denver",
-   "name": "Pokémon Fossil Museum: Denver",
-   "place": "Denver, USA (Denver Museum of Nature & Science)",
-   "area": "Americas",
-   "scope": "regional",
-   "start": "2027-05-28",
-   "end": "",
-   "datesKnown": true,
-   "ongoing": true,
-   "sources": [
-    {
-     "id": "news",
-     "name": "Denverite",
-     "url": "https://denverite.com/2026/10/06/pokemon-fossil-denver-museum-nature-science/"
+     "id": "leekduck",
+     "name": "Leek Duck",
+     "url": "https://leekduck.com/events/january-communitydayclassic2027/",
+     "auto": true
     }
    ],
    "status": "single",
-   "seen": "2026-12-28"
+   "seen": "2026-12-27"
   }
  ]
 }

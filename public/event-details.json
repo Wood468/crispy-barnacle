@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T19:13:44.694Z",
+ "updated": "2026-12-27T20:57:29.685Z",
  "events": {
   "splash26": {
    "name": "Summer Splash (Southern Hemisphere)",
@@ -10,9 +10,9 @@
     "imageUrl": "https://lh3.googleusercontent.com/wNlWlc2KImF4pv2E5qTwSfMtnb0A8SXVv5uitCB9hNLgUg_tam2YMpIJOpKMSKw6nB6Gsig2WB5NbR8ZBhyds86qfxn4yLxIaxu9Yzrd0FE",
     "checkedFor": "Summer Splash (Southern Hemisphere)",
     "checkedAt": "2026-12-27",
-    "retrievedAt": "2026-12-27T19:13:44.694Z"
+    "retrievedAt": "2026-12-27T20:57:29.685Z"
    },
-   "updated": "2026-12-27T19:13:44.694Z",
+   "updated": "2026-12-27T20:57:29.685Z",
    "sources": [
     {
      "id": "official",
@@ -153,9 +153,9 @@
     "imageUrl": "https://lh3.googleusercontent.com/NWr8Iy0Oru3Vh0DSN--snAKL3_rCS5OV15g81-kQk-W2OJeFroCvyXLW78-HHgcmSVj0wavnVqtofEw-6rQoxfyPjY43IZLg32m6g8_1PA",
     "checkedFor": "Gone Fishing",
     "checkedAt": "2026-12-27",
-    "retrievedAt": "2026-12-27T19:13:44.694Z"
+    "retrievedAt": "2026-12-27T20:57:29.685Z"
    },
-   "updated": "2026-12-27T19:13:44.694Z",
+   "updated": "2026-12-27T20:57:29.685Z",
    "sources": [
     {
      "id": "official",
@@ -721,7 +721,7 @@
    "activities": [],
    "encounterConflicts": []
   },
-  "leekduck:go-pass-january-2027": {
+  "gopassjan": {
    "name": "GO Pass: January",
    "image": "https://lh3.googleusercontent.com/L0vnH7TDl-wSp7pOgIrIULKhTlZgaqc3F1zHcpglggLUv7ZZJ8PFFVXsM7d3YpTLd7SS20a93ctOJWrjFaSc0RAU2CEbNMP8QOqM1wDxwzKA",
    "imageProvenance": {
@@ -730,9 +730,9 @@
     "imageUrl": "https://lh3.googleusercontent.com/L0vnH7TDl-wSp7pOgIrIULKhTlZgaqc3F1zHcpglggLUv7ZZJ8PFFVXsM7d3YpTLd7SS20a93ctOJWrjFaSc0RAU2CEbNMP8QOqM1wDxwzKA",
     "checkedFor": "GO Pass: January",
     "checkedAt": "2026-12-27",
-    "retrievedAt": "2026-12-27T19:13:44.694Z"
+    "retrievedAt": "2026-12-27T20:57:29.685Z"
    },
-   "updated": "2026-12-27T19:13:44.694Z",
+   "updated": "2026-12-27T20:57:29.685Z",
    "sources": [
     {
      "id": "official",
@@ -1091,7 +1091,7 @@
    "activities": [],
    "encounterConflicts": []
   },
-  "leekduck:froslass-super-mega-raid-day-2027": {
+  "smr3": {
    "name": "Froslass Super Mega Raid Day",
    "image": "https://lh3.googleusercontent.com/ixgWLGmjHePq9E1Ogoia-oEIMRn6yFRBGXECQrRODQl0PTB0yI1uhEejhE3nyWeogSVUmpICWipiwOKgADazZaIqxFHrazfmGn-TrnPDWA",
    "imageProvenance": {
@@ -1100,9 +1100,9 @@
     "imageUrl": "https://lh3.googleusercontent.com/ixgWLGmjHePq9E1Ogoia-oEIMRn6yFRBGXECQrRODQl0PTB0yI1uhEejhE3nyWeogSVUmpICWipiwOKgADazZaIqxFHrazfmGn-TrnPDWA",
     "checkedFor": "Froslass Super Mega Raid Day",
     "checkedAt": "2026-12-27",
-    "retrievedAt": "2026-12-27T19:13:44.694Z"
+    "retrievedAt": "2026-12-27T20:57:29.685Z"
    },
-   "updated": "2026-12-27T19:13:44.694Z",
+   "updated": "2026-12-27T20:57:29.685Z",
    "sources": [
     {
      "id": "official",
@@ -1439,13 +1439,486 @@
    "pokemon": [],
    "encounters": [],
    "activities": [],
-   "encounterConflicts": [],
-   "highlights": [
+   "encounterConflicts": []
+  },
+  "tcdc27": {
+   "name": "Treecko Community Day Classic",
+   "image": "https://lh3.googleusercontent.com/F-Hiip-9hJUCLFpVKgsSWv39mb-eTsm_Yuv-uM0RcCcu9csgMndSCzZN6-pGAgsS8Rapd-6h4YQHtQ6LE2PIQ92jnRW304rHCUe5EMqOD5U",
+   "imageProvenance": {
+    "source": "Pokémon GO (official)",
+    "sourceUrl": "https://pokemongo.com/news/communitydayclassic-treecko-jan-2027/",
+    "imageUrl": "https://lh3.googleusercontent.com/F-Hiip-9hJUCLFpVKgsSWv39mb-eTsm_Yuv-uM0RcCcu9csgMndSCzZN6-pGAgsS8Rapd-6h4YQHtQ6LE2PIQ92jnRW304rHCUe5EMqOD5U",
+    "checkedFor": "Treecko Community Day Classic",
+    "checkedAt": "2026-12-27",
+    "retrievedAt": "2026-12-27T20:57:29.685Z"
+   },
+   "updated": "2026-12-27T20:57:29.685Z",
+   "sources": [
     {
-     "type": "boosted-shiny",
-     "label": "BOOSTED SHINY · Froslass"
+     "id": "official",
+     "name": "Pokémon GO (official)",
+     "trust": "official",
+     "url": "https://pokemongo.com/news/communitydayclassic-treecko-jan-2027/"
+    },
+    {
+     "id": "leekduck",
+     "name": "Leek Duck",
+     "trust": "community",
+     "url": "https://leekduck.com/events/january-communitydayclassic2027/"
     }
-   ]
+   ],
+   "fields": {
+    "bonuses": [
+     {
+      "text": "3× XP for catching Pokémon.",
+      "sources": [
+       "official"
+      ],
+      "urls": [
+       "https://pokemongo.com/news/communitydayclassic-treecko-jan-2027/"
+      ],
+      "status": "official"
+     },
+     {
+      "text": "Incense (excluding Daily Adventure Incense) activated during the event will last for three hours.",
+      "sources": [
+       "official"
+      ],
+      "urls": [
+       "https://pokemongo.com/news/communitydayclassic-treecko-jan-2027/"
+      ],
+      "status": "official"
+     },
+     {
+      "text": "Take a few snapshots during Community Day Classic for a surprise!",
+      "sources": [
+       "official",
+       "leekduck"
+      ],
+      "urls": [
+       "https://pokemongo.com/news/communitydayclassic-treecko-jan-2027/",
+       "https://leekduck.com/events/january-communitydayclassic2027/"
+      ],
+      "status": "official"
+     },
+     {
+      "text": "Lure Modules will last for one hour and may attract the featured Pokémon.*",
+      "sources": [
+       "official"
+      ],
+      "urls": [
+       "https://pokemongo.com/news/communitydayclassic-treecko-jan-2027/"
+      ],
+      "status": "official"
+     },
+     {
+      "text": "Catch 3 Treecko POSSIBLE REWARDS Treecko Max CP 451 Min CP 417 ×5 Great Ball ×5 ×2 Ultra Ball ×2 +2 ×2 Pinap Berry ×2 ×500 Stardust ×500",
+      "sources": [
+       "leekduck"
+      ],
+      "urls": [
+       "https://leekduck.com/events/january-communitydayclassic2027/"
+      ],
+      "status": "single"
+     }
+    ],
+    "featured": [
+     {
+      "text": "Treecko will appear more frequently in the wild.*",
+      "sources": [
+       "official",
+       "leekduck"
+      ],
+      "urls": [
+       "https://pokemongo.com/news/communitydayclassic-treecko-jan-2027/",
+       "https://leekduck.com/events/january-communitydayclassic2027/"
+      ],
+      "status": "official"
+     }
+    ],
+    "raids": [],
+    "eggs": [],
+    "research": [
+     {
+      "text": "For US$1.99 (or the equivalent pricing tier in your local currency), you’ll be able to access the Treecko Community Day Classic Special Research. Complete this research for even more rewards, including the following.",
+      "sources": [
+       "official"
+      ],
+      "urls": [
+       "https://pokemongo.com/news/communitydayclassic-treecko-jan-2027/"
+      ],
+      "status": "official"
+     },
+     {
+      "text": "3 encounters with Treecko that have a Special Background",
+      "sources": [
+       "official"
+      ],
+      "urls": [
+       "https://pokemongo.com/news/communitydayclassic-treecko-jan-2027/"
+      ],
+      "status": "official"
+     },
+     {
+      "text": "Additional encounters with Treecko",
+      "sources": [
+       "official"
+      ],
+      "urls": [
+       "https://pokemongo.com/news/communitydayclassic-treecko-jan-2027/"
+      ],
+      "status": "official"
+     },
+     {
+      "text": "1 Premium Battle Pass",
+      "sources": [
+       "official"
+      ],
+      "urls": [
+       "https://pokemongo.com/news/communitydayclassic-treecko-jan-2027/"
+      ],
+      "status": "official"
+     },
+     {
+      "text": "1 Rare Candy XL",
+      "sources": [
+       "official"
+      ],
+      "urls": [
+       "https://pokemongo.com/news/communitydayclassic-treecko-jan-2027/"
+      ],
+      "status": "official"
+     },
+     {
+      "text": "Stay tuned for when tickets for the Special Research go live.",
+      "sources": [
+       "official"
+      ],
+      "urls": [
+       "https://pokemongo.com/news/communitydayclassic-treecko-jan-2027/"
+      ],
+      "status": "official"
+     },
+     {
+      "text": "Don’t forget: You’re now able to purchase and gift tickets to any of your friends that you’ve achieved a Friendship level of Great Friends or higher with.*",
+      "sources": [
+       "official"
+      ],
+      "urls": [
+       "https://pokemongo.com/news/communitydayclassic-treecko-jan-2027/"
+      ],
+      "status": "official"
+     },
+     {
+      "text": "To gift a ticket, tap the Special Research ticket in the in-game shop, then tap the Gift button instead of the Buy button.**",
+      "sources": [
+       "official"
+      ],
+      "urls": [
+       "https://pokemongo.com/news/communitydayclassic-treecko-jan-2027/"
+      ],
+      "status": "official"
+     },
+     {
+      "text": "Event-themed Field Research can reward Stardust, Great Balls, Treecko encounters, and more. Some Treecko encounters may feature a Special Background.",
+      "sources": [
+       "leekduck"
+      ],
+      "urls": [
+       "https://leekduck.com/events/january-communitydayclassic2027/"
+      ],
+      "status": "single"
+     },
+     {
+      "text": "Catch 3 Treecko POSSIBLE REWARDS Treecko Max CP 451 Min CP 417 ×5 Great Ball ×5 ×2 Ultra Ball ×2 +2 ×2 Pinap Berry ×2 ×500 Stardust ×500",
+      "sources": [
+       "leekduck"
+      ],
+      "urls": [
+       "https://leekduck.com/events/january-communitydayclassic2027/"
+      ],
+      "status": "single"
+     },
+     {
+      "text": "Catch 5 Pokémon while in a Party REWARD Treecko Max CP 451 Min CP 417",
+      "sources": [
+       "leekduck"
+      ],
+      "urls": [
+       "https://leekduck.com/events/january-communitydayclassic2027/"
+      ],
+      "status": "single"
+     }
+    ],
+    "shiny": [
+     {
+      "text": "Treecko will appear more frequently in the wild. If you’re lucky, you might encounter a Shiny Treecko or one with a Special Background!",
+      "sources": [
+       "leekduck"
+      ],
+      "urls": [
+       "https://leekduck.com/events/january-communitydayclassic2027/"
+      ],
+      "status": "single"
+     },
+     {
+      "text": "You’ll have an increased chance of encountering Shiny Treecko during Community Day Classic. Shiny Treecko can evolve into Shiny Grovyle and Shiny Sceptile.",
+      "sources": [
+       "leekduck"
+      ],
+      "urls": [
+       "https://leekduck.com/events/january-communitydayclassic2027/"
+      ],
+      "status": "single"
+     }
+    ],
+    "moves": [
+     {
+      "text": "Evolve Grovyle (Treecko’s Evolution) from the beginning of the event until January 2, 2027, at 9:00 p.m. local time to get a Sceptile that knows the Charged Attack Frenzy Plant.",
+      "sources": [
+       "official",
+       "leekduck"
+      ],
+      "urls": [
+       "https://pokemongo.com/news/communitydayclassic-treecko-jan-2027/",
+       "https://leekduck.com/events/january-communitydayclassic2027/"
+      ],
+      "status": "official"
+     },
+     {
+      "text": "Trainer Battles : 100 power",
+      "sources": [
+       "official"
+      ],
+      "urls": [
+       "https://pokemongo.com/news/communitydayclassic-treecko-jan-2027/"
+      ],
+      "status": "official"
+     },
+     {
+      "text": "Gyms and raids : 100 power",
+      "sources": [
+       "official"
+      ],
+      "urls": [
+       "https://pokemongo.com/news/communitydayclassic-treecko-jan-2027/"
+      ],
+      "status": "official"
+     }
+    ],
+    "costumes": [],
+    "tickets": [
+     {
+      "text": "For US$1.99 (or the equivalent pricing tier in your local currency), you’ll be able to access the Treecko Community Day Classic Special Research. Complete this research for even more rewards, including the following.",
+      "sources": [
+       "official"
+      ],
+      "urls": [
+       "https://pokemongo.com/news/communitydayclassic-treecko-jan-2027/"
+      ],
+      "status": "official"
+     },
+     {
+      "text": "The Treecko Community Day Classic Ultra Ticket Box will be available for US$1.99 (or the equivalent pricing tier in your local currency) and includes an event ticket and five Ultra Balls!",
+      "sources": [
+       "official"
+      ],
+      "urls": [
+       "https://pokemongo.com/news/communitydayclassic-treecko-jan-2027/"
+      ],
+      "status": "official"
+     },
+     {
+      "text": "Check it out in the Pokémon GO Web Store soon!",
+      "sources": [
+       "official"
+      ],
+      "urls": [
+       "https://pokemongo.com/news/communitydayclassic-treecko-jan-2027/"
+      ],
+      "status": "official"
+     },
+     {
+      "text": "The Pokémon GO Web Store will offer an Ultra Ticket Box with a Special Research ticket and five Ultra Balls for US$1.99 (or the equivalent in your local currency).",
+      "sources": [
+       "leekduck"
+      ],
+      "urls": [
+       "https://leekduck.com/events/january-communitydayclassic2027/"
+      ],
+      "status": "single"
+     }
+    ],
+    "dates": [
+     {
+      "text": "Saturday, January 2, 2027, from 2:00 p.m. to 5:00 p.m. local time",
+      "sources": [
+       "official",
+       "leekduck"
+      ],
+      "urls": [
+       "https://pokemongo.com/news/communitydayclassic-treecko-jan-2027/",
+       "https://leekduck.com/events/january-communitydayclassic2027/"
+      ],
+      "status": "official"
+     }
+    ]
+   },
+   "conflicts": [],
+   "gaps": [
+    {
+     "field": "shiny",
+     "missingFrom": [
+      "official"
+     ]
+    }
+   ],
+   "researchTasks": [
+    {
+     "task": "Catch 3 Treecko",
+     "category": "field",
+     "rewards": [
+      {
+       "type": "encounter",
+       "quantity": 1,
+       "name": "Treecko",
+       "cpMin": 417,
+       "cpMax": 451
+      },
+      {
+       "type": "item",
+       "name": "Great Ball",
+       "quantity": 5
+      },
+      {
+       "type": "item",
+       "name": "Ultra Ball",
+       "quantity": 2
+      },
+      {
+       "type": "item",
+       "name": "Pinap Berry",
+       "quantity": 2
+      },
+      {
+       "type": "item",
+       "name": "Stardust",
+       "quantity": 500
+      }
+     ],
+     "occurrence": 1,
+     "sources": [
+      "leekduck"
+     ],
+     "sourceRefs": [
+      {
+       "id": "leekduck",
+       "name": "Leek Duck",
+       "trust": "community",
+       "url": "https://leekduck.com/events/january-communitydayclassic2027/"
+      }
+     ],
+     "status": "single",
+     "eventId": "tcdc27",
+     "eventName": "Treecko Community Day Classic",
+     "eventWindow": {
+      "start": "2027-01-02T14:00",
+      "end": "2027-01-02T17:00"
+     },
+     "checkedAt": "2026-12-27"
+    },
+    {
+     "task": "Catch 5 Pokémon while in a Party",
+     "category": "research",
+     "rewards": [
+      {
+       "type": "encounter",
+       "quantity": 1,
+       "name": "Treecko",
+       "cpMin": 417,
+       "cpMax": 451
+      }
+     ],
+     "occurrence": 1,
+     "sources": [
+      "leekduck"
+     ],
+     "sourceRefs": [
+      {
+       "id": "leekduck",
+       "name": "Leek Duck",
+       "trust": "community",
+       "url": "https://leekduck.com/events/january-communitydayclassic2027/"
+      }
+     ],
+     "status": "single",
+     "eventId": "tcdc27",
+     "eventName": "Treecko Community Day Classic",
+     "eventWindow": {
+      "start": "2027-01-02T14:00",
+      "end": "2027-01-02T17:00"
+     },
+     "checkedAt": "2026-12-27"
+    },
+    {
+     "task": "Catch 50 Pokémon",
+     "category": "research",
+     "rewards": [
+      {
+       "type": "encounter",
+       "quantity": 1,
+       "name": "Treecko",
+       "cpMin": 417,
+       "cpMax": 451
+      }
+     ],
+     "occurrence": 1,
+     "sources": [
+      "leekduck"
+     ],
+     "sourceRefs": [
+      {
+       "id": "leekduck",
+       "name": "Leek Duck",
+       "trust": "community",
+       "url": "https://leekduck.com/events/january-communitydayclassic2027/"
+      }
+     ],
+     "status": "single",
+     "eventId": "tcdc27",
+     "eventName": "Treecko Community Day Classic",
+     "eventWindow": {
+      "start": "2027-01-02T14:00",
+      "end": "2027-01-02T17:00"
+     },
+     "checkedAt": "2026-12-27"
+    }
+   ],
+   "pokemon": [
+    {
+     "key": "252:base:none",
+     "speciesId": "252",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Treecko",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Treecko"
+    }
+   ],
+   "encounters": [
+    {
+     "identityKey": "252:base:none",
+     "method": "wild",
+     "activityId": "main",
+     "access": "unknown"
+    }
+   ],
+   "activities": [],
+   "encounterConflicts": []
   },
   "newyears27": {
    "name": "New Year's 2027",
@@ -1456,9 +1929,9 @@
     "imageUrl": "https://lh3.googleusercontent.com/lrsq_PTmEK_r1yH9-VGIE6V844HtNyec7udZCW7NtHK57TiPZH-edyIO52md6FNDWxwsylzuvgdi21ueTNiG9Ms6cn4Ci5an_aCwspiKhw",
     "checkedFor": "New Year's 2027",
     "checkedAt": "2026-12-27",
-    "retrievedAt": "2026-12-27T19:13:44.694Z"
+    "retrievedAt": "2026-12-27T20:57:29.685Z"
    },
-   "updated": "2026-12-27T19:13:44.694Z",
+   "updated": "2026-12-27T20:57:29.685Z",
    "sources": [
     {
      "id": "official",
@@ -2074,9 +2547,9 @@
     "imageUrl": "https://lh3.googleusercontent.com/sZJXGjNoOv3jl5JryL0kTYFfESB9_OMRJ7EKIclRgWr1p5lBtA7vGXsj2Zh1L6wexO7wV43p9rzaQp0ynMCanCDfshlgN6G4GNr9i_WiQ4rZ",
     "checkedFor": "Chingling Hatch Day",
     "checkedAt": "2026-12-27",
-    "retrievedAt": "2026-12-27T19:13:44.694Z"
+    "retrievedAt": "2026-12-27T20:57:29.685Z"
    },
-   "updated": "2026-12-27T19:13:44.694Z",
+   "updated": "2026-12-27T20:57:29.685Z",
    "sources": [
     {
      "id": "official",
@@ -2438,9 +2911,9 @@
     "imageUrl": "https://lh3.googleusercontent.com/DeMWFKDLWkSmVTJCesyqs8nOdymfEpd9mB2nsdCZHHun8SIu8K7zjt7rFVv6KEsiLG5ntO924dy1t8ty96N31ERL4oIxzehGYmkhBrBTWQ",
     "checkedFor": "Winter Holiday",
     "checkedAt": "2026-12-27",
-    "retrievedAt": "2026-12-27T19:13:44.694Z"
+    "retrievedAt": "2026-12-27T20:57:29.685Z"
    },
-   "updated": "2026-12-27T19:13:44.694Z",
+   "updated": "2026-12-27T20:57:29.685Z",
    "sources": [
     {
      "id": "official",
@@ -3877,9 +4350,9 @@
     "imageUrl": "https://lh3.googleusercontent.com/aG9yK7gdGOfhtN-f24ejvJ5EnURdM8-aIBflBnO1Zt7iOm4sbKtMj06Duu9YO5UEh87wZMZFGhtaHkbU8CB9HS7I30hu8hXGG8DCXkTvTrEb",
     "checkedFor": "Clone Special Raid Day",
     "checkedAt": "2026-12-27",
-    "retrievedAt": "2026-12-27T19:13:44.694Z"
+    "retrievedAt": "2026-12-27T20:57:29.685Z"
    },
-   "updated": "2026-12-27T19:13:44.694Z",
+   "updated": "2026-12-27T20:57:29.685Z",
    "sources": [
     {
      "id": "official",
@@ -4269,9 +4742,9 @@
     "imageUrl": "https://lh3.googleusercontent.com/888Loq1T5DFCRDq3sK8yLv4eGMtc4A27YQ52O4aTy9epQ0jefToZtmmOWQHg_THwPQtPsj9pVyxl2rXK0Tp-7lCJII4ejpCyH862C_8ifZQ",
     "checkedFor": "Gigantamax Inteleon Max Battle Day",
     "checkedAt": "2026-12-27",
-    "retrievedAt": "2026-12-27T19:13:44.694Z"
+    "retrievedAt": "2026-12-27T20:57:29.685Z"
    },
-   "updated": "2026-12-27T19:13:44.694Z",
+   "updated": "2026-12-27T20:57:29.685Z",
    "sources": [
     {
      "id": "official",
@@ -4759,9 +5232,9 @@
     "imageUrl": "https://lh3.googleusercontent.com/9c67O7XVZjVfvANIgmgMm2lqhIXp_5UGC1sYS9TAVvhbzBsE59bsRSS6nR-DSoqylugJSXcvX6RGZvpTRUG5CiL-B1vFOyj9JO4Gq3muoAJW",
     "checkedFor": "Pokémon Champions Celebration",
     "checkedAt": "2026-12-27",
-    "retrievedAt": "2026-12-27T19:13:44.694Z"
+    "retrievedAt": "2026-12-27T20:57:29.685Z"
    },
-   "updated": "2026-12-27T19:13:44.694Z",
+   "updated": "2026-12-27T20:57:29.685Z",
    "sources": [
     {
      "id": "official",
@@ -5962,9 +6435,9 @@
     "imageUrl": "https://lh3.googleusercontent.com/Xm5QFepUKlbitWVqkoEagfdpPBIe5aUjss60XUhm906VD8qBcckn4LeWbbgCf_wuVyMwbMgIeeO66cxrGEhT-niFpxq-_ASpDHP5eJDtitg",
     "checkedFor": "Tropical Paradise",
     "checkedAt": "2026-12-27",
-    "retrievedAt": "2026-12-27T19:13:44.694Z"
+    "retrievedAt": "2026-12-27T20:57:29.685Z"
    },
-   "updated": "2026-12-27T19:13:44.694Z",
+   "updated": "2026-12-27T20:57:29.685Z",
    "sources": [
     {
      "id": "official",
@@ -7250,9 +7723,9 @@
     "imageUrl": "https://lh3.googleusercontent.com/FxWwk2TaiBOgUxK6N306DVGMjaVykMUeRbWLiJUZbVLj8AtM-peHHwQXJXkxXX3biiFhJEooI2-sggHgyPsH2pGYKpYGSHkaNROajEIgtkpR",
     "checkedFor": "Choose Your Path: Daydream Destinations (December)",
     "checkedAt": "2026-12-27",
-    "retrievedAt": "2026-12-27T19:13:44.694Z"
+    "retrievedAt": "2026-12-27T20:57:29.685Z"
    },
-   "updated": "2026-12-27T19:13:44.694Z",
+   "updated": "2026-12-27T20:57:29.685Z",
    "sources": [
     {
      "id": "official",
@@ -7493,9 +7966,9 @@
     "imageUrl": "https://lh3.googleusercontent.com/mfgxi9NslcfD0zP17URCKOyJwMcOvr4gYcE4wrUcY9x39lAEulq2tk3PmP5y4Y0Eyw3rStlot29OuCgzXE7cp2uLTjWAw3ubXkeV-uianA0",
     "checkedFor": "GO Pass: December",
     "checkedAt": "2026-12-27",
-    "retrievedAt": "2026-12-27T19:13:44.694Z"
+    "retrievedAt": "2026-12-27T20:57:29.685Z"
    },
-   "updated": "2026-12-27T19:13:44.694Z",
+   "updated": "2026-12-27T20:57:29.685Z",
    "sources": [
     {
      "id": "official",
@@ -8877,9 +9350,9 @@
     "imageUrl": "https://lh3.googleusercontent.com/U20hOVDIiWk8lDJuVvR9R_xUJyzaeFnc7cgploqPDPd_mmekMRr-Dg0S3wcKbrTg9rUr3ncm7jOBjiTBr-usJM6vXVY9CTIk8JFZC9vjDQ",
     "checkedFor": "December Community Day",
     "checkedAt": "2026-12-27",
-    "retrievedAt": "2026-12-27T19:13:44.694Z"
+    "retrievedAt": "2026-12-27T20:57:29.685Z"
    },
-   "updated": "2026-12-27T19:13:44.694Z",
+   "updated": "2026-12-27T20:57:29.685Z",
    "sources": [
     {
      "id": "official",
@@ -9961,9 +10434,9 @@
     "imageUrl": "https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-12-01-season-25-daydream-destinations/season-25-daydream-destinations.jpg",
     "checkedFor": "Daydream Destinations",
     "checkedAt": "2026-12-27",
-    "retrievedAt": "2026-12-27T19:13:44.694Z"
+    "retrievedAt": "2026-12-27T20:57:29.685Z"
    },
-   "updated": "2026-12-27T19:13:44.694Z",
+   "updated": "2026-12-27T20:57:29.685Z",
    "sources": [
     {
      "id": "leekduck",
@@ -10905,9 +11378,9 @@
     "imageUrl": "https://cdn.leekduck.com/assets/img/events/article-images/2027/2027-02-27-pokemon-go-tour-alola-global-2027/pokemon-go-tour-alola-global-2027.jpg",
     "checkedFor": "Pokémon GO Tour: Alola - Global 2027",
     "checkedAt": "2026-12-27",
-    "retrievedAt": "2026-12-27T19:13:44.694Z"
+    "retrievedAt": "2026-12-27T20:57:29.685Z"
    },
-   "updated": "2026-12-27T19:13:44.694Z",
+   "updated": "2026-12-27T20:57:29.685Z",
    "sources": [
     {
      "id": "leekduck",
@@ -11957,7 +12430,7 @@
    "name": "Holiday Gift Timed Research",
    "image": null,
    "imageProvenance": null,
-   "updated": "2026-12-27T19:13:44.694Z",
+   "updated": "2026-12-27T20:57:29.685Z",
    "sources": [
     {
      "id": "leekduck",
@@ -12022,7 +12495,7 @@
    "name": "Dynamax Magikarp during Max Monday",
    "image": null,
    "imageProvenance": null,
-   "updated": "2026-12-27T19:13:44.694Z",
+   "updated": "2026-12-27T20:57:29.685Z",
    "sources": [
     {
      "id": "leekduck",
@@ -12127,7 +12600,7 @@
    "name": "Lugia in 5-star Raid Battles",
    "image": null,
    "imageProvenance": null,
-   "updated": "2026-12-27T19:13:44.694Z",
+   "updated": "2026-12-27T20:57:29.685Z",
    "sources": [
     {
      "id": "leekduck",
@@ -12244,7 +12717,7 @@
    "name": "Mega Glalie in Mega Raids",
    "image": null,
    "imageProvenance": null,
-   "updated": "2026-12-27T19:13:44.694Z",
+   "updated": "2026-12-27T20:57:29.685Z",
    "sources": [
     {
      "id": "leekduck",
@@ -12351,7 +12824,7 @@
    "name": "Tornadus (Therian Forme), Thundurus (Therian Forme), and Landorus (Therian Forme) Raid Hour",
    "image": null,
    "imageProvenance": null,
-   "updated": "2026-12-27T19:13:44.694Z",
+   "updated": "2026-12-27T20:57:29.685Z",
    "sources": [
     {
      "id": "leekduck",
@@ -12384,7 +12857,7 @@
    "name": "Plusle and Minun Spotlight Hour",
    "image": null,
    "imageProvenance": null,
-   "updated": "2026-12-27T19:13:44.694Z",
+   "updated": "2026-12-27T20:57:29.685Z",
    "sources": [
     {
      "id": "leekduck",
@@ -12473,9 +12946,9 @@
     "imageUrl": "https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-11-17-duolingo-timed-research-2026/duolingo-timed-research-2026.jpg",
     "checkedFor": "Duolingo Timed Research",
     "checkedAt": "2026-12-27",
-    "retrievedAt": "2026-12-27T19:13:44.694Z"
+    "retrievedAt": "2026-12-27T20:57:29.685Z"
    },
-   "updated": "2026-12-27T19:13:44.694Z",
+   "updated": "2026-12-27T20:57:29.685Z",
    "sources": [
     {
      "id": "leekduck",
@@ -12585,315 +13058,11 @@
    "activities": [],
    "encounterConflicts": []
   },
-  "leekduck:january-communitydayclassic2027": {
-   "name": "Treecko Community Day Classic",
-   "image": "https://cdn.leekduck.com/assets/img/events/article-images/2027/2027-01-02-january-communitydayclassic2027/treecko-community-day-classic.jpg",
-   "imageProvenance": {
-    "source": "Leek Duck",
-    "sourceUrl": "https://leekduck.com/events/january-communitydayclassic2027/",
-    "imageUrl": "https://cdn.leekduck.com/assets/img/events/article-images/2027/2027-01-02-january-communitydayclassic2027/treecko-community-day-classic.jpg",
-    "checkedFor": "Treecko Community Day Classic",
-    "checkedAt": "2026-12-27",
-    "retrievedAt": "2026-12-27T19:13:44.694Z"
-   },
-   "updated": "2026-12-27T19:13:44.694Z",
-   "sources": [
-    {
-     "id": "leekduck",
-     "name": "Leek Duck",
-     "trust": "community",
-     "url": "https://leekduck.com/events/january-communitydayclassic2027/"
-    }
-   ],
-   "fields": {
-    "bonuses": [
-     {
-      "text": "Take a few snapshots during Community Day Classic for a surprise!",
-      "sources": [
-       "leekduck"
-      ],
-      "urls": [
-       "https://leekduck.com/events/january-communitydayclassic2027/"
-      ],
-      "status": "single"
-     },
-     {
-      "text": "Catch 3 Treecko POSSIBLE REWARDS Treecko Max CP 451 Min CP 417 ×5 Great Ball ×5 ×2 Ultra Ball ×2 +2 ×2 Pinap Berry ×2 ×500 Stardust ×500",
-      "sources": [
-       "leekduck"
-      ],
-      "urls": [
-       "https://leekduck.com/events/january-communitydayclassic2027/"
-      ],
-      "status": "single"
-     }
-    ],
-    "featured": [
-     {
-      "text": "Treecko will appear more frequently in the wild. If you’re lucky, you might encounter a Shiny Treecko or one with a Special Background!",
-      "sources": [
-       "leekduck"
-      ],
-      "urls": [
-       "https://leekduck.com/events/january-communitydayclassic2027/"
-      ],
-      "status": "single"
-     }
-    ],
-    "raids": [],
-    "eggs": [],
-    "research": [
-     {
-      "text": "Event-themed Field Research can reward Stardust, Great Balls, Treecko encounters, and more. Some Treecko encounters may feature a Special Background.",
-      "sources": [
-       "leekduck"
-      ],
-      "urls": [
-       "https://leekduck.com/events/january-communitydayclassic2027/"
-      ],
-      "status": "single"
-     },
-     {
-      "text": "Catch 3 Treecko POSSIBLE REWARDS Treecko Max CP 451 Min CP 417 ×5 Great Ball ×5 ×2 Ultra Ball ×2 +2 ×2 Pinap Berry ×2 ×500 Stardust ×500",
-      "sources": [
-       "leekduck"
-      ],
-      "urls": [
-       "https://leekduck.com/events/january-communitydayclassic2027/"
-      ],
-      "status": "single"
-     },
-     {
-      "text": "Catch 5 Pokémon while in a Party REWARD Treecko Max CP 451 Min CP 417",
-      "sources": [
-       "leekduck"
-      ],
-      "urls": [
-       "https://leekduck.com/events/january-communitydayclassic2027/"
-      ],
-      "status": "single"
-     }
-    ],
-    "shiny": [
-     {
-      "text": "Treecko will appear more frequently in the wild. If you’re lucky, you might encounter a Shiny Treecko or one with a Special Background!",
-      "sources": [
-       "leekduck"
-      ],
-      "urls": [
-       "https://leekduck.com/events/january-communitydayclassic2027/"
-      ],
-      "status": "single"
-     },
-     {
-      "text": "You’ll have an increased chance of encountering Shiny Treecko during Community Day Classic. Shiny Treecko can evolve into Shiny Grovyle and Shiny Sceptile.",
-      "sources": [
-       "leekduck"
-      ],
-      "urls": [
-       "https://leekduck.com/events/january-communitydayclassic2027/"
-      ],
-      "status": "single"
-     }
-    ],
-    "moves": [
-     {
-      "text": "Evolve Grovyle (Treecko’s Evolution) during the event or up to four hours afterward to get a Sceptile that knows the Charged Attack Frenzy Plant. The evolution window ends at 9:00 p.m. local time .",
-      "sources": [
-       "leekduck"
-      ],
-      "urls": [
-       "https://leekduck.com/events/january-communitydayclassic2027/"
-      ],
-      "status": "single"
-     }
-    ],
-    "costumes": [],
-    "tickets": [
-     {
-      "text": "The Pokémon GO Web Store will offer an Ultra Ticket Box with a Special Research ticket and five Ultra Balls for US$1.99 (or the equivalent in your local currency).",
-      "sources": [
-       "leekduck"
-      ],
-      "urls": [
-       "https://leekduck.com/events/january-communitydayclassic2027/"
-      ],
-      "status": "single"
-     }
-    ],
-    "dates": [
-     {
-      "text": "The event takes place on Saturday, January 2, 2027, from 2:00 p.m. to 5:00 p.m. local time .",
-      "sources": [
-       "leekduck"
-      ],
-      "urls": [
-       "https://leekduck.com/events/january-communitydayclassic2027/"
-      ],
-      "status": "single"
-     }
-    ]
-   },
-   "conflicts": [],
-   "gaps": [],
-   "researchTasks": [
-    {
-     "task": "Catch 3 Treecko",
-     "category": "field",
-     "rewards": [
-      {
-       "type": "encounter",
-       "quantity": 1,
-       "name": "Treecko",
-       "cpMin": 417,
-       "cpMax": 451
-      },
-      {
-       "type": "item",
-       "name": "Great Ball",
-       "quantity": 5
-      },
-      {
-       "type": "item",
-       "name": "Ultra Ball",
-       "quantity": 2
-      },
-      {
-       "type": "item",
-       "name": "Pinap Berry",
-       "quantity": 2
-      },
-      {
-       "type": "item",
-       "name": "Stardust",
-       "quantity": 500
-      }
-     ],
-     "occurrence": 1,
-     "sources": [
-      "leekduck"
-     ],
-     "sourceRefs": [
-      {
-       "id": "leekduck",
-       "name": "Leek Duck",
-       "trust": "community",
-       "url": "https://leekduck.com/events/january-communitydayclassic2027/"
-      }
-     ],
-     "status": "single",
-     "eventId": "leekduck:january-communitydayclassic2027",
-     "eventName": "Treecko Community Day Classic",
-     "eventWindow": {
-      "start": "2027-01-02T14:00:00.000",
-      "end": "2027-01-02T17:00:00.000"
-     },
-     "checkedAt": "2026-12-27"
-    },
-    {
-     "task": "Catch 5 Pokémon while in a Party",
-     "category": "research",
-     "rewards": [
-      {
-       "type": "encounter",
-       "quantity": 1,
-       "name": "Treecko",
-       "cpMin": 417,
-       "cpMax": 451
-      }
-     ],
-     "occurrence": 1,
-     "sources": [
-      "leekduck"
-     ],
-     "sourceRefs": [
-      {
-       "id": "leekduck",
-       "name": "Leek Duck",
-       "trust": "community",
-       "url": "https://leekduck.com/events/january-communitydayclassic2027/"
-      }
-     ],
-     "status": "single",
-     "eventId": "leekduck:january-communitydayclassic2027",
-     "eventName": "Treecko Community Day Classic",
-     "eventWindow": {
-      "start": "2027-01-02T14:00:00.000",
-      "end": "2027-01-02T17:00:00.000"
-     },
-     "checkedAt": "2026-12-27"
-    },
-    {
-     "task": "Catch 50 Pokémon",
-     "category": "research",
-     "rewards": [
-      {
-       "type": "encounter",
-       "quantity": 1,
-       "name": "Treecko",
-       "cpMin": 417,
-       "cpMax": 451
-      }
-     ],
-     "occurrence": 1,
-     "sources": [
-      "leekduck"
-     ],
-     "sourceRefs": [
-      {
-       "id": "leekduck",
-       "name": "Leek Duck",
-       "trust": "community",
-       "url": "https://leekduck.com/events/january-communitydayclassic2027/"
-      }
-     ],
-     "status": "single",
-     "eventId": "leekduck:january-communitydayclassic2027",
-     "eventName": "Treecko Community Day Classic",
-     "eventWindow": {
-      "start": "2027-01-02T14:00:00.000",
-      "end": "2027-01-02T17:00:00.000"
-     },
-     "checkedAt": "2026-12-27"
-    }
-   ],
-   "pokemon": [
-    {
-     "key": "252:base:none",
-     "speciesId": "252",
-     "formId": null,
-     "costumeId": null,
-     "shiny": "unknown",
-     "assetKey": null,
-     "name": "Treecko",
-     "label": null,
-     "debut": null,
-     "boostedShiny": null,
-     "collectionName": "Treecko"
-    }
-   ],
-   "encounters": [
-    {
-     "identityKey": "252:base:none",
-     "method": "wild",
-     "activityId": "main",
-     "access": "unknown"
-    }
-   ],
-   "activities": [],
-   "encounterConflicts": [],
-   "highlights": [
-    {
-     "type": "boosted-shiny",
-     "label": "BOOSTED SHINY · Treecko"
-    }
-   ]
-  },
   "leekduck:earn-xp-every-day": {
    "name": "Earn XP Every Day",
    "image": null,
    "imageProvenance": null,
-   "updated": "2026-12-27T19:13:44.694Z",
+   "updated": "2026-12-27T20:57:29.685Z",
    "sources": [
     {
      "id": "leekduck",
@@ -12926,7 +13095,7 @@
    "name": "Dynamax Roggenrola during Max Monday",
    "image": null,
    "imageProvenance": null,
-   "updated": "2026-12-27T19:13:44.694Z",
+   "updated": "2026-12-27T20:57:29.685Z",
    "sources": [
     {
      "id": "leekduck",
@@ -13021,7 +13190,7 @@
    "name": "Shadow Dialga in Shadow Raids",
    "image": null,
    "imageProvenance": null,
-   "updated": "2026-12-27T19:13:44.694Z",
+   "updated": "2026-12-27T20:57:29.685Z",
    "sources": [
     {
      "id": "leekduck",
@@ -13108,7 +13277,7 @@
    "name": "Mega Falinks in Mega Raids",
    "image": null,
    "imageProvenance": null,
-   "updated": "2026-12-27T19:13:44.694Z",
+   "updated": "2026-12-27T20:57:29.685Z",
    "sources": [
     {
      "id": "leekduck",
@@ -13215,7 +13384,7 @@
    "name": "Tornadus, Thundurus, and Landorus (Therian Formes) in 5-star Raid Battles",
    "image": null,
    "imageProvenance": null,
-   "updated": "2026-12-27T19:13:44.694Z",
+   "updated": "2026-12-27T20:57:29.685Z",
    "sources": [
     {
      "id": "leekduck",
@@ -13400,7 +13569,7 @@
    "name": "Mega Latios Raid Hour",
    "image": null,
    "imageProvenance": null,
-   "updated": "2026-12-27T19:13:44.694Z",
+   "updated": "2026-12-27T20:57:29.685Z",
    "sources": [
     {
      "id": "leekduck",
@@ -13455,7 +13624,7 @@
    "name": "Machop Spotlight Hour",
    "image": null,
    "imageProvenance": null,
-   "updated": "2026-12-27T19:13:44.694Z",
+   "updated": "2026-12-27T20:57:29.685Z",
    "sources": [
     {
      "id": "leekduck",
@@ -13516,7 +13685,7 @@
    "activities": [],
    "encounterConflicts": []
   },
-  "leekduck:winter-marathon-warming-up-2027": {
+  "winter27": {
    "name": "Winter Marathon: Warming Up",
    "image": "https://cdn.leekduck.com/assets/img/events/article-images/2027/2027-01-05-winter-marathon-warming-up-2027/winter-marathon-warming-up-2027.jpg",
    "imageProvenance": {
@@ -13525,9 +13694,9 @@
     "imageUrl": "https://cdn.leekduck.com/assets/img/events/article-images/2027/2027-01-05-winter-marathon-warming-up-2027/winter-marathon-warming-up-2027.jpg",
     "checkedFor": "Winter Marathon: Warming Up",
     "checkedAt": "2026-12-27",
-    "retrievedAt": "2026-12-27T19:13:44.694Z"
+    "retrievedAt": "2026-12-27T20:57:29.685Z"
    },
-   "updated": "2026-12-27T19:13:44.694Z",
+   "updated": "2026-12-27T20:57:29.685Z",
    "sources": [
     {
      "id": "leekduck",
@@ -13913,7 +14082,7 @@
    "name": "Dynamax Slowpoke during Max Monday",
    "image": null,
    "imageProvenance": null,
-   "updated": "2026-12-27T19:13:44.694Z",
+   "updated": "2026-12-27T20:57:29.685Z",
    "sources": [
     {
      "id": "leekduck",
@@ -14008,7 +14177,7 @@
    "name": "Mega Latios in Mega Raids",
    "image": null,
    "imageProvenance": null,
-   "updated": "2026-12-27T19:13:44.694Z",
+   "updated": "2026-12-27T20:57:29.685Z",
    "sources": [
     {
      "id": "leekduck",
@@ -14115,7 +14284,7 @@
    "name": "Mega Latias Raid Hour",
    "image": null,
    "imageProvenance": null,
-   "updated": "2026-12-27T19:13:44.694Z",
+   "updated": "2026-12-27T20:57:29.685Z",
    "sources": [
     {
      "id": "leekduck",
@@ -14170,7 +14339,7 @@
    "name": "Shroomish Spotlight Hour",
    "image": null,
    "imageProvenance": null,
-   "updated": "2026-12-27T19:13:44.694Z",
+   "updated": "2026-12-27T20:57:29.685Z",
    "sources": [
     {
      "id": "leekduck",
@@ -14240,9 +14409,9 @@
     "imageUrl": "https://cdn.leekduck.com/assets/img/events/pokemon-x-adidas-2026.jpg",
     "checkedFor": "adidas × Pokémon Timed Research",
     "checkedAt": "2026-12-27",
-    "retrievedAt": "2026-12-27T19:13:44.694Z"
+    "retrievedAt": "2026-12-27T20:57:29.685Z"
    },
-   "updated": "2026-12-27T19:13:44.694Z",
+   "updated": "2026-12-27T20:57:29.685Z",
    "sources": [
     {
      "id": "leekduck",
@@ -14353,9 +14522,9 @@
     "imageUrl": "https://cdn.leekduck.com/assets/img/events/article-images/2027/2027-01-16-january-communityday2027/charcadet-community-day.jpg",
     "checkedFor": "Charcadet Community Day",
     "checkedAt": "2026-12-27",
-    "retrievedAt": "2026-12-27T19:13:44.694Z"
+    "retrievedAt": "2026-12-27T20:57:29.685Z"
    },
-   "updated": "2026-12-27T19:13:44.694Z",
+   "updated": "2026-12-27T20:57:29.685Z",
    "sources": [
     {
      "id": "leekduck",
@@ -14707,9 +14876,9 @@
     "imageUrl": "https://cdn.leekduck.com/assets/img/events/article-images/2027/2027-01-17-gigantamax-inteleon-max-battle-day-makeup/gigantamax-inteleon-max-battle-day-makeup.jpg",
     "checkedFor": "[Makeup] Gigantamax Inteleon Max Battle Day",
     "checkedAt": "2026-12-27",
-    "retrievedAt": "2026-12-27T19:13:44.694Z"
+    "retrievedAt": "2026-12-27T20:57:29.685Z"
    },
-   "updated": "2026-12-27T19:13:44.694Z",
+   "updated": "2026-12-27T20:57:29.685Z",
    "sources": [
     {
      "id": "leekduck",
@@ -14858,7 +15027,7 @@
    "name": "Choose Your Path: Daydream Destinations (January 12, 2027)",
    "image": null,
    "imageProvenance": null,
-   "updated": "2026-12-27T19:13:44.694Z",
+   "updated": "2026-12-27T20:57:29.685Z",
    "sources": [
     {
      "id": "leekduck",
@@ -14902,7 +15071,7 @@
    "name": "Dynamax Mareanie during Max Monday",
    "image": null,
    "imageProvenance": null,
-   "updated": "2026-12-27T19:13:44.694Z",
+   "updated": "2026-12-27T20:57:29.685Z",
    "sources": [
     {
      "id": "leekduck",
@@ -14997,7 +15166,7 @@
    "name": "Mega Latias in Mega Raids",
    "image": null,
    "imageProvenance": null,
-   "updated": "2026-12-27T19:13:44.694Z",
+   "updated": "2026-12-27T20:57:29.685Z",
    "sources": [
     {
      "id": "leekduck",
@@ -15104,7 +15273,7 @@
    "name": "Raikou, Entei, and Suicune Raid Hour",
    "image": null,
    "imageProvenance": null,
-   "updated": "2026-12-27T19:13:44.694Z",
+   "updated": "2026-12-27T20:57:29.685Z",
    "sources": [
     {
      "id": "leekduck",
@@ -15159,7 +15328,7 @@
    "name": "Goldeen, Remoraid, and Finneon Spotlight Hour",
    "image": null,
    "imageProvenance": null,
-   "updated": "2026-12-27T19:13:44.694Z",
+   "updated": "2026-12-27T20:57:29.685Z",
    "sources": [
     {
      "id": "leekduck",
@@ -15278,9 +15447,9 @@
     "imageUrl": "https://cdn.leekduck.com/assets/img/events/article-images/2027/2027-01-23-gigantamax-toxtricity-max-battle-day-2027/gigantamax-toxtricity-max-battle-day.jpg",
     "checkedFor": "Gigantamax Toxtricity Max Battle Day",
     "checkedAt": "2026-12-27",
-    "retrievedAt": "2026-12-27T19:13:44.694Z"
+    "retrievedAt": "2026-12-27T20:57:29.685Z"
    },
-   "updated": "2026-12-27T19:13:44.694Z",
+   "updated": "2026-12-27T20:57:29.685Z",
    "sources": [
     {
      "id": "leekduck",
@@ -15530,7 +15699,7 @@
    "name": "Dynamax Trapinch during Max Monday",
    "image": null,
    "imageProvenance": null,
-   "updated": "2026-12-27T19:13:44.694Z",
+   "updated": "2026-12-27T20:57:29.685Z",
    "sources": [
     {
      "id": "leekduck",
@@ -15625,7 +15794,7 @@
    "name": "Mega Mawile in Mega Raids",
    "image": null,
    "imageProvenance": null,
-   "updated": "2026-12-27T19:13:44.694Z",
+   "updated": "2026-12-27T20:57:29.685Z",
    "sources": [
     {
      "id": "leekduck",
@@ -15711,7 +15880,7 @@
    "name": "Raikou, Entei, and Suicune in 5-star Raid Battles",
    "image": null,
    "imageProvenance": null,
-   "updated": "2026-12-27T19:13:44.694Z",
+   "updated": "2026-12-27T20:57:29.685Z",
    "sources": [
     {
      "id": "leekduck",
@@ -15856,7 +16025,7 @@
    "name": "Reshiram Raid Hour",
    "image": null,
    "imageProvenance": null,
-   "updated": "2026-12-27T19:13:44.694Z",
+   "updated": "2026-12-27T20:57:29.685Z",
    "sources": [
     {
      "id": "leekduck",
@@ -15911,7 +16080,7 @@
    "name": "Stunky Spotlight Hour",
    "image": null,
    "imageProvenance": null,
-   "updated": "2026-12-27T19:13:44.694Z",
+   "updated": "2026-12-27T20:57:29.685Z",
    "sources": [
     {
      "id": "leekduck",
@@ -15976,7 +16145,7 @@
    "name": "Super Mega Raid Day",
    "image": null,
    "imageProvenance": null,
-   "updated": "2026-12-27T19:13:44.694Z",
+   "updated": "2026-12-27T20:57:29.685Z",
    "sources": [
     {
      "id": "leekduck",
@@ -16031,7 +16200,7 @@
    "name": "Choose Your Path: Daydream Destinations (January 26, 2027)",
    "image": null,
    "imageProvenance": null,
-   "updated": "2026-12-27T19:13:44.694Z",
+   "updated": "2026-12-27T20:57:29.685Z",
    "sources": [
     {
      "id": "leekduck",
@@ -16075,7 +16244,7 @@
    "name": "Shadow Palkia in Shadow Raids",
    "image": null,
    "imageProvenance": null,
-   "updated": "2026-12-27T19:13:44.694Z",
+   "updated": "2026-12-27T20:57:29.685Z",
    "sources": [
     {
      "id": "leekduck",
@@ -16140,7 +16309,7 @@
    "name": "Mega Steelix in Mega Raids",
    "image": null,
    "imageProvenance": null,
-   "updated": "2026-12-27T19:13:44.694Z",
+   "updated": "2026-12-27T20:57:29.685Z",
    "sources": [
     {
      "id": "leekduck",
@@ -16226,7 +16395,7 @@
    "name": "Reshiram in 5-star Raid Battles",
    "image": null,
    "imageProvenance": null,
-   "updated": "2026-12-27T19:13:44.694Z",
+   "updated": "2026-12-27T20:57:29.685Z",
    "sources": [
     {
      "id": "leekduck",
@@ -16333,7 +16502,7 @@
    "name": "February Community Day",
    "image": null,
    "imageProvenance": null,
-   "updated": "2026-12-27T19:13:44.694Z",
+   "updated": "2026-12-27T20:57:29.685Z",
    "sources": [
     {
      "id": "leekduck",
@@ -16377,7 +16546,7 @@
    "name": "Raid Day",
    "image": null,
    "imageProvenance": null,
-   "updated": "2026-12-27T19:13:44.694Z",
+   "updated": "2026-12-27T20:57:29.685Z",
    "sources": [
     {
      "id": "leekduck",
@@ -16427,6 +16596,2387 @@
    "encounters": [],
    "activities": [],
    "encounterConflicts": []
+  },
+  "official:pikachus-indonesia-journey-2026": {
+   "name": "Celebrate Pikachu’s Indonesia Journey with Pikachu wearing a batik shirt, Eevee, and Meltan!",
+   "researchTasks": [],
+   "updated": "2026-12-27T20:57:29.685Z",
+   "sources": [
+    {
+     "id": "official",
+     "name": "Pokémon GO (official)",
+     "trust": "official",
+     "url": "https://pokemongo.com/news/pikachus-indonesia-journey-2026/"
+    }
+   ],
+   "image": "https://lh3.googleusercontent.com/yWZX8ddRbxeq2Ct97-2ShQ5KociALS5fNZPXNmpCE9aDz4AnsvGUh4rZkHaW5surKjxRMjTCOBdS1aTPAeZ-UJ3IZJ1bAGA1on_bzY5E1A",
+   "imageProvenance": {
+    "source": "Pokémon GO (official)",
+    "sourceUrl": "https://pokemongo.com/news/pikachus-indonesia-journey-2026/",
+    "imageUrl": "https://lh3.googleusercontent.com/yWZX8ddRbxeq2Ct97-2ShQ5KociALS5fNZPXNmpCE9aDz4AnsvGUh4rZkHaW5surKjxRMjTCOBdS1aTPAeZ-UJ3IZJ1bAGA1on_bzY5E1A",
+    "checkedFor": "Celebrate Pikachu’s Indonesia Journey with Pikachu wearing a batik shirt, Eevee, and Meltan!",
+    "checkedAt": "2026-12-27",
+    "retrievedAt": "2026-12-27T20:57:29.685Z"
+   },
+   "fields": {
+    "bonuses": [
+     {
+      "text": "3× Candy for catching Pikachu or Eevee",
+      "sources": [
+       "official"
+      ],
+      "status": "official"
+     },
+     {
+      "text": "These bonuses are only available on-site at the event in Central Park Mall 1 & 2 in Jakarta.",
+      "sources": [
+       "official"
+      ],
+      "status": "official"
+     },
+     {
+      "text": "2 hour Lure Module duration",
+      "sources": [
+       "official"
+      ],
+      "status": "official"
+     },
+     {
+      "text": "Smile! You might have a surprise encounter with event-themed Pokémon when you take a snapshot during the event!",
+      "sources": [
+       "official"
+      ],
+      "status": "official"
+     },
+     {
+      "text": "Supply Balloon once an hour",
+      "sources": [
+       "official"
+      ],
+      "status": "official"
+     },
+     {
+      "text": "Increased chance of Shiny Pokémon being attracted to Lure Modules",
+      "sources": [
+       "official"
+      ],
+      "status": "official"
+     }
+    ],
+    "featured": [
+     {
+      "text": "During the event, the following Pokémon will appear in the wild.",
+      "sources": [
+       "official"
+      ],
+      "status": "official"
+     },
+     {
+      "text": "Pikachu wearing a batik shirt* Eevee* Bulbasaur* Charmander* Squirtle* Jigglypuff* Oddish* Psyduck* Snorlax* Dratini*",
+      "sources": [
+       "official"
+      ],
+      "status": "official"
+     },
+     {
+      "text": "The following Pokémon have a chance to be attracted to normal Lure Modules at the event in Central Park Mall 1 & 2 in Jakarta.",
+      "sources": [
+       "official"
+      ],
+      "status": "official"
+     },
+     {
+      "text": "Butterfree* Pidgeotto* Flying Pikachu with special balloons* Vileplume* Meowth* Victreebel* Ponyta* Slowpoke* Gengar* Krabby* Starmie*",
+      "sources": [
+       "official"
+      ],
+      "status": "official"
+     }
+    ],
+    "raids": [
+     {
+      "text": "These raids are only available on-site at the event in Central Park Mall 1 & 2 in Jakarta.",
+      "sources": [
+       "official"
+      ],
+      "status": "official"
+     },
+     {
+      "text": "Pikachu wearing a batik shirt* ** Arcanine* Exeggutor* Gyarados*",
+      "sources": [
+       "official"
+      ],
+      "status": "official"
+     }
+    ],
+    "eggs": [],
+    "research": [
+     {
+      "text": "Pikachu’s Indonesia Journey: 2026–themed Timed Research will be available from Thursday, December 10, 2026, at 10:00 a.m. to Sunday, January 3, 2027, at 11:59 p.m. local time in Indonesia. This",
+      "sources": [
+       "official"
+      ],
+      "status": "official"
+     },
+     {
+      "text": "Complete the Timed Research to earn the following rewards.",
+      "sources": [
+       "official"
+      ],
+      "status": "official"
+     },
+     {
+      "text": "Encounters with select Pokémon originally discovered in the Kanto region",
+      "sources": [
+       "official"
+      ],
+      "status": "official"
+     },
+     {
+      "text": "Encounters with Pikachu wearing a batik shirt*",
+      "sources": [
+       "official"
+      ],
+      "status": "official"
+     },
+     {
+      "text": "Encounters with Meltan",
+      "sources": [
+       "official"
+      ],
+      "status": "official"
+     },
+     {
+      "text": "Premium Battle Pass",
+      "sources": [
+       "official"
+      ],
+      "status": "official"
+     },
+     {
+      "text": "Spin PokéStops to receive event-themed Field Research tasks. Complete those research tasks for rewards and encounters with event-themed Pokémon.",
+      "sources": [
+       "official"
+      ],
+      "status": "official"
+     }
+    ],
+    "shiny": [
+     {
+      "text": "Increased chance of Shiny Pokémon being attracted to Lure Modules",
+      "sources": [
+       "official"
+      ],
+      "status": "official"
+     }
+    ],
+    "moves": [],
+    "costumes": [
+     {
+      "text": "Pikachu wearing a batik shirt* Eevee* Bulbasaur* Charmander* Squirtle* Jigglypuff* Oddish* Psyduck* Snorlax* Dratini*",
+      "sources": [
+       "official"
+      ],
+      "status": "official"
+     },
+     {
+      "text": "Encounters with Pikachu wearing a batik shirt*",
+      "sources": [
+       "official"
+      ],
+      "status": "official"
+     },
+     {
+      "text": "Pikachu wearing a batik shirt* ** Arcanine* Exeggutor* Gyarados*",
+      "sources": [
+       "official"
+      ],
+      "status": "official"
+     }
+    ],
+    "tickets": [],
+    "dates": [
+     {
+      "text": "Thursday, December 10, to Sunday, December 20, 2026, daily from 10:00 a.m. to 8:00 p.m. local time in Indonesia",
+      "sources": [
+       "official"
+      ],
+      "status": "official"
+     },
+     {
+      "text": "Pikachu’s Indonesia Journey: 2026–themed Timed Research will be available from Thursday, December 10, 2026, at 10:00 a.m. to Sunday, January 3, 2027, at 11:59 p.m. local time in Indonesia. This",
+      "sources": [
+       "official"
+      ],
+      "status": "official"
+     },
+     {
+      "text": "Event-themed raids and bonuses are waiting for you at Central Park Mall 1 & 2 in Jakarta from Thursday, December 10, to Sunday, December 20, 2026, daily from 10:00 a.m. to 8:00 p.m. local time.",
+      "sources": [
+       "official"
+      ],
+      "status": "official"
+     }
+    ],
+    "researchTasks": []
+   },
+   "pokemon": [
+    {
+     "key": "103:base:none",
+     "speciesId": "103",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Exeggutor",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Exeggutor"
+    },
+    {
+     "key": "130:base:none",
+     "speciesId": "130",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Gyarados",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Gyarados"
+    },
+    {
+     "key": "133:base:none",
+     "speciesId": "133",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Eevee",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Eevee"
+    },
+    {
+     "key": "143:base:none",
+     "speciesId": "143",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Snorlax",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Snorlax"
+    },
+    {
+     "key": "147:base:none",
+     "speciesId": "147",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Dratini",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Dratini"
+    },
+    {
+     "key": "1:base:none",
+     "speciesId": "1",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Bulbasaur",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Bulbasaur"
+    },
+    {
+     "key": "39:base:none",
+     "speciesId": "39",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Jigglypuff",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Jigglypuff"
+    },
+    {
+     "key": "43:base:none",
+     "speciesId": "43",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Oddish",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Oddish"
+    },
+    {
+     "key": "4:base:none",
+     "speciesId": "4",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Charmander",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Charmander"
+    },
+    {
+     "key": "54:base:none",
+     "speciesId": "54",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Psyduck",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Psyduck"
+    },
+    {
+     "key": "59:base:none",
+     "speciesId": "59",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Arcanine",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Arcanine"
+    },
+    {
+     "key": "7:base:none",
+     "speciesId": "7",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Squirtle",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Squirtle"
+    }
+   ],
+   "encounters": [
+    {
+     "identityKey": "103:base:none",
+     "method": "raid",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "130:base:none",
+     "method": "raid",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "59:base:none",
+     "method": "raid",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "1:base:none",
+     "method": "wild",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "133:base:none",
+     "method": "wild",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "143:base:none",
+     "method": "wild",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "147:base:none",
+     "method": "wild",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "39:base:none",
+     "method": "wild",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "4:base:none",
+     "method": "wild",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "43:base:none",
+     "method": "wild",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "54:base:none",
+     "method": "wild",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "7:base:none",
+     "method": "wild",
+     "activityId": "main",
+     "access": "unknown"
+    }
+   ],
+   "activities": [],
+   "internalValidation": {
+    "warnings": [],
+    "lifecycleDeclared": false,
+    "fields": {
+     "bonuses": [
+      {
+       "text": "3× Candy for catching Pikachu or Eevee"
+      },
+      {
+       "text": "These bonuses are only available on-site at the event in Central Park Mall 1 & 2 in Jakarta."
+      },
+      {
+       "text": "2 hour Lure Module duration"
+      },
+      {
+       "text": "Smile! You might have a surprise encounter with event-themed Pokémon when you take a snapshot during the event!"
+      },
+      {
+       "text": "Supply Balloon once an hour"
+      },
+      {
+       "text": "Increased chance of Shiny Pokémon being attracted to Lure Modules"
+      }
+     ],
+     "featured": [
+      {
+       "text": "During the event, the following Pokémon will appear in the wild."
+      },
+      {
+       "text": "Pikachu wearing a batik shirt* Eevee* Bulbasaur* Charmander* Squirtle* Jigglypuff* Oddish* Psyduck* Snorlax* Dratini*"
+      },
+      {
+       "text": "The following Pokémon have a chance to be attracted to normal Lure Modules at the event in Central Park Mall 1 & 2 in Jakarta."
+      },
+      {
+       "text": "Butterfree* Pidgeotto* Flying Pikachu with special balloons* Vileplume* Meowth* Victreebel* Ponyta* Slowpoke* Gengar* Krabby* Starmie*"
+      }
+     ],
+     "raids": [
+      {
+       "text": "These raids are only available on-site at the event in Central Park Mall 1 & 2 in Jakarta."
+      },
+      {
+       "text": "Pikachu wearing a batik shirt* ** Arcanine* Exeggutor* Gyarados*"
+      }
+     ],
+     "eggs": [],
+     "research": [
+      {
+       "text": "Pikachu’s Indonesia Journey: 2026–themed Timed Research will be available from Thursday, December 10, 2026, at 10:00 a.m. to Sunday, January 3, 2027, at 11:59 p.m. local time in Indonesia. This"
+      },
+      {
+       "text": "Complete the Timed Research to earn the following rewards."
+      },
+      {
+       "text": "Encounters with select Pokémon originally discovered in the Kanto region"
+      },
+      {
+       "text": "Encounters with Pikachu wearing a batik shirt*"
+      },
+      {
+       "text": "Encounters with Meltan"
+      },
+      {
+       "text": "Premium Battle Pass"
+      },
+      {
+       "text": "Spin PokéStops to receive event-themed Field Research tasks. Complete those research tasks for rewards and encounters with event-themed Pokémon."
+      }
+     ],
+     "shiny": [
+      {
+       "text": "Increased chance of Shiny Pokémon being attracted to Lure Modules"
+      }
+     ],
+     "moves": [],
+     "costumes": [
+      {
+       "text": "Pikachu wearing a batik shirt* Eevee* Bulbasaur* Charmander* Squirtle* Jigglypuff* Oddish* Psyduck* Snorlax* Dratini*"
+      },
+      {
+       "text": "Encounters with Pikachu wearing a batik shirt*"
+      },
+      {
+       "text": "Pikachu wearing a batik shirt* ** Arcanine* Exeggutor* Gyarados*"
+      }
+     ],
+     "tickets": [],
+     "dates": [
+      {
+       "text": "Thursday, December 10, to Sunday, December 20, 2026, daily from 10:00 a.m. to 8:00 p.m. local time in Indonesia"
+      },
+      {
+       "text": "Pikachu’s Indonesia Journey: 2026–themed Timed Research will be available from Thursday, December 10, 2026, at 10:00 a.m. to Sunday, January 3, 2027, at 11:59 p.m. local time in Indonesia. This"
+      },
+      {
+       "text": "Event-themed raids and bonuses are waiting for you at Central Park Mall 1 & 2 in Jakarta from Thursday, December 10, to Sunday, December 20, 2026, daily from 10:00 a.m. to 8:00 p.m. local time."
+      }
+     ]
+    },
+    "legacyDates": {
+     "start": "",
+     "end": ""
+    },
+    "conflicts": []
+   }
+  },
+  "official:2026_ana_blue": {
+   "name": "Celebrate the launch of the Blue Pokémon Jet: Take flight on a new adventure through the ANA and Pokémon GO partnership!",
+   "researchTasks": [],
+   "updated": "2026-12-27T20:57:29.685Z",
+   "sources": [
+    {
+     "id": "official",
+     "name": "Pokémon GO (official)",
+     "trust": "official",
+     "url": "https://pokemongo.com/news/2026_ana_blue/"
+    }
+   ],
+   "image": "https://lh3.googleusercontent.com/Jld2IxLcGvx_Pm6Zm5pz5zr6Td6kwfeN8-FrP8HKXUk1mlYRSbdAjNwvqq4VkYIuZ6c79alLPHTH0YrDF1AZX1USaSjfi1ZR1h1wUmMns40",
+   "imageProvenance": {
+    "source": "Pokémon GO (official)",
+    "sourceUrl": "https://pokemongo.com/news/2026_ana_blue/",
+    "imageUrl": "https://lh3.googleusercontent.com/Jld2IxLcGvx_Pm6Zm5pz5zr6Td6kwfeN8-FrP8HKXUk1mlYRSbdAjNwvqq4VkYIuZ6c79alLPHTH0YrDF1AZX1USaSjfi1ZR1h1wUmMns40",
+    "checkedFor": "Celebrate the launch of the Blue Pokémon Jet: Take flight on a new adventure through the ANA and Pokémon GO partnership!",
+    "checkedAt": "2026-12-27",
+    "retrievedAt": "2026-12-27T20:57:29.685Z"
+   },
+   "fields": {
+    "bonuses": [],
+    "featured": [],
+    "raids": [
+     {
+      "text": "The following Pokémon will appear in raids.",
+      "sources": [
+       "official"
+      ],
+      "status": "official"
+     },
+     {
+      "text": "Squirtle will appear with a special Blue Pokémon Jet–themed Location Background. Trainers can participate in one Raid Battle per day at each Gym.",
+      "sources": [
+       "official"
+      ],
+      "status": "official"
+     }
+    ],
+    "eggs": [],
+    "research": [],
+    "shiny": [],
+    "moves": [],
+    "costumes": [],
+    "tickets": [],
+    "dates": [
+     {
+      "text": "December 11, 2026, at 1:00 p.m. to August 31, 2027, at 8:00 p.m. Raid Battle times after the start date will follow the regular Raid Battle schedule.",
+      "sources": [
+       "official"
+      ],
+      "status": "official"
+     }
+    ],
+    "researchTasks": []
+   },
+   "pokemon": [
+    {
+     "key": "7:base:none",
+     "speciesId": "7",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Squirtle",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Squirtle"
+    }
+   ],
+   "encounters": [
+    {
+     "identityKey": "7:base:none",
+     "method": "raid",
+     "activityId": "main",
+     "access": "unknown"
+    }
+   ],
+   "activities": [],
+   "internalValidation": {
+    "warnings": [],
+    "lifecycleDeclared": false,
+    "fields": {
+     "bonuses": [],
+     "featured": [],
+     "raids": [
+      {
+       "text": "The following Pokémon will appear in raids."
+      },
+      {
+       "text": "Squirtle will appear with a special Blue Pokémon Jet–themed Location Background. Trainers can participate in one Raid Battle per day at each Gym."
+      }
+     ],
+     "eggs": [],
+     "research": [],
+     "shiny": [],
+     "moves": [],
+     "costumes": [],
+     "tickets": [],
+     "dates": [
+      {
+       "text": "December 11, 2026, at 1:00 p.m. to August 31, 2027, at 8:00 p.m. Raid Battle times after the start date will follow the regular Raid Battle schedule."
+      }
+     ]
+    },
+    "legacyDates": {
+     "start": "",
+     "end": ""
+    },
+    "conflicts": []
+   }
+  },
+  "official:pokemon-run-30-2026": {
+   "name": "Ready, set, GO! Join the Pokémon RUN 30 event near you!",
+   "researchTasks": [],
+   "updated": "2026-12-27T20:57:29.685Z",
+   "sources": [
+    {
+     "id": "official",
+     "name": "Pokémon GO (official)",
+     "trust": "official",
+     "url": "https://pokemongo.com/news/pokemon-run-30-2026/"
+    }
+   ],
+   "image": "https://lh3.googleusercontent.com/c7e36ASB48bmKd_kOL4e61NU9Y3EPaXd0xmQJldeDAa9zn-W9CSwx6Taf_ENgLcx8K7RE3yP62zaLqwkUSACC6GUcEua_kus5gsm_xoljQ",
+   "imageProvenance": {
+    "source": "Pokémon GO (official)",
+    "sourceUrl": "https://pokemongo.com/news/pokemon-run-30-2026/",
+    "imageUrl": "https://lh3.googleusercontent.com/c7e36ASB48bmKd_kOL4e61NU9Y3EPaXd0xmQJldeDAa9zn-W9CSwx6Taf_ENgLcx8K7RE3yP62zaLqwkUSACC6GUcEua_kus5gsm_xoljQ",
+    "checkedFor": "Ready, set, GO! Join the Pokémon RUN 30 event near you!",
+    "checkedAt": "2026-12-27",
+    "retrievedAt": "2026-12-27T20:57:29.685Z"
+   },
+   "fields": {
+    "bonuses": [
+     {
+      "text": "2× Incense duration (excluding Daily Adventure Incense)",
+      "sources": [
+       "official"
+      ],
+      "status": "official"
+     },
+     {
+      "text": "10× XP for spinning new PokéStops",
+      "sources": [
+       "official"
+      ],
+      "status": "official"
+     },
+     {
+      "text": "2× XP for spinning PokéStops",
+      "sources": [
+       "official"
+      ],
+      "status": "official"
+     },
+     {
+      "text": "1/2 Hatch Distance",
+      "sources": [
+       "official"
+      ],
+      "status": "official"
+     }
+    ],
+    "featured": [
+     {
+      "text": "The following Pokémon will appear more frequently in the wild.",
+      "sources": [
+       "official"
+      ],
+      "status": "official"
+     },
+     {
+      "text": "The following Pokémon will be attracted to Incense (excluding Daily Adventure Incense) during the event.",
+      "sources": [
+       "official"
+      ],
+      "status": "official"
+     }
+    ],
+    "raids": [],
+    "eggs": [],
+    "research": [
+     {
+      "text": "During the event period, Trainers can receive two event-exclusive Timed Research opportunities at no cost within the event area.",
+      "sources": [
+       "official"
+      ],
+      "status": "official"
+     },
+     {
+      "text": "<Pokémon RUN Timed Research> Timed Research rewards include the following.",
+      "sources": [
+       "official"
+      ],
+      "status": "official"
+     },
+     {
+      "text": "2,026 Stardust",
+      "sources": [
+       "official"
+      ],
+      "status": "official"
+     },
+     {
+      "text": "An encounter with Pikachu and one random first partner Pokémon",
+      "sources": [
+       "official"
+      ],
+      "status": "official"
+     },
+     {
+      "text": "This Timed Research will expire after the event ends. Be sure to complete the Timed Research tasks and claim all rewards within one day after each event concludes.",
+      "sources": [
+       "official"
+      ],
+      "status": "official"
+     },
+     {
+      "text": "<Pokémon RUN Timed Research: After the Run> Timed Research rewards include the following.",
+      "sources": [
+       "official"
+      ],
+      "status": "official"
+     },
+     {
+      "text": "1 Premium Battle Pass",
+      "sources": [
+       "official"
+      ],
+      "status": "official"
+     },
+     {
+      "text": "Be sure to complete the Timed Research tasks and claim all rewards within seven days after each event concludes.",
+      "sources": [
+       "official"
+      ],
+      "status": "official"
+     }
+    ],
+    "shiny": [],
+    "moves": [],
+    "costumes": [],
+    "tickets": [],
+    "dates": [
+     {
+      "text": "Philippines: October 3–4, 2026 / SM Mall of Asia",
+      "sources": [
+       "official"
+      ],
+      "status": "official"
+     },
+     {
+      "text": "Taiwan: -October 17–18 / 台中中央公園, Taichung Central Park -October 31 – November 1 / 高雄夢時代, Dream Mall (Kaohsiung) -November 14–15 / 新北大都會公園, New Taipei Metropolitan Park",
+      "sources": [
+       "official"
+      ],
+      "status": "official"
+     },
+     {
+      "text": "Singapore: November 7–8, 2026 / Singapore The Kallang",
+      "sources": [
+       "official"
+      ],
+      "status": "official"
+     },
+     {
+      "text": "Malaysia: November 21-22, 2026 / KLCC Plaza Petronas",
+      "sources": [
+       "official"
+      ],
+      "status": "official"
+     },
+     {
+      "text": "Indonesia: December 12–13, 2026 / GBK (Gelora Bung Karno), Jakarta",
+      "sources": [
+       "official"
+      ],
+      "status": "official"
+     },
+     {
+      "text": "Thailand: January 9–10, 2027 / The outdoor plaza in front of Central World",
+      "sources": [
+       "official"
+      ],
+      "status": "official"
+     },
+     {
+      "text": "Hong Kong: January 23–24, 2027 / 香港科學園, Science Park",
+      "sources": [
+       "official"
+      ],
+      "status": "official"
+     }
+    ],
+    "researchTasks": []
+   },
+   "internalValidation": {
+    "warnings": [],
+    "lifecycleDeclared": false,
+    "fields": {
+     "bonuses": [
+      {
+       "text": "2× Incense duration (excluding Daily Adventure Incense)"
+      },
+      {
+       "text": "10× XP for spinning new PokéStops"
+      },
+      {
+       "text": "2× XP for spinning PokéStops"
+      },
+      {
+       "text": "1/2 Hatch Distance"
+      }
+     ],
+     "featured": [
+      {
+       "text": "The following Pokémon will appear more frequently in the wild."
+      },
+      {
+       "text": "The following Pokémon will be attracted to Incense (excluding Daily Adventure Incense) during the event."
+      }
+     ],
+     "raids": [],
+     "eggs": [],
+     "research": [
+      {
+       "text": "During the event period, Trainers can receive two event-exclusive Timed Research opportunities at no cost within the event area."
+      },
+      {
+       "text": "<Pokémon RUN Timed Research> Timed Research rewards include the following."
+      },
+      {
+       "text": "2,026 Stardust"
+      },
+      {
+       "text": "An encounter with Pikachu and one random first partner Pokémon"
+      },
+      {
+       "text": "This Timed Research will expire after the event ends. Be sure to complete the Timed Research tasks and claim all rewards within one day after each event concludes."
+      },
+      {
+       "text": "<Pokémon RUN Timed Research: After the Run> Timed Research rewards include the following."
+      },
+      {
+       "text": "1 Premium Battle Pass"
+      },
+      {
+       "text": "Be sure to complete the Timed Research tasks and claim all rewards within seven days after each event concludes."
+      }
+     ],
+     "shiny": [],
+     "moves": [],
+     "costumes": [],
+     "tickets": [],
+     "dates": [
+      {
+       "text": "Philippines: October 3–4, 2026 / SM Mall of Asia"
+      },
+      {
+       "text": "Taiwan: -October 17–18 / 台中中央公園, Taichung Central Park -October 31 – November 1 / 高雄夢時代, Dream Mall (Kaohsiung) -November 14–15 / 新北大都會公園, New Taipei Metropolitan Park"
+      },
+      {
+       "text": "Singapore: November 7–8, 2026 / Singapore The Kallang"
+      },
+      {
+       "text": "Malaysia: November 21-22, 2026 / KLCC Plaza Petronas"
+      },
+      {
+       "text": "Indonesia: December 12–13, 2026 / GBK (Gelora Bung Karno), Jakarta"
+      },
+      {
+       "text": "Thailand: January 9–10, 2027 / The outdoor plaza in front of Central World"
+      },
+      {
+       "text": "Hong Kong: January 23–24, 2027 / 香港科學園, Science Park"
+      }
+     ]
+    },
+    "legacyDates": {
+     "start": "",
+     "end": ""
+    },
+    "conflicts": []
+   }
+  },
+  "official:save-the-date-go-tour-2027": {
+   "name": "Save the Date: Pokémon GO Tour 2027",
+   "researchTasks": [],
+   "updated": "2026-12-27T20:57:29.685Z",
+   "sources": [
+    {
+     "id": "official",
+     "name": "Pokémon GO (official)",
+     "trust": "official",
+     "url": "https://pokemongo.com/news/save-the-date-go-tour-2027/"
+    }
+   ],
+   "image": "https://lh3.googleusercontent.com/ZD_ZnJIVRb8a2RWD8L9wF4UR3f0fBAT2ZKk9lLB58yOlXhKOrghIstmijArGABhFlVacGQU56R514Pl0NsA9tTqEpGxbIo4D4oipystojQ",
+   "imageProvenance": {
+    "source": "Pokémon GO (official)",
+    "sourceUrl": "https://pokemongo.com/news/save-the-date-go-tour-2027/",
+    "imageUrl": "https://lh3.googleusercontent.com/ZD_ZnJIVRb8a2RWD8L9wF4UR3f0fBAT2ZKk9lLB58yOlXhKOrghIstmijArGABhFlVacGQU56R514Pl0NsA9tTqEpGxbIo4D4oipystojQ",
+    "checkedFor": "Save the Date: Pokémon GO Tour 2027",
+    "checkedAt": "2026-12-27",
+    "retrievedAt": "2026-12-27T20:57:29.685Z"
+   },
+   "fields": {
+    "bonuses": [],
+    "featured": [],
+    "raids": [],
+    "eggs": [],
+    "research": [],
+    "shiny": [],
+    "moves": [],
+    "costumes": [],
+    "tickets": [],
+    "dates": [],
+    "researchTasks": []
+   },
+   "pokemon": [],
+   "encounters": [],
+   "activities": [],
+   "internalValidation": {
+    "warnings": [],
+    "lifecycleDeclared": false,
+    "fields": {
+     "bonuses": [],
+     "featured": [],
+     "raids": [],
+     "eggs": [],
+     "research": [],
+     "shiny": [],
+     "moves": [],
+     "costumes": [],
+     "tickets": [],
+     "dates": []
+    },
+    "legacyDates": {
+     "start": "",
+     "end": ""
+    },
+    "conflicts": []
+   }
+  },
+  "official:european-space-agency-event": {
+   "name": "Pokémon GO partners with the European Space Agency",
+   "researchTasks": [],
+   "updated": "2026-12-27T20:57:29.685Z",
+   "sources": [
+    {
+     "id": "official",
+     "name": "Pokémon GO (official)",
+     "trust": "official",
+     "url": "https://pokemongo.com/news/european-space-agency-event/"
+    }
+   ],
+   "image": "https://lh3.googleusercontent.com/7CITEYsKb4CAwdYOln7q7h5K6U1cIVu2cnWRbDZtixs10PkfYfHzPn5Iz9wwbMFE3bosgBEiKnZlEZJZmGiyl-YqYRKHlIL8d7VAzR4DjA",
+   "imageProvenance": {
+    "source": "Pokémon GO (official)",
+    "sourceUrl": "https://pokemongo.com/news/european-space-agency-event/",
+    "imageUrl": "https://lh3.googleusercontent.com/7CITEYsKb4CAwdYOln7q7h5K6U1cIVu2cnWRbDZtixs10PkfYfHzPn5Iz9wwbMFE3bosgBEiKnZlEZJZmGiyl-YqYRKHlIL8d7VAzR4DjA",
+    "checkedFor": "Pokémon GO partners with the European Space Agency",
+    "checkedAt": "2026-12-27",
+    "retrievedAt": "2026-12-27T20:57:29.685Z"
+   },
+   "fields": {
+    "bonuses": [],
+    "featured": [
+     {
+      "text": "Look to the skies, Trainers! From October 4 to October 10, 2026, these event-themed Pokémon will appear more frequently around participating locations.",
+      "sources": [
+       "official"
+      ],
+      "status": "official"
+     }
+    ],
+    "raids": [],
+    "eggs": [],
+    "research": [],
+    "shiny": [],
+    "moves": [],
+    "costumes": [],
+    "tickets": [],
+    "dates": [
+     {
+      "text": "From October 4, 2026, to April 30, 2027, Trainers visiting participating science and space museums can discover special Pokémon GO gameplay inspired by the wonders of space, including encounters with Astronaut Pikachu!",
+      "sources": [
+       "official"
+      ],
+      "status": "official"
+     },
+     {
+      "text": "Look to the skies, Trainers! From October 4 to October 10, 2026, these event-themed Pokémon will appear more frequently around participating locations.",
+      "sources": [
+       "official"
+      ],
+      "status": "official"
+     },
+     {
+      "text": "All the above gameplay, excluding Location Backgrounds, will be available at the following ESA locations across Europe from October 4 to October 10, 2026.",
+      "sources": [
+       "official"
+      ],
+      "status": "official"
+     }
+    ],
+    "researchTasks": []
+   },
+   "pokemon": [
+    {
+     "key": "121:base:none",
+     "speciesId": "121",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Starmie",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Starmie"
+    },
+    {
+     "key": "25:base:none",
+     "speciesId": "25",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Pikachu",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Pikachu"
+    },
+    {
+     "key": "337:base:none",
+     "speciesId": "337",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Lunatone",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Lunatone"
+    },
+    {
+     "key": "338:base:none",
+     "speciesId": "338",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Solrock",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Solrock"
+    },
+    {
+     "key": "35:base:none",
+     "speciesId": "35",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Clefairy",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Clefairy"
+    },
+    {
+     "key": "605:base:none",
+     "speciesId": "605",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Elgyem",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Elgyem"
+    },
+    {
+     "key": "81:base:none",
+     "speciesId": "81",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Magnemite",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Magnemite"
+    },
+    {
+     "key": "824:base:none",
+     "speciesId": "824",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Blipbug",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Blipbug"
+    }
+   ],
+   "encounters": [
+    {
+     "identityKey": "121:base:none",
+     "method": "wild",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "25:base:none",
+     "method": "wild",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "337:base:none",
+     "method": "wild",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "338:base:none",
+     "method": "wild",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "35:base:none",
+     "method": "wild",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "605:base:none",
+     "method": "wild",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "81:base:none",
+     "method": "wild",
+     "activityId": "main",
+     "access": "unknown"
+    },
+    {
+     "identityKey": "824:base:none",
+     "method": "wild",
+     "activityId": "main",
+     "access": "unknown"
+    }
+   ],
+   "activities": [],
+   "internalValidation": {
+    "warnings": [],
+    "lifecycleDeclared": false,
+    "fields": {
+     "bonuses": [],
+     "featured": [
+      {
+       "text": "Look to the skies, Trainers! From October 4 to October 10, 2026, these event-themed Pokémon will appear more frequently around participating locations."
+      }
+     ],
+     "raids": [],
+     "eggs": [],
+     "research": [],
+     "shiny": [],
+     "moves": [],
+     "costumes": [],
+     "tickets": [],
+     "dates": [
+      {
+       "text": "From October 4, 2026, to April 30, 2027, Trainers visiting participating science and space museums can discover special Pokémon GO gameplay inspired by the wonders of space, including encounters with Astronaut Pikachu!"
+      },
+      {
+       "text": "Look to the skies, Trainers! From October 4 to October 10, 2026, these event-themed Pokémon will appear more frequently around participating locations."
+      },
+      {
+       "text": "All the above gameplay, excluding Location Backgrounds, will be available at the following ESA locations across Europe from October 4 to October 10, 2026."
+      }
+     ]
+    },
+    "legacyDates": {
+     "start": "",
+     "end": ""
+    },
+    "conflicts": []
+   }
+  },
+  "official:event-apac-30th-anniversary-2026": {
+   "name": "Pokémon’s 30th anniversary celebration, PokéXciting!, is the most exciting Pokémon party ever!!",
+   "researchTasks": [],
+   "updated": "2026-12-27T20:57:29.685Z",
+   "sources": [
+    {
+     "id": "official",
+     "name": "Pokémon GO (official)",
+     "trust": "official",
+     "url": "https://pokemongo.com/news/event-apac-30th-anniversary-2026/"
+    }
+   ],
+   "image": "https://lh3.googleusercontent.com/JeRu4g5duzaVNIBOkkkNArX1ciAZ1n4QaB699nrXh4wuKXgs8UV16dsizwt0Ci9q15ksRq9150vamFJK2ulbT7Gt552-2UdFy86eLUA4Ag",
+   "imageProvenance": {
+    "source": "Pokémon GO (official)",
+    "sourceUrl": "https://pokemongo.com/news/event-apac-30th-anniversary-2026/",
+    "imageUrl": "https://lh3.googleusercontent.com/JeRu4g5duzaVNIBOkkkNArX1ciAZ1n4QaB699nrXh4wuKXgs8UV16dsizwt0Ci9q15ksRq9150vamFJK2ulbT7Gt552-2UdFy86eLUA4Ag",
+    "checkedFor": "Pokémon’s 30th anniversary celebration, PokéXciting!, is the most exciting Pokémon party ever!!",
+    "checkedAt": "2026-12-27",
+    "retrievedAt": "2026-12-27T20:57:29.685Z"
+   },
+   "fields": {
+    "bonuses": [
+     {
+      "text": "5 surprise encounters in GO Snapshot per day.",
+      "sources": [
+       "official"
+      ],
+      "status": "official"
+     },
+     {
+      "text": "Bonus balloons will appear once an hour throughout the event, bringing extra supplies and goodies straight to you.",
+      "sources": [
+       "official"
+      ],
+      "status": "official"
+     }
+    ],
+    "featured": [
+     {
+      "text": "The following Pokémon will appear more frequently in the wild.",
+      "sources": [
+       "official"
+      ],
+      "status": "official"
+     },
+     {
+      "text": "The following Pokémon will be attracted to Lure Modules activated during event hours.",
+      "sources": [
+       "official"
+      ],
+      "status": "official"
+     },
+     {
+      "text": "Gengar wearing a party hat* Gyarados* Ampharos* Tyranitar* Gardevoir* Altaria* Garchomp* Rowlet* Litten* Popplio* Grookey* Scorbunny* Sobble* and more!",
+      "sources": [
+       "official"
+      ],
+      "status": "official"
+     },
+     {
+      "text": "The following Pokémon will be attracted to Incense.",
+      "sources": [
+       "official"
+      ],
+      "status": "official"
+     }
+    ],
+    "raids": [
+     {
+      "text": "The following Pokémon will appear in Gigantamax Battles.",
+      "sources": [
+       "official"
+      ],
+      "status": "official"
+     },
+     {
+      "text": "Gigantamax Venusaur* Gigantamax Charizard* Gigantamax Blastoise*",
+      "sources": [
+       "official"
+      ],
+      "status": "official"
+     },
+     {
+      "text": "If you’re lucky, you may encounter a Shiny one!",
+      "sources": [
+       "official"
+      ],
+      "status": "official"
+     }
+    ],
+    "eggs": [],
+    "research": [
+     {
+      "text": "There will be two free Timed Research opportunities available. Complete the tasks to earn rewards, including the following!",
+      "sources": [
+       "official"
+      ],
+      "status": "official"
+     },
+     {
+      "text": "Encounters with PokéXciting! Pikachu",
+      "sources": [
+       "official"
+      ],
+      "status": "official"
+     },
+     {
+      "text": "Premium Battle Pass",
+      "sources": [
+       "official"
+      ],
+      "status": "official"
+     },
+     {
+      "text": "Event sticker And more!",
+      "sources": [
+       "official"
+      ],
+      "status": "official"
+     },
+     {
+      "text": "Event-themed Field Research will be available! Complete Field Research tasks to earn rewards.",
+      "sources": [
+       "official"
+      ],
+      "status": "official"
+     }
+    ],
+    "shiny": [
+     {
+      "text": "If you’re lucky, you may encounter a Shiny one!",
+      "sources": [
+       "official"
+      ],
+      "status": "official"
+     }
+    ],
+    "moves": [],
+    "costumes": [
+     {
+      "text": "Gengar wearing a party hat* Gyarados* Ampharos* Tyranitar* Gardevoir* Altaria* Garchomp* Rowlet* Litten* Popplio* Grookey* Scorbunny* Sobble* and more!",
+      "sources": [
+       "official"
+      ],
+      "status": "official"
+     }
+    ],
+    "tickets": [],
+    "dates": [
+     {
+      "text": "10:00 a.m. to 10:00 p.m. local time for all regions.",
+      "sources": [
+       "official"
+      ],
+      "status": "official"
+     }
+    ],
+    "researchTasks": []
+   },
+   "internalValidation": {
+    "warnings": [],
+    "lifecycleDeclared": false,
+    "fields": {
+     "bonuses": [
+      {
+       "text": "5 surprise encounters in GO Snapshot per day."
+      },
+      {
+       "text": "Bonus balloons will appear once an hour throughout the event, bringing extra supplies and goodies straight to you."
+      }
+     ],
+     "featured": [
+      {
+       "text": "The following Pokémon will appear more frequently in the wild."
+      },
+      {
+       "text": "The following Pokémon will be attracted to Lure Modules activated during event hours."
+      },
+      {
+       "text": "Gengar wearing a party hat* Gyarados* Ampharos* Tyranitar* Gardevoir* Altaria* Garchomp* Rowlet* Litten* Popplio* Grookey* Scorbunny* Sobble* and more!"
+      },
+      {
+       "text": "The following Pokémon will be attracted to Incense."
+      }
+     ],
+     "raids": [
+      {
+       "text": "The following Pokémon will appear in Gigantamax Battles."
+      },
+      {
+       "text": "Gigantamax Venusaur* Gigantamax Charizard* Gigantamax Blastoise*"
+      },
+      {
+       "text": "If you’re lucky, you may encounter a Shiny one!"
+      }
+     ],
+     "eggs": [],
+     "research": [
+      {
+       "text": "There will be two free Timed Research opportunities available. Complete the tasks to earn rewards, including the following!"
+      },
+      {
+       "text": "Encounters with PokéXciting! Pikachu"
+      },
+      {
+       "text": "Premium Battle Pass"
+      },
+      {
+       "text": "Event sticker And more!"
+      },
+      {
+       "text": "Event-themed Field Research will be available! Complete Field Research tasks to earn rewards."
+      }
+     ],
+     "shiny": [
+      {
+       "text": "If you’re lucky, you may encounter a Shiny one!"
+      }
+     ],
+     "moves": [],
+     "costumes": [
+      {
+       "text": "Gengar wearing a party hat* Gyarados* Ampharos* Tyranitar* Gardevoir* Altaria* Garchomp* Rowlet* Litten* Popplio* Grookey* Scorbunny* Sobble* and more!"
+      }
+     ],
+     "tickets": [],
+     "dates": [
+      {
+       "text": "10:00 a.m. to 10:00 p.m. local time for all regions."
+      }
+     ]
+    },
+    "legacyDates": {
+     "start": "",
+     "end": ""
+    },
+    "conflicts": []
+   }
+  },
+  "official:type-null-and-silvally": {
+   "name": "Type: Null and Silvally arrive in Pokémon GO during Pokémon GO Tour: Alola!",
+   "researchTasks": [],
+   "updated": "2026-12-27T20:57:29.685Z",
+   "sources": [
+    {
+     "id": "official",
+     "name": "Pokémon GO (official)",
+     "trust": "official",
+     "url": "https://pokemongo.com/news/type-null-and-silvally/"
+    }
+   ],
+   "image": "https://lh3.googleusercontent.com/NCL1kW8htN12kfIOm8fpyJZVWEaScVG1eYlWZa9JIjGvZ2M1a51980HGsodYGV6B3jy7BW-wzrqBnYy4b4WTrnDJ7ZFvqxEqgtZkXCjK3fQ",
+   "imageProvenance": {
+    "source": "Pokémon GO (official)",
+    "sourceUrl": "https://pokemongo.com/news/type-null-and-silvally/",
+    "imageUrl": "https://lh3.googleusercontent.com/NCL1kW8htN12kfIOm8fpyJZVWEaScVG1eYlWZa9JIjGvZ2M1a51980HGsodYGV6B3jy7BW-wzrqBnYy4b4WTrnDJ7ZFvqxEqgtZkXCjK3fQ",
+    "checkedFor": "Type: Null and Silvally arrive in Pokémon GO during Pokémon GO Tour: Alola!",
+    "checkedAt": "2026-12-27",
+    "retrievedAt": "2026-12-27T20:57:29.685Z"
+   },
+   "fields": {
+    "bonuses": [],
+    "featured": [
+     {
+      "text": "Type: Null* and Silvally**, the Synthetic Pokémon, will make their Pokémon GO debuts!",
+      "sources": [
+       "official"
+      ],
+      "status": "official"
+     },
+     {
+      "text": "Type: Null will first appear in five-star raids during Pokémon GO Tour: Alola.",
+      "sources": [
+       "official"
+      ],
+      "status": "official"
+     }
+    ],
+    "raids": [],
+    "eggs": [],
+    "research": [],
+    "shiny": [],
+    "moves": [
+     {
+      "text": "Adventure Effects are powerful Pokémon attacks that can be activated outside of battle to grant temporary bonus effects to help you on your Pokémon GO adventure.",
+      "sources": [
+       "official"
+      ],
+      "status": "official"
+     },
+     {
+      "text": "Silvally’s Multi-Attack will have a new Adventure Effect, which will change based on Silvally’s current type.",
+      "sources": [
+       "official"
+      ],
+      "status": "official"
+     },
+     {
+      "text": "Plus, Multi-Attack’s Adventure Effect will strengthen your Pokémon’s attacks in raids against Ultra Beasts and Necrozma!",
+      "sources": [
+       "official"
+      ],
+      "status": "official"
+     },
+     {
+      "text": "Multi-Attack cannot be active at the same time as another Adventure Effect.",
+      "sources": [
+       "official"
+      ],
+      "status": "official"
+     },
+     {
+      "text": "^Trainers can use Stardust to activate or extend Multi-Attack’s Adventure Effect when Silvally is a Normal-type Pokémon.",
+      "sources": [
+       "official"
+      ],
+      "status": "official"
+     }
+    ],
+    "costumes": [],
+    "tickets": [],
+    "dates": [
+     {
+      "text": "During Pokémon GO Tour: Alola – Global, taking place on February 27 and 28, 2027, all Trainers will have access to Special Research featuring an encounter with Type: Null.",
+      "sources": [
+       "official"
+      ],
+      "status": "official"
+     }
+    ],
+    "researchTasks": []
+   },
+   "pokemon": [],
+   "encounters": [],
+   "activities": [],
+   "internalValidation": {
+    "warnings": [],
+    "lifecycleDeclared": false,
+    "fields": {
+     "bonuses": [],
+     "featured": [
+      {
+       "text": "Type: Null* and Silvally**, the Synthetic Pokémon, will make their Pokémon GO debuts!"
+      },
+      {
+       "text": "Type: Null will first appear in five-star raids during Pokémon GO Tour: Alola."
+      }
+     ],
+     "raids": [],
+     "eggs": [],
+     "research": [],
+     "shiny": [],
+     "moves": [
+      {
+       "text": "Adventure Effects are powerful Pokémon attacks that can be activated outside of battle to grant temporary bonus effects to help you on your Pokémon GO adventure."
+      },
+      {
+       "text": "Silvally’s Multi-Attack will have a new Adventure Effect, which will change based on Silvally’s current type."
+      },
+      {
+       "text": "Plus, Multi-Attack’s Adventure Effect will strengthen your Pokémon’s attacks in raids against Ultra Beasts and Necrozma!"
+      },
+      {
+       "text": "Multi-Attack cannot be active at the same time as another Adventure Effect."
+      },
+      {
+       "text": "^Trainers can use Stardust to activate or extend Multi-Attack’s Adventure Effect when Silvally is a Normal-type Pokémon."
+      }
+     ],
+     "costumes": [],
+     "tickets": [],
+     "dates": [
+      {
+       "text": "During Pokémon GO Tour: Alola – Global, taking place on February 27 and 28, 2027, all Trainers will have access to Special Research featuring an encounter with Type: Null."
+      }
+     ]
+    },
+    "legacyDates": {
+     "start": "",
+     "end": ""
+    },
+    "conflicts": []
+   }
+  },
+  "official:gmax-inteleon-returns": {
+   "name": "Gigantamax Inteleon returns in a special Max Battle event.",
+   "researchTasks": [],
+   "updated": "2026-12-27T20:57:29.685Z",
+   "sources": [
+    {
+     "id": "official",
+     "name": "Pokémon GO (official)",
+     "trust": "official",
+     "url": "https://pokemongo.com/news/gmax-inteleon-returns/"
+    }
+   ],
+   "image": "https://lh3.googleusercontent.com/888Loq1T5DFCRDq3sK8yLv4eGMtc4A27YQ52O4aTy9epQ0jefToZtmmOWQHg_THwPQtPsj9pVyxl2rXK0Tp-7lCJII4ejpCyH862C_8ifZQ",
+   "imageProvenance": {
+    "source": "Pokémon GO (official)",
+    "sourceUrl": "https://pokemongo.com/news/gmax-inteleon-returns/",
+    "imageUrl": "https://lh3.googleusercontent.com/888Loq1T5DFCRDq3sK8yLv4eGMtc4A27YQ52O4aTy9epQ0jefToZtmmOWQHg_THwPQtPsj9pVyxl2rXK0Tp-7lCJII4ejpCyH862C_8ifZQ",
+    "checkedFor": "Gigantamax Inteleon returns in a special Max Battle event.",
+    "checkedAt": "2026-12-27",
+    "retrievedAt": "2026-12-27T20:57:29.685Z"
+   },
+   "fields": {
+    "bonuses": [
+     {
+      "text": "The following bonuses will be active during the event.",
+      "sources": [
+       "official"
+      ],
+      "status": "official"
+     },
+     {
+      "text": "Max Particle collection limit increased to 1,600",
+      "sources": [
+       "official"
+      ],
+      "status": "official"
+     },
+     {
+      "text": "All Power Spots will host Gigantamax Battles",
+      "sources": [
+       "official"
+      ],
+      "status": "official"
+     },
+     {
+      "text": "Power Spots will refresh more frequently",
+      "sources": [
+       "official"
+      ],
+      "status": "official"
+     },
+     {
+      "text": "Additional Power Spots will be active",
+      "sources": [
+       "official"
+      ],
+      "status": "official"
+     },
+     {
+      "text": "8× Max Particles from Power Spots",
+      "sources": [
+       "official"
+      ],
+      "status": "official"
+     },
+     {
+      "text": "Up to three Special Trades for the day",
+      "sources": [
+       "official"
+      ],
+      "status": "official"
+     },
+     {
+      "text": "From January 16 at 4:00 p.m. to January 17 at 1:00 a.m. PST (GMT−8), the daily Remote Raid limit will increase from 10 to 20",
+      "sources": [
+       "official"
+      ],
+      "status": "official"
+     },
+     {
+      "text": "The following bonuses will be active on January 17, 2027, from 12:00 a.m. to 5:00 p.m. local time.",
+      "sources": [
+       "official"
+      ],
+      "status": "official"
+     },
+     {
+      "text": "2× Max Particles from exploring*",
+      "sources": [
+       "official"
+      ],
+      "status": "official"
+     },
+     {
+      "text": "1/4 Adventuring distance to receive Max Particles**",
+      "sources": [
+       "official"
+      ],
+      "status": "official"
+     }
+    ],
+    "featured": [],
+    "raids": [
+     {
+      "text": "Sunday, January 17, 2027, from 2:00 p.m. to 5:00 p.m. in the GMT+8 to GMT+14 time zones",
+      "sources": [
+       "official"
+      ],
+      "status": "official"
+     },
+     {
+      "text": "We sincerely apologize for any inconvenience our Trainers in certain regions experienced during Gigantamax Inteleon Max Battle Day .",
+      "sources": [
+       "official"
+      ],
+      "status": "official"
+     },
+     {
+      "text": "To compensate for the technical issues that occurred during this event, we’re holding a special Max Battle makeup event for affected Trainers on Sunday, January 17, 2027.",
+      "sources": [
+       "official"
+      ],
+      "status": "official"
+     },
+     {
+      "text": "Thank you for your understanding, and we appreciate your continued passion for Pokémon GO!",
+      "sources": [
+       "official"
+      ],
+      "status": "official"
+     }
+    ],
+    "eggs": [],
+    "research": [],
+    "shiny": [],
+    "moves": [],
+    "costumes": [],
+    "tickets": [],
+    "dates": [
+     {
+      "text": "Sunday, January 17, 2027, from 2:00 p.m. to 5:00 p.m. in the GMT+8 to GMT+14 time zones",
+      "sources": [
+       "official"
+      ],
+      "status": "official"
+     },
+     {
+      "text": "From January 16 at 4:00 p.m. to January 17 at 1:00 a.m. PST (GMT−8), the daily Remote Raid limit will increase from 10 to 20",
+      "sources": [
+       "official"
+      ],
+      "status": "official"
+     },
+     {
+      "text": "The following bonuses will be active on January 17, 2027, from 12:00 a.m. to 5:00 p.m. local time.",
+      "sources": [
+       "official"
+      ],
+      "status": "official"
+     }
+    ],
+    "researchTasks": []
+   },
+   "pokemon": [],
+   "encounters": [],
+   "activities": [],
+   "internalValidation": {
+    "warnings": [],
+    "lifecycleDeclared": false,
+    "fields": {
+     "bonuses": [
+      {
+       "text": "The following bonuses will be active during the event."
+      },
+      {
+       "text": "Max Particle collection limit increased to 1,600"
+      },
+      {
+       "text": "All Power Spots will host Gigantamax Battles"
+      },
+      {
+       "text": "Power Spots will refresh more frequently"
+      },
+      {
+       "text": "Additional Power Spots will be active"
+      },
+      {
+       "text": "8× Max Particles from Power Spots"
+      },
+      {
+       "text": "Up to three Special Trades for the day"
+      },
+      {
+       "text": "From January 16 at 4:00 p.m. to January 17 at 1:00 a.m. PST (GMT−8), the daily Remote Raid limit will increase from 10 to 20"
+      },
+      {
+       "text": "The following bonuses will be active on January 17, 2027, from 12:00 a.m. to 5:00 p.m. local time."
+      },
+      {
+       "text": "2× Max Particles from exploring*"
+      },
+      {
+       "text": "1/4 Adventuring distance to receive Max Particles**"
+      }
+     ],
+     "featured": [],
+     "raids": [
+      {
+       "text": "Sunday, January 17, 2027, from 2:00 p.m. to 5:00 p.m. in the GMT+8 to GMT+14 time zones"
+      },
+      {
+       "text": "We sincerely apologize for any inconvenience our Trainers in certain regions experienced during Gigantamax Inteleon Max Battle Day ."
+      },
+      {
+       "text": "To compensate for the technical issues that occurred during this event, we’re holding a special Max Battle makeup event for affected Trainers on Sunday, January 17, 2027."
+      },
+      {
+       "text": "Thank you for your understanding, and we appreciate your continued passion for Pokémon GO!"
+      }
+     ],
+     "eggs": [],
+     "research": [],
+     "shiny": [],
+     "moves": [],
+     "costumes": [],
+     "tickets": [],
+     "dates": [
+      {
+       "text": "Sunday, January 17, 2027, from 2:00 p.m. to 5:00 p.m. in the GMT+8 to GMT+14 time zones"
+      },
+      {
+       "text": "From January 16 at 4:00 p.m. to January 17 at 1:00 a.m. PST (GMT−8), the daily Remote Raid limit will increase from 10 to 20"
+      },
+      {
+       "text": "The following bonuses will be active on January 17, 2027, from 12:00 a.m. to 5:00 p.m. local time."
+      }
+     ]
+    },
+    "legacyDates": {
+     "start": "",
+     "end": ""
+    },
+    "conflicts": []
+   }
+  },
+  "official:communityday-january-2027-charcadet": {
+   "name": "January 2027 Community Day: Charcadet",
+   "researchTasks": [],
+   "updated": "2026-12-27T20:57:29.685Z",
+   "sources": [
+    {
+     "id": "official",
+     "name": "Pokémon GO (official)",
+     "trust": "official",
+     "url": "https://pokemongo.com/news/communityday-january-2027-charcadet/"
+    }
+   ],
+   "image": "https://lh3.googleusercontent.com/t9DqxYgJ-rsBUB9SJUj0J-pqPSRw9jX5cgSrKgthMoUWJdX0PqgIPmr7GnQkc0N9uCpimVoEpoJsLKkLILCk-HIvkOQ_n8tN2VEXQmTkFw",
+   "imageProvenance": {
+    "source": "Pokémon GO (official)",
+    "sourceUrl": "https://pokemongo.com/news/communityday-january-2027-charcadet/",
+    "imageUrl": "https://lh3.googleusercontent.com/t9DqxYgJ-rsBUB9SJUj0J-pqPSRw9jX5cgSrKgthMoUWJdX0PqgIPmr7GnQkc0N9uCpimVoEpoJsLKkLILCk-HIvkOQ_n8tN2VEXQmTkFw",
+    "checkedFor": "January 2027 Community Day: Charcadet",
+    "checkedAt": "2026-12-27",
+    "retrievedAt": "2026-12-27T20:57:29.685Z"
+   },
+   "fields": {
+    "bonuses": [
+     {
+      "text": "3× Stardust for catching Pokémon.",
+      "sources": [
+       "official"
+      ],
+      "status": "official"
+     },
+     {
+      "text": "2× Candy for catching Pokémon.",
+      "sources": [
+       "official"
+      ],
+      "status": "official"
+     },
+     {
+      "text": "2× chance for Trainers level 31 and up to receive Candy XL from catching Pokémon.",
+      "sources": [
+       "official"
+      ],
+      "status": "official"
+     },
+     {
+      "text": "Incense (excluding Daily Adventure Incense) activated during the event will last for three hours.",
+      "sources": [
+       "official"
+      ],
+      "status": "official"
+     },
+     {
+      "text": "Take a few snapshots during Community Day for a surprise!",
+      "sources": [
+       "official"
+      ],
+      "status": "official"
+     },
+     {
+      "text": "Lure Modules will last for one hour and may attract the featured Pokémon.**",
+      "sources": [
+       "official"
+      ],
+      "status": "official"
+     },
+     {
+      "text": "One additional Special Trade can be made for a maximum of two for the day.**",
+      "sources": [
+       "official"
+      ],
+      "status": "official"
+     },
+     {
+      "text": "Trades will require 50% less Stardust.**",
+      "sources": [
+       "official"
+      ],
+      "status": "official"
+     }
+    ],
+    "featured": [
+     {
+      "text": "Charcadet will appear more frequently in the wild.*",
+      "sources": [
+       "official"
+      ],
+      "status": "official"
+     }
+    ],
+    "raids": [],
+    "eggs": [],
+    "research": [
+     {
+      "text": "For US$1.99 (or the equivalent pricing tier in your local currency), you’ll be able to access the Charcadet Community Day Special Research. Complete this research for even more rewards, including the following.",
+      "sources": [
+       "official"
+      ],
+      "status": "official"
+     },
+     {
+      "text": "3 encounters with Charcadet that have a Special Background",
+      "sources": [
+       "official"
+      ],
+      "status": "official"
+     },
+     {
+      "text": "Additional encounters with Charcadet",
+      "sources": [
+       "official"
+      ],
+      "status": "official"
+     },
+     {
+      "text": "1 Premium Battle Pass",
+      "sources": [
+       "official"
+      ],
+      "status": "official"
+     },
+     {
+      "text": "1 Rare Candy XL",
+      "sources": [
+       "official"
+      ],
+      "status": "official"
+     },
+     {
+      "text": "Stay tuned for when tickets for the Special Research go live.",
+      "sources": [
+       "official"
+      ],
+      "status": "official"
+     },
+     {
+      "text": "Don’t forget: You’re now able to purchase and gift tickets to any of your friends that you’ve achieved a Friendship level of Great Friends or higher with.*",
+      "sources": [
+       "official"
+      ],
+      "status": "official"
+     },
+     {
+      "text": "To gift a ticket, tap the Special Research ticket in the in-game shop, then tap the Gift button instead of the Buy button.*",
+      "sources": [
+       "official"
+      ],
+      "status": "official"
+     },
+     {
+      "text": "Tickets are nonrefundable (subject to applicable law and the exceptions set forth in the Terms of Service). Please note that this Special Research will not include an in-game medal and will not feature a story.",
+      "sources": [
+       "official"
+      ],
+      "status": "official"
+     }
+    ],
+    "shiny": [],
+    "moves": [
+     {
+      "text": "Evolve Charcadet during the event or up to four hours afterwards to get either an Armarouge that knows the Charged Attack Armor Cannon or a Ceruledge that knows the Charged Attack Bitter Blade.",
+      "sources": [
+       "official"
+      ],
+      "status": "official"
+     },
+     {
+      "text": "Trainer Battles: 90 power and lowers the user’s Defense by two stages",
+      "sources": [
+       "official"
+      ],
+      "status": "official"
+     },
+     {
+      "text": "Gyms and raids: 160 power",
+      "sources": [
+       "official"
+      ],
+      "status": "official"
+     },
+     {
+      "text": "Trainer Battles: 60 power and increases the user’s Defense by one stage",
+      "sources": [
+       "official"
+      ],
+      "status": "official"
+     },
+     {
+      "text": "Gyms and raids: 75 power",
+      "sources": [
+       "official"
+      ],
+      "status": "official"
+     }
+    ],
+    "costumes": [],
+    "tickets": [
+     {
+      "text": "For US$1.99 (or the equivalent pricing tier in your local currency), you’ll be able to access the Charcadet Community Day Special Research. Complete this research for even more rewards, including the following.",
+      "sources": [
+       "official"
+      ],
+      "status": "official"
+     },
+     {
+      "text": "The Charcadet Community Day Ultra Ticket Box will be available soon for US$1.99 (or the equivalent pricing tier in your local currency) and includes an event ticket and five Ultra Balls at no additional cost!",
+      "sources": [
+       "official"
+      ],
+      "status": "official"
+     }
+    ],
+    "dates": [
+     {
+      "text": "Saturday, January 16, 2027, from 2:00 p.m. to 5:00 p.m. local time",
+      "sources": [
+       "official"
+      ],
+      "status": "official"
+     }
+    ],
+    "researchTasks": []
+   },
+   "normalizedEvent": {
+    "schemaVersion": 1,
+    "eventId": "official:communityday-january-2027-charcadet",
+    "aliases": [],
+    "family": "community-day",
+    "title": "January 2027 Community Day: Charcadet",
+    "dateText": "Saturday, January 16, 2027, from 2:00 p.m. to 5:00 p.m. local time",
+    "completeness": "partial",
+    "lifecycle": "announced",
+    "attendance": "",
+    "location": null,
+    "image": "https://lh3.googleusercontent.com/t9DqxYgJ-rsBUB9SJUj0J-pqPSRw9jX5cgSrKgthMoUWJdX0PqgIPmr7GnQkc0N9uCpimVoEpoJsLKkLILCk-HIvkOQ_n8tN2VEXQmTkFw",
+    "notes": [],
+    "internalValidation": {
+     "warnings": [],
+     "lifecycleDeclared": false,
+     "native": true,
+     "fields": {
+      "bonuses": [
+       {
+        "text": "3× Stardust for catching Pokémon."
+       },
+       {
+        "text": "2× Candy for catching Pokémon."
+       },
+       {
+        "text": "2× chance for Trainers level 31 and up to receive Candy XL from catching Pokémon."
+       },
+       {
+        "text": "Incense (excluding Daily Adventure Incense) activated during the event will last for three hours."
+       },
+       {
+        "text": "Take a few snapshots during Community Day for a surprise!"
+       },
+       {
+        "text": "Lure Modules will last for one hour and may attract the featured Pokémon.**"
+       },
+       {
+        "text": "One additional Special Trade can be made for a maximum of two for the day.**"
+       },
+       {
+        "text": "Trades will require 50% less Stardust.**"
+       }
+      ],
+      "featured": [
+       {
+        "text": "Charcadet will appear more frequently in the wild.*"
+       }
+      ],
+      "raids": [],
+      "eggs": [],
+      "research": [
+       {
+        "text": "For US$1.99 (or the equivalent pricing tier in your local currency), you’ll be able to access the Charcadet Community Day Special Research. Complete this research for even more rewards, including the following."
+       },
+       {
+        "text": "3 encounters with Charcadet that have a Special Background"
+       },
+       {
+        "text": "Additional encounters with Charcadet"
+       },
+       {
+        "text": "1 Premium Battle Pass"
+       },
+       {
+        "text": "1 Rare Candy XL"
+       },
+       {
+        "text": "Stay tuned for when tickets for the Special Research go live."
+       },
+       {
+        "text": "Don’t forget: You’re now able to purchase and gift tickets to any of your friends that you’ve achieved a Friendship level of Great Friends or higher with.*"
+       },
+       {
+        "text": "To gift a ticket, tap the Special Research ticket in the in-game shop, then tap the Gift button instead of the Buy button.*"
+       },
+       {
+        "text": "Tickets are nonrefundable (subject to applicable law and the exceptions set forth in the Terms of Service). Please note that this Special Research will not include an in-game medal and will not feature a story."
+       }
+      ],
+      "shiny": [],
+      "moves": [
+       {
+        "text": "Evolve Charcadet during the event or up to four hours afterwards to get either an Armarouge that knows the Charged Attack Armor Cannon or a Ceruledge that knows the Charged Attack Bitter Blade."
+       },
+       {
+        "text": "Trainer Battles: 90 power and lowers the user’s Defense by two stages"
+       },
+       {
+        "text": "Gyms and raids: 160 power"
+       },
+       {
+        "text": "Trainer Battles: 60 power and increases the user’s Defense by one stage"
+       },
+       {
+        "text": "Gyms and raids: 75 power"
+       }
+      ],
+      "costumes": [],
+      "tickets": [
+       {
+        "text": "For US$1.99 (or the equivalent pricing tier in your local currency), you’ll be able to access the Charcadet Community Day Special Research. Complete this research for even more rewards, including the following."
+       },
+       {
+        "text": "The Charcadet Community Day Ultra Ticket Box will be available soon for US$1.99 (or the equivalent pricing tier in your local currency) and includes an event ticket and five Ultra Balls at no additional cost!"
+       }
+      ],
+      "dates": [
+       {
+        "text": "Saturday, January 16, 2027, from 2:00 p.m. to 5:00 p.m. local time"
+       }
+      ]
+     },
+     "legacyDates": {
+      "start": "",
+      "end": ""
+     },
+     "conflicts": []
+    },
+    "schedule": {
+     "start": "2027-01-16T14:00",
+     "end": "2027-01-16T17:00",
+     "timeBasis": "player-local"
+    },
+    "activities": [],
+    "bonuses": [
+     "3× Stardust for catching Pokémon.",
+     "2× Candy for catching Pokémon.",
+     "2× chance for Trainers level 31 and up to receive Candy XL from catching Pokémon.",
+     "Incense (excluding Daily Adventure Incense) activated during the event will last for three hours.",
+     "Take a few snapshots during Community Day for a surprise!",
+     "Lure Modules will last for one hour and may attract the featured Pokémon.**",
+     "One additional Special Trade can be made for a maximum of two for the day.**",
+     "Trades will require 50% less Stardust.**"
+    ],
+    "research": [],
+    "passes": [],
+    "tickets": [
+     "For US$1.99 (or the equivalent pricing tier in your local currency), you’ll be able to access the Charcadet Community Day Special Research. Complete this research for even more rewards, including the following.",
+     "The Charcadet Community Day Ultra Ticket Box will be available soon for US$1.99 (or the equivalent pricing tier in your local currency) and includes an event ticket and five Ultra Balls at no additional cost!"
+    ],
+    "sources": [
+     {
+      "id": "official",
+      "name": "Pokémon GO (official)",
+      "trust": "official",
+      "url": "https://pokemongo.com/news/communityday-january-2027-charcadet/"
+     }
+    ],
+    "pokemon": [],
+    "encounters": [],
+    "groups": {}
+   },
+   "pokemon": [],
+   "encounters": [],
+   "activities": [],
+   "internalValidation": {
+    "warnings": [],
+    "lifecycleDeclared": false,
+    "fields": {
+     "bonuses": [
+      {
+       "text": "3× Stardust for catching Pokémon."
+      },
+      {
+       "text": "2× Candy for catching Pokémon."
+      },
+      {
+       "text": "2× chance for Trainers level 31 and up to receive Candy XL from catching Pokémon."
+      },
+      {
+       "text": "Incense (excluding Daily Adventure Incense) activated during the event will last for three hours."
+      },
+      {
+       "text": "Take a few snapshots during Community Day for a surprise!"
+      },
+      {
+       "text": "Lure Modules will last for one hour and may attract the featured Pokémon.**"
+      },
+      {
+       "text": "One additional Special Trade can be made for a maximum of two for the day.**"
+      },
+      {
+       "text": "Trades will require 50% less Stardust.**"
+      }
+     ],
+     "featured": [
+      {
+       "text": "Charcadet will appear more frequently in the wild.*"
+      }
+     ],
+     "raids": [],
+     "eggs": [],
+     "research": [
+      {
+       "text": "For US$1.99 (or the equivalent pricing tier in your local currency), you’ll be able to access the Charcadet Community Day Special Research. Complete this research for even more rewards, including the following."
+      },
+      {
+       "text": "3 encounters with Charcadet that have a Special Background"
+      },
+      {
+       "text": "Additional encounters with Charcadet"
+      },
+      {
+       "text": "1 Premium Battle Pass"
+      },
+      {
+       "text": "1 Rare Candy XL"
+      },
+      {
+       "text": "Stay tuned for when tickets for the Special Research go live."
+      },
+      {
+       "text": "Don’t forget: You’re now able to purchase and gift tickets to any of your friends that you’ve achieved a Friendship level of Great Friends or higher with.*"
+      },
+      {
+       "text": "To gift a ticket, tap the Special Research ticket in the in-game shop, then tap the Gift button instead of the Buy button.*"
+      },
+      {
+       "text": "Tickets are nonrefundable (subject to applicable law and the exceptions set forth in the Terms of Service). Please note that this Special Research will not include an in-game medal and will not feature a story."
+      }
+     ],
+     "shiny": [],
+     "moves": [
+      {
+       "text": "Evolve Charcadet during the event or up to four hours afterwards to get either an Armarouge that knows the Charged Attack Armor Cannon or a Ceruledge that knows the Charged Attack Bitter Blade."
+      },
+      {
+       "text": "Trainer Battles: 90 power and lowers the user’s Defense by two stages"
+      },
+      {
+       "text": "Gyms and raids: 160 power"
+      },
+      {
+       "text": "Trainer Battles: 60 power and increases the user’s Defense by one stage"
+      },
+      {
+       "text": "Gyms and raids: 75 power"
+      }
+     ],
+     "costumes": [],
+     "tickets": [
+      {
+       "text": "For US$1.99 (or the equivalent pricing tier in your local currency), you’ll be able to access the Charcadet Community Day Special Research. Complete this research for even more rewards, including the following."
+      },
+      {
+       "text": "The Charcadet Community Day Ultra Ticket Box will be available soon for US$1.99 (or the equivalent pricing tier in your local currency) and includes an event ticket and five Ultra Balls at no additional cost!"
+      }
+     ],
+     "dates": [
+      {
+       "text": "Saturday, January 16, 2027, from 2:00 p.m. to 5:00 p.m. local time"
+      }
+     ]
+    },
+    "legacyDates": {
+     "start": "",
+     "end": ""
+    },
+    "conflicts": []
+   }
   },
   "leekduck:pokemon-go-tour-alola-kaohsiung-2027": {
    "name": "Pokémon GO Tour: Alola - Kaohsiung 2027",
@@ -17341,2803 +19891,6 @@
    ],
    "activities": [],
    "encounterConflicts": []
-  },
-  "official:pikachus-indonesia-journey-2026": {
-   "name": "Celebrate Pikachu’s Indonesia Journey with Pikachu wearing a batik shirt, Eevee, and Meltan!",
-   "researchTasks": [],
-   "updated": "2026-12-27T19:13:44.694Z",
-   "sources": [
-    {
-     "id": "official",
-     "name": "Pokémon GO (official)",
-     "trust": "official",
-     "url": "https://pokemongo.com/news/pikachus-indonesia-journey-2026/"
-    }
-   ],
-   "image": "https://lh3.googleusercontent.com/yWZX8ddRbxeq2Ct97-2ShQ5KociALS5fNZPXNmpCE9aDz4AnsvGUh4rZkHaW5surKjxRMjTCOBdS1aTPAeZ-UJ3IZJ1bAGA1on_bzY5E1A",
-   "imageProvenance": {
-    "source": "Pokémon GO (official)",
-    "sourceUrl": "https://pokemongo.com/news/pikachus-indonesia-journey-2026/",
-    "imageUrl": "https://lh3.googleusercontent.com/yWZX8ddRbxeq2Ct97-2ShQ5KociALS5fNZPXNmpCE9aDz4AnsvGUh4rZkHaW5surKjxRMjTCOBdS1aTPAeZ-UJ3IZJ1bAGA1on_bzY5E1A",
-    "checkedFor": "Celebrate Pikachu’s Indonesia Journey with Pikachu wearing a batik shirt, Eevee, and Meltan!",
-    "checkedAt": "2026-12-27",
-    "retrievedAt": "2026-12-27T19:13:44.694Z"
-   },
-   "fields": {
-    "bonuses": [
-     {
-      "text": "3× Candy for catching Pikachu or Eevee",
-      "sources": [
-       "official"
-      ],
-      "status": "official"
-     },
-     {
-      "text": "These bonuses are only available on-site at the event in Central Park Mall 1 & 2 in Jakarta.",
-      "sources": [
-       "official"
-      ],
-      "status": "official"
-     },
-     {
-      "text": "2 hour Lure Module duration",
-      "sources": [
-       "official"
-      ],
-      "status": "official"
-     },
-     {
-      "text": "Smile! You might have a surprise encounter with event-themed Pokémon when you take a snapshot during the event!",
-      "sources": [
-       "official"
-      ],
-      "status": "official"
-     },
-     {
-      "text": "Supply Balloon once an hour",
-      "sources": [
-       "official"
-      ],
-      "status": "official"
-     },
-     {
-      "text": "Increased chance of Shiny Pokémon being attracted to Lure Modules",
-      "sources": [
-       "official"
-      ],
-      "status": "official"
-     }
-    ],
-    "featured": [
-     {
-      "text": "During the event, the following Pokémon will appear in the wild.",
-      "sources": [
-       "official"
-      ],
-      "status": "official"
-     },
-     {
-      "text": "Pikachu wearing a batik shirt* Eevee* Bulbasaur* Charmander* Squirtle* Jigglypuff* Oddish* Psyduck* Snorlax* Dratini*",
-      "sources": [
-       "official"
-      ],
-      "status": "official"
-     },
-     {
-      "text": "The following Pokémon have a chance to be attracted to normal Lure Modules at the event in Central Park Mall 1 & 2 in Jakarta.",
-      "sources": [
-       "official"
-      ],
-      "status": "official"
-     },
-     {
-      "text": "Butterfree* Pidgeotto* Flying Pikachu with special balloons* Vileplume* Meowth* Victreebel* Ponyta* Slowpoke* Gengar* Krabby* Starmie*",
-      "sources": [
-       "official"
-      ],
-      "status": "official"
-     }
-    ],
-    "raids": [
-     {
-      "text": "These raids are only available on-site at the event in Central Park Mall 1 & 2 in Jakarta.",
-      "sources": [
-       "official"
-      ],
-      "status": "official"
-     },
-     {
-      "text": "Pikachu wearing a batik shirt* ** Arcanine* Exeggutor* Gyarados*",
-      "sources": [
-       "official"
-      ],
-      "status": "official"
-     }
-    ],
-    "eggs": [],
-    "research": [
-     {
-      "text": "Pikachu’s Indonesia Journey: 2026–themed Timed Research will be available from Thursday, December 10, 2026, at 10:00 a.m. to Sunday, January 3, 2027, at 11:59 p.m. local time in Indonesia. This",
-      "sources": [
-       "official"
-      ],
-      "status": "official"
-     },
-     {
-      "text": "Complete the Timed Research to earn the following rewards.",
-      "sources": [
-       "official"
-      ],
-      "status": "official"
-     },
-     {
-      "text": "Encounters with select Pokémon originally discovered in the Kanto region",
-      "sources": [
-       "official"
-      ],
-      "status": "official"
-     },
-     {
-      "text": "Encounters with Pikachu wearing a batik shirt*",
-      "sources": [
-       "official"
-      ],
-      "status": "official"
-     },
-     {
-      "text": "Encounters with Meltan",
-      "sources": [
-       "official"
-      ],
-      "status": "official"
-     },
-     {
-      "text": "Premium Battle Pass",
-      "sources": [
-       "official"
-      ],
-      "status": "official"
-     },
-     {
-      "text": "Spin PokéStops to receive event-themed Field Research tasks. Complete those research tasks for rewards and encounters with event-themed Pokémon.",
-      "sources": [
-       "official"
-      ],
-      "status": "official"
-     }
-    ],
-    "shiny": [
-     {
-      "text": "Increased chance of Shiny Pokémon being attracted to Lure Modules",
-      "sources": [
-       "official"
-      ],
-      "status": "official"
-     }
-    ],
-    "moves": [],
-    "costumes": [
-     {
-      "text": "Pikachu wearing a batik shirt* Eevee* Bulbasaur* Charmander* Squirtle* Jigglypuff* Oddish* Psyduck* Snorlax* Dratini*",
-      "sources": [
-       "official"
-      ],
-      "status": "official"
-     },
-     {
-      "text": "Encounters with Pikachu wearing a batik shirt*",
-      "sources": [
-       "official"
-      ],
-      "status": "official"
-     },
-     {
-      "text": "Pikachu wearing a batik shirt* ** Arcanine* Exeggutor* Gyarados*",
-      "sources": [
-       "official"
-      ],
-      "status": "official"
-     }
-    ],
-    "tickets": [],
-    "dates": [
-     {
-      "text": "Thursday, December 10, to Sunday, December 20, 2026, daily from 10:00 a.m. to 8:00 p.m. local time in Indonesia",
-      "sources": [
-       "official"
-      ],
-      "status": "official"
-     },
-     {
-      "text": "Pikachu’s Indonesia Journey: 2026–themed Timed Research will be available from Thursday, December 10, 2026, at 10:00 a.m. to Sunday, January 3, 2027, at 11:59 p.m. local time in Indonesia. This",
-      "sources": [
-       "official"
-      ],
-      "status": "official"
-     },
-     {
-      "text": "Event-themed raids and bonuses are waiting for you at Central Park Mall 1 & 2 in Jakarta from Thursday, December 10, to Sunday, December 20, 2026, daily from 10:00 a.m. to 8:00 p.m. local time.",
-      "sources": [
-       "official"
-      ],
-      "status": "official"
-     }
-    ],
-    "researchTasks": []
-   },
-   "pokemon": [
-    {
-     "key": "103:base:none",
-     "speciesId": "103",
-     "formId": null,
-     "costumeId": null,
-     "shiny": "unknown",
-     "assetKey": null,
-     "name": "Exeggutor",
-     "label": null,
-     "debut": null,
-     "boostedShiny": null,
-     "collectionName": "Exeggutor"
-    },
-    {
-     "key": "130:base:none",
-     "speciesId": "130",
-     "formId": null,
-     "costumeId": null,
-     "shiny": "unknown",
-     "assetKey": null,
-     "name": "Gyarados",
-     "label": null,
-     "debut": null,
-     "boostedShiny": null,
-     "collectionName": "Gyarados"
-    },
-    {
-     "key": "133:base:none",
-     "speciesId": "133",
-     "formId": null,
-     "costumeId": null,
-     "shiny": "unknown",
-     "assetKey": null,
-     "name": "Eevee",
-     "label": null,
-     "debut": null,
-     "boostedShiny": null,
-     "collectionName": "Eevee"
-    },
-    {
-     "key": "143:base:none",
-     "speciesId": "143",
-     "formId": null,
-     "costumeId": null,
-     "shiny": "unknown",
-     "assetKey": null,
-     "name": "Snorlax",
-     "label": null,
-     "debut": null,
-     "boostedShiny": null,
-     "collectionName": "Snorlax"
-    },
-    {
-     "key": "147:base:none",
-     "speciesId": "147",
-     "formId": null,
-     "costumeId": null,
-     "shiny": "unknown",
-     "assetKey": null,
-     "name": "Dratini",
-     "label": null,
-     "debut": null,
-     "boostedShiny": null,
-     "collectionName": "Dratini"
-    },
-    {
-     "key": "1:base:none",
-     "speciesId": "1",
-     "formId": null,
-     "costumeId": null,
-     "shiny": "unknown",
-     "assetKey": null,
-     "name": "Bulbasaur",
-     "label": null,
-     "debut": null,
-     "boostedShiny": null,
-     "collectionName": "Bulbasaur"
-    },
-    {
-     "key": "39:base:none",
-     "speciesId": "39",
-     "formId": null,
-     "costumeId": null,
-     "shiny": "unknown",
-     "assetKey": null,
-     "name": "Jigglypuff",
-     "label": null,
-     "debut": null,
-     "boostedShiny": null,
-     "collectionName": "Jigglypuff"
-    },
-    {
-     "key": "43:base:none",
-     "speciesId": "43",
-     "formId": null,
-     "costumeId": null,
-     "shiny": "unknown",
-     "assetKey": null,
-     "name": "Oddish",
-     "label": null,
-     "debut": null,
-     "boostedShiny": null,
-     "collectionName": "Oddish"
-    },
-    {
-     "key": "4:base:none",
-     "speciesId": "4",
-     "formId": null,
-     "costumeId": null,
-     "shiny": "unknown",
-     "assetKey": null,
-     "name": "Charmander",
-     "label": null,
-     "debut": null,
-     "boostedShiny": null,
-     "collectionName": "Charmander"
-    },
-    {
-     "key": "54:base:none",
-     "speciesId": "54",
-     "formId": null,
-     "costumeId": null,
-     "shiny": "unknown",
-     "assetKey": null,
-     "name": "Psyduck",
-     "label": null,
-     "debut": null,
-     "boostedShiny": null,
-     "collectionName": "Psyduck"
-    },
-    {
-     "key": "59:base:none",
-     "speciesId": "59",
-     "formId": null,
-     "costumeId": null,
-     "shiny": "unknown",
-     "assetKey": null,
-     "name": "Arcanine",
-     "label": null,
-     "debut": null,
-     "boostedShiny": null,
-     "collectionName": "Arcanine"
-    },
-    {
-     "key": "7:base:none",
-     "speciesId": "7",
-     "formId": null,
-     "costumeId": null,
-     "shiny": "unknown",
-     "assetKey": null,
-     "name": "Squirtle",
-     "label": null,
-     "debut": null,
-     "boostedShiny": null,
-     "collectionName": "Squirtle"
-    }
-   ],
-   "encounters": [
-    {
-     "identityKey": "103:base:none",
-     "method": "raid",
-     "activityId": "main",
-     "access": "unknown"
-    },
-    {
-     "identityKey": "130:base:none",
-     "method": "raid",
-     "activityId": "main",
-     "access": "unknown"
-    },
-    {
-     "identityKey": "59:base:none",
-     "method": "raid",
-     "activityId": "main",
-     "access": "unknown"
-    },
-    {
-     "identityKey": "1:base:none",
-     "method": "wild",
-     "activityId": "main",
-     "access": "unknown"
-    },
-    {
-     "identityKey": "133:base:none",
-     "method": "wild",
-     "activityId": "main",
-     "access": "unknown"
-    },
-    {
-     "identityKey": "143:base:none",
-     "method": "wild",
-     "activityId": "main",
-     "access": "unknown"
-    },
-    {
-     "identityKey": "147:base:none",
-     "method": "wild",
-     "activityId": "main",
-     "access": "unknown"
-    },
-    {
-     "identityKey": "39:base:none",
-     "method": "wild",
-     "activityId": "main",
-     "access": "unknown"
-    },
-    {
-     "identityKey": "4:base:none",
-     "method": "wild",
-     "activityId": "main",
-     "access": "unknown"
-    },
-    {
-     "identityKey": "43:base:none",
-     "method": "wild",
-     "activityId": "main",
-     "access": "unknown"
-    },
-    {
-     "identityKey": "54:base:none",
-     "method": "wild",
-     "activityId": "main",
-     "access": "unknown"
-    },
-    {
-     "identityKey": "7:base:none",
-     "method": "wild",
-     "activityId": "main",
-     "access": "unknown"
-    }
-   ],
-   "activities": [],
-   "internalValidation": {
-    "warnings": [],
-    "lifecycleDeclared": false,
-    "fields": {
-     "bonuses": [
-      {
-       "text": "3× Candy for catching Pikachu or Eevee"
-      },
-      {
-       "text": "These bonuses are only available on-site at the event in Central Park Mall 1 & 2 in Jakarta."
-      },
-      {
-       "text": "2 hour Lure Module duration"
-      },
-      {
-       "text": "Smile! You might have a surprise encounter with event-themed Pokémon when you take a snapshot during the event!"
-      },
-      {
-       "text": "Supply Balloon once an hour"
-      },
-      {
-       "text": "Increased chance of Shiny Pokémon being attracted to Lure Modules"
-      }
-     ],
-     "featured": [
-      {
-       "text": "During the event, the following Pokémon will appear in the wild."
-      },
-      {
-       "text": "Pikachu wearing a batik shirt* Eevee* Bulbasaur* Charmander* Squirtle* Jigglypuff* Oddish* Psyduck* Snorlax* Dratini*"
-      },
-      {
-       "text": "The following Pokémon have a chance to be attracted to normal Lure Modules at the event in Central Park Mall 1 & 2 in Jakarta."
-      },
-      {
-       "text": "Butterfree* Pidgeotto* Flying Pikachu with special balloons* Vileplume* Meowth* Victreebel* Ponyta* Slowpoke* Gengar* Krabby* Starmie*"
-      }
-     ],
-     "raids": [
-      {
-       "text": "These raids are only available on-site at the event in Central Park Mall 1 & 2 in Jakarta."
-      },
-      {
-       "text": "Pikachu wearing a batik shirt* ** Arcanine* Exeggutor* Gyarados*"
-      }
-     ],
-     "eggs": [],
-     "research": [
-      {
-       "text": "Pikachu’s Indonesia Journey: 2026–themed Timed Research will be available from Thursday, December 10, 2026, at 10:00 a.m. to Sunday, January 3, 2027, at 11:59 p.m. local time in Indonesia. This"
-      },
-      {
-       "text": "Complete the Timed Research to earn the following rewards."
-      },
-      {
-       "text": "Encounters with select Pokémon originally discovered in the Kanto region"
-      },
-      {
-       "text": "Encounters with Pikachu wearing a batik shirt*"
-      },
-      {
-       "text": "Encounters with Meltan"
-      },
-      {
-       "text": "Premium Battle Pass"
-      },
-      {
-       "text": "Spin PokéStops to receive event-themed Field Research tasks. Complete those research tasks for rewards and encounters with event-themed Pokémon."
-      }
-     ],
-     "shiny": [
-      {
-       "text": "Increased chance of Shiny Pokémon being attracted to Lure Modules"
-      }
-     ],
-     "moves": [],
-     "costumes": [
-      {
-       "text": "Pikachu wearing a batik shirt* Eevee* Bulbasaur* Charmander* Squirtle* Jigglypuff* Oddish* Psyduck* Snorlax* Dratini*"
-      },
-      {
-       "text": "Encounters with Pikachu wearing a batik shirt*"
-      },
-      {
-       "text": "Pikachu wearing a batik shirt* ** Arcanine* Exeggutor* Gyarados*"
-      }
-     ],
-     "tickets": [],
-     "dates": [
-      {
-       "text": "Thursday, December 10, to Sunday, December 20, 2026, daily from 10:00 a.m. to 8:00 p.m. local time in Indonesia"
-      },
-      {
-       "text": "Pikachu’s Indonesia Journey: 2026–themed Timed Research will be available from Thursday, December 10, 2026, at 10:00 a.m. to Sunday, January 3, 2027, at 11:59 p.m. local time in Indonesia. This"
-      },
-      {
-       "text": "Event-themed raids and bonuses are waiting for you at Central Park Mall 1 & 2 in Jakarta from Thursday, December 10, to Sunday, December 20, 2026, daily from 10:00 a.m. to 8:00 p.m. local time."
-      }
-     ]
-    },
-    "legacyDates": {
-     "start": "",
-     "end": ""
-    },
-    "conflicts": []
-   }
-  },
-  "official:2026_ana_blue": {
-   "name": "Celebrate the launch of the Blue Pokémon Jet: Take flight on a new adventure through the ANA and Pokémon GO partnership!",
-   "researchTasks": [],
-   "updated": "2026-12-27T19:13:44.694Z",
-   "sources": [
-    {
-     "id": "official",
-     "name": "Pokémon GO (official)",
-     "trust": "official",
-     "url": "https://pokemongo.com/news/2026_ana_blue/"
-    }
-   ],
-   "image": "https://lh3.googleusercontent.com/Jld2IxLcGvx_Pm6Zm5pz5zr6Td6kwfeN8-FrP8HKXUk1mlYRSbdAjNwvqq4VkYIuZ6c79alLPHTH0YrDF1AZX1USaSjfi1ZR1h1wUmMns40",
-   "imageProvenance": {
-    "source": "Pokémon GO (official)",
-    "sourceUrl": "https://pokemongo.com/news/2026_ana_blue/",
-    "imageUrl": "https://lh3.googleusercontent.com/Jld2IxLcGvx_Pm6Zm5pz5zr6Td6kwfeN8-FrP8HKXUk1mlYRSbdAjNwvqq4VkYIuZ6c79alLPHTH0YrDF1AZX1USaSjfi1ZR1h1wUmMns40",
-    "checkedFor": "Celebrate the launch of the Blue Pokémon Jet: Take flight on a new adventure through the ANA and Pokémon GO partnership!",
-    "checkedAt": "2026-12-27",
-    "retrievedAt": "2026-12-27T19:13:44.694Z"
-   },
-   "fields": {
-    "bonuses": [],
-    "featured": [],
-    "raids": [
-     {
-      "text": "The following Pokémon will appear in raids.",
-      "sources": [
-       "official"
-      ],
-      "status": "official"
-     },
-     {
-      "text": "Squirtle will appear with a special Blue Pokémon Jet–themed Location Background. Trainers can participate in one Raid Battle per day at each Gym.",
-      "sources": [
-       "official"
-      ],
-      "status": "official"
-     }
-    ],
-    "eggs": [],
-    "research": [],
-    "shiny": [],
-    "moves": [],
-    "costumes": [],
-    "tickets": [],
-    "dates": [
-     {
-      "text": "December 11, 2026, at 1:00 p.m. to August 31, 2027, at 8:00 p.m. Raid Battle times after the start date will follow the regular Raid Battle schedule.",
-      "sources": [
-       "official"
-      ],
-      "status": "official"
-     }
-    ],
-    "researchTasks": []
-   },
-   "pokemon": [
-    {
-     "key": "7:base:none",
-     "speciesId": "7",
-     "formId": null,
-     "costumeId": null,
-     "shiny": "unknown",
-     "assetKey": null,
-     "name": "Squirtle",
-     "label": null,
-     "debut": null,
-     "boostedShiny": null,
-     "collectionName": "Squirtle"
-    }
-   ],
-   "encounters": [
-    {
-     "identityKey": "7:base:none",
-     "method": "raid",
-     "activityId": "main",
-     "access": "unknown"
-    }
-   ],
-   "activities": [],
-   "internalValidation": {
-    "warnings": [],
-    "lifecycleDeclared": false,
-    "fields": {
-     "bonuses": [],
-     "featured": [],
-     "raids": [
-      {
-       "text": "The following Pokémon will appear in raids."
-      },
-      {
-       "text": "Squirtle will appear with a special Blue Pokémon Jet–themed Location Background. Trainers can participate in one Raid Battle per day at each Gym."
-      }
-     ],
-     "eggs": [],
-     "research": [],
-     "shiny": [],
-     "moves": [],
-     "costumes": [],
-     "tickets": [],
-     "dates": [
-      {
-       "text": "December 11, 2026, at 1:00 p.m. to August 31, 2027, at 8:00 p.m. Raid Battle times after the start date will follow the regular Raid Battle schedule."
-      }
-     ]
-    },
-    "legacyDates": {
-     "start": "",
-     "end": ""
-    },
-    "conflicts": []
-   }
-  },
-  "official:pokemon-run-30-2026": {
-   "name": "Ready, set, GO! Join the Pokémon RUN 30 event near you!",
-   "researchTasks": [],
-   "updated": "2026-12-27T19:13:44.694Z",
-   "sources": [
-    {
-     "id": "official",
-     "name": "Pokémon GO (official)",
-     "trust": "official",
-     "url": "https://pokemongo.com/news/pokemon-run-30-2026/"
-    }
-   ],
-   "image": "https://lh3.googleusercontent.com/c7e36ASB48bmKd_kOL4e61NU9Y3EPaXd0xmQJldeDAa9zn-W9CSwx6Taf_ENgLcx8K7RE3yP62zaLqwkUSACC6GUcEua_kus5gsm_xoljQ",
-   "imageProvenance": {
-    "source": "Pokémon GO (official)",
-    "sourceUrl": "https://pokemongo.com/news/pokemon-run-30-2026/",
-    "imageUrl": "https://lh3.googleusercontent.com/c7e36ASB48bmKd_kOL4e61NU9Y3EPaXd0xmQJldeDAa9zn-W9CSwx6Taf_ENgLcx8K7RE3yP62zaLqwkUSACC6GUcEua_kus5gsm_xoljQ",
-    "checkedFor": "Ready, set, GO! Join the Pokémon RUN 30 event near you!",
-    "checkedAt": "2026-12-27",
-    "retrievedAt": "2026-12-27T19:13:44.694Z"
-   },
-   "fields": {
-    "bonuses": [
-     {
-      "text": "2× Incense duration (excluding Daily Adventure Incense)",
-      "sources": [
-       "official"
-      ],
-      "status": "official"
-     },
-     {
-      "text": "10× XP for spinning new PokéStops",
-      "sources": [
-       "official"
-      ],
-      "status": "official"
-     },
-     {
-      "text": "2× XP for spinning PokéStops",
-      "sources": [
-       "official"
-      ],
-      "status": "official"
-     },
-     {
-      "text": "1/2 Hatch Distance",
-      "sources": [
-       "official"
-      ],
-      "status": "official"
-     }
-    ],
-    "featured": [
-     {
-      "text": "The following Pokémon will appear more frequently in the wild.",
-      "sources": [
-       "official"
-      ],
-      "status": "official"
-     },
-     {
-      "text": "The following Pokémon will be attracted to Incense (excluding Daily Adventure Incense) during the event.",
-      "sources": [
-       "official"
-      ],
-      "status": "official"
-     }
-    ],
-    "raids": [],
-    "eggs": [],
-    "research": [
-     {
-      "text": "During the event period, Trainers can receive two event-exclusive Timed Research opportunities at no cost within the event area.",
-      "sources": [
-       "official"
-      ],
-      "status": "official"
-     },
-     {
-      "text": "<Pokémon RUN Timed Research> Timed Research rewards include the following.",
-      "sources": [
-       "official"
-      ],
-      "status": "official"
-     },
-     {
-      "text": "2,026 Stardust",
-      "sources": [
-       "official"
-      ],
-      "status": "official"
-     },
-     {
-      "text": "An encounter with Pikachu and one random first partner Pokémon",
-      "sources": [
-       "official"
-      ],
-      "status": "official"
-     },
-     {
-      "text": "This Timed Research will expire after the event ends. Be sure to complete the Timed Research tasks and claim all rewards within one day after each event concludes.",
-      "sources": [
-       "official"
-      ],
-      "status": "official"
-     },
-     {
-      "text": "<Pokémon RUN Timed Research: After the Run> Timed Research rewards include the following.",
-      "sources": [
-       "official"
-      ],
-      "status": "official"
-     },
-     {
-      "text": "1 Premium Battle Pass",
-      "sources": [
-       "official"
-      ],
-      "status": "official"
-     },
-     {
-      "text": "Be sure to complete the Timed Research tasks and claim all rewards within seven days after each event concludes.",
-      "sources": [
-       "official"
-      ],
-      "status": "official"
-     }
-    ],
-    "shiny": [],
-    "moves": [],
-    "costumes": [],
-    "tickets": [],
-    "dates": [
-     {
-      "text": "Philippines: October 3–4, 2026 / SM Mall of Asia",
-      "sources": [
-       "official"
-      ],
-      "status": "official"
-     },
-     {
-      "text": "Taiwan: -October 17–18 / 台中中央公園, Taichung Central Park -October 31 – November 1 / 高雄夢時代, Dream Mall (Kaohsiung) -November 14–15 / 新北大都會公園, New Taipei Metropolitan Park",
-      "sources": [
-       "official"
-      ],
-      "status": "official"
-     },
-     {
-      "text": "Singapore: November 7–8, 2026 / Singapore The Kallang",
-      "sources": [
-       "official"
-      ],
-      "status": "official"
-     },
-     {
-      "text": "Malaysia: November 21-22, 2026 / KLCC Plaza Petronas",
-      "sources": [
-       "official"
-      ],
-      "status": "official"
-     },
-     {
-      "text": "Indonesia: December 12–13, 2026 / GBK (Gelora Bung Karno), Jakarta",
-      "sources": [
-       "official"
-      ],
-      "status": "official"
-     },
-     {
-      "text": "Thailand: January 9–10, 2027 / The outdoor plaza in front of Central World",
-      "sources": [
-       "official"
-      ],
-      "status": "official"
-     },
-     {
-      "text": "Hong Kong: January 23–24, 2027 / 香港科學園, Science Park",
-      "sources": [
-       "official"
-      ],
-      "status": "official"
-     }
-    ],
-    "researchTasks": []
-   },
-   "internalValidation": {
-    "warnings": [],
-    "lifecycleDeclared": false,
-    "fields": {
-     "bonuses": [
-      {
-       "text": "2× Incense duration (excluding Daily Adventure Incense)"
-      },
-      {
-       "text": "10× XP for spinning new PokéStops"
-      },
-      {
-       "text": "2× XP for spinning PokéStops"
-      },
-      {
-       "text": "1/2 Hatch Distance"
-      }
-     ],
-     "featured": [
-      {
-       "text": "The following Pokémon will appear more frequently in the wild."
-      },
-      {
-       "text": "The following Pokémon will be attracted to Incense (excluding Daily Adventure Incense) during the event."
-      }
-     ],
-     "raids": [],
-     "eggs": [],
-     "research": [
-      {
-       "text": "During the event period, Trainers can receive two event-exclusive Timed Research opportunities at no cost within the event area."
-      },
-      {
-       "text": "<Pokémon RUN Timed Research> Timed Research rewards include the following."
-      },
-      {
-       "text": "2,026 Stardust"
-      },
-      {
-       "text": "An encounter with Pikachu and one random first partner Pokémon"
-      },
-      {
-       "text": "This Timed Research will expire after the event ends. Be sure to complete the Timed Research tasks and claim all rewards within one day after each event concludes."
-      },
-      {
-       "text": "<Pokémon RUN Timed Research: After the Run> Timed Research rewards include the following."
-      },
-      {
-       "text": "1 Premium Battle Pass"
-      },
-      {
-       "text": "Be sure to complete the Timed Research tasks and claim all rewards within seven days after each event concludes."
-      }
-     ],
-     "shiny": [],
-     "moves": [],
-     "costumes": [],
-     "tickets": [],
-     "dates": [
-      {
-       "text": "Philippines: October 3–4, 2026 / SM Mall of Asia"
-      },
-      {
-       "text": "Taiwan: -October 17–18 / 台中中央公園, Taichung Central Park -October 31 – November 1 / 高雄夢時代, Dream Mall (Kaohsiung) -November 14–15 / 新北大都會公園, New Taipei Metropolitan Park"
-      },
-      {
-       "text": "Singapore: November 7–8, 2026 / Singapore The Kallang"
-      },
-      {
-       "text": "Malaysia: November 21-22, 2026 / KLCC Plaza Petronas"
-      },
-      {
-       "text": "Indonesia: December 12–13, 2026 / GBK (Gelora Bung Karno), Jakarta"
-      },
-      {
-       "text": "Thailand: January 9–10, 2027 / The outdoor plaza in front of Central World"
-      },
-      {
-       "text": "Hong Kong: January 23–24, 2027 / 香港科學園, Science Park"
-      }
-     ]
-    },
-    "legacyDates": {
-     "start": "",
-     "end": ""
-    },
-    "conflicts": []
-   }
-  },
-  "official:save-the-date-go-tour-2027": {
-   "name": "Save the Date: Pokémon GO Tour 2027",
-   "researchTasks": [],
-   "updated": "2026-12-27T19:13:44.694Z",
-   "sources": [
-    {
-     "id": "official",
-     "name": "Pokémon GO (official)",
-     "trust": "official",
-     "url": "https://pokemongo.com/news/save-the-date-go-tour-2027/"
-    }
-   ],
-   "image": "https://lh3.googleusercontent.com/ZD_ZnJIVRb8a2RWD8L9wF4UR3f0fBAT2ZKk9lLB58yOlXhKOrghIstmijArGABhFlVacGQU56R514Pl0NsA9tTqEpGxbIo4D4oipystojQ",
-   "imageProvenance": {
-    "source": "Pokémon GO (official)",
-    "sourceUrl": "https://pokemongo.com/news/save-the-date-go-tour-2027/",
-    "imageUrl": "https://lh3.googleusercontent.com/ZD_ZnJIVRb8a2RWD8L9wF4UR3f0fBAT2ZKk9lLB58yOlXhKOrghIstmijArGABhFlVacGQU56R514Pl0NsA9tTqEpGxbIo4D4oipystojQ",
-    "checkedFor": "Save the Date: Pokémon GO Tour 2027",
-    "checkedAt": "2026-12-27",
-    "retrievedAt": "2026-12-27T19:13:44.694Z"
-   },
-   "fields": {
-    "bonuses": [],
-    "featured": [],
-    "raids": [],
-    "eggs": [],
-    "research": [],
-    "shiny": [],
-    "moves": [],
-    "costumes": [],
-    "tickets": [],
-    "dates": [],
-    "researchTasks": []
-   },
-   "pokemon": [],
-   "encounters": [],
-   "activities": [],
-   "internalValidation": {
-    "warnings": [],
-    "lifecycleDeclared": false,
-    "fields": {
-     "bonuses": [],
-     "featured": [],
-     "raids": [],
-     "eggs": [],
-     "research": [],
-     "shiny": [],
-     "moves": [],
-     "costumes": [],
-     "tickets": [],
-     "dates": []
-    },
-    "legacyDates": {
-     "start": "",
-     "end": ""
-    },
-    "conflicts": []
-   }
-  },
-  "official:european-space-agency-event": {
-   "name": "Pokémon GO partners with the European Space Agency",
-   "researchTasks": [],
-   "updated": "2026-12-27T19:13:44.694Z",
-   "sources": [
-    {
-     "id": "official",
-     "name": "Pokémon GO (official)",
-     "trust": "official",
-     "url": "https://pokemongo.com/news/european-space-agency-event/"
-    }
-   ],
-   "image": "https://lh3.googleusercontent.com/7CITEYsKb4CAwdYOln7q7h5K6U1cIVu2cnWRbDZtixs10PkfYfHzPn5Iz9wwbMFE3bosgBEiKnZlEZJZmGiyl-YqYRKHlIL8d7VAzR4DjA",
-   "imageProvenance": {
-    "source": "Pokémon GO (official)",
-    "sourceUrl": "https://pokemongo.com/news/european-space-agency-event/",
-    "imageUrl": "https://lh3.googleusercontent.com/7CITEYsKb4CAwdYOln7q7h5K6U1cIVu2cnWRbDZtixs10PkfYfHzPn5Iz9wwbMFE3bosgBEiKnZlEZJZmGiyl-YqYRKHlIL8d7VAzR4DjA",
-    "checkedFor": "Pokémon GO partners with the European Space Agency",
-    "checkedAt": "2026-12-27",
-    "retrievedAt": "2026-12-27T19:13:44.694Z"
-   },
-   "fields": {
-    "bonuses": [],
-    "featured": [
-     {
-      "text": "Look to the skies, Trainers! From October 4 to October 10, 2026, these event-themed Pokémon will appear more frequently around participating locations.",
-      "sources": [
-       "official"
-      ],
-      "status": "official"
-     }
-    ],
-    "raids": [],
-    "eggs": [],
-    "research": [],
-    "shiny": [],
-    "moves": [],
-    "costumes": [],
-    "tickets": [],
-    "dates": [
-     {
-      "text": "From October 4, 2026, to April 30, 2027, Trainers visiting participating science and space museums can discover special Pokémon GO gameplay inspired by the wonders of space, including encounters with Astronaut Pikachu!",
-      "sources": [
-       "official"
-      ],
-      "status": "official"
-     },
-     {
-      "text": "Look to the skies, Trainers! From October 4 to October 10, 2026, these event-themed Pokémon will appear more frequently around participating locations.",
-      "sources": [
-       "official"
-      ],
-      "status": "official"
-     },
-     {
-      "text": "All the above gameplay, excluding Location Backgrounds, will be available at the following ESA locations across Europe from October 4 to October 10, 2026.",
-      "sources": [
-       "official"
-      ],
-      "status": "official"
-     }
-    ],
-    "researchTasks": []
-   },
-   "pokemon": [
-    {
-     "key": "121:base:none",
-     "speciesId": "121",
-     "formId": null,
-     "costumeId": null,
-     "shiny": "unknown",
-     "assetKey": null,
-     "name": "Starmie",
-     "label": null,
-     "debut": null,
-     "boostedShiny": null,
-     "collectionName": "Starmie"
-    },
-    {
-     "key": "25:base:none",
-     "speciesId": "25",
-     "formId": null,
-     "costumeId": null,
-     "shiny": "unknown",
-     "assetKey": null,
-     "name": "Pikachu",
-     "label": null,
-     "debut": null,
-     "boostedShiny": null,
-     "collectionName": "Pikachu"
-    },
-    {
-     "key": "337:base:none",
-     "speciesId": "337",
-     "formId": null,
-     "costumeId": null,
-     "shiny": "unknown",
-     "assetKey": null,
-     "name": "Lunatone",
-     "label": null,
-     "debut": null,
-     "boostedShiny": null,
-     "collectionName": "Lunatone"
-    },
-    {
-     "key": "338:base:none",
-     "speciesId": "338",
-     "formId": null,
-     "costumeId": null,
-     "shiny": "unknown",
-     "assetKey": null,
-     "name": "Solrock",
-     "label": null,
-     "debut": null,
-     "boostedShiny": null,
-     "collectionName": "Solrock"
-    },
-    {
-     "key": "35:base:none",
-     "speciesId": "35",
-     "formId": null,
-     "costumeId": null,
-     "shiny": "unknown",
-     "assetKey": null,
-     "name": "Clefairy",
-     "label": null,
-     "debut": null,
-     "boostedShiny": null,
-     "collectionName": "Clefairy"
-    },
-    {
-     "key": "605:base:none",
-     "speciesId": "605",
-     "formId": null,
-     "costumeId": null,
-     "shiny": "unknown",
-     "assetKey": null,
-     "name": "Elgyem",
-     "label": null,
-     "debut": null,
-     "boostedShiny": null,
-     "collectionName": "Elgyem"
-    },
-    {
-     "key": "81:base:none",
-     "speciesId": "81",
-     "formId": null,
-     "costumeId": null,
-     "shiny": "unknown",
-     "assetKey": null,
-     "name": "Magnemite",
-     "label": null,
-     "debut": null,
-     "boostedShiny": null,
-     "collectionName": "Magnemite"
-    },
-    {
-     "key": "824:base:none",
-     "speciesId": "824",
-     "formId": null,
-     "costumeId": null,
-     "shiny": "unknown",
-     "assetKey": null,
-     "name": "Blipbug",
-     "label": null,
-     "debut": null,
-     "boostedShiny": null,
-     "collectionName": "Blipbug"
-    }
-   ],
-   "encounters": [
-    {
-     "identityKey": "121:base:none",
-     "method": "wild",
-     "activityId": "main",
-     "access": "unknown"
-    },
-    {
-     "identityKey": "25:base:none",
-     "method": "wild",
-     "activityId": "main",
-     "access": "unknown"
-    },
-    {
-     "identityKey": "337:base:none",
-     "method": "wild",
-     "activityId": "main",
-     "access": "unknown"
-    },
-    {
-     "identityKey": "338:base:none",
-     "method": "wild",
-     "activityId": "main",
-     "access": "unknown"
-    },
-    {
-     "identityKey": "35:base:none",
-     "method": "wild",
-     "activityId": "main",
-     "access": "unknown"
-    },
-    {
-     "identityKey": "605:base:none",
-     "method": "wild",
-     "activityId": "main",
-     "access": "unknown"
-    },
-    {
-     "identityKey": "81:base:none",
-     "method": "wild",
-     "activityId": "main",
-     "access": "unknown"
-    },
-    {
-     "identityKey": "824:base:none",
-     "method": "wild",
-     "activityId": "main",
-     "access": "unknown"
-    }
-   ],
-   "activities": [],
-   "internalValidation": {
-    "warnings": [],
-    "lifecycleDeclared": false,
-    "fields": {
-     "bonuses": [],
-     "featured": [
-      {
-       "text": "Look to the skies, Trainers! From October 4 to October 10, 2026, these event-themed Pokémon will appear more frequently around participating locations."
-      }
-     ],
-     "raids": [],
-     "eggs": [],
-     "research": [],
-     "shiny": [],
-     "moves": [],
-     "costumes": [],
-     "tickets": [],
-     "dates": [
-      {
-       "text": "From October 4, 2026, to April 30, 2027, Trainers visiting participating science and space museums can discover special Pokémon GO gameplay inspired by the wonders of space, including encounters with Astronaut Pikachu!"
-      },
-      {
-       "text": "Look to the skies, Trainers! From October 4 to October 10, 2026, these event-themed Pokémon will appear more frequently around participating locations."
-      },
-      {
-       "text": "All the above gameplay, excluding Location Backgrounds, will be available at the following ESA locations across Europe from October 4 to October 10, 2026."
-      }
-     ]
-    },
-    "legacyDates": {
-     "start": "",
-     "end": ""
-    },
-    "conflicts": []
-   }
-  },
-  "official:event-apac-30th-anniversary-2026": {
-   "name": "Pokémon’s 30th anniversary celebration, PokéXciting!, is the most exciting Pokémon party ever!!",
-   "researchTasks": [],
-   "updated": "2026-12-27T19:13:44.694Z",
-   "sources": [
-    {
-     "id": "official",
-     "name": "Pokémon GO (official)",
-     "trust": "official",
-     "url": "https://pokemongo.com/news/event-apac-30th-anniversary-2026/"
-    }
-   ],
-   "image": "https://lh3.googleusercontent.com/JeRu4g5duzaVNIBOkkkNArX1ciAZ1n4QaB699nrXh4wuKXgs8UV16dsizwt0Ci9q15ksRq9150vamFJK2ulbT7Gt552-2UdFy86eLUA4Ag",
-   "imageProvenance": {
-    "source": "Pokémon GO (official)",
-    "sourceUrl": "https://pokemongo.com/news/event-apac-30th-anniversary-2026/",
-    "imageUrl": "https://lh3.googleusercontent.com/JeRu4g5duzaVNIBOkkkNArX1ciAZ1n4QaB699nrXh4wuKXgs8UV16dsizwt0Ci9q15ksRq9150vamFJK2ulbT7Gt552-2UdFy86eLUA4Ag",
-    "checkedFor": "Pokémon’s 30th anniversary celebration, PokéXciting!, is the most exciting Pokémon party ever!!",
-    "checkedAt": "2026-12-27",
-    "retrievedAt": "2026-12-27T19:13:44.694Z"
-   },
-   "fields": {
-    "bonuses": [
-     {
-      "text": "5 surprise encounters in GO Snapshot per day.",
-      "sources": [
-       "official"
-      ],
-      "status": "official"
-     },
-     {
-      "text": "Bonus balloons will appear once an hour throughout the event, bringing extra supplies and goodies straight to you.",
-      "sources": [
-       "official"
-      ],
-      "status": "official"
-     }
-    ],
-    "featured": [
-     {
-      "text": "The following Pokémon will appear more frequently in the wild.",
-      "sources": [
-       "official"
-      ],
-      "status": "official"
-     },
-     {
-      "text": "The following Pokémon will be attracted to Lure Modules activated during event hours.",
-      "sources": [
-       "official"
-      ],
-      "status": "official"
-     },
-     {
-      "text": "Gengar wearing a party hat* Gyarados* Ampharos* Tyranitar* Gardevoir* Altaria* Garchomp* Rowlet* Litten* Popplio* Grookey* Scorbunny* Sobble* and more!",
-      "sources": [
-       "official"
-      ],
-      "status": "official"
-     },
-     {
-      "text": "The following Pokémon will be attracted to Incense.",
-      "sources": [
-       "official"
-      ],
-      "status": "official"
-     }
-    ],
-    "raids": [
-     {
-      "text": "The following Pokémon will appear in Gigantamax Battles.",
-      "sources": [
-       "official"
-      ],
-      "status": "official"
-     },
-     {
-      "text": "Gigantamax Venusaur* Gigantamax Charizard* Gigantamax Blastoise*",
-      "sources": [
-       "official"
-      ],
-      "status": "official"
-     },
-     {
-      "text": "If you’re lucky, you may encounter a Shiny one!",
-      "sources": [
-       "official"
-      ],
-      "status": "official"
-     }
-    ],
-    "eggs": [],
-    "research": [
-     {
-      "text": "There will be two free Timed Research opportunities available. Complete the tasks to earn rewards, including the following!",
-      "sources": [
-       "official"
-      ],
-      "status": "official"
-     },
-     {
-      "text": "Encounters with PokéXciting! Pikachu",
-      "sources": [
-       "official"
-      ],
-      "status": "official"
-     },
-     {
-      "text": "Premium Battle Pass",
-      "sources": [
-       "official"
-      ],
-      "status": "official"
-     },
-     {
-      "text": "Event sticker And more!",
-      "sources": [
-       "official"
-      ],
-      "status": "official"
-     },
-     {
-      "text": "Event-themed Field Research will be available! Complete Field Research tasks to earn rewards.",
-      "sources": [
-       "official"
-      ],
-      "status": "official"
-     }
-    ],
-    "shiny": [
-     {
-      "text": "If you’re lucky, you may encounter a Shiny one!",
-      "sources": [
-       "official"
-      ],
-      "status": "official"
-     }
-    ],
-    "moves": [],
-    "costumes": [
-     {
-      "text": "Gengar wearing a party hat* Gyarados* Ampharos* Tyranitar* Gardevoir* Altaria* Garchomp* Rowlet* Litten* Popplio* Grookey* Scorbunny* Sobble* and more!",
-      "sources": [
-       "official"
-      ],
-      "status": "official"
-     }
-    ],
-    "tickets": [],
-    "dates": [
-     {
-      "text": "10:00 a.m. to 10:00 p.m. local time for all regions.",
-      "sources": [
-       "official"
-      ],
-      "status": "official"
-     }
-    ],
-    "researchTasks": []
-   },
-   "internalValidation": {
-    "warnings": [],
-    "lifecycleDeclared": false,
-    "fields": {
-     "bonuses": [
-      {
-       "text": "5 surprise encounters in GO Snapshot per day."
-      },
-      {
-       "text": "Bonus balloons will appear once an hour throughout the event, bringing extra supplies and goodies straight to you."
-      }
-     ],
-     "featured": [
-      {
-       "text": "The following Pokémon will appear more frequently in the wild."
-      },
-      {
-       "text": "The following Pokémon will be attracted to Lure Modules activated during event hours."
-      },
-      {
-       "text": "Gengar wearing a party hat* Gyarados* Ampharos* Tyranitar* Gardevoir* Altaria* Garchomp* Rowlet* Litten* Popplio* Grookey* Scorbunny* Sobble* and more!"
-      },
-      {
-       "text": "The following Pokémon will be attracted to Incense."
-      }
-     ],
-     "raids": [
-      {
-       "text": "The following Pokémon will appear in Gigantamax Battles."
-      },
-      {
-       "text": "Gigantamax Venusaur* Gigantamax Charizard* Gigantamax Blastoise*"
-      },
-      {
-       "text": "If you’re lucky, you may encounter a Shiny one!"
-      }
-     ],
-     "eggs": [],
-     "research": [
-      {
-       "text": "There will be two free Timed Research opportunities available. Complete the tasks to earn rewards, including the following!"
-      },
-      {
-       "text": "Encounters with PokéXciting! Pikachu"
-      },
-      {
-       "text": "Premium Battle Pass"
-      },
-      {
-       "text": "Event sticker And more!"
-      },
-      {
-       "text": "Event-themed Field Research will be available! Complete Field Research tasks to earn rewards."
-      }
-     ],
-     "shiny": [
-      {
-       "text": "If you’re lucky, you may encounter a Shiny one!"
-      }
-     ],
-     "moves": [],
-     "costumes": [
-      {
-       "text": "Gengar wearing a party hat* Gyarados* Ampharos* Tyranitar* Gardevoir* Altaria* Garchomp* Rowlet* Litten* Popplio* Grookey* Scorbunny* Sobble* and more!"
-      }
-     ],
-     "tickets": [],
-     "dates": [
-      {
-       "text": "10:00 a.m. to 10:00 p.m. local time for all regions."
-      }
-     ]
-    },
-    "legacyDates": {
-     "start": "",
-     "end": ""
-    },
-    "conflicts": []
-   }
-  },
-  "official:type-null-and-silvally": {
-   "name": "Type: Null and Silvally arrive in Pokémon GO during Pokémon GO Tour: Alola!",
-   "researchTasks": [],
-   "updated": "2026-12-27T19:13:44.694Z",
-   "sources": [
-    {
-     "id": "official",
-     "name": "Pokémon GO (official)",
-     "trust": "official",
-     "url": "https://pokemongo.com/news/type-null-and-silvally/"
-    }
-   ],
-   "image": "https://lh3.googleusercontent.com/NCL1kW8htN12kfIOm8fpyJZVWEaScVG1eYlWZa9JIjGvZ2M1a51980HGsodYGV6B3jy7BW-wzrqBnYy4b4WTrnDJ7ZFvqxEqgtZkXCjK3fQ",
-   "imageProvenance": {
-    "source": "Pokémon GO (official)",
-    "sourceUrl": "https://pokemongo.com/news/type-null-and-silvally/",
-    "imageUrl": "https://lh3.googleusercontent.com/NCL1kW8htN12kfIOm8fpyJZVWEaScVG1eYlWZa9JIjGvZ2M1a51980HGsodYGV6B3jy7BW-wzrqBnYy4b4WTrnDJ7ZFvqxEqgtZkXCjK3fQ",
-    "checkedFor": "Type: Null and Silvally arrive in Pokémon GO during Pokémon GO Tour: Alola!",
-    "checkedAt": "2026-12-27",
-    "retrievedAt": "2026-12-27T19:13:44.694Z"
-   },
-   "fields": {
-    "bonuses": [],
-    "featured": [
-     {
-      "text": "Type: Null* and Silvally**, the Synthetic Pokémon, will make their Pokémon GO debuts!",
-      "sources": [
-       "official"
-      ],
-      "status": "official"
-     },
-     {
-      "text": "Type: Null will first appear in five-star raids during Pokémon GO Tour: Alola.",
-      "sources": [
-       "official"
-      ],
-      "status": "official"
-     }
-    ],
-    "raids": [],
-    "eggs": [],
-    "research": [],
-    "shiny": [],
-    "moves": [
-     {
-      "text": "Adventure Effects are powerful Pokémon attacks that can be activated outside of battle to grant temporary bonus effects to help you on your Pokémon GO adventure.",
-      "sources": [
-       "official"
-      ],
-      "status": "official"
-     },
-     {
-      "text": "Silvally’s Multi-Attack will have a new Adventure Effect, which will change based on Silvally’s current type.",
-      "sources": [
-       "official"
-      ],
-      "status": "official"
-     },
-     {
-      "text": "Plus, Multi-Attack’s Adventure Effect will strengthen your Pokémon’s attacks in raids against Ultra Beasts and Necrozma!",
-      "sources": [
-       "official"
-      ],
-      "status": "official"
-     },
-     {
-      "text": "Multi-Attack cannot be active at the same time as another Adventure Effect.",
-      "sources": [
-       "official"
-      ],
-      "status": "official"
-     },
-     {
-      "text": "^Trainers can use Stardust to activate or extend Multi-Attack’s Adventure Effect when Silvally is a Normal-type Pokémon.",
-      "sources": [
-       "official"
-      ],
-      "status": "official"
-     }
-    ],
-    "costumes": [],
-    "tickets": [],
-    "dates": [
-     {
-      "text": "During Pokémon GO Tour: Alola – Global, taking place on February 27 and 28, 2027, all Trainers will have access to Special Research featuring an encounter with Type: Null.",
-      "sources": [
-       "official"
-      ],
-      "status": "official"
-     }
-    ],
-    "researchTasks": []
-   },
-   "pokemon": [],
-   "encounters": [],
-   "activities": [],
-   "internalValidation": {
-    "warnings": [],
-    "lifecycleDeclared": false,
-    "fields": {
-     "bonuses": [],
-     "featured": [
-      {
-       "text": "Type: Null* and Silvally**, the Synthetic Pokémon, will make their Pokémon GO debuts!"
-      },
-      {
-       "text": "Type: Null will first appear in five-star raids during Pokémon GO Tour: Alola."
-      }
-     ],
-     "raids": [],
-     "eggs": [],
-     "research": [],
-     "shiny": [],
-     "moves": [
-      {
-       "text": "Adventure Effects are powerful Pokémon attacks that can be activated outside of battle to grant temporary bonus effects to help you on your Pokémon GO adventure."
-      },
-      {
-       "text": "Silvally’s Multi-Attack will have a new Adventure Effect, which will change based on Silvally’s current type."
-      },
-      {
-       "text": "Plus, Multi-Attack’s Adventure Effect will strengthen your Pokémon’s attacks in raids against Ultra Beasts and Necrozma!"
-      },
-      {
-       "text": "Multi-Attack cannot be active at the same time as another Adventure Effect."
-      },
-      {
-       "text": "^Trainers can use Stardust to activate or extend Multi-Attack’s Adventure Effect when Silvally is a Normal-type Pokémon."
-      }
-     ],
-     "costumes": [],
-     "tickets": [],
-     "dates": [
-      {
-       "text": "During Pokémon GO Tour: Alola – Global, taking place on February 27 and 28, 2027, all Trainers will have access to Special Research featuring an encounter with Type: Null."
-      }
-     ]
-    },
-    "legacyDates": {
-     "start": "",
-     "end": ""
-    },
-    "conflicts": []
-   }
-  },
-  "official:gmax-inteleon-returns": {
-   "name": "Gigantamax Inteleon returns in a special Max Battle event.",
-   "researchTasks": [],
-   "updated": "2026-12-27T19:13:44.694Z",
-   "sources": [
-    {
-     "id": "official",
-     "name": "Pokémon GO (official)",
-     "trust": "official",
-     "url": "https://pokemongo.com/news/gmax-inteleon-returns/"
-    }
-   ],
-   "image": "https://lh3.googleusercontent.com/888Loq1T5DFCRDq3sK8yLv4eGMtc4A27YQ52O4aTy9epQ0jefToZtmmOWQHg_THwPQtPsj9pVyxl2rXK0Tp-7lCJII4ejpCyH862C_8ifZQ",
-   "imageProvenance": {
-    "source": "Pokémon GO (official)",
-    "sourceUrl": "https://pokemongo.com/news/gmax-inteleon-returns/",
-    "imageUrl": "https://lh3.googleusercontent.com/888Loq1T5DFCRDq3sK8yLv4eGMtc4A27YQ52O4aTy9epQ0jefToZtmmOWQHg_THwPQtPsj9pVyxl2rXK0Tp-7lCJII4ejpCyH862C_8ifZQ",
-    "checkedFor": "Gigantamax Inteleon returns in a special Max Battle event.",
-    "checkedAt": "2026-12-27",
-    "retrievedAt": "2026-12-27T19:13:44.694Z"
-   },
-   "fields": {
-    "bonuses": [
-     {
-      "text": "The following bonuses will be active during the event.",
-      "sources": [
-       "official"
-      ],
-      "status": "official"
-     },
-     {
-      "text": "Max Particle collection limit increased to 1,600",
-      "sources": [
-       "official"
-      ],
-      "status": "official"
-     },
-     {
-      "text": "All Power Spots will host Gigantamax Battles",
-      "sources": [
-       "official"
-      ],
-      "status": "official"
-     },
-     {
-      "text": "Power Spots will refresh more frequently",
-      "sources": [
-       "official"
-      ],
-      "status": "official"
-     },
-     {
-      "text": "Additional Power Spots will be active",
-      "sources": [
-       "official"
-      ],
-      "status": "official"
-     },
-     {
-      "text": "8× Max Particles from Power Spots",
-      "sources": [
-       "official"
-      ],
-      "status": "official"
-     },
-     {
-      "text": "Up to three Special Trades for the day",
-      "sources": [
-       "official"
-      ],
-      "status": "official"
-     },
-     {
-      "text": "From January 16 at 4:00 p.m. to January 17 at 1:00 a.m. PST (GMT−8), the daily Remote Raid limit will increase from 10 to 20",
-      "sources": [
-       "official"
-      ],
-      "status": "official"
-     },
-     {
-      "text": "The following bonuses will be active on January 17, 2027, from 12:00 a.m. to 5:00 p.m. local time.",
-      "sources": [
-       "official"
-      ],
-      "status": "official"
-     },
-     {
-      "text": "2× Max Particles from exploring*",
-      "sources": [
-       "official"
-      ],
-      "status": "official"
-     },
-     {
-      "text": "1/4 Adventuring distance to receive Max Particles**",
-      "sources": [
-       "official"
-      ],
-      "status": "official"
-     }
-    ],
-    "featured": [],
-    "raids": [
-     {
-      "text": "Sunday, January 17, 2027, from 2:00 p.m. to 5:00 p.m. in the GMT+8 to GMT+14 time zones",
-      "sources": [
-       "official"
-      ],
-      "status": "official"
-     },
-     {
-      "text": "We sincerely apologize for any inconvenience our Trainers in certain regions experienced during Gigantamax Inteleon Max Battle Day .",
-      "sources": [
-       "official"
-      ],
-      "status": "official"
-     },
-     {
-      "text": "To compensate for the technical issues that occurred during this event, we’re holding a special Max Battle makeup event for affected Trainers on Sunday, January 17, 2027.",
-      "sources": [
-       "official"
-      ],
-      "status": "official"
-     },
-     {
-      "text": "Thank you for your understanding, and we appreciate your continued passion for Pokémon GO!",
-      "sources": [
-       "official"
-      ],
-      "status": "official"
-     }
-    ],
-    "eggs": [],
-    "research": [],
-    "shiny": [],
-    "moves": [],
-    "costumes": [],
-    "tickets": [],
-    "dates": [
-     {
-      "text": "Sunday, January 17, 2027, from 2:00 p.m. to 5:00 p.m. in the GMT+8 to GMT+14 time zones",
-      "sources": [
-       "official"
-      ],
-      "status": "official"
-     },
-     {
-      "text": "From January 16 at 4:00 p.m. to January 17 at 1:00 a.m. PST (GMT−8), the daily Remote Raid limit will increase from 10 to 20",
-      "sources": [
-       "official"
-      ],
-      "status": "official"
-     },
-     {
-      "text": "The following bonuses will be active on January 17, 2027, from 12:00 a.m. to 5:00 p.m. local time.",
-      "sources": [
-       "official"
-      ],
-      "status": "official"
-     }
-    ],
-    "researchTasks": []
-   },
-   "pokemon": [],
-   "encounters": [],
-   "activities": [],
-   "internalValidation": {
-    "warnings": [],
-    "lifecycleDeclared": false,
-    "fields": {
-     "bonuses": [
-      {
-       "text": "The following bonuses will be active during the event."
-      },
-      {
-       "text": "Max Particle collection limit increased to 1,600"
-      },
-      {
-       "text": "All Power Spots will host Gigantamax Battles"
-      },
-      {
-       "text": "Power Spots will refresh more frequently"
-      },
-      {
-       "text": "Additional Power Spots will be active"
-      },
-      {
-       "text": "8× Max Particles from Power Spots"
-      },
-      {
-       "text": "Up to three Special Trades for the day"
-      },
-      {
-       "text": "From January 16 at 4:00 p.m. to January 17 at 1:00 a.m. PST (GMT−8), the daily Remote Raid limit will increase from 10 to 20"
-      },
-      {
-       "text": "The following bonuses will be active on January 17, 2027, from 12:00 a.m. to 5:00 p.m. local time."
-      },
-      {
-       "text": "2× Max Particles from exploring*"
-      },
-      {
-       "text": "1/4 Adventuring distance to receive Max Particles**"
-      }
-     ],
-     "featured": [],
-     "raids": [
-      {
-       "text": "Sunday, January 17, 2027, from 2:00 p.m. to 5:00 p.m. in the GMT+8 to GMT+14 time zones"
-      },
-      {
-       "text": "We sincerely apologize for any inconvenience our Trainers in certain regions experienced during Gigantamax Inteleon Max Battle Day ."
-      },
-      {
-       "text": "To compensate for the technical issues that occurred during this event, we’re holding a special Max Battle makeup event for affected Trainers on Sunday, January 17, 2027."
-      },
-      {
-       "text": "Thank you for your understanding, and we appreciate your continued passion for Pokémon GO!"
-      }
-     ],
-     "eggs": [],
-     "research": [],
-     "shiny": [],
-     "moves": [],
-     "costumes": [],
-     "tickets": [],
-     "dates": [
-      {
-       "text": "Sunday, January 17, 2027, from 2:00 p.m. to 5:00 p.m. in the GMT+8 to GMT+14 time zones"
-      },
-      {
-       "text": "From January 16 at 4:00 p.m. to January 17 at 1:00 a.m. PST (GMT−8), the daily Remote Raid limit will increase from 10 to 20"
-      },
-      {
-       "text": "The following bonuses will be active on January 17, 2027, from 12:00 a.m. to 5:00 p.m. local time."
-      }
-     ]
-    },
-    "legacyDates": {
-     "start": "",
-     "end": ""
-    },
-    "conflicts": []
-   }
-  },
-  "official:communityday-january-2027-charcadet": {
-   "name": "January 2027 Community Day: Charcadet",
-   "researchTasks": [],
-   "updated": "2026-12-27T19:13:44.694Z",
-   "sources": [
-    {
-     "id": "official",
-     "name": "Pokémon GO (official)",
-     "trust": "official",
-     "url": "https://pokemongo.com/news/communityday-january-2027-charcadet/"
-    }
-   ],
-   "image": "https://lh3.googleusercontent.com/t9DqxYgJ-rsBUB9SJUj0J-pqPSRw9jX5cgSrKgthMoUWJdX0PqgIPmr7GnQkc0N9uCpimVoEpoJsLKkLILCk-HIvkOQ_n8tN2VEXQmTkFw",
-   "imageProvenance": {
-    "source": "Pokémon GO (official)",
-    "sourceUrl": "https://pokemongo.com/news/communityday-january-2027-charcadet/",
-    "imageUrl": "https://lh3.googleusercontent.com/t9DqxYgJ-rsBUB9SJUj0J-pqPSRw9jX5cgSrKgthMoUWJdX0PqgIPmr7GnQkc0N9uCpimVoEpoJsLKkLILCk-HIvkOQ_n8tN2VEXQmTkFw",
-    "checkedFor": "January 2027 Community Day: Charcadet",
-    "checkedAt": "2026-12-27",
-    "retrievedAt": "2026-12-27T19:13:44.694Z"
-   },
-   "fields": {
-    "bonuses": [
-     {
-      "text": "3× Stardust for catching Pokémon.",
-      "sources": [
-       "official"
-      ],
-      "status": "official"
-     },
-     {
-      "text": "2× Candy for catching Pokémon.",
-      "sources": [
-       "official"
-      ],
-      "status": "official"
-     },
-     {
-      "text": "2× chance for Trainers level 31 and up to receive Candy XL from catching Pokémon.",
-      "sources": [
-       "official"
-      ],
-      "status": "official"
-     },
-     {
-      "text": "Incense (excluding Daily Adventure Incense) activated during the event will last for three hours.",
-      "sources": [
-       "official"
-      ],
-      "status": "official"
-     },
-     {
-      "text": "Take a few snapshots during Community Day for a surprise!",
-      "sources": [
-       "official"
-      ],
-      "status": "official"
-     },
-     {
-      "text": "Lure Modules will last for one hour and may attract the featured Pokémon.**",
-      "sources": [
-       "official"
-      ],
-      "status": "official"
-     },
-     {
-      "text": "One additional Special Trade can be made for a maximum of two for the day.**",
-      "sources": [
-       "official"
-      ],
-      "status": "official"
-     },
-     {
-      "text": "Trades will require 50% less Stardust.**",
-      "sources": [
-       "official"
-      ],
-      "status": "official"
-     }
-    ],
-    "featured": [
-     {
-      "text": "Charcadet will appear more frequently in the wild.*",
-      "sources": [
-       "official"
-      ],
-      "status": "official"
-     }
-    ],
-    "raids": [],
-    "eggs": [],
-    "research": [
-     {
-      "text": "For US$1.99 (or the equivalent pricing tier in your local currency), you’ll be able to access the Charcadet Community Day Special Research. Complete this research for even more rewards, including the following.",
-      "sources": [
-       "official"
-      ],
-      "status": "official"
-     },
-     {
-      "text": "3 encounters with Charcadet that have a Special Background",
-      "sources": [
-       "official"
-      ],
-      "status": "official"
-     },
-     {
-      "text": "Additional encounters with Charcadet",
-      "sources": [
-       "official"
-      ],
-      "status": "official"
-     },
-     {
-      "text": "1 Premium Battle Pass",
-      "sources": [
-       "official"
-      ],
-      "status": "official"
-     },
-     {
-      "text": "1 Rare Candy XL",
-      "sources": [
-       "official"
-      ],
-      "status": "official"
-     },
-     {
-      "text": "Stay tuned for when tickets for the Special Research go live.",
-      "sources": [
-       "official"
-      ],
-      "status": "official"
-     },
-     {
-      "text": "Don’t forget: You’re now able to purchase and gift tickets to any of your friends that you’ve achieved a Friendship level of Great Friends or higher with.*",
-      "sources": [
-       "official"
-      ],
-      "status": "official"
-     },
-     {
-      "text": "To gift a ticket, tap the Special Research ticket in the in-game shop, then tap the Gift button instead of the Buy button.*",
-      "sources": [
-       "official"
-      ],
-      "status": "official"
-     },
-     {
-      "text": "Tickets are nonrefundable (subject to applicable law and the exceptions set forth in the Terms of Service). Please note that this Special Research will not include an in-game medal and will not feature a story.",
-      "sources": [
-       "official"
-      ],
-      "status": "official"
-     }
-    ],
-    "shiny": [],
-    "moves": [
-     {
-      "text": "Evolve Charcadet during the event or up to four hours afterwards to get either an Armarouge that knows the Charged Attack Armor Cannon or a Ceruledge that knows the Charged Attack Bitter Blade.",
-      "sources": [
-       "official"
-      ],
-      "status": "official"
-     },
-     {
-      "text": "Trainer Battles: 90 power and lowers the user’s Defense by two stages",
-      "sources": [
-       "official"
-      ],
-      "status": "official"
-     },
-     {
-      "text": "Gyms and raids: 160 power",
-      "sources": [
-       "official"
-      ],
-      "status": "official"
-     },
-     {
-      "text": "Trainer Battles: 60 power and increases the user’s Defense by one stage",
-      "sources": [
-       "official"
-      ],
-      "status": "official"
-     },
-     {
-      "text": "Gyms and raids: 75 power",
-      "sources": [
-       "official"
-      ],
-      "status": "official"
-     }
-    ],
-    "costumes": [],
-    "tickets": [
-     {
-      "text": "For US$1.99 (or the equivalent pricing tier in your local currency), you’ll be able to access the Charcadet Community Day Special Research. Complete this research for even more rewards, including the following.",
-      "sources": [
-       "official"
-      ],
-      "status": "official"
-     },
-     {
-      "text": "The Charcadet Community Day Ultra Ticket Box will be available soon for US$1.99 (or the equivalent pricing tier in your local currency) and includes an event ticket and five Ultra Balls at no additional cost!",
-      "sources": [
-       "official"
-      ],
-      "status": "official"
-     }
-    ],
-    "dates": [
-     {
-      "text": "Saturday, January 16, 2027, from 2:00 p.m. to 5:00 p.m. local time",
-      "sources": [
-       "official"
-      ],
-      "status": "official"
-     }
-    ],
-    "researchTasks": []
-   },
-   "normalizedEvent": {
-    "schemaVersion": 1,
-    "eventId": "official:communityday-january-2027-charcadet",
-    "aliases": [],
-    "family": "community-day",
-    "title": "January 2027 Community Day: Charcadet",
-    "dateText": "Saturday, January 16, 2027, from 2:00 p.m. to 5:00 p.m. local time",
-    "completeness": "partial",
-    "lifecycle": "announced",
-    "attendance": "",
-    "location": null,
-    "image": "https://lh3.googleusercontent.com/t9DqxYgJ-rsBUB9SJUj0J-pqPSRw9jX5cgSrKgthMoUWJdX0PqgIPmr7GnQkc0N9uCpimVoEpoJsLKkLILCk-HIvkOQ_n8tN2VEXQmTkFw",
-    "notes": [],
-    "internalValidation": {
-     "warnings": [],
-     "lifecycleDeclared": false,
-     "native": true,
-     "fields": {
-      "bonuses": [
-       {
-        "text": "3× Stardust for catching Pokémon."
-       },
-       {
-        "text": "2× Candy for catching Pokémon."
-       },
-       {
-        "text": "2× chance for Trainers level 31 and up to receive Candy XL from catching Pokémon."
-       },
-       {
-        "text": "Incense (excluding Daily Adventure Incense) activated during the event will last for three hours."
-       },
-       {
-        "text": "Take a few snapshots during Community Day for a surprise!"
-       },
-       {
-        "text": "Lure Modules will last for one hour and may attract the featured Pokémon.**"
-       },
-       {
-        "text": "One additional Special Trade can be made for a maximum of two for the day.**"
-       },
-       {
-        "text": "Trades will require 50% less Stardust.**"
-       }
-      ],
-      "featured": [
-       {
-        "text": "Charcadet will appear more frequently in the wild.*"
-       }
-      ],
-      "raids": [],
-      "eggs": [],
-      "research": [
-       {
-        "text": "For US$1.99 (or the equivalent pricing tier in your local currency), you’ll be able to access the Charcadet Community Day Special Research. Complete this research for even more rewards, including the following."
-       },
-       {
-        "text": "3 encounters with Charcadet that have a Special Background"
-       },
-       {
-        "text": "Additional encounters with Charcadet"
-       },
-       {
-        "text": "1 Premium Battle Pass"
-       },
-       {
-        "text": "1 Rare Candy XL"
-       },
-       {
-        "text": "Stay tuned for when tickets for the Special Research go live."
-       },
-       {
-        "text": "Don’t forget: You’re now able to purchase and gift tickets to any of your friends that you’ve achieved a Friendship level of Great Friends or higher with.*"
-       },
-       {
-        "text": "To gift a ticket, tap the Special Research ticket in the in-game shop, then tap the Gift button instead of the Buy button.*"
-       },
-       {
-        "text": "Tickets are nonrefundable (subject to applicable law and the exceptions set forth in the Terms of Service). Please note that this Special Research will not include an in-game medal and will not feature a story."
-       }
-      ],
-      "shiny": [],
-      "moves": [
-       {
-        "text": "Evolve Charcadet during the event or up to four hours afterwards to get either an Armarouge that knows the Charged Attack Armor Cannon or a Ceruledge that knows the Charged Attack Bitter Blade."
-       },
-       {
-        "text": "Trainer Battles: 90 power and lowers the user’s Defense by two stages"
-       },
-       {
-        "text": "Gyms and raids: 160 power"
-       },
-       {
-        "text": "Trainer Battles: 60 power and increases the user’s Defense by one stage"
-       },
-       {
-        "text": "Gyms and raids: 75 power"
-       }
-      ],
-      "costumes": [],
-      "tickets": [
-       {
-        "text": "For US$1.99 (or the equivalent pricing tier in your local currency), you’ll be able to access the Charcadet Community Day Special Research. Complete this research for even more rewards, including the following."
-       },
-       {
-        "text": "The Charcadet Community Day Ultra Ticket Box will be available soon for US$1.99 (or the equivalent pricing tier in your local currency) and includes an event ticket and five Ultra Balls at no additional cost!"
-       }
-      ],
-      "dates": [
-       {
-        "text": "Saturday, January 16, 2027, from 2:00 p.m. to 5:00 p.m. local time"
-       }
-      ]
-     },
-     "legacyDates": {
-      "start": "",
-      "end": ""
-     },
-     "conflicts": []
-    },
-    "schedule": {
-     "start": "2027-01-16T14:00",
-     "end": "2027-01-16T17:00",
-     "timeBasis": "player-local"
-    },
-    "activities": [],
-    "bonuses": [
-     "3× Stardust for catching Pokémon.",
-     "2× Candy for catching Pokémon.",
-     "2× chance for Trainers level 31 and up to receive Candy XL from catching Pokémon.",
-     "Incense (excluding Daily Adventure Incense) activated during the event will last for three hours.",
-     "Take a few snapshots during Community Day for a surprise!",
-     "Lure Modules will last for one hour and may attract the featured Pokémon.**",
-     "One additional Special Trade can be made for a maximum of two for the day.**",
-     "Trades will require 50% less Stardust.**"
-    ],
-    "research": [],
-    "passes": [],
-    "tickets": [
-     "For US$1.99 (or the equivalent pricing tier in your local currency), you’ll be able to access the Charcadet Community Day Special Research. Complete this research for even more rewards, including the following.",
-     "The Charcadet Community Day Ultra Ticket Box will be available soon for US$1.99 (or the equivalent pricing tier in your local currency) and includes an event ticket and five Ultra Balls at no additional cost!"
-    ],
-    "sources": [
-     {
-      "id": "official",
-      "name": "Pokémon GO (official)",
-      "trust": "official",
-      "url": "https://pokemongo.com/news/communityday-january-2027-charcadet/"
-     }
-    ],
-    "pokemon": [],
-    "encounters": [],
-    "groups": {}
-   },
-   "pokemon": [],
-   "encounters": [],
-   "activities": [],
-   "internalValidation": {
-    "warnings": [],
-    "lifecycleDeclared": false,
-    "fields": {
-     "bonuses": [
-      {
-       "text": "3× Stardust for catching Pokémon."
-      },
-      {
-       "text": "2× Candy for catching Pokémon."
-      },
-      {
-       "text": "2× chance for Trainers level 31 and up to receive Candy XL from catching Pokémon."
-      },
-      {
-       "text": "Incense (excluding Daily Adventure Incense) activated during the event will last for three hours."
-      },
-      {
-       "text": "Take a few snapshots during Community Day for a surprise!"
-      },
-      {
-       "text": "Lure Modules will last for one hour and may attract the featured Pokémon.**"
-      },
-      {
-       "text": "One additional Special Trade can be made for a maximum of two for the day.**"
-      },
-      {
-       "text": "Trades will require 50% less Stardust.**"
-      }
-     ],
-     "featured": [
-      {
-       "text": "Charcadet will appear more frequently in the wild.*"
-      }
-     ],
-     "raids": [],
-     "eggs": [],
-     "research": [
-      {
-       "text": "For US$1.99 (or the equivalent pricing tier in your local currency), you’ll be able to access the Charcadet Community Day Special Research. Complete this research for even more rewards, including the following."
-      },
-      {
-       "text": "3 encounters with Charcadet that have a Special Background"
-      },
-      {
-       "text": "Additional encounters with Charcadet"
-      },
-      {
-       "text": "1 Premium Battle Pass"
-      },
-      {
-       "text": "1 Rare Candy XL"
-      },
-      {
-       "text": "Stay tuned for when tickets for the Special Research go live."
-      },
-      {
-       "text": "Don’t forget: You’re now able to purchase and gift tickets to any of your friends that you’ve achieved a Friendship level of Great Friends or higher with.*"
-      },
-      {
-       "text": "To gift a ticket, tap the Special Research ticket in the in-game shop, then tap the Gift button instead of the Buy button.*"
-      },
-      {
-       "text": "Tickets are nonrefundable (subject to applicable law and the exceptions set forth in the Terms of Service). Please note that this Special Research will not include an in-game medal and will not feature a story."
-      }
-     ],
-     "shiny": [],
-     "moves": [
-      {
-       "text": "Evolve Charcadet during the event or up to four hours afterwards to get either an Armarouge that knows the Charged Attack Armor Cannon or a Ceruledge that knows the Charged Attack Bitter Blade."
-      },
-      {
-       "text": "Trainer Battles: 90 power and lowers the user’s Defense by two stages"
-      },
-      {
-       "text": "Gyms and raids: 160 power"
-      },
-      {
-       "text": "Trainer Battles: 60 power and increases the user’s Defense by one stage"
-      },
-      {
-       "text": "Gyms and raids: 75 power"
-      }
-     ],
-     "costumes": [],
-     "tickets": [
-      {
-       "text": "For US$1.99 (or the equivalent pricing tier in your local currency), you’ll be able to access the Charcadet Community Day Special Research. Complete this research for even more rewards, including the following."
-      },
-      {
-       "text": "The Charcadet Community Day Ultra Ticket Box will be available soon for US$1.99 (or the equivalent pricing tier in your local currency) and includes an event ticket and five Ultra Balls at no additional cost!"
-      }
-     ],
-     "dates": [
-      {
-       "text": "Saturday, January 16, 2027, from 2:00 p.m. to 5:00 p.m. local time"
-      }
-     ]
-    },
-    "legacyDates": {
-     "start": "",
-     "end": ""
-    },
-    "conflicts": []
-   }
-  },
-  "official:communitydayclassic-treecko-jan-2027": {
-   "name": "January 2027 Community Day Classic: Treecko",
-   "researchTasks": [],
-   "updated": "2026-12-27T19:13:44.694Z",
-   "sources": [
-    {
-     "id": "official",
-     "name": "Pokémon GO (official)",
-     "trust": "official",
-     "url": "https://pokemongo.com/news/communitydayclassic-treecko-jan-2027/"
-    }
-   ],
-   "image": "https://lh3.googleusercontent.com/F-Hiip-9hJUCLFpVKgsSWv39mb-eTsm_Yuv-uM0RcCcu9csgMndSCzZN6-pGAgsS8Rapd-6h4YQHtQ6LE2PIQ92jnRW304rHCUe5EMqOD5U",
-   "imageProvenance": {
-    "source": "Pokémon GO (official)",
-    "sourceUrl": "https://pokemongo.com/news/communitydayclassic-treecko-jan-2027/",
-    "imageUrl": "https://lh3.googleusercontent.com/F-Hiip-9hJUCLFpVKgsSWv39mb-eTsm_Yuv-uM0RcCcu9csgMndSCzZN6-pGAgsS8Rapd-6h4YQHtQ6LE2PIQ92jnRW304rHCUe5EMqOD5U",
-    "checkedFor": "January 2027 Community Day Classic: Treecko",
-    "checkedAt": "2026-12-27",
-    "retrievedAt": "2026-12-27T19:13:44.694Z"
-   },
-   "fields": {
-    "bonuses": [
-     {
-      "text": "3× XP for catching Pokémon.",
-      "sources": [
-       "official"
-      ],
-      "status": "official"
-     },
-     {
-      "text": "Incense (excluding Daily Adventure Incense) activated during the event will last for three hours.",
-      "sources": [
-       "official"
-      ],
-      "status": "official"
-     },
-     {
-      "text": "Take a few snapshots during Community Day Classic for a surprise!",
-      "sources": [
-       "official"
-      ],
-      "status": "official"
-     },
-     {
-      "text": "Lure Modules will last for one hour and may attract the featured Pokémon.*",
-      "sources": [
-       "official"
-      ],
-      "status": "official"
-     }
-    ],
-    "featured": [
-     {
-      "text": "Treecko will appear more frequently in the wild.*",
-      "sources": [
-       "official"
-      ],
-      "status": "official"
-     }
-    ],
-    "raids": [],
-    "eggs": [],
-    "research": [
-     {
-      "text": "For US$1.99 (or the equivalent pricing tier in your local currency), you’ll be able to access the Treecko Community Day Classic Special Research. Complete this research for even more rewards, including the following.",
-      "sources": [
-       "official"
-      ],
-      "status": "official"
-     },
-     {
-      "text": "3 encounters with Treecko that have a Special Background",
-      "sources": [
-       "official"
-      ],
-      "status": "official"
-     },
-     {
-      "text": "Additional encounters with Treecko",
-      "sources": [
-       "official"
-      ],
-      "status": "official"
-     },
-     {
-      "text": "1 Premium Battle Pass",
-      "sources": [
-       "official"
-      ],
-      "status": "official"
-     },
-     {
-      "text": "1 Rare Candy XL",
-      "sources": [
-       "official"
-      ],
-      "status": "official"
-     },
-     {
-      "text": "Stay tuned for when tickets for the Special Research go live.",
-      "sources": [
-       "official"
-      ],
-      "status": "official"
-     },
-     {
-      "text": "Don’t forget: You’re now able to purchase and gift tickets to any of your friends that you’ve achieved a Friendship level of Great Friends or higher with.*",
-      "sources": [
-       "official"
-      ],
-      "status": "official"
-     },
-     {
-      "text": "To gift a ticket, tap the Special Research ticket in the in-game shop, then tap the Gift button instead of the Buy button.**",
-      "sources": [
-       "official"
-      ],
-      "status": "official"
-     }
-    ],
-    "shiny": [],
-    "moves": [
-     {
-      "text": "Evolve Grovyle (Treecko’s Evolution) from the beginning of the event until January 2, 2027, at 9:00 p.m. local time to get a Sceptile that knows the Charged Attack Frenzy Plant.",
-      "sources": [
-       "official"
-      ],
-      "status": "official"
-     },
-     {
-      "text": "Trainer Battles : 100 power",
-      "sources": [
-       "official"
-      ],
-      "status": "official"
-     },
-     {
-      "text": "Gyms and raids : 100 power",
-      "sources": [
-       "official"
-      ],
-      "status": "official"
-     }
-    ],
-    "costumes": [],
-    "tickets": [
-     {
-      "text": "For US$1.99 (or the equivalent pricing tier in your local currency), you’ll be able to access the Treecko Community Day Classic Special Research. Complete this research for even more rewards, including the following.",
-      "sources": [
-       "official"
-      ],
-      "status": "official"
-     },
-     {
-      "text": "The Treecko Community Day Classic Ultra Ticket Box will be available for US$1.99 (or the equivalent pricing tier in your local currency) and includes an event ticket and five Ultra Balls!",
-      "sources": [
-       "official"
-      ],
-      "status": "official"
-     },
-     {
-      "text": "Check it out in the Pokémon GO Web Store soon!",
-      "sources": [
-       "official"
-      ],
-      "status": "official"
-     }
-    ],
-    "dates": [
-     {
-      "text": "Saturday, January 2, 2027, from 2:00 p.m. to 5:00 p.m. local time",
-      "sources": [
-       "official"
-      ],
-      "status": "official"
-     },
-     {
-      "text": "Evolve Grovyle (Treecko’s Evolution) from the beginning of the event until January 2, 2027, at 9:00 p.m. local time to get a Sceptile that knows the Charged Attack Frenzy Plant.",
-      "sources": [
-       "official"
-      ],
-      "status": "official"
-     }
-    ],
-    "researchTasks": []
-   },
-   "normalizedEvent": {
-    "schemaVersion": 1,
-    "eventId": "official:communitydayclassic-treecko-jan-2027",
-    "aliases": [],
-    "family": "community-day",
-    "title": "January 2027 Community Day Classic: Treecko",
-    "dateText": "Saturday, January 2, 2027, from 2:00 p.m. to 5:00 p.m. local time",
-    "completeness": "partial",
-    "lifecycle": "announced",
-    "attendance": "",
-    "location": null,
-    "image": "https://lh3.googleusercontent.com/F-Hiip-9hJUCLFpVKgsSWv39mb-eTsm_Yuv-uM0RcCcu9csgMndSCzZN6-pGAgsS8Rapd-6h4YQHtQ6LE2PIQ92jnRW304rHCUe5EMqOD5U",
-    "notes": [],
-    "internalValidation": {
-     "warnings": [],
-     "lifecycleDeclared": false,
-     "native": true,
-     "fields": {
-      "bonuses": [
-       {
-        "text": "3× XP for catching Pokémon."
-       },
-       {
-        "text": "Incense (excluding Daily Adventure Incense) activated during the event will last for three hours."
-       },
-       {
-        "text": "Take a few snapshots during Community Day Classic for a surprise!"
-       },
-       {
-        "text": "Lure Modules will last for one hour and may attract the featured Pokémon.*"
-       }
-      ],
-      "featured": [
-       {
-        "text": "Treecko will appear more frequently in the wild.*"
-       }
-      ],
-      "raids": [],
-      "eggs": [],
-      "research": [
-       {
-        "text": "For US$1.99 (or the equivalent pricing tier in your local currency), you’ll be able to access the Treecko Community Day Classic Special Research. Complete this research for even more rewards, including the following."
-       },
-       {
-        "text": "3 encounters with Treecko that have a Special Background"
-       },
-       {
-        "text": "Additional encounters with Treecko"
-       },
-       {
-        "text": "1 Premium Battle Pass"
-       },
-       {
-        "text": "1 Rare Candy XL"
-       },
-       {
-        "text": "Stay tuned for when tickets for the Special Research go live."
-       },
-       {
-        "text": "Don’t forget: You’re now able to purchase and gift tickets to any of your friends that you’ve achieved a Friendship level of Great Friends or higher with.*"
-       },
-       {
-        "text": "To gift a ticket, tap the Special Research ticket in the in-game shop, then tap the Gift button instead of the Buy button.**"
-       }
-      ],
-      "shiny": [],
-      "moves": [
-       {
-        "text": "Evolve Grovyle (Treecko’s Evolution) from the beginning of the event until January 2, 2027, at 9:00 p.m. local time to get a Sceptile that knows the Charged Attack Frenzy Plant."
-       },
-       {
-        "text": "Trainer Battles : 100 power"
-       },
-       {
-        "text": "Gyms and raids : 100 power"
-       }
-      ],
-      "costumes": [],
-      "tickets": [
-       {
-        "text": "For US$1.99 (or the equivalent pricing tier in your local currency), you’ll be able to access the Treecko Community Day Classic Special Research. Complete this research for even more rewards, including the following."
-       },
-       {
-        "text": "The Treecko Community Day Classic Ultra Ticket Box will be available for US$1.99 (or the equivalent pricing tier in your local currency) and includes an event ticket and five Ultra Balls!"
-       },
-       {
-        "text": "Check it out in the Pokémon GO Web Store soon!"
-       }
-      ],
-      "dates": [
-       {
-        "text": "Saturday, January 2, 2027, from 2:00 p.m. to 5:00 p.m. local time"
-       },
-       {
-        "text": "Evolve Grovyle (Treecko’s Evolution) from the beginning of the event until January 2, 2027, at 9:00 p.m. local time to get a Sceptile that knows the Charged Attack Frenzy Plant."
-       }
-      ]
-     },
-     "legacyDates": {
-      "start": "",
-      "end": ""
-     },
-     "conflicts": []
-    },
-    "schedule": {
-     "start": "2027-01-02T14:00",
-     "end": "2027-01-02T17:00",
-     "timeBasis": "player-local"
-    },
-    "activities": [],
-    "bonuses": [
-     "3× XP for catching Pokémon.",
-     "Incense (excluding Daily Adventure Incense) activated during the event will last for three hours.",
-     "Take a few snapshots during Community Day Classic for a surprise!",
-     "Lure Modules will last for one hour and may attract the featured Pokémon.*"
-    ],
-    "research": [],
-    "passes": [],
-    "tickets": [
-     "For US$1.99 (or the equivalent pricing tier in your local currency), you’ll be able to access the Treecko Community Day Classic Special Research. Complete this research for even more rewards, including the following.",
-     "The Treecko Community Day Classic Ultra Ticket Box will be available for US$1.99 (or the equivalent pricing tier in your local currency) and includes an event ticket and five Ultra Balls!",
-     "Check it out in the Pokémon GO Web Store soon!"
-    ],
-    "sources": [
-     {
-      "id": "official",
-      "name": "Pokémon GO (official)",
-      "trust": "official",
-      "url": "https://pokemongo.com/news/communitydayclassic-treecko-jan-2027/"
-     }
-    ],
-    "pokemon": [],
-    "encounters": [],
-    "groups": {}
-   },
-   "pokemon": [],
-   "encounters": [],
-   "activities": [],
-   "internalValidation": {
-    "warnings": [],
-    "lifecycleDeclared": false,
-    "fields": {
-     "bonuses": [
-      {
-       "text": "3× XP for catching Pokémon."
-      },
-      {
-       "text": "Incense (excluding Daily Adventure Incense) activated during the event will last for three hours."
-      },
-      {
-       "text": "Take a few snapshots during Community Day Classic for a surprise!"
-      },
-      {
-       "text": "Lure Modules will last for one hour and may attract the featured Pokémon.*"
-      }
-     ],
-     "featured": [
-      {
-       "text": "Treecko will appear more frequently in the wild.*"
-      }
-     ],
-     "raids": [],
-     "eggs": [],
-     "research": [
-      {
-       "text": "For US$1.99 (or the equivalent pricing tier in your local currency), you’ll be able to access the Treecko Community Day Classic Special Research. Complete this research for even more rewards, including the following."
-      },
-      {
-       "text": "3 encounters with Treecko that have a Special Background"
-      },
-      {
-       "text": "Additional encounters with Treecko"
-      },
-      {
-       "text": "1 Premium Battle Pass"
-      },
-      {
-       "text": "1 Rare Candy XL"
-      },
-      {
-       "text": "Stay tuned for when tickets for the Special Research go live."
-      },
-      {
-       "text": "Don’t forget: You’re now able to purchase and gift tickets to any of your friends that you’ve achieved a Friendship level of Great Friends or higher with.*"
-      },
-      {
-       "text": "To gift a ticket, tap the Special Research ticket in the in-game shop, then tap the Gift button instead of the Buy button.**"
-      }
-     ],
-     "shiny": [],
-     "moves": [
-      {
-       "text": "Evolve Grovyle (Treecko’s Evolution) from the beginning of the event until January 2, 2027, at 9:00 p.m. local time to get a Sceptile that knows the Charged Attack Frenzy Plant."
-      },
-      {
-       "text": "Trainer Battles : 100 power"
-      },
-      {
-       "text": "Gyms and raids : 100 power"
-      }
-     ],
-     "costumes": [],
-     "tickets": [
-      {
-       "text": "For US$1.99 (or the equivalent pricing tier in your local currency), you’ll be able to access the Treecko Community Day Classic Special Research. Complete this research for even more rewards, including the following."
-      },
-      {
-       "text": "The Treecko Community Day Classic Ultra Ticket Box will be available for US$1.99 (or the equivalent pricing tier in your local currency) and includes an event ticket and five Ultra Balls!"
-      },
-      {
-       "text": "Check it out in the Pokémon GO Web Store soon!"
-      }
-     ],
-     "dates": [
-      {
-       "text": "Saturday, January 2, 2027, from 2:00 p.m. to 5:00 p.m. local time"
-      },
-      {
-       "text": "Evolve Grovyle (Treecko’s Evolution) from the beginning of the event until January 2, 2027, at 9:00 p.m. local time to get a Sceptile that knows the Charged Attack Frenzy Plant."
-      }
-     ]
-    },
-    "legacyDates": {
-     "start": "",
-     "end": ""
-    },
-    "conflicts": []
-   }
   },
   "leekduck:pokemonspotlighthour2026-12-24": {
    "name": "Delibird Spotlight Hour - Leek Duck | Pokémon GO News and Resources",
