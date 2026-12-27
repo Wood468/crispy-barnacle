@@ -1,28 +1,13 @@
 {
  "alerted": [
-  "event-importer.yml",
-  "store-watch.yml",
   "ai-heartbeat-shiny"
  ],
- "alertAt": {
-  "event-importer.yml": "2026-12-27T05:46:06.547Z",
-  "store-watch.yml": "2026-12-27T05:46:07.123Z"
- },
+ "alertAt": {},
  "unmatched": [],
  "aiAlertAt": {
   "ai-heartbeat-shiny": "2026-12-26T23:47:12.211Z"
  },
- "criticalIncident": {
-  "key": "event-importer",
-  "firstSeen": "2026-12-27T05:46:07.664Z",
-  "firstAckAt": null,
-  "lastAckAt": null,
-  "lastAttemptAt": null,
-  "escalated": false,
-  "lastBadAt": "2026-12-27T05:46:07.664Z",
-  "recovering": false,
-  "reason": "importer-stale"
- },
+ "criticalIncident": null,
  "healthDigest": null,
  "parityProblemSince": null,
  "recoveryDispatchAt": {
