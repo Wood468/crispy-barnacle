@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-27T20:42:06.398Z",
+ "updated": "2026-12-27T20:58:12.821Z",
  "jobs": [
   {
    "id": "event-importer.yml",
    "name": "Event importer",
    "everyH": 1,
-   "lastSuccess": "2026-12-27T19:13:59.000Z",
+   "lastSuccess": "2026-12-27T20:57:49.000Z",
    "state": "fresh"
   },
   {
@@ -91,7 +91,7 @@
    "id": "ai-heartbeat-event-check",
    "name": "AI event check",
    "everyH": 168,
-   "lastSuccess": "2026-12-20T20:45:00.000Z",
+   "lastSuccess": "2026-12-27T20:55:00.000Z",
    "state": "fresh"
   },
   {
