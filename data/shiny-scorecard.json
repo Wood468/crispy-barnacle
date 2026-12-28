@@ -1,51 +1,11 @@
 {
- "updated": "2026-12-28T01:05:57.192Z",
- "claims": 23,
- "official": 23,
+ "updated": "2026-12-28T22:28:30.378Z",
+ "claims": 14,
+ "official": 14,
  "communityOnly": 0,
  "unsourced": 0,
  "score": 100,
  "issues": [
-  {
-   "event": "winter26",
-   "issue": "costume tangela|holiday attire still has no picture; event starts 2026-12-22",
-   "level": "warn"
-  },
-  {
-   "event": "winter26",
-   "issue": "costume tangrowth|holiday attire still has no picture; event starts 2026-12-22",
-   "level": "warn"
-  },
-  {
-   "event": "winter26",
-   "issue": "costume paldean wooper|holiday attire has no picture and is not tracked as missing",
-   "level": "warn"
-  },
-  {
-   "event": "winter26",
-   "issue": "costume clodsire|holiday attire still has no picture; event starts 2026-12-22",
-   "level": "warn"
-  },
-  {
-   "event": "winter26",
-   "issue": "costume delibird|holiday ribbon still has no picture; event starts 2026-12-22",
-   "level": "warn"
-  },
-  {
-   "event": "winter26",
-   "issue": "costume wooloo|holiday attire still has no picture; event starts 2026-12-22",
-   "level": "warn"
-  },
-  {
-   "event": "winter26",
-   "issue": "costume sudowoodo|holiday attire still has no picture; event starts 2026-12-22",
-   "level": "warn"
-  },
-  {
-   "event": "winter26",
-   "issue": "costume charjabug|holiday attire still has no picture; event starts 2026-12-22",
-   "level": "warn"
-  },
   {
    "event": "newyears27",
    "issue": "costume hoothoot|new year's outfit still has no picture; event starts 2026-12-29",
