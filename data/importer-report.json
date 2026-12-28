@@ -1,5 +1,5 @@
 {
- "runAt": "2026-12-28T12:33:14.838Z",
+ "runAt": "2026-12-28T19:05:00.174Z",
  "artworkCoverage": {
   "selected": 60,
   "missing": 80,
@@ -579,18 +579,18 @@
    "error": ""
   },
   "leekduck": {
-   "listed": 58,
+   "listed": 57,
    "error": ""
   },
   "hub": {
-   "listed": 16,
+   "listed": 17,
    "error": ""
   }
  },
  "pagesRead": 80,
  "events": 140,
  "worldEvents": 79,
- "worldSnapshotUpdated": "2026-12-28T12:33:14.836Z",
+ "worldSnapshotUpdated": "2026-12-28T19:05:00.173Z",
  "worldIds": [
   "w-celebrate-with-pok-mon-go-at-the-pok-mon-fossil-mu",
   "w-pokemon-jet-red-collaboration-event",
@@ -927,15 +927,8 @@
    ]
   },
   {
-   "event": "Chingling Hatch Day",
-   "field": "bonuses",
-   "missingFrom": [
-    "leekduck"
-   ]
-  },
-  {
-   "event": "Chingling Hatch Day",
-   "field": "research",
+   "event": "New Year's 2027",
+   "field": "costumes",
    "missingFrom": [
     "leekduck"
    ]
@@ -1059,7 +1052,7 @@
   "duplicates": 0,
   "skippedLarge": 0,
   "counts": {
-   "benefits": 8,
+   "benefits": 24,
    "featuredMoves": 0,
    "researchPrograms": 29,
    "unconfirmed": 0
@@ -1070,12 +1063,6 @@
     "benefitCount": 7,
     "featuredMoveCount": 0,
     "researchProgramCount": 2
-   },
-   {
-    "sourceUrl": "https://leekduck.com/events/chingling-hatch-day-2026/",
-    "benefitCount": 1,
-    "featuredMoveCount": 0,
-    "researchProgramCount": 3
    },
    {
     "sourceUrl": "https://leekduck.com/events/winter-holiday-2026/",
@@ -1148,6 +1135,12 @@
     "benefitCount": 0,
     "featuredMoveCount": 0,
     "researchProgramCount": 2
+   },
+   {
+    "sourceUrl": "https://leekduck.com/events/pokemon-go-tour-alola-kaohsiung-2027/",
+    "benefitCount": 17,
+    "featuredMoveCount": 0,
+    "researchProgramCount": 3
    }
   ],
   "errors": [],
@@ -1188,15 +1181,6 @@
      "benefits": 0,
      "featuredMoves": 0,
      "researchPrograms": 0
-    },
-    {
-     "eventId": "hatchdec",
-     "sourceUrls": [
-      "https://leekduck.com/events/chingling-hatch-day-2026/"
-     ],
-     "benefits": 1,
-     "featuredMoves": 0,
-     "researchPrograms": 3
     },
     {
      "eventId": "holidaygift",
@@ -1341,11 +1325,20 @@
      "benefits": 0,
      "featuredMoves": 0,
      "researchPrograms": 0
+    },
+    {
+     "eventId": "leekduck:mega-glalie-in-mega-raids-december-2026",
+     "sourceUrls": [
+      "https://leekduck.com/events/mega-glalie-in-mega-raids-december-2026/"
+     ],
+     "benefits": 0,
+     "featuredMoves": 0,
+     "researchPrograms": 0
     }
    ],
    "normalizedCounts": {
     "events": 50,
-    "benefits": 8,
+    "benefits": 24,
     "featuredMoves": 0,
     "researchPrograms": 29,
     "disputed": 0,
