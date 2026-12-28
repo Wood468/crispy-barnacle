@@ -1,8 +1,8 @@
 {
- "runAt": "2026-12-28T08:10:29.702Z",
+ "runAt": "2026-12-28T12:33:14.838Z",
  "artworkCoverage": {
   "selected": 60,
-  "missing": 81,
+  "missing": 80,
   "legacyUnattributed": 0,
   "bySource": {
    "Pokémon GO (official)": 43,
@@ -570,13 +570,6 @@
     "sources": [
      "https://leekduck.com/events/zacian-crowned-sword-zamazenta-crowned-shield-in-5-star-raid-battles-november-2026/"
     ]
-   },
-   {
-    "id": "leekduck:pokemon-night-out-london-2026",
-    "name": "Pokémon Night Out 2026 - London",
-    "sources": [
-     "https://leekduck.com/events/pokemon-night-out-london-2026/"
-    ]
    }
   ]
  },
@@ -595,9 +588,9 @@
   }
  },
  "pagesRead": 80,
- "events": 141,
+ "events": 140,
  "worldEvents": 79,
- "worldSnapshotUpdated": "2026-12-28T08:10:29.699Z",
+ "worldSnapshotUpdated": "2026-12-28T12:33:14.836Z",
  "worldIds": [
   "w-celebrate-with-pok-mon-go-at-the-pok-mon-fossil-mu",
   "w-pokemon-jet-red-collaboration-event",
