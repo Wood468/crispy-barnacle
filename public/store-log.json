@@ -1,6 +1,6 @@
 {
  "watchStart": "2026-10-13T06:44:45.476Z",
- "updated": "2026-12-28T12:34:45.006Z",
+ "updated": "2026-12-28T19:01:54.089Z",
  "items": [
   {
    "name": "GO Pass Deluxe: December + 10 Ranks",
@@ -12,7 +12,7 @@
    "href": "/purchase/item/web-event-pass-plusrank-december-26",
    "endsAt": null,
    "firstSeen": "2026-12-01T02:05:34.761Z",
-   "lastSeen": "2026-12-28T12:34:45.006Z",
+   "lastSeen": "2026-12-28T19:01:54.089Z",
    "goneAt": null
   },
   {
@@ -25,7 +25,7 @@
    "href": "/purchase/item/web-event-pass-base-winter-holiday-26",
    "endsAt": "2026-12-29T07:07:48.525Z",
    "firstSeen": "2026-12-21T18:58:24.200Z",
-   "lastSeen": "2026-12-28T12:34:45.006Z",
+   "lastSeen": "2026-12-28T19:01:54.089Z",
    "goneAt": null
   },
   {
@@ -38,7 +38,7 @@
    "href": "/purchase/item/web-event-pass-plusrank-december-26-ultra",
    "endsAt": null,
    "firstSeen": "2026-12-01T02:05:34.761Z",
-   "lastSeen": "2026-12-28T12:34:45.006Z",
+   "lastSeen": "2026-12-28T19:01:54.089Z",
    "goneAt": null
   },
   {
@@ -51,7 +51,20 @@
    "href": "/purchase/item/web-event-pass-base-december-26",
    "endsAt": null,
    "firstSeen": "2026-12-01T02:05:34.761Z",
-   "lastSeen": "2026-12-28T12:34:45.006Z",
+   "lastSeen": "2026-12-28T19:01:54.089Z",
+   "goneAt": null
+  },
+  {
+   "name": "Treecko Community Day Classic Ultra Ticket Box",
+   "image": "https://assets.pgo.webstore.nianticlabs.com/pgo/image_variants/v1/sku_assets/web-ultra-cd-ticket-box-08cbdb63e7bf/w256.webp",
+   "imageStatus": "unverified-remote",
+   "price": "A$2.99",
+   "section": "LIMITED_TIME",
+   "slug": "web-treecko-cdc-ticket-box",
+   "href": "/purchase/item/web-treecko-cdc-ticket-box",
+   "endsAt": "2027-01-03T19:01:54.089Z",
+   "firstSeen": "2026-12-28T19:01:54.089Z",
+   "lastSeen": "2026-12-28T19:01:54.089Z",
    "goneAt": null
   },
   {
@@ -64,7 +77,7 @@
    "href": "/purchase/item/web-event-pass-plusrank-winter-holiday-26",
    "endsAt": "2026-12-29T07:07:48.525Z",
    "firstSeen": "2026-12-21T18:58:24.200Z",
-   "lastSeen": "2026-12-28T12:34:45.006Z",
+   "lastSeen": "2026-12-28T19:01:54.089Z",
    "goneAt": null
   },
   {
@@ -77,7 +90,7 @@
    "href": "/purchase/item/web-event-pass-plusrank-winter-holiday-26-ultra",
    "endsAt": "2026-12-29T07:07:48.525Z",
    "firstSeen": "2026-12-21T18:58:24.200Z",
-   "lastSeen": "2026-12-28T12:34:45.006Z",
+   "lastSeen": "2026-12-28T19:01:54.089Z",
    "goneAt": null
   },
   {
@@ -90,7 +103,7 @@
    "href": "/purchase/item/web-gotour-27-ticket-box",
    "endsAt": null,
    "firstSeen": "2026-12-03T05:42:05.394Z",
-   "lastSeen": "2026-12-28T12:34:45.006Z",
+   "lastSeen": "2026-12-28T19:01:54.089Z",
    "goneAt": null
   },
   {

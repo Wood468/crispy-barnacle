@@ -1394,6 +1394,18 @@
       "source": "Pokémon GO Web Store (explicit A$ snapshot)",
       "url": "https://store.pokemongo.com/purchase/item/web-event-pass-plusrank-winter-holiday-26-ultra",
       "observed": "2026-12-21"
+    },
+    {
+      "product": "store-auto-web-treecko-cdc-ticket-box",
+      "label": "Treecko Community Day Classic Ultra Ticket Box",
+      "group": "Tickets",
+      "currency": "AUD",
+      "amount": 2.99,
+      "region": "AU",
+      "verified": true,
+      "source": "Pokémon GO Web Store (explicit A$ snapshot)",
+      "url": "https://store.pokemongo.com/purchase/item/web-treecko-cdc-ticket-box",
+      "observed": "2026-12-28"
     }
   ],
   "tiers_au": {
