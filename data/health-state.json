@@ -1,20 +1,22 @@
 {
  "alerted": [
   "low-raids.yml",
+  "store-watch.yml",
   "discord_sync.yml"
  ],
  "alertAt": {
   "low-raids.yml": "2026-12-28T19:02:43.071Z",
-  "discord_sync.yml": "2026-12-28T22:29:00.969Z"
+  "discord_sync.yml": "2026-12-28T22:29:00.969Z",
+  "store-watch.yml": "2026-12-28T23:03:54.188Z"
  },
  "unmatched": [],
  "aiAlertAt": {},
  "criticalIncident": null,
  "healthDigest": null,
- "parityProblemSince": null,
+ "parityProblemSince": "2026-12-28T23:03:54.643Z",
  "recoveryDispatchAt": {
   "source-watch.yml": "2026-12-28T19:02:39.202Z",
   "event-importer.yml": "2026-12-28T19:02:37.531Z",
-  "store-watch.yml": "2026-12-28T12:34:17.321Z"
+  "store-watch.yml": "2026-12-28T23:03:52.037Z"
  }
 }

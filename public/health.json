@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-28T22:43:58.772Z",
+ "updated": "2026-12-28T23:03:54.689Z",
  "jobs": [
   {
    "id": "event-importer.yml",
    "name": "Event importer",
    "everyH": 1,
-   "lastSuccess": "2026-12-28T19:05:21.000Z",
+   "lastSuccess": "2026-12-28T23:03:28.000Z",
    "state": "fresh"
   },
   {
@@ -42,7 +42,7 @@
    "name": "Store watcher",
    "everyH": 1,
    "lastSuccess": "2026-12-28T19:02:16.000Z",
-   "state": "fresh"
+   "state": "stale"
   },
   {
    "id": "nudge.yml",
