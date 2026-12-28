@@ -17334,7 +17334,7 @@
     },
     "imageReviewed": true,
     "contentHash": "9c1e84fa3e57a9dc254240da56abb3e0fe3ea75b86697d72cfd7a5408efad52a",
-    "revision": 521,
+    "revision": 523,
     "amended": true,
     "native": false,
     "collection": "events"
@@ -62041,10 +62041,12 @@
       {
        "text": "Use Berries to catch Pokémon to encounter Mamoswine*, Popplio*, and more!",
        "sources": [
-        "official"
+        "official",
+        "leekduck"
        ],
        "urls": [
-        "https://pokemongo.com/news/new-years-2027/"
+        "https://pokemongo.com/news/new-years-2027/",
+        "https://leekduck.com/events/new-years-2027/"
        ],
        "status": "official"
       },
@@ -62079,6 +62081,36 @@
         "https://pokemongo.com/news/new-years-2027/"
        ],
        "status": "official"
+      },
+      {
+       "text": "Catch 27 Pokémon REWARD ×2027 Stardust ×2027",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/new-years-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Make 5 Curveball Throws REWARD Abra Max CP 575 Min CP 534",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/new-years-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Spin 5 PokéStops or Gyms REWARD Aipom Max CP 578 Min CP 539",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/new-years-2027/"
+       ],
+       "status": "single"
       }
      ],
      "shiny": [
@@ -62144,8 +62176,8 @@
      "end": "2027-01-04T20:00"
     },
     "imageReviewed": true,
-    "contentHash": "0351e905c3ed029b17ba2f38a50e1d353220d2e8beb47738abb5904029e1a824",
-    "revision": 4,
+    "contentHash": "4ef9dcbee88c81dab1ce00164a03714ce6670bb65ae4f9e41c284845ecdb6dd4",
+    "revision": 5,
     "amended": false,
     "native": false,
     "collection": "events"
@@ -62167,6 +62199,136 @@
     }
    ],
    "research": [
+    {
+     "task": "Catch 27 Pokémon",
+     "category": "field",
+     "rewards": [
+      {
+       "type": "item",
+       "name": "Stardust",
+       "quantity": 2027
+      }
+     ],
+     "occurrence": 1,
+     "sources": [
+      "leekduck"
+     ],
+     "sourceRefs": [
+      {
+       "id": "leekduck",
+       "name": "Leek Duck",
+       "trust": "community",
+       "url": "https://leekduck.com/events/new-years-2027/"
+      }
+     ],
+     "status": "single",
+     "eventId": "newyears27",
+     "eventName": "New Year's 2027",
+     "eventWindow": {
+      "start": "2026-12-29T10:00",
+      "end": "2027-01-04T20:00"
+     },
+     "checkedAt": "2026-12-28"
+    },
+    {
+     "task": "Make 5 Curveball Throws",
+     "category": "field",
+     "rewards": [
+      {
+       "type": "encounter",
+       "quantity": 1,
+       "name": "Abra",
+       "cpMin": 534,
+       "cpMax": 575
+      }
+     ],
+     "occurrence": 1,
+     "sources": [
+      "leekduck"
+     ],
+     "sourceRefs": [
+      {
+       "id": "leekduck",
+       "name": "Leek Duck",
+       "trust": "community",
+       "url": "https://leekduck.com/events/new-years-2027/"
+      }
+     ],
+     "status": "single",
+     "eventId": "newyears27",
+     "eventName": "New Year's 2027",
+     "eventWindow": {
+      "start": "2026-12-29T10:00",
+      "end": "2027-01-04T20:00"
+     },
+     "checkedAt": "2026-12-28"
+    },
+    {
+     "task": "Spin 5 PokéStops or Gyms",
+     "category": "field",
+     "rewards": [
+      {
+       "type": "encounter",
+       "quantity": 1,
+       "name": "Aipom",
+       "cpMin": 539,
+       "cpMax": 578
+      }
+     ],
+     "occurrence": 1,
+     "sources": [
+      "leekduck"
+     ],
+     "sourceRefs": [
+      {
+       "id": "leekduck",
+       "name": "Leek Duck",
+       "trust": "community",
+       "url": "https://leekduck.com/events/new-years-2027/"
+      }
+     ],
+     "status": "single",
+     "eventId": "newyears27",
+     "eventName": "New Year's 2027",
+     "eventWindow": {
+      "start": "2026-12-29T10:00",
+      "end": "2027-01-04T20:00"
+     },
+     "checkedAt": "2026-12-28"
+    },
+    {
+     "task": "Use 5 Berries to help catch Pokémon",
+     "category": "field",
+     "rewards": [
+      {
+       "type": "encounter",
+       "quantity": 1,
+       "name": "Popplio",
+       "cpMin": 448,
+       "cpMax": 483
+      }
+     ],
+     "occurrence": 1,
+     "sources": [
+      "leekduck"
+     ],
+     "sourceRefs": [
+      {
+       "id": "leekduck",
+       "name": "Leek Duck",
+       "trust": "community",
+       "url": "https://leekduck.com/events/new-years-2027/"
+      }
+     ],
+     "status": "single",
+     "eventId": "newyears27",
+     "eventName": "New Year's 2027",
+     "eventWindow": {
+      "start": "2026-12-29T10:00",
+      "end": "2027-01-04T20:00"
+     },
+     "checkedAt": "2026-12-28"
+    },
     {
      "text": "You will be able to choose one of three branching paths. Your selection will determine some of your tasks and which Pokémon you encounter as rewards.",
      "sources": [
@@ -62202,10 +62364,12 @@
     {
      "text": "Use Berries to catch Pokémon to encounter Mamoswine*, Popplio*, and more!",
      "sources": [
-      "official"
+      "official",
+      "leekduck"
      ],
      "urls": [
-      "https://pokemongo.com/news/new-years-2027/"
+      "https://pokemongo.com/news/new-years-2027/",
+      "https://leekduck.com/events/new-years-2027/"
      ],
      "status": "official"
     },
@@ -62240,6 +62404,36 @@
       "https://pokemongo.com/news/new-years-2027/"
      ],
      "status": "official"
+    },
+    {
+     "text": "Catch 27 Pokémon REWARD ×2027 Stardust ×2027",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/new-years-2027/"
+     ],
+     "status": "single"
+    },
+    {
+     "text": "Make 5 Curveball Throws REWARD Abra Max CP 575 Min CP 534",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/new-years-2027/"
+     ],
+     "status": "single"
+    },
+    {
+     "text": "Spin 5 PokéStops or Gyms REWARD Aipom Max CP 578 Min CP 539",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/new-years-2027/"
+     ],
+     "status": "single"
     }
    ],
    "passes": [],
@@ -92636,7 +92830,7 @@
     },
     "imageReviewed": true,
     "contentHash": "913a6b40c90dfd46aaf00373d7f5664899d2604e128466e7b450cf1d70719581",
-    "revision": 13,
+    "revision": 15,
     "amended": true,
     "native": false,
     "collection": "events"
@@ -99960,10 +100154,12 @@
       {
        "text": "Use Berries to catch Pokémon to encounter Mamoswine*, Popplio*, and more!",
        "sources": [
-        "official"
+        "official",
+        "leekduck"
        ],
        "urls": [
-        "https://pokemongo.com/news/new-years-2027/"
+        "https://pokemongo.com/news/new-years-2027/",
+        "https://leekduck.com/events/new-years-2027/"
        ],
        "status": "official"
       },
@@ -99998,6 +100194,36 @@
         "https://pokemongo.com/news/new-years-2027/"
        ],
        "status": "official"
+      },
+      {
+       "text": "Catch 27 Pokémon REWARD ×2027 Stardust ×2027",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/new-years-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Make 5 Curveball Throws REWARD Abra Max CP 575 Min CP 534",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/new-years-2027/"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Spin 5 PokéStops or Gyms REWARD Aipom Max CP 578 Min CP 539",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/new-years-2027/"
+       ],
+       "status": "single"
       }
      ],
      "shiny": [
@@ -100060,8 +100286,8 @@
      "end": "2027-01-04"
     },
     "imageReviewed": true,
-    "contentHash": "b9810117bba11f6efb3eef3129d9cd64a4b9e8adef2a7d72aa1d5abf64eb6172",
-    "revision": 5,
+    "contentHash": "58eb7c0876c1a8efec0776b09fcb18b9d7324a57d63c029e447575fc9056bc0a",
+    "revision": 6,
     "amended": false,
     "native": false,
     "collection": "world-events"
@@ -100081,6 +100307,136 @@
     }
    ],
    "research": [
+    {
+     "task": "Catch 27 Pokémon",
+     "category": "field",
+     "rewards": [
+      {
+       "type": "item",
+       "name": "Stardust",
+       "quantity": 2027
+      }
+     ],
+     "occurrence": 1,
+     "sources": [
+      "leekduck"
+     ],
+     "sourceRefs": [
+      {
+       "id": "leekduck",
+       "name": "Leek Duck",
+       "trust": "community",
+       "url": "https://leekduck.com/events/new-years-2027/"
+      }
+     ],
+     "status": "single",
+     "eventId": "newyears27",
+     "eventName": "New Year's 2027",
+     "eventWindow": {
+      "start": "2026-12-29T10:00",
+      "end": "2027-01-04T20:00"
+     },
+     "checkedAt": "2026-12-28"
+    },
+    {
+     "task": "Make 5 Curveball Throws",
+     "category": "field",
+     "rewards": [
+      {
+       "type": "encounter",
+       "quantity": 1,
+       "name": "Abra",
+       "cpMin": 534,
+       "cpMax": 575
+      }
+     ],
+     "occurrence": 1,
+     "sources": [
+      "leekduck"
+     ],
+     "sourceRefs": [
+      {
+       "id": "leekduck",
+       "name": "Leek Duck",
+       "trust": "community",
+       "url": "https://leekduck.com/events/new-years-2027/"
+      }
+     ],
+     "status": "single",
+     "eventId": "newyears27",
+     "eventName": "New Year's 2027",
+     "eventWindow": {
+      "start": "2026-12-29T10:00",
+      "end": "2027-01-04T20:00"
+     },
+     "checkedAt": "2026-12-28"
+    },
+    {
+     "task": "Spin 5 PokéStops or Gyms",
+     "category": "field",
+     "rewards": [
+      {
+       "type": "encounter",
+       "quantity": 1,
+       "name": "Aipom",
+       "cpMin": 539,
+       "cpMax": 578
+      }
+     ],
+     "occurrence": 1,
+     "sources": [
+      "leekduck"
+     ],
+     "sourceRefs": [
+      {
+       "id": "leekduck",
+       "name": "Leek Duck",
+       "trust": "community",
+       "url": "https://leekduck.com/events/new-years-2027/"
+      }
+     ],
+     "status": "single",
+     "eventId": "newyears27",
+     "eventName": "New Year's 2027",
+     "eventWindow": {
+      "start": "2026-12-29T10:00",
+      "end": "2027-01-04T20:00"
+     },
+     "checkedAt": "2026-12-28"
+    },
+    {
+     "task": "Use 5 Berries to help catch Pokémon",
+     "category": "field",
+     "rewards": [
+      {
+       "type": "encounter",
+       "quantity": 1,
+       "name": "Popplio",
+       "cpMin": 448,
+       "cpMax": 483
+      }
+     ],
+     "occurrence": 1,
+     "sources": [
+      "leekduck"
+     ],
+     "sourceRefs": [
+      {
+       "id": "leekduck",
+       "name": "Leek Duck",
+       "trust": "community",
+       "url": "https://leekduck.com/events/new-years-2027/"
+      }
+     ],
+     "status": "single",
+     "eventId": "newyears27",
+     "eventName": "New Year's 2027",
+     "eventWindow": {
+      "start": "2026-12-29T10:00",
+      "end": "2027-01-04T20:00"
+     },
+     "checkedAt": "2026-12-28"
+    },
     {
      "text": "You will be able to choose one of three branching paths. Your selection will determine some of your tasks and which Pokémon you encounter as rewards.",
      "sources": [
@@ -100116,10 +100472,12 @@
     {
      "text": "Use Berries to catch Pokémon to encounter Mamoswine*, Popplio*, and more!",
      "sources": [
-      "official"
+      "official",
+      "leekduck"
      ],
      "urls": [
-      "https://pokemongo.com/news/new-years-2027/"
+      "https://pokemongo.com/news/new-years-2027/",
+      "https://leekduck.com/events/new-years-2027/"
      ],
      "status": "official"
     },
@@ -100154,6 +100512,36 @@
       "https://pokemongo.com/news/new-years-2027/"
      ],
      "status": "official"
+    },
+    {
+     "text": "Catch 27 Pokémon REWARD ×2027 Stardust ×2027",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/new-years-2027/"
+     ],
+     "status": "single"
+    },
+    {
+     "text": "Make 5 Curveball Throws REWARD Abra Max CP 575 Min CP 534",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/new-years-2027/"
+     ],
+     "status": "single"
+    },
+    {
+     "text": "Spin 5 PokéStops or Gyms REWARD Aipom Max CP 578 Min CP 539",
+     "sources": [
+      "leekduck"
+     ],
+     "urls": [
+      "https://leekduck.com/events/new-years-2027/"
+     ],
+     "status": "single"
     }
    ],
    "passes": [],
