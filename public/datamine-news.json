@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T20:58:18.068Z",
+ "updated": "2026-12-28T00:57:12.660Z",
  "seeded": true,
  "channels": [
   {
@@ -1110,42 +1110,6 @@
    "link": "https://github.com/sora10pls/holoholo-text/commit/2e4a8911daa6b990bc1c01aec6d1c9e361956226",
    "image": "https://opengraph.githubassets.com/c12357d0a78e09bb8aaf4045e6888fae9564ebf4f227325593e4ba2c0a4a679f/sora10pls/holoholo-text/commit/2e4a8911daa6b990bc1c01aec6d1c9e361956226",
    "date": "2026-10-30T14:13:34.180Z"
-  },
-  {
-   "id": "1565111666478288967",
-   "src": "gamedata",
-   "title": "In a future release of the game, the form button for Ultra Necrozma (Pokedexinfovariantmegaultra) is back. Hopefully thi",
-   "text": "In a future release of the game, the form button for Ultra Necrozma (Pokedexinfovariantmegaultra) is back. Hopefully this time they figure out a way to hide the internal name. If only they had a flag named showLabelInPokedex.",
-   "link": "",
-   "image": "",
-   "date": "2026-10-28T21:14:59.657Z"
-  },
-  {
-   "id": "1565109893025763331",
-   "src": "gamedata",
-   "title": "A new tutorial was added for Weather Boosts. Since I know you're all new to the game, I figured I'd fill you guys in.",
-   "text": "A new tutorial was added for Weather Boosts. Since I know you're all new to the game, I figured I'd fill you guys in.\n\n@subscriber @miner",
-   "link": "",
-   "image": "",
-   "date": "2026-10-28T21:07:56.833Z"
-  },
-  {
-   "id": "1565109649282170974",
-   "src": "gamedata",
-   "title": "A new shared icon for Shadow Pokémon was added.",
-   "text": "A new shared icon for Shadow Pokémon was added.",
-   "link": "",
-   "image": "",
-   "date": "2026-10-28T21:06:58.720Z"
-  },
-  {
-   "id": "1565109112222781530",
-   "src": "gamedata",
-   "title": "The previously reported costume form to un-costumed form conversion table gained a new entry, giving yet another hint to",
-   "text": "The previously reported costume form to un-costumed form conversion table gained a new entry, giving yet another hint towards Paldean Wooper getting a new costume in the future:\n\nForm ID 3370 → WOOPERPALDEA\n\n@subscriber @miner",
-   "link": "",
-   "image": "",
-   "date": "2026-10-28T21:04:50.675Z"
   }
  ]
 }
