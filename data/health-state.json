@@ -12,7 +12,7 @@
  "criticalIncident": {
   "key": "event-importer",
   "firstSeen": "2026-12-27T23:20:33.721Z",
-  "lastBadAt": "2026-12-28T01:06:58.950Z",
+  "lastBadAt": "2026-12-28T02:57:20.364Z",
   "firstAckAt": null,
   "lastAckAt": null,
   "lastAttemptAt": null,
@@ -24,7 +24,7 @@
  "parityProblemSince": null,
  "recoveryDispatchAt": {
   "source-watch.yml": "2026-12-26T09:09:53.005Z",
-  "event-importer.yml": "2026-12-27T18:57:29.376Z",
+  "event-importer.yml": "2026-12-28T02:57:18.932Z",
   "store-watch.yml": "2026-12-27T13:18:01.944Z"
  }
 }
