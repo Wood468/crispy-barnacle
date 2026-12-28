@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T19:47:30.869Z",
+ "updated": "2026-12-28T01:05:57.387Z",
  "state": "ok",
  "scrapedDuckEvents": 68,
  "missingHere": [
@@ -28,8 +28,13 @@
    "start": "2026-12-01T10:00"
   },
   {
-   "id": "w-pokemon-fossil-museum-2026",
-   "name": "Pokémon Fossil Museum: Chicago",
+   "id": "gopassjan",
+   "name": "GO Pass: January",
+   "start": "2027-01-05T10:00"
+  },
+  {
+   "id": "w-celebrate-with-pok-mon-go-at-the-pok-mon-fossil-mu",
+   "name": "With Pokémon GO at the Pokémon Fossil Museum in Chicago",
    "start": "2026-05-22"
   },
   {
@@ -206,18 +211,14 @@
    "id": "w-pok-mon-30th-anniversary-mall-exploration-sm-seasi",
    "name": "Pokémon 30th Anniversary Mall Exploration: SM Seaside Cebu",
    "start": "2027-02-05"
+  },
+  {
+   "id": "w-january-communitydayclassic2027",
+   "name": "January Communitydayclassic2027",
+   "start": "2027-01-02"
   }
  ],
  "shinyDisagree": [
-  {
-   "event": "w-january-communitydayclassic2027",
-   "name": "January Community Day Classic",
-   "scrapedDuckShinies": [
-    "Treecko",
-    "Grovyle",
-    "Sceptile"
-   ]
-  },
   {
    "event": "w-january-communityday2027",
    "name": "January Community Day",

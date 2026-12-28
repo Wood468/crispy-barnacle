@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T19:47:30.693Z",
+ "updated": "2026-12-28T01:05:57.161Z",
  "status": [
   {
    "id": "hub",
@@ -22,7 +22,7 @@
    "items": 0
   }
  ],
- "gaps": 4,
+ "gaps": 3,
  "items": [
   {
    "source": "hub",
@@ -40,8 +40,7 @@
    "notInOurData": [
     "Thundurus",
     "Tornadus",
-    "Landorus",
-    "Treecko"
+    "Landorus"
    ]
   },
   {
@@ -58,20 +57,6 @@
    "notInOurData": [
     "Wishiwashi",
     "Tatsugiri"
-   ]
-  },
-  {
-   "source": "hub",
-   "trust": "community",
-   "title": "Super Mega Froslass Raid Day",
-   "link": "https://pokemongohub.net/post/event/super-mega-froslass-raid-day/",
-   "date": "2026-12-17T18:02:51.000Z",
-   "summary": "Mega Froslass debuts during Froslass Super Mega Raid Day on Saturday, January 9, 2027, from 2:00 p.m. to 5:00 p.m. local time. Mega Frolass appears in Super Mega Raids with an increased chance to be S",
-   "pokemon": [
-    "Froslass"
-   ],
-   "notInOurData": [
-    "Froslass"
    ]
   },
   {
@@ -184,6 +169,18 @@
    "summary": "You can encounter Reshiram for free in Pokémon GO’s January 2027 GO Pass, and if you’re lucky, it can be Shiny! The Lucky Trinket also returns as the final reward on the GO Pass Deluxe track. January’",
    "pokemon": [
     "Reshiram"
+   ],
+   "notInOurData": []
+  },
+  {
+   "source": "hub",
+   "trust": "community",
+   "title": "Super Mega Froslass Raid Day",
+   "link": "https://pokemongohub.net/post/event/super-mega-froslass-raid-day/",
+   "date": "2026-12-17T18:02:51.000Z",
+   "summary": "Mega Froslass debuts during Froslass Super Mega Raid Day on Saturday, January 9, 2027, from 2:00 p.m. to 5:00 p.m. local time. Mega Frolass appears in Super Mega Raids with an increased chance to be S",
+   "pokemon": [
+    "Froslass"
    ],
    "notInOurData": []
   }
