@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T01:06:24.675Z",
+ "updated": "2026-12-28T01:06:58.966Z",
  "jobs": [
   {
    "id": "event-importer.yml",
@@ -42,8 +42,8 @@
    "id": "store-watch.yml",
    "name": "Store watcher",
    "everyH": 1,
-   "lastSuccess": "2026-12-27T20:41:41.000Z",
-   "state": "stale"
+   "lastSuccess": "2026-12-28T01:06:24.000Z",
+   "state": "fresh"
   },
   {
    "id": "nudge.yml",
@@ -85,7 +85,7 @@
    "id": "store-snapshot-age",
    "name": "Store snapshot age",
    "everyH": 24,
-   "lastSuccess": "2026-12-27T13:18:29.313Z",
+   "lastSuccess": "2026-12-28T01:06:18.256Z",
    "state": "fresh"
   },
   {
