@@ -17334,7 +17334,7 @@
     },
     "imageReviewed": true,
     "contentHash": "9c1e84fa3e57a9dc254240da56abb3e0fe3ea75b86697d72cfd7a5408efad52a",
-    "revision": 525,
+    "revision": 527,
     "amended": true,
     "native": false,
     "collection": "events"
@@ -92830,7 +92830,7 @@
     },
     "imageReviewed": true,
     "contentHash": "3c6dd56be201d7fd6e08d357ea15f4369876b56a7e9c005b0ddb0586c8f0cd0a",
-    "revision": 17,
+    "revision": 19,
     "amended": true,
     "native": false,
     "collection": "events"
