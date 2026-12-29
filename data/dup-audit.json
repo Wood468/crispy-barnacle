@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-28T23:03:14.148Z",
- "worldSnapshotUpdated": "2026-12-28T23:03:12.582Z",
+ "updated": "2026-12-29T04:45:28.847Z",
+ "worldSnapshotUpdated": "2026-12-29T04:45:26.190Z",
  "applied": true,
  "joinedThisRun": [
   {
@@ -29,25 +29,6 @@
     "list": "world"
    },
    "why": "same dates, 4 shared words (100%)"
-  },
-  {
-   "keep": {
-    "id": "winter26",
-    "name": "Winter Holiday",
-    "place": "",
-    "start": "2026-12-22",
-    "end": "2026-12-28",
-    "list": "curated"
-   },
-   "dupe": {
-    "id": "w-unwrap-festive-encounters-during-pok-mon-go-s-wint",
-    "name": "Winter Holiday 2026",
-    "place": "",
-    "start": "2026-12-22",
-    "end": "2026-12-28",
-    "list": "world"
-   },
-   "why": "same dates, 2 shared words (100%)"
   },
   {
    "keep": {

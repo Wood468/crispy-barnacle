@@ -1,5 +1,5 @@
 {
- "runAt": "2026-12-28T23:03:12.584Z",
+ "runAt": "2026-12-29T04:45:26.191Z",
  "artworkCoverage": {
   "selected": 60,
   "missing": 80,
@@ -590,7 +590,7 @@
  "pagesRead": 80,
  "events": 140,
  "worldEvents": 79,
- "worldSnapshotUpdated": "2026-12-28T23:03:12.582Z",
+ "worldSnapshotUpdated": "2026-12-29T04:45:26.190Z",
  "worldIds": [
   "w-celebrate-with-pok-mon-go-at-the-pok-mon-fossil-mu",
   "w-pokemon-jet-red-collaboration-event",
@@ -1033,15 +1033,7 @@
   }
  ],
  "errors": [],
- "undividedPhases": [
-  {
-   "id": "winter26",
-   "name": "Winter Holiday",
-   "hints": [
-    "Additional GO Pass tasks will be available starting Friday, December 25, 2026, at 10:00 a.m. local time."
-   ]
-  }
- ],
+ "undividedPhases": [],
  "occurrenceReview": [],
  "sourceFacetStaging": {
   "schemaVersion": 1,
