@@ -17334,7 +17334,7 @@
     },
     "imageReviewed": true,
     "contentHash": "9c1e84fa3e57a9dc254240da56abb3e0fe3ea75b86697d72cfd7a5408efad52a",
-    "revision": 527,
+    "revision": 529,
     "amended": true,
     "native": false,
     "collection": "events"
@@ -40002,82 +40002,39 @@
    "eventId": "leekduck:max-mondays-2026-12-28",
    "aliases": [],
    "family": "max-battles",
-   "title": "Dynamax Magikarp during Max Monday",
-   "dateText": "",
+   "title": "Dynamax Magikarp during Max Monday - Leek Duck | Pokémon GO News and Resources",
+   "dateText": "These Dynamax Pokémon may appear in Max Battles throughout Daydream Destinations. Max Battles will be available from 6:00 a.m. to 9:00 p.m. local time on Mondays.",
    "completeness": "partial",
-   "lifecycle": "reference",
+   "lifecycle": "announced",
    "attendance": "",
    "location": null,
    "image": null,
    "notes": [],
    "internalValidation": {
     "warnings": [],
-    "lifecycleDeclared": true,
-    "highlights": [],
-    "conflicts": [],
+    "lifecycleDeclared": false,
+    "native": true,
     "fields": {
      "bonuses": [],
      "featured": [],
      "raids": [
       {
-       "text": "Dynamax Magikarp may appear in Max Battles from December 28, 2026 through January 3, 2027 .",
-       "sources": [
-        "leekduck"
-       ],
-       "urls": [
-        "https://leekduck.com/events/max-mondays-2026-12-28/"
-       ],
-       "status": "single"
+       "text": "Dynamax Magikarp may appear in Max Battles from December 28, 2026 through January 3, 2027 ."
       },
       {
-       "text": "These Dynamax Pokémon may appear in Max Battles throughout Daydream Destinations. Max Battles will be available from 6:00 a.m. to 9:00 p.m. local time on Mondays.",
-       "sources": [
-        "leekduck"
-       ],
-       "urls": [
-        "https://leekduck.com/events/max-mondays-2026-12-28/"
-       ],
-       "status": "single"
+       "text": "These Dynamax Pokémon may appear in Max Battles throughout Daydream Destinations. Max Battles will be available from 6:00 a.m. to 9:00 p.m. local time on Mondays."
       },
       {
-       "text": "Power Spots will refresh more frequently.",
-       "sources": [
-        "leekduck"
-       ],
-       "urls": [
-        "https://leekduck.com/events/max-mondays-2026-12-28/"
-       ],
-       "status": "single"
+       "text": "Power Spots will refresh more frequently."
       },
       {
-       "text": "Additional Power Spots will be active on Mondays compared to the rest of the week.",
-       "sources": [
-        "leekduck"
-       ],
-       "urls": [
-        "https://leekduck.com/events/max-mondays-2026-12-28/"
-       ],
-       "status": "single"
+       "text": "Additional Power Spots will be active on Mondays compared to the rest of the week."
       },
       {
-       "text": "Max Battles will rotate to feature different Dynamax Pokémon.",
-       "sources": [
-        "leekduck"
-       ],
-       "urls": [
-        "https://leekduck.com/events/max-mondays-2026-12-28/"
-       ],
-       "status": "single"
+       "text": "Max Battles will rotate to feature different Dynamax Pokémon."
       },
       {
-       "text": "On December 28, 2026 , the featured Dynamax Pokémon is Magikarp .",
-       "sources": [
-        "leekduck"
-       ],
-       "urls": [
-        "https://leekduck.com/events/max-mondays-2026-12-28/"
-       ],
-       "status": "single"
+       "text": "On December 28, 2026 , the featured Dynamax Pokémon is Magikarp ."
       }
      ],
      "eggs": [],
@@ -40088,33 +40045,26 @@
      "tickets": [],
      "dates": [
       {
-       "text": "These Dynamax Pokémon may appear in Max Battles throughout Daydream Destinations. Max Battles will be available from 6:00 a.m. to 9:00 p.m. local time on Mondays.",
-       "sources": [
-        "leekduck"
-       ],
-       "urls": [
-        "https://leekduck.com/events/max-mondays-2026-12-28/"
-       ],
-       "status": "single"
+       "text": "These Dynamax Pokémon may appear in Max Battles throughout Daydream Destinations. Max Battles will be available from 6:00 a.m. to 9:00 p.m. local time on Mondays."
       }
      ]
     },
-    "info": [],
-    "detailRefs": [
-     "leekduck:max-mondays-2026-12-28"
-    ],
     "legacyDates": {
      "start": "",
      "end": ""
     },
+    "conflicts": [],
     "imageReviewed": true,
-    "contentHash": "84f513ade1bd05bcb2745520ea4a2a795601c7d3c2bd1aa966d888b793539905",
-    "revision": 1,
+    "contentHash": "8aa6aba29de735ab5988b8368574d9fd2ec5434fcb999d4b8caaa26eb692b8c6",
+    "revision": 2,
     "amended": false,
-    "native": false,
     "collection": "source-details"
    },
-   "schedule": null,
+   "schedule": {
+    "start": "2026-12-28T06:00",
+    "end": "2026-12-28T21:00",
+    "timeBasis": "player-local"
+   },
    "activities": [],
    "bonuses": [],
    "research": [],
@@ -92830,7 +92780,7 @@
     },
     "imageReviewed": true,
     "contentHash": "3c6dd56be201d7fd6e08d357ea15f4369876b56a7e9c005b0ddb0586c8f0cd0a",
-    "revision": 19,
+    "revision": 21,
     "amended": true,
     "native": false,
     "collection": "events"

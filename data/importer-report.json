@@ -1,5 +1,5 @@
 {
- "runAt": "2026-12-29T05:00:30.253Z",
+ "runAt": "2026-12-29T11:01:45.741Z",
  "artworkCoverage": {
   "selected": 60,
   "missing": 80,
@@ -14,13 +14,6 @@
     "name": "Holiday Gift Timed Research",
     "sources": [
      "https://leekduck.com/events/holiday-gift-timed-research/"
-    ]
-   },
-   {
-    "id": "leekduck:max-mondays-2026-12-28",
-    "name": "Dynamax Magikarp during Max Monday",
-    "sources": [
-     "https://leekduck.com/events/max-mondays-2026-12-28/"
     ]
    },
    {
@@ -245,6 +238,13 @@
     "name": "Raid Day",
     "sources": [
      "https://leekduck.com/events/raid-day-february-2027/"
+    ]
+   },
+   {
+    "id": "leekduck:max-mondays-2026-12-28",
+    "name": "Dynamax Magikarp during Max Monday - Leek Duck | Pokémon GO News and Resources",
+    "sources": [
+     "https://leekduck.com/events/max-mondays-2026-12-28/"
     ]
    },
    {
@@ -583,14 +583,14 @@
    "error": ""
   },
   "hub": {
-   "listed": 17,
+   "listed": 18,
    "error": ""
   }
  },
  "pagesRead": 80,
  "events": 140,
  "worldEvents": 79,
- "worldSnapshotUpdated": "2026-12-29T05:00:30.252Z",
+ "worldSnapshotUpdated": "2026-12-29T11:01:45.740Z",
  "worldIds": [
   "w-celebrate-with-pok-mon-go-at-the-pok-mon-fossil-mu",
   "w-pokemon-jet-red-collaboration-event",
@@ -821,6 +821,11 @@
    "source": "official",
    "title": "January 2027 Community Day: Charcadet",
    "url": "https://pokemongo.com/news/communityday-january-2027-charcadet/"
+  },
+  {
+   "source": "leekduck",
+   "title": "Dynamax Magikarp during Max Monday - Leek Duck | Pokémon GO News and Resources",
+   "url": "https://leekduck.com/events/max-mondays-2026-12-28/"
   }
  ],
  "intl": {
@@ -1139,12 +1144,17 @@
   "canonicalLinks": {
    "publication": "staging-only",
    "eligiblePages": 50,
-   "linkedPages": 50,
-   "unlinkedPages": 0,
+   "linkedPages": 49,
+   "unlinkedPages": 1,
    "ambiguousPages": 0,
    "duplicatePages": 0,
    "rejectedPages": 0,
-   "unlinkedExamples": [],
+   "unlinkedExamples": [
+    {
+     "sourceUrl": "https://leekduck.com/events/max-mondays-2026-12-28",
+     "expectedAlias": "leekduck:max-mondays-2026-12-28"
+    }
+   ],
    "ambiguousExamples": [],
    "linkedExamples": [
     {
@@ -1265,15 +1275,6 @@
      "researchPrograms": 0
     },
     {
-     "eventId": "leekduck:max-mondays-2026-12-28",
-     "sourceUrls": [
-      "https://leekduck.com/events/max-mondays-2026-12-28/"
-     ],
-     "benefits": 0,
-     "featuredMoves": 0,
-     "researchPrograms": 0
-    },
-    {
      "eventId": "leekduck:max-mondays-2027-01-04",
      "sourceUrls": [
       "https://leekduck.com/events/max-mondays-2027-01-04/"
@@ -1326,10 +1327,19 @@
      "benefits": 0,
      "featuredMoves": 0,
      "researchPrograms": 0
+    },
+    {
+     "eventId": "leekduck:mega-latias-in-mega-raids-january-2027",
+     "sourceUrls": [
+      "https://leekduck.com/events/mega-latias-in-mega-raids-january-2027/"
+     ],
+     "benefits": 0,
+     "featuredMoves": 0,
+     "researchPrograms": 0
     }
    ],
    "normalizedCounts": {
-    "events": 50,
+    "events": 49,
     "benefits": 24,
     "featuredMoves": 0,
     "researchPrograms": 29,
