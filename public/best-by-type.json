@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08",
+ "generated": "2026-12-29",
  "method": "Estimated damage per second of the best fast + charged cycle against a neutral target at level 50 with 15 IVs, weighted by the attacker's bulk. Our own estimate from game-master data, not a battle simulation.",
  "sources": [
   "PvPoke game master (Pokémon, move pools, Elite TM moves)",
@@ -1318,6 +1318,15 @@
     }
    },
    {
+    "name": "Mega Froslass",
+    "dex": 478,
+    "fast": "Hex",
+    "charged": "Shadow Ball",
+    "charged2": "Avalanche",
+    "dps": 15.2,
+    "score": 195.6
+   },
+   {
     "name": "Mega Banette",
     "dex": 354,
     "fast": "Hex",
@@ -1344,26 +1353,6 @@
      "fast": "Counter",
      "charged": "Shadow Ball",
      "dps": 14.9
-    }
-   },
-   {
-    "name": "Blacephalon",
-    "dex": 806,
-    "fast": "Incinerate",
-    "charged": "Shadow Ball",
-    "charged2": "Mind Blown",
-    "dps": 16.7,
-    "score": 193.8,
-    "needs": [
-     {
-      "move": "Mind Blown",
-      "kind": "elite"
-     }
-    ],
-    "without": {
-     "fast": "Incinerate",
-     "charged": "Shadow Ball",
-     "dps": 16.7
     }
    }
   ],
@@ -1709,6 +1698,15 @@
     "score": 191.5
    },
    {
+    "name": "Mega Froslass",
+    "dex": 478,
+    "fast": "Hex",
+    "charged": "Avalanche",
+    "charged2": "Shadow Ball",
+    "dps": 14.6,
+    "score": 188.7
+   },
+   {
     "name": "Kyurem",
     "dex": 646,
     "fast": "Dragon Breath",
@@ -1781,15 +1779,6 @@
     "charged2": "Overheat",
     "dps": 13.2,
     "score": 161.8
-   },
-   {
-    "name": "Glaceon",
-    "dex": 471,
-    "fast": "Frost Breath",
-    "charged": "Avalanche",
-    "charged2": "Ice Beam",
-    "dps": 12.3,
-    "score": 159
    }
   ],
   "Normal": [
