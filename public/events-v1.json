@@ -17334,7 +17334,7 @@
     },
     "imageReviewed": true,
     "contentHash": "9c1e84fa3e57a9dc254240da56abb3e0fe3ea75b86697d72cfd7a5408efad52a",
-    "revision": 543,
+    "revision": 545,
     "amended": true,
     "native": false,
     "collection": "events"
@@ -38225,7 +38225,7 @@
    "eventId": "leekduck:lugia-in-5-star-raid-battles-december-2026",
    "aliases": [],
    "family": "other",
-   "title": "Lugia in 5-star Raid Battles",
+   "title": "Lugia in 5-star Raid Battles - Leek Duck | Pokémon GO News and Resources",
    "dateText": "",
    "completeness": "partial",
    "lifecycle": "reference",
@@ -38247,18 +38247,12 @@
        "sources": [
         "leekduck"
        ],
-       "urls": [
-        "https://leekduck.com/events/lugia-in-5-star-raid-battles-december-2026/"
-       ],
        "status": "single"
       },
       {
        "text": "Raid bosses change at 6:00 a.m. local time.",
        "sources": [
         "leekduck"
-       ],
-       "urls": [
-        "https://leekduck.com/events/lugia-in-5-star-raid-battles-december-2026/"
        ],
        "status": "single"
       },
@@ -38267,8 +38261,12 @@
        "sources": [
         "leekduck"
        ],
-       "urls": [
-        "https://leekduck.com/events/lugia-in-5-star-raid-battles-december-2026/"
+       "status": "single"
+      },
+      {
+       "text": "Lugia will be in five-star raid battles.",
+       "sources": [
+        "leekduck"
        ],
        "status": "single"
       }
@@ -38280,9 +38278,6 @@
        "text": "If you’re lucky, you may encounter a Shiny Lugia.",
        "sources": [
         "leekduck"
-       ],
-       "urls": [
-        "https://leekduck.com/events/lugia-in-5-star-raid-battles-december-2026/"
        ],
        "status": "single"
       }
@@ -38296,9 +38291,6 @@
        "sources": [
         "leekduck"
        ],
-       "urls": [
-        "https://leekduck.com/events/lugia-in-5-star-raid-battles-december-2026/"
-       ],
        "status": "single"
       },
       {
@@ -38306,12 +38298,10 @@
        "sources": [
         "leekduck"
        ],
-       "urls": [
-        "https://leekduck.com/events/lugia-in-5-star-raid-battles-december-2026/"
-       ],
        "status": "single"
       }
-     ]
+     ],
+     "researchTasks": []
     },
     "info": [],
     "detailRefs": [
@@ -38322,8 +38312,8 @@
      "end": ""
     },
     "imageReviewed": true,
-    "contentHash": "8460fbb00c4936e59b4c2e16d3c0fcb9f23facb9fa817aedfef9ce43c5db58a7",
-    "revision": 1,
+    "contentHash": "bdbf7943c128c506aafad388c532709bbac5584533a69bf16ba341945321d627",
+    "revision": 2,
     "amended": false,
     "native": false,
     "collection": "source-details"
@@ -41322,7 +41312,7 @@
    "eventId": "leekduck:mega-glalie-in-mega-raids-december-2026",
    "aliases": [],
    "family": "other",
-   "title": "Mega Glalie in Mega Raids",
+   "title": "Mega Glalie in Mega Raids - Leek Duck | Pokémon GO News and Resources",
    "dateText": "",
    "completeness": "partial",
    "lifecycle": "reference",
@@ -41344,9 +41334,6 @@
        "sources": [
         "leekduck"
        ],
-       "urls": [
-        "https://leekduck.com/events/mega-glalie-in-mega-raids-december-2026/"
-       ],
        "status": "single"
       },
       {
@@ -41354,18 +41341,12 @@
        "sources": [
         "leekduck"
        ],
-       "urls": [
-        "https://leekduck.com/events/mega-glalie-in-mega-raids-december-2026/"
-       ],
        "status": "single"
       },
       {
        "text": "Mega Glalie will be in Mega Raids.",
        "sources": [
         "leekduck"
-       ],
-       "urls": [
-        "https://leekduck.com/events/mega-glalie-in-mega-raids-december-2026/"
        ],
        "status": "single"
       }
@@ -41377,9 +41358,6 @@
        "text": "If you’re lucky, you may encounter Shiny Glalie.",
        "sources": [
         "leekduck"
-       ],
-       "urls": [
-        "https://leekduck.com/events/mega-glalie-in-mega-raids-december-2026/"
        ],
        "status": "single"
       }
@@ -41393,12 +41371,10 @@
        "sources": [
         "leekduck"
        ],
-       "urls": [
-        "https://leekduck.com/events/mega-glalie-in-mega-raids-december-2026/"
-       ],
        "status": "single"
       }
-     ]
+     ],
+     "researchTasks": []
     },
     "info": [],
     "detailRefs": [
@@ -41409,8 +41385,8 @@
      "end": ""
     },
     "imageReviewed": true,
-    "contentHash": "b7e06e24050bb5569a0b5c1ed76c459ec30c12fde741360016d533066b344ee3",
-    "revision": 1,
+    "contentHash": "7dfe5281b713c4c0520a23494574bbe8c5c158965cc434bd13e26929d9a17fd7",
+    "revision": 2,
     "amended": false,
     "native": false,
     "collection": "source-details"
@@ -74836,18 +74812,12 @@
        "sources": [
         "leekduck"
        ],
-       "urls": [
-        "https://leekduck.com/events/lugia-in-5-star-raid-battles-december-2026/"
-       ],
        "status": "single"
       },
       {
        "text": "Raid bosses change at 6:00 a.m. local time.",
        "sources": [
         "leekduck"
-       ],
-       "urls": [
-        "https://leekduck.com/events/lugia-in-5-star-raid-battles-december-2026/"
        ],
        "status": "single"
       },
@@ -74856,8 +74826,12 @@
        "sources": [
         "leekduck"
        ],
-       "urls": [
-        "https://leekduck.com/events/lugia-in-5-star-raid-battles-december-2026/"
+       "status": "single"
+      },
+      {
+       "text": "Lugia will be in five-star raid battles.",
+       "sources": [
+        "leekduck"
        ],
        "status": "single"
       }
@@ -74869,9 +74843,6 @@
        "text": "If you’re lucky, you may encounter a Shiny Lugia.",
        "sources": [
         "leekduck"
-       ],
-       "urls": [
-        "https://leekduck.com/events/lugia-in-5-star-raid-battles-december-2026/"
        ],
        "status": "single"
       }
@@ -74885,9 +74856,6 @@
        "sources": [
         "leekduck"
        ],
-       "urls": [
-        "https://leekduck.com/events/lugia-in-5-star-raid-battles-december-2026/"
-       ],
        "status": "single"
       },
       {
@@ -74895,12 +74863,10 @@
        "sources": [
         "leekduck"
        ],
-       "urls": [
-        "https://leekduck.com/events/lugia-in-5-star-raid-battles-december-2026/"
-       ],
        "status": "single"
       }
-     ]
+     ],
+     "researchTasks": []
     },
     "info": [],
     "detailRefs": [],
@@ -92780,7 +92746,7 @@
     },
     "imageReviewed": true,
     "contentHash": "fcca721557398e5b95d33f569ac33578b47426d30a709dd5c7049530fe657849",
-    "revision": 35,
+    "revision": 37,
     "amended": true,
     "native": false,
     "collection": "events"
@@ -112850,6 +112816,159 @@
   },
   {
    "schemaVersion": 1,
+   "eventId": "w-lugia-in-5-star-raid-battles-leek-duck-pok-mon-go-",
+   "aliases": [],
+   "family": "other",
+   "title": "Lugia in 5-star Raid Battles - Leek Duck | Pokémon GO News and Resources",
+   "dateText": "",
+   "completeness": "partial",
+   "lifecycle": "announced",
+   "attendance": "",
+   "location": null,
+   "image": null,
+   "notes": [],
+   "internalValidation": {
+    "warnings": [],
+    "lifecycleDeclared": false,
+    "highlights": [],
+    "conflicts": [],
+    "fields": {
+     "bonuses": [],
+     "featured": [],
+     "raids": [
+      {
+       "text": "Lugia will be in five-star raid battles from December 23, 2026 to December 29, 2026.",
+       "sources": [
+        "leekduck"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Raid bosses change at 6:00 a.m. local time.",
+       "sources": [
+        "leekduck"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "There will also be a Raid Hour featuring Lugia from 6:00 p.m. to 7:00 p.m. local time on December 23.",
+       "sources": [
+        "leekduck"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Lugia will be in five-star raid battles.",
+       "sources": [
+        "leekduck"
+       ],
+       "status": "single"
+      }
+     ],
+     "eggs": [],
+     "research": [],
+     "shiny": [
+      {
+       "text": "If you’re lucky, you may encounter a Shiny Lugia.",
+       "sources": [
+        "leekduck"
+       ],
+       "status": "single"
+      }
+     ],
+     "moves": [],
+     "costumes": [],
+     "tickets": [],
+     "dates": [
+      {
+       "text": "Lugia will be in five-star raid battles from December 23, 2026 to December 29, 2026.",
+       "sources": [
+        "leekduck"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "There will also be a Raid Hour featuring Lugia from 6:00 p.m. to 7:00 p.m. local time on December 23.",
+       "sources": [
+        "leekduck"
+       ],
+       "status": "single"
+      }
+     ],
+     "researchTasks": []
+    },
+    "info": [],
+    "detailRefs": [],
+    "legacyDates": {
+     "start": "2026-12-23",
+     "end": "2026-12-29"
+    },
+    "imageReviewed": true,
+    "contentHash": "a060d3586778abd0391455fc3f5c9ffef31a229e9066f37b9b747fe284a9cd09",
+    "revision": 1,
+    "amended": false,
+    "native": false,
+    "collection": "world-events"
+   },
+   "schedule": null,
+   "activities": [],
+   "bonuses": [],
+   "research": [],
+   "passes": [],
+   "tickets": [],
+   "sources": [
+    {
+     "id": "leekduck",
+     "name": "Leek Duck",
+     "url": "https://leekduck.com/events/lugia-in-5-star-raid-battles-december-2026/"
+    },
+    {
+     "id": "leekduck",
+     "name": "Leek Duck",
+     "trust": "community",
+     "url": "https://leekduck.com/events/lugia-in-5-star-raid-battles-december-2026/"
+    },
+    {
+     "url": "https://leekduck.com/events/lugia-in-5-star-raid-battles-december-2026/",
+     "name": "Event source"
+    }
+   ],
+   "pokemon": [
+    {
+     "key": "249:base:none",
+     "speciesId": "249",
+     "formId": null,
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Lugia",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Lugia"
+    }
+   ],
+   "encounters": [
+    {
+     "identityKey": "249:base:none",
+     "method": "raid",
+     "activityId": "main",
+     "access": "unknown"
+    }
+   ],
+   "groups": {
+    "raid": [
+     {
+      "identityKey": "249:base:none",
+      "method": "raid",
+      "activityId": "main",
+      "access": "unknown"
+     }
+    ]
+   }
+  },
+  {
+   "schemaVersion": 1,
    "eventId": "w-max-battle-day",
    "aliases": [],
    "family": "max-battles",
@@ -113332,6 +113451,145 @@
     "raid": [
      {
       "identityKey": "94:mega:none",
+      "method": "raid",
+      "activityId": "main",
+      "access": "unknown"
+     }
+    ]
+   }
+  },
+  {
+   "schemaVersion": 1,
+   "eventId": "w-mega-glalie-in-mega-raids-leek-duck-pok-mon-go-new",
+   "aliases": [],
+   "family": "other",
+   "title": "Mega Glalie in Mega Raids - Leek Duck | Pokémon GO News and Resources",
+   "dateText": "",
+   "completeness": "partial",
+   "lifecycle": "announced",
+   "attendance": "",
+   "location": null,
+   "image": null,
+   "notes": [],
+   "internalValidation": {
+    "warnings": [],
+    "lifecycleDeclared": false,
+    "highlights": [],
+    "conflicts": [],
+    "fields": {
+     "bonuses": [],
+     "featured": [],
+     "raids": [
+      {
+       "text": "Mega Glalie will be in Mega Raids from December 23, 2026 at 6 am to December 29, 2026 at 10 pm local time.",
+       "sources": [
+        "leekduck"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Raid bosses change at 6:00 a.m. local time.",
+       "sources": [
+        "leekduck"
+       ],
+       "status": "single"
+      },
+      {
+       "text": "Mega Glalie will be in Mega Raids.",
+       "sources": [
+        "leekduck"
+       ],
+       "status": "single"
+      }
+     ],
+     "eggs": [],
+     "research": [],
+     "shiny": [
+      {
+       "text": "If you’re lucky, you may encounter Shiny Glalie.",
+       "sources": [
+        "leekduck"
+       ],
+       "status": "single"
+      }
+     ],
+     "moves": [],
+     "costumes": [],
+     "tickets": [],
+     "dates": [
+      {
+       "text": "Mega Glalie will be in Mega Raids from December 23, 2026 at 6 am to December 29, 2026 at 10 pm local time.",
+       "sources": [
+        "leekduck"
+       ],
+       "status": "single"
+      }
+     ],
+     "researchTasks": []
+    },
+    "info": [],
+    "detailRefs": [],
+    "legacyDates": {
+     "start": "2026-12-23",
+     "end": "2026-12-29"
+    },
+    "imageReviewed": true,
+    "contentHash": "420708353bba59dcfc7a3d73b6be9ee028b27377f8901f093d7eadbdd712b3a5",
+    "revision": 1,
+    "amended": false,
+    "native": false,
+    "collection": "world-events"
+   },
+   "schedule": null,
+   "activities": [],
+   "bonuses": [],
+   "research": [],
+   "passes": [],
+   "tickets": [],
+   "sources": [
+    {
+     "id": "leekduck",
+     "name": "Leek Duck",
+     "url": "https://leekduck.com/events/mega-glalie-in-mega-raids-december-2026/"
+    },
+    {
+     "id": "leekduck",
+     "name": "Leek Duck",
+     "trust": "community",
+     "url": "https://leekduck.com/events/mega-glalie-in-mega-raids-december-2026/"
+    },
+    {
+     "url": "https://leekduck.com/events/mega-glalie-in-mega-raids-december-2026/",
+     "name": "Event source"
+    }
+   ],
+   "pokemon": [
+    {
+     "key": "362:mega:none",
+     "speciesId": "362",
+     "formId": "mega",
+     "costumeId": null,
+     "shiny": "unknown",
+     "assetKey": null,
+     "name": "Mega Glalie",
+     "label": null,
+     "debut": null,
+     "boostedShiny": null,
+     "collectionName": "Mega Glalie"
+    }
+   ],
+   "encounters": [
+    {
+     "identityKey": "362:mega:none",
+     "method": "raid",
+     "activityId": "main",
+     "access": "unknown"
+    }
+   ],
+   "groups": {
+    "raid": [
+     {
+      "identityKey": "362:mega:none",
       "method": "raid",
       "activityId": "main",
       "access": "unknown"
@@ -140103,7 +140361,7 @@
   },
   {
    "collection": "world-events",
-   "records": 79
+   "records": 81
   },
   {
    "collection": "regional-events",

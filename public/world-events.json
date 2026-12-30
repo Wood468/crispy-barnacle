@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T09:57:35.219Z",
+ "updated": "2026-12-30T16:09:38.130Z",
  "events": [
   {
    "id": "w-celebrate-with-pok-mon-go-at-the-pok-mon-fossil-mu",
@@ -1082,6 +1082,44 @@
    ],
    "status": "official",
    "seen": "2026-12-13"
+  },
+  {
+   "id": "w-lugia-in-5-star-raid-battles-leek-duck-pok-mon-go-",
+   "name": "Lugia in 5-star Raid Battles - Leek Duck | Pokémon GO News and Resources",
+   "place": "",
+   "area": "Worldwide",
+   "scope": "global",
+   "start": "2026-12-23",
+   "end": "2026-12-29",
+   "datesKnown": true,
+   "sources": [
+    {
+     "id": "leekduck",
+     "name": "Leek Duck",
+     "url": "https://leekduck.com/events/lugia-in-5-star-raid-battles-december-2026/"
+    }
+   ],
+   "status": "single",
+   "seen": "2026-12-30"
+  },
+  {
+   "id": "w-mega-glalie-in-mega-raids-leek-duck-pok-mon-go-new",
+   "name": "Mega Glalie in Mega Raids - Leek Duck | Pokémon GO News and Resources",
+   "place": "",
+   "area": "Worldwide",
+   "scope": "global",
+   "start": "2026-12-23",
+   "end": "2026-12-29",
+   "datesKnown": true,
+   "sources": [
+    {
+     "id": "leekduck",
+     "name": "Leek Duck",
+     "url": "https://leekduck.com/events/mega-glalie-in-mega-raids-december-2026/"
+    }
+   ],
+   "status": "single",
+   "seen": "2026-12-30"
   },
   {
    "id": "w-pokemon-observatory-nagasaki",
