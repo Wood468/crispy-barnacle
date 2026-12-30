@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T17:16:23.408Z",
+ "updated": "2026-12-30T06:27:38.403Z",
  "state": "ok",
  "scrapedDuckEvents": 67,
  "missingHere": [
@@ -14,6 +14,12 @@
    "type": "choose-your-path",
    "start": "2027-01-26T10:00:00.000",
    "link": "https://leekduck.com/events/choose-your-path-daydream-destinations-2027-01-26/"
+  },
+  {
+   "name": "Raid Day",
+   "type": "raid-day",
+   "start": "2027-02-13T14:00:00.000",
+   "link": "https://leekduck.com/events/raid-day-february-2027/"
   }
  ],
  "missingThere": [
@@ -211,6 +217,16 @@
    "id": "w-pok-mon-30th-anniversary-mall-exploration-sm-seasi",
    "name": "Pokémon 30th Anniversary Mall Exploration: SM Seaside Cebu",
    "start": "2027-02-05"
+  },
+  {
+   "id": "w-pok-xciting-bangkok",
+   "name": "PokéXciting!: Bangkok",
+   "start": "2027-02-13"
+  },
+  {
+   "id": "w-raid-day-february",
+   "name": "Raid Day February",
+   "start": "2027-02-13"
   },
   {
    "id": "w-january-communitydayclassic2027",

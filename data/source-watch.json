@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T17:16:23.249Z",
+ "updated": "2026-12-30T06:27:38.127Z",
  "status": [
   {
    "id": "hub",
@@ -18,8 +18,8 @@
   },
   {
    "id": "youtube-pogo",
-   "state": "ok",
-   "items": 0
+   "state": "error",
+   "note": "HTTP 503"
   }
  ],
  "gaps": 3,
