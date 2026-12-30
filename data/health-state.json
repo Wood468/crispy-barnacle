@@ -1,11 +1,9 @@
 {
  "alerted": [
-  "low-raids.yml",
-  "store-watch.yml"
+  "low-raids.yml"
  ],
  "alertAt": {
-  "low-raids.yml": "2026-12-29T21:21:26.477Z",
-  "store-watch.yml": "2026-12-29T23:40:05.105Z"
+  "low-raids.yml": "2026-12-29T21:21:26.477Z"
  },
  "unmatched": [],
  "aiAlertAt": {},
