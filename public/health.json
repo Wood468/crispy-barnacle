@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-30T23:47:06.030Z",
+ "updated": "2026-12-31T00:09:30.221Z",
  "jobs": [
   {
    "id": "event-importer.yml",
    "name": "Event importer",
    "everyH": 1,
-   "lastSuccess": "2026-12-30T23:41:16.000Z",
+   "lastSuccess": "2026-12-31T00:09:06.000Z",
    "state": "fresh"
   },
   {
@@ -35,7 +35,7 @@
    "name": "Infographic check",
    "everyH": 2,
    "lastSuccess": "2026-12-30T18:55:58.000Z",
-   "state": "fresh"
+   "state": "stale"
   },
   {
    "id": "store-watch.yml",

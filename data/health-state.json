@@ -1,15 +1,17 @@
 {
  "alerted": [
-  "low-raids.yml"
+  "low-raids.yml",
+  "g47ix-infographics.yml"
  ],
  "alertAt": {
-  "low-raids.yml": "2026-12-30T22:06:19.698Z"
+  "low-raids.yml": "2026-12-30T22:06:19.698Z",
+  "g47ix-infographics.yml": "2026-12-31T00:09:29.880Z"
  },
  "unmatched": [],
  "aiAlertAt": {},
  "criticalIncident": null,
  "healthDigest": null,
- "parityProblemSince": null,
+ "parityProblemSince": "2026-12-31T00:09:30.180Z",
  "recoveryDispatchAt": {
   "source-watch.yml": "2026-12-30T16:07:19.832Z",
   "event-importer.yml": "2026-12-30T23:38:47.810Z",
