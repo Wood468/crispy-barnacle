@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-31T06:22:33.291Z",
+ "updated": "2026-12-31T15:28:55.301Z",
  "status": [
   {
    "id": "hub",
    "state": "ok",
-   "items": 13
+   "items": 12
   },
   {
    "id": "miners-assets",
@@ -18,11 +18,11 @@
   },
   {
    "id": "youtube-pogo",
-   "state": "error",
-   "note": "HTTP 503"
+   "state": "ok",
+   "items": 0
   }
  ],
- "gaps": 3,
+ "gaps": 2,
  "items": [
   {
    "source": "hub",
@@ -57,20 +57,6 @@
    "notInOurData": [
     "Wishiwashi",
     "Tatsugiri"
-   ]
-  },
-  {
-   "source": "hub",
-   "trust": "community",
-   "title": "Pokémon News This Week: Shiny Yveltal, Bear Walker Skateboards, Mystery Gifts, Plushies and More",
-   "link": "https://pokemongohub.net/post/news/pokemon-news-this-week-shiny-yveltal-bear-walker-skateboards-mystery-gifts-plushies-and-more/",
-   "date": "2026-12-17T08:52:08.000Z",
-   "summary": "The holiday season is in full swing, and the Pokémon news just keeps on coming! From Shiny Yveltal mystery gift in Legends: Z-A, to new plushies galore, Bear Walker Skateboards, 30th Anniversary t-shi",
-   "pokemon": [
-    "Yveltal"
-   ],
-   "notInOurData": [
-    "Yveltal"
    ]
   },
   {
