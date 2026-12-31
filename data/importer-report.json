@@ -1,11 +1,11 @@
 {
- "runAt": "2026-12-31T07:28:31.460Z",
+ "runAt": "2026-12-31T15:30:38.236Z",
  "artworkCoverage": {
-  "selected": 60,
+  "selected": 59,
   "missing": 79,
   "legacyUnattributed": 0,
   "bySource": {
-   "Pokémon GO (official)": 43,
+   "Pokémon GO (official)": 42,
    "Leek Duck": 17
   },
   "missingEvents": [
@@ -581,9 +581,9 @@
   }
  },
  "pagesRead": 80,
- "events": 139,
+ "events": 138,
  "worldEvents": 81,
- "worldSnapshotUpdated": "2026-12-31T07:28:31.459Z",
+ "worldSnapshotUpdated": "2026-12-31T15:30:38.234Z",
  "worldIds": [
   "w-celebrate-with-pok-mon-go-at-the-pok-mon-fossil-mu",
   "w-pokemon-jet-red-collaboration-event",

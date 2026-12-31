@@ -17334,7 +17334,7 @@
     },
     "imageReviewed": true,
     "contentHash": "9c1e84fa3e57a9dc254240da56abb3e0fe3ea75b86697d72cfd7a5408efad52a",
-    "revision": 555,
+    "revision": 557,
     "amended": true,
     "native": false,
     "collection": "events"
@@ -92745,7 +92745,7 @@
     },
     "imageReviewed": true,
     "contentHash": "063b85304aa879f272467eaeac7dc0bbd8c543916ec09a0114e763b90b2fb3dd",
-    "revision": 47,
+    "revision": 49,
     "amended": true,
     "native": false,
     "collection": "events"
@@ -93263,49 +93263,7 @@
     "lifecycleDeclared": false,
     "highlights": [],
     "conflicts": [],
-    "fields": {
-     "bonuses": [],
-     "featured": [
-      {
-       "text": "The following Pokémon will appear more frequently in Mega Raids at participating retail locations.",
-       "sources": [
-        "official"
-       ],
-       "status": "official"
-      }
-     ],
-     "raids": [],
-     "eggs": [],
-     "research": [
-      {
-       "text": "Trainers can get event-themed Timed Research throughout the event by going to one of the participating retail locations and opening Pokémon GO!",
-       "sources": [
-        "official"
-       ],
-       "status": "official"
-      },
-      {
-       "text": "Complete the research tasks to earn Poké Balls, encounters with event-themed Pokémon, and more!",
-       "sources": [
-        "official"
-       ],
-       "status": "official"
-      }
-     ],
-     "shiny": [],
-     "moves": [],
-     "costumes": [],
-     "tickets": [],
-     "dates": [
-      {
-       "text": "Sunday, September 27, at 10:00 a.m. to Tuesday, October 20, 2026, at 10:00 p.m. local time",
-       "sources": [
-        "official"
-       ],
-       "status": "official"
-      }
-     ]
-    },
+    "fields": {},
     "info": [],
     "detailRefs": [],
     "legacyDates": {
