@@ -1,5 +1,5 @@
 {
- "runAt": "2026-12-31T06:25:29.137Z",
+ "runAt": "2026-12-31T07:28:31.460Z",
  "artworkCoverage": {
   "selected": 60,
   "missing": 79,
@@ -14,13 +14,6 @@
     "name": "Holiday Gift Timed Research",
     "sources": [
      "https://leekduck.com/events/holiday-gift-timed-research/"
-    ]
-   },
-   {
-    "id": "leekduck:raidhour20261230",
-    "name": "Tornadus (Therian Forme), Thundurus (Therian Forme), and Landorus (Therian Forme) Raid Hour",
-    "sources": [
-     "https://leekduck.com/events/raidhour20261230/"
     ]
    },
    {
@@ -245,6 +238,13 @@
     "name": "Mega Glalie in Mega Raids - Leek Duck | Pokémon GO News and Resources",
     "sources": [
      "https://leekduck.com/events/mega-glalie-in-mega-raids-december-2026/"
+    ]
+   },
+   {
+    "id": "leekduck:raidhour20261230",
+    "name": "Tornadus (Therian Forme), Thundurus (Therian Forme), and Landorus (Therian Forme) Raid Hour - Leek Duck | Pokémon GO News and Resources",
+    "sources": [
+     "https://leekduck.com/events/raidhour20261230/"
     ]
    },
    {
@@ -583,7 +583,7 @@
  "pagesRead": 80,
  "events": 139,
  "worldEvents": 81,
- "worldSnapshotUpdated": "2026-12-31T06:25:29.136Z",
+ "worldSnapshotUpdated": "2026-12-31T07:28:31.459Z",
  "worldIds": [
   "w-celebrate-with-pok-mon-go-at-the-pok-mon-fossil-mu",
   "w-pokemon-jet-red-collaboration-event",
@@ -831,6 +831,11 @@
    "source": "leekduck",
    "title": "Mega Glalie in Mega Raids - Leek Duck | Pokémon GO News and Resources",
    "url": "https://leekduck.com/events/mega-glalie-in-mega-raids-december-2026/"
+  },
+  {
+   "source": "leekduck",
+   "title": "Tornadus (Therian Forme), Thundurus (Therian Forme), and Landorus (Therian Forme) Raid Hour - Leek Duck | Pokémon GO News and Resources",
+   "url": "https://leekduck.com/events/raidhour20261230/"
   }
  ],
  "intl": {
@@ -1149,8 +1154,8 @@
   "canonicalLinks": {
    "publication": "staging-only",
    "eligiblePages": 50,
-   "linkedPages": 49,
-   "unlinkedPages": 1,
+   "linkedPages": 48,
+   "unlinkedPages": 2,
    "ambiguousPages": 0,
    "duplicatePages": 0,
    "rejectedPages": 0,
@@ -1158,6 +1163,10 @@
     {
      "sourceUrl": "https://leekduck.com/events/max-mondays-2026-12-28",
      "expectedAlias": "leekduck:max-mondays-2026-12-28"
+    },
+    {
+     "sourceUrl": "https://leekduck.com/events/raidhour20261230",
+     "expectedAlias": "leekduck:raidhour20261230"
     }
    ],
    "ambiguousExamples": [],
@@ -1344,7 +1353,7 @@
     }
    ],
    "normalizedCounts": {
-    "events": 49,
+    "events": 48,
     "benefits": 24,
     "featuredMoves": 0,
     "researchPrograms": 29,

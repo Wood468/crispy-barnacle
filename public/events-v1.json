@@ -17334,7 +17334,7 @@
     },
     "imageReviewed": true,
     "contentHash": "9c1e84fa3e57a9dc254240da56abb3e0fe3ea75b86697d72cfd7a5408efad52a",
-    "revision": 553,
+    "revision": 555,
     "amended": true,
     "native": false,
     "collection": "events"
@@ -55156,19 +55156,18 @@
    "eventId": "leekduck:raidhour20261230",
    "aliases": [],
    "family": "raid-hour",
-   "title": "Tornadus (Therian Forme), Thundurus (Therian Forme), and Landorus (Therian Forme) Raid Hour",
+   "title": "Tornadus (Therian Forme), Thundurus (Therian Forme), and Landorus (Therian Forme) Raid Hour - Leek Duck | Pokémon GO News and Resources",
    "dateText": "",
    "completeness": "partial",
-   "lifecycle": "reference",
+   "lifecycle": "announced",
    "attendance": "",
    "location": null,
    "image": null,
    "notes": [],
    "internalValidation": {
     "warnings": [],
-    "lifecycleDeclared": true,
-    "highlights": [],
-    "conflicts": [],
+    "lifecycleDeclared": false,
+    "native": true,
     "fields": {
      "bonuses": [],
      "featured": [],
@@ -55181,22 +55180,22 @@
      "tickets": [],
      "dates": []
     },
-    "info": [],
-    "detailRefs": [
-     "leekduck:raidhour20261230"
-    ],
     "legacyDates": {
      "start": "",
      "end": ""
     },
+    "conflicts": [],
     "imageReviewed": true,
-    "contentHash": "bebda321222eb7c1c21abd8ab299c29f961488796884278b4c589c8f94bd176e",
-    "revision": 1,
+    "contentHash": "68350a006b5084fdcda47661ff14e72f764b5972363bbcf65f9addf69891cac4",
+    "revision": 2,
     "amended": false,
-    "native": false,
     "collection": "source-details"
    },
-   "schedule": null,
+   "schedule": {
+    "start": "2026-12-30T00:00",
+    "end": "2026-12-30T23:59",
+    "timeBasis": "player-local"
+   },
    "activities": [],
    "bonuses": [],
    "research": [],
@@ -92746,7 +92745,7 @@
     },
     "imageReviewed": true,
     "contentHash": "063b85304aa879f272467eaeac7dc0bbd8c543916ec09a0114e763b90b2fb3dd",
-    "revision": 45,
+    "revision": 47,
     "amended": true,
     "native": false,
     "collection": "events"
