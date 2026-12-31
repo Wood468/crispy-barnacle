@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-31T06:23:04.233Z",
+ "updated": "2026-12-31T06:52:17.280Z",
  "jobs": [
   {
    "id": "event-importer.yml",
    "name": "Event importer",
    "everyH": 1,
-   "lastSuccess": "2026-12-31T00:09:06.000Z",
-   "state": "stale"
+   "lastSuccess": "2026-12-31T06:25:49.000Z",
+   "state": "fresh"
   },
   {
    "id": "source-watch.yml",
@@ -42,7 +42,7 @@
    "name": "Store watcher",
    "everyH": 1,
    "lastSuccess": "2026-12-31T02:43:34.000Z",
-   "state": "fresh"
+   "state": "stale"
   },
   {
    "id": "nudge.yml",
@@ -76,7 +76,7 @@
    "id": "worker-cron",
    "name": "Worker hourly jobs",
    "everyH": 1,
-   "lastSuccess": "2026-12-31T05:30:47.170Z",
+   "lastSuccess": "2026-12-31T06:30:49.319Z",
    "state": "fresh",
    "detail": "Discord forwarding: nothing new"
   },
