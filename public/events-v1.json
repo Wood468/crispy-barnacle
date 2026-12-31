@@ -17334,7 +17334,7 @@
     },
     "imageReviewed": true,
     "contentHash": "9c1e84fa3e57a9dc254240da56abb3e0fe3ea75b86697d72cfd7a5408efad52a",
-    "revision": 559,
+    "revision": 561,
     "amended": true,
     "native": false,
     "collection": "events"
@@ -61928,6 +61928,16 @@
         "https://pokemongo.com/news/new-years-2027/"
        ],
        "status": "official"
+      },
+      {
+       "text": "This Daily Adventure Egg may only be available for one day.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/new-years-2027/"
+       ],
+       "status": "single"
       }
      ],
      "research": [
@@ -83070,17 +83080,55 @@
       {
        "text": "Reach Major Milestones on your event GO Pass to unlock the following bonuses.",
        "sources": [
-        "official",
-        "leekduck"
+        "official"
        ],
        "urls": [
-        "https://pokemongo.com/news/winter-holiday-2026/",
-        "https://leekduck.com/events/winter-holiday-2026/"
+        "https://pokemongo.com/news/winter-holiday-2026/"
        ],
        "status": "official"
       },
       {
        "text": "Additional GO Pass tasks will be available starting Friday, December 25, 2026, at 10:00 a.m. local time.",
+       "sources": [
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/winter-holiday-2026/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Rank 1: 1/2 Egg Hatch Distance when Eggs are placed in an Incubator during the event.",
+       "sources": [
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/winter-holiday-2026/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Rank 1: GO Pass Deluxe: 2× Stardust from opening Gifts.",
+       "sources": [
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/winter-holiday-2026/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Rank 20: 1.5× XP from Raid Battles.",
+       "sources": [
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/winter-holiday-2026/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Rank 20: GO Pass Deluxe: One additional free Raid Pass per day from spinning Gym Photo Discs.",
        "sources": [
         "official"
        ],
@@ -83144,12 +83192,10 @@
       {
        "text": "Tangela wearing holiday attire* Tangrowth wearing holiday attire* Paldean Wooper wearing holiday attire* Clodsire wearing holiday attire*",
        "sources": [
-        "official",
-        "leekduck"
+        "official"
        ],
        "urls": [
-        "https://pokemongo.com/news/winter-holiday-2026/",
-        "https://leekduck.com/events/winter-holiday-2026/"
+        "https://pokemongo.com/news/winter-holiday-2026/"
        ],
        "status": "official"
       },
@@ -83258,12 +83304,10 @@
       {
        "text": "The following Pokémon will appear in raids.",
        "sources": [
-        "official",
-        "leekduck"
+        "official"
        ],
        "urls": [
-        "https://pokemongo.com/news/winter-holiday-2026/",
-        "https://leekduck.com/events/winter-holiday-2026/"
+        "https://pokemongo.com/news/winter-holiday-2026/"
        ],
        "status": "official"
       },
@@ -83429,12 +83473,10 @@
       {
        "text": "Tangela wearing holiday attire* Tangrowth wearing holiday attire* Paldean Wooper wearing holiday attire* Clodsire wearing holiday attire*",
        "sources": [
-        "official",
-        "leekduck"
+        "official"
        ],
        "urls": [
-        "https://pokemongo.com/news/winter-holiday-2026/",
-        "https://leekduck.com/events/winter-holiday-2026/"
+        "https://pokemongo.com/news/winter-holiday-2026/"
        ],
        "status": "official"
       },
@@ -83533,36 +83575,30 @@
       {
        "text": "For US$4.99*, Trainers can upgrade to the GO Pass Deluxe, a paid version of the GO Pass that offers upgraded rewards and faster progression.",
        "sources": [
-        "official",
-        "leekduck"
+        "official"
        ],
        "urls": [
-        "https://pokemongo.com/news/winter-holiday-2026/",
-        "https://leekduck.com/events/winter-holiday-2026/"
+        "https://pokemongo.com/news/winter-holiday-2026/"
        ],
        "status": "official"
       },
       {
        "text": "For US$6.99*, Trainers can upgrade to the GO Pass Deluxe + 6 Ranks to also automatically earn enough GO Points to reach Rank 7.",
        "sources": [
-        "official",
-        "leekduck"
+        "official"
        ],
        "urls": [
-        "https://pokemongo.com/news/winter-holiday-2026/",
-        "https://leekduck.com/events/winter-holiday-2026/"
+        "https://pokemongo.com/news/winter-holiday-2026/"
        ],
        "status": "official"
       },
       {
        "text": "Rewards unlocked in the GO Pass will expire on Wednesday, December 30, 2026, at 8:00 p.m. local time, so be sure to claim your rewards before they’re gone!",
        "sources": [
-        "official",
-        "leekduck"
+        "official"
        ],
        "urls": [
-        "https://pokemongo.com/news/winter-holiday-2026/",
-        "https://leekduck.com/events/winter-holiday-2026/"
+        "https://pokemongo.com/news/winter-holiday-2026/"
        ],
        "status": "official"
       },
@@ -83941,12 +83977,10 @@
       {
        "text": "Tuesday, December 22, at 10:00 a.m. to Monday, December 28, 2026, at 8:00 p.m. local time",
        "sources": [
-        "official",
-        "leekduck"
+        "official"
        ],
        "urls": [
-        "https://pokemongo.com/news/winter-holiday-2026/",
-        "https://leekduck.com/events/winter-holiday-2026/"
+        "https://pokemongo.com/news/winter-holiday-2026/"
        ],
        "status": "official"
       },
@@ -83989,8 +84023,8 @@
      "end": "2026-12-28T20:00"
     },
     "imageReviewed": true,
-    "contentHash": "0d4fbff314b569816093d6ecd506ed2848345db64fb21c42fbde4cd20cb3c87d",
-    "revision": 13,
+    "contentHash": "268a30d5876ab10c2772eb3b8358490e9524d5ef9630e3d2e4aed577ea16322d",
+    "revision": 14,
     "amended": false,
     "native": false,
     "collection": "season"
@@ -84005,17 +84039,55 @@
     {
      "text": "Reach Major Milestones on your event GO Pass to unlock the following bonuses.",
      "sources": [
-      "official",
-      "leekduck"
+      "official"
      ],
      "urls": [
-      "https://pokemongo.com/news/winter-holiday-2026/",
-      "https://leekduck.com/events/winter-holiday-2026/"
+      "https://pokemongo.com/news/winter-holiday-2026/"
      ],
      "status": "official"
     },
     {
      "text": "Additional GO Pass tasks will be available starting Friday, December 25, 2026, at 10:00 a.m. local time.",
+     "sources": [
+      "official"
+     ],
+     "urls": [
+      "https://pokemongo.com/news/winter-holiday-2026/"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Rank 1: 1/2 Egg Hatch Distance when Eggs are placed in an Incubator during the event.",
+     "sources": [
+      "official"
+     ],
+     "urls": [
+      "https://pokemongo.com/news/winter-holiday-2026/"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Rank 1: GO Pass Deluxe: 2× Stardust from opening Gifts.",
+     "sources": [
+      "official"
+     ],
+     "urls": [
+      "https://pokemongo.com/news/winter-holiday-2026/"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Rank 20: 1.5× XP from Raid Battles.",
+     "sources": [
+      "official"
+     ],
+     "urls": [
+      "https://pokemongo.com/news/winter-holiday-2026/"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Rank 20: GO Pass Deluxe: One additional free Raid Pass per day from spinning Gym Photo Discs.",
      "sources": [
       "official"
      ],
@@ -84857,36 +84929,30 @@
     {
      "text": "For US$4.99*, Trainers can upgrade to the GO Pass Deluxe, a paid version of the GO Pass that offers upgraded rewards and faster progression.",
      "sources": [
-      "official",
-      "leekduck"
+      "official"
      ],
      "urls": [
-      "https://pokemongo.com/news/winter-holiday-2026/",
-      "https://leekduck.com/events/winter-holiday-2026/"
+      "https://pokemongo.com/news/winter-holiday-2026/"
      ],
      "status": "official"
     },
     {
      "text": "For US$6.99*, Trainers can upgrade to the GO Pass Deluxe + 6 Ranks to also automatically earn enough GO Points to reach Rank 7.",
      "sources": [
-      "official",
-      "leekduck"
+      "official"
      ],
      "urls": [
-      "https://pokemongo.com/news/winter-holiday-2026/",
-      "https://leekduck.com/events/winter-holiday-2026/"
+      "https://pokemongo.com/news/winter-holiday-2026/"
      ],
      "status": "official"
     },
     {
      "text": "Rewards unlocked in the GO Pass will expire on Wednesday, December 30, 2026, at 8:00 p.m. local time, so be sure to claim your rewards before they’re gone!",
      "sources": [
-      "official",
-      "leekduck"
+      "official"
      ],
      "urls": [
-      "https://pokemongo.com/news/winter-holiday-2026/",
-      "https://leekduck.com/events/winter-holiday-2026/"
+      "https://pokemongo.com/news/winter-holiday-2026/"
      ],
      "status": "official"
     },
@@ -92745,7 +92811,7 @@
     },
     "imageReviewed": true,
     "contentHash": "063b85304aa879f272467eaeac7dc0bbd8c543916ec09a0114e763b90b2fb3dd",
-    "revision": 51,
+    "revision": 53,
     "amended": true,
     "native": false,
     "collection": "events"
@@ -99989,6 +100055,16 @@
         "https://pokemongo.com/news/new-years-2027/"
        ],
        "status": "official"
+      },
+      {
+       "text": "This Daily Adventure Egg may only be available for one day.",
+       "sources": [
+        "leekduck"
+       ],
+       "urls": [
+        "https://leekduck.com/events/new-years-2027/"
+       ],
+       "status": "single"
       }
      ],
      "research": [
@@ -122853,17 +122929,55 @@
       {
        "text": "Reach Major Milestones on your event GO Pass to unlock the following bonuses.",
        "sources": [
-        "official",
-        "leekduck"
+        "official"
        ],
        "urls": [
-        "https://pokemongo.com/news/winter-holiday-2026/",
-        "https://leekduck.com/events/winter-holiday-2026/"
+        "https://pokemongo.com/news/winter-holiday-2026/"
        ],
        "status": "official"
       },
       {
        "text": "Additional GO Pass tasks will be available starting Friday, December 25, 2026, at 10:00 a.m. local time.",
+       "sources": [
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/winter-holiday-2026/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Rank 1: 1/2 Egg Hatch Distance when Eggs are placed in an Incubator during the event.",
+       "sources": [
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/winter-holiday-2026/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Rank 1: GO Pass Deluxe: 2× Stardust from opening Gifts.",
+       "sources": [
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/winter-holiday-2026/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Rank 20: 1.5× XP from Raid Battles.",
+       "sources": [
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/winter-holiday-2026/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Rank 20: GO Pass Deluxe: One additional free Raid Pass per day from spinning Gym Photo Discs.",
        "sources": [
         "official"
        ],
@@ -122927,12 +123041,10 @@
       {
        "text": "Tangela wearing holiday attire* Tangrowth wearing holiday attire* Paldean Wooper wearing holiday attire* Clodsire wearing holiday attire*",
        "sources": [
-        "official",
-        "leekduck"
+        "official"
        ],
        "urls": [
-        "https://pokemongo.com/news/winter-holiday-2026/",
-        "https://leekduck.com/events/winter-holiday-2026/"
+        "https://pokemongo.com/news/winter-holiday-2026/"
        ],
        "status": "official"
       },
@@ -123041,12 +123153,10 @@
       {
        "text": "The following Pokémon will appear in raids.",
        "sources": [
-        "official",
-        "leekduck"
+        "official"
        ],
        "urls": [
-        "https://pokemongo.com/news/winter-holiday-2026/",
-        "https://leekduck.com/events/winter-holiday-2026/"
+        "https://pokemongo.com/news/winter-holiday-2026/"
        ],
        "status": "official"
       },
@@ -123212,12 +123322,10 @@
       {
        "text": "Tangela wearing holiday attire* Tangrowth wearing holiday attire* Paldean Wooper wearing holiday attire* Clodsire wearing holiday attire*",
        "sources": [
-        "official",
-        "leekduck"
+        "official"
        ],
        "urls": [
-        "https://pokemongo.com/news/winter-holiday-2026/",
-        "https://leekduck.com/events/winter-holiday-2026/"
+        "https://pokemongo.com/news/winter-holiday-2026/"
        ],
        "status": "official"
       },
@@ -123316,36 +123424,30 @@
       {
        "text": "For US$4.99*, Trainers can upgrade to the GO Pass Deluxe, a paid version of the GO Pass that offers upgraded rewards and faster progression.",
        "sources": [
-        "official",
-        "leekduck"
+        "official"
        ],
        "urls": [
-        "https://pokemongo.com/news/winter-holiday-2026/",
-        "https://leekduck.com/events/winter-holiday-2026/"
+        "https://pokemongo.com/news/winter-holiday-2026/"
        ],
        "status": "official"
       },
       {
        "text": "For US$6.99*, Trainers can upgrade to the GO Pass Deluxe + 6 Ranks to also automatically earn enough GO Points to reach Rank 7.",
        "sources": [
-        "official",
-        "leekduck"
+        "official"
        ],
        "urls": [
-        "https://pokemongo.com/news/winter-holiday-2026/",
-        "https://leekduck.com/events/winter-holiday-2026/"
+        "https://pokemongo.com/news/winter-holiday-2026/"
        ],
        "status": "official"
       },
       {
        "text": "Rewards unlocked in the GO Pass will expire on Wednesday, December 30, 2026, at 8:00 p.m. local time, so be sure to claim your rewards before they’re gone!",
        "sources": [
-        "official",
-        "leekduck"
+        "official"
        ],
        "urls": [
-        "https://pokemongo.com/news/winter-holiday-2026/",
-        "https://leekduck.com/events/winter-holiday-2026/"
+        "https://pokemongo.com/news/winter-holiday-2026/"
        ],
        "status": "official"
       },
@@ -123724,12 +123826,10 @@
       {
        "text": "Tuesday, December 22, at 10:00 a.m. to Monday, December 28, 2026, at 8:00 p.m. local time",
        "sources": [
-        "official",
-        "leekduck"
+        "official"
        ],
        "urls": [
-        "https://pokemongo.com/news/winter-holiday-2026/",
-        "https://leekduck.com/events/winter-holiday-2026/"
+        "https://pokemongo.com/news/winter-holiday-2026/"
        ],
        "status": "official"
       },
@@ -123772,8 +123872,8 @@
      "end": "2026-12-28"
     },
     "imageReviewed": true,
-    "contentHash": "3e3b79d0e0271433b7c99554a5474d3d83e4676ef4d39829c0d82b65b43ec710",
-    "revision": 17,
+    "contentHash": "3a79fd289a3d92f134b663307a589b1f5e837f1ce27f538423d1a205c43f34d3",
+    "revision": 18,
     "amended": false,
     "native": false,
     "collection": "world-events"
@@ -123784,17 +123884,55 @@
     {
      "text": "Reach Major Milestones on your event GO Pass to unlock the following bonuses.",
      "sources": [
-      "official",
-      "leekduck"
+      "official"
      ],
      "urls": [
-      "https://pokemongo.com/news/winter-holiday-2026/",
-      "https://leekduck.com/events/winter-holiday-2026/"
+      "https://pokemongo.com/news/winter-holiday-2026/"
      ],
      "status": "official"
     },
     {
      "text": "Additional GO Pass tasks will be available starting Friday, December 25, 2026, at 10:00 a.m. local time.",
+     "sources": [
+      "official"
+     ],
+     "urls": [
+      "https://pokemongo.com/news/winter-holiday-2026/"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Rank 1: 1/2 Egg Hatch Distance when Eggs are placed in an Incubator during the event.",
+     "sources": [
+      "official"
+     ],
+     "urls": [
+      "https://pokemongo.com/news/winter-holiday-2026/"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Rank 1: GO Pass Deluxe: 2× Stardust from opening Gifts.",
+     "sources": [
+      "official"
+     ],
+     "urls": [
+      "https://pokemongo.com/news/winter-holiday-2026/"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Rank 20: 1.5× XP from Raid Battles.",
+     "sources": [
+      "official"
+     ],
+     "urls": [
+      "https://pokemongo.com/news/winter-holiday-2026/"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Rank 20: GO Pass Deluxe: One additional free Raid Pass per day from spinning Gym Photo Discs.",
      "sources": [
       "official"
      ],
@@ -124636,36 +124774,30 @@
     {
      "text": "For US$4.99*, Trainers can upgrade to the GO Pass Deluxe, a paid version of the GO Pass that offers upgraded rewards and faster progression.",
      "sources": [
-      "official",
-      "leekduck"
+      "official"
      ],
      "urls": [
-      "https://pokemongo.com/news/winter-holiday-2026/",
-      "https://leekduck.com/events/winter-holiday-2026/"
+      "https://pokemongo.com/news/winter-holiday-2026/"
      ],
      "status": "official"
     },
     {
      "text": "For US$6.99*, Trainers can upgrade to the GO Pass Deluxe + 6 Ranks to also automatically earn enough GO Points to reach Rank 7.",
      "sources": [
-      "official",
-      "leekduck"
+      "official"
      ],
      "urls": [
-      "https://pokemongo.com/news/winter-holiday-2026/",
-      "https://leekduck.com/events/winter-holiday-2026/"
+      "https://pokemongo.com/news/winter-holiday-2026/"
      ],
      "status": "official"
     },
     {
      "text": "Rewards unlocked in the GO Pass will expire on Wednesday, December 30, 2026, at 8:00 p.m. local time, so be sure to claim your rewards before they’re gone!",
      "sources": [
-      "official",
-      "leekduck"
+      "official"
      ],
      "urls": [
-      "https://pokemongo.com/news/winter-holiday-2026/",
-      "https://leekduck.com/events/winter-holiday-2026/"
+      "https://pokemongo.com/news/winter-holiday-2026/"
      ],
      "status": "official"
     },
@@ -129209,17 +129341,55 @@
       {
        "text": "Reach Major Milestones on your event GO Pass to unlock the following bonuses.",
        "sources": [
-        "official",
-        "leekduck"
+        "official"
        ],
        "urls": [
-        "https://pokemongo.com/news/winter-holiday-2026/",
-        "https://leekduck.com/events/winter-holiday-2026/"
+        "https://pokemongo.com/news/winter-holiday-2026/"
        ],
        "status": "official"
       },
       {
        "text": "Additional GO Pass tasks will be available starting Friday, December 25, 2026, at 10:00 a.m. local time.",
+       "sources": [
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/winter-holiday-2026/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Rank 1: 1/2 Egg Hatch Distance when Eggs are placed in an Incubator during the event.",
+       "sources": [
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/winter-holiday-2026/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Rank 1: GO Pass Deluxe: 2× Stardust from opening Gifts.",
+       "sources": [
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/winter-holiday-2026/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Rank 20: 1.5× XP from Raid Battles.",
+       "sources": [
+        "official"
+       ],
+       "urls": [
+        "https://pokemongo.com/news/winter-holiday-2026/"
+       ],
+       "status": "official"
+      },
+      {
+       "text": "Rank 20: GO Pass Deluxe: One additional free Raid Pass per day from spinning Gym Photo Discs.",
        "sources": [
         "official"
        ],
@@ -129283,12 +129453,10 @@
       {
        "text": "Tangela wearing holiday attire* Tangrowth wearing holiday attire* Paldean Wooper wearing holiday attire* Clodsire wearing holiday attire*",
        "sources": [
-        "official",
-        "leekduck"
+        "official"
        ],
        "urls": [
-        "https://pokemongo.com/news/winter-holiday-2026/",
-        "https://leekduck.com/events/winter-holiday-2026/"
+        "https://pokemongo.com/news/winter-holiday-2026/"
        ],
        "status": "official"
       },
@@ -129397,12 +129565,10 @@
       {
        "text": "The following Pokémon will appear in raids.",
        "sources": [
-        "official",
-        "leekduck"
+        "official"
        ],
        "urls": [
-        "https://pokemongo.com/news/winter-holiday-2026/",
-        "https://leekduck.com/events/winter-holiday-2026/"
+        "https://pokemongo.com/news/winter-holiday-2026/"
        ],
        "status": "official"
       },
@@ -129568,12 +129734,10 @@
       {
        "text": "Tangela wearing holiday attire* Tangrowth wearing holiday attire* Paldean Wooper wearing holiday attire* Clodsire wearing holiday attire*",
        "sources": [
-        "official",
-        "leekduck"
+        "official"
        ],
        "urls": [
-        "https://pokemongo.com/news/winter-holiday-2026/",
-        "https://leekduck.com/events/winter-holiday-2026/"
+        "https://pokemongo.com/news/winter-holiday-2026/"
        ],
        "status": "official"
       },
@@ -129672,36 +129836,30 @@
       {
        "text": "For US$4.99*, Trainers can upgrade to the GO Pass Deluxe, a paid version of the GO Pass that offers upgraded rewards and faster progression.",
        "sources": [
-        "official",
-        "leekduck"
+        "official"
        ],
        "urls": [
-        "https://pokemongo.com/news/winter-holiday-2026/",
-        "https://leekduck.com/events/winter-holiday-2026/"
+        "https://pokemongo.com/news/winter-holiday-2026/"
        ],
        "status": "official"
       },
       {
        "text": "For US$6.99*, Trainers can upgrade to the GO Pass Deluxe + 6 Ranks to also automatically earn enough GO Points to reach Rank 7.",
        "sources": [
-        "official",
-        "leekduck"
+        "official"
        ],
        "urls": [
-        "https://pokemongo.com/news/winter-holiday-2026/",
-        "https://leekduck.com/events/winter-holiday-2026/"
+        "https://pokemongo.com/news/winter-holiday-2026/"
        ],
        "status": "official"
       },
       {
        "text": "Rewards unlocked in the GO Pass will expire on Wednesday, December 30, 2026, at 8:00 p.m. local time, so be sure to claim your rewards before they’re gone!",
        "sources": [
-        "official",
-        "leekduck"
+        "official"
        ],
        "urls": [
-        "https://pokemongo.com/news/winter-holiday-2026/",
-        "https://leekduck.com/events/winter-holiday-2026/"
+        "https://pokemongo.com/news/winter-holiday-2026/"
        ],
        "status": "official"
       },
@@ -130080,12 +130238,10 @@
       {
        "text": "Tuesday, December 22, at 10:00 a.m. to Monday, December 28, 2026, at 8:00 p.m. local time",
        "sources": [
-        "official",
-        "leekduck"
+        "official"
        ],
        "urls": [
-        "https://pokemongo.com/news/winter-holiday-2026/",
-        "https://leekduck.com/events/winter-holiday-2026/"
+        "https://pokemongo.com/news/winter-holiday-2026/"
        ],
        "status": "official"
       },
@@ -130131,8 +130287,8 @@
      "end": "2026-12-28T20:00"
     },
     "imageReviewed": true,
-    "contentHash": "a3a2c95b4982d1c901fa6d74e4d1ee9155fc570e35f10bdc65f5dd96dad537e2",
-    "revision": 14,
+    "contentHash": "a5719745e59037e26aaacceff7e4daaeda54b3318685db105a21ca160829c369",
+    "revision": 15,
     "amended": false,
     "native": false,
     "collection": "events"
@@ -130148,17 +130304,55 @@
     {
      "text": "Reach Major Milestones on your event GO Pass to unlock the following bonuses.",
      "sources": [
-      "official",
-      "leekduck"
+      "official"
      ],
      "urls": [
-      "https://pokemongo.com/news/winter-holiday-2026/",
-      "https://leekduck.com/events/winter-holiday-2026/"
+      "https://pokemongo.com/news/winter-holiday-2026/"
      ],
      "status": "official"
     },
     {
      "text": "Additional GO Pass tasks will be available starting Friday, December 25, 2026, at 10:00 a.m. local time.",
+     "sources": [
+      "official"
+     ],
+     "urls": [
+      "https://pokemongo.com/news/winter-holiday-2026/"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Rank 1: 1/2 Egg Hatch Distance when Eggs are placed in an Incubator during the event.",
+     "sources": [
+      "official"
+     ],
+     "urls": [
+      "https://pokemongo.com/news/winter-holiday-2026/"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Rank 1: GO Pass Deluxe: 2× Stardust from opening Gifts.",
+     "sources": [
+      "official"
+     ],
+     "urls": [
+      "https://pokemongo.com/news/winter-holiday-2026/"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Rank 20: 1.5× XP from Raid Battles.",
+     "sources": [
+      "official"
+     ],
+     "urls": [
+      "https://pokemongo.com/news/winter-holiday-2026/"
+     ],
+     "status": "official"
+    },
+    {
+     "text": "Rank 20: GO Pass Deluxe: One additional free Raid Pass per day from spinning Gym Photo Discs.",
      "sources": [
       "official"
      ],
@@ -131000,36 +131194,30 @@
     {
      "text": "For US$4.99*, Trainers can upgrade to the GO Pass Deluxe, a paid version of the GO Pass that offers upgraded rewards and faster progression.",
      "sources": [
-      "official",
-      "leekduck"
+      "official"
      ],
      "urls": [
-      "https://pokemongo.com/news/winter-holiday-2026/",
-      "https://leekduck.com/events/winter-holiday-2026/"
+      "https://pokemongo.com/news/winter-holiday-2026/"
      ],
      "status": "official"
     },
     {
      "text": "For US$6.99*, Trainers can upgrade to the GO Pass Deluxe + 6 Ranks to also automatically earn enough GO Points to reach Rank 7.",
      "sources": [
-      "official",
-      "leekduck"
+      "official"
      ],
      "urls": [
-      "https://pokemongo.com/news/winter-holiday-2026/",
-      "https://leekduck.com/events/winter-holiday-2026/"
+      "https://pokemongo.com/news/winter-holiday-2026/"
      ],
      "status": "official"
     },
     {
      "text": "Rewards unlocked in the GO Pass will expire on Wednesday, December 30, 2026, at 8:00 p.m. local time, so be sure to claim your rewards before they’re gone!",
      "sources": [
-      "official",
-      "leekduck"
+      "official"
      ],
      "urls": [
-      "https://pokemongo.com/news/winter-holiday-2026/",
-      "https://leekduck.com/events/winter-holiday-2026/"
+      "https://pokemongo.com/news/winter-holiday-2026/"
      ],
      "status": "official"
     },
@@ -140318,7 +140506,7 @@
   },
   {
    "collection": "world-events",
-   "records": 81
+   "records": 79
   },
   {
    "collection": "regional-events",

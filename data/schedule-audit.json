@@ -1,8 +1,8 @@
 {
- "checked": "2026-12-31T15:48:55.201Z",
- "worldSnapshotUpdated": "2026-12-31T15:48:42.483Z",
- "publishedWorldUpdated": "2026-12-31T15:48:55.200Z",
- "compared": 67,
+ "checked": "2026-12-31T21:35:49.414Z",
+ "worldSnapshotUpdated": "2026-12-31T21:35:43.158Z",
+ "publishedWorldUpdated": "2026-12-31T21:35:48.496Z",
+ "compared": 61,
  "problems": [
   {
    "id": "duolingo26",
@@ -27,6 +27,22 @@
    "ours": "2026-12-21T20:00",
    "leekduck": "2027-03-01T10:00:00",
    "slug": "season-25-daydream-destinations"
+  },
+  {
+   "id": "holidaygift",
+   "name": "Holiday Gift Timed Research",
+   "field": "start",
+   "ours": "2026-12-25T00:00",
+   "leekduck": "2026-11-17T01:00:00+00:00",
+   "slug": "duolingo-timed-research-2026"
+  },
+  {
+   "id": "holidaygift",
+   "name": "Holiday Gift Timed Research",
+   "field": "end",
+   "ours": "2026-12-28T20:00",
+   "leekduck": "2026-12-31T23:59:00",
+   "slug": "duolingo-timed-research-2026"
   }
  ],
  "missing": [
