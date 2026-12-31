@@ -1,12 +1,10 @@
 {
  "alerted": [
   "low-raids.yml",
-  "g47ix-infographics.yml",
   "discord_sync.yml"
  ],
  "alertAt": {
   "low-raids.yml": "2026-12-30T22:06:19.698Z",
-  "g47ix-infographics.yml": "2026-12-31T15:28:41.539Z",
   "discord_sync.yml": "2026-12-31T17:12:36.401Z"
  },
  "unmatched": [],
