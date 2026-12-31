@@ -1,9 +1,11 @@
 {
  "alerted": [
-  "low-raids.yml"
+  "low-raids.yml",
+  "store-watch.yml"
  ],
  "alertAt": {
-  "low-raids.yml": "2026-12-30T22:06:19.698Z"
+  "low-raids.yml": "2026-12-31T23:37:49.814Z",
+  "store-watch.yml": "2026-12-31T23:37:49.343Z"
  },
  "unmatched": [],
  "aiAlertAt": {},
@@ -13,6 +15,6 @@
  "recoveryDispatchAt": {
   "source-watch.yml": "2026-12-31T15:28:38.281Z",
   "event-importer.yml": "2026-12-31T15:28:36.785Z",
-  "store-watch.yml": "2026-12-31T15:28:38.281Z"
+  "store-watch.yml": "2026-12-31T23:37:46.734Z"
  }
 }
