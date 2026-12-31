@@ -17334,7 +17334,7 @@
     },
     "imageReviewed": true,
     "contentHash": "9c1e84fa3e57a9dc254240da56abb3e0fe3ea75b86697d72cfd7a5408efad52a",
-    "revision": 549,
+    "revision": 551,
     "amended": true,
     "native": false,
     "collection": "events"
@@ -37960,8 +37960,8 @@
      "end": ""
     },
     "imageReviewed": true,
-    "contentHash": "e3a2437c60cf171de1abb8724742d7a360b81df9fd9246d75e7ff93087ccb7b1",
-    "revision": 18,
+    "contentHash": "f68c6aa268392e32dc6a3a8690d0fc43337cfadf02b1d0f8ea97a7e3871910dd",
+    "revision": 19,
     "amended": false,
     "native": false,
     "collection": "source-details"
@@ -38056,7 +38056,7 @@
       "start": "2027-01-16T14:00:00.000",
       "end": "2027-01-16T17:00:00.000"
      },
-     "checkedAt": "2026-12-30"
+     "checkedAt": "2026-12-31"
     },
     {
      "task": "Catch 5 Pokémon while in a Party",
@@ -38089,7 +38089,7 @@
       "start": "2027-01-16T14:00:00.000",
       "end": "2027-01-16T17:00:00.000"
      },
-     "checkedAt": "2026-12-30"
+     "checkedAt": "2026-12-31"
     },
     {
      "task": "Catch 50 Pokémon",
@@ -38122,7 +38122,7 @@
       "start": "2027-01-16T14:00:00.000",
       "end": "2027-01-16T17:00:00.000"
      },
-     "checkedAt": "2026-12-30"
+     "checkedAt": "2026-12-31"
     },
     {
      "text": "Check in at a Community Ambassador meetup to unlock Timed Research that rewards Charcadet encounters with a Special Background and premium items. Find a nearby meetup on the Pokémon GO event map .",
@@ -62102,8 +62102,8 @@
      "end": "2027-01-04T20:00"
     },
     "imageReviewed": true,
-    "contentHash": "541e4b4a5bb2f6d853792372b36250d229e31866d52a55107ac552c8819a8e8f",
-    "revision": 7,
+    "contentHash": "67ce347a320308f722c04889e7836938350e877f48bd0d9004c543c49df2c7f9",
+    "revision": 8,
     "amended": false,
     "native": false,
     "collection": "events"
@@ -62154,7 +62154,7 @@
       "start": "2026-12-29T10:00",
       "end": "2027-01-04T20:00"
      },
-     "checkedAt": "2026-12-30"
+     "checkedAt": "2026-12-31"
     },
     {
      "task": "Make 5 Curveball Throws",
@@ -62187,7 +62187,7 @@
       "start": "2026-12-29T10:00",
       "end": "2027-01-04T20:00"
      },
-     "checkedAt": "2026-12-30"
+     "checkedAt": "2026-12-31"
     },
     {
      "task": "Spin 5 PokéStops or Gyms",
@@ -62220,7 +62220,7 @@
       "start": "2026-12-29T10:00",
       "end": "2027-01-04T20:00"
      },
-     "checkedAt": "2026-12-30"
+     "checkedAt": "2026-12-31"
     },
     {
      "task": "Use 5 Berries to help catch Pokémon",
@@ -62253,7 +62253,7 @@
       "start": "2026-12-29T10:00",
       "end": "2027-01-04T20:00"
      },
-     "checkedAt": "2026-12-30"
+     "checkedAt": "2026-12-31"
     },
     {
      "text": "You will be able to choose one of three branching paths. Your selection will determine some of your tasks and which Pokémon you encounter as rewards.",
@@ -83990,8 +83990,8 @@
      "end": "2026-12-28T20:00"
     },
     "imageReviewed": true,
-    "contentHash": "803b3f118b4963210c6f35ca65dae37a260a5335da94c50a64da74ed9bb0b701",
-    "revision": 12,
+    "contentHash": "0d4fbff314b569816093d6ecd506ed2848345db64fb21c42fbde4cd20cb3c87d",
+    "revision": 13,
     "amended": false,
     "native": false,
     "collection": "season"
@@ -84112,7 +84112,7 @@
       "start": "2026-12-22T10:00",
       "end": "2026-12-28T20:00"
      },
-     "checkedAt": "2026-12-30"
+     "checkedAt": "2026-12-31"
     },
     {
      "task": "Power up Pokémon 15 times",
@@ -84143,7 +84143,7 @@
       "start": "2026-12-22T10:00",
       "end": "2026-12-28T20:00"
      },
-     "checkedAt": "2026-12-30"
+     "checkedAt": "2026-12-31"
     },
     {
      "task": "Send 5 Gifts to friends",
@@ -84183,7 +84183,7 @@
       "start": "2026-12-22T10:00",
       "end": "2026-12-28T20:00"
      },
-     "checkedAt": "2026-12-30"
+     "checkedAt": "2026-12-31"
     },
     {
      "task": "Spin 10 PokéStops or Gyms",
@@ -84230,7 +84230,7 @@
       "start": "2026-12-22T10:00",
       "end": "2026-12-28T20:00"
      },
-     "checkedAt": "2026-12-30"
+     "checkedAt": "2026-12-31"
     },
     {
      "task": "Win a raid",
@@ -84277,7 +84277,7 @@
       "start": "2026-12-22T10:00",
       "end": "2026-12-28T20:00"
      },
-     "checkedAt": "2026-12-30"
+     "checkedAt": "2026-12-31"
     },
     {
      "text": "Event-themed Field Research tasks will be available.",
@@ -92745,8 +92745,8 @@
      "end": "2027-01-02"
     },
     "imageReviewed": true,
-    "contentHash": "fcca721557398e5b95d33f569ac33578b47426d30a709dd5c7049530fe657849",
-    "revision": 41,
+    "contentHash": "063b85304aa879f272467eaeac7dc0bbd8c543916ec09a0114e763b90b2fb3dd",
+    "revision": 43,
     "amended": true,
     "native": false,
     "collection": "events"
@@ -92892,7 +92892,7 @@
       "start": "2027-01-02T14:00",
       "end": "2027-01-02T17:00"
      },
-     "checkedAt": "2026-12-30"
+     "checkedAt": "2026-12-31"
     },
     {
      "task": "Catch 5 Pokémon while in a Party",
@@ -92925,7 +92925,7 @@
       "start": "2027-01-02T14:00",
       "end": "2027-01-02T17:00"
      },
-     "checkedAt": "2026-12-30"
+     "checkedAt": "2026-12-31"
     },
     {
      "task": "Catch 50 Pokémon",
@@ -92958,7 +92958,7 @@
       "start": "2027-01-02T14:00",
       "end": "2027-01-02T17:00"
      },
-     "checkedAt": "2026-12-30"
+     "checkedAt": "2026-12-31"
     },
     {
      "text": "For US$1.99 (or the equivalent pricing tier in your local currency), you’ll be able to access the Treecko Community Day Classic Special Research. Complete this research for even more rewards, including the following.",
@@ -100202,8 +100202,8 @@
      "end": "2027-01-04"
     },
     "imageReviewed": true,
-    "contentHash": "b05df8ae1e4ffddc0b136ac57a8fe0cb0772b977f46f40a76669283d213c9c1f",
-    "revision": 8,
+    "contentHash": "82c13fece97d2e2d9c1ba8266c57160a9b316bd0841f7bf81b8ee5015c9cf710",
+    "revision": 9,
     "amended": false,
     "native": false,
     "collection": "world-events"
@@ -100252,7 +100252,7 @@
       "start": "2026-12-29T10:00",
       "end": "2027-01-04T20:00"
      },
-     "checkedAt": "2026-12-30"
+     "checkedAt": "2026-12-31"
     },
     {
      "task": "Make 5 Curveball Throws",
@@ -100285,7 +100285,7 @@
       "start": "2026-12-29T10:00",
       "end": "2027-01-04T20:00"
      },
-     "checkedAt": "2026-12-30"
+     "checkedAt": "2026-12-31"
     },
     {
      "task": "Spin 5 PokéStops or Gyms",
@@ -100318,7 +100318,7 @@
       "start": "2026-12-29T10:00",
       "end": "2027-01-04T20:00"
      },
-     "checkedAt": "2026-12-30"
+     "checkedAt": "2026-12-31"
     },
     {
      "task": "Use 5 Berries to help catch Pokémon",
@@ -100351,7 +100351,7 @@
       "start": "2026-12-29T10:00",
       "end": "2027-01-04T20:00"
      },
-     "checkedAt": "2026-12-30"
+     "checkedAt": "2026-12-31"
     },
     {
      "text": "You will be able to choose one of three branching paths. Your selection will determine some of your tasks and which Pokémon you encounter as rewards.",
@@ -111993,8 +111993,8 @@
      "end": "2027-01-16"
     },
     "imageReviewed": true,
-    "contentHash": "ea3a6afde04e27c8e9e2405537acc914b0115a555bfdff3d262798f82edeb15f",
-    "revision": 20,
+    "contentHash": "7cf9737f7779fa5cfc1b3eb17560cbf12514d34c82c8d5c85db2a9cb8f45f9df",
+    "revision": 21,
     "amended": false,
     "native": false,
     "collection": "world-events"
@@ -112085,7 +112085,7 @@
       "start": "2027-01-16T14:00:00.000",
       "end": "2027-01-16T17:00:00.000"
      },
-     "checkedAt": "2026-12-30"
+     "checkedAt": "2026-12-31"
     },
     {
      "task": "Catch 5 Pokémon while in a Party",
@@ -112118,7 +112118,7 @@
       "start": "2027-01-16T14:00:00.000",
       "end": "2027-01-16T17:00:00.000"
      },
-     "checkedAt": "2026-12-30"
+     "checkedAt": "2026-12-31"
     },
     {
      "task": "Catch 50 Pokémon",
@@ -112151,7 +112151,7 @@
       "start": "2027-01-16T14:00:00.000",
       "end": "2027-01-16T17:00:00.000"
      },
-     "checkedAt": "2026-12-30"
+     "checkedAt": "2026-12-31"
     },
     {
      "text": "Check in at a Community Ambassador meetup to unlock Timed Research that rewards Charcadet encounters with a Special Background and premium items. Find a nearby meetup on the Pokémon GO event map .",
@@ -123815,8 +123815,8 @@
      "end": "2026-12-28"
     },
     "imageReviewed": true,
-    "contentHash": "a6226531312437ccd5cfd870dc92d5cfa9290539ea3825954a850aa5d2961b23",
-    "revision": 16,
+    "contentHash": "3e3b79d0e0271433b7c99554a5474d3d83e4676ef4d39829c0d82b65b43ec710",
+    "revision": 17,
     "amended": false,
     "native": false,
     "collection": "world-events"
@@ -123933,7 +123933,7 @@
       "start": "2026-12-22T10:00",
       "end": "2026-12-28T20:00"
      },
-     "checkedAt": "2026-12-30"
+     "checkedAt": "2026-12-31"
     },
     {
      "task": "Power up Pokémon 15 times",
@@ -123964,7 +123964,7 @@
       "start": "2026-12-22T10:00",
       "end": "2026-12-28T20:00"
      },
-     "checkedAt": "2026-12-30"
+     "checkedAt": "2026-12-31"
     },
     {
      "task": "Send 5 Gifts to friends",
@@ -124004,7 +124004,7 @@
       "start": "2026-12-22T10:00",
       "end": "2026-12-28T20:00"
      },
-     "checkedAt": "2026-12-30"
+     "checkedAt": "2026-12-31"
     },
     {
      "task": "Spin 10 PokéStops or Gyms",
@@ -124051,7 +124051,7 @@
       "start": "2026-12-22T10:00",
       "end": "2026-12-28T20:00"
      },
-     "checkedAt": "2026-12-30"
+     "checkedAt": "2026-12-31"
     },
     {
      "task": "Win a raid",
@@ -124098,7 +124098,7 @@
       "start": "2026-12-22T10:00",
       "end": "2026-12-28T20:00"
      },
-     "checkedAt": "2026-12-30"
+     "checkedAt": "2026-12-31"
     },
     {
      "text": "Event-themed Field Research tasks will be available.",
@@ -130174,8 +130174,8 @@
      "end": "2026-12-28T20:00"
     },
     "imageReviewed": true,
-    "contentHash": "73c7b60715189470b42d276cdc793f63dbe8ecefc32f33c0dab5ec8d6b0ef50c",
-    "revision": 13,
+    "contentHash": "a3a2c95b4982d1c901fa6d74e4d1ee9155fc570e35f10bdc65f5dd96dad537e2",
+    "revision": 14,
     "amended": false,
     "native": false,
     "collection": "events"
@@ -130297,7 +130297,7 @@
       "start": "2026-12-22T10:00",
       "end": "2026-12-28T20:00"
      },
-     "checkedAt": "2026-12-30"
+     "checkedAt": "2026-12-31"
     },
     {
      "task": "Power up Pokémon 15 times",
@@ -130328,7 +130328,7 @@
       "start": "2026-12-22T10:00",
       "end": "2026-12-28T20:00"
      },
-     "checkedAt": "2026-12-30"
+     "checkedAt": "2026-12-31"
     },
     {
      "task": "Send 5 Gifts to friends",
@@ -130368,7 +130368,7 @@
       "start": "2026-12-22T10:00",
       "end": "2026-12-28T20:00"
      },
-     "checkedAt": "2026-12-30"
+     "checkedAt": "2026-12-31"
     },
     {
      "task": "Spin 10 PokéStops or Gyms",
@@ -130415,7 +130415,7 @@
       "start": "2026-12-22T10:00",
       "end": "2026-12-28T20:00"
      },
-     "checkedAt": "2026-12-30"
+     "checkedAt": "2026-12-31"
     },
     {
      "task": "Win a raid",
@@ -130462,7 +130462,7 @@
       "start": "2026-12-22T10:00",
       "end": "2026-12-28T20:00"
      },
-     "checkedAt": "2026-12-30"
+     "checkedAt": "2026-12-31"
     },
     {
      "text": "Event-themed Field Research tasks will be available.",

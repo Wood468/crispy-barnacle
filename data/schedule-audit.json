@@ -1,7 +1,7 @@
 {
- "checked": "2026-12-30T23:41:03.721Z",
- "worldSnapshotUpdated": "2026-12-30T23:40:57.793Z",
- "publishedWorldUpdated": "2026-12-30T23:41:03.719Z",
+ "checked": "2026-12-31T00:08:53.688Z",
+ "worldSnapshotUpdated": "2026-12-31T00:08:47.019Z",
+ "publishedWorldUpdated": "2026-12-31T00:08:53.685Z",
  "compared": 67,
  "problems": [
   {
@@ -109,7 +109,7 @@
     }
    ],
    "status": "single",
-   "seen": "2026-12-30"
+   "seen": "2026-12-31"
   }
  ]
 }
