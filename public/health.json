@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T15:49:34.112Z",
+ "updated": "2026-12-31T17:12:36.868Z",
  "jobs": [
   {
    "id": "event-importer.yml",
@@ -12,7 +12,7 @@
    "id": "source-watch.yml",
    "name": "Source feed watcher",
    "everyH": 3,
-   "lastSuccess": "2026-12-31T15:29:00.000Z",
+   "lastSuccess": "2026-12-31T17:12:21.000Z",
    "state": "fresh"
   },
   {
@@ -63,7 +63,7 @@
    "name": "Discord reader",
    "everyH": 2,
    "lastSuccess": "2026-12-31T12:01:26.000Z",
-   "state": "fresh"
+   "state": "stale"
   },
   {
    "id": "data-report.yml",
@@ -76,7 +76,7 @@
    "id": "worker-cron",
    "name": "Worker hourly jobs",
    "everyH": 1,
-   "lastSuccess": "2026-12-31T15:30:47.168Z",
+   "lastSuccess": "2026-12-31T16:30:47.733Z",
    "state": "fresh",
    "detail": "Discord forwarding: nothing new"
   },
