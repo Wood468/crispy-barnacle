@@ -1,5 +1,5 @@
 {
- "runAt": "2027-01-01T02:13:51.532Z",
+ "runAt": "2027-01-01T06:57:48.000Z",
  "artworkCoverage": {
   "selected": 58,
   "missing": 79,
@@ -576,14 +576,14 @@
    "error": ""
   },
   "hub": {
-   "listed": 16,
+   "listed": 15,
    "error": ""
   }
  },
  "pagesRead": 80,
  "events": 137,
  "worldEvents": 81,
- "worldSnapshotUpdated": "2027-01-01T02:13:51.531Z",
+ "worldSnapshotUpdated": "2027-01-01T06:57:47.999Z",
  "worldIds": [
   "w-celebrate-with-pok-mon-go-at-the-pok-mon-fossil-mu",
   "w-pokemon-jet-red-collaboration-event",
