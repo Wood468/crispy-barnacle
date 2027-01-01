@@ -1,11 +1,11 @@
 {
- "runAt": "2026-12-31T21:35:43.159Z",
+ "runAt": "2027-01-01T02:13:51.532Z",
  "artworkCoverage": {
-  "selected": 59,
+  "selected": 58,
   "missing": 79,
   "legacyUnattributed": 0,
   "bySource": {
-   "Pokémon GO (official)": 42,
+   "Pokémon GO (official)": 41,
    "Leek Duck": 17
   },
   "missingEvents": [
@@ -581,9 +581,9 @@
   }
  },
  "pagesRead": 80,
- "events": 138,
- "worldEvents": 79,
- "worldSnapshotUpdated": "2026-12-31T21:35:43.158Z",
+ "events": 137,
+ "worldEvents": 81,
+ "worldSnapshotUpdated": "2027-01-01T02:13:51.531Z",
  "worldIds": [
   "w-celebrate-with-pok-mon-go-at-the-pok-mon-fossil-mu",
   "w-pokemon-jet-red-collaboration-event",
@@ -663,7 +663,9 @@
   "w-pok-mon-30th-anniversary-mall-exploration-sm-davao",
   "w-type-null-and-silvally-arrive-in-pok-mon-go-during",
   "w-pokemon-go-tour-2027-global",
-  "w-pok-mon-30th-anniversary-mall-exploration-sm-cdo-d"
+  "w-pok-mon-30th-anniversary-mall-exploration-sm-cdo-d",
+  "w-pok-mon-run-30-taichung",
+  "w-pokemon-jet-blue-collaboration-event"
  ],
  "worldUndated": [],
  "researchRetention": [

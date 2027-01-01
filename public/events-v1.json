@@ -17334,7 +17334,7 @@
     },
     "imageReviewed": true,
     "contentHash": "9c1e84fa3e57a9dc254240da56abb3e0fe3ea75b86697d72cfd7a5408efad52a",
-    "revision": 561,
+    "revision": 563,
     "amended": true,
     "native": false,
     "collection": "events"
@@ -37960,8 +37960,8 @@
      "end": ""
     },
     "imageReviewed": true,
-    "contentHash": "f68c6aa268392e32dc6a3a8690d0fc43337cfadf02b1d0f8ea97a7e3871910dd",
-    "revision": 19,
+    "contentHash": "45e754c868ac4fa7a1f159b9b0b9291d546548fadcc269f00a9b99960b393ff3",
+    "revision": 20,
     "amended": false,
     "native": false,
     "collection": "source-details"
@@ -38056,7 +38056,7 @@
       "start": "2027-01-16T14:00:00.000",
       "end": "2027-01-16T17:00:00.000"
      },
-     "checkedAt": "2026-12-31"
+     "checkedAt": "2027-01-01"
     },
     {
      "task": "Catch 5 Pokémon while in a Party",
@@ -38089,7 +38089,7 @@
       "start": "2027-01-16T14:00:00.000",
       "end": "2027-01-16T17:00:00.000"
      },
-     "checkedAt": "2026-12-31"
+     "checkedAt": "2027-01-01"
     },
     {
      "task": "Catch 50 Pokémon",
@@ -38122,7 +38122,7 @@
       "start": "2027-01-16T14:00:00.000",
       "end": "2027-01-16T17:00:00.000"
      },
-     "checkedAt": "2026-12-31"
+     "checkedAt": "2027-01-01"
     },
     {
      "text": "Check in at a Community Ambassador meetup to unlock Timed Research that rewards Charcadet encounters with a Special Background and premium items. Find a nearby meetup on the Pokémon GO event map .",
@@ -62111,8 +62111,8 @@
      "end": "2027-01-04T20:00"
     },
     "imageReviewed": true,
-    "contentHash": "67ce347a320308f722c04889e7836938350e877f48bd0d9004c543c49df2c7f9",
-    "revision": 8,
+    "contentHash": "e1a768bbe23cd757c2db959ac300fa0dd40a5293577d200fd8d26dc8c4384d73",
+    "revision": 9,
     "amended": false,
     "native": false,
     "collection": "events"
@@ -62163,7 +62163,7 @@
       "start": "2026-12-29T10:00",
       "end": "2027-01-04T20:00"
      },
-     "checkedAt": "2026-12-31"
+     "checkedAt": "2027-01-01"
     },
     {
      "task": "Make 5 Curveball Throws",
@@ -62196,7 +62196,7 @@
       "start": "2026-12-29T10:00",
       "end": "2027-01-04T20:00"
      },
-     "checkedAt": "2026-12-31"
+     "checkedAt": "2027-01-01"
     },
     {
      "task": "Spin 5 PokéStops or Gyms",
@@ -62229,7 +62229,7 @@
       "start": "2026-12-29T10:00",
       "end": "2027-01-04T20:00"
      },
-     "checkedAt": "2026-12-31"
+     "checkedAt": "2027-01-01"
     },
     {
      "task": "Use 5 Berries to help catch Pokémon",
@@ -62262,7 +62262,7 @@
       "start": "2026-12-29T10:00",
       "end": "2027-01-04T20:00"
      },
-     "checkedAt": "2026-12-31"
+     "checkedAt": "2027-01-01"
     },
     {
      "text": "You will be able to choose one of three branching paths. Your selection will determine some of your tasks and which Pokémon you encounter as rewards.",
@@ -91601,226 +91601,7 @@
     "lifecycleDeclared": false,
     "highlights": [],
     "conflicts": [],
-    "fields": {
-     "bonuses": [
-      {
-       "text": "The following bonuses will be active during the event.",
-       "sources": [
-        "official"
-       ],
-       "status": "official"
-      },
-      {
-       "text": "Max Particle collection limit increased to 1,600",
-       "sources": [
-        "official"
-       ],
-       "status": "official"
-      },
-      {
-       "text": "All Power Spots will host Dynamax Battles",
-       "sources": [
-        "official"
-       ],
-       "status": "official"
-      },
-      {
-       "text": "Power Spots will refresh more frequently",
-       "sources": [
-        "official"
-       ],
-       "status": "official"
-      },
-      {
-       "text": "Additional Power Spots will be active",
-       "sources": [
-        "official"
-       ],
-       "status": "official"
-      },
-      {
-       "text": "8× Max Particles from Power Spots",
-       "sources": [
-        "official"
-       ],
-       "status": "official"
-      },
-      {
-       "text": "Two additional Special Trades can be made for a maximum of three for the day",
-       "sources": [
-        "official"
-       ],
-       "status": "official"
-      },
-      {
-       "text": "From October 23 at 5:00 p.m. to October 24 at 8:00 p.m. PDT (GMT −7), the daily Remote Raid Pass limit will increase from 10 to 20",
-       "sources": [
-        "official"
-       ],
-       "status": "official"
-      },
-      {
-       "text": "2× Max Particles from exploring*",
-       "sources": [
-        "official"
-       ],
-       "status": "official"
-      },
-      {
-       "text": "1/4 Adventuring distance to receive Max Particles**",
-       "sources": [
-        "official"
-       ],
-       "status": "official"
-      }
-     ],
-     "featured": [
-      {
-       "text": "Dynamax Debut!",
-       "sources": [
-        "official"
-       ],
-       "status": "official"
-      }
-     ],
-     "raids": [
-      {
-       "text": "Saturday, October 24, 2026, from 2:00 p.m. to 5:00 p.m. local time",
-       "sources": [
-        "official"
-       ],
-       "status": "official"
-      },
-      {
-       "text": "The following Pokémon will make their Pokémon GO Dynamax debut in five-star Max Battles!",
-       "sources": [
-        "official"
-       ],
-       "status": "official"
-      },
-      {
-       "text": "Dynamax Uxie*: Appearing in the Asia-Pacific region",
-       "sources": [
-        "official"
-       ],
-       "status": "official"
-      },
-      {
-       "text": "Dynamax Mesprit*: Appearing in Europe, the Middle East, Africa, and India",
-       "sources": [
-        "official"
-       ],
-       "status": "official"
-      },
-      {
-       "text": "Dynamax Azelf*: Appearing in the Americas and Greenland",
-       "sources": [
-        "official"
-       ],
-       "status": "official"
-      },
-      {
-       "text": "Max Battles will take great teamwork and only appear at Power Spots that sporadically appear in different locations, so we’re making it easier to find both these battles and other Trainers to help you take them on!",
-       "sources": [
-        "official"
-       ],
-       "status": "official"
-      },
-      {
-       "text": "You can visit the Map to see the locations where Max Battles might appear during an event, in addition to those in progress.",
-       "sources": [
-        "official"
-       ],
-       "status": "official"
-      }
-     ],
-     "eggs": [],
-     "research": [],
-     "shiny": [],
-     "moves": [],
-     "costumes": [],
-     "tickets": [
-      {
-       "text": "For US$4.99 (or the equivalent pricing tier in your local currency), you’ll be able to access event-exclusive Timed Research.",
-       "sources": [
-        "official"
-       ],
-       "status": "official"
-      },
-      {
-       "text": "Timed Research rewards include the following.",
-       "sources": [
-        "official"
-       ],
-       "status": "official"
-      },
-      {
-       "text": "1 Max Mushroom",
-       "sources": [
-        "official"
-       ],
-       "status": "official"
-      },
-      {
-       "text": "6,400 Max Particles",
-       "sources": [
-        "official"
-       ],
-       "status": "official"
-      },
-      {
-       "text": "You’ll also receive the following bonus.",
-       "sources": [
-        "official"
-       ],
-       "status": "official"
-      },
-      {
-       "text": "2× XP from Max Battles",
-       "sources": [
-        "official"
-       ],
-       "status": "official"
-      },
-      {
-       "text": "This Timed Research will be effective on Saturday, October 24, 2026, from 2:00 p.m. to 5:00 p.m. local time.",
-       "sources": [
-        "official"
-       ],
-       "status": "official"
-      },
-      {
-       "text": "The Dynamax Uxie, Mesprit, and Azelf Battle Day Ultra Ticket Box will be available for US$4.99 (or the equivalent pricing tier in your local currency) and includes an event ticket and 800 Max Particles!",
-       "sources": [
-        "official"
-       ],
-       "status": "official"
-      },
-      {
-       "text": "Check it out in the Pokémon GO Web Store soon!",
-       "sources": [
-        "official"
-       ],
-       "status": "official"
-      }
-     ],
-     "dates": [
-      {
-       "text": "Saturday, October 24, 2026, from 2:00 p.m. to 5:00 p.m. local time",
-       "sources": [
-        "official"
-       ],
-       "status": "official"
-      },
-      {
-       "text": "From October 23 at 5:00 p.m. to October 24 at 8:00 p.m. PDT (GMT −7), the daily Remote Raid Pass limit will increase from 10 to 20",
-       "sources": [
-        "official"
-       ],
-       "status": "official"
-      }
-     ]
-    },
+    "fields": {},
     "info": [],
     "detailRefs": [],
     "legacyDates": {
@@ -91828,8 +91609,8 @@
      "end": "2026-10-24T17:00"
     },
     "imageReviewed": true,
-    "contentHash": "e3dd7fa03911c1672dfe9b7e186fee2ed81b1534adaa8815b4bac1cc665edbc3",
-    "revision": 5,
+    "contentHash": "1c4b5d2a87be9c8b41d8c3f10d4109fe7d2e9915a448fa01768d0462e57d0ce2",
+    "revision": 6,
     "amended": false,
     "native": false,
     "collection": "events"
@@ -91838,77 +91619,7 @@
    "activities": [],
    "bonuses": [
     "Higher Max Particle limit",
-    "Power Spots refresh more often",
-    {
-     "text": "The following bonuses will be active during the event.",
-     "sources": [
-      "official"
-     ],
-     "status": "official"
-    },
-    {
-     "text": "Max Particle collection limit increased to 1,600",
-     "sources": [
-      "official"
-     ],
-     "status": "official"
-    },
-    {
-     "text": "All Power Spots will host Dynamax Battles",
-     "sources": [
-      "official"
-     ],
-     "status": "official"
-    },
-    {
-     "text": "Power Spots will refresh more frequently",
-     "sources": [
-      "official"
-     ],
-     "status": "official"
-    },
-    {
-     "text": "Additional Power Spots will be active",
-     "sources": [
-      "official"
-     ],
-     "status": "official"
-    },
-    {
-     "text": "8× Max Particles from Power Spots",
-     "sources": [
-      "official"
-     ],
-     "status": "official"
-    },
-    {
-     "text": "Two additional Special Trades can be made for a maximum of three for the day",
-     "sources": [
-      "official"
-     ],
-     "status": "official"
-    },
-    {
-     "text": "From October 23 at 5:00 p.m. to October 24 at 8:00 p.m. PDT (GMT −7), the daily Remote Raid Pass limit will increase from 10 to 20",
-     "sources": [
-      "official"
-     ],
-     "status": "official"
-    },
-    {
-     "text": "2× Max Particles from exploring*",
-     "sources": [
-      "official"
-     ],
-     "status": "official"
-    },
-    {
-     "text": "1/4 Adventuring distance to receive Max Particles**",
-     "sources": [
-      "official"
-     ],
-     "status": "official"
-    }
+    "Power Spots refresh more often"
    ],
    "research": [],
    "passes": [],
@@ -92810,8 +92521,8 @@
      "end": "2027-01-02"
     },
     "imageReviewed": true,
-    "contentHash": "063b85304aa879f272467eaeac7dc0bbd8c543916ec09a0114e763b90b2fb3dd",
-    "revision": 53,
+    "contentHash": "fe977244f5994debe2bf5b3e3e0df60cb946428a6a7f9502eaad4965456070ab",
+    "revision": 55,
     "amended": true,
     "native": false,
     "collection": "events"
@@ -92957,7 +92668,7 @@
       "start": "2027-01-02T14:00",
       "end": "2027-01-02T17:00"
      },
-     "checkedAt": "2026-12-31"
+     "checkedAt": "2027-01-01"
     },
     {
      "task": "Catch 5 Pokémon while in a Party",
@@ -92990,7 +92701,7 @@
       "start": "2027-01-02T14:00",
       "end": "2027-01-02T17:00"
      },
-     "checkedAt": "2026-12-31"
+     "checkedAt": "2027-01-01"
     },
     {
      "task": "Catch 50 Pokémon",
@@ -93023,7 +92734,7 @@
       "start": "2027-01-02T14:00",
       "end": "2027-01-02T17:00"
      },
-     "checkedAt": "2026-12-31"
+     "checkedAt": "2027-01-01"
     },
     {
      "text": "For US$1.99 (or the equivalent pricing tier in your local currency), you’ll be able to access the Treecko Community Day Classic Special Research. Complete this research for even more rewards, including the following.",
@@ -100235,8 +99946,8 @@
      "end": "2027-01-04"
     },
     "imageReviewed": true,
-    "contentHash": "82c13fece97d2e2d9c1ba8266c57160a9b316bd0841f7bf81b8ee5015c9cf710",
-    "revision": 9,
+    "contentHash": "57f2c444eeadb3f988e8ed2e3b723f49fe78a92cf86b5518ef4853b3cca1ce7d",
+    "revision": 10,
     "amended": false,
     "native": false,
     "collection": "world-events"
@@ -100285,7 +99996,7 @@
       "start": "2026-12-29T10:00",
       "end": "2027-01-04T20:00"
      },
-     "checkedAt": "2026-12-31"
+     "checkedAt": "2027-01-01"
     },
     {
      "task": "Make 5 Curveball Throws",
@@ -100318,7 +100029,7 @@
       "start": "2026-12-29T10:00",
       "end": "2027-01-04T20:00"
      },
-     "checkedAt": "2026-12-31"
+     "checkedAt": "2027-01-01"
     },
     {
      "task": "Spin 5 PokéStops or Gyms",
@@ -100351,7 +100062,7 @@
       "start": "2026-12-29T10:00",
       "end": "2027-01-04T20:00"
      },
-     "checkedAt": "2026-12-31"
+     "checkedAt": "2027-01-01"
     },
     {
      "task": "Use 5 Berries to help catch Pokémon",
@@ -100384,7 +100095,7 @@
       "start": "2026-12-29T10:00",
       "end": "2027-01-04T20:00"
      },
-     "checkedAt": "2026-12-31"
+     "checkedAt": "2027-01-01"
     },
     {
      "text": "You will be able to choose one of three branching paths. Your selection will determine some of your tasks and which Pokémon you encounter as rewards.",
@@ -112026,8 +111737,8 @@
      "end": "2027-01-16"
     },
     "imageReviewed": true,
-    "contentHash": "7cf9737f7779fa5cfc1b3eb17560cbf12514d34c82c8d5c85db2a9cb8f45f9df",
-    "revision": 21,
+    "contentHash": "dd9096831801b3762d1f82d0f409feacbfdd0d1df0fef1d7816aadce9e921c84",
+    "revision": 22,
     "amended": false,
     "native": false,
     "collection": "world-events"
@@ -112118,7 +111829,7 @@
       "start": "2027-01-16T14:00:00.000",
       "end": "2027-01-16T17:00:00.000"
      },
-     "checkedAt": "2026-12-31"
+     "checkedAt": "2027-01-01"
     },
     {
      "task": "Catch 5 Pokémon while in a Party",
@@ -112151,7 +111862,7 @@
       "start": "2027-01-16T14:00:00.000",
       "end": "2027-01-16T17:00:00.000"
      },
-     "checkedAt": "2026-12-31"
+     "checkedAt": "2027-01-01"
     },
     {
      "task": "Catch 50 Pokémon",
@@ -112184,7 +111895,7 @@
       "start": "2027-01-16T14:00:00.000",
       "end": "2027-01-16T17:00:00.000"
      },
-     "checkedAt": "2026-12-31"
+     "checkedAt": "2027-01-01"
     },
     {
      "text": "Check in at a Community Ambassador meetup to unlock Timed Research that rewards Charcadet encounters with a Special Background and premium items. Find a nearby meetup on the Pokémon GO event map .",
@@ -120094,6 +119805,63 @@
   },
   {
    "schemaVersion": 1,
+   "eventId": "w-pok-mon-run-30-taichung",
+   "aliases": [],
+   "family": "other",
+   "title": "Pokémon RUN 30: Taichung",
+   "dateText": "",
+   "completeness": "partial",
+   "lifecycle": "announced",
+   "attendance": "in-person",
+   "location": "Taichung, Taiwan",
+   "image": null,
+   "notes": [],
+   "internalValidation": {
+    "warnings": [],
+    "lifecycleDeclared": false,
+    "highlights": [],
+    "conflicts": [],
+    "fields": {},
+    "info": [],
+    "detailRefs": [],
+    "legacyDates": {
+     "start": "2027-10-17",
+     "end": "2027-10-18"
+    },
+    "contentHash": "77a98a97d2d414363da7089d6fa1ae39629a4850857d3b208f9ba87d133e88b8",
+    "revision": 1,
+    "amended": false,
+    "native": false,
+    "collection": "world-events"
+   },
+   "schedule": null,
+   "activities": [],
+   "bonuses": [],
+   "research": [],
+   "passes": [],
+   "tickets": [],
+   "sources": [
+    {
+     "id": "official",
+     "name": "Pokémon GO (official)",
+     "url": "https://pokemongo.com/news/pokemon-run-30-2026/"
+    },
+    {
+     "label": "G47IX",
+     "trust": "community",
+     "observed": "2026-10-17"
+    },
+    {
+     "url": "https://pokemongo.com/news/pokemon-run-30-2026/",
+     "name": "Event source"
+    }
+   ],
+   "pokemon": [],
+   "encounters": [],
+   "groups": {}
+  },
+  {
+   "schemaVersion": 1,
    "eventId": "w-pok-mon-run-30-thailand",
    "aliases": [],
    "family": "other",
@@ -121191,6 +120959,58 @@
      }
     ]
    }
+  },
+  {
+   "schemaVersion": 1,
+   "eventId": "w-pokemon-jet-blue-collaboration-event",
+   "aliases": [],
+   "family": "other",
+   "title": "Pokemon Jet Blue Collaboration Event",
+   "dateText": "",
+   "completeness": "partial",
+   "lifecycle": "announced",
+   "attendance": "in-person",
+   "location": "Osaka, Japan",
+   "image": null,
+   "notes": [],
+   "internalValidation": {
+    "warnings": [],
+    "lifecycleDeclared": false,
+    "highlights": [],
+    "conflicts": [],
+    "fields": {},
+    "info": [],
+    "detailRefs": [],
+    "legacyDates": {
+     "start": "2027-12-11",
+     "end": "2028-08-31"
+    },
+    "contentHash": "b9286ac39cd4887fdc9745502b2d627770c73d430936fe198f15d6df897f7d9a",
+    "revision": 1,
+    "amended": false,
+    "native": false,
+    "collection": "world-events"
+   },
+   "schedule": null,
+   "activities": [],
+   "bonuses": [],
+   "research": [],
+   "passes": [],
+   "tickets": [],
+   "sources": [
+    {
+     "id": "serebii",
+     "name": "Serebii",
+     "url": "https://www.serebii.net/pokemongo/reallifeevents.shtml"
+    },
+    {
+     "url": "https://www.serebii.net/pokemongo/reallifeevents.shtml",
+     "name": "Event source"
+    }
+   ],
+   "pokemon": [],
+   "encounters": [],
+   "groups": {}
   },
   {
    "schemaVersion": 1,
@@ -140506,7 +140326,7 @@
   },
   {
    "collection": "world-events",
-   "records": 79
+   "records": 81
   },
   {
    "collection": "regional-events",
