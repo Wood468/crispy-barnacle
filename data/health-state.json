@@ -2,25 +2,23 @@
  "alerted": [
   "event-importer.yml",
   "low-raids.yml",
-  "store-watch.yml",
   "discord_sync.yml"
  ],
  "alertAt": {
-  "low-raids.yml": "2026-12-31T23:37:49.814Z",
-  "discord_sync.yml": "2027-01-01T08:21:35.077Z",
   "event-importer.yml": "2027-01-01T17:25:30.884Z",
-  "store-watch.yml": "2027-01-01T17:25:31.489Z"
+  "low-raids.yml": "2026-12-31T23:37:49.814Z",
+  "discord_sync.yml": "2027-01-01T08:21:35.077Z"
  },
  "unmatched": [],
  "aiAlertAt": {},
  "criticalIncident": {
   "key": "event-importer",
   "firstSeen": "2027-01-01T17:25:32.348Z",
+  "lastBadAt": "2027-01-01T17:26:59.878Z",
   "firstAckAt": null,
   "lastAckAt": null,
   "lastAttemptAt": null,
   "escalated": false,
-  "lastBadAt": "2027-01-01T17:25:32.348Z",
   "recovering": false,
   "reason": "importer-stale"
  },
