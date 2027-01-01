@@ -1,11 +1,9 @@
 {
  "alerted": [
-  "event-importer.yml",
   "low-raids.yml",
   "discord_sync.yml"
  ],
  "alertAt": {
-  "event-importer.yml": "2027-01-01T17:25:30.884Z",
   "low-raids.yml": "2026-12-31T23:37:49.814Z",
   "discord_sync.yml": "2027-01-01T08:21:35.077Z"
  },
@@ -23,7 +21,7 @@
   "reason": "importer-stale"
  },
  "healthDigest": null,
- "parityProblemSince": null,
+ "parityProblemSince": "2027-01-01T18:36:47.754Z",
  "recoveryDispatchAt": {
   "source-watch.yml": "2026-12-31T15:28:38.281Z",
   "event-importer.yml": "2027-01-01T17:25:26.885Z",
