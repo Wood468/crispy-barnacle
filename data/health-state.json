@@ -1,18 +1,32 @@
 {
  "alerted": [
-  "low-raids.yml"
+  "event-importer.yml",
+  "low-raids.yml",
+  "store-watch.yml"
  ],
  "alertAt": {
-  "low-raids.yml": "2026-12-31T23:37:49.814Z"
+  "low-raids.yml": "2026-12-31T23:37:49.814Z",
+  "event-importer.yml": "2027-01-01T06:55:59.518Z",
+  "store-watch.yml": "2027-01-01T06:56:00.072Z"
  },
  "unmatched": [],
  "aiAlertAt": {},
- "criticalIncident": null,
+ "criticalIncident": {
+  "key": "event-importer",
+  "firstSeen": "2027-01-01T06:56:00.507Z",
+  "firstAckAt": null,
+  "lastAckAt": null,
+  "lastAttemptAt": null,
+  "escalated": false,
+  "lastBadAt": "2027-01-01T06:56:00.507Z",
+  "recovering": false,
+  "reason": "importer-stale"
+ },
  "healthDigest": null,
  "parityProblemSince": null,
  "recoveryDispatchAt": {
   "source-watch.yml": "2026-12-31T15:28:38.281Z",
-  "event-importer.yml": "2026-12-31T15:28:36.785Z",
-  "store-watch.yml": "2026-12-31T23:37:46.734Z"
+  "event-importer.yml": "2027-01-01T06:55:55.897Z",
+  "store-watch.yml": "2027-01-01T06:55:57.209Z"
  }
 }
