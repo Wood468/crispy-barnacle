@@ -1,10 +1,10 @@
 {
- "updated": "2027-01-01T06:55:30.687Z",
+ "updated": "2027-01-01T17:25:06.181Z",
  "status": [
   {
    "id": "hub",
    "state": "ok",
-   "items": 10
+   "items": 9
   },
   {
    "id": "miners-assets",
@@ -18,11 +18,11 @@
   },
   {
    "id": "youtube-pogo",
-   "state": "error",
-   "note": "HTTP 503"
+   "state": "ok",
+   "items": 0
   }
  ],
- "gaps": 2,
+ "gaps": 1,
  "items": [
   {
    "source": "hub",
@@ -41,22 +41,6 @@
     "Thundurus",
     "Tornadus",
     "Landorus"
-   ]
-  },
-  {
-   "source": "hub",
-   "trust": "community",
-   "title": "Gone Fishing Event: Wishiwashi and Shiny Tatsugiri Debut!",
-   "link": "https://pokemongohub.net/post/event/gone-fishing-january-2027/",
-   "date": "2026-12-18T21:00:37.000Z",
-   "summary": "Wishiwashi makes its Pokémon GO debut in Party Play encounters during the Gone Fishing event! For the first time, you’ll also have a chance to catch Shiny Tatsugiri in one-star raids. Which of its thr",
-   "pokemon": [
-    "Wishiwashi",
-    "Tatsugiri"
-   ],
-   "notInOurData": [
-    "Wishiwashi",
-    "Tatsugiri"
    ]
   },
   {
