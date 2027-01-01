@@ -1,5 +1,5 @@
 {
- "runAt": "2027-01-01T06:57:48.000Z",
+ "runAt": "2027-01-01T10:18:36.399Z",
  "artworkCoverage": {
   "selected": 58,
   "missing": 79,
@@ -9,13 +9,6 @@
    "Leek Duck": 17
   },
   "missingEvents": [
-   {
-    "id": "leekduck:pokemonspotlighthour2026-12-31",
-    "name": "Plusle and Minun Spotlight Hour",
-    "sources": [
-     "https://leekduck.com/events/pokemonspotlighthour2026-12-31/"
-    ]
-   },
    {
     "id": "leekduck:earn-xp-every-day",
     "name": "Earn XP Every Day",
@@ -231,6 +224,13 @@
     "name": "Tornadus (Therian Forme), Thundurus (Therian Forme), and Landorus (Therian Forme) Raid Hour - Leek Duck | Pokémon GO News and Resources",
     "sources": [
      "https://leekduck.com/events/raidhour20261230/"
+    ]
+   },
+   {
+    "id": "leekduck:pokemonspotlighthour2026-12-31",
+    "name": "Plusle and Minun Spotlight Hour - Leek Duck | Pokémon GO News and Resources",
+    "sources": [
+     "https://leekduck.com/events/pokemonspotlighthour2026-12-31/"
     ]
    },
    {
@@ -576,14 +576,14 @@
    "error": ""
   },
   "hub": {
-   "listed": 15,
+   "listed": 14,
    "error": ""
   }
  },
  "pagesRead": 80,
  "events": 137,
  "worldEvents": 81,
- "worldSnapshotUpdated": "2027-01-01T06:57:47.999Z",
+ "worldSnapshotUpdated": "2027-01-01T10:18:36.396Z",
  "worldIds": [
   "w-celebrate-with-pok-mon-go-at-the-pok-mon-fossil-mu",
   "w-pokemon-jet-red-collaboration-event",
@@ -839,6 +839,11 @@
    "source": "leekduck",
    "title": "Tornadus (Therian Forme), Thundurus (Therian Forme), and Landorus (Therian Forme) Raid Hour - Leek Duck | Pokémon GO News and Resources",
    "url": "https://leekduck.com/events/raidhour20261230/"
+  },
+  {
+   "source": "leekduck",
+   "title": "Plusle and Minun Spotlight Hour - Leek Duck | Pokémon GO News and Resources",
+   "url": "https://leekduck.com/events/pokemonspotlighthour2026-12-31/"
   }
  ],
  "intl": {
@@ -1162,12 +1167,16 @@
   "canonicalLinks": {
    "publication": "staging-only",
    "eligiblePages": 50,
-   "linkedPages": 49,
-   "unlinkedPages": 1,
+   "linkedPages": 48,
+   "unlinkedPages": 2,
    "ambiguousPages": 0,
    "duplicatePages": 0,
    "rejectedPages": 0,
    "unlinkedExamples": [
+    {
+     "sourceUrl": "https://leekduck.com/events/pokemonspotlighthour2026-12-31",
+     "expectedAlias": "leekduck:pokemonspotlighthour2026-12-31"
+    },
     {
      "sourceUrl": "https://leekduck.com/events/raidhour20261230",
      "expectedAlias": "leekduck:raidhour20261230"
@@ -1357,7 +1366,7 @@
     }
    ],
    "normalizedCounts": {
-    "events": 49,
+    "events": 48,
     "benefits": 45,
     "featuredMoves": 0,
     "researchPrograms": 34,

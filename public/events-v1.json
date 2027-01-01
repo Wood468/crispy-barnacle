@@ -17334,7 +17334,7 @@
     },
     "imageReviewed": true,
     "contentHash": "9c1e84fa3e57a9dc254240da56abb3e0fe3ea75b86697d72cfd7a5408efad52a",
-    "revision": 565,
+    "revision": 567,
     "amended": true,
     "native": false,
     "collection": "events"
@@ -53712,31 +53712,23 @@
    "eventId": "leekduck:pokemonspotlighthour2026-12-31",
    "aliases": [],
    "family": "spotlight-hour",
-   "title": "Plusle and Minun Spotlight Hour",
+   "title": "Plusle and Minun Spotlight Hour - Leek Duck | Pokémon GO News and Resources",
    "dateText": "",
    "completeness": "partial",
-   "lifecycle": "reference",
+   "lifecycle": "announced",
    "attendance": "",
    "location": null,
    "image": null,
    "notes": [],
    "internalValidation": {
     "warnings": [],
-    "lifecycleDeclared": true,
-    "highlights": [],
-    "conflicts": [],
+    "lifecycleDeclared": false,
+    "native": true,
     "fields": {
      "bonuses": [],
      "featured": [
       {
-       "text": "The following Pokémon will appear more frequently in the wild.",
-       "sources": [
-        "leekduck"
-       ],
-       "urls": [
-        "https://leekduck.com/events/pokemonspotlighthour2026-12-31/"
-       ],
-       "status": "single"
+       "text": "The following Pokémon will appear more frequently in the wild."
       }
      ],
      "raids": [],
@@ -53748,22 +53740,22 @@
      "tickets": [],
      "dates": []
     },
-    "info": [],
-    "detailRefs": [
-     "leekduck:pokemonspotlighthour2026-12-31"
-    ],
     "legacyDates": {
      "start": "",
      "end": ""
     },
+    "conflicts": [],
     "imageReviewed": true,
-    "contentHash": "41ef8450a77e4f1087c5bceec1e274c4cb79038ac4803de03bff24836df625e0",
-    "revision": 1,
+    "contentHash": "59e6253394943ea9c8339a6b1575fae462d1bad140fc9157f2a3541862851dfc",
+    "revision": 2,
     "amended": false,
-    "native": false,
     "collection": "source-details"
    },
-   "schedule": null,
+   "schedule": {
+    "start": "2026-12-31T00:00",
+    "end": "2026-12-31T23:59",
+    "timeBasis": "player-local"
+   },
    "activities": [],
    "bonuses": [],
    "research": [],
@@ -92522,7 +92514,7 @@
     },
     "imageReviewed": true,
     "contentHash": "fe977244f5994debe2bf5b3e3e0df60cb946428a6a7f9502eaad4965456070ab",
-    "revision": 57,
+    "revision": 59,
     "amended": true,
     "native": false,
     "collection": "events"
