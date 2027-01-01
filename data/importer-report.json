@@ -1,5 +1,5 @@
 {
- "runAt": "2027-01-01T18:36:06.492Z",
+ "runAt": "2027-01-01T23:40:25.008Z",
  "artworkCoverage": {
   "selected": 58,
   "missing": 78,
@@ -220,10 +220,10 @@
     ]
    },
    {
-    "id": "leekduck:raidhour20261230",
-    "name": "Tornadus (Therian Forme), Thundurus (Therian Forme), and Landorus (Therian Forme) Raid Hour - Leek Duck | Pokémon GO News and Resources",
+    "id": "leekduck:minior-showers-southern-delta-aquariids-2027",
+    "name": "Minior Showers: Southern Delta Aquariids 2027",
     "sources": [
-     "https://leekduck.com/events/raidhour20261230/"
+     "https://leekduck.com/events/minior-showers-southern-delta-aquariids-2027/"
     ]
    },
    {
@@ -231,6 +231,13 @@
     "name": "Plusle and Minun Spotlight Hour - Leek Duck | Pokémon GO News and Resources",
     "sources": [
      "https://leekduck.com/events/pokemonspotlighthour2026-12-31/"
+    ]
+   },
+   {
+    "id": "leekduck:raidhour20261230",
+    "name": "Tornadus (Therian Forme), Thundurus (Therian Forme), and Landorus (Therian Forme) Raid Hour - Leek Duck | Pokémon GO News and Resources",
+    "sources": [
+     "https://leekduck.com/events/raidhour20261230/"
     ]
    },
    {
@@ -357,13 +364,6 @@
     "name": "Get ready for Pokémon GO Wild Area 2026: Global Community meetups in the Asia-Pacific region!",
     "sources": [
      "https://pokemongo.com/news/community-meetups-go-wild-area-2026-details-asia-pacific/"
-    ]
-   },
-   {
-    "id": "leekduck:minior-showers-southern-delta-aquariids-2027",
-    "name": "Minior Showers: Southern Delta Aquariids 2027",
-    "sources": [
-     "https://leekduck.com/events/minior-showers-southern-delta-aquariids-2027/"
     ]
    },
    {
@@ -565,18 +565,18 @@
    "error": ""
   },
   "leekduck": {
-   "listed": 52,
+   "listed": 51,
    "error": ""
   },
   "hub": {
-   "listed": 14,
+   "listed": 13,
    "error": ""
   }
  },
  "pagesRead": 80,
  "events": 136,
  "worldEvents": 81,
- "worldSnapshotUpdated": "2027-01-01T18:36:06.491Z",
+ "worldSnapshotUpdated": "2027-01-01T23:40:25.007Z",
  "worldIds": [
   "w-celebrate-with-pok-mon-go-at-the-pok-mon-fossil-mu",
   "w-pokemon-jet-red-collaboration-event",
@@ -827,11 +827,6 @@
    "source": "official",
    "title": "January 2027 Community Day: Charcadet",
    "url": "https://pokemongo.com/news/communityday-january-2027-charcadet/"
-  },
-  {
-   "source": "leekduck",
-   "title": "Tornadus (Therian Forme), Thundurus (Therian Forme), and Landorus (Therian Forme) Raid Hour - Leek Duck | Pokémon GO News and Resources",
-   "url": "https://leekduck.com/events/raidhour20261230/"
   },
   {
    "source": "leekduck",
@@ -1160,8 +1155,8 @@
   "canonicalLinks": {
    "publication": "staging-only",
    "eligiblePages": 50,
-   "linkedPages": 48,
-   "unlinkedPages": 2,
+   "linkedPages": 49,
+   "unlinkedPages": 1,
    "ambiguousPages": 0,
    "duplicatePages": 0,
    "rejectedPages": 0,
@@ -1169,10 +1164,6 @@
     {
      "sourceUrl": "https://leekduck.com/events/pokemonspotlighthour2026-12-31",
      "expectedAlias": "leekduck:pokemonspotlighthour2026-12-31"
-    },
-    {
-     "sourceUrl": "https://leekduck.com/events/raidhour20261230",
-     "expectedAlias": "leekduck:raidhour20261230"
     }
    ],
    "ambiguousExamples": [],
@@ -1359,7 +1350,7 @@
     }
    ],
    "normalizedCounts": {
-    "events": 48,
+    "events": 49,
     "benefits": 45,
     "featuredMoves": 0,
     "researchPrograms": 34,
