@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T23:37:18.602Z",
+ "updated": "2027-01-01T06:55:30.894Z",
  "state": "ok",
  "scrapedDuckEvents": 61,
  "missingHere": [
@@ -51,11 +51,6 @@
   {
    "id": "w-pok-mon-30th-anniversary-mall-exploration-sm-mall-",
    "name": "Mall Exploration: Mall of Asia, Manila",
-   "start": "2026-10-01"
-  },
-  {
-   "id": "w-pok-mon-30th-anniversary-mall-exploration-ombak-kl",
-   "name": "Pokémon 30th Anniversary Mall Exploration: Ombak KLCC",
    "start": "2026-10-01"
   },
   {

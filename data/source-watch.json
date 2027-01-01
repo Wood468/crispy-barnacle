@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-31T23:37:18.460Z",
+ "updated": "2027-01-01T06:55:30.687Z",
  "status": [
   {
    "id": "hub",
    "state": "ok",
-   "items": 11
+   "items": 10
   },
   {
    "id": "miners-assets",
@@ -18,8 +18,8 @@
   },
   {
    "id": "youtube-pogo",
-   "state": "ok",
-   "items": 0
+   "state": "error",
+   "note": "HTTP 503"
   }
  ],
  "gaps": 2,
@@ -157,18 +157,6 @@
    "pokemon": [
     "Chingling",
     "Rolycoly"
-   ],
-   "notInOurData": []
-  },
-  {
-   "source": "hub",
-   "trust": "community",
-   "title": "GO Pass January 2027: Reshiram and the Lucky Trinket Return!",
-   "link": "https://pokemongohub.net/post/guide/pokemon-go-january-2027-go-pass/",
-   "date": "2026-12-18T17:55:56.000Z",
-   "summary": "You can encounter Reshiram for free in Pokémon GO’s January 2027 GO Pass, and if you’re lucky, it can be Shiny! The Lucky Trinket also returns as the final reward on the GO Pass Deluxe track. January’",
-   "pokemon": [
-    "Reshiram"
    ],
    "notInOurData": []
   }
