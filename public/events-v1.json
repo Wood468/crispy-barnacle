@@ -17334,7 +17334,7 @@
     },
     "imageReviewed": true,
     "contentHash": "9c1e84fa3e57a9dc254240da56abb3e0fe3ea75b86697d72cfd7a5408efad52a",
-    "revision": 575,
+    "revision": 577,
     "amended": true,
     "native": false,
     "collection": "events"
@@ -92514,7 +92514,7 @@
     },
     "imageReviewed": true,
     "contentHash": "e86db4bc88193aaf8ac2fd7e2726cfdb8924a145025b230aebcbc118b87a778a",
-    "revision": 67,
+    "revision": 69,
     "amended": true,
     "native": false,
     "collection": "events"
@@ -100800,7 +100800,7 @@
    "eventId": "w-choose-your-path-daydream-destinations",
    "aliases": [],
    "family": "other",
-   "title": "Choose Your Path Daydream Destinations 2027 01 12",
+   "title": "Choose Your Path: Daydream Destinations (January)",
    "dateText": "",
    "completeness": "partial",
    "lifecycle": "announced",
@@ -100843,9 +100843,9 @@
      "end": "2027-01-18"
     },
     "imageReviewed": true,
-    "contentHash": "0ba96de07889e65ad5a13533961f90a06724ebe4be93d5fc6ed5bb9a920a932f",
-    "revision": 3,
-    "amended": true,
+    "contentHash": "e8e0d310688733f44c07dc334af8c17b72ce0497ac7b06c5060a3fe2fd6ed40e",
+    "revision": 4,
+    "amended": false,
     "native": false,
     "collection": "world-events"
    },

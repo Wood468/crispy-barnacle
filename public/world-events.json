@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T00:16:32.320Z",
+ "updated": "2027-01-02T06:19:08.839Z",
  "events": [
   {
    "id": "w-celebrate-with-pok-mon-go-at-the-pok-mon-fossil-mu",
@@ -1179,6 +1179,26 @@
    "seen": "2027-01-02"
   },
   {
+   "id": "w-choose-your-path-daydream-destinations",
+   "name": "Choose Your Path: Daydream Destinations (January)",
+   "place": "",
+   "area": "Worldwide",
+   "scope": "global",
+   "start": "2027-01-12",
+   "end": "2027-01-18",
+   "datesKnown": true,
+   "sources": [
+    {
+     "id": "leekduck",
+     "name": "Leek Duck",
+     "url": "https://leekduck.com/events/choose-your-path-daydream-destinations-2027-01-12/",
+     "auto": true
+    }
+   ],
+   "status": "single",
+   "seen": "2027-01-02"
+  },
+  {
    "id": "w-pok-mon-30th-anniversary-mall-exploration-sm-marik",
    "name": "Pokémon 30th Anniversary Mall Exploration: SM Marikina",
    "place": "Philippines (SM Marikina)",
@@ -1613,26 +1633,6 @@
      "id": "leekduck",
      "name": "Leek Duck",
      "url": "https://leekduck.com/events/january-communitydayclassic2027/",
-     "auto": true
-    }
-   ],
-   "status": "single",
-   "seen": "2027-01-02"
-  },
-  {
-   "id": "w-choose-your-path-daydream-destinations",
-   "name": "Choose Your Path Daydream Destinations 2027 01 12",
-   "place": "",
-   "area": "Worldwide",
-   "scope": "global",
-   "start": "2027-01-12",
-   "end": "2027-01-18",
-   "datesKnown": true,
-   "sources": [
-    {
-     "id": "leekduck",
-     "name": "Leek Duck",
-     "url": "https://leekduck.com/events/choose-your-path-daydream-destinations-2027-01-12/",
      "auto": true
     }
    ],

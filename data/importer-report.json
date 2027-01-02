@@ -1,5 +1,5 @@
 {
- "runAt": "2027-01-02T00:16:24.579Z",
+ "runAt": "2027-01-02T06:19:00.079Z",
  "artworkCoverage": {
   "selected": 58,
   "missing": 78,
@@ -575,8 +575,8 @@
  },
  "pagesRead": 80,
  "events": 136,
- "worldEvents": 80,
- "worldSnapshotUpdated": "2027-01-02T00:16:24.578Z",
+ "worldEvents": 81,
+ "worldSnapshotUpdated": "2027-01-02T06:19:00.078Z",
  "worldIds": [
   "w-celebrate-with-pok-mon-go-at-the-pok-mon-fossil-mu",
   "w-pokemon-jet-red-collaboration-event",
@@ -637,6 +637,7 @@
   "w-celebrate-the-start-of-2027-with-pok-mon-go-s-new-",
   "w-pok-mon-run-30-thailand",
   "w-pok-mon-30th-anniversary-mall-exploration-centralw",
+  "w-choose-your-path-daydream-destinations",
   "w-pok-mon-30th-anniversary-mall-exploration-sm-marik",
   "w-january-communityday2027",
   "w-gigantamax-inteleon-returns-in-a-special-max-battl",
