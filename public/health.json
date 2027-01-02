@@ -1,12 +1,12 @@
 {
- "updated": "2027-01-02T06:18:56.094Z",
+ "updated": "2027-01-02T07:16:12.874Z",
  "jobs": [
   {
    "id": "event-importer.yml",
    "name": "Event importer",
    "everyH": 1,
-   "lastSuccess": "2027-01-02T00:16:43.000Z",
-   "state": "stale"
+   "lastSuccess": "2027-01-02T07:15:52.000Z",
+   "state": "fresh"
   },
   {
    "id": "source-watch.yml",
@@ -76,7 +76,7 @@
    "id": "worker-cron",
    "name": "Worker hourly jobs",
    "everyH": 1,
-   "lastSuccess": "2027-01-02T05:30:47.712Z",
+   "lastSuccess": "2027-01-02T06:30:46.440Z",
    "state": "fresh",
    "detail": "Discord forwarding: nothing new"
   },
