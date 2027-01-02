@@ -1,7 +1,7 @@
 {
- "updated": "2027-01-01T17:25:06.464Z",
+ "updated": "2027-01-02T06:16:21.351Z",
  "state": "ok",
- "scrapedDuckEvents": 61,
+ "scrapedDuckEvents": 60,
  "missingHere": [
   {
    "name": "adidas × Pokémon Timed Research",
@@ -20,6 +20,12 @@
    "type": "raid-day",
    "start": "2027-02-13T14:00:00.000",
    "link": "https://leekduck.com/events/raid-day-february-2027/"
+  },
+  {
+   "name": "Choose Your Path: Daydream Destinations (February 16, 2027)",
+   "type": "choose-your-path",
+   "start": "2027-02-16T10:00:00.000",
+   "link": "https://leekduck.com/events/choose-your-path-daydream-destinations-2027-02-16/"
   }
  ],
  "missingThere": [
