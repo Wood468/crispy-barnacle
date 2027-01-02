@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T19:44:42.746Z",
+ "updated": "2027-01-02T19:59:58.831Z",
  "jobs": [
   {
    "id": "event-importer.yml",
@@ -12,7 +12,7 @@
    "id": "source-watch.yml",
    "name": "Source feed watcher",
    "everyH": 3,
-   "lastSuccess": "2027-01-02T13:52:21.000Z",
+   "lastSuccess": "2027-01-02T19:59:37.000Z",
    "state": "fresh"
   },
   {
@@ -41,8 +41,8 @@
    "id": "store-watch.yml",
    "name": "Store watcher",
    "everyH": 1,
-   "lastSuccess": "2027-01-02T14:29:20.000Z",
-   "state": "stale"
+   "lastSuccess": "2027-01-02T19:45:04.000Z",
+   "state": "fresh"
   },
   {
    "id": "nudge.yml",
