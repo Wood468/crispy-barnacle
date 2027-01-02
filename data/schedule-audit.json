@@ -1,7 +1,7 @@
 {
- "checked": "2027-01-01T23:40:30.213Z",
- "worldSnapshotUpdated": "2027-01-01T23:40:25.007Z",
- "publishedWorldUpdated": "2027-01-01T23:40:30.211Z",
+ "checked": "2027-01-02T00:16:32.322Z",
+ "worldSnapshotUpdated": "2027-01-02T00:16:24.578Z",
+ "publishedWorldUpdated": "2027-01-02T00:16:32.320Z",
  "compared": 60,
  "problems": [
   {
@@ -125,7 +125,27 @@
     }
    ],
    "status": "single",
-   "seen": "2027-01-01"
+   "seen": "2027-01-02"
+  },
+  {
+   "id": "w-choose-your-path-daydream-destinations",
+   "name": "Choose Your Path Daydream Destinations 2027 01 12",
+   "place": "",
+   "area": "Worldwide",
+   "scope": "global",
+   "start": "2027-01-12",
+   "end": "2027-01-18",
+   "datesKnown": true,
+   "sources": [
+    {
+     "id": "leekduck",
+     "name": "Leek Duck",
+     "url": "https://leekduck.com/events/choose-your-path-daydream-destinations-2027-01-12/",
+     "auto": true
+    }
+   ],
+   "status": "single",
+   "seen": "2027-01-02"
   }
  ]
 }

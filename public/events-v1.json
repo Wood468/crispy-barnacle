@@ -17334,7 +17334,7 @@
     },
     "imageReviewed": true,
     "contentHash": "9c1e84fa3e57a9dc254240da56abb3e0fe3ea75b86697d72cfd7a5408efad52a",
-    "revision": 573,
+    "revision": 575,
     "amended": true,
     "native": false,
     "collection": "events"
@@ -37960,8 +37960,8 @@
      "end": ""
     },
     "imageReviewed": true,
-    "contentHash": "45e754c868ac4fa7a1f159b9b0b9291d546548fadcc269f00a9b99960b393ff3",
-    "revision": 20,
+    "contentHash": "72496b782e1ef873570fc1667e2d14f0d5e51ca2bb484ad04515a0b32b6e4968",
+    "revision": 21,
     "amended": false,
     "native": false,
     "collection": "source-details"
@@ -38056,7 +38056,7 @@
       "start": "2027-01-16T14:00:00.000",
       "end": "2027-01-16T17:00:00.000"
      },
-     "checkedAt": "2027-01-01"
+     "checkedAt": "2027-01-02"
     },
     {
      "task": "Catch 5 Pokémon while in a Party",
@@ -38089,7 +38089,7 @@
       "start": "2027-01-16T14:00:00.000",
       "end": "2027-01-16T17:00:00.000"
      },
-     "checkedAt": "2027-01-01"
+     "checkedAt": "2027-01-02"
     },
     {
      "task": "Catch 50 Pokémon",
@@ -38122,7 +38122,7 @@
       "start": "2027-01-16T14:00:00.000",
       "end": "2027-01-16T17:00:00.000"
      },
-     "checkedAt": "2027-01-01"
+     "checkedAt": "2027-01-02"
     },
     {
      "text": "Check in at a Community Ambassador meetup to unlock Timed Research that rewards Charcadet encounters with a Special Background and premium items. Find a nearby meetup on the Pokémon GO event map .",
@@ -62103,8 +62103,8 @@
      "end": "2027-01-04T20:00"
     },
     "imageReviewed": true,
-    "contentHash": "e1a768bbe23cd757c2db959ac300fa0dd40a5293577d200fd8d26dc8c4384d73",
-    "revision": 9,
+    "contentHash": "c1d951784bdd02dccb17d300a1ca6abdd3ebe03c9c50eb7889ac2439e14276ad",
+    "revision": 10,
     "amended": false,
     "native": false,
     "collection": "events"
@@ -62155,7 +62155,7 @@
       "start": "2026-12-29T10:00",
       "end": "2027-01-04T20:00"
      },
-     "checkedAt": "2027-01-01"
+     "checkedAt": "2027-01-02"
     },
     {
      "task": "Make 5 Curveball Throws",
@@ -62188,7 +62188,7 @@
       "start": "2026-12-29T10:00",
       "end": "2027-01-04T20:00"
      },
-     "checkedAt": "2027-01-01"
+     "checkedAt": "2027-01-02"
     },
     {
      "task": "Spin 5 PokéStops or Gyms",
@@ -62221,7 +62221,7 @@
       "start": "2026-12-29T10:00",
       "end": "2027-01-04T20:00"
      },
-     "checkedAt": "2027-01-01"
+     "checkedAt": "2027-01-02"
     },
     {
      "task": "Use 5 Berries to help catch Pokémon",
@@ -62254,7 +62254,7 @@
       "start": "2026-12-29T10:00",
       "end": "2027-01-04T20:00"
      },
-     "checkedAt": "2027-01-01"
+     "checkedAt": "2027-01-02"
     },
     {
      "text": "You will be able to choose one of three branching paths. Your selection will determine some of your tasks and which Pokémon you encounter as rewards.",
@@ -92513,8 +92513,8 @@
      "end": "2027-01-02"
     },
     "imageReviewed": true,
-    "contentHash": "fe977244f5994debe2bf5b3e3e0df60cb946428a6a7f9502eaad4965456070ab",
-    "revision": 65,
+    "contentHash": "e86db4bc88193aaf8ac2fd7e2726cfdb8924a145025b230aebcbc118b87a778a",
+    "revision": 67,
     "amended": true,
     "native": false,
     "collection": "events"
@@ -92660,7 +92660,7 @@
       "start": "2027-01-02T14:00",
       "end": "2027-01-02T17:00"
      },
-     "checkedAt": "2027-01-01"
+     "checkedAt": "2027-01-02"
     },
     {
      "task": "Catch 5 Pokémon while in a Party",
@@ -92693,7 +92693,7 @@
       "start": "2027-01-02T14:00",
       "end": "2027-01-02T17:00"
      },
-     "checkedAt": "2027-01-01"
+     "checkedAt": "2027-01-02"
     },
     {
      "task": "Catch 50 Pokémon",
@@ -92726,7 +92726,7 @@
       "start": "2027-01-02T14:00",
       "end": "2027-01-02T17:00"
      },
-     "checkedAt": "2027-01-01"
+     "checkedAt": "2027-01-02"
     },
     {
      "text": "For US$1.99 (or the equivalent pricing tier in your local currency), you’ll be able to access the Treecko Community Day Classic Special Research. Complete this research for even more rewards, including the following.",
@@ -99938,8 +99938,8 @@
      "end": "2027-01-04"
     },
     "imageReviewed": true,
-    "contentHash": "57f2c444eeadb3f988e8ed2e3b723f49fe78a92cf86b5518ef4853b3cca1ce7d",
-    "revision": 10,
+    "contentHash": "c4f362480df600dea85f53d3a43c4ba3bccb7a361509d9a26773f64e6427c9d7",
+    "revision": 11,
     "amended": false,
     "native": false,
     "collection": "world-events"
@@ -99988,7 +99988,7 @@
       "start": "2026-12-29T10:00",
       "end": "2027-01-04T20:00"
      },
-     "checkedAt": "2027-01-01"
+     "checkedAt": "2027-01-02"
     },
     {
      "task": "Make 5 Curveball Throws",
@@ -100021,7 +100021,7 @@
       "start": "2026-12-29T10:00",
       "end": "2027-01-04T20:00"
      },
-     "checkedAt": "2027-01-01"
+     "checkedAt": "2027-01-02"
     },
     {
      "task": "Spin 5 PokéStops or Gyms",
@@ -100054,7 +100054,7 @@
       "start": "2026-12-29T10:00",
       "end": "2027-01-04T20:00"
      },
-     "checkedAt": "2027-01-01"
+     "checkedAt": "2027-01-02"
     },
     {
      "task": "Use 5 Berries to help catch Pokémon",
@@ -100087,7 +100087,7 @@
       "start": "2026-12-29T10:00",
       "end": "2027-01-04T20:00"
      },
-     "checkedAt": "2027-01-01"
+     "checkedAt": "2027-01-02"
     },
     {
      "text": "You will be able to choose one of three branching paths. Your selection will determine some of your tasks and which Pokémon you encounter as rewards.",
@@ -100800,7 +100800,7 @@
    "eventId": "w-choose-your-path-daydream-destinations",
    "aliases": [],
    "family": "other",
-   "title": "Choose Your Path: Daydream Destinations (January)",
+   "title": "Choose Your Path Daydream Destinations 2027 01 12",
    "dateText": "",
    "completeness": "partial",
    "lifecycle": "announced",
@@ -100843,9 +100843,9 @@
      "end": "2027-01-18"
     },
     "imageReviewed": true,
-    "contentHash": "e8e0d310688733f44c07dc334af8c17b72ce0497ac7b06c5060a3fe2fd6ed40e",
-    "revision": 2,
-    "amended": false,
+    "contentHash": "0ba96de07889e65ad5a13533961f90a06724ebe4be93d5fc6ed5bb9a920a932f",
+    "revision": 3,
+    "amended": true,
     "native": false,
     "collection": "world-events"
    },
@@ -111729,8 +111729,8 @@
      "end": "2027-01-16"
     },
     "imageReviewed": true,
-    "contentHash": "dd9096831801b3762d1f82d0f409feacbfdd0d1df0fef1d7816aadce9e921c84",
-    "revision": 22,
+    "contentHash": "44c92bceb585bcd599c31148f95f160d05812d7ab5b2dd3de5d25b3585272f7a",
+    "revision": 23,
     "amended": false,
     "native": false,
     "collection": "world-events"
@@ -111821,7 +111821,7 @@
       "start": "2027-01-16T14:00:00.000",
       "end": "2027-01-16T17:00:00.000"
      },
-     "checkedAt": "2027-01-01"
+     "checkedAt": "2027-01-02"
     },
     {
      "task": "Catch 5 Pokémon while in a Party",
@@ -111854,7 +111854,7 @@
       "start": "2027-01-16T14:00:00.000",
       "end": "2027-01-16T17:00:00.000"
      },
-     "checkedAt": "2027-01-01"
+     "checkedAt": "2027-01-02"
     },
     {
      "task": "Catch 50 Pokémon",
@@ -111887,7 +111887,7 @@
       "start": "2027-01-16T14:00:00.000",
       "end": "2027-01-16T17:00:00.000"
      },
-     "checkedAt": "2027-01-01"
+     "checkedAt": "2027-01-02"
     },
     {
      "text": "Check in at a Community Ambassador meetup to unlock Timed Research that rewards Charcadet encounters with a Special Background and premium items. Find a nearby meetup on the Pokémon GO event map .",
