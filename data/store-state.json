@@ -1013,12 +1013,18 @@
   }
  },
  "watchStart": "2026-10-13T06:44:45.476Z",
- "updated": "2027-01-02T14:29:16.405Z",
+ "updated": "2027-01-02T19:44:59.233Z",
  "currency": "A$",
  "lastPublishedAt": "2027-01-02T14:29:16.405Z",
  "lastCompleteAt": "2027-01-02T14:29:16.405Z",
  "lastObservation": {
-  "at": "2027-01-02T14:29:16.405Z",
-  "status": "complete"
+  "at": "2027-01-02T19:44:59.233Z",
+  "status": "held",
+  "reason": "awaiting-corroboration"
+ },
+ "pendingGone": {
+  "/purchase/item/web-treecko-cdc-ticket-box": {
+   "firstAbsentAt": "2027-01-02T19:44:59.233Z"
+  }
  }
 }
